@@ -1,0 +1,342 @@
+{
+ "id": "Ix2Me3U9Nio",
+ "title_tr": "Mixue: dondurma satan ama asıl kazancı tedarikten gelen Çinli zincir nasıl büyüdü",
+ "category": "Şirket vakası",
+ "region": [
+  "Çin",
+  "Güneydoğu Asya",
+  "Hong Kong",
+  "ABD"
+ ],
+ "summary_tr": "Video, mağaza sayısıyla dünyanın en büyük hızlı yemek zincirlerinden biri olduğu söylenen Mixue'nin gelirini dondurmadan değil, franchise sahiplerine sattığı malzeme ve ekipmandan elde ettiğini anlatıyor. Zincir limon, süt tozu ve çay gibi ürünleri büyük hacimle alıp kendi üretim üslerinde işleyerek maliyet avantajı yaratıyor. Ancak 2025'te franchise kapanışları sert arttı, kâr marjı düştü ve borsadaki yatırımcılar büyüme hızı yavaşlayınca hisseyi düşürdü. Video, aynı modelin bira zinciri Fulujia ile başka ürünlere de uygulandığını ve zincirin Güneydoğu Asya üzerinden Batı'ya yöneldiğini anlatıyor.",
+ "key_points": [
+  "Mixue'nin 2025 gelirinin yaklaşık %97,6'sı franchise sahiplerine yapılan mal ve ekipman satışından geliyor; franchise ücreti yalnızca %2,4.",
+  "Zincir ham maddeyi büyük hacimle alıp kendi üretim üslerinde işleyerek limonda ve süt tozunda sektörden daha ucuza mal ediyor, lojistik maliyeti de sektör ortalamasının yaklaşık yarısı.",
+  "2025'te franchise kapanışları 1.600'den 2.500'e çıktı; merkez ise kâr artırdı, çünkü geliri mağaza açılışında ve sonrasındaki alımlarda toplanıyor.",
+  "Borsa heyecanı yüksekti, ancak şirket değeri kısa sürede düştü; yarıyıl kârı ilk kez geriledi ve brüt marj daraldı.",
+  "Zincir Güneydoğu Asya'da yayılıp Batı'ya geçti; aynı tedarik modeli bira zinciri Fulujia'ya uygulanıyor."
+ ],
+ "numbers": [
+  {
+   "label": "Mixue mağaza sayısı",
+   "value": 53000,
+   "unit": "mağaza (üzerinde)",
+   "context": "Zincirin toplam mağaza sayısı; McDonald's'tan 10.000 fazla olduğu söyleniyor."
+  },
+  {
+   "label": "2025 gelir",
+   "value": 5,
+   "unit": "milyar $",
+   "context": "Bir önceki yıla göre %35 artışla."
+  },
+  {
+   "label": "2025 net kâr",
+   "value": 860,
+   "unit": "milyon $",
+   "context": "Yıllık net kâr."
+  },
+  {
+   "label": "Franchise giriş bedeli",
+   "value": 45000,
+   "unit": "$ (başlangıç)",
+   "context": "Bir franchise açmanın en düşük maliyeti."
+  },
+  {
+   "label": "Malzeme geliri payı 2021",
+   "value": 72,
+   "unit": "%",
+   "context": "Gelirin hammaddeden gelen kısmı."
+  },
+  {
+   "label": "Kap, pipet ve ekipman payı 2021",
+   "value": 20,
+   "unit": "%",
+   "context": "Aynı yılın gelirinde bu kalemlerin payı."
+  },
+  {
+   "label": "Mal ve ekipman satışı payı 2025",
+   "value": 97.6,
+   "unit": "%",
+   "context": "Franchise sahiplerine yapılan satışın gelir içindeki payı."
+  },
+  {
+   "label": "Franchise ücreti payı",
+   "value": 2.4,
+   "unit": "%",
+   "context": "Franchise ücretlerinin gelirdeki payı."
+  },
+  {
+   "label": "Kurucunun ilk borcu",
+   "value": 360,
+   "unit": "$ (yaklaşık)",
+   "context": "1997'de büyükannesinin verdiği, ilk buzlu tatlı tezgâhı için kullanılan para."
+  },
+  {
+   "label": "Dış yatırım turu",
+   "value": 290,
+   "unit": "$ (altyazıda birim yok)",
+   "context": "Meituan gibi yatırımcıların halka arz öncesi yaptığı tek tur; birim şüpheli."
+  },
+  {
+   "label": "Kurucunun serveti",
+   "value": 8,
+   "unit": "milyar $",
+   "context": "Zhang'ın tahmini serveti."
+  },
+  {
+   "label": "2023 limon alımı",
+   "value": 115000,
+   "unit": "ton",
+   "context": "Çin'de tüketilen limonun %4'ünden fazlası."
+  },
+  {
+   "label": "Kendi üretim üslerinde işlenen pay",
+   "value": 60,
+   "unit": "%",
+   "context": "Bardağa giren ürünün bu kadarının beş üretim üssünden geldiği söyleniyor."
+  },
+  {
+   "label": "Limonda sektöre göre ucuzluk (2022)",
+   "value": 20,
+   "unit": "%",
+   "context": "Sektöre göre daha ucuz limon alımı."
+  },
+  {
+   "label": "Süt tozunda sektöre göre ucuzluk",
+   "value": 10,
+   "unit": "%",
+   "context": "Aynı yıl süt tozunda sağlanan avantaj."
+  },
+  {
+   "label": "Mixue lojistik maliyeti",
+   "value": 3.8,
+   "unit": "% (gelire oranla)",
+   "context": "Sektör ortalaması yaklaşık %7 olarak söyleniyor."
+  },
+  {
+   "label": "Halka arz talebi katı",
+   "value": 5319,
+   "unit": "kat",
+   "context": "Hong Kong'da bireysel yatırımcı dilimi bu kadar kat fazla talep gördü."
+  },
+  {
+   "label": "İlk gün yükseliş",
+   "value": 43,
+   "unit": "%",
+   "context": "Halka arz günü kapanışı."
+  },
+  {
+   "label": "Piyasa değeri zirvesi",
+   "value": 25,
+   "unit": "milyar $ (üzerinde)",
+   "context": "Birkaç ay içinde yaklaşık %80 yükselerek ulaşılan değer."
+  },
+  {
+   "label": "15 ay sonra piyasa değeri",
+   "value": 9.5,
+   "unit": "milyar $",
+   "context": "Zirveden sonraki düşüş."
+  },
+  {
+   "label": "Yarıyıl gelir artışı",
+   "value": 2.3,
+   "unit": "%",
+   "context": "Ağustos sonunda açıklanan sonuçlarda."
+  },
+  {
+   "label": "Yarıyıl net kâr değişimi",
+   "value": -14.7,
+   "unit": "%",
+   "context": "Halka arzdan sonra ilk yarıyıl düşüşü."
+  },
+  {
+   "label": "2024 franchise kapanışı",
+   "value": 1600,
+   "unit": "mağaza",
+   "context": "Çin'de kapanan franchise sayısı."
+  },
+  {
+   "label": "2025 franchise kapanışı",
+   "value": 2500,
+   "unit": "mağaza",
+   "context": "Bir önceki yıla göre yaklaşık %57 daha fazla."
+  },
+  {
+   "label": "Merkez kârı artışı",
+   "value": 33,
+   "unit": "%",
+   "context": "Kapanışların arttığı yıl merkezin kâr artışı."
+  },
+  {
+   "label": "Yıllık yönetim ücreti (alt)",
+   "value": 1000,
+   "unit": "$",
+   "context": "Konuma göre 1.000-1.600 dolar arası yıllık ücret."
+  },
+  {
+   "label": "Mala bağlı brüt marj 2024",
+   "value": 31.2,
+   "unit": "%",
+   "context": "Franchise'lara satılan mallardaki brüt marj."
+  },
+  {
+   "label": "Mala bağlı brüt marj 2025",
+   "value": 29.9,
+   "unit": "%",
+   "context": "Bir önceki yıla göre düşen marj."
+  },
+  {
+   "label": "Şikâyet sitesi kayıtları",
+   "value": 8727,
+   "unit": "şikâyet",
+   "context": "Şubat 2025'e kadar Black Cat sitesindeki kayıtlar; yaklaşık %70'i gıda güvenliği."
+  },
+  {
+   "label": "Çin dışı mağaza",
+   "value": 4500,
+   "unit": "mağaza (üzerinde)",
+   "context": "2025 sonuna kadar Çin dışında açılan Mixue mağazaları."
+  },
+  {
+   "label": "Endonezya mağazaları",
+   "value": 2600,
+   "unit": "mağaza",
+   "context": "Endonezya'daki mağaza sayısı."
+  },
+  {
+   "label": "Taze/zanaat bira pazarı 2019",
+   "value": 1.8,
+   "unit": "milyar $",
+   "context": "Çin'de fıçı biranın bu köşesinin büyüklüğü."
+  },
+  {
+   "label": "Taze/zanaat bira pazarı 2024",
+   "value": 8.8,
+   "unit": "milyar $",
+   "context": "Aynı pazarın 2024 büyüklüğü."
+  },
+  {
+   "label": "Fulujia satın alma bedeli",
+   "value": 41,
+   "unit": "milyon $",
+   "context": "Ekim 2025'te %53 paya ödenen tutar."
+  },
+  {
+   "label": "Fulujia bar sayısı",
+   "value": 3200,
+   "unit": "bar (üzerinde)",
+   "context": "Dünyanın en büyük bar zinciri olduğu söyleniyor."
+  },
+  {
+   "label": "Bira fiyatı",
+   "value": 0.8,
+   "unit": "$ (yarım litre)",
+   "context": "Tipik bir barın yaklaşık beşte biri."
+  },
+  {
+   "label": "Günlük yeni açılış",
+   "value": 40,
+   "unit": "mağaza/gün",
+   "context": "Barların açılış temposu."
+  }
+ ],
+ "chart": {
+  "type": "hbar",
+  "title": "Videoda geçen mağaza ve bar sayıları",
+  "unit": "adet",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Endonezya, Çin dışı mağazaların bir alt kümesi; Fulujia ise ayrı bir bira barı zinciri.",
+  "data": [
+   {
+    "label": "Mixue toplam mağaza",
+    "value": 53000
+   },
+   {
+    "label": "Mixue Çin dışı mağaza",
+    "value": 4500
+   },
+   {
+    "label": "Fulujia bar",
+    "value": 3200
+   },
+   {
+    "label": "Mixue Endonezya",
+    "value": 2600
+   }
+  ]
+ },
+ "diagram": {
+  "type": "cycle",
+  "title": "Mixue'nin tedarik merkezli büyüme döngüsü",
+  "steps": [
+   {
+    "label": "Ucuz franchise girişi",
+    "detail": "Yerel girişimci düşük bir bedelle marka, tarif ve mağaza düzenini alır."
+   },
+   {
+    "label": "Zorunlu merkezden alım",
+    "detail": "Şurup, bardak, pipet ve makineyi Mixue'den almak zorundadır; gelir merkeze açılış gününden akar."
+   },
+   {
+    "label": "Büyük hacimli satın alma",
+   "detail": "Binlerce mağazanın siparişi limon, süt tozu ve çay alımında pazarlık gücü verir."
+   },
+   {
+    "label": "Kendi işleme ve lojistik",
+    "detail": "Beş üretim üssü ve geniş dağıtım ağı maliyeti sektörün altına çeker."
+   },
+   {
+    "label": "Düşük fiyatlı ürün",
+    "detail": "Rakiplerin yetişemediği fiyatla satış, yeni mağaza açılışını destekler."
+   },
+   {
+    "label": "Yeni mağaza, yeni sipariş",
+    "detail": "Her yeni mağaza haftalık ham madde siparişi ve yeni alım hacmi getirir; döngü yeniden başlar."
+   }
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Bağımsız kafe ve dondurmacılar için ortak satın alma ve doğrudan üretici tedarik birliği",
+   "insight": "Video, Mixue'nin avantajının ürününden çok ham madde alım hacminden ve kendi işlemesinden geldiğini, aracıların payının zincirde kaldığını gösteriyor.",
+   "problem": "Tek mağazalı kafe ve dondurmacılar şurup, bardak ve meyve pürelerini aracıdan pahalıya alıyor; büyük zincirlerin düşük fiyatı karşısında marj sıkışıyor.",
+   "solution": "Bölgesel esnafı birleştirip ortak sipariş veren, üreticiyle doğrudan sözleşme yapan ve ortak etiketli ürün sunan bir tedarik birliği (kooperatif ya da şirket).",
+   "target": "Bağımsız kafe, dondurmacı ve içecek bayileri, küçük zincirler",
+   "revenue_model": "Alım hacmi üzerinden küçük komisyon ve üye ücreti; ortak etiketli ürünlerde marj",
+   "first_step": "Bir şehirde 15 kafe ve dondurmacının son üç aylık şurup, bardak ve meyve alım faturalarını toplayıp, üretici ve toptancı fiyat teklifleriyle karşılaştıran bir tasarruf tablosu çıkarmak.",
+   "capital": "Orta",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de ortak alım örnekleri var ve yerel üretici bulmak kolay olabilir; kooperatif ya da şirket yapısı ve gıda mevzuatı ilk adımda netleştirilmeli.",
+   "risks": "Esnafı bir araya getirmek zor; stok ve ödeme riski birlik üzerinde kalır; fiyat farkı sürdürülebilir değilse üyeler ayrılır.",
+   "originality": 2,
+   "problem_solving": 4,
+   "score_note": "Ortak alım kooperatifleri bilinen bir model; sorun ise gerçek, ölçülebilir ve sık yaşanıyor.",
+   "similar": []
+  },
+  {
+   "name": "Çinli ve Güneydoğu Asyalı içecek zincirleri için Türkiye menşeli narenciye ve meyve konsantresi tedarik masası",
+   "insight": "Video, Mixue'nin 35 ülkeden limon, süt tozu ve çay alım yaptığını ve limon fiyatı arttığında üretime yöneldiğini anlatıyor.",
+   "problem": "Ham madde fiyat dalgalanması olan zincirler, tek ülkeye bağımlı kalmamak için ek tedarikçi arıyor.",
+   "solution": "Türkiye'deki narenciye ve meyve işleyicilerini ağ halinde toplayıp, Asyalı zincirlerin alım ekiplerine standart numune, fiyat ve sevkiyat paketi sunan bir ihracat masası.",
+   "target": "Asya'daki içecek zincirlerinin ve büyük franchise sahiplerinin alım ekipleri; Türk meyve işleyicileri",
+   "revenue_model": "Satış komisyonu; numune ve sertifika hazırlığı için sabit hizmet ücreti",
+   "first_step": "Asya'daki 20 içecek zincirinin alım yetkilisine kısa numune teklifi göndermek ve 3 Türk işleyiciden fiyat ve sevkiyat bilgisi toplamak.",
+   "capital": "Orta",
+   "difficulty": 4,
+   "turkey_angle": "Türkiye narenciye üreticisi bir ülke olduğundan yerel tedarik kolay olabilir; hacim, kalite ve sertifika uygunluğu ilk adımda doğrulanmalı.",
+   "risks": "Büyük zincirlerin zaten çok ülkeli alım ağı var; Asya'daki üreticilerle fiyat rekabeti; nakliye ve gıda mevzuatı maliyeti.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "İhracat aracılığı genel bir hizmet, ancak belirli bir alıcı grubuna ve ürüne odaklanma açısı var; alıcıların bu tedarikçiye ihtiyacı kanıtlanmamış.",
+   "similar": []
+  }
+ ],
+ "skeptic_notes": [
+  "Video, Statrys'in kendi şirket kurma hizmetlerini (Hong Kong/Singapur) tanıtan bir bölüm içeriyor; reklam içeriği. Altyazıda şirket adı 'Startrice' yazılmış.",
+  "Altyazıda dış yatırım turu '290 dolar' olarak geçiyor; birim büyük olasılıkla milyon dolar, kesin değil.",
+  "'Yılda yaklaşık 4 milyon bardak limonata' rakamı yaklaşık 53.000 mağazalık bir zincir için çok düşük görünüyor; altyazı ya da anlatım hatası olabilir, sayı olarak kullanılmadı.",
+  "Franchise açılışının dünyanın en büyük zinciri iddiası mağaza sayısı üzerinden yapılıyor; gelir ya da ciro bazında değil. McDonald's karşılaştırması da dolayısıyla seçici.",
+  "Çin'in 'Black Cat' şikâyet sitesindeki 8.727 kayıt ve yüzde 70 gıda güvenliği oranı, zincir ölçeğine göre değerlendirilmeden verilmiş; tek başına kalite göstergesi değil.",
+  "Yıl bilgileri ve karşılaştırmalar (2025 franchise kapanışları, 15 ay sonraki değer) karışık anlatılıyor; piyasa değeri sayıları kesin tarihlerle verilmiyor.",
+  "Bira sektörü büyümesinin Mixue'nin zincirine uygun olup olmadığı videonun yorumu; kanıtlanmış veri yok."
+ ]
+}

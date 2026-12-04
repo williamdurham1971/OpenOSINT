@@ -1,0 +1,132 @@
+{
+ "id": "9pqzsU425Cg",
+ "title_tr": "Çin'in insansı robot patlaması: gerçek alıcılar, veri darboğazı ve balon riski",
+ "category": "Teknoloji & YZ",
+ "region": ["Çin", "ABD"],
+ "summary_tr": "Video, Çin'deki insansı robot heyecanına rağmen robotların bugün tek başına bir insanın işini yapamadığını savunuyor. Lider Unitree'nin gelirinin çoğu üniversite ve laboratuvarlardan, sanayiden gelen pay yalnızca yaklaşık yüzde 9. Robotların asıl darboğazı, katlama gibi el becerilerini öğreten gerçek dünya verisi; şirketler bu veriyi insanlara para ödeyerek toplamaya çalışıyor. Çin'deki yüzlerce şirket fiyat savaşına girdi, Çin'in planlama kurumu balon uyarısı yaptı, ABD de pazar erişimini kısıtladı. Anlatıcının sonucu: şimdilik asıl kazananlar parça ve çip satan 'kazma-kürek satıcıları'.",
+ "key_points": [
+  "Unitree'nin halka arzı çok talep gördü ve şirket kısa sürede yaklaşık 50 milyar dolarlık değere ulaştı.",
+  "Unitree'nin humanoid gelirinin dörtte üçü eğitim ve araştırmadan geliyor; fabrika işi çok küçük bir pay.",
+  "Robotlar elektrik trafo merkezlerinde devriye gibi basit işleri yapabiliyor ama çamaşır katlamak için gereken el hareketi verisi çok az.",
+  "Fiyatlar üç yılda 90 binden yaklaşık 6 bine indi ve Unitree'nin kârı satışları artarken yarı yarıya düştü.",
+  "ABD, Unitree'yi askeriyeyle ilişkili şirketler listesine koydu ve yeni yabancı humanoid onaylarını özel izne bağladı.",
+  "Çip (Nvidia) ve eklem dişlisi (Leader Drive) gibi parça satıcıları, robot üreticilerinden daha az riskle kazanıyor."
+ ],
+ "numbers": [
+  {"label": "Unitree halka arz değeri", "value": 50, "unit": "milyar $", "context": "İlk işlem gününde şirketin yaklaşık değeri."},
+  {"label": "Robot üreten Çin şirketi", "value": 150, "unit": "şirket (üzeri)", "context": "İnsansı robot yapan Çinli şirket sayısı."},
+  {"label": "Hedef robot sayısı", "value": 10000, "unit": "adet", "context": "Pekin'in yıl sonuna kadar ticari kullanımda istediği robot sayısı."},
+  {"label": "Halka arz talebi", "value": 8000, "unit": "kat (üzeri)", "context": "Bireysel yatırımcı talebinin sunulan paya oranı."},
+  {"label": "Onay süresi", "value": 73, "unit": "gün", "context": "Unitree'nin başvurusundan onayına geçen süre."},
+  {"label": "Unitree robot satışı (2023)", "value": 22, "unit": "milyon $", "context": "2023'te yaklaşık satış."},
+  {"label": "Unitree robot satışı (2025)", "value": 240, "unit": "milyon $ (üzeri)", "context": "2025 satışı; yaklaşık 40 milyon $ kâr."},
+  {"label": "UBTECH zararı", "value": 100, "unit": "milyon $ (üzeri)", "context": "En yakın borsada işlem gören rakibin aynı yıl zararı."},
+  {"label": "Araştırma ve eğitim payı", "value": 73.6, "unit": "%", "context": "2025'in ilk 9 ayında humanoid gelirindeki pay."},
+  {"label": "Sergi ve gösteri payı", "value": 17.4, "unit": "%", "context": "Lobi ve sahne için alınan robotların payı."},
+  {"label": "Sanayi payı", "value": 9, "unit": "% (yaklaşık)", "context": "Gerçek sanayi işinden gelen gelir payı."},
+  {"label": "Humanoid payı (üç yıl önce)", "value": 1.9, "unit": "%", "context": "Unitree gelirinde insansı robotların eski payı."},
+  {"label": "Humanoid payı (2025)", "value": 51.5, "unit": "%", "context": "Robot köpeklerin yüzde 42,3'ünü geçti."},
+  {"label": "State Grid robot planı", "value": 8500, "unit": "robot", "context": "2026'da trafo merkezi denetimi için alınması planlanan, yaklaşık 1 milyar $ tutarında robot."},
+  {"label": "Hindistan'da veri çekim ücreti", "value": 2.5, "unit": "$/saat", "context": "Evde kendini filme alan serbest çalışanların kazancı."},
+  {"label": "Deneme sayısı (başlangıç/uzman)", "value": 300, "unit": "deneme / 50 deneme", "context": "Bir kullanılabilir hareket için başlangıç operatörünün 300, uzmanın 50 denemeye ihtiyacı olduğu söyleniyor."},
+  {"label": "JD hedefi", "value": 10, "unit": "milyon saat", "context": "İki yıl içinde üretilmek istenen eğitim verisi."},
+  {"label": "Şimdiye dek toplanan veri", "value": 100000, "unit": "saat", "context": "Sektörün şimdiye kadar topladığı gerçek dünya verisi."},
+  {"label": "Robotların insana göre hızı", "value": 20, "unit": "%", "context": "Basit görevlerdeki yaklaşık hız."},
+  {"label": "Çin humanoid pazarı (2025)", "value": 1.1, "unit": "milyar $", "context": "2025'te Çin'deki toplam insansı robot pazarı."},
+  {"label": "Unitree H1 fiyatı (2023)", "value": 90000, "unit": "$", "context": "İlk tam boy insansı robotun fiyatı."},
+  {"label": "Unitree G1 fiyatı (2024)", "value": 16000, "unit": "$", "context": "Sonraki modelin fiyatı."},
+  {"label": "Unitree R1 fiyatı (2025)", "value": 5900, "unit": "$ (yaklaşık)", "context": "En yeni modelin yaklaşık fiyatı."},
+  {"label": "İlk çeyrekte Unitree satış artışı", "value": 68, "unit": "%", "context": "2026 ilk çeyrek satışları; kâr aynı dönemde yarıya indi."},
+  {"label": "Robot yatırımı (Temmuz sonu)", "value": 8.7, "unit": "milyar $", "context": "Bu yıl insansı robot girişimlerine giden yatırım."},
+  {"label": "Leader Drive satışı", "value": 400000, "unit": "dişli", "context": "2025'te sattığı eklem dişlisi (harmonik redüktör)."},
+  {"label": "Leader Drive Çin payı", "value": 30, "unit": "% (alt sınır; aralık 30-40)", "context": "Videoda Çin pazarında yüzde 30 ile 40 arası pay olduğu söyleniyor."}
+ ],
+ "chart": {
+  "type": "bar",
+  "title": "Unitree insansı robot fiyatı: üç yılda düşüş",
+  "unit": "$",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. R1 fiyatı yaklaşık.",
+  "data": [
+   {"label": "H1 (2023)", "value": 90000},
+   {"label": "G1 (2024)", "value": 16000},
+   {"label": "R1 (2025)", "value": 5900}
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Robot heyecanı, para akışı ve darboğazlar",
+  "steps": [
+   {"label": "Gösteri ve devlet desteği", "detail": "Gösteriler ve beş yıllık plan, hem alıcıları hem hisse yatırımcılarını çekiyor."},
+   {"label": "Gerçek alıcılar", "detail": "Gelirin çoğu laboratuvar, okul ve sergi alıcılarından; sanayi payı küçük."},
+   {"label": "Veri darboğazı", "detail": "El becerisi için çok miktarda gerçek hareket verisi gerekiyor ve çok az var."},
+   {"label": "Fiyat savaşı", "detail": "Yüzlerce şirket benzer ürünle yarışınca fiyat düşüyor, kâr marjı daralıyor."},
+   {"label": "Politika engeli", "detail": "ABD yasakları ve izinleri Çin robotlarının büyük pazara girişini zorlaştırıyor."},
+   {"label": "Kazma-kürek satıcıları", "detail": "Çip ve dişli satanlar, hangi robot kazanırsa kazansın gelir elde ediyor."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Robot eğitimi için ev ve atölye görev videosu toplama ağı",
+   "insight": "Robotlar için asıl eksik şey insanın bir havlu katlarken ya da sebze keserken elinin hareketini gösteren büyük veri; şirketler bunu saatlik ücretle insanlara çektiriyor.",
+   "problem": "Robot ve yapay zekâ ekipleri gerçek ev, mutfak ve küçük atölye görevlerinden yeterli, çeşitli ve rızası alınmış video verisi bulamıyor.",
+   "solution": "Türkiye'de çeşitli ev, mutfak ve zanaat ortamlarındaki gönüllü katılımcıların kameralı kayıt yaptığı, çekim kurallarını, yüz ve mekan gizliliğini ve kalite kontrolünü yöneten bir veri toplama hizmeti.",
+   "target": "İnsansı robot ve el becerisi yapay zekâsı geliştiren yabancı şirketler ve araştırma ekipleri",
+   "revenue_model": "Toplanan kayıt saati başına ücret; katılımcıya saat başı ödeme yapıldıktan sonra fark gelir",
+   "first_step": "Üç örnek görev (havlu katlama, sebze doğrama, çay hazırlama) için 20 gönüllüyle 10 saatlik pilot çekim yapıp kalite ölçütünü hazırlamak ve 5 robot veri ekibine örnek göndererek fiyat teklifi istemek.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'den yürütülebilir; fiyat Hindistan örneğiyle kıyaslanmalı, kişisel verilerin korunması kanunu uyum zorunluluğu ve katılımcı rıza belgeleri baştan kurulmalı.",
+   "risks": "Alıcıların kalite ve çeşitlilik beklentisi belirsiz; videoda alıcı bütçesine dair doğrulanmış rakam yok; gizlilik ve rıza sorunları yaptırım riski taşır.",
+   "originality": 4,
+   "problem_solving": 3,
+   "score_note": "Veri toplama hizmetleri var ama Türkiye'ye özgü ev ve zanaat görevlerine odaklanan bir sağlayıcı bilmiyorum; alıcının ödeme isteği henüz kanıtlanmadı.",
+   "similar": []
+  },
+  {
+   "name": "Trafo merkezi ve sanayi sahası gece devriye denetimi hizmeti",
+   "insight": "Videoda robotların bugün gerçekten yapabildiği iş, çitle çevrili elektrik trafo sahasını gece gündüz aynı rotada dolaşmak.",
+   "problem": "Trafo merkezi ve organize sanayi sahalarındaki rutin denetim gece ve kötü havada insan gücüyle pahalı ve sık aksıyor.",
+   "solution": "Hazır devriye robotu ya da dronu satın alıp kendi yazılımıyla belirli rota, sıcaklık ve ses taraması yapıp rapor veren, aylık sabit ücretli bir devriye hizmeti.",
+   "target": "Organize sanayi bölgeleri, özel enerji santralleri ve büyük depolar",
+   "revenue_model": "Saha başına aylık hizmet bedeli",
+   "first_step": "Üç tesisin gece denetimi için bugün harcadığı maliyeti ve kaçırdıkları olay türlerini öğrenmek; bir sahada iki haftalık pilot denetim turu sunmak.",
+   "capital": "Orta",
+   "difficulty": 4,
+   "turkey_angle": "Türkiye'de yerel işletme olarak yürütülebilir; robot ithalatında Çin kaynaklı ürünlerde ABD kısıtlamalarının etkisi ve veri güvenliği kuralları ayrıca kontrol edilmeli.",
+   "risks": "Elektrik şirketlerinin uzun satın alma süreci; robotun saha koşullarında güvenilirliği; işçi ve güvenlik izinleri.",
+   "originality": 3,
+   "problem_solving": 4,
+   "score_note": "Denetim robotu hizmeti yurt dışında var, Türkiye'de yaygın değil; sorun gerçek ama alıcı bütçesi videoda yalnızca bir yabancı örnekle kanıtlanıyor.",
+   "similar": [
+    {"id": "UCfygNKPKEQ", "name": "Fabrika otomasyonu için robot entegrasyon ve bakım hizmeti"}
+   ]
+  },
+  {
+   "name": "Üniversite ve meslek liseleri için kiralık robotik laboratuvar paketi",
+   "insight": "Videoda Unitree'nin humanoid gelirinin dörtte üçü araştırma ve eğitimden geliyor, yani gerçek alıcılar okullar.",
+   "problem": "Robot satın almak okullar için pahalı; fiyat hızla düşerken eski model değer kaybediyor ve öğretim programı eksik kalıyor.",
+   "solution": "Birkaç robot, ders programı, öğretmen eğitimi ve bakım içeren, dönem bazlı kiralanan bir laboratuvar paketi.",
+   "target": "Özel üniversiteler ve teknik meslek liseleri",
+   "revenue_model": "Dönemlik kiralama ve eğitim ücreti",
+   "first_step": "10 bölüm başkanıyla görüşüp bütçelerini ve kiralama isteklerini sormak; bir okulda tek dönemlik pilot sunmak.",
+   "capital": "Orta",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de ihale ve bütçe döngüleri yavaş; yurt dışı kaynaklı robot ithalatı ve garanti koşulları ayrıca incelenmeli.",
+   "risks": "Robot fiyatları düştükçe kiralama cazibesi azalır; okulların satın alma süreci uzun.",
+   "originality": 2,
+   "problem_solving": 3,
+   "score_note": "Ekipman kiralama ve eğitim paketi yaygın bir model; yalnızca robota uyarlanıyor.",
+   "similar": []
+  }
+ ],
+ "skeptic_notes": [
+  "Başlıktaki 'robotlar işe yaramaz' iddiası abartılı bir çerçeve; videonun kendi verisi trafo merkezi devriyesi gibi gerçek kullanımları da gösteriyor.",
+  "State Grid için '8.500 robot, yaklaşık 1 milyar dolar' birim başına yaklaşık 118 bin dolara denk geliyor; bu, 5.900 dolarlık R1 fiyatıyla uyuşmuyor. Muhtemelen farklı robot türleri veya kapsam; doğrulanmalı.",
+  "Leader Drive 2025'te 400 binden fazla dişli satmış ama Unitree yalnızca 5.500 civarı humanoid sevk etmiş; dişlilerin çoğu insansı robot dışı ürünlerde kullanılıyor olmalı.",
+  "'450 bin akıllı robotik şirketi' çok geniş bir tanım; insansı robot şirketi sayısıyla karıştırılmamalı.",
+  "Yarım maraton süresi (50 dk 26 sn) ve 'insan dünya rekorundan yaklaşık 7 dakika hızlı' iddiası ayrıca doğrulanmalı; altyazıdaki sayılar hatalı olabilir.",
+  "50 milyar dolarlık değer ile 1,1 milyar dolarlık pazar kıyaslaması yanıltıcı olabilir; borsa değeri geleceğe dönük beklentiyi yansıtır.",
+  "'Savunma Bakanlığı' ve FCC kararı gibi ABD kuralları tarihleriyle birlikte tek anlatıcıdan aktarılıyor; ilgili resmi metinler görülmeli.",
+  "Altyazıda 'Deep Sick' DeepSeek, 'Rich Unitree' ise büyük olasılıkla 'bir tür yarış' anlamında hatalı yazılmış."
+ ]
+}

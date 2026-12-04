@@ -1,0 +1,130 @@
+{
+ "id": "1N4vhpxBVo4",
+ "title_tr": "Çin'in kilo verme kampları ve obezite ekonomisi",
+ "category": "Çin ekonomisi",
+ "region": ["Çin", "Malezya", "Vietnam", "Endonezya", "Güneydoğu Asya"],
+ "summary_tr": "Video, Çin'de hızla büyüyen obezite sorununu ve bunun etrafında kurulan ticari kilo verme kampları pazarını anlatıyor. Kamplar, ebeveynlerin ve gençlerin sosyal medya baskısıyla ödediği aylık ücretlerle çalışıyor; bazı vakalarda ölümcül sonuçlar yaşanmış. Hükümet kampanya ve klinikler açarken, kamplar GLP-1 iğnelerinin patentinin Çin'de bitmesiyle çok daha ucuz bir rakiple karşı karşıya. Anlatıcı, aynı eğilimin Güneydoğu Asya'ya yayılacağını ve çözümü satacak şirketlerin kazanacağını söylüyor.",
+ "key_points": [
+  "Videoya göre 400 milyon Çinli yetişkin kilolu ya da obez; 2030'da bu oran yetişkinlerin yüzde 70'ine çıkabilir.",
+  "Kilo verme kampları gönüllü katılımla çalışıyor: günlük tartı, katı yemek düzeni ve sıkı denetim var; bazı gençler ve influencer'lar çok hızlı kilo verirken ölüm vakaları da yaşandı.",
+  "Kamp işi nakit odaklı bir iş modeli: 60 yataklı tek bir kamp ayda yaklaşık 27.000 dolar, yılda 320.000 doların üzerinde gelir getiriyor; müşteriler sosyal medyada pazarlamayı kendisi yapıyor.",
+  "Zayıflık baskısı toplumsal ve kültürel; sağlıklı kilodaki kişilere bile hedef kilo düşürmesi öneriliyor ve yeme bozuklukları 10 yılda beş katına çıkmış gösteriliyor.",
+  "Hükümet 2024'te üç yıllık ulusal kampanya başlattı; okullarda günde iki saat spor ve 5.500'ün üzerinde kilo kliniği getirildi; JD.com kilo veren kullanıcıya ödül ödüyor.",
+  "GLP-1 iğneleri patent bitişiyle ucuzladı; aylık yaklaşık 68 dolara satılan iğne, günlük maliyette kamplardan çok daha ucuz, ama ilacı bırakınca kilo geri geliyor."
+ ],
+ "numbers": [
+  {"label": "Kilolu veya obez Çinli yetişkin", "value": 400, "unit": "milyon", "context": "Videonun açılış iddiası."},
+  {"label": "2030 tahmini oran", "value": 70, "unit": "% (yetişkin)", "context": "Kilolu veya obez olabilecek yetişkin oranı."},
+  {"label": "Kilolu çocuk payı", "value": 40, "unit": "% (yaklaşık)", "context": "20 yılda dört katına çıktığı söyleniyor; videonun başka bir yerinde 6-17 yaş için 'beşte bir' deniyor (tutarsız)."},
+  {"label": "2023 influencer ölümü", "value": 21, "unit": "yaş", "context": "Kamptaki ikinci günde yaşamını yitiren Cui Hua."},
+  {"label": "Aylık kamp ücreti (Chengdu)", "value": 450, "unit": "$", "context": "Üç yabancıyla paylaşılan odada bir yatak; günlük yaklaşık 15 dolar."},
+  {"label": "Pekin zincirinde günlük ücret", "value": 50, "unit": "$ (yaklaşık)", "context": "İki ila dört hafta için 650-1.450 dolar."},
+  {"label": "Örnek kamp geliri (60 yatak)", "value": 27000, "unit": "$ / ay", "context": "Yılda 320.000 doların üzerinde."},
+  {"label": "Sektördeki kamp sayısı", "value": 1000, "unit": "kamp (2024 sonu)", "context": "2020'de yaklaşık 300 marka vardı."},
+  {"label": "Sektörün tahmini yıllık hacmi", "value": 320, "unit": "milyon $ (üzerinde)", "context": "Anlatıcının 1.000 kamp x 60 yatak x 450 dolar hesabı."},
+  {"label": "128 günlük özel oda", "value": 1800, "unit": "$ (yaklaşık)", "context": "Bazı kamplarda özel oda ücreti."},
+  {"label": "Cui Hua'nın başlangıç kilosu", "value": 156, "unit": "kg", "context": "İki ayda yaklaşık 28 kilo verdi; bu hız güvenli sayılanın üç katından fazla."},
+  {"label": "Kamp içi kilo kaybı örnekleri", "value": 30, "unit": "kg (birkaç ayda)", "context": "Chengdu yakınlarında bir kamp; bir viral videoda 40 kilo."},
+  {"label": "Yetişkinlerde kilolu oranı 1992", "value": 20, "unit": "% (beşte bir)", "context": "Bugün yarıdan fazla."},
+  {"label": "Tıbbi maliyet", "value": 61, "unit": "milyar $ / yıl", "context": "Videoda 'baştaki' rakam diye anılıyor ama transkriptin başında geçmiyor."},
+  {"label": "Toplam obezite maliyeti tahmini", "value": 150, "unit": "milyar $ (2025)", "context": "Eli Lilly'nin Çin kolunun raporu; ilaç satan şirketten geldiği için tarafsız değil."},
+  {"label": "Okullarda günlük spor", "value": 2, "unit": "saat", "context": "2024 ulusal kampanyası kapsamında."},
+  {"label": "Kilo kliniği", "value": 5500, "unit": "klinik (üzerinde)", "context": "Hastanelerde açılacak."},
+  {"label": "JD.com ödülü", "value": 150, "unit": "$ (5 kilo için)", "context": "3 milyondan fazla kişi kaydoldu."},
+  {"label": "Novo Nordisk Çin geliri (2023)", "value": 920, "unit": "milyon $", "context": "Ozempic benzeri ilaçlardan yalnızca Çin'de."},
+  {"label": "Mounjaro aylık fiyatı (düşük doz)", "value": 68, "unit": "$", "context": "Çevrim içi satışta; günde yaklaşık 2 dolar."},
+  {"label": "Bir hastanın geçen yılki ödemesi", "value": 150, "unit": "$ / ay", "context": "Pekin'de iğne için ödenen tutar."},
+  {"label": "İlaç bırakılınca geri alınan kilo", "value": 60, "unit": "% (bir yıl içinde)", "context": "Verilen kilonun geri gelen oranı."},
+  {"label": "Kilo vermek isteyen Çinli", "value": 70, "unit": "%", "context": "Videoya göre yaklaşık 1 milyar potansiyel müşteri."},
+  {"label": "Malezya obezite", "value": 20, "unit": "% (üzerinde)", "context": "Yetişkinlerin beşte birinden fazlası; bölgenin büyük ekonomileri arasında en yüksek."},
+  {"label": "Vietnam çocuk obezite artışı", "value": 8, "unit": "% / yıl (yaklaşık)", "context": "Dünyanın en hızlı artışlarından biri."}
+ ],
+ "chart": {
+  "type": "bar",
+  "title": "Kilo verme maliyeti: günlük karşılaştırma",
+  "unit": "$ / gün",
+  "source_note": "Videoda belirtilen rakamlar; Chengdu ve Pekin kampları ile düşük doz Mounjaro (aylık 68 dolar ÷ 30). Bağımsız doğrulanmadı; Pekin değeri 'yaklaşık' olarak verilmiştir.",
+  "data": [
+   {"label": "Chengdu kampı", "value": 15},
+   {"label": "Pekin zinciri", "value": 50},
+   {"label": "Düşük doz Mounjaro (çevrim içi)", "value": 2}
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Kilo verme kampı iş modeli ve onu tehdit eden zincir",
+  "steps": [
+   {"label": "Güzellik baskısı", "detail": "Zayıflık toplumsal başarı gibi sunuluyor; sosyal medya sürekli daha düşük hedef koyuyor."},
+   {"label": "Gönüllü ödeme", "detail": "Genç ya da ebeveyni aylık yaklaşık 450 dolar ödeyip katı bir düzene giriyor."},
+   {"label": "Düşük maliyetli hizmet", "detail": "Paylaşımlı oda, küçük porsiyon ve tek eğitmenin 60 kişiyi çalıştırması marjı yüksek tutuyor."},
+   {"label": "Müşteri pazarlaması", "detail": "Kilo kaybı videoları ve influencer anlaşmalarıyla yeni müşteri geliyor."},
+   {"label": "Sağlık riski ve kamu baskısı", "detail": "Çok hızlı kilo kaybı ölüm ve hastane vakalarına yol açıyor; devlet ulusal kampanya başlatıyor."},
+   {"label": "İlaç rekabeti", "detail": "Patent sonrası ucuzlayan GLP-1 iğneleri günlük maliyette kampı geride bırakıyor."},
+   {"label": "Abonelik mantığı", "detail": "İlacı bırakanlar kiloyu geri aldığı için sürekli müşteri üretiliyor."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Zayıflama merkezleri için güvenli kilo kaybı hızı uyarı ve hekim yönlendirme yazılımı",
+   "insight": "Videoda influencer Cui Hua iki ayda yaklaşık 28 kilo verdi, bu hız güvenli sayılanın üç katından fazlaydı; kamplar günlük tartı yapıyor ama hız sınırı denetlemiyor.",
+   "problem": "Zayıflama merkezleri, diyet programları ve spor salonları müşterinin kilo kaybı hızını sistematik izlemiyor; aşırı hızlı kayıp sağlık ve itibar riski doğuruyor.",
+   "solution": "Günlük tartı ve program verisini toplayıp haftalık kayıp hızı güvenli aralığı aşınca eğitmeni uyaran, müşteriyi hekime yönlendiren ve kayıt tutarak merkezin sorumluluk dosyasını oluşturan basit bir yazılım.",
+   "target": "Türkiye'deki diyet ve zayıflama merkezleri, bariatrik cerrahi öncesi/sonrası klinikler, online diyet koçluğu markaları",
+   "revenue_model": "Merkez başına aylık yazılım aboneliği",
+   "first_step": "10 diyet/zayıflama merkeziyle konuşup kilo kaybı hızı izleme alışkanlıklarını, yaşadıkları sağlık şikayetlerini ve aylık ödeme istekliliğini kaydetmek.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de zayıflama merkezleri ve online diyet koçluğu yaygın; Sağlık Bakanlığı mevzuatı ve diyetisyen/hekim sorumluluğu çerçevesinde yürütülmeli.",
+   "risks": "Tıbbi cihaz ve yazılım mevzuatı, sağlık verisi (KVKK) hassasiyeti; merkezler maliyet ve satış baskısı nedeniyle hız sınırı istemeyebilir; güvenli aralığı hekim onaylamalı.",
+   "originality": 3,
+   "problem_solving": 4,
+   "score_note": "Sağlık takip uygulamaları var ama merkez tarafı için hız-sınırı uyarısı yaygın değil; sorun gerçek fakat ölüm vakaları nadir olduğundan satın alma motivasyonu zayıf olabilir.",
+   "similar": []
+  },
+  {
+   "name": "GLP-1 sonrası kilo koruma ve doz azaltma programı",
+   "insight": "Videoda iğne bırakılınca bir yıl içinde verilen kilonun yaklaşık yüzde 60'ının geri geldiği söyleniyor ve en iyi müşteri hiç bırakmayan olarak tanımlanıyor.",
+   "problem": "İğne kullanıcıları ilacı bırakınca kilo geri alıyor ve maliyet nedeniyle bırakmaya zorlanabiliyor; ilacı bırakmadan önce davranış değişikliği desteği yok denecek kadar az.",
+   "solution": "Hekimin yönlendirdiği doz azaltma sürecinde beslenme, hareket ve davranış koçluğunu birleştiren, kilo koruma dönemi için takip ve geri dönüş uyarısı veren bir dijital program.",
+   "target": "GLP-1 ilacı kullanan ya da bırakmayı planlayan yetişkinler; iş birliği için obezite poliklinikleri ve diyetisyenler",
+   "revenue_model": "Aylık abonelik ve klinik başına lisans",
+   "first_step": "Obezite polikliniği veya 3 diyetisyen ile iş birliği yapıp ilaç bırakmış 20 hastayla 4 haftalık pilot koçluk yürütmek ve kilo geri alımını izlemek.",
+   "capital": "Orta",
+   "difficulty": 4,
+   "turkey_angle": "Türkiye'de bu ilaçlar reçeteyle satılıyor ve talep yüksek; ilaç tanıtımı ve reklam sınırlarına, hekim denetimine uyulmalı. Türkçe davranış koçluğu içeriği boşluk olabilir.",
+   "risks": "Tıbbi tavsiye ve ilaç mevzuatı; etkililiğin kanıtlanması zor; ilaç şirketlerinin kendi programları olabilir; ödeme isteyen kitle dar.",
+   "originality": 3,
+   "problem_solving": 4,
+   "score_note": "Kilo koruma uygulamaları çok; fark ilaç bırakma dönemine odaklanması. Sorun videodaki orana göre sık ve gerçek, ama kanıtlanması zor.",
+   "similar": [
+    {"id": "ndC1ZG9r8Gk", "name": "GLP-1 kullanıcılarına yönelik yüz ve cilt bakım protokolleri"}
+   ]
+  },
+  {
+   "name": "İşverenler için sonuca bağlı kilo ve sağlık ödülü programı",
+   "insight": "JD.com'un kilo veren kullanıcıya yaklaşık 150 dolar ödeyip 3 milyondan fazla kişiyi çekmesi, sonuca bağlı ödülün talep yarattığını gösteriyor.",
+   "problem": "Şirketler çalışan sağlık harcamalarını düşürmek istiyor ama sonucu ölçülmeyen, katılımı düşük sağlık programları yürütüyor.",
+   "solution": "Çalışanın kilo veya hareket hedefini hekim onaylı güvenli hız aralığında tamamlayınca ödül (ek izin, hediye çeki) veren, sonuçları anonim raporlayan bir işveren programı.",
+   "target": "Çalışan sayısı 200 ve üzeri Türk şirketleri ve insan kaynakları departmanları",
+   "revenue_model": "Çalışan başına aylık hizmet bedeli",
+   "first_step": "3 şirketin insan kaynakları yöneticisiyle görüşüp mevcut sağlık programlarının katılım oranlarını ve yeni modele ödemeye istekliliğini öğrenmek.",
+   "capital": "Düşük",
+   "difficulty": 2,
+   "turkey_angle": "Özel sağlık sigortası ve işveren yan hakları Türkiye'de yaygın; kişisel sağlık verisi KVKK kapsamında özel nitelikli veri olduğundan gizlilik tasarımı şart.",
+   "risks": "Sağlık verisi mevzuatı ve çalışan ayrımcılığı riski; çok hızlı kilo vermeye teşvik edilmemeli; çalışanlar katılmak istemeyebilir.",
+   "originality": 2,
+   "problem_solving": 3,
+   "score_note": "Çalışan sağlığı ve ödül uygulamaları çok yaygın; fark güvenli hız aralığına bağlı sonuç ödülü.",
+   "similar": []
+  }
+ ],
+ "skeptic_notes": [
+  "Çocuk obezitesi anlatımı tutarsız: bir yerde kilolu çocuk payının 20 yılda dört katına çıkıp yaklaşık yüzde 40'a vardığı, başka yerde 6-17 yaş arası çocukların yaklaşık beşte birinin kilolu olduğu söyleniyor.",
+  "Videoda 'baştaki 61 milyar dolar' tıbbi maliyetine atıf yapılıyor ama bu rakam transkriptin başında geçmiyor; altyazı veya kurgu kaybı olabilir.",
+  "150 milyar dolarlık toplam maliyet tahmini Eli Lilly'nin Çin kolunun raporundan geliyor; ilaç satan taraf olduğu için çıkar çatışması var (anlatıcı da bunu belirtiyor).",
+  "Kamp sektörünün 'yılda 320 milyon dolar' hacmi anlatıcının 1.000 kamp x 60 yatak x 450 dolar varsayımıyla hesaplanmış; doluluk oranı ve gerçek fiyat dağılımı bilinmiyor.",
+  "Kamp pazarına ilişkin sayılar (1.000 kamp, 300 marka) ve ölüm/ameliyat vakaları tek tek örneklere dayanıyor, sektör geneline genellenmesi doğrulanmalı.",
+  "Videoda Statrys bülteni için kısa bir tanıtım bölümü var (reklam içeriği); transkriptte 'Bear' olarak yazılan sunucu adı altyazı hatası olabilir.",
+  "Çevrim içi satılan ilaç fiyatları (68 dolar) ve satış yasağına rağmen ürünlerin tedavi adıyla listelendiği iddiası doğrulanmadı; ilaç satışlarının güvenliği ve sahte ürün riski video tarafından irdelenmiyor."
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "mEutAv2TbZU",
+ "title_tr": "Statrys: hepsi bir arada finans çözümü (tanıtım filmi)",
+ "category": "Şirket kurma & vergi (Statrys hizmet videoları)",
+ "region": ["Hong Kong"],
+ "summary_tr": "85 saniyelik bir Statrys tanıtım filmi. Otomatik altyazıda konuşma yok; yalnızca müzik ve birkaç anlamsız kelime var, bu yüzden içerik transkriptten çıkarılamıyor. Başlık, Statrys'in işletme hesabı ve ilgili hizmetlerini tek çatı altında sunduğunu ima ediyor. Bu analiz yalnızca başlığa ve kanalın bilinen konumuna dayanır; rakam, iddia veya karşılaştırma içermez.",
+ "key_points": [
+  "Video kısa bir marka tanıtımı; altyazıda anlamlı konuşma bulunmuyor.",
+  "Başlık, Statrys'i işletmeler için tek noktadan finans hizmeti olarak konumluyor.",
+  "Transkriptte hiçbir sayı, ücret ya da somut vaat geçmiyor.",
+  "İçerik reklam niteliğinde; bağımsız bilgi değeri sınırlı."
+ ],
+ "numbers": [],
+ "chart": null,
+ "diagram": {
+  "type": "flow",
+  "title": "Başlığın ima ettiği müşteri yolculuğu (transkriptten değil)",
+  "steps": [
+   {"label": "Uluslararası küçük işletme", "detail": "Asya'da şirketi olan ya da kurmak isteyen işletme sahibi."},
+   {"label": "Dağınık finans araçları", "detail": "Hesap, ödeme ve muhasebe için ayrı sağlayıcılarla uğraşma yükü."},
+   {"label": "Tek sağlayıcı vaadi", "detail": "Başlık bu işlerin tek bir platformda toplandığını öne sürüyor."},
+   {"label": "Abonelik ilişkisi", "detail": "Müşteri birden fazla hizmeti aynı sağlayıcıdan alıyor."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Asya hesap sağlayıcısı değiştirme ve taşıma kontrol listesi",
+   "insight": "Videonun 'hepsi bir arada' vaadi, işletmelerin hesap, ödeme ve muhasebeyi tek sağlayıcıda toplamaya yöneldiğini; bunun da sağlayıcı değiştirmeyi zorlaştırdığını düşündürüyor.",
+   "problem": "Hong Kong veya Singapur'daki hesabını başka bir fintech ya da bankaya taşımak isteyen küçük işletme, açık talimatları, kayıtlı alıcıları, muhasebe bağlantılarını ve belgeleri kaybetme riskiyle karşı karşıya kalıyor.",
+   "solution": "Taşıma öncesi envanter (düzenli ödemeler, alıcı listesi, entegrasyonlar, ekstreler), paralel çalışma dönemi ve kapanış adımlarını içeren şablon ve takip aracı; isteğe bağlı uygulama desteği.",
+   "target": "Asya'da şirketi olan ve sağlayıcı değiştirmeyi düşünen Türk KOBİ'leri ve e-ticaret satıcıları",
+   "revenue_model": "Şablon satışı ve taşıma başına sabit ücretli destek",
+   "first_step": "Son bir yılda Asya'da hesap sağlayıcı değiştirmiş 10 işletme sahibiyle görüşüp yaşadıkları kayıpları ve harcadıkları süreyi kayıt altına almak.",
+   "capital": "Düşük",
+   "difficulty": 2,
+   "turkey_angle": "Tamamen uzaktan yürütülebilir; Türkçe destek, Asya'da şirket kuran Türk girişimciler için fark yaratır.",
+   "risks": "Pazar dar; sağlayıcılar kendi taşıma desteğini sunarsa talep azalır. Hesap kapatma ve açma kararları sağlayıcılara ait olduğundan sonuç garantisi verilemez.",
+   "originality": 2,
+   "problem_solving": 3,
+   "score_note": "Gerçek ama seyrek yaşanan bir sorun; benzer geçiş danışmanlığı muhasebe tarafında yaygın, hesap taşıma nişi ise küçük.",
+   "similar": [{"id": "KS2--YR7l0E", "name": "Asya fintech hesapları karşılaştırma ve ücret izleme platformu"}]
+  },
+  {
+   "name": "Tek sağlayıcı bağımlılığı için yedek hesap sağlık kontrolü",
+   "insight": "Tüm finans işlerinin tek platformda toplanması, o hesabın dondurulması ya da kapatılması durumunda işletmenin tamamen durması riskini büyütüyor.",
+   "problem": "Asya'daki tek işletme hesabı uyum incelemesi nedeniyle askıya alındığında küçük işletme tedarikçi ödemelerini ve tahsilatlarını haftalarca yapamıyor.",
+   "solution": "İşletmenin ödeme akışını inceleyip ikinci bir hesabın hangi sağlayıcıda, hangi belgelerle ve hangi işlemler için açılması gerektiğini çıkaran yıllık kontrol hizmeti; acil durum için yönlendirme planı.",
+   "target": "Tek bir Asya fintech hesabına bağımlı ihracatçı ve pazaryeri satıcıları",
+   "revenue_model": "Yıllık sabit ücretli kontrol ve acil durum planı",
+   "first_step": "Hesabı askıya alınmış ya da kapatılmış 10 işletmeyle görüşüp kesintinin süresini ve maliyetini ölçmek.",
+   "capital": "Düşük",
+   "difficulty": 2,
+   "turkey_angle": "Türkiye'den yürütülebilir; Türk ihracatçıların Asya ve Avrupa fintech hesaplarına bağımlılığı aynı soruna yol açıyor.",
+   "risks": "Hesap açma kurallarını aşmaya yönelik algılanmamalı; yalnızca gerçek iş ihtiyacına dayalı, doğru beyanla çalışılmalı. Sağlayıcıların politika değişiklikleri öngörülemez.",
+   "originality": 2,
+   "problem_solving": 3,
+   "score_note": "Sorun gerçek ve maliyetli ama seyrek; benzer bir 'ikinci bankacılık hattı' fikri defterde zaten var, çözüm planlama düzeyinde kaldığı için etkisi dolaylı.",
+   "similar": [{"id": "perC3M65GeI", "name": "Körfez bağlantılı şirketler için iş sürekliliği ve ikinci bankacılık hattı kurulumu"}, {"id": "w5xQsTlwLp0", "name": "Banka profili kayma alarmı"}]
+  }
+ ],
+ "skeptic_notes": [
+  "Statrys'in kendi hizmetini tanıtan reklam içeriği.",
+  "Otomatik altyazı yalnızca müzik ve birkaç anlamsız kelimeden oluşuyor; bu analizdeki içerik başlığa dayanır, videoda söylenenlere değil."
+ ]
+}

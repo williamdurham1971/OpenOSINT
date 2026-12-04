@@ -1,0 +1,282 @@
+{
+ "id": "NWFkiqDAEBw",
+ "title_tr": "Peptit furyası: kim üretiyor, neden denetlenmiyor ve Washington neyi yasallaştırabilir",
+ "category": "Çin ekonomisi",
+ "region": [
+  "Çin",
+  "ABD"
+ ],
+ "summary_tr": "Video, internette ve sosyal medyada hızla büyüyen peptit enjeksiyonu furyasını inceliyor. Anlatıya göre bazı satıcılar onaylı ilaçların kopyalarını ya da hiç insan denemesinden geçmemiş molekülleri 'yalnızca araştırma için' etiketiyle satarak ilaç onayı maliyetinden kaçıyor. Üretimin büyük kısmı, yıllardır etken madde sanayisini büyüten Çin'deki sanayi bölgelerinden, özellikle Guangdong'dan geliyor ve bağımsız testler etiketle içerik arasında büyük fark buluyor. Video ayrıca ABD'de bir danışma kurulunun bilimsel verinin zayıf olmasına rağmen yedi peptiti listeye almaya yaklaşmasını ve bundan çıkar sağlayabilecek tarafları anlatıyor.",
+ "key_points": [
+  "Peptitler kısa amino asit zincirleridir; insülin ve semaglutid onaylı örneklerdir, ancak bazı popüler ürünler hiç insan denemesinden geçmemiştir.",
+  "Satıcılar şişeye 'yalnızca araştırma için' yazarak ilaç onayı sürecini atlıyor; etkileyiciler indirim kodundan satış başına pay alıyor.",
+  "Çin, dünyadaki etken maddenin yaklaşık %40'ını üretiyor; kozmetik ve araştırma peptit üreticilerinin yaklaşık %70'i Guangdong'da toplanmış.",
+  "Bağımsız laboratuvar testlerinde bazı semaglutid şişelerinin etiket değerinin çok altında madde içerdiği görülmüş.",
+  "FDA'nın kendi bilim insanları yedi peptit için olumsuz görüş verdi, ancak yeni üyelerle genişletilen danışma kurulu bunun tersine yöneldi.",
+  "Yasallaşma gerçekleşirse üretim denetimli Çin tesislerine ve ABD'de karma eczane ile klinik zincirlerine kayacak, WhatsApp üzerinden satış yapan satıcılar zayıflayacak."
+ ],
+ "numbers": [
+  {
+   "label": "Peptit aramaları (ABD) artışı",
+   "value": 2.5,
+   "unit": "kat",
+   "context": "ABD'de Google'da peptit aramalarının bir yıl içindeki artışı."
+  },
+  {
+   "label": "Semaglutidin doğal hormona benzerliği",
+   "value": 94,
+   "unit": "%",
+   "context": "Semaglutidin insandaki GLP-1 hormonuna benzerlik oranı."
+  },
+  {
+   "label": "2024'te onaylanan yeni ilaç",
+   "value": 50,
+   "unit": "adet",
+   "context": "FDA'nın 2024'te onayladığı yeni ilaç sayısı."
+  },
+  {
+   "label": "Onaylananlar içinde peptit",
+   "value": 2,
+   "unit": "adet",
+   "context": "Bu 50 yeni ilaçtan peptit olanların sayısı."
+  },
+  {
+   "label": "Novo Nordisk toplam gelir (2024)",
+   "value": 42,
+   "unit": "milyar $",
+   "context": "Şirketin yıllık toplam geliri."
+  },
+  {
+   "label": "Ozempic ve Wegovy geliri",
+   "value": 26,
+   "unit": "milyar $",
+   "context": "Toplam gelirin bu iki üründen gelen kısmı."
+  },
+  {
+   "label": "Peptit ilaç pazarı 2024",
+   "value": 117,
+   "unit": "milyar $ (birim altyazıda yok)",
+   "context": "Dünya genelinde peptit ilaçların 2024 büyüklüğü; altyazıda yalnızca '117 dolar' deniyor."
+  },
+  {
+   "label": "Peptit ilaç pazarı 2030 hedefi",
+   "value": 260,
+   "unit": "milyar $ (birim altyazıda yok)",
+   "context": "2030 için söylenen büyüklük."
+  },
+  {
+   "label": "Çin'in etken madde payı",
+   "value": 40,
+   "unit": "%",
+   "context": "Bugün dünya etken madde üretiminde Çin'in yaklaşık payı."
+  },
+  {
+   "label": "ABD ilaçlarında Çin'in tek tedarikçi olduğu bileşen",
+   "value": 680,
+   "unit": "adet",
+   "context": "ABD'de onaylı ilaçlardaki yaklaşık bu kadar etken maddede en az bir bileşenin tek kaynağı Çin."
+  },
+  {
+   "label": "Amoksisilin ham maddesinde Çin payı",
+   "value": 94,
+   "unit": "%",
+   "context": "Amerikalıların kullandığı amoksisilinin ham maddesinde Çin'in kontrolü."
+  },
+  {
+   "label": "WuXi AppTec peptit üretimi (2023)",
+   "value": 15,
+   "unit": "ton",
+   "context": "Sözleşmeli üretim şirketinin sentezlediği peptit etken maddesi (üzerinde olduğu söylenir)."
+  },
+  {
+   "label": "Denetimsiz Çinli satıcı",
+   "value": 1000,
+   "unit": "adet",
+   "context": "Batılı tüketiciye doğrudan düzenlenmemiş peptit satan Çinli satıcı sayısı (yaklaşık)."
+  },
+  {
+   "label": "Guangdong payı",
+   "value": 70,
+   "unit": "%",
+   "context": "Çin'deki kozmetik ve araştırma peptit üreticilerinin bu ilde toplanan oranı."
+  },
+  {
+   "label": "Etikette yazan içerik",
+   "value": 99,
+   "unit": "%",
+   "context": "Bazı çevrim içi semaglutid şişelerinin etiketindeki saflık/içerik iddiası."
+  },
+  {
+   "label": "Testte ölçülen içerik (alt)",
+   "value": 7.7,
+   "unit": "%",
+   "context": "Bağımsız laboratuvarların aynı şişelerde ölçtüğü en düşük değer."
+  },
+  {
+   "label": "Testte ölçülen içerik (üst)",
+   "value": 14.37,
+   "unit": "%",
+   "context": "Aynı şişelerde ölçülen en yüksek değer."
+  },
+  {
+   "label": "Etkileyici komisyonu",
+   "value": 10,
+   "unit": "% (10-20 aralığı)",
+   "context": "Satıcının her satışta etkileyiciye ödediği pay, alt sınır."
+  },
+  {
+   "label": "TikTok ilgi artışı",
+   "value": 459,
+   "unit": "%",
+   "context": "Nisan'da peptit tedavisine ilginin bir önceki yıla göre artışı."
+  },
+  {
+   "label": "Ocak 2026 Google aramaları",
+   "value": 10.1,
+   "unit": "milyon",
+   "context": "ABD'de Ocak 2026'da peptitle ilgili arama sayısı."
+  },
+  {
+   "label": "Festival bileti",
+   "value": 400,
+   "unit": "$",
+   "context": "Las Vegas'taki longevity festivaline giriş ücreti."
+  },
+  {
+   "label": "Doktor ve eczacıya verilen ceza",
+   "value": 10000,
+   "unit": "$ (kişi başı)",
+   "context": "Vakada her birine kesilen para cezası."
+  },
+  {
+   "label": "BPC-157 insan denemesi",
+   "value": 46,
+   "unit": "hasta",
+   "context": "FDA bilim insanlarının bulduğu tek insan çalışmasını tamamlayan hasta sayısı."
+  },
+  {
+   "label": "Değerlendirilen peptit",
+   "value": 7,
+   "unit": "adet",
+   "context": "Danışma kurulunun görüştüğü peptit sayısı."
+  },
+  {
+   "label": "Yeni üye / peptit satan klinik sahibi",
+   "value": 8,
+   "unit": "yeni üye (6'sı klinik işletiyor)",
+   "context": "Toplantıdan haftalar önce kurula eklenen üyelerden altısının peptit satan klinik işlettiği söyleniyor."
+  },
+  {
+   "label": "Gri pazarın kripto ödemeleri (2026 ilk çeyrek)",
+   "value": 27,
+   "unit": "milyon $",
+   "context": "Yılın ilk üç ayında gri pazar satıcılarının yalnız kripto ile aldığı tutar; bir önceki çeyreğe göre yaklaşık %150 artış."
+  }
+ ],
+ "chart": {
+  "type": "bar",
+  "title": "Bir çevrim içi semaglutid örneği: etiket ve laboratuvar ölçümü (%)",
+  "unit": "% (etiket / ölçülen içerik)",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Yalnızca birkaç şişeyi kapsayan testlerin sonuçları; genel pazarı temsil etmeyebilir.",
+  "data": [
+   {
+    "label": "Etikette yazan",
+    "value": 99
+   },
+   {
+    "label": "Ölçülen (en düşük)",
+    "value": 7.7
+   },
+   {
+    "label": "Ölçülen (en yüksek)",
+    "value": 14.37
+   }
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Gri peptit pazarının işleyişi",
+  "steps": [
+   {
+    "label": "Çin'de üretim",
+    "detail": "Kimya bölgelerindeki fabrikalar, onaylı ilaç kopyası ya da deneme aşamasındaki molekül tozunu üretir."
+   },
+   {
+    "label": "Araştırma etiketi",
+    "detail": "Şişeye 'yalnızca araştırma için' yazılır; böylece insan denemesi ve onay süreci atlanır."
+   },
+   {
+    "label": "Çevrim içi satış",
+    "detail": "Mesajlaşma uygulamaları ve internet mağazaları üzerinden Batı'daki tüketiciye gönderilir."
+   },
+   {
+    "label": "Etkileyici dolaşımı",
+    "detail": "İçerik üreticileri indirim koduyla satıştan komisyon alır ve kullanımı kamerada gösterir."
+   },
+   {
+    "label": "Tüketici riski",
+    "detail": "İçerik etiketten farklı çıkabilir ve etkililik kanıtlanmamıştır."
+   },
+   {
+    "label": "Resmi liste kararı",
+    "detail": "FDA listesine girerse karma eczaneler ve klinikler yasal yolla satar, denetimli fabrikalar kazanır."
+   }
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Kozmetik peptit hammaddesi için parti bazlı bağımsız analiz doğrulama hizmeti",
+   "insight": "Video, aynı sanayi bölgesinde denetimli bir üretici ile WhatsApp'ta satış yapan satıcının dışarıdan ayırt edilemediğini ve yasallaşmada analiz sertifikasının belirleyici olacağını söylüyor.",
+   "problem": "Peptit ya da benzeri etken madde ithal eden Türk kozmetik ve takviye markaları, tedarikçinin analiz sertifikasının gerçek parti içeriğiyle örtüşüp örtüşmediğini bilemiyor.",
+   "solution": "Gelen partiden numuneyi akredite bir laboratuvara göndererek sertifika ile ölçümü karşılaştıran, tedarikçi geçmişini de kaydeden bir doğrulama ve raporlama hizmeti.",
+   "target": "Peptit içerikli kozmetik üreten ya da ithal eden Türk markaları, takviye gıda üreticileri",
+   "revenue_model": "Numune başına rapor ücreti; tekrarlayan müşteriler için yıllık tedarikçi izleme paketi",
+   "first_step": "10 kozmetik markasıyla görüşüp peptit hammaddesini nereden aldıklarını, şu an hangi kontrolleri yaptıklarını ve parti başına ödeyecekleri tutarı öğrenmek; 2 laboratuvardan numune analizi fiyat teklifi almak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de akredite laboratuvarlarla iş birliği yapılarak İstanbul'dan yürütülebilir; ilaç sınıfındaki maddelerle çalışmak yerine yalnızca yasal kozmetik hammaddeleriyle başlanmalı.",
+   "risks": "Laboratuvar maliyeti ve numune lojistiği marjı daraltabilir; ilaç niteliğindeki maddelerin ithali ve test edilmesi mevzuatta kısıtlı olabilir; hukuki sorumluluk.",
+   "originality": 3,
+   "problem_solving": 4,
+   "score_note": "Üçüncü taraf analiz doğrulaması bilinen bir hizmet türü; ancak peptit ve Çin kaynaklı hammadde için Türkiye'de odaklanan bir sağlayıcı bilmiyorum, sorun ölçülebilir kayıp doğuruyor.",
+   "similar": [
+    {
+     "id": "EGJAIo7p4VY",
+     "name": "Etken madde tedarik zinciri risk haritası"
+    }
+   ]
+  },
+  {
+   "name": "Sosyal medyada araştırma etiketli sağlık ürünü reklamlarını bulan marka güvenliği aracı",
+   "insight": "Video, şişede 'insan kullanımı için değil' yazarken etkileyicinin indirim koduyla insan kullanımını gösterdiğini ve her iki tarafın da kâğıt üzerinde korunduğunu anlatıyor.",
+   "problem": "Reklam ve pazar yeri platformları, çelişkili etiket ve etkileyici içerik kombinasyonunu elle bulamıyor; ilaç niteliğinde ürünlerin yasa dışı tanıtımı sürüyor.",
+   "solution": "Açık sosyal medya içeriklerinde indirim kodu, 'yalnızca araştırma' ifadesi ve kullanım anlatımının birlikte geçtiği paylaşımları işaretleyen, kanıt dosyası üreten bir tarama aracı.",
+   "target": "Çevrim içi pazar yerleri, reklam platformlarının politika ekipleri, sağlık markalarının itibar yönetimi birimleri",
+   "revenue_model": "Aylık abonelik; uyarı sayısına göre kurumsal lisans",
+   "first_step": "Açık erişimli Türkçe içeriklerde 200 paylaşımlık elle bir örnek hazırlayıp işaretleme kurallarını denemek; iki pazar yerinin politika ekibiyle bulguları paylaşıp ilgi ölçmek.",
+   "capital": "Orta",
+   "difficulty": 4,
+   "turkey_angle": "Türkiye'de de benzer içerikler olabilir; ancak içeriğin yasal sınıfı ve platform ilişkileri ilk görüşmelerde netleştirilmeli.",
+   "risks": "Yanlış işaretleme itibar riski taşır; platformların veri erişimi kısıtlı; kişisel veri ve ifade özgürlüğü hassasiyeti; alıcı bütçesi belirsiz.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "Platform içerik tarama hizmetleri var, sağlık iddiası için dar bir uyarlama; sorun gerçek ama ödeyen belirsiz.",
+   "similar": [
+    {
+     "id": "pHmPPc2dTEk",
+     "name": "Ödeme kuruluşları için yasa dışı bahis ve kiralık hesap tespit motoru"
+    }
+   ]
+  }
+ ],
+ "skeptic_notes": [
+  "Kanal Statrys bağlantılı; videoda Çin kümelerini gösteren ücretsiz belge ve tedarik tavsiyesi bir tanıtım parçasıdır.",
+  "Altyazıda 'BBC 157' ve 'BP-157' yazılmış; ilgili molekül büyük olasılıkla BPC-157, sayı olarak kullanılmadı.",
+  "Peptit ilaç pazarı için '117 dolar' ve '260 dolar' deniyor; birim eksik (büyük olasılıkla milyar dolar), sayı olarak 'birim altyazıda yok' notuyla kaydedildi.",
+  "Semaglutid şişelerinin yüzde 7,7-14,37 içerdiği testin kaç örnek ve hangi laboratuvarlarla yapıldığı belirtilmiyor; genelleme yapılamaz.",
+  "Kanserde hayvan çalışmalarının insanda işe yarama oranının yüzde 8'in altında olduğu iddiası kaynak verilmeden söyleniyor.",
+  "Danışma kurulu üyeleri hakkındaki ayrıntılar (altı üyenin klinik işletmesi, bir üyenin aile bağları) tek kaynaklı; video 'kimseyi suçlamıyorum' diyerek kendini koruyor ama ima güçlü, doğrulanmalı.",
+  "Las Vegas festivali vakasında hastaneye kaldırılan sayısı 'yedi kişiye kadar' olarak belirsiz aktarılıyor; şırıngaların içeriği de bilinmiyor.",
+  "Altyazıda isimler (Harshbarger gibi) yanlış yazılmış olabilir; Robert F. Kennedy Jr. ve diğer kişilerin sözleri videodan ve doğrulanmadan aktarılıyor."
+ ]
+}

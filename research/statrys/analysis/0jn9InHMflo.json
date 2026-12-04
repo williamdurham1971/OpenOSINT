@@ -1,0 +1,129 @@
+{
+ "id": "0jn9InHMflo",
+ "title_tr": "Çin'in yapay zekâ mikro dizileri: üretim maliyeti düşüyor, Hollywood ve oyuncular baskı altında",
+ "category": "Teknoloji & YZ",
+ "region": ["Çin", "ABD", "Güneydoğu Asya", "Latin Amerika", "Hindistan"],
+ "summary_tr": "Video, Çin'deki yapay zekâyla üretilen kısa dikey dizilerin (mikro drama) üretim maliyetini ve süresini ciddi biçimde düşürdüğünü, uygulamaların bölüm başına ücretle gelir elde ettiğini anlatıyor. Çinli uygulamaların ABD'de gün içi izleme süresinde Netflix'i geçtiği söyleniyor. Asıl zarar oyunculara ve onların yüz ve ses haklarına gidiyor; bir platform yüzlerce oyuncunun dijital ikizini onay iddiasıyla duyurunca tepki doğdu. Video sonunda, her şey yapay zekâyla ucuzlayınca gerçek deneyimin ve gerçek insanın nadir ve değerli olacağı savunuluyor. Video aynı zamanda Statrys'in kendi kanalını tanıtan bir bölüm içeriyor.",
+ "key_points": [
+  "Çin'de 2026'nın ilk üç ayında on binlerce kısa dizi çıktı ve büyük çoğunluğu tamamen yapay zekâyla üretildi.",
+  "Gelir modeli, ilk bölümleri ücretsiz verip merak uyandıran noktada bölüm başına ücret almaya dayanıyor.",
+  "Yapay zekâ üretimi, geleneksel çekime göre süreyi ve maliyeti büyük oranda düşürerek stüdyoların binlerce dizi deneyip tutanları tutmasını sağlıyor.",
+  "ByteDance ve Alibaba'nın video modelleri araç olarak satılıyor, küçük stüdyolar bunları kullanarak dizi üretiyor.",
+  "Çin kaynaklı uygulamalar ABD indirmelerinin yaklaşık yarısını topluyor ve ReelShort'ta geçirilen günlük süre Netflix'ten fazla.",
+  "Oyuncuların günlük ücretleri düştü; dijital ikiz ve yüz benzerliği tartışması telif ve izin sorununu gündeme getirdi."
+ ],
+ "numbers": [
+  {"label": "Çin'de 2026 ilk çeyrek dizi sayısı", "value": 128000, "unit": "dizi", "context": "Telefon için üretilen kısa dizi sayısı; yüzde 95'i tamamen yapay zekâ."},
+  {"label": "Yapay zekâ payı", "value": 95, "unit": "%", "context": "Bu dizilerin yapay zekâyla üretilen kısmı."},
+  {"label": "Mikro drama geliri (Çin)", "value": 14, "unit": "milyar $", "context": "Videonun başında Çin gelirinin geçen yıl 14 milyar $ olduğu ve sinema gişesini geçtiği söyleniyor."},
+  {"label": "Crazy Maple Studio geliri (2024)", "value": 400, "unit": "milyon $", "context": "ReelShort'un şirketinin 2024 geliri."},
+  {"label": "Çin mikro drama pazarı (2024)", "value": 6.9, "unit": "milyar $", "context": "Çin pazarı o yıl sinemaları geçti."},
+  {"label": "Geleneksel üretim süresi", "value": 15, "unit": "gün (alt sınır; aralık 15-30)", "context": "Canlı çekim kısa dizi üretimi 15 ile 30 gün arasında sürüyor."},
+  {"label": "Yapay zekâ üretim süresi", "value": 5, "unit": "gün (altı)", "context": "Yapay zekâ dizinin yaklaşık maliyeti onda biri."},
+  {"label": "Günlük yapay zekâ dizi (Ocak 2026)", "value": 470, "unit": "dizi/gün", "context": "Ortalama; yaklaşık üç dakikada bir dizi."},
+  {"label": "Dünya geliri (2026 sonu tahmini)", "value": 14, "unit": "milyar $", "context": "Dünya genelinde beklenen mikro drama geliri; Çin payı yüzde 83."},
+  {"label": "Çin payı", "value": 83, "unit": "%", "context": "Dünya mikro drama gelirindeki pay."},
+  {"label": "İndirme sayısı (2026 ilk çeyrek)", "value": 850, "unit": "milyon", "context": "Kısa dizi uygulaması indirmeleri; bir yıl öncesine göre yüzde 140 artış."},
+  {"label": "Üç aylık uygulama içi harcama", "value": 750, "unit": "milyon $", "context": "Kısa dizi uygulamalarındaki tek çeyrek harcaması."},
+  {"label": "Latin Amerika payı", "value": 23, "unit": "%", "context": "Güneydoğu Asya'nın ardından gelen pay (ölçüt belirtilmiyor)."},
+  {"label": "Hindistan payı", "value": 22, "unit": "%", "context": "Latin Amerika'nın ardından gelen pay."},
+  {"label": "Çin dışı gelir", "value": 3, "unit": "milyar $ (yaklaşık)", "context": "ABD bunun yarısını oluşturacak."},
+  {"label": "ReelShort günlük süre (ABD)", "value": 36, "unit": "dakika", "context": "Netflix uygulamasında aynı telefonlarda 25 dakikanın altı."},
+  {"label": "ReelShort ve DramaBox çeyrek geliri", "value": 140, "unit": "milyon $ (her biri, yaklaşık)", "context": "2026 ilk çeyrekte uygulama içi ödemeler."},
+  {"label": "Oyuncu günlük ücreti (eski)", "value": 2800, "unit": "$", "context": "En popüler oyuncuların kazancı."},
+  {"label": "Oyuncu günlük ücreti (şimdi)", "value": 170, "unit": "$", "context": "Birçoklarının bulabildiği rol ücreti."},
+  {"label": "iQIYI dijital ikiz listesi", "value": 100, "unit": "oyuncu (üzeri)", "context": "Platformun listeye katıldığını söylediği oyuncu sayısı."},
+  {"label": "Gerçek ile yapay zekâyı ayıramayanlar", "value": 90, "unit": "% (üzeri)", "context": "Yaklaşık bin kişilik testte."},
+  {"label": "Yapay zekâ olduğundan şüphelenenler", "value": 82.6, "unit": "%", "context": "Yapay zekâ ürünü olduğundan şüphelendiği videoyu izlediğini söyleyenler."}
+ ],
+ "chart": {
+  "type": "bar",
+  "title": "2026 ilk çeyrek: kısa dizi uygulamalarında uygulama içi harcama",
+  "unit": "milyon $",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. ReelShort ve DramaBox için 'yaklaşık 140' verilmiş; 750 tüm kısa dizi uygulamalarının tek çeyrek harcaması.",
+  "data": [
+   {"label": "ReelShort", "value": 140},
+   {"label": "DramaBox", "value": 140},
+   {"label": "Tüm kısa dizi uygulamaları", "value": 750}
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Yapay zekâ mikro drama çarkı",
+  "steps": [
+   {"label": "Yapay zekâ video aracı", "detail": "ByteDance ve Alibaba gibi şirketler yazıdan video üreten araçları küçük stüdyolara satıyor."},
+   {"label": "Düşük maliyetli üretim", "detail": "Oyuncu, mekan ve çekim olmadan dizi günler içinde ve çok daha ucuza çıkıyor."},
+   {"label": "Binlerce dizi deneme", "detail": "Stüdyolar çok sayıda dizi çıkarıp tutanları saklıyor, tutmayanı bırakıyor."},
+   {"label": "Ücretsiz bölüm, ücretli merak", "detail": "İlk bölümler ücretsiz, bölüm sonu merak noktasında ücret isteniyor."},
+   {"label": "Yurt dışına ihracat", "detail": "Dil ve yüzler değiştirilerek aynı dizi Güneydoğu Asya, Latin Amerika ve ABD'ye satılıyor."},
+   {"label": "Oyuncu ve hak sorunu", "detail": "Oyuncuların ücreti düşüyor ve yüz-ses kopyalama izni tartışması doğuyor."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Oyuncu ve ses sanatçıları için yüz ve ses kullanım izni kayıt ve lisans servisi",
+   "insight": "Videoda bir platform onay almadan yüzlerce oyuncunun dijital ikizini listeledi, oyuncular 'hiçbir şey imzalamadık' dedi ve denetimsiz yüz benzerliği hukuki sorun yarattı.",
+   "problem": "Oyuncular ve seslendirme sanatçıları, yüzlerinin ve seslerinin yapay zekâ ürünlerinde izinsiz kullanılıp kullanılmadığını göremiyor; prodüksiyon şirketleri de hangi kişinin ne kadar kullanım izni verdiğini kolayca doğrulayamıyor.",
+   "solution": "Oyuncunun kullanım sınırlarını (süre, tür, bölge, ücret) bir kayıtta tuttuğu; prodüksiyon şirketinin yapay zekâ üretiminde kullanmadan önce izin kontrolü yaptığı ve kullanım başına ödeme akışı sağlayan bir kayıt ve lisans servisi.",
+   "target": "Türk oyuncu ve seslendirme ajansları ile yapay zekâ içerik üreten prodüksiyon ve reklam şirketleri",
+   "revenue_model": "Kayıtlı sanatçıdan yıllık üyelik ve prodüksiyon şirketinden kullanım doğrulama ücreti",
+   "first_step": "10 oyuncu ajansı ve 5 prodüksiyon şirketiyle görüşüp yapay zekâ kullanımı için bugün hangi sözleşme maddelerini kullandıklarını ve ödeme isteklerini sormak; üç sanatçıyla elle bir izin kaydı örneği hazırlamak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'den yürütülebilir; kişilik hakları ve kişisel veri kuralları için avukat görüşü şart.",
+   "risks": "Hukuki geçerlilik; sektörün benimsemesi; yurt dışı benzer sicil hizmetleri; prodüksiyonların kayıt kontrolünü atlaması.",
+   "originality": 3,
+   "problem_solving": 4,
+   "score_note": "Yurt dışında benzer sanatçı sicilleri var, Türkiye'de bilmiyorum; sorun gerçek ve ölçülebilir ama alıcının ödeme isteği doğrulanmadı.",
+   "similar": []
+  },
+  {
+   "name": "Reklam ajansları için yapay zekâ videolarda gerçek kişi benzerliği ve hak riski ön denetimi",
+   "insight": "Videoda yapay zekâ oyuncularının yüzleri tanınan gerçek ünlülere çok benzediği için, şirket bunu reddetse de hukuk riski doğdu.",
+   "problem": "Markalar ve ajanslar, yapay zekâyla ürettikleri reklam videolarının bir gerçek kişiye veya ünlüye benzeyip benzemediğini yayından önce bilemiyor.",
+   "solution": "Yüklenen videoyu tanınmış kişi ve ses benzerliği açısından tarayıp risk raporu üreten ve belgelenebilir bir denetim kaydı bırakan bir ön denetim hizmeti.",
+   "target": "Yapay zekâ reklam videosu üreten Türk ajanslar ve e-ticaret markaları",
+   "revenue_model": "Video başına küçük ücret veya aylık paket",
+   "first_step": "10 ajansla görüşüp son 6 ayda yapay zekâ videolarında yaşadıkları hak sorunlarını ve ön denetim için ödemeye razı oldukları ücreti kayda geçirmek; elle 20 video taramasıyla doğruluk ölçmek.",
+   "capital": "Orta",
+   "difficulty": 4,
+   "turkey_angle": "Türkiye'den yürütülebilir ama benzerlik tespiti için yurt dışı tanıma altyapısı gerekebilir; kişisel veri kuralları ve tarama için kullanılan yüz verisi konusunda uyum şart.",
+   "risks": "Yanlış alarm ve kaçırılan benzerlik; hukuki sorumluluk iddiası; büyük platformların kendi araçlarını sunması.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "Yüz tanıma ve içerik denetim araçları var; reklam ajanslarına özel hak ön denetimi bir açı farkı, ödeme isteği doğrulanmadı.",
+   "similar": []
+  },
+  {
+   "name": "Kısa dizi uygulamaları için ücretsiz-ücretli geçiş noktası analiz aracı",
+   "insight": "Videoda gelirin, bölümün bittiği tam saniyede izleyicinin ödeme yapma isteğine dayandığı ve stüdyoların binlerce dizi denediği anlatılıyor.",
+   "problem": "Küçük dizi stüdyoları ve uygulamalar, hangi bölümde ve hangi sahnede ücret duvarını koymanın en çok kazandırdığını bilmeden tahminle karar veriyor.",
+   "solution": "İzleme verisini bölüm ve saniye bazında okuyup ücret duvarı konumu için öneri sunan, farklı seçenekleri deneme grubunda test eden bir analiz aracı.",
+   "target": "Kısa dizi uygulaması ve yapımcıları, özellikle Türkçe ve Arapça içerik üretenler",
+   "revenue_model": "Aylık yazılım aboneliği ve artan gelirden küçük pay",
+   "first_step": "Üç kısa dizi yapımcısından geçmiş izleme ve ödeme verisini bir aylığına anonim olarak isteyip elle analiz çıkarmak ve geliri artıracak öneri sunup sonucunu ölçmek.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'den yürütülebilir; Türkçe kısa dizi pazarının büyüklüğü videoda verilmiyor ve ayrıca araştırılmalı.",
+   "risks": "Müşteri sayısı çok az; uygulama analiz araçları zaten yaygın; veri paylaşımı konusunda isteksizlik.",
+   "originality": 3,
+   "problem_solving": 2,
+   "score_note": "Genel uygulama analiz araçlarından farkı yalnızca ücret duvarı konumuna odaklanması; pazar ve ödeme isteği belirsiz.",
+   "similar": [
+    {"id": "keH-LdEt53Y", "name": "Türkçe ve Arapça dikey mikro dizi yapım stüdyosu"}
+   ]
+  }
+ ],
+ "skeptic_notes": [
+  "Çin mikro drama gelirinde tutarsızlık var: başta 'geçen yıl Çin'de 14 milyar dolar ve gişeyi geçti' deniyor, sonra 2024 Çin pazarı 6,9 milyar, dünya geliri ise 2026 sonunda yaklaşık 14 milyar dolar ve Çin payı yüzde 83 olarak veriliyor. Bu rakamlar birbiriyle çelişiyor; hangisinin hangi dönemi ve bölgeyi kapsadığı belirsiz.",
+  "128 bin dizi ve yüzde 95 yapay zekâ payı tek kaynaklı ve yöntemi belirtilmemiş; 'dizi' tanımı (bir bölüm mü, tam dizi mi) açık değil.",
+  "Ocak 2026'da günde 470 dizi, 'yaklaşık üç dakikada bir dizi' rakamı ortalamadır; ilk çeyrek 128 bin dizi ile günlük ortalama yaklaşık 1.400 çıkıyor ve bu da tutarsızlık yaratıyor.",
+  "Maliyetin onda birine düştüğü ve süreyi 5 günün altına indirdiği iddiası kaynaksız.",
+  "Altyazıda 'Alibaba answered with 13.0' büyük olasılıkla Alibaba'nın video modeli Wan 2.x'in yanlış yazımı; 'Nادو Pro' gibi bozuk ifadeler var. Ürün adları doğrulanmalı.",
+  "ReelShort'un ABD'de günde 36 dakika ve Netflix'te 25 dakikanın altı rakamları hangi veri şirketine ait ve hangi kullanıcı grubunu kapsıyor, belirtilmiyor.",
+  "Oyuncu ücretinin 2.800 dolardan 170 dolara düşmesi ve Shu Ping hikâyesi tek bir örneğe dayanıyor; genelleme yapılamaz.",
+  "'Bin kişilik testte yüzde 90'ın üzerinde ayıramadı' iddiasında testin yapanı ve yöntemi belli değil.",
+  "Videonun sonu Statrys'in kendi kanalını ve Asya'da iş yapan girişimcilere sunduğu içeriği tanıtıyor; bu kısım reklam niteliğinde.",
+  "Anlatıcı Bertrand'ın değil Bear'in sunduğu bir video; 'Çin Hollywood'u bitirdi' başlığı abartılı bir çerçeve, videonun kendi sonucu Hollywood'un gerçek yıldız tarafında ayakta kalacağını söylüyor."
+ ]
+}

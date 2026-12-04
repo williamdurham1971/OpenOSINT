@@ -1,0 +1,120 @@
+{
+ "id": "NNUQi3-8vB4",
+ "title_tr": "7-Eleven'ın para makinesi: franchise düzeni, Japon sahiplik ve satın alma girişimi",
+ "category": "Şirket vakası",
+ "region": ["Japonya", "ABD", "Tayland", "Filipinler", "Avustralya"],
+ "summary_tr": "Video, Texas'ta doğan 7-Eleven'ın Japon ortağın elinde dünyanın en büyük market zincirine dönüşme hikâyesini anlatıyor. Güç, franchise sahibinin binayı, işçiyi ve 24 saat açık kalma yükünü taşıması, merkezin ise brütten pay alması ve sık, yakın mesafeli dağıtım ağıyla geliyor. Bu düzenin bedelini Japonya'da ve Avustralya'da franchise sahipleri ve çalışanlar ödedi. Kanadalı Couche-Tard'ın satın alma girişimi başarısız oldu; Tayland ve Filipinler büyürken ABD'de kapanışlar planlanıyor. Japonya dışındaki marjın düşüklüğü büyümeyi sorgulatıyor.",
+ "key_points": [
+  "Standart Japon sözleşmesinde franchise sahibi binayı getiriyor, 24 saat açık tutuyor, personeli ödüyor; merkez aylık brüt kârın yüzde 43'ünü alıyor.",
+  "Japon 7-Eleven, ancak yoğun şekilde dolduramadığı bölgeye girmiyordu; yoğunluk, günde üç kez teslim eden dağıtım ağının ekonomik temeli.",
+  "Osaka'da eşini kaybeden bir franchise sahibine gece kapatma yüzünden yaklaşık 155 bin dolar ceza tehdidi, ülke çapında tepki yarattı.",
+  "Avustralya'da denetimler franchise mağazalarının üçte ikisinden fazlasında bordro sorunu buldu ve şirket yaklaşık 125 milyon dolar ödemeyi kabul etti.",
+  "Couche-Tard'ın yaklaşık 47 milyar dolarlık teklifi ve Ito ailesinin 58 milyar dolarlık yönetim satın alması başarısız oldu.",
+  "Japonya'da kâr marjı yaklaşık yüzde 27, yurt dışında yaklaşık yüzde 3,5; Tayland ve Filipinler'de yerel ortakların büyümesi öne çıkıyor."
+ ],
+ "numbers": [
+  {"label": "Mağaza sayısı (dünya)", "value": 86000, "unit": "mağaza", "context": "19 ülkede toplam mağaza."},
+  {"label": "Yıllık hasılat", "value": 81, "unit": "milyar $", "context": "Tek yılda elde edilen yaklaşık gelir."},
+  {"label": "Japonya mağaza sayısı", "value": 22000, "unit": "mağaza (yaklaşık)", "context": "Yalnızca Japonya'daki mağaza."},
+  {"label": "Merkezin pay oranı", "value": 43, "unit": "%", "context": "Her mağazanın aylık brüt kârından merkeze giden pay; sahibe yüzde 57 kalıyor."},
+  {"label": "Altı aylık hasılat (Ağustos 2026'ya kadar)", "value": 34, "unit": "milyar $", "context": "Grubun altı aylık geliri; yaklaşık 1,5 milyar $ faaliyet kârı."},
+  {"label": "Ceza tehdidi (Osaka)", "value": 155000, "unit": "$ (yaklaşık)", "context": "24 saat kuralını bozan franchise sahibine ceza."},
+  {"label": "Avustralya ödemesi", "value": 125, "unit": "milyon $", "context": "4 binden fazla çalışana ödenmesi kabul edilen tutar."},
+  {"label": "Faaliyet kârı düşüşü", "value": 21, "unit": "%", "context": "Satın alma teklifi öncesi faaliyet kârının yaklaşık 2,9 milyar $'a düşmesi."},
+  {"label": "Couche-Tard teklifi", "value": 47, "unit": "milyar $ (yaklaşık)", "context": "Kanadalı şirketin son teklifi."},
+  {"label": "Ito ailesi teklifi", "value": 58, "unit": "milyar $ (yaklaşık)", "context": "Aile tarafından önerilen yönetim satın alması; finansman bulunamadı."},
+  {"label": "Tayland mağaza sayısı", "value": 16280, "unit": "mağaza (üzeri)", "context": "Yerel şirketin işlettiği mağaza sayısı."},
+  {"label": "Filipinler mağaza sayısı (2025 sonu)", "value": 4491, "unit": "mağaza", "context": "2026 sonuna kadar 5 bin hedefleniyor."},
+  {"label": "ABD'de kapatılacak mağaza", "value": 645, "unit": "mağaza", "context": "Kuzey Amerika'daki planlanan kapanışlar."},
+  {"label": "Yeni Kuzey Amerika mağazası (2031'e kadar)", "value": 1300, "unit": "mağaza", "context": "Planlanan açılışlar; Japonya'da ayrıca 1.000."},
+  {"label": "Japonya marjı", "value": 27, "unit": "%", "context": "Japonya'daki market işinin yaklaşık marjı."},
+  {"label": "Japonya dışı marj", "value": 3.5, "unit": "%", "context": "Yurt dışındaki yaklaşık marj."}
+ ],
+ "chart": {
+  "type": "hbar",
+  "title": "7-Eleven mağaza sayısı: Japonya, Tayland, Filipinler",
+  "unit": "mağaza",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Japonya yaklaşık, Tayland 'üzeri', Filipinler 2025 sonu.",
+  "data": [
+   {"label": "Japonya", "value": 22000},
+   {"label": "Tayland", "value": 16280},
+   {"label": "Filipinler (2025 sonu)", "value": 4491}
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "7-Eleven'ın para makinesi: kim neyi taşıyor",
+  "steps": [
+   {"label": "Yoğun mağaza kümesi", "detail": "Mağazalar, dağıtım kamyonlarının tek turda çok mağazaya ulaşacağı kadar yakın açılıyor."},
+   {"label": "Sık taze dağıtım", "detail": "Merkez, günde üç kez, sıcaklığa göre ayrılmış taze yemek teslim ediyor."},
+   {"label": "Franchise sahibi yükü", "detail": "Sahip bina, personel ve 24 saat açık kalma yükünü taşıyor."},
+   {"label": "Merkez payı", "detail": "Merkez brüt kârın yüzde 43'ünü alıyor, kalanı sahibe kalıyor."},
+   {"label": "Gerilim ve skandal", "detail": "Ceza tehditleri ve bordro sorunları Japonya ve Avustralya'da gündem oldu."},
+   {"label": "Kâr düşüşü ve teklifler", "detail": "Kâr azalınca Couche-Tard satın alma teklifi yaptı, başarısız oldu."},
+   {"label": "Yerel ortak büyümesi", "detail": "Tayland ve Filipinler'de isim kiralanan yerel ortaklar hızla büyüyor."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Mahalle bakkalları ve küçük marketler için ortak taze yemek dağıtım ağı",
+   "insight": "7-Eleven'ın rakiplerce kopyalanamayan gücü, mağazaların yakın kümelenmesi sayesinde bir kamyonun tek turda çok mağazaya taze yemek taşıması.",
+   "problem": "Bağımsız küçük marketler taze hazır yemek ve soğuk ürünü kendi başına düzenli, sıcaklık kontrollü şekilde alamıyor; yüksek fire ve düzensiz teslimat yaşıyor.",
+   "solution": "Dar bir semtte 30-50 bağımsız marketi tek rotada gün içinde birkaç kez soğuk zincirle besleyen, ortak üretici mutfaklarından alım yapan bir dağıtım hizmeti.",
+   "target": "Aynı semtteki bağımsız bakkal, market ve kafeler",
+   "revenue_model": "Teslim edilen ürün üzerinden komisyon ve rota başına sabit ücret",
+   "first_step": "Tek bir mahallede 20 küçük marketle görüşüp günlük taze ürün fire oranını, teslimat saatlerini ve ödemeye razı oldukları komisyonu öğrenmek; bir yerel mutfakla iki haftalık pilot rota denemek.",
+   "capital": "Orta",
+   "difficulty": 4,
+   "turkey_angle": "Türkiye'de mahalle bakkalı yoğunluğu yüksek; mutfak ve gıda ruhsatı, soğuk zincir araçları ve gıda güvenliği denetimi kurulmalı. Mevcut hızlı market ve toptan dağıtım şirketleri de rakip.",
+   "risks": "Soğuk zincir ve fire maliyeti; rotaların yeterli yoğunlukta olmaması halinde kâr etmemesi; büyük zincir ve hızlı market rekabeti.",
+   "originality": 3,
+   "problem_solving": 4,
+   "score_note": "Bakkal dağıtım platformları var; sıcaklığa göre ayrılmış taze yemek ve yoğunluk mantığına odaklanmak açı farkı; fire sorunu gerçek ama ölçülmedi.",
+   "similar": []
+  },
+  {
+   "name": "Çok şubeli franchise işletmecileri için vardiya ve bordro uyum denetim aracı",
+   "insight": "Avustralya'da denetlenen franchise mağazalarının üçte ikisinden fazlasında bordro sorunu çıktı ve şirket yüz milyonlarca dolar ödedi.",
+   "problem": "Çok sayıda küçük şubesi olan franchise sahipleri, vardiya, fazla mesai ve asgari ücret hesabında yanlışlara düşüp sonradan ağır ödeme ve ceza yükü altına giriyor.",
+   "solution": "Vardiya çizelgesi ile bordro verisini karşılaştırıp asgari ücret ve fazla mesai uyumsuzluklarını ay sonu kapanmadan uyaran bir denetim aracı.",
+   "target": "3-20 şubesi olan Türk franchise ve zincir işletmecileri",
+   "revenue_model": "Şube başına aylık abonelik",
+   "first_step": "10 çok şubeli işletmeciyle görüşüp bordro hatası sıklığını ve geçmiş ceza veya telafi ödemelerini sormak; üç şubenin bir aylık vardiya ve bordro verisiyle elle örnek rapor üretmek.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'nin iş ve sosyal güvenlik mevzuatına göre kurallar baştan kodlanmalı; yerel bordro programlarıyla entegrasyon kritik.",
+   "risks": "Bordro yazılımı pazarı kalabalık; mevzuat değişiklikleri; müşterinin hassas verisi paylaşma isteksizliği.",
+   "originality": 2,
+   "problem_solving": 4,
+   "score_note": "İK ve bordro denetim araçları çok; yalnızca franchise şubelerine odaklanıyor, ama ödenen tazminat rakamları sorunu somutlaştırıyor.",
+   "similar": []
+  },
+  {
+   "name": "Türk bölgesel perakende ve kafe markaları için yurt dışı master lisans paketi",
+   "insight": "7-Eleven'ın en hızlı büyüdüğü yerlerde (Tayland, Filipinler) Japonlar mağaza açmadı; ismi sokakları bilen yerel bir gruba kiraladı.",
+   "problem": "Başarılı yerel Türk markaları yurt dışına açılırken kendi mağazalarını kurmak yerine hangi yerel ortağa, hangi sözleşmeyle lisans vereceklerini bilmiyor.",
+   "solution": "Hedef ülkedeki yerel ortakları ön elemeden geçirip standart bir master lisans sözleşmesi, marka kılavuzu ve denetim takvimi hazırlayan hizmet.",
+   "target": "Türkiye'de 20-100 şubesi olan kafe, fırın ve hazır yemek markaları",
+   "revenue_model": "Sabit hazırlık bedeli ve başarıya bağlı lisans gelirinden pay",
+   "first_step": "5 bölgesel markayla görüşüp yurt dışı planlarını ve ortak arama deneyimlerini sormak; bir hedef ülkede (örneğin bir Körfez ülkesi) 5 olası yerel ortağın kamuya açık bilgisini toplamak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'den yürütülebilir; hedef ülke franchise ve marka hukuku ayrıca incelenmeli.",
+   "risks": "Marka kontrolünün yerel ortağa kayması; sözleşme ve vergi riskleri; video yalnızca 7-Eleven örneğini veriyor, küçük markalar için talep doğrulanmadı.",
+   "originality": 2,
+   "problem_solving": 3,
+   "score_note": "Franchise danışmanlığı yaygın; yalnızca Türk markaları için ön elenmiş ortak havuzu fark yaratıyor.",
+   "similar": []
+  }
+ ],
+ "skeptic_notes": [
+  "Franchise sahibinin kaybından sonra gece kapatma hikâyesi ve ceza tehdidi tek anlatıcıdan aktarılıyor; sözleşmenin feshi için resmi gerekçe 'müşteri şikâyetleri' olarak verildi ve anlatıcı zamanlamaya dikkat çekiyor ama sonuç kanıtlanmış değil.",
+  "Yüzde 43'lük merkez payı 'standart Japon sözleşmesi' için söyleniyor; farklı sözleşme türlerinde oran değişebilir.",
+  "'Yaklaşık 81 milyar dolar' tek yıllık gelir ile 'altı ayda 34 milyar dolar' birbirine yakın büyüklükte değil gibi görünüyor; dönem ve kapsam farkı olabilir.",
+  "Yüzde 27 ve yüzde 3,5 marjların hangi kâr tanımına (brüt veya faaliyet) ait olduğu belirtilmiyor.",
+  "Altyazıda 'Ito-Yokado supermarkets bank capital' olarak geçen alıcı büyük olasılıkla Bain Capital; fiyatın para birimi ve birimi (yaklaşık 5,4 milyar) belirtilmemiş, bu varsayımla okundu.",
+  "'Third point' büyük olasılıkla Third Point adlı yatırım fonu; 'CPO' ise Tayland'daki yerel ortak olan CP All olabilir. Doğrulanmalı.",
+  "Avustralya'da saatlik 10 dolar ve yasal asgarinin yarısı iddiası ile 125 milyon dolarlık ödeme rakamlarının para birimi (Avustralya doları mı, ABD doları mı) belirtilmiyor.",
+  "Couche-Tard'ın şirketi bilerek geciktirmekle suçlaması ve 7-Eleven'ın 'Japonya'da iş yapış biçimini anlamadılar' cevabı iki tarafın savı; bağımsız kanıt yok."
+ ]
+}

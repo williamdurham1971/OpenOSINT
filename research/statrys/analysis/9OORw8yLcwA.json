@@ -1,0 +1,112 @@
+{
+ "id": "9OORw8yLcwA",
+ "title_tr": "Nike neden Çin'de çöküyor: boykottan fiyat kargaşasına",
+ "category": "Şirket vakası",
+ "region": ["Çin", "ABD", "Avrupa"],
+ "summary_tr": "Video, Nike'ın Çin'deki satışlarının ve hisse değerinin neden düştüğünü anlatıyor. Başlangıç noktası 2021'de Xinjiang pamuğuyla ilgili bir açıklamanın tetiklediği boykot; ama anlatıcıya göre asıl zararı Nike kendine verdi: yüzlerce dijital mağazada fiyat savaşı, yenilenmeyen ürünler ve yerel tasarım eksikliği. Yükselen Çin markaları (Anta, Li-Ning) boş kalan yeri aldı; Nike ise çevrim içi dağıtımı daraltma ve Çin'e özel koleksiyon planıyla toparlanmaya çalışıyor. Rakamların çoğu videodan geliyor ve bazıları birbiriyle tutarsız.",
+ "key_points": [
+  "Nike'ın Çin geliri 2021'de 8,3 milyar dolarla rekor kırdı, 2026'ya gelindiğinde 5,8 milyar dolara indi; artık küresel gelirin yaklaşık onda biri.",
+  "Mart 2021'de Xinjiang pamuğu açıklaması boykotu tetikledi; yüzlerce marka elçisi ayrıldı, Tmall'da satışlar bir yıl içinde sert düştü.",
+  "Aralarında rekabet eden 16 ortak 1.000'den fazla dijital mağaza işletiyor; yeni modeller çıkış gününde bile perakende fiyatın altında satıldı, bu da markanın statü algısını bozdu.",
+  "Nike eski klasiklerin (Dunk, Air Force 1, Jordan Retro) yeniden satışına yaslandı ve mağazalarını yaklaşık 7 yıldır yenilemedi; Çinli markalar ise yerel kimlik ve sanatsal mağazalarla öne çıktı.",
+  "Pazar ikiye bölündü: değer arayan alıcı Çin markasına, prestij arayan lüks ve premium dış mekan markalarına gitti; ortada kalan Nike sıkıştı.",
+  "Nike çevrim içi dağıtımı resmi mağazalara toplayıp fiyat kargaşasını bitirmeyi ve Çin'e özel ürünler çıkarmayı planlıyor, ama toparlanmanın birkaç sezon alabileceğini kabul ediyor."
+ ],
+ "numbers": [
+  {"label": "Hisse kaybı (2021 zirvesinden)", "value": 78, "unit": "%", "context": "Yaklaşık 200 milyar dolarlık değer silindi."},
+  {"label": "Çin geliri 2021", "value": 8.3, "unit": "milyar $", "context": "Rekor yıl; küresel gelirin yaklaşık beşte biri."},
+  {"label": "Çin geliri 2022-2024 (yaklaşık yıllık)", "value": 7.5, "unit": "milyar $", "context": "Boykottan sonra üç yıl boyunca bu civarda kaldı."},
+  {"label": "Çin geliri 2025", "value": 6.6, "unit": "milyar $", "context": "Düşüş başladı."},
+  {"label": "Çin geliri 2026", "value": 5.8, "unit": "milyar $", "context": "Küresel gelirin yaklaşık onda biri."},
+  {"label": "Son çeyrekte Çin satışı", "value": -22, "unit": "%", "context": "Dokuzuncu üst üste düşüş olarak anlatılıyor."},
+  {"label": "Ağustos 2026 çeyreğinde Çin geliri", "value": -26, "unit": "%", "context": "Video başka bir yerde yüzde 22 diyor; tutarsız."},
+  {"label": "Xinjiang etiketi izlenme", "value": 4, "unit": "milyar", "context": "Weibo'da 'Xinjiang pamuğunu destekliyorum' etiketi."},
+  {"label": "Xinjiang'ın Çin pamuğundaki payı", "value": 80, "unit": "%", "context": "Nike'ın bölgeden almadığını söylemesine rağmen bölgenin payı."},
+  {"label": "Tmall'da Nike satış düşüşü", "value": -59, "unit": "% (Nisan 2021, yıllık)", "context": "Spor pazarı aynı dönemde yüzde 11 düştü diye anlatılıyor."},
+  {"label": "Dijital ortak sayısı", "value": 16, "unit": "ortak", "context": "1.000'den fazla çevrim içi mağaza işletiyor."},
+  {"label": "Top Sports çevrim içi payı", "value": 22, "unit": "% (gelirinde)", "context": "Nike'ın en büyük Çin dağıtıcısının gelirinde çevrim içi Nike satışının payı."},
+  {"label": "Dunk satışı kesintisi", "value": 200, "unit": "milyon $", "context": "Son çeyrekte Dunk satışları yaklaşık yarıya düşürüldü."},
+  {"label": "Mağaza yenilenmeme süresi", "value": 7, "unit": "yıl", "context": "Çin'deki mağazalar için söyleniyor."},
+  {"label": "Yabancı spor markaları Tmall kaybı", "value": -24, "unit": "% (12 ay)", "context": "Çinli markalar aynı sürede yaklaşık yüzde 17 büyüdü."},
+  {"label": "Anta'nın Çin pazar payı", "value": 23, "unit": "%", "context": "2024'ten beri Çin'in bir numaralı spor giyim grubu."},
+  {"label": "Hisse kapanışı (Ağustos)", "value": 39, "unit": "$", "context": "2014'ten beri en düşük seviye."},
+  {"label": "Spor performans kolu büyümesi", "value": 10, "unit": "% (yaklaşık)", "context": "Son çeyrekte Nike'ın sporcu ürünleri büyüdü."},
+  {"label": "Sportswear (yaşam tarzı) kolu", "value": -10, "unit": "% (üzerinde)", "context": "Gelirin neredeyse yarısını oluşturan yaşam tarzı kolu küçüldü."},
+  {"label": "ABD ve Avrupa satışı", "value": 2, "unit": "% ABD artış; Avrupa -5", "context": "Bölgesel ayrışma; toplam satış yüzde 4 azaldı."},
+  {"label": "On markasının büyümesi", "value": 20, "unit": "% (üzerinde)", "context": "İsviçreli koşu markası son çeyrekte, neredeyse her şeyi tam fiyata satarak büyüdü."}
+ ],
+ "chart": {
+  "type": "bar",
+  "title": "Nike'ın Çin'deki yıllık geliri",
+  "unit": "milyar $",
+  "source_note": "Videoda belirtilen rakamlar; 2022-2024 dönemi için videoda tek bir yıllık yaklaşık değer verilmiştir. Mali yıl ve takvim yılı ayrımı belirtilmiyor; bağımsız doğrulanmadı.",
+  "data": [
+   {"label": "2021", "value": 8.3},
+   {"label": "2022-2024 (yaklaşık yıllık)", "value": 7.5},
+   {"label": "2025", "value": 6.6},
+   {"label": "2026", "value": 5.8}
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Nike'ın Çin'de gerilemesinin neden-sonuç zinciri",
+  "steps": [
+   {"label": "Xinjiang açıklaması", "detail": "Mart 2021'de eski bir açıklama tüm ülkede boykota dönüştü."},
+   {"label": "Yerli markalar devraldı", "detail": "Li-Ning ve Anta, Guochao akımının da etkisiyle satışta Nike'ı geçti."},
+   {"label": "Stok ve fiyat savaşı", "detail": "Kapanmalar sonrası dolu depolar indirimle eritildi; 16 ortak birbirini ucuzlatarak sattı."},
+   {"label": "Statü algısı bozuldu", "detail": "Yeni ürün çıkış gününde bile ucuzlayınca alıcı tam fiyat ödemeyi bıraktı."},
+   {"label": "Ürün ve mağaza yorgunluğu", "detail": "Klasik modellerin tekrarı ve yenilenmeyen mağazalar genç alıcıyı yerli markalara itti."},
+   {"label": "Orta segmentte sıkışma", "detail": "Ekonomik baskıyla alıcı ya ucuz yerli markaya ya da prestijli premium markaya yöneldi."},
+   {"label": "Toparlanma planı", "detail": "Resmi mağazalara dönme, Çin'e özel koleksiyon ve spora dönüş; sonuçlar birkaç sezon sürebilir."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Çok satıcılı markalar için yetkili satıcı fiyat ve vitrin denetimi",
+   "insight": "Nike'ın Çin'de 16 ortağın 1.000'den fazla vitrininde birbirini ucuzlatması markanın statüsünü ve çıkış günü fiyatını çökertti.",
+   "problem": "Türk markaları pazar yerlerinde onlarca yetkili ya da yetkisiz satıcıya sahip ve bu satıcılar birbirini ucuzlatarak marka fiyat algısını bozuyor; marka bunu satıcı satıcı elle izleyemiyor.",
+   "solution": "Marka adına seçili ürünlerin satıcı bazında güncel fiyatını, taban fiyatın (asgari satış fiyatı) altına inen vitrinleri ve çıkış günü fiyat çöküşünü tespit edip uyarı ve ihlal raporu üreten bir hizmet; markanın satıcı sözleşmesine eklenebilecek uyarı mektubu şablonu da sunar.",
+   "target": "Trendyol, Hepsiburada ve Amazon'da birden çok bayisi olan orta ölçekli Türk tüketici markaları (ayakkabı, giyim, küçük ev aleti)",
+   "revenue_model": "Marka başına aylık abonelik (izlenen ürün sayısına göre kademeli)",
+   "first_step": "3 markadan izin alıp her birinin en çok satan 20 ürününde 2 hafta boyunca satıcı fiyatlarını elle toplayıp taban fiyat ihlali sayısını gösteren bir örnek rapor çıkarmak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de marka sahibi ile çok sayıda küçük bayi ilişkisi yaygın; Türkçe destek ve yerel pazar yeri bilgisi avantaj. Rekabet hukuku nedeniyle zorunlu satış fiyatı dayatmaktan kaçınılmalı.",
+   "risks": "Satış fiyatını bayiye dayatmak rekabet mevzuatına aykırı olabilir (yalnızca tavsiye fiyat ve yetkisiz satıcı tespiti güvenli alan); pazar yerlerinin veri erişim sınırları; benzer fiyat izleme araçları.",
+   "originality": 2,
+   "problem_solving": 4,
+   "score_note": "Fiyat izleme ve marka koruma araçları piyasada çok; sorun ise ölçülebilir ve sık, alıcı belli.",
+   "similar": [
+    {"id": "hFMYoItZ28A", "name": "Sınır ötesi markalar için pazar yeri sıralama ve fiyat izleme"}
+   ]
+  },
+  {
+   "name": "İhracatçı markalar için kurumsal açıklama ön-risk kontrolü",
+   "insight": "Nike'ı çökerten boykot, web sitesinde unutulmuş ve hedef pazarın hassasiyetine göre okunmamış birkaç satırlık bir açıklamayla başladı.",
+   "problem": "İhracat yapan markalar kurumsal açıklamalarını, tedarik zinciri beyanlarını ve sosyal medya metinlerini hedef pazarın siyasi ve kültürel hassasiyetleri açısından kimseye okutmadan yayımlıyor.",
+   "solution": "Marka metinlerini (etik beyan, tedarik bölgesi açıklaması, kampanya sloganı) hedef ülke bağlamında hassas konulara karşı tarayıp gerekçeli bir uyarı raporu veren, yerel dil uzmanlarıyla çalışan bir inceleme hizmeti.",
+   "target": "Çin, Orta Doğu ve Avrupa pazarına açılan Türk tekstil ve tüketici markaları",
+   "revenue_model": "Metin başına inceleme ücreti ve yıllık güvence paketi",
+   "first_step": "5 ihracatçı markanın web sitesindeki tedarik zinciri ve etik beyanını hedef pazar hassasiyetleri açısından ücretsiz inceleyip bulgu sayısı ve markaların ödeme istekliliğini ölçmek.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türk tekstil markalarının tedarik bölgesi beyanları (ör. pamuk kaynağı) hassas olabilir; Türkiye'den yürütülebilir, uzman ağı gerekir.",
+   "risks": "Siyasi konularda yanlış yönlendirme ve hukuki sorumluluk; müşteri değerinin ölçülmesi zor; ilk müşteriler kriz yaşamadan ödeme yapmak istemeyebilir.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "Kriz öncesi metin denetimi dar bir nişte bilinen bir hizmet türü; sorun gerçek ama etkisi ölçülemez ve ödeyen belirsiz.",
+   "similar": [
+    {"id": "vWl5jZCAWIo", "name": "Siyasi risk ve boykot sinyali izleme panosu"}
+   ]
+  }
+ ],
+ "skeptic_notes": [
+  "Çin'deki çeyreklik düşüş videoda önce yüzde 22 (son çeyrek), sonra Ağustos 2026 çeyreği için yüzde 26 olarak veriliyor; ikisi aynı çeyrek ise tutarsız, altyazı veya anlatım hatası olabilir.",
+  "'S&P 100'den çıkarıldı' iddiası açılışta tek cümleyle geçiyor ve ayrıntısı verilmiyor; doğrulanması gerekir.",
+  "Gelir rakamlarının mali yıl mı takvim yılı mı olduğu belirtilmiyor; 'üç yıl yaklaşık 7,5 milyar' tek bir yıllık yaklaşık değer olarak yuvarlanmış.",
+  "Boykotun etkisi ile Nike'ın kendi hataları arasındaki pay ayrımı anlatıcının yorumu; rakamsal bir ayrım sunulmuyor.",
+  "Marka elçisi takipçi sayıları (38 ve 23 milyon) ve Weibo'da 4 milyar izlenme sosyal medya verisi olarak tek kaynaklı.",
+  "Videoda Statrys, altyazıda 'Stattris' diye yazılmış; şirketin Asya'da şirket kurma hizmetleri için tanıtımı video içinde yer alıyor (reklam içeriği).",
+  "'Nike yaklaşık 200 milyar dolar değer kaybetti' ve 'Çin, Nike'ın gelirinin onda biri' gibi rakamlar birbirini destekler görünse de bağımsız doğrulanmadı."
+ ]
+}

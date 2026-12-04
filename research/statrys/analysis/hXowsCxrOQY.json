@@ -1,0 +1,288 @@
+{
+ "id": "hXowsCxrOQY",
+ "title_tr": "BRICS ortak para birimini bıraktı; asıl hamle dolarsız ödeme sistemi",
+ "category": "Jeopolitik & ticaret",
+ "region": [
+  "Hindistan",
+  "Çin",
+  "Rusya",
+  "ABD",
+  "Brezilya"
+ ],
+ "summary_tr": "Video, Hindistan'ın başkanlığında yapılan BRICS zirvesinde ortak para birimi fikrinin nihai bildiriden çıkarıldığını ve bunun yerine ülkelerin kendi para birimleriyle ödeme yapabileceği bir sistem kurulmasına yönelindiğini anlatıyor. Üyelerin para politikasını ortak bir kuruma devretmek istemediği, bu nedenle ödeme altyapısının daha gerçekçi olduğu söyleniyor. Bu altyapının önemli bölümü Çin'in CIPS ve mBridge sistemlerine dayanıyor, bu da yuanı merkeze koyuyor. Video, Washington'ın bu eğilimden endişe duymasını dolar rezervleri, ABD borç talebi ve yaptırım gücü üzerinden açıklıyor ve çöküş değil, kademeli bir erime senaryosu çiziyor.",
+ "key_points": [
+  "New Delhi bildirisinde ortak para birimi hiç geçmiyor; Hindistan Çin'in baskın olacağı bir para birimini ve para politikası devrini kabul etmiyor.",
+  "Ortak para birimi, üyelerin para politikasını ve merkez bankası acil kredi hattını ortak bir kuruma devretmesini gerektirdiği için gerçekçi bulunmuyor.",
+  "Ödeme sistemi her ülkenin kendi parasını ve merkez bankasını korurken, dolar ve ABD bankalarını araya sokmadan ödeme yapılmasına izin veriyor.",
+  "Mevcut altyapı Çin'e ait: CIPS ve mBridge, yuanı her işlemin bir ayağı yapıyor.",
+  "Dolar hâlâ çok ağır basıyor; ancak bazı ülkelerin ABD tahvili tutarları düşüyor ve ABD için asıl kayıp, tahvil talebi ile yaptırım gücü.",
+  "Petrolün yuanla satılması BRICS ağına eksik hacmi verebilir."
+ ],
+ "numbers": [
+  {
+   "label": "BRICS plus üye sayısı",
+   "value": 11,
+   "unit": "ülke",
+   "context": "Genişlemiş BRICS grubunun üye sayısı."
+  },
+  {
+   "label": "Küresel gelirdeki pay",
+   "value": 40,
+   "unit": "% (üzerinde)",
+   "context": "Satın alma gücü paritesine göre dünya gelirindeki payı."
+  },
+  {
+   "label": "Nihai bildiri uzunluğu",
+   "value": 45,
+   "unit": "sayfa",
+   "context": "New Delhi bildirisinde ortak para birimi geçmiyor."
+  },
+  {
+   "label": "Dondurulan Rus rezervi",
+   "value": 300,
+   "unit": "milyar $ (yaklaşık)",
+   "context": "2022'de G7 ülkelerinin dondurduğu Rus merkez bankası rezervleri."
+  },
+  {
+   "label": "Çinli bireyin yıllık dönüşüm sınırı",
+   "value": 50000,
+   "unit": "$",
+   "context": "Çin'de bir kişinin bir yıl içinde yabancı paraya çevirebileceği üst sınır."
+  },
+  {
+   "label": "Rusya'nın rupi birikimi",
+   "value": 1,
+   "unit": "milyar $/ay (en çok)",
+   "context": "2023'te Rusya'nın Hindistan'a petrol satışından biriktirdiği rupi."
+  },
+  {
+   "label": "CIPS doğrudan banka",
+   "value": 193,
+   "unit": "banka",
+   "context": "2025 sonunda doğrudan erişimi olan banka sayısı."
+  },
+  {
+   "label": "CIPS'e dolaylı bağlı banka",
+   "value": 1500,
+   "unit": "banka (üzerinde)",
+   "context": "Doğrudan üyeler üzerinden bağlanan bankalar, 124 ülkede."
+  },
+  {
+   "label": "CIPS geçen yıl hacmi",
+   "value": 26,
+   "unit": "trilyon $ (eşdeğer)",
+   "context": "Geçen yıl taşıdığı hacim."
+  },
+  {
+   "label": "CIPS günlük rekor",
+   "value": 178,
+   "unit": "milyar $",
+   "context": "Nisan'da tek günde ulaşılan rekor."
+  },
+  {
+   "label": "mBridge'de dijital yuan payı",
+   "value": 95,
+   "unit": "%",
+   "context": "Bir tahmine göre platform hacminin dijital yuandan gelen kısmı."
+  },
+  {
+   "label": "mBridge işlem toplamı",
+   "value": 55,
+   "unit": "milyar $ (4.000 üzerinde işlem)",
+   "context": "2022'den beri yapılan işlemlerin yaklaşık değeri."
+  },
+  {
+   "label": "Ortak rezerv fonu",
+   "value": 100,
+   "unit": "milyar $",
+   "context": "Merkez bankaları arasındaki acil kredi hatları."
+  },
+  {
+   "label": "Çin'in tüm uluslararası ödemelerinde yuan payı",
+   "value": 53,
+   "unit": "%",
+   "context": "Pekin'in söylediği oran; finansal yatırımlar dahil."
+  },
+  {
+   "label": "Çin'in mal ticaretinde yuan payı 2024",
+   "value": 28,
+   "unit": "%",
+   "context": "Yalnızca mal için; 2021'de %15 idi."
+  },
+  {
+   "label": "Çin'in mal ticaretinde yuan payı 2021",
+   "value": 15,
+   "unit": "%",
+   "context": "Aynı ölçünün üç yıl öncesi."
+  },
+  {
+   "label": "Doların döviz işlemlerindeki payı",
+   "value": 89,
+   "unit": "%",
+   "context": "Dünya döviz işlemlerinin bir ayağında dolar olma oranı."
+  },
+  {
+   "label": "Doların merkez bankası rezervlerindeki payı",
+   "value": 56.7,
+   "unit": "%",
+   "context": "Merkez bankalarının rezervlerinin dolarda tutulan kısmı."
+  },
+  {
+   "label": "Yuanın rezervlerdeki payı",
+   "value": 2,
+   "unit": "% (yaklaşık)",
+   "context": "Yuanın rezervlerdeki payı."
+  },
+  {
+   "label": "Yabancıların ABD borcu",
+   "value": 9,
+   "unit": "trilyon $ (üzerinde)",
+   "context": "Yabancı yatırımcıların elindeki ABD borç senetleri."
+  },
+  {
+   "label": "ABD yıllık faiz yükü",
+   "value": 1,
+   "unit": "trilyon $ (yaklaşık)",
+   "context": "Bu yıl için faiz maliyeti."
+  },
+  {
+   "label": "Çin'in ABD tahvili",
+   "value": 652,
+   "unit": "milyar $",
+   "context": "Mart ayında, 2008'den bu yana en düşük seviye."
+  },
+  {
+   "label": "Hindistan'ın tahvil azaltımı",
+   "value": -18,
+   "unit": "%",
+   "context": "Yıl başından beri ABD tahvili tutarındaki değişim."
+  },
+  {
+   "label": "Brezilya'nın tahvil azaltımı",
+   "value": -22,
+   "unit": "% (yaklaşık)",
+   "context": "Aynı dönemdeki azalış."
+  },
+  {
+   "label": "Petrolün küresel ticaretteki payı",
+   "value": 20,
+   "unit": "% (yaklaşık beşte bir)",
+   "context": "Dolar cinsinden fiyatlanan küresel ticarette ham petrolün yaklaşık payı."
+  },
+  {
+   "label": "Trump'ın tehdit ettiği gümrük vergisi",
+   "value": 100,
+   "unit": "%",
+   "context": "Doları rezerv para olarak sorgulayan BRICS ülkelerine; ayrıca üyelik için ek %10 tehdidi."
+  }
+ ],
+ "chart": {
+  "type": "bar",
+  "title": "Dolar ve yuanın videoda geçen payları (%)",
+  "unit": "%",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Dört ölçü farklı kapsamlara ait (döviz işlemi, rezerv, Çin'in kendi ödemeleri) ve doğrudan toplanamaz.",
+  "data": [
+   {
+    "label": "Dolar: döviz işlemleri",
+    "value": 89
+   },
+   {
+    "label": "Dolar: merkez bankası rezervi",
+    "value": 56.7
+   },
+   {
+    "label": "Yuan: Çin'in tüm ödemeleri",
+    "value": 53
+   },
+   {
+    "label": "Yuan: Çin'in mal ticareti (2024)",
+    "value": 28
+   },
+   {
+    "label": "Yuan: dünya rezervleri",
+    "value": 2
+   }
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Ortak paradan ödeme sistemine ve dolara etkisi",
+  "steps": [
+   {
+    "label": "Dolar bağımlılığı kaygısı",
+    "detail": "2022'deki Rus rezerv dondurma, bazı ülkeleri dolara bağımlılığı yeniden düşündürdü."
+   },
+   {
+    "label": "Ortak para engeli",
+    "detail": "Para politikası ve acil kredi hattını devretmek Hindistan, Çin ve diğer üyelerce kabul edilmiyor."
+   },
+   {
+    "label": "Ödeme sistemi tercihi",
+    "detail": "Her ülke kendi parasını korur, yalnızca ödeme yolu değişir."
+   },
+   {
+    "label": "Çin altyapısı",
+    "detail": "CIPS ve mBridge kullanılır; işlemin bir ayağı her zaman yuandır."
+   },
+   {
+    "label": "Dolara talep azalır",
+    "detail": "Ülkeler daha az dolar ve ABD borcu alır; ABD'nin daha yüksek faizle alıcı bulması gerekebilir."
+   },
+   {
+    "label": "Yaptırım gücü zayıflar",
+    "detail": "Ödeme New York'a uğramadığı için Washington'ın müdahale aracı azalır."
+   }
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Dış ticaret alacağındaki sıkışmış yerel para bakiyesi takas eşleştirme platformu",
+   "insight": "Video, Rusya'nın Hindistan'a petrol satıp elinde harcanması zor rupi biriktirmesini ve yerel para ödemelerinin getirdiği bu yan sorunu anlatıyor.",
+   "problem": "Yerel parayla tahsilat yapan ihracatçının elinde, o ülke dışında kullanması zor para bakiyesi kalıyor; bu bakiyeyi harcamak için uygun alıcı bulmak zor.",
+   "solution": "Elinde rupi, yuan ya da ruble bakiyesi olan Türk ihracatçıları ile o ülkeden mal alacak Türk ithalatçıları eşleştirip, hesaplar arası mahsup ya da takas önerisi sunan bir platform.",
+   "target": "Hindistan, Çin ve Rusya ile ticaret yapan Türk ihracatçı ve ithalatçı KOBİ'ler",
+   "revenue_model": "Eşleşen işlem tutarı üzerinden komisyon; uyum kontrolü için sabit ücret",
+   "first_step": "Bu üç ülkeyle ticaret yapan 20 Türk firmayla görüşüp yerel para bakiyesi sorunu yaşayıp yaşamadıklarını ve bakiyenin tutarını sormak; bankacılık ve döviz mevzuatı konusunda bir hukukçudan görüş almak.",
+   "capital": "Orta",
+   "difficulty": 5,
+   "turkey_angle": "Türkiye'den yürütülebilir; ancak yabancı para mahsubu ve takas, Türk döviz ve yaptırım mevzuatına tabi olduğundan lisans ve uyum gereksinimi en büyük engel.",
+   "risks": "Yaptırım ve kaçakçılık şüphesi; takas düzenlemeleri; sorunun Türk firmalarında gerçekten yaşanıp yaşanmadığı belirsiz; karşı taraf riski.",
+   "originality": 4,
+   "problem_solving": 3,
+   "score_note": "Bu mekanizma ve alıcı için bilinen bir Türkçe platform yok, ama sorunun Türk firmalarındaki ölçeği kanıtlanmamış ve düzenleme riski yüksek.",
+   "similar": []
+  },
+  {
+   "name": "Karşı taraf bankası için ödeme yolu haritası (SWIFT ve CIPS bağlantı sorgusu)",
+   "insight": "Video, aynı ödemenin dolar ve ABD bankaları üzerinden mi yoksa CIPS ve yuan üzerinden mi geçtiğinin hız, maliyet ve yaptırım gözetimini değiştirdiğini anlatıyor.",
+   "problem": "KOBİ ithalatçı ve ihracatçılar, tedarikçilerinin bankasının hangi ağlara doğrudan ya da dolaylı bağlı olduğunu bilmediği için ödemenin süresi ve ara bankaların masrafı belirsiz kalıyor.",
+   "solution": "Karşı tarafın bankasını girince, kamuya açık üye listelerine göre olası ödeme yollarını (doğrudan ya da dolaylı bağlantı, aracı banka, para birimi dönüşümü) ve tahmini ek adımları gösteren bir sorgu aracı.",
+   "target": "Çin, Hindistan ve Orta Doğu ile ticaret yapan Türk KOBİ'leri, mali müşavirler",
+   "revenue_model": "Aylık abonelik; ayrıntılı rapor başına ücret",
+   "first_step": "Kamuya açık CIPS katılımcı listesi ile örnek 20 banka için elle bağlantı haritası çıkarmak ve 10 ithalatçıya bu haritanın işlerine yarayıp yaramadığını sormak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Tamamen Türkiye'den yürütülebilir; veri güncelliği için üye listelerinin düzenli takibi gerekir.",
+   "risks": "Üye listeleri dar ve eksik olabilir; rota kararını banka verir, aracın tahmini yanıltıcı olabilir; ödeme yolu bilgisinin çoğu ticari sır.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "Ödeme maliyeti karşılaştırmasına benzer bir kategori, açısı banka ağı bağlantısı; sorun gerçek ama etkisi sınırlı ve ödeyen belirsiz.",
+   "similar": [
+    {
+     "id": "uP3WitJb2rs",
+     "name": "Ülke-döviz koridoru bazında havale maliyeti karşılaştırma veritabanı"
+    }
+   ]
+  }
+ ],
+ "skeptic_notes": [
+  "Kanal Statrys bağlantılı; videoda ücretsiz bülten tanıtımı reklam niteliğinde.",
+  "Altyazıda 'yuan Çin'in en önemli para birimi değil' gibi görünen cümle, bağlamdan büyük olasılıkla 'artık en önemli ödeme para birimi' demek istiyor; yüzde 53 rakamı finansal yatırımları da kapsıyor, mal ticaretinde pay yalnızca yüzde 28.",
+  "Yüzde 53 rakamı 'Pekin'in söylediği' olarak aktarılıyor; bağımsız doğrulama yok.",
+  "mBridge'de dijital yuan payının yüzde 95 olduğu 'bir tahmine göre' veriliyor, kaynak belirtilmiyor.",
+  "Suudi Arabistan'ın mBridge'den ayrılış nedeni (Amerikan baskısı) videoda 'bazı yayın organları' diye aktarılıyor, kanıtsız.",
+  "Hürmüz Boğazı'ndan geçiş için İran'ın yuan aldığı iddiası ve savaş bağlamı tek kaynaklı olarak söyleniyor.",
+  "Altın ve ABD tahvili karşılaştırması ile Trump'ın 'yüzde 100' ve 'ek yüzde 10' tehditleri videodan aktarılıyor, doğrulanması gerekir.",
+  "CIPS hacmi '26 trilyon dolar eşdeğeri' olarak söyleniyor; hangi para biriminden ve hangi yılın hesabı olduğu net değil."
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "id": "pXvLeoWWHrE",
+ "title_tr": "SoftBank'ın Masayoshi Son'u OpenAI'a 64,6 milyar dolarlık borçlu bahis yaptı",
+ "category": "Şirket vakası",
+ "region": [
+  "Japonya",
+  "ABD"
+ ],
+ "summary_tr": "Video, SoftBank'ın kurucusu Masayoshi Son'un OpenAI'a yaklaşık 64,6 milyar dolar yatırarak neredeyse tüm gücünü tek bir yapay zekâ şirketine bağladığını anlatıyor. Son, parayı hisselerini teminat göstererek, Nvidia payını satarak, köprü kredisi ve rekor büyüklükte çöp (yatırım yapılamaz notlu) tahvil ihracıyla buluyor. Anlatıya göre sistem ancak güven sürdükçe ayakta kalıyor: OpenAI'ın halka arzı ertelendi, Arm hissesi ise OpenAI ile aynı yapay zekâ dalgasına bağlı olduğundan güvenlik ağı da aynı anda zayıflayabilir. Video, riskin fonlar ve Japon bireysel tahvil alıcıları üzerinden sıradan tasarruf sahiplerine uzanabileceğini söylüyor.",
+ "key_points": [
+  "Son, OpenAI'daki yaklaşık %13 pay için 64,6 milyar dolarlık yatırımı borçla ve varlık satışıyla finanse ediyor.",
+  "Kendi SoftBank hisselerini bankalara teminat göstermek ve Nvidia hissesinin tamamını satmak, borç döngüsünün iki ana ayağı olarak anlatılıyor.",
+  "SoftBank'ın kredi notu BB+ olup yatırım yapılabilir seviyenin bir basamak altında; video bunu tarihteki en büyük çöp tahvil satışı olarak sunuyor.",
+  "Geçmişte WeWork, Wirecard ve Greensill gibi büyük zararlar ile 2022'de Vision Fund'ın rekor kaybı yaşandı; Son her seferinde bahsi küçültmedi.",
+  "Arm'daki yaklaşık %87 pay güvenlik ağı sayılıyor ama Arm'ın fiyatı da OpenAI ile aynı yapay zekâ beklentisine bağlı.",
+  "Risk, tahvilleri alan fonlar ve Japonya'da bireysel tahvil alanlar üzerinden küçük tasarruf sahiplerine de yayılabilir."
+ ],
+ "numbers": [
+  {
+   "label": "OpenAI yatırımı",
+   "value": 64.6,
+   "unit": "milyar $",
+   "context": "SoftBank'ın OpenAI'a yatırmayı taahhüt ettiği toplam tutar."
+  },
+  {
+   "label": "OpenAI'da beklenen pay",
+   "value": 13,
+   "unit": "%",
+   "context": "Yatırım tamamen ödendiğinde SoftBank'ın sahip olacağı yaklaşık pay."
+  },
+  {
+   "label": "Köprü kredisi",
+   "value": 40,
+   "unit": "milyar $",
+   "context": "Mart'ta alınan, kısa vadeli ve bir yıllık kredi."
+  },
+  {
+   "label": "Köprü kredisinden geri ödenen",
+   "value": 25.9,
+   "unit": "milyar $",
+   "context": "Eylül'de ödenen kalan borç."
+  },
+  {
+   "label": "Rekor çöp tahvil ihracı",
+   "value": 11.1,
+   "unit": "milyar $",
+   "context": "OpenAI'a yapılacak son ödeme için tahvil piyasasından toplanan para."
+  },
+  {
+   "label": "Üst faiz sınırı",
+   "value": 9.7,
+   "unit": "%",
+   "context": "Ek olarak alınan yaklaşık 11 milyar dolarlık borçta söylenen en yüksek faiz."
+  },
+  {
+   "label": "Bankalardan alınan kredi",
+   "value": 11.9,
+   "unit": "milyar $",
+   "context": "Yaklaşık 20 bankadan alınan yeni borç."
+  },
+  {
+   "label": "Teminata gösterilen hisse oranı",
+   "value": 40,
+   "unit": "%",
+   "context": "Bazı dönemlerde Son'un SoftBank hisselerinin yaklaşık bu kadarının bankalara rehnedildiği söyleniyor."
+  },
+  {
+   "label": "Dot-com çöküşündeki kayıp",
+   "value": 58,
+   "unit": "milyar $",
+   "context": "Bireysel olarak tarihin en büyük finansal kaybı olarak anlatılıyor."
+  },
+  {
+   "label": "Vision Fund 2022 zararı",
+   "value": 32,
+   "unit": "milyar $",
+   "context": "Fonun 2022'yi kapattığı rekor zarar."
+  },
+  {
+   "label": "WeWork'te en az zarar",
+   "value": 14,
+   "unit": "milyar $",
+   "context": "2023 iflasına kadar SoftBank'ın yazdığı zarar (en az bu kadar)."
+  },
+  {
+   "label": "WeWork 2019 değerlemesi",
+   "value": 47,
+   "unit": "milyar $",
+   "context": "Halka arz öncesi şirket değeri."
+  },
+  {
+   "label": "Arm payı",
+   "value": 87,
+   "unit": "%",
+   "context": "SoftBank'ın çip tasarımcısı Arm'daki yaklaşık payı."
+  },
+  {
+   "label": "Arm kâğıt üstü kâr",
+   "value": 220,
+   "unit": "milyar $",
+   "context": "Arm payından doğan kâğıt üstü kâr (üzerinde olduğu söyleniyor)."
+  },
+  {
+   "label": "Japonya bireysel tahvili",
+   "value": 1,
+   "unit": "trilyon yen",
+   "context": "Japon tasarruf sahiplerine doğrudan satılan tahvil tutarı."
+  },
+  {
+   "label": "Bireysel tahvil faizi",
+   "value": 4.75,
+   "unit": "%",
+   "context": "Bu tahvilin yaklaşık faizi; aynı türde tahvillerin yaklaşık iki katı olduğu söyleniyor."
+  }
+ ],
+ "chart": {
+  "type": "hbar",
+  "title": "Videoda anılan büyük zararlar (milyar $)",
+  "unit": "milyar $",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Üç kalemin niteliği farklı: kişisel servet kaybı, fon zararı ve tek şirket zararı.",
+  "data": [
+   {
+    "label": "Dot-com çöküşü (kişisel kayıp)",
+    "value": 58
+   },
+   {
+    "label": "Vision Fund 2022 zararı",
+    "value": 32
+   },
+   {
+    "label": "WeWork zararı (en az)",
+    "value": 14
+   }
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Son'un borç ve varlık döngüsü",
+  "steps": [
+   {
+    "label": "Hisseyi teminat göstermek",
+    "detail": "Son, SoftBank hisselerini bankalara rehneder ve değerinin bir bölümü kadar borç alır."
+   },
+   {
+    "label": "Kazanan varlığı satmak",
+    "detail": "Nvidia gibi değer kazanmış paylar satılarak yeni bahse nakit yaratılır."
+   },
+   {
+    "label": "Köprü kredisi",
+    "detail": "OpenAI payı için kısa vadeli büyük kredi alınır; geri ödeme halka arza bağlanır."
+   },
+   {
+    "label": "Çöp tahvil ihracı",
+    "detail": "Kredi notu BB+ olan SoftBank rekor tutarda tahvil satarak yeni para toplar."
+   },
+   {
+    "label": "OpenAI payı",
+    "detail": "Toplanan paralarla yaklaşık %13 pay alınır; pay henüz borsada fiyatlanmadığı için satması zordur."
+   },
+   {
+    "label": "Güven sınavı",
+    "detail": "Halka arz ertelenirse ve yapay zekâ beklentisi düşerse hem OpenAI hem Arm değer kaybedebilir."
+   }
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Ortak payı rehinli şirketler için teminat çağrısı erken uyarı paneli",
+   "insight": "Video, Son'un hisselerini bankalara teminat göstermesini ve fiyat düşerse zorunlu satışın zincirleme etkisini ana risk olarak anlatıyor.",
+   "problem": "Büyük ortağın hisselerini teminata verdiği şirketlerde fiyat düşünce zorunlu satış baskısı doğuyor; küçük yatırımcı bunu çoğu zaman geç fark ediyor.",
+   "solution": "Halka açık şirketlerdeki ortak payı rehni ve teminat açıklamalarını toplayıp, hisse fiyatı belirli bir düşüş eşiğine yaklaştığında uyaran bir panel.",
+   "target": "Bireysel yatırımcılar, küçük portföy yönetim şirketleri, şirket kredisi veren bankaların risk ekipleri",
+   "revenue_model": "Aylık abonelik; kurumsal müşteriler için veri aktarımı (programlama arayüzü) erişimi",
+   "first_step": "Borsa İstanbul'daki şirketlerin kamuya açık rehin açıklamalarının ne kadarının makine tarafından okunabildiğini kontrol edip, 20 şirketlik elle hazırlanmış bir örnek tablo yayımlamak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'den yürütülebilir; ancak rehin bilgilerinin hangi biçimde ve ne kadar ayrıntıda açıklandığı ilk adımda doğrulanmalı.",
+   "risks": "Veri kaynağı sınırlı olabilir; uyarıların yatırım tavsiyesi sayılmaması için hukuki çerçeve gerekir; benzer verileri sunan bilgi servisleri olabilir.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "Kategori bilinen bir veri hizmeti; sorun gerçek ama etkisi ölçülemeyen bir uyarı, alıcı belirsiz.",
+   "similar": []
+  },
+  {
+   "name": "Yerel ve uluslararası kredi notu farkı uyarı aracı (bireysel tahvil alıcıları için)",
+   "insight": "Video, aynı borçlunun yurt dışında BB+ (çöp) iken Japonya'da yerel kuruluştan A aldığını ve bireysel tasarruf sahiplerine yüksek faizle tahvil sattığını gösteriyor.",
+   "problem": "Bireysel alıcı, tahvilin notunu yerel ölçekte iyi görüp borçlunun uluslararası piyasada çok daha riskli algılandığını fark etmeyebilir.",
+   "solution": "Şirket tahvillerinde yerel ve uluslararası notları, faizi ve borçlunun toplam borç artışını yan yana gösteren, fark büyüdüğünde uyaran sade bir araç.",
+   "target": "Özel sektör tahvili alan bireysel ve küçük kurumsal yatırımcılar, bağımsız yatırım danışmanları",
+   "revenue_model": "Abonelik; danışmanlara beyaz etiketli rapor lisansı",
+   "first_step": "Türkiye'de ihraç edilen en az 30 şirket tahvilinin notlarını ve faizlerini tabloya dökmek, nota bakmadan alım yapan 10 yatırımcıyla görüşüp tabloyu göstererek tepkilerini ölçmek.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Yerel not kuruluşlarının notları kamuya açıksa Türkiye'den yürütülebilir; yerel ve uluslararası notun aynı borçlu için karşılaştırılabildiği ihraççı sayısı sınırlı olabilir.",
+   "risks": "Lisanslı yatırım danışmanlığı sınırına girmemek gerekir; veri kapsamı dar kalabilir; farklı not ölçekleri doğrudan karşılaştırılamaz.",
+   "originality": 4,
+   "problem_solving": 3,
+   "score_note": "Bu mekanizma ve alıcı birleşiminde bilinen bir Türkçe ürün yok, ancak yatırımcı ödeme isteği ve etkisi ölçülemiyor.",
+   "similar": []
+  }
+ ],
+ "skeptic_notes": [
+  "Kanal Statrys bağlantılı; videoda ücretsiz bülten ve kılavuz tanıtımı reklam niteliğinde.",
+  "İkinci borç tutarı videoda üç farklı şekilde geçiyor (yaklaşık 11 milyar dolar faizle, 11,1 milyar dolar tahvil, 11,9 milyar dolar banka kredisi); altyazı hatası ya da ayrı kalemler olabilir, birleştirilmedi.",
+  "Altyazıda OpenAI'ın 2025 net zararı '38 dolar' ve Alphabet'in yapay zekâ harcaması '200 dolar' yazıyor; birim eksik, büyük olasılıkla milyar dolar; grafikte ve sayılarda kullanılmadı.",
+  "'Tarihteki en büyük çöp tahvil satışı' ve 'en büyük bireysel tahvil' iddiaları videoda tek kaynak olarak söyleniyor.",
+  "Hisselerin yüzde 40'ının rehinli olduğu 'söyleniyor' ifadesiyle aktarılıyor; kesin doğrulanmış veri gibi sunulmuyor.",
+  "Wirecard satış toplantısında sahte müşteri listesi gösterildiği anlatısı ayrıntılı ama kaynak verilmeden aktarılıyor.",
+  "Son'un 'zekâ 10.000 kat artacak' sözü bir tahmin ve inançtır, kanıtlanmış veri değil."
+ ]
+}

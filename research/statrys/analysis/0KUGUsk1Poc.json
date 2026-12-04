@@ -1,0 +1,123 @@
+{
+ "id": "0KUGUsk1Poc",
+ "title_tr": "Zhang Yin ve Nine Dragons: Amerikan atık kâğıdından milyarderliğe, ithalat yasağından sonra yeniden kuruluş",
+ "category": "Şirket vakası",
+ "region": ["Çin", "Hong Kong", "ABD"],
+ "summary_tr": "Video, Nine Dragons Paper'ın kurucusu Zhang Yin'in Amerika'dan ucuza aldığı atık kâğıdı ve kartonu Çin'e gönderip yeni karton üreterek 2006'da Çin'in ilk kadın milyarderi olmasını anlatıyor. Aynı dönemde işçi cezaları, çalışma yasasındaki muafiyet talebi ve 2011'de kredi derecelendirme kuruluşunun notu geri çekmesi gibi sorunlar yaşandığı söyleniyor. Ticaret savaşındaki gümrük vergileri ve Çin'in yabancı atık ithalat yasağı şirketin ana hammaddesini tehdit etti. Şirket, Amerika'da satın aldığı değirmenlerde atığı hamura çevirerek, ardından Çin içinde toplanan kâğıda ve odun talaşından hamur üretimine geçerek bu darbeyi aştı. Videonun çıkardığı ders: tek bir hükümet kararına bağlı hammadde zinciri kırılgandır.",
+ "key_points": [
+  "Zhang Yin, 1995'te Hong Kong'da çok küçük bir sermayeyle atık kâğıt ticaretine başladı ve Amerika'daki toplama şirketiyle Çin'deki fabrikaları birbirine bağladı.",
+  "2006'daki Hong Kong halka arzı, küçük yatırımcı talebinin sunulan paydan yüzlerce kat fazla olmasıyla büyük ilgi gördü.",
+  "Yöneticiye yönelik tepkiler üç başlıkta toplandı: üst gelirliler için düşük vergi, çalışma yasası muafiyeti ve işçilere kesilen para cezaları.",
+  "2011'de S&P şirketin notunu bilgi eksikliği gerekçesiyle geri çekince hisse bir günde sert düştü, ertesi gün büyük bölümünü geri aldı.",
+  "Çin'in yabancı atık yasağı atığı engelledi ama hamuru engellemedi; şirket Amerika'daki değirmenlerde atığı hamura çevirdi.",
+  "Bugün şirket odun talaşından da hamur üretiyor ve hammaddeyi ormandan kutuya kadar kontrol ettiğini söylüyor."
+ ],
+ "numbers": [
+  {"label": "Başlangıç sermayesi (1995)", "value": 4000, "unit": "$", "context": "Hong Kong'da küçük bir kâğıt ticaret şirketi açmak için kullandığı birikim."},
+  {"label": "Servet (Ekim 2006)", "value": 3.4, "unit": "milyar $", "context": "Halka arz sonrası Zhang Yin'in serveti."},
+  {"label": "Halka arz talebi", "value": 520, "unit": "kat", "context": "Küçük yatırımcıların kendilerine ayrılan paydan kaç kat fazla talep ettiği."},
+  {"label": "Bloke edilen para", "value": 600, "unit": "milyar HK$", "context": "Halka arz için yatırımcıların bloke ettiği toplam tutar."},
+  {"label": "İşçilerden kesilen ceza (tek yıl)", "value": 1.07, "unit": "milyon yuan", "context": "Şirketin işçi cezası olarak topladığını kabul ettiği tutar."},
+  {"label": "Ceza alan işçi oranı", "value": 70, "unit": "% (üzeri)", "context": "Sendikanın Dongguan tesisindeki kayıtlarda ceza gördüğünü saptadığı işçi payı."},
+  {"label": "S&P notu geri çekince hisse", "value": -17, "unit": "%", "context": "14 Haziran 2011'de hissedeki düşüş; borsa işlemi o gün durdurdu."},
+  {"label": "Ertesi gün toparlanma", "value": 14, "unit": "%", "context": "İşlemler yeniden açılınca hissedeki yükseliş (yaklaşık)."},
+  {"label": "Atık kâğıt gümrük vergisi", "value": 25, "unit": "%", "context": "Ticaret savaşında Amerikan atık kâğıdına konan vergi."},
+  {"label": "Ticaret savaşı sonrası kâr", "value": -51, "unit": "%", "context": "Vergilerin ardından bir yıl sonraki kâr değişimi."},
+  {"label": "Ödenen vergi", "value": 650, "unit": "milyon yuan", "context": "Amerikan atık ve hamuruna ödenen gümrük vergisi."},
+  {"label": "Amerika'daki değirmen yatırımı", "value": 500, "unit": "milyon $ (tahmini)", "context": "2018'de dört Amerikan kâğıt değirmenine yapılan tahmini yatırım."},
+  {"label": "Yasak yılında kâr", "value": 70, "unit": "% artış (yaklaşık)", "context": "İthalat yasağının başladığı yıldaki kâr artışı."},
+  {"label": "Hamur kapasitesi (2020 sonu)", "value": 850000, "unit": "ton/yıl", "context": "Yasağa girerken yıllık hamur üretim kapasitesi."},
+  {"label": "Odun hamuru kapasitesi (bugün)", "value": 5, "unit": "milyon ton/yıl (üzeri)", "context": "Bugünkü yıllık hamur üretim gücü; yasak başladığında tüm hamur hatları 1 milyon tondan azdı."},
+  {"label": "Bu yıl kâr", "value": 2, "unit": "kat", "context": "Şirketin kârını iki katına çıkardığı söyleniyor."}
+ ],
+ "chart": {
+  "type": "hbar",
+  "title": "Nine Dragons'ta kırılma anları: kâr ve hisse değişimleri",
+  "unit": "% (iki kat = +100)",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Dönemler farklıdır, yalnızca yön ve büyüklük karşılaştırması içindir.",
+  "data": [
+   {"label": "S&P notu çekilince hisse (2011)", "value": -17},
+   {"label": "Ertesi gün toparlanma", "value": 14},
+   {"label": "Ticaret savaşı sonrası kâr", "value": -51},
+   {"label": "İthalat yasağı yılında kâr", "value": 70},
+   {"label": "Bu yıl kâr (iki katı)", "value": 100}
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Tek hammaddeye bağlı iş modeli nasıl kırıldı ve yeniden kuruldu",
+  "steps": [
+   {"label": "Amerika'da atık toplama", "detail": "Kaldırımdaki gazete ve karton çok düşük fiyata toplanıp konteynerle gönderiliyor."},
+   {"label": "Çin'de karton üretimi", "detail": "Çin'de elyaf yetersiz olduğu için atık, fabrikalara kutu olarak geri satılıyor."},
+   {"label": "Borçla büyüme", "detail": "Halka arz ve borç, kapasiteyi büyütüyor; her şey tek hammaddeye bağlı kalıyor."},
+   {"label": "Politika şoku", "detail": "Gümrük vergisi ve yabancı atık yasağı, kâr ve hammadde akışını tehdit ediyor."},
+   {"label": "Amerika'da hamura çevirme", "detail": "Atık Amerika'daki değirmenlerde hamura dönüşüp Çin'e yasak olmayan ürün olarak giriyor."},
+   {"label": "Yerli kaynağa geçiş", "detail": "Çin içinde toplanan kâğıt ve odun talaşı da hamur kaynağı oluyor."},
+   {"label": "Ormandan kutuya kontrol", "detail": "Şirket hammaddeyi baştan sona kontrol ettiğini ve kârını artırdığını söylüyor."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Atık kâğıt toplayıcıları için doğrulanmış kantar ve fiyat eşleştirme uygulaması",
+   "insight": "Zhang Yin'in gücü, atığı kaynağında (kaldırım, toplayıcı) çok ucuza toplamasından ve alıcı ile satıcıyı kendisinin birleştirmesinden geliyor.",
+   "problem": "Küçük atık toplayıcıları ve hurdacılar, kâğıt ve karton için güncel fiyatı bilmiyor, kantar sonucuna güvenmek zorunda kalıyor; geri dönüşüm tesisleri ise düzenli ve kaliteli miktar bulmakta zorlanıyor.",
+   "solution": "Toplayıcının telefonla fotoğraf ve ağırlık girdiği, tesisin gün içinde kabul ettiği fiyatı gösteren, tartım kaydını iki taraf için saklayan basit bir uygulama; kalite sınıfı (temiz karton, karışık kâğıt) açıkça etiketlenir.",
+   "target": "Orta ölçekli geri dönüşüm tesisleri ve onlara satış yapan toplayıcı ağları",
+   "revenue_model": "Tesisten işlem başına küçük komisyon ve aylık yazılım ücreti",
+   "first_step": "Bir ilçedeki 10 toplayıcı ve 2 geri dönüşüm tesisiyle görüşüp fiyat bilgisi ve tartım anlaşmazlığı sıklığını yazıya dökmek; bir tesisle 4 haftalık ücretsiz pilot başlatmak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de kâğıt toplayıcılar büyük ölçüde kayıt dışı çalışıyor; uygulama onları zorla kayıt altına almadan önce yalnızca fiyat bilgisiyle ilgi çekmeli. Videoda Türkiye verisi yok; piyasa büyüklüğü ayrıca araştırılmalı.",
+   "risks": "Kayıt dışı çalışan toplayıcıların uygulamayı benimsemesi zor; tesisler veriyi paylaşmak istemeyebilir; atık yönetimi mevzuatına uyum gerekir.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "Atık alım uygulamaları yurt dışında var, Türkçe ve kâğıda odaklı olanı bilmiyorum; sorun gerçek ama büyüklüğü ölçülmüş değil.",
+   "similar": []
+  },
+  {
+   "name": "Ambalajda geri dönüştürülmüş içerik doğrulama ve belge hizmeti",
+   "insight": "Videoda hammadde ormandan kutuya izlenebilir olunca şirket kârını artırdı; alıcıya 'bu kutu nereden geldi' kanıtı vermek değer taşıyor.",
+   "problem": "İhracatçı KOBİ'ler, kutu ve ambalajlarının ne kadarının geri dönüştürülmüş lifli malzemeden olduğunu alıcıya belgelemekte zorlanıyor; tedarikçi beyanı çoğu kez tek bir kâğıttan ibaret.",
+   "solution": "Ambalaj tedarikçisinden parti bazlı hammadde kaydı toplayıp ihracatçıya alıcıya sunabileceği tek sayfalık, doğrulanabilir bir içerik belgesi hazırlayan hizmet.",
+   "target": "Ambalajı alıcıya belgelemek zorunda olan ihracatçı üreticiler",
+   "revenue_model": "Belge başına ücret ve yıllık tedarikçi izleme aboneliği",
+   "first_step": "Perakende zincirlerine ihracat yapan 10 üreticiyle görüşüp alıcıların ambalaj içeriği için hangi belgeyi istediğini ve şu an nasıl karşıladıklarını yazmak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'den yürütülebilir; alıcı ülke kuralları değişebilir, belgeyi geçerli kılan kurum ve kural ayrıca araştırılmalı.",
+   "risks": "Belgenin alıcı veya denetim kurumu tarafından kabul edilmemesi; yanlış beyanda sorumluluk doğar; videoda bu talebi doğrulayan veri yok.",
+   "originality": 3,
+   "problem_solving": 3,
+   "score_note": "Menşe ve izlenebilirlik belgelendirmesi var olan bir kategori, farklılaşma ambalaj malzemesine odaklanmaktan geliyor; alıcı talebi videoda gösterilmiyor.",
+   "similar": [
+    {"id": "vWl5jZCAWIo", "name": "Pamuk ve kumaş menşe izlenebilirlik belgelendirme hizmeti"}
+   ]
+  },
+  {
+   "name": "Üretici KOBİ'ler için karton ve ambalaj toplu alım ortaklığı",
+   "insight": "Videoda her ürünün bir kutuya ihtiyacı olduğu ve kutu için gereken elyafın tek bir politika kararıyla daraldığı, fiyatın yükseldiği anlatılıyor.",
+   "problem": "Küçük üreticiler karton ve ambalajı tek tedarikçiden, pazarlık gücü olmadan alıyor; hammadde arz şoklarında fiyat artışına doğrudan maruz kalıyor.",
+   "solution": "Aynı bölgedeki 20-30 küçük üreticinin üç aylık ambalaj ihtiyacını birleştirip birkaç tedarikçiden toplu teklif alan, teslimatı bölüştüren bir alım ortaklığı.",
+   "target": "Aylık ambalaj harcaması düşük-orta olan gıda, kozmetik ve hediyelik eşya üreticileri",
+   "revenue_model": "Ortaklık üyelik ücreti ve sağlanan tasarruftan pay",
+   "first_step": "Tek bir organize sanayi bölgesinde 15 üreticinin son faturalarını toplayıp kutu birim fiyatlarını kıyaslamak ve tasarruf potansiyelini hesaplamak.",
+   "capital": "Düşük",
+   "difficulty": 2,
+   "turkey_angle": "Yerel olarak yürütülür; ortak alım kooperatif kurallarına ve rekabet hukukuna uygun yapılandırılmalı.",
+   "risks": "Üreticilerin fiyat bilgisini paylaşmak istememesi; tasarruf yeterince büyük olmazsa ortaklığın dağılması.",
+   "originality": 2,
+   "problem_solving": 3,
+   "score_note": "Toplu alım ortaklıkları yaygın bir model; yalnızca ambalaja uyarlanıyor ve tasarruf miktarı henüz bilinmiyor.",
+   "similar": []
+  }
+ ],
+ "skeptic_notes": [
+  "Altyazıda 'bales' (balyalar) kelimesi 'bells' olarak çıkmış; 'S&P worked out' gibi bozuk cümleler var, anlam bağlamdan çıkarıldı.",
+  "Yabancı atık ithalat yasağının 2020'de duyurulduğu ve 2021'de başladığı söyleniyor; duyuru tarihi videodaki gibi mi, bağımsız olarak doğrulanmalı.",
+  "'Bu yıl kârını iki katına çıkardı' ifadesi hangi dönemi ve hangi kâr kalemini kapsadığını belirtmiyor.",
+  "Amerikan değirmenlerine yatırım 'tahmini 500 milyon $' olarak veriliyor; kaynak belirtilmiyor.",
+  "Amerika Chung Nam'ın ABD çıkışlarında General Electric, Altria ve DuPont'u geçtiği ve 133 çalışanla çalıştığı iddiası tek kaynaklı ve alışılmadık; kontrol edilmeli.",
+  "Zhang Yin'in 2008'de üst gelirliler için düşük vergi istediği ve işçi cezalarını güvenlik gerekçesiyle savunduğu iddiaları videoda kaynaksız aktarılıyor.",
+  "Halka arz talebi ve bloke edilen tutar tek bir anlatıcının aktardığı rakamlar; hesaplama yöntemi belirtilmiyor."
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "ogqaasBEd6g",
+ "title_tr": "Grab: Güneydoğu Asya'nın sürüş ve teslimat devi neden yatırımcıyı kaçırıyor?",
+ "category": "Şirket vakası",
+ "region": ["Güneydoğu Asya", "Malezya", "Singapur", "Endonezya", "Vietnam", "Filipinler"],
+ "summary_tr": "Video, Uber'in 2018'de Güneydoğu Asya'yı Grab'e devretmesini, Grab'in kurucusu Anthony Tan'ın hikayesini ve şirketin SPAC yoluyla borsaya açılışını anlatıyor. Tezi şu: Grab rakipsiz kaldıktan sonra fiyat artırdı, ama 2025'te ilk tam yıl kârını açıklamasına rağmen hisse değer kaybediyor. Nedenler olarak tek seferlik kazançla şişirilmiş kâr, Endonezya ve Vietnam'ın komisyon üzerindeki baskısı, Atome satın alımına tepki ve büyüme için gereken birleşmelerin engellenmesi sayılıyor. Anlatım bir şirket vakası özeti; rakamların çoğu tek kaynaklı olarak videodan geliyor.",
+ "key_points": [
+  "Uber, 2018'de Güneydoğu Asya işini Grab'e satıp karşılığında Grab'in yüzde 27,5'ini aldı; rakipsiz kalan Grab Singapur'da fiyatları yüzde 10-15 artırdı ve rekabet kurumundan ceza yedi.",
+  "Grab 2021'de bir SPAC birleşmesiyle yaklaşık 39,6 milyar dolar değerle borsaya girdi; ilk yıllık raporda 3,6 milyar dolar zarar açıklayınca hisse bir yıl içinde yüzde 70'ten fazla düştü.",
+  "2025'te 3,37 milyar dolar gelirle yaklaşık 200 milyon dolar kâr geldi; masraf kısmak ve yapay zekâ ile daha az çalışanla çalışmak bunda etkili gösteriliyor.",
+  "2026 ikinci çeyrek kârının büyük kısmı Superbank'ın deftere geçmesinden doğan tek seferlik 307 milyon dolarlık kazançtı; asıl işten işletme kârı yalnızca 19 milyon dolardı.",
+  "Endonezya motosiklet yolculuklarında uygulama komisyonunu yüzde 8 ile sınırladı (önceden yüzde 20); Vietnam ise Grab'in fiyat belirleme yöntemini sorguluyor.",
+  "Grab büyüme için Atome'ye (öde-sonra-öde ve kredi) 1,49 milyar dolar ödedi, ama Taiwan'daki Foodpanda ve Endonezya'daki GoTo birleşmeleri düzenleyiciye takıldı; yatırımcı bu hamlelere de tepki gösterdi."
+ ],
+ "numbers": [
+  {"label": "Uber'in aldığı Grab payı", "value": 27.5, "unit": "%", "context": "2018'de Uber Güneydoğu Asya işini satıp bu oranda Grab hissesi aldı."},
+  {"label": "Singapur fiyat artışı", "value": 10, "unit": "% (10-15 aralığının alt sınırı)", "context": "Uber çıktıktan sonra Grab yaklaşık yüzde 80 pazar payıyla fiyatları yüzde 10-15 artırdı; aralığın alt sınırı alınmıştır."},
+  {"label": "SPAC ile değerleme", "value": 39.6, "unit": "milyar $", "context": "2021'de yatırımcıların Grab'e biçtiği yaklaşık değer."},
+  {"label": "Toplanan kaynak", "value": 4, "unit": "milyar $ (üzerinde)", "context": "BlackRock, Fidelity ve T. Rowe Price'ın katıldığı yatırım turu."},
+  {"label": "Açıklanan ilk yıl zararı", "value": 3.6, "unit": "milyar $", "context": "Bunun 1,7 milyar dolarlık kısmı muhasebe gideri, 353 milyon doları borsaya giriş masrafıydı."},
+  {"label": "Hisse düşüşü (bir yıl içinde)", "value": 70, "unit": "% (üzerinde)", "context": "İlk zarar raporu sonrası; şirket yaklaşık 11 milyar dolar değere indi."},
+  {"label": "2023 işten çıkarma", "value": 1000, "unit": "kişi (yüzde 11)", "context": "Çalışanlara mesai sonrası gönderilen mektupla duyuruldu."},
+  {"label": "Merkez ofis gideri / gelir", "value": 11, "unit": "% (2025)", "context": "2023'te yaklaşık yüzde 17 idi."},
+  {"label": "2025 net kâr", "value": 200, "unit": "milyon $", "context": "3,37 milyar dolar gelir üzerinden."},
+  {"label": "2025 gelir", "value": 3.37, "unit": "milyar $", "context": "Grab'in yıllık geliri."},
+  {"label": "Malezya geliri", "value": 1040, "unit": "milyon $", "context": "En büyük pazar olarak gösteriliyor."},
+  {"label": "Singapur geliri", "value": 727, "unit": "milyon $", "context": "İkinci büyük pazar."},
+  {"label": "Endonezya geliri", "value": 715, "unit": "milyon $", "context": "Üçüncü büyük pazar."},
+  {"label": "2026 ikinci çeyrek geliri", "value": 997, "unit": "milyon $", "context": "Yıllık bazda yüzde 22 artış; yıl tahmini 4,1 milyar doların üzerine çıkarıldı."},
+  {"label": "Çeyrek kâr (Superbank etkisi dahil)", "value": 235, "unit": "milyon $", "context": "Bir yıl önce 20 milyon dolardı."},
+  {"label": "Tek seferlik Superbank kazancı", "value": 307, "unit": "milyon $", "context": "Kontrolü alınca deftere geçen bir defalık kazanç."},
+  {"label": "Çeyrek işletme kârı", "value": 19, "unit": "milyon $", "context": "Tek seferlik kalem çıkarılınca günlük işten kalan kâr."},
+  {"label": "Endonezya komisyon tavanı", "value": 8, "unit": "% (önceden 20)", "context": "Motosiklet yolculuklarında uygulamanın tutabileceği azami pay."},
+  {"label": "Vietnam'da sürücü iddiası", "value": 45, "unit": "% (resmi oran 20-25)", "context": "Sürücülere göre Grab bazı yolculuklarda bu kadar pay alıyor."},
+  {"label": "Atome satın alma bedeli", "value": 1.49, "unit": "milyar $ (yüzde 60 için)", "context": "Kalan payın 2 yıl sonra alınması halinde Atome'nin 4,5 milyar dolar değer biçilebileceği söyleniyor."},
+  {"label": "Hisse kapanışı", "value": 2.74, "unit": "$", "context": "Atome duyurusundan 4 gün sonra, Mayıs 2023'ten beri en düşük seviye."},
+  {"label": "Toplam ceza (dört ülke)", "value": 10, "unit": "milyon $ (altında)", "context": "Videonun iddiası; ayrıntılı rakamlarla tutarlılığı şüpheli (notlara bakın)."}
+ ],
+ "chart": {
+  "type": "hbar",
+  "title": "Grab'in 2025 gelirinin ülkelere göre dağılımı (en büyük üç pazar)",
+  "unit": "milyon $",
+  "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Diğer pazarlar gösterilmediği için bütün toplam değildir.",
+  "data": [
+   {"label": "Malezya", "value": 1040},
+   {"label": "Singapur", "value": 727},
+   {"label": "Endonezya", "value": 715}
+  ]
+ },
+ "diagram": {
+  "type": "flow",
+  "title": "Grab'in yükselişi ve yatırımcıyı korkutan baskılar",
+  "steps": [
+   {"label": "Rakip ile birleşme", "detail": "Uber 2018'de bölgeden çıkıp payı karşılığında işini Grab'e devretti."},
+   {"label": "Pazar gücü ve fiyat artışı", "detail": "Rakipsiz kalan Grab fiyat artırdı; cezalar şirket için küçük kaldı."},
+   {"label": "SPAC ile borsaya giriş", "detail": "2021'de yüksek değerleme ve ilk yıl 3,6 milyar dolar zarar, hissede sert düşüş getirdi."},
+   {"label": "Masraf kısma ve ilk kâr", "detail": "İşten çıkarma ve yapay zekâ ile 2025'te yaklaşık 200 milyon dolar kâr geldi."},
+   {"label": "Kâr kalitesi şüphesi", "detail": "Çeyrek kârının çoğu tek seferlik kazançtı; işletme kârı küçük kaldı."},
+   {"label": "Hükümet baskısı", "detail": "Endonezya komisyonu yüzde 8'e indirdi, Vietnam fiyatlamayı sorguluyor."},
+   {"label": "Kredi ve birleşme arayışı", "detail": "Atome alındı; Taiwan ve Endonezya birleşmeleri engellendi, hisse düştü."}
+  ]
+ },
+ "business_ideas": [
+  {
+   "name": "Sürücü ve kuryeler için gerçek kesinti hesaplama ve itiraz aracı",
+   "insight": "Videoda Vietnam'daki sürücüler resmi oran yüzde 20-25 iken fiilen yüzde 45'e varan kesinti yaşadıklarını söylüyor; yani platformun ilan ettiği komisyon ile gerçek kesinti ayrışabiliyor.",
+   "problem": "Platform sürücü ve kuryeleri, yolculuk başına gerçekte ne kadar kesinti yapıldığını bilmiyor; haftalık ödeme dökümleri karmaşık ve karşılaştırılması zor.",
+   "solution": "Sürücünün kendi ödeme dökümünü (ekran görüntüsü veya dışa aktarım) yükleyip her teslimatta ilan edilen oran ile fiili kesinti farkını gösteren, anormal kesintileri işaretleyen ve itiraz metni üreten bir mobil uygulama; toplulaştırılmış veri sendika ve kamu kurumlarına rapor olarak sunulur.",
+   "target": "Türkiye'de yemek ve paket teslimat kuryeleri, ride-hailing ve taksi sürücüleri; ikinci aşamada sendikalar ve araştırmacılar",
+   "revenue_model": "Bireylere ücretsiz temel sürüm, kuryeler için küçük aylık abonelik; sendika, belediye ve akademi için toplulaştırılmış rapor lisansı",
+   "first_step": "20-30 kuryenin haftalık ödeme dökümünü (kimlik bilgisi silinmiş) toplayıp ilan edilen oran ile fiili kesinti arasında fark çıkıp çıkmadığını elle hesaplamak.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de milyonlarca kurye ve sürücü var, platform sayısı da çok; Türkçe arayüz ve WhatsApp üzerinden döküm toplama başlangıç için yeterli.",
+   "risks": "Platformların kullanım şartları ve kişisel veri (KVKK) kuralları; dökümler çoğu zaman yalnızca uygulamada görünüyor, veri alma yöntemi kırılgan olabilir; yanlış hesap itibar riski taşır.",
+   "originality": 3,
+   "problem_solving": 4,
+   "score_note": "Gelir takip uygulamaları var ama ilan edilen oran ile fiili kesinti farkına odaklanan bir araç yaygın değil; sorun videoda tek kaynaklı bir iddiaya dayanıyor, kuryeler için ise gerçek ve sık.",
+   "similar": []
+  },
+  {
+   "name": "Kâr kalitesi: tek seferlik kalemleri ayıklayan çeyrek sonuç özeti",
+   "insight": "Videoda Grab'in çeyrek kârı 235 milyon dolar görünürken 307 milyon dolarlık defalık kazanç çıkarılınca işletme kârı 19 milyon dolara iniyor.",
+   "problem": "Bireysel yatırımcı manşet kâra bakıp hisse alıyor; tek seferlik kazanç ve zararlar asıl işin gücünü gizliyor.",
+   "solution": "Borsa şirketlerinin çeyrek sonuçlarında manşet kâr ile tekrarlayan işletme kârı arasındaki farkı, tek seferlik kalemleri ayrı gösteren sade Türkçe bir bülten veya sayfa.",
+   "target": "Bireysel yatırımcılar ve kendi yatırım kararını veren girişimciler",
+   "revenue_model": "Ücretsiz özet, ayrıntılı rapor için abonelik",
+   "first_step": "Borsa İstanbul'dan 10 şirketin son iki çeyrek sonucunu seçip manşet kâr ile ayıklanmış kârı yan yana koyan örnek rapor hazırlamak ve 50 yatırımcıdan geri bildirim istemek.",
+   "capital": "Düşük",
+   "difficulty": 3,
+   "turkey_angle": "Türkiye'de enflasyon muhasebesi ve parasal kazanç kalemleri kâr okumayı zaten zorlaştırıyor; bu nedenle yerel talep güçlü olabilir. Yatırım tavsiyesi vermemeye dikkat edilmeli.",
+   "risks": "Sermaye piyasası mevzuatı açısından yatırım tavsiyesi sınırı; veri kaynağı ve ayıklama kuralları hatalıysa itibar kaybı; benzer araçlar ve bültenler var.",
+   "originality": 2,
+   "problem_solving": 3,
+   "score_note": "Finansal analiz bültenleri çok yaygın; fark yalnızca tek seferlik kalem odağı, etkisi bilgi düzeyinde.",
+   "similar": []
+  },
+  {
+   "name": "Pazar gücü sonrası fiyat artışı izleme panosu",
+   "insight": "Singapur'daki rekabet kurumu Uber çıktıktan sonra Grab'in fiyatları yüzde 10-15 artırdığını tespit etti; birleşme sonrası fiyat davranışı bir veri olarak izlenebilir.",
+   "problem": "Büyük birleşme ve devralmalardan sonra fiyatlar yükselse de tüketici ve küçük işletme bunu zamanında ölçemiyor, düzenleyici yavaş kalıyor.",
+   "solution": "Seçilen sektörlerde (ör. teslimat, yolculuk, market) uygulama fiyatlarını düzenli kaydedip birleşme tarihine göre fiyat değişimini gösteren bir izleme panosu.",
+   "target": "Tüketici dernekleri, rekabet hukuku büroları, gazeteciler ve akademisyenler",
+   "revenue_model": "Kurumsal abonelik ve özel rapor",
+   "first_step": "Tek bir şehirde 3 teslimat uygulamasında 20 standart sepet fiyatını iki hafta boyunca günde bir kez kaydedip değişkenliği göstermek.",
+   "capital": "Orta",
+   "difficulty": 4,
+   "turkey_angle": "Türkiye'de teslimat ve market uygulamalarında yoğunlaşma tartışması sürüyor; Rekabet Kurumu ve tüketici kuruluşları potansiyel alıcı olabilir.",
+   "risks": "Uygulamalardan otomatik veri toplama kullanım şartlarını ihlal edebilir; fiyat farkı tek başına piyasa gücünü kanıtlamaz; ödeme yapan alıcı belirsiz.",
+   "originality": 3,
+   "problem_solving": 2,
+   "score_note": "Fiyat izleme araçları var ama birleşme sonrası etkiye odaklanan kamu yararı aracı az; alıcı ve bütçe belirsiz.",
+   "similar": []
+  }
+ ],
+ "skeptic_notes": [
+  "Toplam ceza rakamı tutarsız: videoda Singapur'da 9,5 milyon dolar ve Filipinler'de yaklaşık 800 bin dolar ceza sayılıyor (toplam 10 milyon doları aşıyor), buna rağmen dört ülkede toplam cezanın 10 milyon doların altında olduğu söyleniyor; Malezya ve Endonezya cezaları iptal edilmiş.",
+  "Malezya'nın en büyük gelir pazarı olduğu iddiası şaşırtıcı; videonun kendisi Singapur'u beklenen ana kaynak olarak sunuyor. Rakamlar tek kaynaklı ve doğrulanmadı.",
+  "Kâr ve zarar rakamlarında (235 milyon dolar çeyrek kârı, 307 milyon dolar tek seferlik kazanç, 19 milyon dolar işletme kârı) çıkarma sonucu birbiriyle tam uyuşmuyor; altyazıdaki sayı hatası olasılığı var.",
+  "'Yaklaşık 40 milyar dolara borsaya giriş' ile 'şu an üçte birinden az değerde' anlatımı hisse fiyatı kapanışı (2,74 dolar) ile birlikte okunmalı; hisse bölünmesi veya pay sayısı farkı açıklanmıyor.",
+  "Vietnam'daki yüzde 45 kesinti iddiası sürücülerin sözüne dayanıyor, düzenleyici kanıtı videoda yok.",
+  "Anlatıcı Grab'in birleşme sonrası fiyat artışını çok kesin yorumluyor; Singapur kurumunun ceza gerekçesi (fiyat artışı ve münhasırlık sözleşmeleri) ayrıntısıyla gösterilmiyor.",
+  "Videonun sonunda ve ortasında Statrys bülteni için tanıtım var; kanalın kendi hizmetlerini öne çıkarması anlatıyı etkileyebilir.",
+  "Otomatik altyazı bazı yerleri bozmuş ('N app wallet', 'Gojek owned by a group' vb.); 'finans' ile ilgili sayılar mümkün olduğunca bağlamdan doğru okundu."
+ ]
+}
