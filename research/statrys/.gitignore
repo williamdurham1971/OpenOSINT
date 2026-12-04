@@ -4,3 +4,4 @@ site/.print.html
 *.pdf
 .pass1.pdf
 .toc_pages.json
+node_modules/

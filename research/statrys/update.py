@@ -14,7 +14,20 @@ RETRY_DAYS = 3  # captions can appear a while after upload; retry before giving 
 
 
 def ytdlp(*args):
-    return subprocess.run(["yt-dlp", *args], capture_output=True, text=True).stdout
+    # yt-dlp komutu yoksa bu Python'un modülünü kullan (Mac'teki yerel görev)
+    import shutil
+    cmd = ["yt-dlp"] if shutil.which("yt-dlp") else [sys.executable, "-m", "yt_dlp"]
+    return subprocess.run([*cmd, "--no-update", *args], capture_output=True, text=True).stdout
+
+
+def transcript_api(vid):
+    """yt-dlp altyazısı YouTube'un 429 engeline takılınca yedek yol (youtube-transcript-api)."""
+    try:
+        from youtube_transcript_api import YouTubeTranscriptApi
+        parts = YouTubeTranscriptApi().fetch(vid, languages=["en", "en-US", "en-GB"])
+        return " ".join(p.text.replace("\n", " ") for p in parts).strip()
+    except Exception:
+        return ""
 
 
 def vtt_to_text(path):
@@ -44,11 +57,15 @@ def fetch(vid):
     # prefer the original-language auto track, then plain "en"
     vtts = sorted(RAW.glob(stem + ".*.vtt"), key=lambda p: (".en-orig" not in p.name, ".en." not in p.name))
     text = vtt_to_text(vtts[0]) if vtts else ""
+    sub_file = vtts[0].name if vtts else None
+    if not text:
+        text = transcript_api(vid)
+        sub_file = "youtube-transcript-api" if text else None
     if text:
         (TXT / f"{stem}.txt").write_text(text)
     return {"id": vid, "date": meta.get("upload_date"), "title": meta.get("title"),
             "duration": meta.get("duration"), "views": meta.get("view_count"),
-            "words": len(text.split()), "sub_file": vtts[0].name if vtts else None}
+            "words": len(text.split()), "sub_file": sub_file}
 
 
 def main():

@@ -7,7 +7,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PW_MODULE || "playwright");
 const [url, out, tocJson] = process.argv.slice(2);
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {});
 const page = await browser.newPage({ colorScheme: "light", viewport: { width: 794, height: 1123 } });
 const errors = [];
 page.on("pageerror", e => errors.push(String(e)));
