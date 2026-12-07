@@ -1,7 +1,7 @@
-lab_trend_4h       ema_trend:fast=24,slow=200         4h  equity    975.13  buy&hold    575.79  position FLAT  trades 2  alerts 8  (last bar 2026-12-07 04:00)
-lab_donchian_1h    donchian:n=24                     60m  equity    892.83  buy&hold    575.79  position LONG  trades 19  alerts 17  (last bar 2026-12-07 07:00)
-lab_patterns_1h    pattern_all:mult10=30,hold=72     60m  equity    899.95  buy&hold    575.79  position FLAT  trades 14  alerts 17  (last bar 2026-12-07 07:00)
-lab_symtri_1h      pattern_symtri:mult10=50,hold=72  60m  equity   1002.08  buy&hold    575.79  position FLAT  trades 2  alerts 17  (last bar 2026-12-07 07:00)
-lab_wedge_4h       pattern_fw:mult10=30,hold=72       4h  equity    945.62  buy&hold    569.27  position FLAT  trades 2  alerts 8  (last bar 2026-12-07 04:00)
-lab_multi10_4h     ema_trend 10 coins, vol-sized      4h  equity    984.73  buy&hold    613.91  position LONG 0/10 (-)  trades 6  alerts 43  (last bar 2026-12-07 04:00)
-TOTAL              start 6000.00  cash 4807.51  invested 892.83  equity 5700.34  P&L -299.66 (-4.99%)  buy&hold P&L -2513.66
+lab_trend_4h       ema_trend:fast=24,slow=200         4h  equity    975.13  buy&hold    572.49  position FLAT  trades 2  alerts 8  (last bar 2026-12-07 08:00)
+lab_donchian_1h    donchian:n=24                     60m  equity    874.23  buy&hold    563.79  position LONG  trades 19  alerts 17  (last bar 2026-12-07 12:00)
+lab_patterns_1h    pattern_all:mult10=30,hold=72     60m  equity    899.95  buy&hold    563.79  position FLAT  trades 14  alerts 17  (last bar 2026-12-07 12:00)
+lab_symtri_1h      pattern_symtri:mult10=50,hold=72  60m  equity   1002.08  buy&hold    563.79  position FLAT  trades 2  alerts 17  (last bar 2026-12-07 12:00)
+lab_wedge_4h       pattern_fw:mult10=30,hold=72       4h  equity    945.62  buy&hold    566.02  position FLAT  trades 2  alerts 8  (last bar 2026-12-07 08:00)
+lab_multi10_4h     ema_trend 10 coins, vol-sized      4h  equity    984.73  buy&hold    613.82  position LONG 0/10 (-)  trades 6  alerts 43  (last bar 2026-12-07 08:00)
+TOTAL              start 6000.00  cash 4807.51  invested 874.23  equity 5681.74  P&L -318.26 (-5.30%)  buy&hold P&L -2556.30
