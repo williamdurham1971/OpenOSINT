@@ -183,6 +183,7 @@ dl.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-si
 
   <!-- ================= CLUB VIEW ================= -->
   <section id="view-club">
+    <div class="chips" id="clubFilter" role="group" aria-label="Kulüp filtresi" style="margin-bottom:8px"></div>
     <div class="chips" id="clubChips"></div>
     <div id="clubHero" class="hero"></div>
     <div class="grid g21">
@@ -266,7 +267,7 @@ dl.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-si
         </svg>
         <figcaption>Veri iki dosya türünde toplanır, motor sekiz boyutta puanlar; siyasi ve sosyal bağlam puana girmez, insan incelemesine gider.</figcaption></figure>
       </div>
-      <div class="card"><h3>Karşılıklı eşleşme matrisi</h3><p class="sub">Oyuncu kulübün ilk 5 adayında <em>ve</em> kulüp oyuncunun ilk 5 kulübünde. Renk puanı gösterir; hücreye gelin, tıklayın.</p><div class="heat" id="heat"></div><div class="legend" id="heatLegend"></div></div>
+      <div class="card"><h3>Karşılıklı eşleşme matrisi</h3><p class="sub">Oyuncu kulübün ilk 5 adayında <em>ve</em> kulüp oyuncunun ilk 5 kulübünde. Renk puanı gösterir; hücreye gelin, tıklayın.</p><div class="row" style="margin-bottom:8px"><select class="search" id="heatLeague" aria-label="Isı haritası lig filtresi" style="width:auto;max-width:100%"></select></div><div class="heat" id="heat"></div><div class="legend" id="heatLegend"></div></div>
     </div>
     <div class="grid g2">
       <div class="card"><h3>Hofstede 5-D keşfi</h3><p class="sub">İki ülke seçin. Mesafe: Kogut-Singh; puan = 100 − 22 × mesafe (taban 5).</p>
@@ -285,13 +286,17 @@ dl.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-si
       <div class="card"><h3>Doğrulama bekliyor</h3><p class="sub">Oyuncu dosyası ile kulüp dosyası çelişiyor (ör. oyuncu kulübün kadrosunda yok). Bir insan kaynakla çözene kadar açık kalır; motor bu kayıtları değiştirmez. Kaynak: <code>data/conflicts.json</code>.</p><div id="conflictList"></div></div>
       <div class="card"><h3>Uyum (FIFA FFAR)</h3><div id="complianceCard"></div></div>
     </div>
-    <div class="card" style="margin-top:16px"><h3>Veri durumu: 36 kulüp</h3><p class="sub">Güven etiketi, kadro büyüklüğü, kaynak sayısı. Kadrosu 0 olan dosyalar şema-tamam iskelettir; araştırma bütçesi ve proxy engeli nedeniyle henüz doldurulmadı.</p><div id="statusChart"></div><div class="tw" id="statusTable"></div></div>
+    <div class="card" style="margin-top:16px"><h3>Veri durumu: <span id="statusClubCount"></span> kulüp</h3><p class="sub">Güven etiketi, kadro büyüklüğü, kaynak sayısı. Kadrosu 0 olan dosyalar şema-tamam iskelettir; araştırma bütçesi ve proxy engeli nedeniyle henüz doldurulmadı.</p><div id="statusChart"></div><div class="tw" id="statusTable"></div></div>
   </section>
 </main>
 
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const D = JSON.parse(document.getElementById('data').textContent);
+if (D.m) { D.m.forEach(r => (r.dimensions||[]).forEach(d => { if (typeof d.explanation === 'number') d.explanation = D.x[d.explanation]; }));
+  Object.values(D.clubs).forEach(c => { Object.keys(c.recs||{}).forEach(k => { c.recs[k] = c.recs[k].map(i => typeof i === 'number' ? D.m[i] : i); }); });
+  Object.values(D.players).forEach(p => { p.clubs = (p.clubs||[]).map(i => typeof i === 'number' ? D.m[i] : i); });
+  D.mutual = D.mutual.map(i => typeof i === 'number' ? D.m[i] : i); }
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const na = v => (v === null || v === undefined || v === '' ? '—' : v);
@@ -302,6 +307,7 @@ const tag = c => `<span class="tag ${esc(c)}">${esc(c)}</span>`;
 const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 document.getElementById('playerCountNotice').textContent = Object.keys(D.players).length;
 document.getElementById('clubCountNotice').textContent = Object.keys(D.clubs).length;
+document.getElementById('statusClubCount').textContent = Object.keys(D.clubs).length;
 
 // ---- tooltip
 const tip = $('#tip');
@@ -374,8 +380,22 @@ function matchDetail(r, title, sub){
 
 // =========================== CLUB VIEW ===========================
 const clubIds = Object.keys(D.clubs).sort((a,b)=>((D.clubs[a].pot||9)-(D.clubs[b].pot||9))||D.clubs[a].name.localeCompare(D.clubs[b].name));
-const usableIds = D.usable.slice().sort((a,b)=>(D.clubs[a].pot-D.clubs[b].pot)||D.clubs[a].name.localeCompare(D.clubs[b].name));
-$('#clubChips').innerHTML = [1,2,3,4].map(pot=>`<span class="lbl">Pot ${pot}</span>`+clubIds.filter(id=>D.clubs[id].pot===pot).map(id=>`<button class="chip" data-id="${id}" aria-selected="false" style="${D.clubs[id].usable?'':'opacity:.65'}" title="${D.clubs[id].usable?'':'veri toplanıyor'}"><span class="dot ${esc(D.clubs[id].confidence)}"></span>${esc(D.clubs[id].short)}</button>`).join('')).join('<span style="flex-basis:100%;height:0"></span>');
+const usableIds = D.usable.slice().sort((a,b)=>(D.clubs[a].tier-D.clubs[b].tier)||D.clubs[a].name.localeCompare(D.clubs[b].name));
+let curClub=null;
+const LEAGUES=[...new Set(clubIds.map(id=>D.clubs[id].league).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+let clubFilter=store.get('clubFilter')||'ucl'; if(clubFilter!=='ucl'&&clubFilter!=='all'&&!LEAGUES.includes(clubFilter)) clubFilter='ucl';
+const uclCount=clubIds.filter(id=>D.clubs[id].ucl).length;
+function chipBtn(id){ const c=D.clubs[id]; return `<button class="chip" data-id="${id}" aria-selected="${id===curClub}" style="${c.usable?'':'opacity:.65'}" title="${c.usable?'':'veri toplanıyor'}"><span class="dot ${esc(c.confidence)}"></span>${esc(c.short)}</button>`; }
+function renderClubChips(){
+  $('#clubFilter').innerHTML=`<span class="lbl">Göster</span><button class="chip" data-f="ucl" aria-selected="${clubFilter==='ucl'}">UCL 2026/27 (${uclCount})</button><button class="chip" data-f="all" aria-selected="${clubFilter==='all'}">Tüm kulüpler (${clubIds.length})</button><select class="search" id="leagueSel" aria-label="Lige göre filtrele" style="width:auto;max-width:100%"><option value="">Lige göre…</option>${LEAGUES.map(l=>`<option value="${esc(l)}"${l===clubFilter?' selected':''}>${esc(l)} (${clubIds.filter(id=>D.clubs[id].league===l).length})</option>`).join('')}</select>`;
+  const br='<span style="flex-basis:100%;height:0"></span>'; let html;
+  if(clubFilter==='ucl') html=[1,2,3,4].map(pot=>`<span class="lbl">Pot ${pot}</span>`+clubIds.filter(id=>D.clubs[id].ucl&&D.clubs[id].pot===pot).map(chipBtn).join('')).join(br);
+  else { const ls=clubFilter==='all'?LEAGUES:[clubFilter]; html=ls.map(l=>`<span class="lbl">${esc(l)}</span>`+clubIds.filter(id=>D.clubs[id].league===l).sort((a,b)=>(D.clubs[a].tier-D.clubs[b].tier)||D.clubs[a].name.localeCompare(D.clubs[b].name)).map(chipBtn).join('')).join(br); }
+  $('#clubChips').innerHTML=html||'<span class="empty">Bu filtrede kulüp yok.</span>';
+}
+renderClubChips();
+$('#clubFilter').addEventListener('click', e=>{ const b=e.target.closest('.chip'); if(!b) return; clubFilter=b.dataset.f; store.set('clubFilter',clubFilter); renderClubChips(); });
+$('#clubFilter').addEventListener('change', e=>{ if(e.target.id!=='leagueSel'||!e.target.value) return; clubFilter=e.target.value; store.set('clubFilter',clubFilter); renderClubChips(); });
 $('#clubChips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) showClub(b.dataset.id); });
 
 function squadDotPlot(c){
@@ -403,14 +423,13 @@ function contractBars(c){
   s+='</svg>'; if(unknown) s+=`<p class="sub" style="margin-top:6px">${unknown} oyuncunun sözleşme yılı kaynaklarda doğrulanamadı.</p>`;
   return s+'<div class="legend"><span><i style="background:var(--accent)"></i>2027: kaldıraç yılı</span><span><i style="background:var(--steel)"></i>diğer</span></div>';
 }
-let curClub=null;
 function showClub(id){
   curClub=id; store.set('club',id); const c=D.clubs[id], L=c.last||{};
   document.querySelectorAll('#clubChips .chip').forEach(b=>b.setAttribute('aria-selected', b.dataset.id===id));
   const eu=(L.ucl_result||'').split('(')[0].trim();
   c.id=id;
-  $('#clubHero').innerHTML=`<div style="display:flex;gap:16px;align-items:flex-start">${crest(id)}<div><span class="ribbon">Kulüp dosyası</span><h2 style="margin-top:6px">${esc(c.name)}</h2><p class="meta">${esc(c.league)} · Pot ${c.pot} · Teknik direktör <b>${na(c.coach)}</b> · Sistem ${na(c.formation)} · ${tag(c.confidence)} ${freshTag(c.fresh)}</p>
-    <p class="meta"><b>ŞL 26/27</b> İç: ${(c.opp_home||[]).map(esc).join(', ')||'—'} · Dış: ${(c.opp_away||[]).map(esc).join(', ')||'—'}</p>
+  $('#clubHero').innerHTML=`<div style="display:flex;gap:16px;align-items:flex-start">${crest(id)}<div><span class="ribbon">Kulüp dosyası</span><h2 style="margin-top:6px">${esc(c.name)}</h2><p class="meta">${esc(c.league)} · ${c.ucl?'Pot '+c.pot:"UCL 2026/27'de değil"} · Tier ${na(c.tier)} · Teknik direktör <b>${na(c.coach)}</b> · Sistem ${na(c.formation)} · ${tag(c.confidence)} ${freshTag(c.fresh)}</p>
+    <p class="meta"><b>ŞL 26/27</b> ${c.ucl?`İç: ${(c.opp_home||[]).map(esc).join(', ')||'—'} · Dış: ${(c.opp_away||[]).map(esc).join(', ')||'—'}`:"UCL 2026/27'de değil"}</p>
     <p class="meta">${c.style.map(esc).join(' · ')}</p></div></div>
     <div class="tiles"><div class="tile"><b>${na(L.league_position)}</b><span>lig sırası 25/26</span></div><div class="tile"><b>${na(L.points)}</b><span>puan</span></div><div class="tile"><b>${na(L.won)}-${na(L.drawn)}-${na(L.lost)}</b><span>G-B-M</span></div><div class="tile"><b>${na(L.goals_for)}/${na(L.goals_against)}</b><span>atılan/yenilen</span></div><div class="tile"><b style="font-size:14px;line-height:1.3">${esc(eu||'—')}</b><span>Avrupa 25/26</span></div><div class="tile"><b style="font-size:14px;line-height:1.3">${L.top_scorer?esc(L.top_scorer.name)+' '+na(L.top_scorer.goals):'—'}</b><span>gol kralı</span></div></div>`;
   $('#squadDot').innerHTML=squadDotPlot(c); $('#contractBars').innerHTML=contractBars(c);
@@ -426,7 +445,7 @@ function showClub(id){
   $('#identity').innerHTML=`<p style="max-width:80ch;margin:0 0 8px">${esc(c.playing_style)}</p>${c.principles.length?`<p class="sub">Prensipler: ${c.principles.map(esc).join(' · ')}</p>`:''}<p class="sub" style="max-width:80ch">${esc(c.character)}</p>${win.length?`<details><summary>Yaz 2026 penceresi (${win.length})</summary><ul class="plain" style="font-size:14px">${win.join('')}</ul></details>`:''}<details><summary>Veri notu ve kaynaklar (${c.sources.length})</summary><p class="sub">${esc(c.notes)}</p><ul class="plain" style="font-size:11.5px;word-break:break-all">${c.sources.map(s=>`<li><a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join('')}</ul></details>`;
   $('#squadTable').innerHTML=`<table><tr><th>Oyuncu</th><th>Poz</th><th class="num">Yaş</th><th>Uyruk</th><th class="num">Sözl.</th><th>Rol</th><th class="num">Maç</th><th class="num">G</th><th class="num">A</th></tr>${c.squad.map(p=>`<tr><td>${esc(p.name)}${p.inj?' <span class="tag low">sakat</span>':''}</td><td>${esc(p.pos)}</td><td class="num">${na(p.age)}</td><td>${na(p.nat)}</td><td class="num">${na(p.contract)}</td><td>${na(p.role)}</td><td class="num">${na(p.apps)}</td><td class="num">${na(p.g)}</td><td class="num">${na(p.a)}</td></tr>`).join('')}</table>`;
   const first=$('#needs .cand'); if(first) selectCand(first.dataset.pid, first.dataset.pos); else $('#clubDetail').innerHTML=`<h3>Eşleşme analizi</h3><p class="empty">${c.usable?'Bu kulüp için havuzda aday yok.':'Bu kulübün dosyası henüz araştırma aşamasında: kadro ve ihtiyaçlar doğrulanmadan motor öneri üretmez.'}</p><p class="sub">${esc((c.notes||'').slice(0,400))}</p>`;
-  if(!c.needs.length){ const known = 'Veri toplanıyor. Bilinenler: Pot ' + c.pot + ((c.opp_home||[]).length ? ', kura rakipleri' : '') + '. Kaynak sayısı ' + c.sources.length + '.'; $('#needs').innerHTML='<p class="empty">' + (c.usable ? 'Kulüp dosyasında tanımlı ihtiyaç yok.' : known) + '</p>'; }
+  if(!c.needs.length){ const known = 'Veri toplanıyor. Bilinenler: ' + (c.ucl ? 'Pot ' + c.pot : "UCL 2026/27'de değil") + ((c.opp_home||[]).length ? ', kura rakipleri' : '') + '. Kaynak sayısı ' + c.sources.length + '.'; $('#needs').innerHTML='<p class="empty">' + (c.usable ? 'Kulüp dosyasında tanımlı ihtiyaç yok.' : known) + '</p>'; }
   bindTips($('#view-club'));
 }
 function selectCand(pid,pos){
@@ -597,7 +616,19 @@ function drawCompliance(){
 function drawAgent(){ if(agentDrawn) return; agentDrawn=true;
   drawBacktest(); drawConflicts(); drawCompliance();
   // heatmap
-  const cols=usableIds; const rowsMap={}; D.mutual.forEach(r=>{ (rowsMap[r.player_id]=rowsMap[r.player_id]||{})[r.club_id]=r; });
+  drawHeat(); $('#heatLeague').addEventListener('change',drawHeat);
+  drawHofstedeEtc();
+}
+function drawHeat(){
+  const sel=$('#heatLeague'); const prev=sel.value||'top';
+  const withMutual=usableIds.filter(id=>D.mutual.some(r=>r.club_id===id));
+  const hl=[...new Set(withMutual.map(id=>D.clubs[id].league).filter(Boolean))].sort();
+  if(!sel.options.length) sel.innerHTML=`<option value="top">En çok eşleşen 20 kulüp</option><option value="ucl">UCL 2026/27</option>`+hl.map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join('');
+  sel.value=prev;
+  const cnt=id=>D.mutual.filter(r=>r.club_id===id).length;
+  let cols = prev==='top' ? withMutual.slice().sort((a,b)=>cnt(b)-cnt(a)||(D.clubs[a].tier-D.clubs[b].tier)).slice(0,20) : prev==='ucl' ? withMutual.filter(id=>D.clubs[id].ucl) : withMutual.filter(id=>D.clubs[id].league===prev);
+  const rowsMap={}; D.mutual.filter(r=>cols.includes(r.club_id)).forEach(r=>{ (rowsMap[r.player_id]=rowsMap[r.player_id]||{})[r.club_id]=r; });
+  if(!cols.length){ $('#heat').innerHTML='<p class="empty">Bu filtrede karşılıklı eşleşme yok.</p>'; return; }
   const rows=Object.keys(rowsMap).sort((a,b)=>Math.max(...Object.values(rowsMap[b]).map(r=>r.total))-Math.max(...Object.values(rowsMap[a]).map(r=>r.total)));
   const cw=40, rh=26, L=150, T=72; const W=L+cols.length*cw+10, H=T+rows.length*rh+10;
   const col=v=>{ const t=Math.max(0,Math.min(1,(v-60)/40)); return `color-mix(in oklab, var(--surface-2), var(--accent) ${Math.round(8+t*62)}%)`; };
@@ -607,6 +638,9 @@ function drawAgent(){ if(agentDrawn) return; agentDrawn=true;
     cols.forEach((c,j)=>{ const r=rowsMap[pid][c]; if(r){ s+=`<rect class="hm" data-pid="${pid}" data-cid="${c}" x="${L+j*cw+1}" y="${T+i*rh+1}" width="${cw-2}" height="${rh-2}" rx="4" fill="${col(r.total)}" style="cursor:pointer" tabindex="0" data-tip="<b>${esc(r.player_name)} → ${esc(r.club_name)}: ${r.total.toFixed(1)}</b>${VERD[r.verdict]} · ${r.position} · güven ${r.confidence}"/><text x="${L+j*cw+cw/2}" y="${T+i*rh+rh/2+4}" font-size="10.5" text-anchor="middle" class="mono" fill="var(--ink)">${r.total.toFixed(0)}</text>`; } else s+=`<rect x="${L+j*cw+1}" y="${T+i*rh+1}" width="${cw-2}" height="${rh-2}" rx="4" fill="var(--panel2)"/>`; }); });
   $('#heat').innerHTML=s+'</svg>'; $('#heatLegend').innerHTML=`<span><i style="background:${col(60)}"></i>60</span><span><i style="background:${col(75)}"></i>75</span><span><i style="background:${col(90)}"></i>90+</span><span>boş = karşılıklı değil</span>`;
   document.querySelectorAll('#heat .hm').forEach(el=>{ const go=()=>{ setRole('player'); showPlayer(el.dataset.pid, el.dataset.cid); window.scrollTo({top:0}); }; el.addEventListener('click',go); el.addEventListener('keydown',e=>{if(e.key==='Enter'){go();}}); });
+  bindTips($('#heat'));
+}
+function drawHofstedeEtc(){
   // hofstede explorer
   const H_=D.hofstede.countries; const HD=['pdi','idv','mas','uai','lto']; const HL={pdi:'Güç Mesafesi',idv:'Bireycilik',mas:'Erillik',uai:'Belirsizlikten Kaçınma',lto:'Uzun Vadeli Yönelim'};
   const READ={pdi:['aşina kültür daha hiyerarşik: daha yatay hoca-oyuncu ilişkisi ve öz-yönetim beklentisi','kulüp kültürü daha hiyerarşik: tepeden inme hoca, açık itiraza az alan'],idv:['oyuncu daha bireyci kültürden: kulüp ortamı daha grup odaklı','oyuncu daha kolektivist kültürden: kulüp ortamı daha bireyci, otomatik grup desteği az'],mas:['aşina kültür daha rekabet odaklı: soyunma odası daha yumuşak gelebilir','kulüp kültürü daha rekabet odaklı: daha sert performans kültürü ve medya'],uai:['aşina kültür belirsizliğe az toleranslı: gevşek yapılar huzursuz edebilir','kulüp kültürü belirsizlikten çok kaçınır: daha çok kural ve sabit rutin'],lto:['aşina kültür daha uzun vadeli: piyasa anlık sonuca değer verir','kulüp kültürü daha uzun vadeli: sabır ve gelişim yolu öncelikli']};
@@ -634,7 +668,7 @@ function drawAgent(){ if(agentDrawn) return; agentDrawn=true;
   [0,15,max2].forEach(v=>{ const y=T2+ph2-v/max2*ph2; s2+=`<line x1="${L2}" y1="${y}" x2="${L2+pw2}" y2="${y}" stroke="${v===15?'var(--accent)':'var(--grid)'}" stroke-dasharray="${v===15?'4 3':''}"/><text x="${L2-6}" y="${y+4}" font-size="10" text-anchor="end" class="mono">${v}</text>`; });
   st.forEach((c,i)=>{ const h=c.squad_size/max2*ph2; const ok=D.usable.includes(c.club_id); s2+=`<rect x="${L2+i*bw2+bw2*0.15}" y="${T2+ph2-h}" width="${bw2*0.7}" height="${Math.max(h,1)}" rx="2" fill="${ok?'var(--steel)':'var(--ink3)'}" fill-opacity="${ok?1:.4}" tabindex="0" data-tip="<b>${esc(c.club_id)}</b>güven ${c.confidence} · kadro ${c.squad_size} · ihtiyaç ${c.needs} · kaynak ${c.sources}<br>${esc((c.notes||'').slice(0,200))}"/><text transform="translate(${L2+i*bw2+bw2/2},${T2+ph2+6}) rotate(55)" font-size="9.5" text-anchor="start" class="mono">${esc(c.club_id.replace(/_/g,' ').slice(0,16))}</text>`; });
   $('#statusChart').innerHTML=s2+'</svg><div class="legend"><span><i style="background:var(--steel)"></i>eşleştirmeye uygun</span><span><i style="background:var(--ink3);opacity:.4"></i>eksik / iskelet</span><span>kesik çizgi: 15 oyuncu eşiği</span></div>';
-  $('#statusTable').innerHTML=`<table><tr><th>Kulüp</th><th class="num">Pot</th><th>Güven</th><th>Hoca</th><th class="num">Kadro</th><th class="num">İhtiyaç</th><th class="num">Rakip</th><th class="num">Kaynak</th></tr>${st.map(c=>`<tr><td>${esc(c.club_id)}</td><td class="num">${na(c.pot)}</td><td>${tag(c.confidence)}</td><td>${na(c.coach)}</td><td class="num">${c.squad_size}</td><td class="num">${c.needs}</td><td class="num">${c.opponents}</td><td class="num">${c.sources}</td></tr>`).join('')}</table>`;
+  $('#statusTable').innerHTML=`<table><tr><th>Kulüp</th><th class="num">Pot</th><th class="num">Tier</th><th>Güven</th><th>Hoca</th><th class="num">Kadro</th><th class="num">İhtiyaç</th><th class="num">Rakip</th><th class="num">Kaynak</th></tr>${st.map(c=>`<tr><td>${esc(c.club_id)}</td><td class="num">${na(c.pot)}</td><td class="num">${na(D.clubs[c.club_id]?.tier)}</td><td>${tag(c.confidence)}</td><td>${na(c.coach)}</td><td class="num">${c.squad_size}</td><td class="num">${c.needs}</td><td class="num">${c.opponents}</td><td class="num">${c.sources}</td></tr>`).join('')}</table>`;
   bindTips($('#view-agent'));
 }
 

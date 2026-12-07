@@ -15,9 +15,11 @@ def _fmt(v, suffix: str = "") -> str:
 
 def club_dossier(club: Club, engine: MatchEngine, per_need: int = 3) -> str:
     ls = club.last_season
-    lines = [f"# {club.name} — 2026/27 UCL dossier", ""]
+    title = "2026/27 UCL dossier" if club.in_ucl else "2026/27 club dossier"
+    lines = [f"# {club.name} — {title}", ""]
+    ucl_part = f"Pot {club.pot}" if club.pot else "UCL 2026/27'de değil"
     lines.append(
-        f"**{club.league} ({club.country}) · Pot {club.pot} · Coach: {club.coach_name or 'n/a'}"
+        f"**{club.league} ({club.country}) · {ucl_part} · Tier {club.spending_tier()} · Coach: {club.coach_name or 'n/a'}"
         f" · System: {club.formation or 'n/a'}**  "
     )
     lines.append(f"Data confidence: `{club.confidence}` · as of {club.as_of}")

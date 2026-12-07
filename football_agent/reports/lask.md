@@ -1,6 +1,6 @@
 # LASK — 2026/27 UCL dossier
 
-**Austrian Bundesliga (AUT) · Pot 4 · Coach: Dietmar Kühbauer · System: n/a**  
+**Austrian Bundesliga (AUT) · Pot 4 · Tier 4 · Coach: Dietmar Kühbauer · System: n/a**  
 Data confidence: `medium` · as of 2026-09-02
 > Coach, table line (note: Austrian Meistergruppe points are halved after the regular season, hence 39 pts), cup and UCL opponents verified. Squad: forwards (Maksimov, Adeniran, Usor, Kane, Kačavenda), Mbuyamba, Bello and summer arrivals confirmed by snippets; Lawal, Ziereis, Luckeneder, Michorl, Horvath, Ljubić carried from 2025/26 and NOT re-verified for 2026/27. Positions of Tornich/Smakaj/Teixeira are best-effort. Fees, ages, shirt numbers, per-player stats, top scorer and formation unavailable (data sites blocked). Mbuyamba joined Jan 2026 (winter), listed in squad only.
 

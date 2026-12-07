@@ -138,6 +138,8 @@ def compact_club(c: Club) -> dict:
         "country": c.country,
         "league": c.league,
         "pot": c.pot,
+        "tier": c.spending_tier(),
+        "in_ucl": c.in_ucl,
         "coach": c.coach_name,
         "formation": c.formation,
         "confidence": c.confidence,

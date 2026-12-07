@@ -132,6 +132,7 @@ class Club:
     country: Optional[str]
     league: Optional[str]
     pot: Optional[int]
+    club_tier: Optional[int]
     coach_name: Optional[str]
     formation: Optional[str]
     style_keywords: list[str]
@@ -169,6 +170,7 @@ class Club:
             country=d.get("country"),
             league=d.get("league"),
             pot=_get(d, "ucl_2026_27", "pot"),
+            club_tier=_get(d, "club_tier", "tier"),
             coach_name=coach.get("name"),
             formation=coach.get("preferred_formation"),
             style_keywords=[s.lower() for s in coach.get("style_keywords") or []],
@@ -221,8 +223,16 @@ class Club:
         return round(sum(vals) / len(vals), 3) if vals else None
 
     def spending_tier(self) -> int:
-        """1 (elite) .. 4 (small) — derived from UCL pot, a crude but sourced proxy."""
-        return self.pot or 4
+        """1 (elite) .. 4 (small).
+
+        Prefers the sourced ``club_tier.tier``; falls back to the UCL 2026/27 pot
+        (a crude but sourced proxy), and finally to 4 when neither is known.
+        """
+        return self.club_tier or self.pot or 4
+
+    @property
+    def in_ucl(self) -> bool:
+        return bool(self.ucl)
 
 
 @dataclass

@@ -1,6 +1,6 @@
 # FC Shakhtar Donetsk — 2026/27 UCL dossier
 
-**Ukrainian Premier League (UKR) · Pot 3 · Coach: Arda Turan · System: 4-3-3**  
+**Ukrainian Premier League (UKR) · Pot 3 · Tier 3 · Coach: Arda Turan · System: 4-3-3**  
 Data confidence: `medium` · as of 2026-09-03
 > Verified: coach (Arda Turan, announced 27 May 2025, contract to 2027), champion with 69 points (LNZ 57, Polissya 55, Dynamo 54), Ukrainian Cup R16, Conference League semi-final (1-3 h, 1-2 a v Crystal Palace), all 8 UCL opponents with home/away, Stamford Bridge as 2026/27 UCL home venue, arrivals/departures listed. NOT found: W/D/L and goals for/against (played = 30 inferred from a 16-team league with 30 rounds; all 30 games completed per final-table reports). Top scorer field records the club figures reported by Wikipedia (11 all-comp for Kauã Elias and Meirelles; 7 league for Eguinaldo and Traoré); no single-name league top scorer verified. Squad: names taken from sport.ua/tribuna 2026/27 squad pages and UCL registration coverage; Kryskiv, Marlon Gomes and Pedro Henrique are carried from those listings with lower certainty; Newerton and Isaque were NOT verified and are omitted. Shirt numbers only where seen; ages only for Riznyk (27), Bondar (27), Marlon Santos (30), Bahlai (18). Positions for Losenko/Toirov unknown. Budgets in positional_needs are analyst estimates.
 

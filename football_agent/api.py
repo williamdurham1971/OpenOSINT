@@ -88,6 +88,8 @@ def clubs(pot: Optional[int] = None, country: Optional[str] = None) -> list[dict
                 "country": c.country,
                 "league": c.league,
                 "pot": c.pot,
+                "tier": c.spending_tier(),
+                "in_ucl": c.in_ucl,
                 "coach": c.coach_name,
                 "formation": c.formation,
                 "league_position_2025_26": c.last_season.get("league_position"),

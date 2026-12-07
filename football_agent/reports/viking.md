@@ -1,6 +1,6 @@
 # Viking FK — 2026/27 UCL dossier
 
-**Eliteserien (NOR) · Pot 4 · Coach: Bjarte Lunde Aarsheim & Morten Jensen (joint head coaches) · System: n/a**  
+**Eliteserien (NOR) · Pot 4 · Tier 4 · Coach: Bjarte Lunde Aarsheim & Morten Jensen (joint head coaches) · System: n/a**  
 Data confidence: `low` · as of 2026-09-02
 > UCL opponents, coaches, 2025 title (71 pts, 30 games), Conference League Q3 exit, cup semi-final and Christiansen 14 league goals verified. 2025 W/D/L and GF/GA NOT found. Transfers listed are Jan-May 2026 moves from the season page; the summer (July-Aug 2026) window could not be verified. Squad: only Belko, Jacobsen, Frimpong, Christiansen and Berisha are confirmed by 2026 sources; all other names are carried from the 2025 squad from general knowledge and are NOT verified for 2026/27 - treat as provisional. A Wikipedia snippet stating Viking 'finished first in Eliteserien in 2026' is a template artifact (2026 season ongoing) and was ignored. Ages, shirt numbers, contracts, fees null.
 

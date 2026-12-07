@@ -1,6 +1,6 @@
 # ŠK Slovan Bratislava — 2026/27 UCL dossier
 
-**Niké Liga (SVK) · Pot 4 · Coach: Yaya Touré · System: 4-3-3**  
+**Niké Liga (SVK) · Pot 4 · Tier 4 · Coach: Yaya Touré · System: 4-3-3**  
 Data confidence: `low` · as of 2026-09-03
 > Verified: coach (Touré, July 2026, 3-year deal), all 8 opponents home/away, qualifying route (Iberia, Mjällby, Celje 3-2 agg), 2025/26 title (8th in a row), Conference League 29th, EL play-off loss to Young Boys, cup R16 exit, Šporar 11 goals (all comps), departures Kashia/Mak/Weiss Jr., no summer arrivals. NOT verified: final 32-round league record - only the 22-round regular-phase table was found (46 pts, 14-4-4, 47-30), so points/W/D/L/GF/GA are null; league top scorer in league-only terms; top assister. Squad built from the Celje play-off line-up plus Wikipedia/soccerway player pages; several players are known only by the surname printed in the line-up (Marković, Cruz, Martínez, Mustafić, Camara, Maroš, Čerepkai) and their nationalities are null; Mamadou Traoré is listed on soccerway as a Slovan player but was not in the play-off squad. Only 19 players could be verified (below the 20-26 target); no backup GK verified. Ages computed from sourced dates of birth for Takáč, Bajrić, Wimmer, Šporar, Marcelli, Kukharevych. Touré's preferred formation inferred from one play-off line-up. Budgets are analyst estimates.
 

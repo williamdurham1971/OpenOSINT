@@ -1,6 +1,6 @@
 # Futbol Club Barcelona — 2026/27 UCL dossier
 
-**La Liga (ESP) · Pot 1 · Coach: Hansi Flick · System: 4-2-3-1**  
+**La Liga (ESP) · Pot 1 · Tier 1 · Coach: Hansi Flick · System: 4-2-3-1**  
 Data confidence: `medium` · as of 2026-09-03
 > Source-verified via search snippets: coach (Flick, contract to 2028), league table (94 pts, 31-1-6, 95-36, 15 clean sheets), UCL QF exit to Atletico, Copa semi-final exit, Supercopa win, all eight draw opponents with home/away split, official 2026/27 squad numbers and the main arrivals/departures. UNVERIFIED / ESTIMATED: Livakovic's selling club and fee; Adeyemi fee conflicts between sources (EUR 29m vs USD 25m + 35% sell-on); Gabriel Jesus fee taken from the Arsenal file (GBP 8.6m initial, approx. EUR 10m); net spend (approx. EUR 187m out vs approx. EUR 108m recovered per Barca Universal) is an estimate; positional-need budgets and wage ceilings are estimates. Per-player apps/goals are La Liga only and available for Yamal, Raphinha, Fermin and Pedri; all others null. Ages computed from public dates of birth as of 2026-09-03 (Farinas, Bisiwu, Abdelkarim unknown). Contract expiry years not retrieved. Christensen's current fitness after his 2025/26 ACL injury not confirmed. Formation label (4-2-3-1) is Flick's habitual shape, not sourced this session. Position benchmarks null: no per-90 data retrievable.
 

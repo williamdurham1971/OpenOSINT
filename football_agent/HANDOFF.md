@@ -1,0 +1,19 @@
+# Devir notu (2026-12-07)
+
+Dal: `claude/ai-football-agent-system-uoo48c`. Depo `williamdurham1971/OpenOSINT` adresine taşındı.
+
+## Durum
+- 1004 oyuncu, 95 kulüp (36 UCL 2026/27 + 59 diğer). 321 test geçiyor (`uv run pytest tests/test_football_*.py tests/test_backtest_*.py -q`).
+- Paneller: `python -m football_agent dashboard --out X`, `live-dashboard --statsbomb 3869685 --out X`; servis: `python -m football_agent serve` (`/app`, `/api/v2`).
+- Raporlar: `football_agent/reports/` (backtest.md, compliance.md, live_eval.md, squad_diff_2026-12-07.md, quality_summary.json).
+
+## Açık işler
+1. API-Football hesabı askıda (dakikalık sınır aşıldı). Açılınca: `API_FOOTBALL_KEY=... python -m football_agent provider-status`, sonra kalan 35 kulüp için `provider-link --club ID` ve `refresh --club ID`. İstekler arası 7 sn bekleme kodda zorunlu. `atletico_madrid` aramasında aksansız terim gerekir. Ücretsiz plan yalnızca 2022–2024 sezon istatistiği verir; güncel kadro çağrısı çalışır.
+2. 100 kulübe tamamlamak için 5 kulüp eksik (West Ham, Wolves, Wolfsburg, Nantes, Girona küme düştü).
+3. `data/conflicts.json`: 103 açık oyuncu–kulüp çelişkisi; 38 oyuncu iki kadroda. Eski 36 kulüp dosyası bayat (>90 gün).
+4. Eşleştirmeye uygun olmayan 7 kulüp (kadro <15): braga, crystal_palace, fc_twente, genk, nice, union_berlin, union_saint_gilloise.
+5. Oyuncu verisi 2025/26 ağırlıklı; 2026/27 ilk yarı işlenmedi.
+6. `/crm` ve `/quality/conflicts/*/resolve` uç noktalarında kimlik doğrulama yok.
+7. Geri test motoru kanıtlamıyor (AUC 0,64, GA 0,32–0,91); alınmayan alternatiflerle karşılaştırma gerekli.
+8. Başarı bonusu hukuken onaylanmadı (bkz. compliance.md); avukat görüşü gerekli.
+9. Statik panel 13 MB (sınır 16 MB); sonraki kesinti adayı oyuncu bonus planları.

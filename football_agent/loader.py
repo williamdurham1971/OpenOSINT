@@ -68,7 +68,11 @@ def validate_club(d: dict, name: str = "") -> list[str]:
     if missing:
         problems.append(f"{name}: missing keys {sorted(missing)}")
     for p in d.get("squad") or []:
-        pos = (p.get("position") or "").upper()
+        if p.get("position") is None:
+            # Unknown and left null on purpose (never guessed); the engine skips
+            # such players for positional logic. Explained in data_quality.notes.
+            continue
+        pos = str(p["position"]).upper()
         if pos not in POSITIONS:
             problems.append(f"{name}: squad player {p.get('name')} has unknown position {pos!r}")
     for n in d.get("positional_needs") or []:

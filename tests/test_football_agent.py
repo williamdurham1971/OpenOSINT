@@ -196,7 +196,10 @@ def test_pilot_dataset_is_valid():
     problems = validate_dataset()
     assert problems == [], "\n".join(problems)
     clubs, players = load_clubs(), load_players()
-    assert len(clubs) == 36, f"expected the 36 league-phase clubs, got {len(clubs)}"
+    n_files = len(list(CLUBS_DIR.glob("*.json")))
+    assert len(clubs) == n_files
+    ucl = [c for c in clubs.values() if c.in_ucl]
+    assert len(ucl) == 36, f"expected the 36 league-phase clubs, got {len(ucl)}"
     assert len(players) >= 1
     e = MatchEngine(clubs, players)
     for c in clubs.values():

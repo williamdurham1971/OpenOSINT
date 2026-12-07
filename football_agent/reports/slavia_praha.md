@@ -1,6 +1,6 @@
 # SK Slavia Praha — 2026/27 UCL dossier
 
-**Chance Liga (CZE) · Pot 4 · Coach: Jindřich Trpišovský · System: 3-4-3**  
+**Chance Liga (CZE) · Pot 4 · Tier 4 · Coach: Jindřich Trpišovský · System: 3-4-3**  
 Data confidence: `medium` · as of 2026-09-03
 > Verified: coach (Trpišovský, since 22 Dec 2017, contract to 2029 + 3-year option), full 2025/26 league record (35 games, 24-8-3, 74-31, 80 pts), Chorý 17 league goals (league top scorer), UCL league phase 34th, MOL Cup QF, all 8 opponents home/away, ownership chain (CEFC -> CITIC -> Tykač 2018). Squad names from the club's official 2026/27 A-team roster page; positions were assigned by the researcher where the club groups players loosely (e.g. Dorley, Douděra, Moses, Kačor listed among defenders). Shirt numbers only where seen (Ogbu 27, Provod 23, Chorý 13, Chytil 26); ages only for Staněk (30, b. 27 Apr 1996), Nowak (21) and Šturm (27). Top assister 2025/26 NOT found (Provod's 12 assists relate to 2024/25). Transfer origins/fees mostly unverified except Nowak (EUR 2.4m) and the Zmrzlý/Prekop package with Górnik (EUR 1.5m reported). Glossa (from Pau) reported as signed but does not appear on the roster snippet, so he is listed under arrivals but not in the squad. Kačor, Michez and Kubiak omitted from the squad list to stay within 26. Budgets in positional_needs are analyst estimates.
 

@@ -1,6 +1,6 @@
 # Como 1907 — 2026/27 UCL dossier
 
-**Serie A (ITA) · Pot 4 · Coach: Cesc Fàbregas · System: 4-2-3-1**  
+**Serie A (ITA) · Pot 4 · Tier 4 · Coach: Cesc Fàbregas · System: 4-2-3-1**  
 Data confidence: `medium` · as of 2026-09-02
 > Coach, UCL opponents, 4th-place finish, Coppa Italia semi-final and the summer in/out lists verified via snippets. Final 2025/26 points, W/D/L, GF/GA, top scorer NOT found (table pages blocked) - left null. Squad built from the calciocomo probable XI, the DAZN rosa snippet and the arrivals list; Kambwala, Rodríguez, Valle, Diao, Da Cunha, Perrone, Douvikas confirmed in probable XI/rosa snippets; Dossena/Menke from DAZN list. Fees other than Nico Paz (EUR 60m) unavailable. Ages, shirt numbers, contracts, per-player stats null. Cuenca appears both as arrival (from Barcelona) and departure (loan to Sporting Gijón) per calciocomo - recorded as such.
 

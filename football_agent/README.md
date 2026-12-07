@@ -1,6 +1,6 @@
 # football_agent — AI destekli futbolcu menajerliği & eşleştirme motoru
 
-> Pilot: **2026/27 UEFA Şampiyonlar Ligi lig aşamasındaki 36 kulüp.**
+> Pilot: **95 kulüp** — 2026/27 UEFA Şampiyonlar Ligi lig aşamasındaki 36 kulüp + 59 büyük lig kulübü (UCL dışı).
 > Tez: doğru transfer, salt istatistik değil; takım kimyası, mental uyum, sakatlık geçmişi,
 > kulüp prensipleri ve bağlam birlikte okunduğunda ortaya çıkar — ve bu iş otomatikleştiğinde
 > menajerlik komisyonu **%2** ile sürdürülebilir.
@@ -195,7 +195,13 @@ API uçları: `/clubs`, `/clubs/{id}`, `/clubs/{id}/recommendations`, `/clubs/{i
 Araştırma yalnızca web arama özetleriyle yapıldı: egress proxy transfermarkt, fbref, uefa.com, wikipedia ve
 kulüp sitelerini engelliyor (WebFetch 403). Buna rağmen:
 
-* **36/36 kulüp** eşleştirmeye uygun (kadro ≥ 15, ihtiyaçlar tanımlı). 30 kulüp `medium` (hoca + 2025/26
+* **95 kulüp dosyası** (36 UCL 2026/27 + 59 UCL dışı: Premier League 15, Serie A 14, La Liga 13, Bundesliga 12,
+  Süper Lig 10, Ligue 1 10, Eredivisie 5, Primeira Liga 4, Belçika 4 dahil toplam). **88/95** eşleştirmeye uygun;
+  Braga, Crystal Palace, FC Twente, Genk, Nice, Union Berlin, Union Saint-Gilloise henüz eşik altında (kadro/ihtiyaç
+  eksik veya pozisyonu kaynaksız oyuncular). UCL dışı kulüplerde `ucl_2026_27` null; harcama kademesi kaynaklı
+  `club_tier.tier` alanından gelir (yoksa UCL pot, o da yoksa 4). Güven: 53 `medium`, 40 `low`, 2 `low-medium`.
+  Hedeflenen 100 kulübe 5 eksik var (küme düşen West Ham, Wolves, Wolfsburg, Nantes atlandı; Girona eklenmedi).
+* UCL kulüplerinden **36/36** eşleştirmeye uygun (kadro ≥ 15, ihtiyaçlar tanımlı). 30 kulüp `medium` (hoca + 2025/26
   tablosu + kura rakipleri + kadro kaynaklı), 6 kulüp `low` (Stuttgart, Sabah, Slovan, Club Brugge, Real Madrid,
   Viking): eksik alanlar her dosyanın `data_quality.notes` alanında yazılı.
 * **1004 gerçek oyuncu** hedef havuzunda (`data/players/`) — 1000 oyuncu hedefine ulaşıldı. 36 kulübün dışındaki
@@ -227,7 +233,7 @@ kulüp sitelerini engelliyor (WebFetch 403). Buna rağmen:
 
 `football_agent` is a self-contained Python package (independent of the OSINT tooling in this repo)
 implementing an explainable player↔club matching engine for an AI-assisted, 2%-commission player
-agency. Pilot dataset: the 36 clubs of the 2026/27 UEFA Champions League league phase — current squad,
+agency. Pilot dataset: 95 clubs — the 36 clubs of the 2026/27 UEFA Champions League league phase plus 59 non-UCL top-league clubs — current squad,
 coach & system, 2025/26 numbers, strengths/weaknesses, positional needs with budgets, and club identity
 (principles, character, ownership, documented institutional context). Scores are deterministic across
 eight weighted dimensions, every dimension carries a justification, soft/social signals are weight-capped

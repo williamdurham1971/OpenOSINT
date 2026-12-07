@@ -1,6 +1,6 @@
 # FC Bayern München — 2026/27 UCL dossier
 
-**Bundesliga (GER) · Pot 1 · Coach: Vincent Kompany · System: 4-2-3-1**  
+**Bundesliga (GER) · Pot 1 · Tier 1 · Coach: Vincent Kompany · System: 4-2-3-1**  
 Data confidence: `medium` · as of 2026-09-02
 > Coach, draw, 86 pts/122 GF/+82, Kane 36, Pokal win and UCL semi-final exit are source-verified. GA=40 is derived from GF and GD, not read directly. W/D/L set to null: one snippet said 'lost just once' but 86 points with 1 loss is arithmetically impossible over 34 games (27W-5D-2L fits), so the split is unverified. Saibari and Brown arrivals confirmed; fees unknown; Palhinha exit reported as 'nearing completion' on deadline day - listed as departure. Squad numbers for players listed in the search snippet are confirmed; Pavlovic, Goretzka, Karl, Saibari numbers and any further exits unverified. Squad = last known first-team roster adjusted ONLY for summer-2026 moves that were source-verified; further unreported exits/loans may be missing. Per-player 2025/26 stats left null unless a source gave the number. Ages computed from public birthdates as of 2026-09-02. Research constraint: web fetch was blocked on all data sites (transfermarkt, fbref, uefa, wikipedia, club sites) and only search snippets were available.
 

@@ -1,6 +1,6 @@
 # Racing Club de Lens — 2026/27 UCL dossier
 
-**Ligue 1 (FRA) · Pot 4 · Coach: Dino Toppmöller · System: n/a**  
+**Ligue 1 (FRA) · Pot 4 · Tier 4 · Coach: Dino Toppmöller · System: n/a**  
 Data confidence: `medium` · as of 2026-09-02
 > Coach (appointed 16 Jun 2026, contract to 2028), league record (2nd, 70 pts, 22-4-8, 66-35), Coupe de France win, Sangaré sale and named arrivals verified via snippets. Opponent conflict: one dicodusport list names 'Slavia Prague' as an away opponent while the same site's fixture calendar shows MD1 at Sparta Prague on 10 Sep 2026 - Sparta Prague used here; verify against uefa.com. Squad: only Thauvin, Cuisance, Hazard, Skóraś, Nawrocki, Titraoui are confirmed 2026/27; Risser, Ryan, Gradit, Sarr, Baidoo, Aguilar, Udol, Machado, Ojediran, Édouard, Sotoca, Guilavogui carried from 2025/26 and NOT re-verified. Thauvin stats: 14 G / 10 A in 37 apps all comps, 11 league goals. Hazard's origin club, Thomasson's and Saïd's destinations, most fees, ages and shirt numbers unavailable. Top assister and formation under Toppmöller not found.
 

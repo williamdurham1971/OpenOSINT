@@ -141,6 +141,8 @@ def export_data(include_demo: bool = False) -> dict:
             "country": c.country,
             "league": c.league,
             "pot": c.pot,
+            "tier": c.spending_tier(),
+            "ucl": c.in_ucl,
             "coach": c.coach_name,
             "formation": c.formation,
             "style": c.style_keywords,
@@ -252,8 +254,49 @@ def _live_eval_summary() -> dict | None:
     }
 
 
+def _compact_for_static(d: dict) -> dict:
+    """Shrink the embedded payload of the static build (artifact size cap).
+
+    The same match result appears both under a club's recommendations and a
+    player's top clubs; store each once in ``D.m`` and reference it by index
+    (the template re-hydrates the references). Repeated dimension explanation
+    strings are interned in ``D.x`` the same way. Nothing is dropped.
+    """
+    table: list[dict] = []
+    index: dict[str, int] = {}
+    strings: list[str] = []
+    sidx: dict[str, int] = {}
+
+    def intern_str(t: str) -> int:
+        if t not in sidx:
+            sidx[t] = len(strings)
+            strings.append(t)
+        return sidx[t]
+
+    def ref(r: dict) -> int:
+        key = f"{r['player_id']}|{r['club_id']}|{r['position']}"
+        if key not in index:
+            r = dict(r)
+            r["dimensions"] = [
+                {**dim, "explanation": intern_str(dim.get("explanation") or "")}
+                for dim in r.get("dimensions") or []
+            ]
+            index[key] = len(table)
+            table.append(r)
+        return index[key]
+
+    for c in d["clubs"].values():
+        c["recs"] = {pos: [ref(r) for r in rs] for pos, rs in c["recs"].items()}
+    for p in d["players"].values():
+        p["clubs"] = [ref(r) for r in p["clubs"]]
+    d["mutual"] = [ref(r) for r in d["mutual"]]
+    d["m"] = table
+    d["x"] = strings
+    return d
+
+
 def build(out_path: Path, include_demo: bool = False) -> Path:
-    data = json.dumps(export_data(include_demo), ensure_ascii=False, default=str).replace(
+    data = json.dumps(_compact_for_static(export_data(include_demo)), ensure_ascii=False, default=str).replace(
         "</", "<\\/"
     )
     html = TEMPLATE.read_text(encoding="utf-8").replace("__DATA__", data)

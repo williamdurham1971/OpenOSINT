@@ -1,6 +1,6 @@
 # Paris Saint-Germain FC — 2026/27 UCL dossier
 
-**Ligue 1 (FRA) · Pot 1 · Coach: Luis Enrique · System: 4-3-3**  
+**Ligue 1 (FRA) · Pot 1 · Tier 1 · Coach: Luis Enrique · System: 4-3-3**  
 Data confidence: `medium` · as of 2026-09-02
 > Coach, UCL draw, league title, UCL win, cup exits, W/D/L/points and the four arrivals + four main sales are source-verified from search snippets. One snippet gave 73 league goals vs. 74 in the final-record snippet; 74/29/76 retained. Arrival fees, Kamara's destination, Ibrahim Mbaye's status (exit was reported as possible; kept in squad), top assister and all per-player stats unverified. Copa round of the Paris FC exit not confirmed. Squad = last known first-team roster adjusted ONLY for summer-2026 moves that were source-verified; further unreported exits/loans may be missing. Per-player 2025/26 stats left null unless a source gave the number. Ages computed from public birthdates as of 2026-09-02. Research constraint: web fetch was blocked on all data sites (transfermarkt, fbref, uefa, wikipedia, club sites) and only search snippets were available.
 

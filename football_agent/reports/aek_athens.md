@@ -1,6 +1,6 @@
 # AEK Athens FC — 2026/27 UCL dossier
 
-**Super League Greece (GRE) · Pot 4 · Coach: Marko Nikolić · System: n/a**  
+**Super League Greece (GRE) · Pot 4 · Tier 4 · Coach: Marko Nikolić · System: n/a**  
 Data confidence: `medium` · as of 2026-09-02
 > Coach, league table line, cup, Conference League run and UCL opponents verified via search snippets. Squad: arrivals and Jović/Zubkov/Kutesa/Varga/Majer/Kairinen/Marin/Moukoudi confirmed by a Sept-2026 squad snippet; Strakosha, Rota, Relvas, Vida, Mantalos, Koita, Pierrot are carried from the 2025/26 squad and NOT re-verified for 2026/27. Ages, shirt numbers, contracts and per-player 2025/26 stats unavailable (data sites blocked). One ESPN-derived snippet listed Pineda/Kairinen/Chrysopoulos ambiguously as 'signings'; the fotmob-derived in/out split (Pineda OUT to Monterrey, Kairinen IN from Sparta, Chrysopoulos OUT) was used and is corroborated by LASK's arrivals list (Ljubičić from AEK). Formation and top scorer/assister not found. Ownership statement not re-verified this session.
 

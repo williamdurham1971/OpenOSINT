@@ -1,6 +1,6 @@
 # VfB Stuttgart — 2026/27 UCL dossier
 
-**Bundesliga (GER) · Pot 4 · Coach: Sebastian Hoeneß · System: 4-2-3-1**  
+**Bundesliga (GER) · Pot 4 · Tier 4 · Coach: Sebastian Hoeneß · System: 4-2-3-1**  
 Data confidence: `low` · as of 2026-09-03
 > Verified: coach (Hoeneß, since April 2023, contract to 30 Jun 2028), 4th place with 62 points from 34 games, Undav 19 league / 25 all-comp goals, DFB-Pokal final 0-3 v Bayern, Europa League KO play-off v Celtic (4-1 a, 0-1 h) and R16 v Porto (1-2 h, 0-2 a), all 8 UCL opponents home/away, arrivals and departures with fees as reported by sportschau/ZVW/t-online (El Khannouss fee is the reported purchase obligation, ~EUR 18m; Chema Andrés fee ~EUR 25m gross, EUR 16m to VfB). NOT found: W/D/L split and league goals for/against (only 'second-best attack' and home record 17-3-5 across all competitions were quoted); top assister. Squad: only 15 players could be verified by name from squad/transfer coverage, below the 20-26 target - depth players (e.g. Jaquez, Hendriks, Bouanani, Tomás, Al-Dakhil, Jeltsch, Chase, Rieder, Assignon, Führich) were NOT confirmed in-session and are omitted; shirt numbers null; ages only Seimen (20). Undav contract to 2029 from the task brief; Zagadou to 2027 from ZVW. Confidence low because the squad is incomplete. Budgets are analyst estimates.
 
