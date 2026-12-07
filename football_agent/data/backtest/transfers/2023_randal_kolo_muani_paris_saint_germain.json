@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_randal_kolo_muani_paris_saint_germain",
+  "window": "2023-summer",
+  "player_name": "Randal Kolo Muani",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Eintracht Frankfurt",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Paris Saint-Germain",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Luis Enrique",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop: ~9 goals in 40 apps (all comps) in first season; loaned to Juventus Jan 2025 (~16 months), then Tottenham 2025/26, sold to Juventus (~EUR 50m) in 2026."
+  },
+  "sources": [
+    "https://www.cbssports.com/soccer/news/psgs-randal-kolo-muani-transfer-explained-why-the-complicated-new-signing-is-key-to-keeping-kylian-mbappe",
+    "https://psgpost.com/posts/randal-kolo-muani-s-fee-revealed-by-the-lfp-after-transfer-to-psg-01hc7j30g4c4",
+    "https://en.news.psg.fr/press-releases/first-team/randal-kolo-muani-joins-juventus-fc-on-loan-until-the-end-of-the-season",
+    "https://www.lalibre.be/dernieres-depeches/2026/08/02/serie-a-apres-un-pret-en-2025-randal-kolo-muani-est-definitivement-transfere-a-la-juventus-43ABJCLX6JBGNFZD2YLIUPLVQY/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee conflicting: headline EUR 95m vs LFP-disclosed EUR 80m + 5m bonuses -> null. Season-1 Ligue-1-only split not found -> null. left_within_24m=true means left on loan (Jan 2025), permanent exit only 2026. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

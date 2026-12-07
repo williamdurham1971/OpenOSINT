@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_filip_kostic_juventus",
+  "window": "2022-summer",
+  "player_name": "Filip Kostić",
+  "date_of_birth": "1992-11-01",
+  "age_at_transfer": 29,
+  "nationality": [
+    "SRB"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "LB"
+  ],
+  "from_club": "Eintracht Frankfurt",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Juventus",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Massimiliano Allegri",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 37,
+      "league_starts": 33,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Regular wing-back in 2022/23 (~2,582 league minutes). Frankfurt won the 2021/22 Europa League just before his sale."
+  },
+  "sources": [
+    "https://www.statscrew.com/worldfootball/stats/p-kostifil002",
+    "https://juventus.com/en/teams/first-team-men/squad/filip-kostic",
+    "https://www.foxsports.com/soccer/filip-kostic-player?p=3"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee (commonly ~EUR 12m + add-ons) NOT verified -> null. Season-1 apps/starts read from an unlabelled StatsCrew row (37/33/2582) - low confidence; goals/assists null. Four-year contract per RotoWire/Juve. Pre-transfer: 7 G / 13 A in 43 apps all comps 2021/22 (not league-only) -> null."
+  }
+}

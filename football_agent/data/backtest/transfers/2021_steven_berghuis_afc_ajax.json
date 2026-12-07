@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_steven_berghuis_afc_ajax",
+  "window": "2021-summer",
+  "player_name": "Steven Berghuis",
+  "date_of_birth": "1991-12-19",
+  "age_at_transfer": 29,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "Feyenoord",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "AFC Ajax",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 4.0,
+  "loan": false,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Eredivisie",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Erik ten Hag",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 33,
+      "league_starts": 29,
+      "league_minutes": 2389,
+      "goals": 8,
+      "assists": 11
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Ajax champions 2021/22 (83 pts). Rival-to-rival move."
+  },
+  "sources": [
+    "https://www.dutchnews.nl/news/2021/07/steven-berghuis-moves-from-feyenoord-to-ajax-for-e4-million",
+    "https://nos.nl/artikel/2389625-berghuis-over-pikante-transfer-bij-ajax-valt-alles-samen",
+    "https://fbref.com/en/players/713c144a/Steven-Berghuis",
+    "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-2021"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR4m initial (up to 5.5m with bonuses; Soccerway lists 5.5). Contract to 2025. Pre-transfer 2020/21 season stats not found (only Feyenoord career 199 games/104 goals/69 assists) -> null. Season-1 from FBref table row (single source). age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2023_houssem_aouar_as_roma",
+  "window": "2023-summer",
+  "player_name": "Houssem Aouar",
+  "date_of_birth": "1998-06-30",
+  "age_at_transfer": 25,
+  "nationality": [
+    "DZA"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "Olympique Lyonnais",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "AS Roma",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "José Mourinho",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 6,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 16,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Early exit: 16 Serie A apps (756 min), 4 goals; sold to Al-Ittihad ~16-18 July 2024, under 12 months after arrival (permanent sale, not a loan)."
+  },
+  "sources": [
+    "https://www.asroma.com/en/news/68777/houssem-aouar-signs-for-the-giallorossi",
+    "https://en.wikipedia.org/wiki/Houssem_Aouar",
+    "https://www.calciomercato.com/giocatore/h-aouar/carriera/412hlm2edd05jd1ad597brcvd"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Arrival widely described as a free transfer after Lyon contract expiry, but no fee/free status confirmed in my search -> fee null. Exit fee unknown (Fichajes EUR 12m is a valuation) -> null. Nationality DZA (switched from France to Algeria internationally) from knowledge. Low-fee/early-exit sample."
+  }
+}

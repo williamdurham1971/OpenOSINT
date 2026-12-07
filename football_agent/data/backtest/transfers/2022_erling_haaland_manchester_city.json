@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2022_erling_haaland_manchester_city",
+  "window": "2022-summer",
+  "player_name": "Erling Haaland",
+  "date_of_birth": "2000-07-21",
+  "age_at_transfer": 22,
+  "nationality": [
+    "NOR"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Borussia Dortmund",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Manchester City",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 60.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "penalty-box-finisher",
+      "pace",
+      "physical"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Pep Guardiola",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 35,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 36,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Major success: PL single-season record 36 goals, Player of the Season, treble."
+  },
+  "sources": [
+    "https://theanalyst.com/eu/2023/06/erling-haaland-goal-records-man-city-2022-23/",
+    "https://www.mancity.com/news/mens/erling-haaland-premier-league-goals-record-stats-63816828",
+    "https://olympics.com/en/news/most-goals-scored-in-a-premier-league-season-football"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 35 apps/36 goals verified. Pre-transfer Dortmund 2021/22 stats and injury days NOT verified in search -> null. Fee: release clause ~EUR 60m (widely reported; not re-verified here). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

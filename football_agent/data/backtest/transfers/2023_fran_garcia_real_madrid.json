@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2023_fran_garcia_real_madrid",
+  "window": "2023-summer",
+  "player_name": "Fran García",
+  "date_of_birth": "1999-08-14",
+  "age_at_transfer": 23,
+  "nationality": [
+    "ESP"
+  ],
+  "position": "LB",
+  "secondary_positions": [],
+  "from_club": "Rayo Vallecano",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Real Madrid",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 5.0,
+  "loan": false,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "La Liga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Carlo Ancelotti",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 25,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 1,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Buy-back of academy graduate; rotation left-back with Mendy."
+  },
+  "sources": [
+    "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/fran-garcia-joins-real-madrid",
+    "https://en.wikipedia.org/wiki/Fran_Garc%C3%ADa_(footballer,_born_1999)",
+    "https://thescore.com/liga/news/2661841"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee ~EUR 5m buy-back reported (another report: undisclosed). Season-1 conflict between Wikipedia versions (25 apps/1 G vs 23/0); 25/1 used. Pre-transfer: 72 La Liga apps across whole Rayo spell (aggregate) -> per-season null."
+  }
+}

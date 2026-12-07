@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_mauro_icardi_galatasaray",
+  "window": "2023-summer",
+  "player_name": "Mauro Icardi",
+  "date_of_birth": "1993-02-19",
+  "age_at_transfer": 30,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Paris Saint-Germain",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "Galatasaray",
+  "to_league": "Süper Lig",
+  "to_country": "TUR",
+  "fee_eur_m": 10.0,
+  "loan": false,
+  "contract_years": 3,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Süper Lig (on loan at Galatasaray)",
+    "apps": 24,
+    "starts": null,
+    "minutes": null,
+    "goals": 22,
+    "assists": 7,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Okan Buruk",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 34,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 25,
+      "assists": 9
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Süper Lig top scorer 2023/24 (25 goals); Galatasaray champions. Loan-to-permanent conversion: pre-transfer data is at the same club (low information gain for a matching backtest)."
+  },
+  "sources": [
+    "https://en.psg.fr/teams/first-team/content/mauro-icardi-transferred-to-galatasaray-psg-equipe-premiere-mercato-23-24",
+    "https://www.espn.com/soccer/story/_/id/38100125/galatasaray-sign-mauro-icardi-psg-10m-deal",
+    "https://www.turkiyegazetesi.com.tr/spor/super-ligin-yeni-krali-icardi-25-gol-atti-sampiyonlukta-basrol-oynadi-1042885",
+    "https://en.wikipedia.org/wiki/2023%E2%80%9324_S%C3%BCper_Lig"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR10m (ESPN; Daily Sabah headline says 11m), paid over several seasons. Pre 22g/7a in 24 league apps (2022/23 loan). Season-1 34 apps/25g/9a per Türkiye Gazetesi + Wikipedia season page. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

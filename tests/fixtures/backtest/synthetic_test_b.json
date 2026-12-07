@@ -1,0 +1,64 @@
+{
+  "transfer_id": "synthetic_test_b",
+  "window": "2022-summer",
+  "player_name": "SYNTHETIC Test Player b",
+  "date_of_birth": null,
+  "age_at_transfer": 30,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "Synthetic FC",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Synthetic United",
+  "to_league": "Bundesliga",
+  "to_country": "GER",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 8,
+      "league_starts": null,
+      "league_minutes": 400,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "SYNTHETIC-FOR-TESTS: not a real transfer."
+  },
+  "sources": [],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "synthetic",
+    "notes": "SYNTHETIC-FOR-TESTS fixture. Invented numbers used ONLY by tests/test_football_backtest.py. Never copy into football_agent/data/."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2023_victor_boniface_bayer_leverkusen",
+  "window": "2023-summer",
+  "player_name": "Victor Boniface",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "NGA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Union Saint-Gilloise",
+  "from_league": "Belgian Pro League",
+  "from_country": "BEL",
+  "to_club": "Bayer Leverkusen",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 20.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "All competitions (Union SG)",
+    "apps": 51,
+    "starts": null,
+    "minutes": null,
+    "goals": 17,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Xabi Alonso",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 23,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 14,
+      "assists": 8
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "BL Rookie of the Season; groin surgery Jan 2024 kept him out until April; title + Pokal double."
+  },
+  "sources": [
+    "https://ie.soccerway.com/player/boniface-victor/dd4GDL19/transfers",
+    "https://bulinews.com/news/18115/leverkusen-confirm-boniface-capture",
+    "https://www.abola.pt/noticias/oficial-avancado-nigeriano-por-cinco-epocas-2023081016534530944",
+    "https://www.bundesliga.com/en/bundesliga/news/victor-boniface-sidelined-groin-injury-bayer-leverkusen-nigeria-afcon-xabi-alonso-25876",
+    "https://www.bayer04.de/en-us/news/bayer04/boniface-is-bundesliga-rookie-of-the-season-202324"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 20.5 (Soccerway); Kicker: 16 base rising to 20. Pre = all comps 2022/23 (A Bola), not league-only. Season-1 14G/8A/23 apps (season-end report; Bayer04 page earlier 13 in 22). left_within_24m=false from continued Leverkusen coverage in 2026 (beIN) - not formally verified. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

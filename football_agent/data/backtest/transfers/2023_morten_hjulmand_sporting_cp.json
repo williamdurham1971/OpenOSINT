@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_morten_hjulmand_sporting_cp",
+  "window": "2023-summer",
+  "player_name": "Morten Hjulmand",
+  "date_of_birth": "1999-06-25",
+  "age_at_transfer": 24,
+  "nationality": [
+    "DNK"
+  ],
+  "position": "DM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "US Lecce",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Sporting CP",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 18.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Serie A",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Rúben Amorim",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 30,
+      "league_starts": 28,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": 2
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Ever-present in Sporting's 2023/24 title team; named in league best XI."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Morten_Hjulmand",
+    "https://football-italia.net/lecce-seal-record-hjulmand-transfer-to-sporting/amp",
+    "https://www.rtp.pt/noticias/sporting/morten-hjulmand-assina-pelo-sporting_d1507180",
+    "https://www.abola.pt/futebol/noticias/hjulmand-no-melhor-onze-da-liga-uma-epoca-de-afirmacao-2024060919165922581"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR18m base (Sporting via RTP), up to 21m with add-ons. Pre-transfer Lecce 2022/23 Serie A stats NOT found -> null. Season-1 per A Bola. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

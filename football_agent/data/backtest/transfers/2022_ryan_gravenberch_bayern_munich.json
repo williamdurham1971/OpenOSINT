@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_ryan_gravenberch_bayern_munich",
+  "window": "2022-summer",
+  "player_name": "Ryan Gravenberch",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "CM",
+  "secondary_positions": [],
+  "from_club": "Ajax",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "Bayern Munich",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 18.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Eredivisie",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Julian Nagelsmann",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 24,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop/early exit: mostly bench role (8 apps, 106 min early in season per Sky DE); publicly unhappy; joined Liverpool in summer 2023 window."
+  },
+  "sources": [
+    "https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/ryan-gravenberch-zug-ruhig-37312542",
+    "https://www.sport1.de/news/fussball/bundesliga/2023/06/die-befreiung-des-bayern-motzkis",
+    "https://sport.sky.de/fussball/artikel/fc-bayern-muenchen-gravenberch-enttaeuscht-ueber-wenige-einsatzminuten/12702133/34090",
+    "https://dfb.de/en/data-center/people/383847/player"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 18.5 (web.de, Sport1). Season-1 24 apps (bundesliga.com via snippet), minutes total not verified. Liverpool move confirmed only via DFB profile listing Liverpool as current club; exit fee not verified -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

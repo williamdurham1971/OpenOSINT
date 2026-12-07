@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2022_robert_lewandowski_fc_barcelona",
+  "window": "2022-summer",
+  "player_name": "Robert Lewandowski",
+  "date_of_birth": "1988-08-21",
+  "age_at_transfer": 33,
+  "nationality": [
+    "POL"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Bayern Munich",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "FC Barcelona",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 45.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Xavi Hernández",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 34,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 23,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Pichichi winner 2022/23 with 23 league goals in first season. Apps reported as 34 (90min, Football-Espana) vs 33 (ClutchPoints)."
+  },
+  "sources": [
+    "https://www.football-espana.net/2023/06/05/robert-lewandowski-claims-pichichi-award-in-1st-season-as-getafe-mallorca-and-espanyol-place-in-top-6",
+    "https://www.90min.com/posts/final-2022-23-la-liga-pichichi-trophy-standings",
+    "https://www.fcbarcelona.es/es/noticias/3528648/robert-lewandowski-flamante-pichichi-de-la-liga"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Goals verified (23). Apps 34 vs 33 conflict. Fee EUR 45m base widely reported, not confirmed in snippets. Pre-transfer 2021/22 Bundesliga line not verified -> null (commonly cited 35 goals but not checked)."
+  }
+}

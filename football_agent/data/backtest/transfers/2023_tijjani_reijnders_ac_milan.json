@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_tijjani_reijnders_ac_milan",
+  "window": "2023-summer",
+  "player_name": "Tijjani Reijnders",
+  "date_of_birth": "1998-07-29",
+  "age_at_transfer": 24,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "CM",
+  "secondary_positions": [],
+  "from_club": "AZ Alkmaar",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "AC Milan",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 20.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Stefano Pioli",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": "Sandro Tonali (sold to Newcastle, July 2023)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 32,
+      "league_starts": 27,
+      "league_minutes": null,
+      "goals": 2,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Immediate starter; contract later extended to 2030. Possible 2025 sale to Manchester City not verified in this run (left_within_24m null)."
+  },
+  "sources": [
+    "https://www.acmilan.com/en/news/articles/media/2023-07-19/official-statement-tijjani-reijnders",
+    "https://www.nhnieuws.nl/nieuws/322207/definitief-tijjani-reijnders-vertrekt-voor-20-miljoen-euro-naar-ac-milan",
+    "https://en.wikipedia.org/wiki/Tijjani_Reijnders",
+    "https://africa.espn.com/football/player/_/id/261328/tijani-reijnders"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee ~EUR 20m (NH Nieuws; LiveSoccerTV 19m). Season-1 apps 32 (Wikipedia) with 27 starts / 2 G / 3 A (ESPN) - mixed sources; other trackers 30-36. left_within_24m: player moved to Manchester City around June 2025, which would be within 24m of July 2023 - this exit was not verified by a search in this run, so the field is set to null."
+  }
+}

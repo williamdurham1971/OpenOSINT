@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_aurelien_tchouameni_real_madrid",
+  "window": "2022-summer",
+  "player_name": "Aurélien Tchouaméni",
+  "date_of_birth": "2000-01-27",
+  "age_at_transfer": 22,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "DM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "AS Monaco",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "Real Madrid",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 80.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Carlo Ancelotti",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": "Casemiro (sold to Manchester United, Aug 2022)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 33,
+      "league_starts": 24,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": 4
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Regular squad member in first season (2,119 league minutes per FBref summary)."
+  },
+  "sources": [
+    "https://www.fbref.com/it/calciatori/4f255115/Aurelien-Tchouameni",
+    "https://www.footballcritic.com/aurelien-tchouameni/career-stats/150821",
+    "https://en.wikipedia.org/wiki/Aur%C3%A9lien_Tchouam%C3%A9ni"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 line from FBref snippet (33 apps / 24 starts / 0 G / 4 A); FootballCritic snippet shows a split that is ambiguous. Fee EUR 80m is widely reported base fee but was NOT confirmed in my search snippets (treat as reported). Pre-transfer Ligue 1 2021/22 stats not verified -> null. Casemiro replacement link is contextual (Casemiro left after Tchouameni arrived)."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2023_moises_caicedo_chelsea",
+  "window": "2023-summer",
+  "player_name": "Moises Caicedo",
+  "date_of_birth": "2001-11-02",
+  "age_at_transfer": 21,
+  "nationality": [
+    "ECU"
+  ],
+  "position": "DM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Brighton & Hove Albion",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Chelsea",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 116.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": 37,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 1,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "ball-winner",
+      "press-resistant"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Mauricio Pochettino",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 12,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 35,
+      "league_starts": 33,
+      "league_minutes": 2866,
+      "goals": 1,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Shaky start then solid; led Chelsea in tackles (91) and blocks (25) in 2023/24; 48 apps all comps."
+  },
+  "sources": [
+    "https://aws.fbref.com/en/squads/cff3d9bb/2023-2024/Chelsea-Stats",
+    "https://www.chelseafc.com/en/news/article/2023-24-the-stats-of-chelseas-season",
+    "https://www.sporting-heroes.net/football/chelsea-fc/moises-caicedo-16750/premier-league-appearances_a44481",
+    "https://www.squawka.com/en/features/moises-caicedo-through-the-years/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee conflicting: GBP 115m (Squawka) vs GBP 105m (Sporting Heroes) - EUR 116m approximate. Season-1 from FBref (35/33/2866 min/1G/3A); Sporting Heroes says 30 apps/0 goals - conflict noted. Pre Brighton 2022/23 37 apps/1G (Sporting Heroes), 1 assist (Squawka). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

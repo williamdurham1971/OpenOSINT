@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2021_emiliano_buendia_aston_villa",
+  "window": "2021-summer",
+  "player_name": "Emiliano Buendia",
+  "date_of_birth": "1996-12-25",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "AM",
+  "secondary_positions": [],
+  "from_club": "Norwich City",
+  "from_league": "Championship",
+  "from_country": "ENG",
+  "to_club": "Aston Villa",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 38.4,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Championship",
+    "apps": 39,
+    "starts": null,
+    "minutes": null,
+    "goals": 15,
+    "assists": 16,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "creator",
+      "set-pieces"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Dean Smith",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 11,
+    "replacing_player": "Jack Grealish",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 35,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Modest first season (4 PL goals); ACL injury in 2023 and later loan to Leverkusen (2025)."
+  },
+  "sources": [
+    "https://www.sporting-heroes.net/football/aston-villa/emiliano-buendia-15109/premier-league-appearances_a42168",
+    "https://premierleague.com/news/2168473",
+    "https://www.avfc.co.uk/news/2021/july/The-Numbers-Emiliano-Buend-a",
+    "https://wikipedia.com/wiki/Emi_Buendia"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee GBP 33m (EUR ~38.4m). Pre Championship 2020/21 39 apps/15G/16A verified. Season-1 35 apps/4G verified; assists conflicting -> null. Coach was Dean Smith at signing (replaced by Steven Gerrard Nov 2021). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

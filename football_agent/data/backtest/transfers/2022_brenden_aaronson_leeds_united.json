@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2022_brenden_aaronson_leeds_united",
+  "window": "2022-summer",
+  "player_name": "Brenden Aaronson",
+  "date_of_birth": "2000-10-22",
+  "age_at_transfer": 21,
+  "nationality": [
+    "USA"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "LW",
+    "RW"
+  ],
+  "from_club": "Red Bull Salzburg",
+  "from_league": "Austrian Bundesliga",
+  "from_country": "AUT",
+  "to_club": "Leeds United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 29.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Salzburg all competitions",
+    "apps": 41,
+    "starts": null,
+    "minutes": null,
+    "goals": 6,
+    "assists": 10,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "pressing",
+      "high work rate"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jesse Marsch",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Raphinha",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 36,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 1,
+      "assists": 3
+    },
+    "loaned_out_within_12m": true,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Leeds relegated 2022/23; loaned to Union Berlin July 2023 (~13 months, reported as 'loaned_out_within_12m' borderline -> true by window). Returned to Leeds 2024."
+  },
+  "sources": [
+    "https://www.skysports.com/football/news/11715/12621990/leeds-sign-salzburg-midfielder-aaronson-on-five-year-deal",
+    "https://itv.com/news/calendar/2022-05-26/leeds-uniteds-new-25m-signing",
+    "https://www.goal.com/en/lists/stuff-happens-usmnt-star-brenden-aaronson-what-went-wrong-leeds-annoying-start-union-berlin-loan-transfer/blt8cd49e3197439d72",
+    "https://www.bundesliga.com/en/bundesliga/news/brenden-aaronson-joins-union-berlin-on-loan-from-leeds-united-23950"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR29m (Sky) / ~GBP25m (ITV); undisclosed officially. Deal agreed May 2022. Pre stats all comps (Bundesliga-only not found). Season-1 36 PL apps/1g/3a per one report; others give 40-41 all comps. loaned_out_within_12m: loan in July 2023 = next summer window, roughly 12-13 months after signing; flagged ambiguous. replacing_player Raphinha (sold to Barcelona Jul 2022) general record, unsourced. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

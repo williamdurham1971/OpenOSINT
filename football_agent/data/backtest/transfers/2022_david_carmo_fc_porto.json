@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_david_carmo_fc_porto",
+  "window": "2022-summer",
+  "player_name": "David Carmo",
+  "date_of_birth": "1999-07-19",
+  "age_at_transfer": 23,
+  "nationality": [
+    "AGO",
+    "PRT"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "SC Braga",
+  "from_league": "Primeira Liga",
+  "from_country": "PRT",
+  "to_club": "FC Porto",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 20.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Primeira Liga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Sérgio Conceição",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Record intra-Portuguese fee. Fell out of favour, demoted to B team after disciplinary issue; loaned to Olympiacos Jan 2024 (~18 months), sold to Nottingham Forest Aug 2024. Only 12-16 first-team Porto games over 2022-24 (sources differ). Clear flop."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/David_Carmo",
+    "https://www.abola.pt/futebol/noticias/david-carmo-no-olympiakos-os-detalhes-do-negocio-2024011621585323196",
+    "https://pt.soccerway.com/noticias/oficial-fc-porto-empresta-david-carmo-ao-olympiacos/rTGuNu5m",
+    "https://observador.pt/2024/08/25/david-carmo-emprestado-ao-olympiacos-apos-trocar-fc-porto-pelo-nottingham-forest/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee ~EUR20m + add-ons. Pre-transfer Braga 2021/22 stats not found -> null. Season-1 league split not found -> null; only multi-season totals (conflicting). Nationality: Angolan international, Portuguese-born (Wikipedia) - verify. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

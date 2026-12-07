@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2023_andre_onana_manchester_united",
+  "window": "2023-summer",
+  "player_name": "Andre Onana",
+  "date_of_birth": "1996-04-02",
+  "age_at_transfer": 27,
+  "nationality": [
+    "CMR"
+  ],
+  "position": "GK",
+  "secondary_positions": [],
+  "from_club": "Inter",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 52.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Serie A",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "sweeper-keeper",
+      "distribution"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Erik ten Hag",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": "David de Gea",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 38,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Error-prone start (9 errors leading to goals all comps by one count), 9 PL clean sheets, +5.7 goals prevented per Opta by Apr 2024. Mixed."
+  },
+  "sources": [
+    "https://www.Premierleague.com/players/11026/Andr%C3%A9-Onana/stats",
+    "https://www.planetfootball.com/premier-league/goalkeepers-most-errors-leading-goals-2023",
+    "https://premierleague.com/news/3963145",
+    "https://www.goal.com/en-gb/lists/andre-onana-man-utd-david-de-gea-goalkeeper-not-upgrade/blt647be813181a9126"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 38 PL apps, 9 clean sheets (PL site). Fee GBP 47m (Goal) - EUR ~52.5m conversion approximate. De Gea left as free agent summer 2023. Pre-transfer Inter stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

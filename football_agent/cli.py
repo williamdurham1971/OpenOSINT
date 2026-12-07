@@ -212,10 +212,41 @@ def cmd_live(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_live_dashboard(args: argparse.Namespace) -> int:
-    from .live.dashboard import build
+_EVAL_SLOT = '<script id="evaldata" type="application/json">null</script>'
 
-    out = build(Path(args.out), args.home, args.away, seed=args.seed)
+
+def _inject_live_eval(out: Path) -> bool:
+    """Embed per-insight precision/lift from reports/live_eval.json into a built coach panel."""
+    ev_path = Path(__file__).parent / "reports" / "live_eval.json"
+    html = out.read_text(encoding="utf-8")
+    if _EVAL_SLOT not in html or not ev_path.exists():
+        return False
+    ev = json.loads(ev_path.read_text(encoding="utf-8"))
+    keep = ("ground_truth", "evaluable", "precision", "precision_ci95", "base_rate", "lift")
+    slim = {
+        "matches": ev.get("matches"),
+        "competitions": ev.get("competitions"),
+        "source": ev.get("source"),
+        "insights": {k: {x: v.get(x) for x in keep} for k, v in (ev.get("insights") or {}).items()},
+    }
+    blob = json.dumps(slim, ensure_ascii=False).replace("</", "<\\/")
+    slot = _EVAL_SLOT.replace(">null<", f">{blob}<")
+    out.write_text(html.replace(_EVAL_SLOT, slot), encoding="utf-8")
+    return True
+
+
+def cmd_live_dashboard(args: argparse.Namespace) -> int:
+    if args.statsbomb:
+        from .live.statsbomb import ATTRIBUTION, build_dashboard_from_statsbomb
+
+        out = build_dashboard_from_statsbomb(args.statsbomb, Path(args.out), focus=args.focus)
+        print(ATTRIBUTION)
+    else:
+        from .live.dashboard import build
+
+        out = build(Path(args.out), args.home, args.away, seed=args.seed)
+    if not args.no_eval and _inject_live_eval(out):
+        print("embedded live_eval.json precision/lift per insight type")
     print(f"wrote {out} ({out.stat().st_size // 1024} KB)")
     return 0
 
@@ -305,6 +336,14 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--away", default="real_madrid")
     s.add_argument("--seed", type=int, default=4)
     s.add_argument("--out", default="football_agent/reports/live_dashboard.html")
+    s.add_argument(
+        "--statsbomb",
+        type=int,
+        metavar="MATCH_ID",
+        help="replay a REAL StatsBomb open-data match instead of the simulation (attribution required)",
+    )
+    s.add_argument("--focus", help="team slug to coach (with --statsbomb; default home team)")
+    s.add_argument("--no-eval", action="store_true", help="do not embed live_eval.json accuracy")
     s.set_defaults(fn=cmd_live_dashboard)
     s = sub.add_parser("dashboard", help="build the self-contained HTML dashboard")
     s.add_argument("--out", default="football_agent/reports/dashboard.html")
@@ -314,10 +353,30 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--port", type=int, default=8090)
     s.add_argument("--reload", action="store_true")
     s.set_defaults(fn=cmd_serve)
+    _register_workstreams(sub)
     args = p.parse_args(argv)
     global _INCLUDE_DEMO
     _INCLUDE_DEMO = bool(getattr(args, "demo", False))
-    return args.fn(args)
+    fn = getattr(args, "fn", None) or getattr(args, "func", None)
+    return int(fn(args) or 0)
+
+
+def _register_workstreams(sub) -> None:
+    """Sub-commands contributed by the workstream packages (quality, CRM, backtest, ...)."""
+    from .backtest.cli_hooks import register as register_backtest
+    from .compliance.cli_hooks import register as register_compliance
+    from .crm.cli_hooks import register as register_crm
+    from .live.cli_hooks import register as register_live_real
+    from .quality.cli_hooks import register as register_quality
+
+    for register in (
+        register_quality,
+        register_crm,
+        register_live_real,
+        register_backtest,
+        register_compliance,
+    ):
+        register(sub)
 
 
 if __name__ == "__main__":  # pragma: no cover

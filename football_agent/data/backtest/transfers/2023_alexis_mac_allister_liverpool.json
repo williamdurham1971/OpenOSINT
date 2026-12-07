@@ -1,0 +1,76 @@
+{
+  "transfer_id": "2023_alexis_mac_allister_liverpool",
+  "window": "2023-summer",
+  "player_name": "Alexis Mac Allister",
+  "date_of_birth": "1998-12-24",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "DM",
+    "AM"
+  ],
+  "from_club": "Brighton & Hove Albion",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Liverpool",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 42.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "press-resistant",
+      "two-way",
+      "set-pieces"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jurgen Klopp",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 5,
+    "replacing_player": "Fabinho/Henderson (midfield rebuild)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 33,
+      "league_starts": 31,
+      "league_minutes": 2609,
+      "goals": 5,
+      "assists": 5
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Success: 7G/7A all comps, played as No.6 for long stretches; PL title 2024/25."
+  },
+  "sources": [
+    "https://statmuse.com/fc/ask/alexis-mac-allister-stats-with-liverpool",
+    "https://www.liverpoolfc.com/news/kop-10-who-made-most-assists-liverpool-2023-24",
+    "https://www.skysports.com/football/news/11095/12897484/mac-allister-to-undergo-liverpool-medical",
+    "https://the42.ie/ahead-of-e52-million-move-mac-allister-set-to-undergo-liverpool-medical-6086767-Jun2023"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Release-clause fee reported GBP 35m (EUR ~42m; the42 headline says EUR 52m - conflict). Season-1 from StatMuse. Pre-transfer: reportedly Brighton's top scorer 2022/23 but totals not verified -> null. World Cup winner Dec 2022. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

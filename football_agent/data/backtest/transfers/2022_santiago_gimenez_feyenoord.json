@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_santiago_gimenez_feyenoord",
+  "window": "2022-summer",
+  "player_name": "Santiago Giménez",
+  "date_of_birth": "2001-04-18",
+  "age_at_transfer": 21,
+  "nationality": [
+    "MEX"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Cruz Azul",
+  "from_league": "Liga MX",
+  "from_country": "MEX",
+  "to_club": "Feyenoord",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 4.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Liga MX",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Arne Slot",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Cyriel Dessers",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 32,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 15,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "15 league goals, title winner 2022/23 (23 all comps). Sold to AC Milan Feb 2025 (club record) - outside 24m."
+  },
+  "sources": [
+    "https://espndeportes.espn.com/futbol/mexico/nota/_/id/10684012/santiago-gimenez-cruz-azul-acuerda-fichaje-feyenoord-eredivisie",
+    "https://www.foxsports.com.mx/2023/03/07/los-chamaquearon-grandes-actuaciones-de-santi-gimenez-con-feyenoord-hacen-perder-dinero-a-cruz-azul/",
+    "https://en.wikipedia.org/wiki/Santiago_Gim%C3%A9nez",
+    "https://nos.nl/artikel/2554394-gimenez-tekent-bij-ac-milan-en-is-duurste-feyenoorder-ooit"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR4m for 50% of rights (ESPN/Fox MX); Soccerway EUR6m. Pre-transfer Liga MX stats only from unlabeled aggregator table -> null. Season-1 Wikipedia + Goal agree (32/15). replacing_player Dessers is general record, unsourced. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

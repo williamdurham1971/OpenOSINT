@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_artem_dovbyk_girona_fc",
+  "window": "2023-summer",
+  "player_name": "Artem Dovbyk",
+  "date_of_birth": "1997-06-21",
+  "age_at_transfer": 26,
+  "nationality": [
+    "UKR"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "SC Dnipro-1",
+  "from_league": "Ukrainian Premier League",
+  "from_country": "UKR",
+  "to_club": "Girona FC",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 7.75,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Míchel",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 10,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 24,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Pichichi 2023/24 (24 league goals); Girona finished 3rd. Sold to AS Roma Aug 2024 in a deal reported as 'nearing EUR 40m' incl. variables (fixed part not verified -> exit fee null)."
+  },
+  "sources": [
+    "https://theanalyst.com/articles/artem-dovbyk-girona-ukraine-euro-2024/",
+    "https://gironafc.cat/en/news/dovbyk-top-scorer-of-first-division",
+    "https://www.football-espana.net/2024/08/02/roma-confirm-signing-of-top-scorer-in-la-liga-in-deal-nearing-e40m",
+    "https://en.wikipedia.org/wiki/Artem_Dovbyk"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee varies EUR 7-7.75m; 7.75 most repeated. Goals verified; league apps not verified -> null. Girona 2022/23 finish 10th from memory (not in snippets) - low confidence on that field. Pre-transfer null."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_oriol_romeu_fc_barcelona",
+  "window": "2023-summer",
+  "player_name": "Oriol Romeu",
+  "date_of_birth": "1991-09-24",
+  "age_at_transfer": 31,
+  "nationality": [
+    "ESP"
+  ],
+  "position": "DM",
+  "secondary_positions": [],
+  "from_club": "Girona FC",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "FC Barcelona",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": 3,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Xavi Hernández",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": "Sergio Busquets (left 2023)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 28,
+      "league_starts": 11,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Struggled (930 league minutes, knee injury); loaned back to Girona for 2024/25 (~13 months after signing)."
+  },
+  "sources": [
+    "https://www.fcbarcelona.com/en/football/first-team/news/3594827/oriol-romeu-third-signing-for-fc-barcelona",
+    "https://www.fcbarcelona.com/en/news/4076327/agreement-with-girona-fc-for-the-loan-of-oriol-romeu",
+    "https://www.fotmob.com/news/nbdstzd8ur5g1csrytuz3wxh3-romeu-returns-girona-season-long-loan",
+    "https://global.espn.com/football/story/_/id/38023935/barcelona-complete-signing-midfielder-oriol-romeu-girona"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee (commonly cited ~EUR 3.4m) NOT verified -> null. Contract 3 yrs to 2026 per FCB. Season-1 28 apps/11 starts from FotMob. Busquets replacement is contextual inference, not a sourced quote. Pre-transfer null."
+  }
+}

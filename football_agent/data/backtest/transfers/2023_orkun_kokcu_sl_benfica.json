@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2023_orkun_kokcu_sl_benfica",
+  "window": "2023-summer",
+  "player_name": "Orkun Kökçü",
+  "date_of_birth": "2000-12-29",
+  "age_at_transfer": 22,
+  "nationality": [
+    "TUR",
+    "NLD"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "AM",
+    "DM"
+  ],
+  "from_club": "Feyenoord",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "SL Benfica",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 25.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Feyenoord all comps (scope uncertain)",
+    "apps": 38,
+    "starts": null,
+    "minutes": 3193,
+    "goals": 3,
+    "assists": 9,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "captain",
+      "deep playmaker"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Roger Schmidt",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 27,
+      "league_starts": null,
+      "league_minutes": 1784,
+      "goals": null,
+      "assists": 7
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Club-record fee. Season-1 league goals conflict (7 vs 8) -> null."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Orkun_K%C3%B6k%C3%A7%C3%BC",
+    "https://nos.nl/l/2478449",
+    "https://www.goal.com/en-au/player/o-kokcu/career/djbw3afgcgkbq22soig0xsjfu"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR25m + EUR5m variables (Wikipedia); others report 29.7-30m. Pre stats from Goal table row 22/23 (unclear if league-only). Season-1 from Goal table flagged as layout-uncertain. Captain of 2022/23 Eredivisie champions Feyenoord. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

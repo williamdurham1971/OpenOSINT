@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2023_iliman_ndiaye_olympique_de_marseille",
+  "window": "2023-summer",
+  "player_name": "Iliman Ndiaye",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "SEN"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "ST",
+    "LW"
+  ],
+  "from_club": "Sheffield United",
+  "from_league": "Championship",
+  "from_country": "ENG",
+  "to_club": "Olympique de Marseille",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 17.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Championship",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 14,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": 18.0,
+    "still_at_club_as_of": null,
+    "notes": "Struggled: 4 goals in 46 games all comps (44 per another source); sold to Everton July 2024 after one season."
+  },
+  "sources": [
+    "https://thescore.com/fran/news/2684961",
+    "https://ca.soccerway.com/player/ndiaye-iliman/Im0c6Oy7/transfers",
+    "https://www.skysports.com/football/news/11095/13159919/everton-complete-ndiaye-signing-from-marseille",
+    "https://yorkshirepost.co.uk/sport/football/sheffield-united/former-sheffield-united-international-striker-set-for-premier-league-move-after-difficult-time-at-marseille-4678844"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee 17 (AFP/Soccerway; Sky said GBP 20m). Exit fee 18 per Soccerway; others GBP 15-17m / EUR 20m; Everton: undisclosed. Season-1 Ligue-1-only split not found -> null. Pre = 14 Championship goals 2022/23 (apps not retrieved). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

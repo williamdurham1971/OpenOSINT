@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2022_calvin_bassey_afc_ajax",
+  "window": "2022-summer",
+  "player_name": "Calvin Bassey",
+  "date_of_birth": "1999-12-31",
+  "age_at_transfer": 22,
+  "nationality": [
+    "NGA"
+  ],
+  "position": "CB",
+  "secondary_positions": [
+    "LB"
+  ],
+  "from_club": "Rangers",
+  "from_league": "Scottish Premiership",
+  "from_country": "SCO",
+  "to_club": "AFC Ajax",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 23.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Scottish Premiership",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "left-footed centre-back",
+      "converted left-back"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Alfred Schreuder",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Lisandro Martínez",
+    "position_need_evidence": "Dutch press framed Bassey as Lisandro Martinez's successor after his sale to Man Utd (fcupdate.nl)."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 25,
+      "league_starts": 20,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": 22.5,
+    "still_at_club_as_of": null,
+    "notes": "Sold to Fulham July 2023 after one season (39 official Ajax matches, 1 goal)."
+  },
+  "sources": [
+    "https://www.skysports.com/football/news/11788/12655608/calvin-bassey-ajax-sign-rangers-defender-in-deal-worth-just-under-23m",
+    "https://www.fcupdate.nl/voetbalnieuws/2022/07/ajax-smijt-weer-met-miljoenen-opvolger-van-martinez-is-binnen",
+    "https://english.ajax.nl/articles/ajax-and-fulham-fc-reach-agreement-on-calvin-bassey/",
+    "https://www.nhnieuws.nl/nieuws/322537/calvin-bassey-is-akkoord-met-fulham-en-vertrekt-bij-ajax"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee 'just under GBP23m' (Sky) / EUR23m (Goal) -> 23.0 approx. Pre-transfer Rangers 2021/22 apps not found -> null. Season-1 25 Eredivisie apps/20 starts (NH Nieuws, whole Ajax spell = one season). Exit fee EUR22.5m per Ajax. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

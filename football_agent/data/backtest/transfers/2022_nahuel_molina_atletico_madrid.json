@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2022_nahuel_molina_atletico_madrid",
+  "window": "2022-summer",
+  "player_name": "Nahuel Molina",
+  "date_of_birth": "1998-04-06",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "RB",
+  "secondary_positions": [],
+  "from_club": "Udinese",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Atlético Madrid",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 10.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Diego Simeone",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 33,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Established starter at right-back; 43 apps in all competitions in 2022/23."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nahuel_Molina",
+    "https://fbref.com/en/players/23610943/",
+    "https://en.atleticodemadrid.com/noticias/molina-is-now-a-red-white-player"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee conflict: Wikipedia EUR 10m + 5m variables (10 used as fixed part), AiScore EUR 20m. Season-1 33 apps/4 G per Wikipedia + FBref. Pre-transfer: 68 Serie A apps/10 goals across 2 Udinese seasons (aggregate, not per-season) -> per-season fields null."
+  }
+}

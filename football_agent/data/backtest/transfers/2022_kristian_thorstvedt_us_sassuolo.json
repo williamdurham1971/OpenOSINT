@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_kristian_thorstvedt_us_sassuolo",
+  "window": "2022-summer",
+  "player_name": "Kristian Thorstvedt",
+  "date_of_birth": "1999-03-13",
+  "age_at_transfer": 23,
+  "nationality": [
+    "NOR"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "KRC Genk",
+  "from_league": "Belgian Pro League",
+  "from_country": "BEL",
+  "to_club": "US Sassuolo",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 10.2,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Belgian Pro League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Alessio Dionisi",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 31,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 2,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Rotation/starter at mid-table Sassuolo; 2 league goals."
+  },
+  "sources": [
+    "https://www.krcgenk.be/en/news/4745/kristian-thorstvedt-23-joins-sassuolo",
+    "https://football-italia.net/?p=695104",
+    "https://en.wikipedia.org/wiki/Kristian_Thorstvedt",
+    "https://fbref.com/it/squadre/1e972a99/2021-2022/Statistiche-Genk"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee ~EUR10.2m (release clause ~10m). Pre 2021/22 league conflict: Wikipedia 35 apps/6g vs FBref 29/5 -> null. Season-1 31 apps/2 goals (Wikipedia). Lower-fee export from Belgium to a mid-table big-5 club (sampling rule). Coach Dionisi general record. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2021_leon_bailey_aston_villa",
+  "window": "2021-summer",
+  "player_name": "Leon Bailey",
+  "date_of_birth": "1997-08-09",
+  "age_at_transfer": 23,
+  "nationality": [
+    "JAM"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "Bayer Leverkusen",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Aston Villa",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 32.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "pace",
+      "dribbler"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Dean Smith",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 11,
+    "replacing_player": "Jack Grealish",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 18,
+      "league_starts": 7,
+      "league_minutes": null,
+      "goals": 1,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Injury-hit first season (18 PL apps, 1 goal; two separate injuries by Nov 2021). Later 10 PL goals in 2023/24 - a delayed success."
+  },
+  "sources": [
+    "https://www.avfc.co.uk/news/2022/august/25/bailey--i-feel-like-a-new-signing",
+    "https://www.sporting-heroes.net/football/aston-villa/leon-bailey-16509/league-appearances_a42314",
+    "https://statmuse.com/fc/ask/leon-bailey-stats-with-aston-villa",
+    "https://jamaica-gleaner.com/article/sports/20211205/bailey-bitten-injury-bug-again",
+    "https://en.wikipedia.org/wiki/Leon_Bailey"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 18 apps/7 starts/1 goal agreed by club + StatMuse. Pre-transfer 2020/21 Bundesliga stats conflicting between sources (one shows 0 goals, implausible) -> left null. Fee ~EUR 32m reported (approx; not verified in search). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

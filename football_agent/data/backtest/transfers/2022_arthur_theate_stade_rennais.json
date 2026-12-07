@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_arthur_theate_stade_rennais",
+  "window": "2022-summer",
+  "player_name": "Arthur Theate",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "BEL"
+  ],
+  "position": "LB",
+  "secondary_positions": [
+    "CB"
+  ],
+  "from_club": "Bologna",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Stade Rennais",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 19.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Serie A",
+    "apps": 31,
+    "starts": null,
+    "minutes": 2424,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 35,
+      "league_starts": 35,
+      "league_minutes": 3129,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Ever-present starter in season 1. Season-1 goals conflict (4 StatMuse vs ambiguous 0 Goal.com) -> null."
+  },
+  "sources": [
+    "https://www.maxifoot.fr/football/article-51781.htm",
+    "https://statmuse.com/fc/ask/arthur-theate-stats-with-rennes",
+    "https://www.goal.com/en-ca/player/a-theate/career/8qlz4omhgfnzyb2cgeou7xn56"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 19 (Maxifoot). Pre 31 apps/2424 min from Goal.com row (labels not explicit). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

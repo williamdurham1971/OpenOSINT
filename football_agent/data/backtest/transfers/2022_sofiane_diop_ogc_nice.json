@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_sofiane_diop_ogc_nice",
+  "window": "2022-summer",
+  "player_name": "Sofiane Diop",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "AS Monaco",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "OGC Nice",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 22.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Ligue 1",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 22,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 1,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Weak first season at Nice (1 league goal in 22)."
+  },
+  "sources": [
+    "https://www.maxifoot.fr/football/article-51781.htm",
+    "https://en.wikipedia.org/wiki/Sofiane_Diop",
+    "https://www.ogcnice.com/en/article/122247/sofiane-diop-joins-ogc-nice.html",
+    "https://asmonaco.com/en/sofiane-diop-joins-ogc-nice"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 22 (Maxifoot, Soccerway). Signed 29 Aug 2022. Pre-transfer Monaco 2021/22 season stats not retrieved (career 105 apps/17 G at Monaco). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2021_marcel_sabitzer_bayern_munich",
+  "window": "2021-summer",
+  "player_name": "Marcel Sabitzer",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "AUT"
+  ],
+  "position": "CM",
+  "secondary_positions": [],
+  "from_club": "RB Leipzig",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Bayern Munich",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 15.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Julian Nagelsmann",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 25,
+      "league_starts": 8,
+      "league_minutes": 905,
+      "goals": 1,
+      "assists": 1
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Squad player (8 league starts) in season 1; loaned to Manchester United Jan 2023 and sold to Dortmund summer 2023 (see 2023 record)."
+  },
+  "sources": [
+    "https://bulinews.com/news/9866/the-20-most-expensive-bundesliga-transfers-2021-summer-window",
+    "https://aws.fbref.com/en/squads/054efa67/2021-2022/Bayern-Munich-Stats",
+    "https://en.wikipedia.org/wiki/Marcel_Sabitzer"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 15 (BuliNews/90min). Season-1 from FBref squad table row. Pre-transfer 2020/21 stats not retrieved -> null. Loaned_out_within_12m: Jan-2023 loan was ~17 months after -> false. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

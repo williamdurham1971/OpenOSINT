@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_gleison_bremer_juventus",
+  "window": "2022-summer",
+  "player_name": "Gleison Bremer",
+  "date_of_birth": "1997-03-18",
+  "age_at_transfer": 25,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "Torino",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Juventus",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 41.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Serie A",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Massimiliano Allegri",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": "Matthijs de Ligt (sold to Bayern, July 2022)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 30,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": 1
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Regular starter (2,640 league minutes per FootballCritic). Named Serie A best defender 2021/22 before the move."
+  },
+  "sources": [
+    "https://www.goal.com/en/news/juventus-confirm-gleison-bremer-capture-50m-transfer-torino/bltae69d56367f44e70",
+    "https://www.fotmob.com/news/2udxzvswgur217stx40iqjng9-bremer-completes-juventus-move-after-de-ligt-departure",
+    "https://www.footballcritic.com/bremer/career-stats/191684",
+    "https://www.soccerway.com/player/bremer/INWVBb0R"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR 41m + up to 8-9m add-ons (club statement via Reuters). Season-1 30 apps/4 G/1 A agreed by FootballCritic + Soccerway. Pre-transfer: 'started 33 of 38 league games' in 2021/22 (AP) - starts not stored per schema field (starts kept null), apps not verified. De Ligt link per FotMob headline."
+  }
+}

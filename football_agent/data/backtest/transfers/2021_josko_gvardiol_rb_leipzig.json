@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2021_josko_gvardiol_rb_leipzig",
+  "window": "2021-summer",
+  "player_name": "Joško Gvardiol",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "HRV"
+  ],
+  "position": "CB",
+  "secondary_positions": [
+    "LB"
+  ],
+  "from_club": "Dinamo Zagreb",
+  "from_league": "HNL",
+  "from_country": "HRV",
+  "to_club": "RB Leipzig",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 16.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "HNL",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 29,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 2,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Deal agreed Sept 2020, effective 1 July 2021 (loaned back to Dinamo). Starter in season 1; sold to Manchester City summer 2023 (~24 months; exit fee not captured here)."
+  },
+  "sources": [
+    "https://bundesliga.com/en/bundesliga/news/rb-leipzig-sign-highly-rated-centre-back-josko-gvardiol-dinamo-zagreb-13016",
+    "https://global.espn.com/football/story/_/id/38120238/how-gvardiol-incredible-rise-saw-land-man-city",
+    "https://rbleipzig.com/en/news/2023-2024/josko-gvardiol-joins-manchester-city/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 16 (ESPN). Season-1 apps conflict: 29 (bundesliga.com) vs 28 (FBref). Pre-transfer Dinamo stats not retrieved -> null. Window classified 2021-summer by effective date though signing was announced Sept 2020. left_within_24m=false: moved Aug 2023, >24 months after 1 Jul 2021. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

@@ -112,6 +112,62 @@ uv run python -m football_agent live-dashboard --home arsenal --away real_madrid
 curl -N 'localhost:8090/live/arsenal/real_madrid/stream?speed=4'  # SSE
 ```
 
+## Doğrulama, uyum ve operasyon modülleri
+
+Aşağıdaki modüller `python -m football_agent <komut>` ve FastAPI (`python -m football_agent serve`)
+üzerinden kullanılır. Hepsi "veri uydurma yok" kuralına bağlıdır: bilinmeyen değer `null` + açıklama.
+
+### Veri kalitesi ve çelişki kuyruğu (`quality/`, `providers/`)
+- `quality` komutu / `GET /quality/summary`: her kaydın `as_of` yaşına göre **güncel (<30 g) / eskiyor /
+  bayat (>90 g)** sınıfı, alan doluluğu ve güven dağılımı. Panoda kulüp ve oyuncu profilinde rozet olarak görünür.
+- `conflicts` / `GET /quality/conflicts`, `POST /quality/conflicts/{id}/resolve`: oyuncu dosyası ile kulüp
+  dosyası çelişirse (ör. oyuncu kulübün kadrosunda yok) kayıt açılır; yalnızca insan, kanıt URL'siyle çözer.
+  Panoda "Doğrulama bekliyor" kartı.
+- `providers/`: Wyscout / StatsBomb API / Opta için arayüz iskeletleri; lisans olmadan veri döndürmez.
+- **Sınırlar:** Bugün tüm kulüp dosyaları "bayat", oyuncuların çoğu "eskiyor": veri tek seferlik bir araştırma
+  turundan geliyor, otomatik yenileme lisanslı sağlayıcı olmadan çalışmaz. Çözme uç noktası
+  `data/conflicts.json`'a yazar ve **kimlik doğrulaması yoktur**; dağıtımdan önce yetkilendirme şart.
+
+### Yeni web uygulaması (`api_v2.py`, `web/`)
+- `/api/v2/players|clubs|facets` (aksan/büyük-küçük harf duyarsız arama, sayfalama) ve `/app` tembel yüklemeli arayüz.
+- **Sınırlar:** Veri her süreçte belleğe alınır; çok kullanıcılı ölçek ve yetkilendirme yok.
+
+### CRM ve dosyalar (`crm/`)
+- `crm-client`, `crm-stage`, `crm-report`, `crm-shortlist`, `crm-dossier` komutları ve `/crm/*` uç noktaları:
+  temsil durumu, süreç olayları, açık rızayla oyuncu öz-bildirimi (rıza yoksa 403), kısa liste, yazdırılabilir HTML dosya.
+  KVKK/GDPR için dışa aktarma ve silme (`export`, `erase`).
+- **Sınırlar:** Yerel SQLite (`FOOTBALL_AGENT_DB`); `*.sqlite3` git'e girmez. API'de kimlik doğrulaması yok —
+  kişisel veri içerdiği için internete açık çalıştırılmamalı.
+
+### Motor geri testi (`backtest/`)
+- `backtest` / `GET /backtest/summary`: 162 geçmiş transfer, transfer anındaki bilgiyle puanlanıp ilk sezon sonucuyla
+  karşılaştırılır (`reports/backtest.md|json`). Panoda "Motor doğrulaması (geri test)" kartı.
+- **Dürüst sonuç:** İlk sezon başarı AUC'si 0,64, %95 GA [0,32; 0,91] — **0,5'i içeriyor, öngörü gücü kanıtlanmadı**
+  (N=18). Erken ayrılık AUC'si (0,38) çoğunlukla bonservisin açıklanıp açıklanmadığından gelir; finansal boyut
+  çıkınca 0,46. Taktik, sakatlık ve mental boyutlar bu veri setinde sabit, ihtiyaç boyutu totolojik (transfer
+  zaten olmuş) ve "alınmayan oyuncu" karşılaştırması yok: motorun eşleştirme mantığı bu testle **doğrulanmış sayılmaz**.
+  Başarı etiketi asimetrik (kiralık gidişler dakika bilinmeden başarısız sayılıyor).
+
+### Uyum: FIFA FFAR kontrolleri (`compliance/`)
+- `compliance` / `/compliance/*`: komisyon tavanları, ödeme, çifte temsil, lisans ve başarı bonusu kontrolleri;
+  her bulgu kural kimliği, yürürlük durumu (yürürlükte/askıda/bilinmiyor), güven ve kaynak URL'leri taşır.
+  Panoda "Uyum (FIFA FFAR)" kartı; oyuncu görünümündeki bonus planında karar belirgin gösterilir.
+- **Bonus planı hiçbir oyuncu için "onaylı" değildir** (ajansın oyuncuya nakit ödemesine izin veren ya da yasaklayan
+  kural metni bulunamadı); 18 yaş altı oyuncularda proje önlemi olarak **engellenir** ve uyumlu alternatif
+  (komisyonu baştan düşürmek) önerilir.
+- **Sınırlar: hukuki tavsiye değildir.** Kurallar web araması özetlerinden gelir, birincil düzenleme metni okunmadı;
+  ücret tavanı, ödeme ve çifte temsil hükümleri mahkeme kararlarıyla askıda olarak işaretli ve durum değişebilir.
+  Lisanslı bir avukat doğrulamadan karar verilmemeli.
+
+### Gerçek maçlarla saha kenarı (`live/statsbomb.py`, `live/evaluate.py`)
+- `live-real list|play`, `live-dashboard --statsbomb <match_id>` (gerçek maçı kayıttan oynatır) ve `live-eval`
+  (8 uyarı tipinin 115 gerçek maçta isabeti, `reports/live_eval.md|json`). Panelde her uyarının yanında
+  "bu uyarının gerçek maçlardaki isabeti: x%" ve lift görünür.
+- Veri: **StatsBomb Open Data** (https://github.com/statsbomb/open-data), atıf zorunlu; panelde atıf metni gösterilir.
+- **Sınırlar:** Lift'ler 1,02–1,29: yalnızca `fatigue` ve `striker_isolated` taban orandan anlamlı biçimde iyi,
+  diğerleri ayırt edilemiyor. Event verisinde sprint/fiziksel veri yok (yorgunluk vekil ölçü). Kayıttan oynatmada
+  yedek pozisyonları geleceği sızdırır. Örnek panel maçı (WC 2022 finali) değerlendirme setinin içindedir.
+
 ## Hızlı başlangıç
 
 ```bash

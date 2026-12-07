@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_donyell_malen_borussia_dortmund",
+  "window": "2021-summer",
+  "player_name": "Donyell Malen",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "ST"
+  ],
+  "from_club": "PSV Eindhoven",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "Borussia Dortmund",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 30.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Eredivisie",
+    "apps": 32,
+    "starts": null,
+    "minutes": null,
+    "goals": 19,
+    "assists": 8,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Jadon Sancho",
+    "position_need_evidence": "Signed in the same window Sancho left for Manchester United (bundesliga.com)."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 27,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 5,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Modest first season (5 BL goals in 27); better in UCL (3 in 6). Stayed beyond 24 months (later improved)."
+  },
+  "sources": [
+    "https://www.t-online.de/sport/fussball/bundesliga/id_90720188/transfermarkt-im-corona-bann-sparsame-shopping-tour-in-der-bundesliga.html",
+    "https://en.wikipedia.org/wiki/Donyell_Malen",
+    "https://bundesliga.com/en/bundesliga/news/donyell-malen-finally-fulfilling-his-promise-to-power-borussia-dortmund-s-title-tilt-23315",
+    "https://www.statscrew.com/worldfootball/stats/p-malendon001"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre 32 matches/19 goals (Wikipedia; may be league-only or all comps), 8 assists (bundesliga.com). Season-1 27 apps/5 goals consistent across statscrew and bundesliga.com. Replacing-Sancho link is contextual inference from timing. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

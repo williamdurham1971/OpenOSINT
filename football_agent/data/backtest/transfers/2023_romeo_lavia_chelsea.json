@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_romeo_lavia_chelsea",
+  "window": "2023-summer",
+  "player_name": "Romeo Lavia",
+  "date_of_birth": "2004-01-06",
+  "age_at_transfer": 19,
+  "nationality": [
+    "BEL"
+  ],
+  "position": "DM",
+  "secondary_positions": [],
+  "from_club": "Southampton",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Chelsea",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 62.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "young",
+      "press-resistant"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Mauricio Pochettino",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 12,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 1,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Severe flop by availability: one 32-minute appearance in 2023/24 (ankle then thigh injury); recurring injuries afterwards."
+  },
+  "sources": [
+    "https://ca.sports.yahoo.com/news/rom-o-lavia-chelsea-season-140858362.html",
+    "https://www.goal.com/en/lists/chelsea-extent-romeo-lavia-setback-injury-record-enzo-maresca/bltb89a0431640d54a1",
+    "https://uk.soccerway.com/player/lavia-romeo/UepSPHBj/injury-history"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1: one appearance of 32 minutes (league minutes assumed=32 not set; competition was Premier League v Crystal Palace per reports - left null for safety). Fee GBP 53m (Goal) + add-ons; EUR 62m approximate. Pre-transfer Southampton 2022/23 stats not verified -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

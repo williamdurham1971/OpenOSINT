@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2022_antony_manchester_united",
+  "window": "2022-summer",
+  "player_name": "Antony",
+  "date_of_birth": "2000-02-24",
+  "age_at_transfer": 22,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "RW",
+  "secondary_positions": [],
+  "from_club": "Ajax",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 95.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Eredivisie",
+    "apps": 23,
+    "starts": null,
+    "minutes": null,
+    "goals": 8,
+    "assists": 4,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "left-footed inverted winger",
+      "dribbler"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Erik ten Hag",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 6,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 25,
+      "league_starts": 23,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": 2
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop relative to fee (~GBP 85m): 4 PL goals season 1; fell to fourth choice by 2024; loaned to Real Betis Jan 2025 (outside 24 months)."
+  },
+  "sources": [
+    "https://www.goal.com/en-ca/player/antony/career/v22q59d00b5v78rgx7v8z3vu",
+    "https://www.statscrew.com/worldfootball/stats/p-anton000045",
+    "https://www.manutd.com/en/news/detail/club-statement-antony-completes-transfer-from-ajax-to-man-utd",
+    "https://theanalyst.com/eu/2024/02/antony-from-marquee-signing-to-fourth-choice/",
+    "https://en.wikipedia.org/wiki/Antony_(footballer,_born_2000)"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "high",
+    "notes": "Pre Eredivisie 2021/22 23 apps/8G/4A and season-1 25 apps (23 starts)/4G/2A agreed across sources. Coach Ten Hag (his former Ajax coach) - destination-context link. Fee EUR 95m is the commonly reported base figure. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

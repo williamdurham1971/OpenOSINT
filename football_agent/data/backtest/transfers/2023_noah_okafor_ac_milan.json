@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_noah_okafor_ac_milan",
+  "window": "2023-summer",
+  "player_name": "Noah Okafor",
+  "date_of_birth": "2000-05-24",
+  "age_at_transfer": 23,
+  "nationality": [
+    "CHE"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "ST"
+  ],
+  "from_club": "Red Bull Salzburg",
+  "from_league": "Austrian Bundesliga",
+  "from_country": "AUT",
+  "to_club": "AC Milan",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 14.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Austrian Bundesliga",
+    "apps": 21,
+    "starts": null,
+    "minutes": null,
+    "goals": 7,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Stefano Pioli",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 28,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 6,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Mostly impact sub (sscnapoli: six of seven Serie A goals off the bench - count conflicts with 6). Later joined Napoli (date not verified here)."
+  },
+  "sources": [
+    "https://www.acmilan.com/en/news/articles/extra/2023-07-22/official-statement-noah-okafor",
+    "https://www.thescore.com/seri/news/2680220",
+    "https://sscnapoli.it/en/ufficiale-okafor-e-un-nuovo-calciatore-del-napoli/",
+    "https://www.livesoccertv.com/player/n-okafor/338581/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee ~EUR14m (press; Soccerway 15.5). Stats from Napoli announcement + LiveSoccerTV. Season-1 goals 6 vs 7 inconsistent within source. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

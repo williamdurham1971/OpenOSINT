@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2022_julian_alvarez_manchester_city",
+  "window": "2022-summer",
+  "player_name": "Julián Álvarez",
+  "date_of_birth": "2000-01-31",
+  "age_at_transfer": 22,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "ST",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "River Plate",
+  "from_league": "Argentine Primera División",
+  "from_country": "ARG",
+  "to_club": "Manchester City",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 17.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021",
+    "competition": "Argentine Primera División",
+    "apps": 35,
+    "starts": null,
+    "minutes": null,
+    "goals": 20,
+    "assists": 9,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Pep Guardiola",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 31,
+      "league_starts": 13,
+      "league_minutes": 1465,
+      "goals": 9,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Signed Jan 2022 (5.5-yr deal), stayed at River until Jul 2022. Backup to Haaland in treble season. Sold to Atletico Madrid Aug 2024 (~25 months after arrival) -> left_within_24m null (borderline)."
+  },
+  "sources": [
+    "https://www.espn.com/soccer/soccer-transfers/story/4582742/manchester-city-complete-five-and-a-half-year-deal-for-river-plates-julian-alvarez",
+    "https://www.skysports.com/football/news/11095/12621727/julian-alvarez-everything-you-need-to-know-about-manchester-citys-incoming-striker-from-river-plate",
+    "https://premierleague.com/players/52723",
+    "https://fbref.com/en/squads/b8fd03ef/2022-2023/Stats",
+    "https://global.espn.com/football/story/_/id/40745655/julian-alvarez-seals-transfer-atletico-madrid-man-city"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee GBP14m initial (City) / EUR17m / ~GBP18m reported -> 17.0. Contract 5.5 years (stored 5). Pre = Argentine 2021 calendar season (35 apps/20g/9a, Sky). Season-1 PL site + FBref agree. Exit fee to Atlético reported GBP82m incl. add-ons - not converted, null. left_within_24m set... see notes; treat as ambiguous. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

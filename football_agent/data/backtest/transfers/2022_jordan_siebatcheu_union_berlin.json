@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_jordan_siebatcheu_union_berlin",
+  "window": "2022-summer",
+  "player_name": "Jordan Siebatcheu",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "USA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "BSC Young Boys",
+  "from_league": "Swiss Super League",
+  "from_country": "CHE",
+  "to_club": "Union Berlin",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 6.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Swiss Super League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 32,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Lower-fee flop: 4 BL goals in 32 apps; loaned to Gladbach 31 Aug 2023 (~14 months, option not exercised), later left for Reims."
+  },
+  "sources": [
+    "https://www.livesoccertv.com/player/t-siebatcheu/257414/",
+    "https://www.berliner-kurier.de/union/1-fc-union-gladbach-geiz-so-wollen-die-fohlen-jordan-ohne-viel-kohle-holen-li.2220888",
+    "https://bundesliga.com/en/bundesliga/news/jordan-pefok-siebatcheu-joins-borussia-monchengladbach-on-loan-from-union-berlin-24618",
+    "https://www.fc-union-berlin.de/en/news/jordan-siebatcheu-loaned-to-gladbach-kQK2z"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 6 (LiveSoccerTV + Berliner Kurier). Contract to 2026. Pre-transfer Young Boys 2021/22 stats not retrieved. left_within_24m=true via season-long loan out (Aug 2023), not a permanent sale. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

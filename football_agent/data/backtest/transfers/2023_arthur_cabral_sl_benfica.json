@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2023_arthur_cabral_sl_benfica",
+  "window": "2023-summer",
+  "player_name": "Arthur Cabral",
+  "date_of_birth": "1998-04-25",
+  "age_at_transfer": 25,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "ACF Fiorentina",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "SL Benfica",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 20.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Fiorentina all competitions",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 17,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Roger Schmidt",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Gonçalo Ramos",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "11 goals in 43 games all comps 2023/24 (Benfica). Left for Botafogo June 2025 (~22 months)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arthur_Cabral",
+    "https://www.rtp.pt/noticias/1a-liga/benfica-contrata-avancado-brasileiro-arthur-cabral-por-20-milhoes-de-euros_d1506646",
+    "https://www.slbenfica.pt/en-us/agora/noticias/2025/06/09/futebol-benfica-arthur-cabral-saida-transferencia-botafogo"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR20m + 5m add-ons. Pre: 17 goals all comps 2022/23 (club top scorer), league split not found. Season-1 league split not found -> null. replacing_player Ramos (sold to PSG 2023) is general record, unsourced here. left_within_24m left null: exit Jun 2025 is ~22 months but date of completion not checked. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

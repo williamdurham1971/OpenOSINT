@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2022_jesse_lingard_nottingham_forest",
+  "window": "2022-summer",
+  "player_name": "Jesse Lingard",
+  "date_of_birth": "1992-12-15",
+  "age_at_transfer": 29,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "ST",
+    "LW"
+  ],
+  "from_club": "Manchester United",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Nottingham Forest",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 0.0,
+  "loan": false,
+  "contract_years": 1,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "second striker",
+      "pressing"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Steve Cooper",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": "Newly promoted club; signed as marquee free agent and club's top earner (GBP 115k/week base, per Sky)."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 17,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": 0
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop: 0 G/A in 17 PL apps (2G/2A in League Cup); hamstring injury Jan 2023; released June 2023 after one year."
+  },
+  "sources": [
+    "https://www.skysports.com/football/news/11095/12894980/jesse-lingard-nottingham-forest-release-forward-12-months-after-making-him-top-earner",
+    "https://www.goal.com/en-gb/news/jesse-lingard-released-nottingham-forest-one-year-former-man-utd-free-agent-summer-window/blt27a03b7b4b6049c4",
+    "https://thescore.com/epl/news/2658024"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "high",
+    "notes": "Free transfer (fee 0) on a one-year deal; contract_years=1 (one-year deal per reports) (wage is gross GBP 115k/wk base, not net -> wage field null). Pre-transfer 2021/22 Man Utd stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

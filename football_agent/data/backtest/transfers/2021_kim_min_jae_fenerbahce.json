@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2021_kim_min_jae_fenerbahce",
+  "window": "2021-summer",
+  "player_name": "Kim Min-jae",
+  "date_of_birth": "1996-11-15",
+  "age_at_transfer": 24,
+  "nationality": [
+    "KOR"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "Beijing Guoan",
+  "from_league": "Chinese Super League",
+  "from_country": "CHN",
+  "to_club": "Fenerbahçe",
+  "to_league": "Süper Lig",
+  "to_country": "TUR",
+  "fee_eur_m": 3.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021",
+    "competition": "Chinese Super League",
+    "apps": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Vítor Pereira",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 31,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 1,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Sold to Napoli Jul 2022 after one season (~11 months), then Serie A champion. Distinct transfer from 2022_kim_min_jae_ssc_napoli."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kim_Min-jae_(footballer)",
+    "https://fbref.com/en/players/e0f8151c/Kim-Min-jae",
+    "https://www.turkiyegazetesi.com.tr/spor/799749.aspx",
+    "https://sscnapoli.it/en/il-napoli-ufficializza-lacquisto-di-kim-minjae"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR3m (Wikipedia). Pre: only 2 CSL apps in 2021 before leaving (FBref); 2020 season not retrieved. Season-1 31 apps/1 goal (FBref, LiveSoccerTV, Turkish press). Exit fee to Napoli not verified in this pass -> null; coach Pereira general record. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

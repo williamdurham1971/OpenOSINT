@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_chuba_akpom_afc_ajax",
+  "window": "2023-summer",
+  "player_name": "Chuba Akpom",
+  "date_of_birth": "1995-10-09",
+  "age_at_transfer": 27,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Middlesbrough",
+  "from_league": "Championship",
+  "from_country": "ENG",
+  "to_club": "AFC Ajax",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 12.3,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Championship",
+    "apps": 40,
+    "starts": null,
+    "minutes": null,
+    "goals": 28,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Maurice Steijn",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Loaned to Lille for 2024/25 (14 apps, 3 goals); later loaned/sold to Ipswich (2025-26, single source). Flop relative to Championship output."
+  },
+  "sources": [
+    "https://english.ajax.nl/articles/akpom-hopefully-i-can-add-something-to-the-history",
+    "https://itv.com/news/tyne-tees/2023-08-16/middlesbrough-talisman-chuba-akpom-completes-105m-move-to-ajax",
+    "https://english.ajax.nl/articles/chuba-akpom-joins-lille-osc-on-loan/",
+    "https://www.soccerway.com/news/soccer-eredivisie-chuba-akpom-to-return-to-ajax-after-loan-stint-at-lille-mission-accomplished/jNxwz4Wa"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR12.3m (+2m variables) per Ajax; ITV GBP10.5m initial. Pre 28 goals/40 Championship games 2022/23. Season-1 Eredivisie stats not found -> null. Lille loan date (late Aug/Sep 2024) is >12 months -> loaned_out_within_12m=false; counts as leaving within 24m (loan departure). Coach Steijn = general record, unsourced here. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

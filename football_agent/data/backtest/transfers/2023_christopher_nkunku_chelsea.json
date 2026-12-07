@@ -1,0 +1,76 @@
+{
+  "transfer_id": "2023_christopher_nkunku_chelsea",
+  "window": "2023-summer",
+  "player_name": "Christopher Nkunku",
+  "date_of_birth": "1997-11-14",
+  "age_at_transfer": 25,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "ST",
+    "LW"
+  ],
+  "from_club": "RB Leipzig",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Chelsea",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 60.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 16,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "second striker",
+      "dribbler",
+      "finisher"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Mauricio Pochettino",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 12,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Injury flop: knee surgery Aug 2023 (pre-season), out until mid-Dec; then hip/hamstring. 3 goals in 14 apps all comps, only 2 PL starts. Sold to AC Milan Aug 2025 (~25 months)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Christopher_Nkunku",
+    "https://www.premierleague.com/en/news/3621274",
+    "https://au.sports.yahoo.com/christopher-nkunku-offers-chelsea-fitness-203702265.html",
+    "https://www.livesoccertv.com/player/c-nkunku/281696/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre 16 Bundesliga goals 2022/23 (joint top scorer) verified; apps null. Season-1 PL apps not verified (only all-comps 14 apps/3G, 2 PL starts) -> league_apps null, league_starts 2 not set to avoid mixing. Fee GBP 52-53m (EUR ~60m). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2022_taiwo_awoniyi_nottingham_forest",
+  "window": "2022-summer",
+  "player_name": "Taiwo Awoniyi",
+  "date_of_birth": "1997-08-12",
+  "age_at_transfer": 24,
+  "nationality": [
+    "NGA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Union Berlin",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Nottingham Forest",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 20.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "physical",
+      "runs-in-behind"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Steve Cooper",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": "Newly promoted via Championship play-offs; mass recruitment window."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 27,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 10,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Lower-table success: 10 PL goals helped Forest survive."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Taiwo_Awoniyi",
+    "https://www.goal.com/en-ca/lists/premier-league-top-scorers-2022-23/bltd2dba951587004f5",
+    "https://theanalyst.com/articles/taiwo-awoniyi-nottingham-forest-signing",
+    "https://www.premierleague.com/news/2669528"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 10 PL goals verified (multiple); 27 apps from Wikipedia table only. Pre-transfer Union 2021/22 stats not verified -> null. Fee ~GBP 17m (EUR ~20.5m) - approximate. Forest prev season Championship (4th, promoted) so PL position null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

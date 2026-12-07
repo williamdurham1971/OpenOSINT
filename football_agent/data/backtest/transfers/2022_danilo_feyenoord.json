@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2022_danilo_feyenoord",
+  "window": "2022-summer",
+  "player_name": "Danilo",
+  "date_of_birth": "1999-04-07",
+  "age_at_transfer": 23,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "AFC Ajax",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "Feyenoord",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 0.0,
+  "loan": false,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Eredivisie",
+    "apps": 13,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Arne Slot",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 34,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 10,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Free transfer (contract expiry) between rivals; backup-turned-contributor in title season. Season-1 conflict: 34/10 (recent sources) vs 28/8 (older table)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Danilo_(footballer,_born_1999)",
+    "https://www.nhnieuws.nl/nieuws/304175/pikante-transfer-voor-danilo-hij-verruilt-ajax-voor-feyenoord",
+    "https://www.fcupdate.nl/voetbalnieuws/2022/07/feyenoord-aanwinst-danilo-ik-heb-een-betere-klik-met-slot"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Free transfer -> fee 0.0 (not null: fee is known to be zero). Pre 2021/22 Ajax: 13 Eredivisie apps (12 as sub), 2 goals, from aggregator table. Season-1 partially conflicting; recent figure used. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

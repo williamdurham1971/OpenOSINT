@@ -1,0 +1,7685 @@
+{
+ "generated_at": "2026-12-07",
+ "source": {
+  "provider": "StatsBomb Open Data",
+  "url": "https://github.com/statsbomb/open-data",
+  "attribution": "Veri: StatsBomb Open Data (https://github.com/statsbomb/open-data) — Data provided by StatsBomb (Hudl). Ücretsiz açık veri, atıf zorunlu."
+ },
+ "competitions": [
+  "FIFA World Cup 2022",
+  "UEFA Euro 2024"
+ ],
+ "match_ids": [
+  3857286,
+  3857271,
+  3857282,
+  3857285,
+  3857254,
+  3857265,
+  3857279,
+  3857300,
+  3857268,
+  3857277,
+  3857284,
+  3857291,
+  3857258,
+  3857287,
+  3857290,
+  3857298,
+  3857272,
+  3857273,
+  3857274,
+  3857301,
+  3857266,
+  3857288,
+  3857289,
+  3857297,
+  3857263,
+  3857281,
+  3857283,
+  3857295,
+  3857259,
+  3857269,
+  3857270,
+  3857299,
+  3857261,
+  3857267,
+  3857278,
+  3857294,
+  3857257,
+  3857260,
+  3857264,
+  3857275,
+  3857255,
+  3857276,
+  3857292,
+  3857296,
+  3857256,
+  3857262,
+  3857280,
+  3857293,
+  3869117,
+  3869151,
+  3869118,
+  3869152,
+  3869219,
+  3869253,
+  3869220,
+  3869254,
+  3869321,
+  3869420,
+  3869354,
+  3869486,
+  3869519,
+  3869552,
+  3869684,
+  3869685,
+  3930158,
+  3930159,
+  3930160,
+  3930161,
+  3930162,
+  3930163,
+  3938637,
+  3930164,
+  3930165,
+  3938638,
+  3930166,
+  3938639,
+  3930167,
+  3930168,
+  3930169,
+  3930170,
+  3930171,
+  3930172,
+  3930173,
+  3938640,
+  3938641,
+  3930174,
+  3930175,
+  3938642,
+  3930176,
+  3930177,
+  3930178,
+  3930179,
+  3930180,
+  3930181,
+  3930182,
+  3938643,
+  3930183,
+  3930184,
+  3938644,
+  3938645,
+  3940878,
+  3940983,
+  3941017,
+  3941018,
+  3941019,
+  3941020,
+  3941021,
+  3941022,
+  3942226,
+  3942349,
+  3942227,
+  3942382,
+  3942752,
+  3942819,
+  3943043
+ ],
+ "failed": [],
+ "horizons_min": {
+  "short": 10.0,
+  "substitution": 15.0
+ },
+ "runtime_s": 86.8,
+ "matches": 115,
+ "team_minute_samples": 19052,
+ "real_substitutions": 1054,
+ "insights": {
+  "aerial_risk": {
+   "ground_truth": "opp. set-piece shot in next 10'",
+   "firings": 25,
+   "evaluable": 25,
+   "hits": 11,
+   "matches_with_firing": 22,
+   "precision": 0.44,
+   "precision_ci95": [
+    0.267,
+    0.629
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.259,
+    0.63
+   ],
+   "base_rate": 0.4275,
+   "base_rate_unmatched": 0.4383,
+   "base_samples": 19052,
+   "lift": 1.03,
+   "by_severity": {
+    "act": {
+     "n": 19,
+     "precision": 0.3684
+    },
+    "watch": {
+     "n": 6,
+     "precision": 0.6667
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.1409,
+    "base_mean": 0.118,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": {
+    "label": "opp. set-piece xG, next 10'",
+    "mean_after_firing": 0.0412,
+    "base_mean": 0.0552
+   }
+  },
+  "fatigue": {
+   "ground_truth": "that player substituted off in next 15'",
+   "firings": 1448,
+   "evaluable": 1448,
+   "hits": 320,
+   "matches_with_firing": 114,
+   "precision": 0.221,
+   "precision_ci95": [
+    0.2,
+    0.243
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.196,
+    0.248
+   ],
+   "base_rate": 0.1788,
+   "base_rate_unmatched": 0.1817,
+   "base_samples": 61826,
+   "lift": 1.24,
+   "by_severity": {
+    "act": {
+     "n": 883,
+     "precision": 0.2152
+    },
+    "watch": {
+     "n": 565,
+     "precision": 0.2301
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.1461,
+    "base_mean": 0.129,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": null
+  },
+  "flank_overload": {
+   "ground_truth": "opp. non-penalty shot from that lane in next 10'",
+   "firings": 1983,
+   "evaluable": 1983,
+   "hits": 313,
+   "matches_with_firing": 115,
+   "precision": 0.158,
+   "precision_ci95": [
+    0.142,
+    0.175
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.14,
+    0.176
+   ],
+   "base_rate": 0.1417,
+   "base_rate_unmatched": 0.1428,
+   "base_samples": 19052,
+   "lift": 1.12,
+   "by_severity": {
+    "act": {
+     "n": 1602,
+     "precision": 0.1492
+    },
+    "watch": {
+     "n": 381,
+     "precision": 0.1942
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.127,
+    "base_mean": 0.118,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": {
+    "label": "opp. xG from that lane, next 10'",
+    "mean_after_firing": 0.0154,
+    "base_mean": 0.0109
+   }
+  },
+  "lane_working": {
+   "ground_truth": "our non-penalty shot from that lane in next 10'",
+   "firings": 199,
+   "evaluable": 199,
+   "hits": 39,
+   "matches_with_firing": 92,
+   "precision": 0.196,
+   "precision_ci95": [
+    0.147,
+    0.257
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.146,
+    0.251
+   ],
+   "base_rate": 0.166,
+   "base_rate_unmatched": 0.1656,
+   "base_samples": 19052,
+   "lift": 1.18,
+   "by_severity": {
+    "info": {
+     "n": 199,
+     "precision": 0.196
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.1206,
+    "base_mean": 0.1208,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": {
+    "label": "our xG from that lane, next 10'",
+    "mean_after_firing": 0.0249,
+    "base_mean": 0.017
+   }
+  },
+  "momentum_against": {
+   "ground_truth": "opp. xG > our xG in next 10'",
+   "firings": 157,
+   "evaluable": 157,
+   "hits": 76,
+   "matches_with_firing": 89,
+   "precision": 0.484,
+   "precision_ci95": [
+    0.407,
+    0.562
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.396,
+    0.571
+   ],
+   "base_rate": 0.4517,
+   "base_rate_unmatched": 0.4541,
+   "base_samples": 19052,
+   "lift": 1.07,
+   "by_severity": {
+    "watch": {
+     "n": 157,
+     "precision": 0.4841
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.1166,
+    "base_mean": 0.1234,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": {
+    "label": "opp. xG, next 10'",
+    "mean_after_firing": 0.1166,
+    "base_mean": 0.1234
+   }
+  },
+  "momentum_for": {
+   "ground_truth": "our xG > opp. xG in next 10'",
+   "firings": 157,
+   "evaluable": 157,
+   "hits": 76,
+   "matches_with_firing": 89,
+   "precision": 0.484,
+   "precision_ci95": [
+    0.407,
+    0.562
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.396,
+    0.571
+   ],
+   "base_rate": 0.4517,
+   "base_rate_unmatched": 0.4541,
+   "base_samples": 19052,
+   "lift": 1.07,
+   "by_severity": {
+    "info": {
+     "n": 157,
+     "precision": 0.4841
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.1308,
+    "base_mean": 0.1234,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": {
+    "label": "our xG, next 10'",
+    "mean_after_firing": 0.1166,
+    "base_mean": 0.1234
+   }
+  },
+  "press_collapse": {
+   "ground_truth": "opp. pass share next 10' > its share so far",
+   "firings": 610,
+   "evaluable": 610,
+   "hits": 312,
+   "matches_with_firing": 113,
+   "precision": 0.511,
+   "precision_ci95": [
+    0.472,
+    0.551
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.469,
+    0.553
+   ],
+   "base_rate": 0.4996,
+   "base_rate_unmatched": 0.4997,
+   "base_samples": 19052,
+   "lift": 1.02,
+   "by_severity": {
+    "act": {
+     "n": 313,
+     "precision": 0.4888
+    },
+    "watch": {
+     "n": 297,
+     "precision": 0.5354
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.1252,
+    "base_mean": 0.1192,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": {
+    "label": "opp. pass share %, next 10'",
+    "mean_after_firing": 51.0403,
+    "base_mean": 50.0
+   }
+  },
+  "striker_isolated": {
+   "ground_truth": "that striker substituted off in next 15'",
+   "firings": 519,
+   "evaluable": 519,
+   "hits": 92,
+   "matches_with_firing": 114,
+   "precision": 0.177,
+   "precision_ci95": [
+    0.147,
+    0.212
+   ],
+   "precision_ci95_match_bootstrap": [
+    0.149,
+    0.204
+   ],
+   "base_rate": 0.137,
+   "base_rate_unmatched": 0.1644,
+   "base_samples": 17617,
+   "lift": 1.29,
+   "by_severity": {
+    "watch": {
+     "n": 519,
+     "precision": 0.1773
+    }
+   },
+   "opp_xg_next10": {
+    "mean_after_firing": 0.1294,
+    "base_mean": 0.1244,
+    "base_mean_unmatched": 0.1192
+   },
+   "continuous": null
+  }
+ },
+ "substitution_agreement": {
+  "recommendation_firings": 4425,
+  "any_sub_within_15": {
+   "rate": 0.565,
+   "base": 0.5566,
+   "base_unmatched": 0.4515,
+   "lift": 1.02
+  },
+  "exact_position_within_15": {
+   "rate": 0.132,
+   "base": 0.1046,
+   "base_unmatched": 0.0811,
+   "ci95": [
+    0.123,
+    0.143
+   ],
+   "lift": 1.26
+  },
+  "neighbour_position_within_15": {
+   "rate": 0.333,
+   "base": 0.3246,
+   "base_unmatched": 0.2558,
+   "lift": 1.02
+  },
+  "by_insight": {
+   "aerial_risk": {
+    "n": 22,
+    "exact_position_rate": 0.091
+   },
+   "fatigue": {
+    "n": 1448,
+    "exact_position_rate": 0.231
+   },
+   "flank_overload": {
+    "n": 1865,
+    "exact_position_rate": 0.074
+   },
+   "press_collapse": {
+    "n": 571,
+    "exact_position_rate": 0.112
+   },
+   "striker_isolated": {
+    "n": 519,
+    "exact_position_rate": 0.089
+   }
+  }
+ },
+ "firings_sample": [
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.7835,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 21.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.146471884,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 21.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 23.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 56.12244897959183,
+   "opp_xg10": 0.146471884,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 25.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.146471884,
+   "opp_xg10": 0.146471884
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 25.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.146471884,
+   "opp_xg10": 0.0062173195
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 35.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Almoez Ali",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Enner Valencia",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 39.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 40.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 44.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.21267414,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 50.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 53.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Almoez Ali",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.0855573644,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 53.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Enner Valencia",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 56.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.0855573644,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 71.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.009109482,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 72.2,
+      "off": "Romario Ibarra",
+      "on": "Jeremy Sarmiento",
+      "pos": "LW"
+     },
+     {
+      "t": 81.0,
+      "off": "Enner Valencia",
+      "on": "José Cifuentes",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 74.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 76.1,
+      "off": "Hassan Al Heidos",
+      "on": "Mohammed Al Bayati",
+      "pos": "CM"
+     },
+     {
+      "t": 76.2,
+      "off": "Almoez Ali",
+      "on": "Mohammed Muntari",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 78.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 81.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.045332674,
+   "opp_xg10": 0.045332674,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 94.2,
+      "off": "Michael Estrada",
+      "on": "Kevin Rodríguez",
+      "pos": "ST"
+     },
+     {
+      "t": 95.0,
+      "off": "Moisés Caicedo",
+      "on": "Alan Franco",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 83.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "qatar",
+   "t": 83.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Akram Afif",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857286,
+   "team": "ecuador",
+   "t": 83.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Michael Estrada",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.045332674,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 94.2,
+      "off": "Michael Estrada",
+      "on": "Kevin Rodríguez",
+      "pos": "ST"
+     },
+     {
+      "t": 95.0,
+      "off": "Moisés Caicedo",
+      "on": "Alan Franco",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 19.2,
+      "off": "Alireza Beiranvand",
+      "on": "Seyed Hossein Hosseini",
+      "pos": "GK"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 21.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 24.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 24.210526315789473,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 24.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.165142617,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 25.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Harry Kane",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 26.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 29.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.21971178,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 31.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.15273686,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 33.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 38.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 42.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.249558692,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 49.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 59.0,
+      "off": "Ali Karimi",
+      "on": "Saeid Ezatolahi",
+      "pos": "DM"
+     },
+     {
+      "t": 59.0,
+      "off": "Alireza Jahanbakhsh",
+      "on": "Ali Gholizadeh",
+      "pos": "AM"
+     },
+     {
+      "t": 59.0,
+      "off": "Roozbeh Cheshmi",
+      "on": "Mohammad Hossein Kanani Zadegan",
+      "pos": "CB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 54.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 59.0,
+      "off": "Ali Karimi",
+      "on": "Saeid Ezatolahi",
+      "pos": "DM"
+     },
+     {
+      "t": 59.0,
+      "off": "Alireza Jahanbakhsh",
+      "on": "Ali Gholizadeh",
+      "pos": "AM"
+     },
+     {
+      "t": 59.0,
+      "off": "Roozbeh Cheshmi",
+      "on": "Mohammad Hossein Kanani Zadegan",
+      "pos": "CB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "LB",
+   "lane": null,
+   "player": "Luke Shaw",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.11232807,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Alireza Jahanbakhsh",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.042866398,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 59.0,
+      "off": "Ali Karimi",
+      "on": "Saeid Ezatolahi",
+      "pos": "DM"
+     },
+     {
+      "t": 59.0,
+      "off": "Alireza Jahanbakhsh",
+      "on": "Ali Gholizadeh",
+      "pos": "AM"
+     },
+     {
+      "t": 59.0,
+      "off": "Roozbeh Cheshmi",
+      "on": "Mohammad Hossein Kanani Zadegan",
+      "pos": "CB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 59.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.042866398,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 59.0,
+      "off": "Ali Karimi",
+      "on": "Saeid Ezatolahi",
+      "pos": "DM"
+     },
+     {
+      "t": 59.0,
+      "off": "Alireza Jahanbakhsh",
+      "on": "Ali Gholizadeh",
+      "pos": "AM"
+     },
+     {
+      "t": 59.0,
+      "off": "Roozbeh Cheshmi",
+      "on": "Mohammad Hossein Kanani Zadegan",
+      "pos": "CB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 66.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 25.24271844660194,
+   "opp_xg10": 0.0065368367,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Luke Shaw",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.0065368367,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 68.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.101575528,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 76.9,
+      "off": "Milad Mohammadi",
+      "on": "Mehdi Torabi",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Luke Shaw",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.07223823169999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Raheem Sterling",
+      "on": "Jack Grealish",
+      "pos": "LW"
+     },
+     {
+      "t": 84.5,
+      "off": "Bukayo Saka",
+      "on": "Marcus Rashford",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Harry Maguire",
+      "on": "Eric Dier",
+      "pos": "CB"
+     },
+     {
+      "t": 84.5,
+      "off": "Mason Mount",
+      "on": "Phil Foden",
+      "pos": "AM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 72.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.07223823169999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Raheem Sterling",
+      "on": "Jack Grealish",
+      "pos": "LW"
+     },
+     {
+      "t": 84.5,
+      "off": "Bukayo Saka",
+      "on": "Marcus Rashford",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Harry Maguire",
+      "on": "Eric Dier",
+      "pos": "CB"
+     },
+     {
+      "t": 84.5,
+      "off": "Mason Mount",
+      "on": "Phil Foden",
+      "pos": "AM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 78.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 39.682539682539684,
+   "opp_xg10": 0.139971012,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Raheem Sterling",
+      "on": "Jack Grealish",
+      "pos": "LW"
+     },
+     {
+      "t": 84.5,
+      "off": "Bukayo Saka",
+      "on": "Marcus Rashford",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Harry Maguire",
+      "on": "Eric Dier",
+      "pos": "CB"
+     },
+     {
+      "t": 84.5,
+      "off": "Mason Mount",
+      "on": "Phil Foden",
+      "pos": "AM"
+     },
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 79.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.07426961700000001,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Raheem Sterling",
+      "on": "Jack Grealish",
+      "pos": "LW"
+     },
+     {
+      "t": 84.5,
+      "off": "Bukayo Saka",
+      "on": "Marcus Rashford",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Harry Maguire",
+      "on": "Eric Dier",
+      "pos": "CB"
+     },
+     {
+      "t": 84.5,
+      "off": "Mason Mount",
+      "on": "Phil Foden",
+      "pos": "AM"
+     },
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Luke Shaw",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.136292267,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Raheem Sterling",
+      "on": "Jack Grealish",
+      "pos": "LW"
+     },
+     {
+      "t": 84.5,
+      "off": "Bukayo Saka",
+      "on": "Marcus Rashford",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Harry Maguire",
+      "on": "Eric Dier",
+      "pos": "CB"
+     },
+     {
+      "t": 84.5,
+      "off": "Mason Mount",
+      "on": "Phil Foden",
+      "pos": "AM"
+     },
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 83.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Harry Kane",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.136292267,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Raheem Sterling",
+      "on": "Jack Grealish",
+      "pos": "LW"
+     },
+     {
+      "t": 84.5,
+      "off": "Bukayo Saka",
+      "on": "Marcus Rashford",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Harry Maguire",
+      "on": "Eric Dier",
+      "pos": "CB"
+     },
+     {
+      "t": 84.5,
+      "off": "Mason Mount",
+      "on": "Phil Foden",
+      "pos": "AM"
+     },
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 84.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.06202265,
+   "opp_xg10": 0.06202265,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Raheem Sterling",
+      "on": "Jack Grealish",
+      "pos": "LW"
+     },
+     {
+      "t": 84.5,
+      "off": "Bukayo Saka",
+      "on": "Marcus Rashford",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Harry Maguire",
+      "on": "Eric Dier",
+      "pos": "CB"
+     },
+     {
+      "t": 84.5,
+      "off": "Mason Mount",
+      "on": "Phil Foden",
+      "pos": "AM"
+     },
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 86.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Luke Shaw",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.06202265,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 88.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 10.638297872340425,
+   "opp_xg10": 0.06202265,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 88.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "centre",
+   "player": null,
+   "hit": true,
+   "cont": 0.0776978,
+   "opp_xg10": 0.06202265
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 88.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "DM",
+   "lane": "centre",
+   "player": null,
+   "hit": true,
+   "cont": 0.0776978,
+   "opp_xg10": 0.0776978,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 90.8,
+      "off": "Ahmad Nourollahi",
+      "on": "Sardar Azmoun",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 88.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 89.36170212765957,
+   "opp_xg10": 0.0776978,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 90.8,
+      "off": "Ahmad Nourollahi",
+      "on": "Sardar Azmoun",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 89.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.06202265,
+   "opp_xg10": 0.06202265,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 89.2,
+      "off": "Harry Kane",
+      "on": "Callum Wilson",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 92.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.0776978,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 97.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "LB",
+   "lane": null,
+   "player": "Luke Shaw",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 97.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.7039787000000001,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 97.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 82.11920529801324,
+   "opp_xg10": 0.7039787000000001,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 98.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Mehdi Taremi",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.6262809,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 101.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 102.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.6262809,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 104.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.35130003
+  },
+  {
+   "match_id": 3857271,
+   "team": "england",
+   "t": 104.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.35130003
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 104.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857271,
+   "team": "iran",
+   "t": 107.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 64.17910447761194,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 17.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 39.83739837398374,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 18.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 23.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.0066337776,
+   "opp_xg10": 0.0066337776,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 25.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Josh Sargent",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 33.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 53.84615384615385,
+   "opp_xg10": 0.20100605,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 34.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.20100605,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 49.0,
+      "off": "Daniel James",
+      "on": "Kieffer Moore",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Josh Sargent",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.14399761,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 39.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 32.142857142857146,
+   "opp_xg10": 0.14399761,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 39.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 49.0,
+      "off": "Daniel James",
+      "on": "Kieffer Moore",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 43.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.14399761,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 44.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 49.0,
+      "off": "Daniel James",
+      "on": "Kieffer Moore",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 47.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 41.66666666666667,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 49.0,
+      "off": "Daniel James",
+      "on": "Kieffer Moore",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 49.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 53.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 53.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 29.75206611570248,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 53.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Gareth Bale",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 54.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Sergiño Dest",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.032130886,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 69.2,
+      "off": "Weston McKennie",
+      "on": "Brenden Aaronson",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Timothy Weah",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.032130886,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 69.2,
+      "off": "Weston McKennie",
+      "on": "Brenden Aaronson",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Ethan Ampadu",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 58.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.218800146,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 69.2,
+      "off": "Weston McKennie",
+      "on": "Brenden Aaronson",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 59.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 62.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.411505326,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 69.2,
+      "off": "Weston McKennie",
+      "on": "Brenden Aaronson",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Timothy Weah",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.37937444,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 69.2,
+      "off": "Weston McKennie",
+      "on": "Brenden Aaronson",
+      "pos": "CM"
+     },
+     {
+      "t": 77.4,
+      "off": "Josh Sargent",
+      "on": "Haji Wright",
+      "pos": "ST"
+     },
+     {
+      "t": 78.2,
+      "off": "Sergiño Dest",
+      "on": "DeAndre Yedlin",
+      "pos": "RB"
+     },
+     {
+      "t": 78.2,
+      "off": "Yunus Dimoara Musah",
+      "on": "Kellyn Kai Perry-Acosta",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RB",
+   "lane": null,
+   "player": "Sergiño Dest",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.37937444,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 69.2,
+      "off": "Weston McKennie",
+      "on": "Brenden Aaronson",
+      "pos": "CM"
+     },
+     {
+      "t": 77.4,
+      "off": "Josh Sargent",
+      "on": "Haji Wright",
+      "pos": "ST"
+     },
+     {
+      "t": 78.2,
+      "off": "Sergiño Dest",
+      "on": "DeAndre Yedlin",
+      "pos": "RB"
+     },
+     {
+      "t": 78.2,
+      "off": "Yunus Dimoara Musah",
+      "on": "Kellyn Kai Perry-Acosta",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Ethan Ampadu",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 67.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": "Tyler Adams",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.37937444,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 69.2,
+      "off": "Weston McKennie",
+      "on": "Brenden Aaronson",
+      "pos": "CM"
+     },
+     {
+      "t": 77.4,
+      "off": "Josh Sargent",
+      "on": "Haji Wright",
+      "pos": "ST"
+     },
+     {
+      "t": 78.2,
+      "off": "Sergiño Dest",
+      "on": "DeAndre Yedlin",
+      "pos": "RB"
+     },
+     {
+      "t": 78.2,
+      "off": "Yunus Dimoara Musah",
+      "on": "Kellyn Kai Perry-Acosta",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 68.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Gareth Bale",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 82.3,
+      "off": "Neco Williams",
+      "on": "Brennan Johnson",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 70.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 70.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.027433796
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Timothy Weah",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 77.4,
+      "off": "Josh Sargent",
+      "on": "Haji Wright",
+      "pos": "ST"
+     },
+     {
+      "t": 78.2,
+      "off": "Sergiño Dest",
+      "on": "DeAndre Yedlin",
+      "pos": "RB"
+     },
+     {
+      "t": 78.2,
+      "off": "Yunus Dimoara Musah",
+      "on": "Kellyn Kai Perry-Acosta",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Ethan Ampadu",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.121722336,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 82.3,
+      "off": "Neco Williams",
+      "on": "Brennan Johnson",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 72.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Tyler Adams",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 77.4,
+      "off": "Josh Sargent",
+      "on": "Haji Wright",
+      "pos": "ST"
+     },
+     {
+      "t": 78.2,
+      "off": "Sergiño Dest",
+      "on": "DeAndre Yedlin",
+      "pos": "RB"
+     },
+     {
+      "t": 78.2,
+      "off": "Yunus Dimoara Musah",
+      "on": "Kellyn Kai Perry-Acosta",
+      "pos": "CM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 74.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.121722336,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.3,
+      "off": "Neco Williams",
+      "on": "Brennan Johnson",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 77.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.121722336,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.3,
+      "off": "Neco Williams",
+      "on": "Brennan Johnson",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Timothy Weah",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.7835,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 91.5,
+      "off": "Timothy Weah",
+      "on": "Jordan Morris",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Ethan Ampadu",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 82.3,
+      "off": "Neco Williams",
+      "on": "Brennan Johnson",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 82.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.3,
+      "off": "Neco Williams",
+      "on": "Brennan Johnson",
+      "pos": "LB"
+     },
+     {
+      "t": 96.5,
+      "off": "Harry Wilson",
+      "on": "Sorba Thomas",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 83.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Gareth Bale",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 96.5,
+      "off": "Harry Wilson",
+      "on": "Sorba Thomas",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 86.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Timothy Weah",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.042556882,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 91.5,
+      "off": "Timothy Weah",
+      "on": "Jordan Morris",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 86.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.042556882,
+   "opp_xg10": 0.042556882
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 86.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Ethan Ampadu",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.019808901,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 96.5,
+      "off": "Harry Wilson",
+      "on": "Sorba Thomas",
+      "pos": "LW"
+     },
+     {
+      "t": 98.7,
+      "off": "Ethan Ampadu",
+      "on": "Joseff Morrell",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 86.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.042556882,
+   "opp_xg10": 0.019808901
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 86.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.042556882,
+   "opp_xg10": 0.019808901
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 87.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.019808901,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 96.5,
+      "off": "Harry Wilson",
+      "on": "Sorba Thomas",
+      "pos": "LW"
+     },
+     {
+      "t": 98.7,
+      "off": "Ethan Ampadu",
+      "on": "Joseff Morrell",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 89.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.042556882,
+   "opp_xg10": 0.042556882,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 91.5,
+      "off": "Timothy Weah",
+      "on": "Jordan Morris",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "united_states",
+   "t": 89.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": "Tyler Adams",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.042556882,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 91.5,
+      "off": "Timothy Weah",
+      "on": "Jordan Morris",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857282,
+   "team": "wales",
+   "t": 91.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.019808901
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.08248543,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 18.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.034923773,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 19.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.045367446,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 20.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 52.42718446601942,
+   "opp_xg10": 0.091375268,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 23.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.0381296615,
+   "opp_xg10": 0.0981933795,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 25.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Boulaye Dia",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.045367446,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 25.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Vincent Janssen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.0632696065,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 28.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.0381296615,
+   "opp_xg10": 0.0632696065,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 33.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 35.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.030127633,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 38.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Vincent Janssen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 40.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 25.0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 43.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 47.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.06871433,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 48.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.011074076,
+   "opp_xg10": 0.011074076,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 50.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 52.0,
+   "opp_xg10": 0.06871433,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Abdou Diallo",
+      "on": "Ismail Jakobs",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 52.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.10721081700000001,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Abdou Diallo",
+      "on": "Ismail Jakobs",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 53.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.011074076,
+   "opp_xg10": 0.069270833,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Vincent Janssen",
+      "on": "Memphis Depay",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Daley Blind",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.069270833,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Vincent Janssen",
+      "on": "Memphis Depay",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Steven Berghuis",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.069270833,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Vincent Janssen",
+      "on": "Memphis Depay",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 57.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.038496487,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Abdou Diallo",
+      "on": "Ismail Jakobs",
+      "pos": "LB"
+     },
+     {
+      "t": 70.9,
+      "off": "Boulaye Dia",
+      "on": "Bamba Dieng",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 57.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Krépin Diatta",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.038496487,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Abdou Diallo",
+      "on": "Ismail Jakobs",
+      "pos": "LB"
+     },
+     {
+      "t": 70.9,
+      "off": "Boulaye Dia",
+      "on": "Bamba Dieng",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 58.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.04221427,
+   "opp_xg10": 0.100411027,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Vincent Janssen",
+      "on": "Memphis Depay",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 61.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "DM",
+   "lane": "centre",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.04221427,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 64.1,
+      "off": "Vincent Janssen",
+      "on": "Memphis Depay",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "AM",
+   "lane": null,
+   "player": "Idrissa Gueye",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 70.9,
+      "off": "Boulaye Dia",
+      "on": "Bamba Dieng",
+      "pos": "ST"
+     },
+     {
+      "t": 75.9,
+      "off": "Cheikhou Kouyaté",
+      "on": "Pape Gueye",
+      "pos": "CM"
+     },
+     {
+      "t": 75.9,
+      "off": "Krépin Diatta",
+      "on": "Nicolas Jackson",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Daley Blind",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.10742208,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 80.8,
+      "off": "Steven Bergwijn",
+      "on": "Davy Klaassen",
+      "pos": "ST"
+     },
+     {
+      "t": 81.0,
+      "off": "Steven Berghuis",
+      "on": "Teun Koopmeiners",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": "Steven Berghuis",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.10742208,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 80.8,
+      "off": "Steven Bergwijn",
+      "on": "Davy Klaassen",
+      "pos": "ST"
+     },
+     {
+      "t": 81.0,
+      "off": "Steven Berghuis",
+      "on": "Teun Koopmeiners",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 67.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Krépin Diatta",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 70.9,
+      "off": "Boulaye Dia",
+      "on": "Bamba Dieng",
+      "pos": "ST"
+     },
+     {
+      "t": 75.9,
+      "off": "Cheikhou Kouyaté",
+      "on": "Pape Gueye",
+      "pos": "CM"
+     },
+     {
+      "t": 75.9,
+      "off": "Krépin Diatta",
+      "on": "Nicolas Jackson",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 68.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Steven Bergwijn",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.13937662,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 80.8,
+      "off": "Steven Bergwijn",
+      "on": "Davy Klaassen",
+      "pos": "ST"
+     },
+     {
+      "t": 81.0,
+      "off": "Steven Berghuis",
+      "on": "Teun Koopmeiners",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 70.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 44.26229508196721,
+   "opp_xg10": 0.13937662,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 80.8,
+      "off": "Steven Bergwijn",
+      "on": "Davy Klaassen",
+      "pos": "ST"
+     },
+     {
+      "t": 81.0,
+      "off": "Steven Berghuis",
+      "on": "Teun Koopmeiners",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Daley Blind",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.13937662,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 80.8,
+      "off": "Steven Bergwijn",
+      "on": "Davy Klaassen",
+      "pos": "ST"
+     },
+     {
+      "t": 81.0,
+      "off": "Steven Berghuis",
+      "on": "Teun Koopmeiners",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 78.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.06430619,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 80.8,
+      "off": "Steven Bergwijn",
+      "on": "Davy Klaassen",
+      "pos": "ST"
+     },
+     {
+      "t": 81.0,
+      "off": "Steven Berghuis",
+      "on": "Teun Koopmeiners",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 79.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.28603274,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "netherlands",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "LB",
+   "lane": null,
+   "player": "Daley Blind",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.072956291,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 82.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Idrissa Gueye",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.28603274,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 84.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 45.78313253012048,
+   "opp_xg10": 0.28603274,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857285,
+   "team": "senegal",
+   "t": 91.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.102816984
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.076775644,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 18.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 20.192307692307693,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 20.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.151686784,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 23.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 22.65625,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 25.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Issam Jebali",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.008709067,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 26.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 32.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "DM",
+   "lane": "centre",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.008709067,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 36.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Andreas Skov Olsen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.638426668,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 45.5,
+      "off": "Thomas Delaney",
+      "on": "Mikkel Damsgaard",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Issam Jebali",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 39.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.525231192,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 45.5,
+      "off": "Thomas Delaney",
+      "on": "Mikkel Damsgaard",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 40.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 56.92307692307692,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 42.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.245058312,
+   "opp_xg10": 0.245058312
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 42.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.245058312,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 42.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 48.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 65.59139784946237,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 49.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 53.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 63.793103448275865,
+   "opp_xg10": 0.25651878,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 53.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Issam Jebali",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.25651878,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "CB",
+   "lane": null,
+   "player": "Joachim Andersen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.121381418,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Rasmus Kristensen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.121381418,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "ST",
+   "lane": null,
+   "player": "Kasper Dolberg",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.121381418,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Mohamed Dräger",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.25651878,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Anis Slimane",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.25651878,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 57.0,
+   "key": "aerial_risk",
+   "severity": "act",
+   "position": "CB",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 58.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 52.63157894736842,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 62.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 41.30434782608695,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 65.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.92475792,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "ST",
+   "lane": null,
+   "player": "Kasper Dolberg",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RB",
+   "lane": null,
+   "player": "Rasmus Kristensen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Aïssa Laïdouni",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.92475792,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Anis Slimane",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.92475792,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 67.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RB",
+   "lane": null,
+   "player": "Mohamed Dräger",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.92475792,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 68.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 40.0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 68.7,
+      "off": "Simon Kjær",
+      "on": "Mathias Jensen",
+      "pos": "CB"
+     },
+     {
+      "t": 69.2,
+      "off": "Andreas Skov Olsen",
+      "on": "Jesper Lindstrøm",
+      "pos": "AM"
+     },
+     {
+      "t": 69.2,
+      "off": "Kasper Dolberg",
+      "on": "Andreas Cornelius",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 70.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.92475792,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Aïssa Laïdouni",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.9534814899999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Anis Slimane",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.9534814899999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 71.4,
+      "off": "Anis Slimane",
+      "on": "Naïm Sliti",
+      "pos": "RW"
+     },
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 72.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Mohamed Dräger",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.9534814899999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 72.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 65.09433962264151,
+   "opp_xg10": 0.9534814899999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 74.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.02872357,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 74.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 74.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.02872357,
+   "opp_xg10": 0.02872357
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 80.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 69.04761904761905,
+   "opp_xg10": 0.02872357,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     },
+     {
+      "t": 92.0,
+      "off": "Mohamed Dräger",
+      "on": "Wajdi Kechrida",
+      "pos": "RB"
+     },
+     {
+      "t": 92.5,
+      "off": "Aïssa Laïdouni",
+      "on": "Ferjani Sassi",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Rasmus Kristensen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 81.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 27.380952380952383,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Aïssa Laïdouni",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     },
+     {
+      "t": 92.0,
+      "off": "Mohamed Dräger",
+      "on": "Wajdi Kechrida",
+      "pos": "RB"
+     },
+     {
+      "t": 92.5,
+      "off": "Aïssa Laïdouni",
+      "on": "Ferjani Sassi",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 81.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     },
+     {
+      "t": 92.0,
+      "off": "Mohamed Dräger",
+      "on": "Wajdi Kechrida",
+      "pos": "RB"
+     },
+     {
+      "t": 92.5,
+      "off": "Aïssa Laïdouni",
+      "on": "Ferjani Sassi",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 82.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RB",
+   "lane": null,
+   "player": "Mohamed Dräger",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 84.5,
+      "off": "Youssef Msakni",
+      "on": "Hannibal Mejbri",
+      "pos": "LW"
+     },
+     {
+      "t": 84.7,
+      "off": "Issam Jebali",
+      "on": "Taha Yassine Khenissi",
+      "pos": "ST"
+     },
+     {
+      "t": 92.0,
+      "off": "Mohamed Dräger",
+      "on": "Wajdi Kechrida",
+      "pos": "RB"
+     },
+     {
+      "t": 92.5,
+      "off": "Aïssa Laïdouni",
+      "on": "Ferjani Sassi",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 83.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 86.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Rasmus Kristensen",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 86.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.14539434,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 92.0,
+      "off": "Mohamed Dräger",
+      "on": "Wajdi Kechrida",
+      "pos": "RB"
+     },
+     {
+      "t": 92.5,
+      "off": "Aïssa Laïdouni",
+      "on": "Ferjani Sassi",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "tunisia",
+   "t": 86.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": "Aïssa Laïdouni",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.14539434,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 92.0,
+      "off": "Mohamed Dräger",
+      "on": "Wajdi Kechrida",
+      "pos": "RB"
+     },
+     {
+      "t": 92.5,
+      "off": "Aïssa Laïdouni",
+      "on": "Ferjani Sassi",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857254,
+   "team": "denmark",
+   "t": 92.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.1766503,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 11.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 12.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 14.0,
+   "key": "aerial_risk",
+   "severity": "watch",
+   "position": "CB",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 18.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.098180205,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 20.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 36.36363636363637,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 20.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 23.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.098180205,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 28.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 31.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 33.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 53.57142857142857,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 47.0,
+      "off": "Nicola Zalewski",
+      "on": "Krystian Bielik",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 36.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 27.43362831858407,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 37.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": true,
+   "cont": 0.025630916,
+   "opp_xg10": 0.0408103064,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 47.0,
+      "off": "Nicola Zalewski",
+      "on": "Krystian Bielik",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 38.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Henry Martín",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 38.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 69.49152542372882,
+   "opp_xg10": 0.0408103064,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 47.0,
+      "off": "Nicola Zalewski",
+      "on": "Krystian Bielik",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Robert Lewandowski",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.0408103064,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 47.0,
+      "off": "Nicola Zalewski",
+      "on": "Krystian Bielik",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 46.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.008207667,
+   "opp_xg10": 0.032347477,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 47.0,
+      "off": "Nicola Zalewski",
+      "on": "Krystian Bielik",
+      "pos": "DM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 49.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 25.806451612903224,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 50.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 70.0,
+   "opp_xg10": 0.02413981,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 51.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.02413981,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 55.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.8851688799999999,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Jakub Kamiński",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.0609232,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RB",
+   "lane": null,
+   "player": "Matty Cash",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.0609232,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 56.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.12526629,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 58.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Hirving Lozano",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.8851688799999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 72.3,
+      "off": "Héctor Herrera",
+      "on": "Carlos Alberto Rodríguez",
+      "pos": "CM"
+     },
+     {
+      "t": 72.3,
+      "off": "Henry Martín",
+      "on": "Raúl Jiménez",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 62.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": true,
+   "cont": 0.009746956,
+   "opp_xg10": 0.074090046,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 73.2,
+      "off": "Sebastian Szymański",
+      "on": "Przemysław Frankowski",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Matty Cash",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.009746956,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 73.2,
+      "off": "Sebastian Szymański",
+      "on": "Przemysław Frankowski",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Jakub Kamiński",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.009746956,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 73.2,
+      "off": "Sebastian Szymański",
+      "on": "Przemysław Frankowski",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 67.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 72.3,
+      "off": "Héctor Herrera",
+      "on": "Carlos Alberto Rodríguez",
+      "pos": "CM"
+     },
+     {
+      "t": 72.3,
+      "off": "Henry Martín",
+      "on": "Raúl Jiménez",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 67.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": "Edson Álvarez",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 72.3,
+      "off": "Héctor Herrera",
+      "on": "Carlos Alberto Rodríguez",
+      "pos": "CM"
+     },
+     {
+      "t": 72.3,
+      "off": "Henry Martín",
+      "on": "Raúl Jiménez",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 68.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Henry Martín",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 72.3,
+      "off": "Héctor Herrera",
+      "on": "Carlos Alberto Rodríguez",
+      "pos": "CM"
+     },
+     {
+      "t": 72.3,
+      "off": "Henry Martín",
+      "on": "Raúl Jiménez",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 68.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Robert Lewandowski",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 73.2,
+      "off": "Sebastian Szymański",
+      "on": "Przemysław Frankowski",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 69.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Hirving Lozano",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 72.3,
+      "off": "Héctor Herrera",
+      "on": "Carlos Alberto Rodríguez",
+      "pos": "CM"
+     },
+     {
+      "t": 72.3,
+      "off": "Henry Martín",
+      "on": "Raúl Jiménez",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Matty Cash",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 73.2,
+      "off": "Sebastian Szymański",
+      "on": "Przemysław Frankowski",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 74.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Hirving Lozano",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.12449861,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 85.8,
+      "off": "Alexis Vega",
+      "on": "Uriel Antuna",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 77.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.12449861,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 85.8,
+      "off": "Alexis Vega",
+      "on": "Uriel Antuna",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 81.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 49.43820224719101,
+   "opp_xg10": 0.014301864,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 89.0,
+      "off": "Piotr Zieliński",
+      "on": "Arkadiusz Milik",
+      "pos": "AM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RB",
+   "lane": null,
+   "player": "Matty Cash",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.014301864,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 89.0,
+      "off": "Piotr Zieliński",
+      "on": "Arkadiusz Milik",
+      "pos": "AM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Jakub Kamiński",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.014301864,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 89.0,
+      "off": "Piotr Zieliński",
+      "on": "Arkadiusz Milik",
+      "pos": "AM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 82.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.12449861,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 85.8,
+      "off": "Alexis Vega",
+      "on": "Uriel Antuna",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "mexico",
+   "t": 82.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": "Edson Álvarez",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.12449861,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 85.8,
+      "off": "Alexis Vega",
+      "on": "Uriel Antuna",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 82.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 89.0,
+      "off": "Piotr Zieliński",
+      "on": "Arkadiusz Milik",
+      "pos": "AM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857265,
+   "team": "poland",
+   "t": 83.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Robert Lewandowski",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 89.0,
+      "off": "Piotr Zieliński",
+      "on": "Arkadiusz Milik",
+      "pos": "AM"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 12.0,
+      "off": "Lucas Hernandez",
+      "on": "Theo Hernández",
+      "pos": "LB"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 10.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.017692888,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 19.0,
+   "key": "flank_overload",
+   "severity": "watch",
+   "position": "DM",
+   "lane": "centre",
+   "player": null,
+   "hit": true,
+   "cont": 0.382999515,
+   "opp_xg10": 0.382999515,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 19.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 67.28971962616822,
+   "opp_xg10": 0.382999515,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 25.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Mitchell Duke",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 1.162279165,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 29.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 1.00704765,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 29.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 29.0,
+   "key": "aerial_risk",
+   "severity": "act",
+   "position": "CB",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 1.00704765,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 29.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 61.19402985074627,
+   "opp_xg10": 1.00704765,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 29.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 1.00704765,
+   "opp_xg10": 1.00704765
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 35.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 64.47368421052632,
+   "opp_xg10": 0.90934621,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 38.0,
+   "key": "press_collapse",
+   "severity": "watch",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 50.0,
+   "opp_xg10": 0.083539926,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Olivier Giroud",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.083539926,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 38.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Mitchell Duke",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.6815782100000001,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 39.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.083539926
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 40.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.6005913300000001,
+   "opp_xg10": 0.083539926
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 40.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 56.57894736842105,
+   "opp_xg10": 0.6005913300000001,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 40.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.6005913300000001,
+   "opp_xg10": 0.6005913300000001
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 43.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 52.142857142857146,
+   "opp_xg10": 0.083539926,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 49.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 32.47863247863248,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 53.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 53.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Olivier Giroud",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 53.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Mitchell Duke",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.11442987399999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 61.8,
+      "off": "Mitchell Duke",
+      "on": "Jason Cummings",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 54.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 30.76923076923077,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Ousmane Dembélé",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 55.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.11442987399999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 61.8,
+      "off": "Mitchell Duke",
+      "on": "Jason Cummings",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 55.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "ST",
+   "lane": null,
+   "player": "Mitchell Duke",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0.11442987399999999,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 61.8,
+      "off": "Mitchell Duke",
+      "on": "Jason Cummings",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 57.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Mathew Leckie",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.12751806,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 61.8,
+      "off": "Mitchell Duke",
+      "on": "Jason Cummings",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 58.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 59.0,
+   "key": "press_collapse",
+   "severity": "act",
+   "position": "DM",
+   "lane": null,
+   "player": null,
+   "hit": false,
+   "cont": 18.852459016393443,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 64.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.657913891,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 78.7,
+      "off": "Riley McGree",
+      "on": "Awer Denis Bul Mabil",
+      "pos": "CM"
+     },
+     {
+      "t": 78.9,
+      "off": "Craig Goodwin",
+      "on": "Garang Kuol",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Ousmane Dembélé",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 66.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "CB",
+   "lane": null,
+   "player": "Dayotchanculle Upamecano",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": false,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": []
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 67.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Mathew Leckie",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.530395831,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 78.7,
+      "off": "Riley McGree",
+      "on": "Awer Denis Bul Mabil",
+      "pos": "CM"
+     },
+     {
+      "t": 78.9,
+      "off": "Craig Goodwin",
+      "on": "Garang Kuol",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 68.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Theo Hernández",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 68.0,
+   "key": "striker_isolated",
+   "severity": "watch",
+   "position": "AM",
+   "lane": null,
+   "player": "Olivier Giroud",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 69.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "LB",
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0.527080611,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 78.7,
+      "off": "Riley McGree",
+      "on": "Awer Denis Bul Mabil",
+      "pos": "CM"
+     },
+     {
+      "t": 78.9,
+      "off": "Craig Goodwin",
+      "on": "Garang Kuol",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "CB",
+   "lane": null,
+   "player": "Dayotchanculle Upamecano",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 71.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Ousmane Dembélé",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 71.0,
+   "key": "lane_working",
+   "severity": "info",
+   "position": null,
+   "lane": "right",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 72.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "RW",
+   "lane": null,
+   "player": "Mathew Leckie",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0.499524955,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 78.7,
+      "off": "Riley McGree",
+      "on": "Awer Denis Bul Mabil",
+      "pos": "CM"
+     },
+     {
+      "t": 78.9,
+      "off": "Craig Goodwin",
+      "on": "Garang Kuol",
+      "pos": "LW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 73.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "LB",
+   "lane": null,
+   "player": "Theo Hernández",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": false,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 73.0,
+   "key": "momentum_for",
+   "severity": "info",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.323680715,
+   "opp_xg10": 0
+  },
+  {
+   "match_id": 3857279,
+   "team": "australia",
+   "t": 73.0,
+   "key": "momentum_against",
+   "severity": "watch",
+   "position": null,
+   "lane": null,
+   "player": null,
+   "hit": true,
+   "cont": 0.323680715,
+   "opp_xg10": 0.323680715
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 81.0,
+   "key": "fatigue",
+   "severity": "act",
+   "position": "CB",
+   "lane": null,
+   "player": "Dayotchanculle Upamecano",
+   "hit": false,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": false,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     },
+     {
+      "t": 94.8,
+      "off": "Benjamin Pavard",
+      "on": "Jules Koundé",
+      "pos": "RB"
+     },
+     {
+      "t": 94.8,
+      "off": "Olivier Giroud",
+      "on": "Marcus Thuram",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 82.0,
+   "key": "flank_overload",
+   "severity": "act",
+   "position": "RB",
+   "lane": "left",
+   "player": null,
+   "hit": false,
+   "cont": 0,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     },
+     {
+      "t": 94.8,
+      "off": "Benjamin Pavard",
+      "on": "Jules Koundé",
+      "pos": "RB"
+     },
+     {
+      "t": 94.8,
+      "off": "Olivier Giroud",
+      "on": "Marcus Thuram",
+      "pos": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "match_id": 3857279,
+   "team": "france",
+   "t": 82.0,
+   "key": "fatigue",
+   "severity": "watch",
+   "position": "RW",
+   "lane": null,
+   "player": "Ousmane Dembélé",
+   "hit": true,
+   "cont": null,
+   "opp_xg10": 0,
+   "sub": {
+    "any_sub": true,
+    "exact_pos": true,
+    "near_pos": true,
+    "real": [
+     {
+      "t": 82.4,
+      "off": "Aurélien Tchouaméni",
+      "on": "Youssouf Fofana",
+      "pos": "DM"
+     },
+     {
+      "t": 82.5,
+      "off": "Ousmane Dembélé",
+      "on": "Kingsley Coman",
+      "pos": "RW"
+     },
+     {
+      "t": 94.8,
+      "off": "Benjamin Pavard",
+      "on": "Jules Koundé",
+      "pos": "RB"
+     },
+     {
+      "t": 94.8,
+      "off": "Olivier Giroud",
+      "on": "Marcus Thuram",
+      "pos": "ST"
+     }
+    ]
+   }
+  }
+ ]
+}

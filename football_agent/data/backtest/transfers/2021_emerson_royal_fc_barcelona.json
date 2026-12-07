@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2021_emerson_royal_fc_barcelona",
+  "window": "2021-summer",
+  "player_name": "Emerson Royal",
+  "date_of_birth": "1999-01-14",
+  "age_at_transfer": 22,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "RB",
+  "secondary_positions": [],
+  "from_club": "Real Betis",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "FC Barcelona",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 9.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Ronald Koeman",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 3,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Early exit: sold to Tottenham on deadline day (31 Aug 2021) for EUR 25m (+ up to 5m add-ons) after 3 La Liga appearances, due to Barcelona's financial crisis. Season-1 line reflects only Barcelona appearances."
+  },
+  "sources": [
+    "https://www.fcbarcelona.com/en/news/2240292/agreement-with-tottenham-hotspur-for-the-transfer-of-emerson-royal",
+    "https://fourfourtwo.com/news/tottenham-transfer-news-emerson-royal-admits-disappointment-at-barcelona-sale",
+    "https://www.ibtimes.co.uk/barcelona-successfully-ship-off-257-million-defender-1693997"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "high",
+    "notes": "Buyback EUR 9m and sale EUR 25m from FCB official + press. Note buy was a clause exercised from Betis (player was co-owned/loaned there). Goals/assists for 3 apps not verified -> null. Pre-transfer null."
+  }
+}

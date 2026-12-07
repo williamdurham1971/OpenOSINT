@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_zeki_amdouni_burnley",
+  "window": "2023-summer",
+  "player_name": "Zeki Amdouni",
+  "date_of_birth": "2000-12-04",
+  "age_at_transfer": 22,
+  "nationality": [
+    "CHE"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "FC Basel",
+  "from_league": "Swiss Super League",
+  "from_country": "CHE",
+  "to_club": "Burnley",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Swiss Super League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "second striker"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Vincent Kompany",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": "Newly promoted (Championship winners 2022/23)."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 34,
+      "league_starts": 27,
+      "league_minutes": null,
+      "goals": 5,
+      "assists": 1
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Lower-table signing: 5 PL goals, Burnley relegated (W5 D6 L23 in his apps). Loaned to Benfica 2024/25 (~13 months after joining)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zeki_Amdouni",
+    "https://premierleague.com/players/128449",
+    "https://www.statmuse.com/fc/player/zeki-amdouni-6878/bio",
+    "https://www.sporting-heroes.net/football/burnley-fc/zeki-amdouni-17469/league-appearances_a44504"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee undisclosed -> null. Five-year contract (Wikipedia). Season-1 34 apps (7 sub)/5G (PL site) vs Wikipedia 29/4 - conflict. Pre-transfer Basel 2022/23 stats not verified -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

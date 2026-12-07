@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_giacomo_raspadori_ssc_napoli",
+  "window": "2022-summer",
+  "player_name": "Giacomo Raspadori",
+  "date_of_birth": "2000-02-18",
+  "age_at_transfer": 22,
+  "nationality": [
+    "ITA"
+  ],
+  "position": "ST",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "Sassuolo",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "SSC Napoli",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 30.0,
+  "loan": true,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Luciano Spalletti",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 25,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 2,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Rotation forward in title-winning season; injury mid-season. Obligation triggered, permanent from 1 July 2023."
+  },
+  "sources": [
+    "https://football-italia.net/official-raspadori-joins-napoli-from-sassuolo/",
+    "https://en.wikipedia.org/wiki/Giacomo_Raspadori",
+    "https://www.futbolfantasy.com/jugadores/giacomo-raspadori/serie-a-22-23",
+    "https://sscnapoli.it/en/il-napoli-ufficializza-lacquisto-di-giacomo-raspadori/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Loan EUR 5m + obligation EUR 25m (+ up to 5m bonuses) per Football Italia -> fee 30 = loan+obligation; another report says 5+30; transfer record EUR 26m. Season-1 25 apps / 2 G (Wikipedia + Futbolfantasy). Pre-transfer null."
+  }
+}

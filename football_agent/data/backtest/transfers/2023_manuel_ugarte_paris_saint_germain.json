@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_manuel_ugarte_paris_saint_germain",
+  "window": "2023-summer",
+  "player_name": "Manuel Ugarte",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "URY"
+  ],
+  "position": "DM",
+  "secondary_positions": [],
+  "from_club": "Sporting CP",
+  "from_league": "Primeira Liga",
+  "from_country": "PRT",
+  "to_club": "Paris Saint-Germain",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 60.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Primeira Liga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Luis Enrique",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 25,
+      "league_starts": 21,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Fell out of favour in spring 2024; sold to Manchester United on deadline day Aug 2024 (EUR 50m fixed + 10m add-ons per one report; GBP 42.2m initial per Sky)."
+  },
+  "sources": [
+    "https://www.newsbytesapp.com/news/sports/decoding-most-expensive-transfers-of-the-2023-24-ligue-1-summer/story",
+    "https://www.goal.com/en-au/lists/manuel-ugarte-man-utd-gbp51m-deadline-day-psg-midfielder-erik-ten-hag/blt0a9bf56df3a5d67c",
+    "https://www.skysports.com/football/news/11095/13203986/man-utd-agree-and-163-50-7m-deal-to-sign-ugarte-from-psg",
+    "https://en.news.psg.fr/press-releases/first-team/manuel-ugarte-joins-manchester-united"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 60 (release clause). Exit fee left null because structure differs across reports (50+10 EUR vs GBP 42.2+8.5). Pre-transfer Sporting stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

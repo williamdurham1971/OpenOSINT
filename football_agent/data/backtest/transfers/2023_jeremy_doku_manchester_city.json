@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2023_jeremy_doku_manchester_city",
+  "window": "2023-summer",
+  "player_name": "Jeremy Doku",
+  "date_of_birth": "2002-05-27",
+  "age_at_transfer": 21,
+  "nationality": [
+    "BEL"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "RW"
+  ],
+  "from_club": "Stade Rennais",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "Manchester City",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 65.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Ligue 1",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "elite dribbler",
+      "pace",
+      "1v1"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Pep Guardiola",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": "Riyad Mahrez",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 29,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Solid first season: 6G/9A in 43 apps all comps; 4 assists in one PL game v Bournemouth."
+  },
+  "sources": [
+    "https://www.cbssports.com/soccer/news/jeremy-doku-signs-for-manchester-city-in-gbp55-million-deal-from-rennes-as-pep-guardiola-adds-elite-dribbler",
+    "https://en.wikipedia.org/wiki/J%C3%A9r%C3%A9my_Doku",
+    "https://www.sporting-heroes.net/football/manchester-city/jeremy-doku-16726/premier-league-appearances_a44513/default.aspx",
+    "https://www.mancity.com/news/mens/jeremy-doku-season-overview-63853436"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee GBP 55m / EUR 65m (Wikipedia). Season-1 29 PL apps/3G (Sporting Heroes); PL assists unverified -> null. Mahrez left for Al-Ahli summer 2023 (contextual). Pre Rennes 2022/23 stats not verified. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

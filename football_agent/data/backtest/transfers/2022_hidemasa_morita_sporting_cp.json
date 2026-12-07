@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_hidemasa_morita_sporting_cp",
+  "window": "2022-summer",
+  "player_name": "Hidemasa Morita",
+  "date_of_birth": "1995-05-10",
+  "age_at_transfer": 27,
+  "nationality": [
+    "JPN"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "DM"
+  ],
+  "from_club": "CD Santa Clara",
+  "from_league": "Primeira Liga",
+  "from_country": "PRT",
+  "to_club": "Sporting CP",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 3.5,
+  "loan": false,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Primeira Liga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Rúben Amorim",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "João Palhinha",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 29,
+      "league_starts": 21,
+      "league_minutes": 1958,
+      "goals": 6,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Lower-fee signing from a lower-table club who became a regular. Season-1 goals possibly >6 per match logs (flagged)."
+  },
+  "sources": [
+    "https://www.sporting.pt/en/news/football/main-team/2022-07-03/morita-joins-sporting-cp",
+    "https://footballtransfers.com/en/players/hidemasa-morita",
+    "https://fbref.com/pt/equipes/13dc44fd/2022-2023/c32/Sporting-CP-Estatisticas-Primeira-Liga",
+    "https://www.statscrew.com/worldfootball/stats/t-SPOCP592/y-2022"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR3.5m (Soccerway/FootballTransfers); contract to 2026, EUR45m clause (Sporting). Pre Santa Clara 2021/22 stats not found -> null. replacing_player Palhinha (sold to Fulham Jul 2022) general record, unsourced here. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

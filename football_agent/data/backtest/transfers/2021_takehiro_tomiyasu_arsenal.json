@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2021_takehiro_tomiyasu_arsenal",
+  "window": "2021-summer",
+  "player_name": "Takehiro Tomiyasu",
+  "date_of_birth": "1998-11-05",
+  "age_at_transfer": 22,
+  "nationality": [
+    "JPN"
+  ],
+  "position": "RB",
+  "secondary_positions": [
+    "CB",
+    "LB"
+  ],
+  "from_club": "Bologna",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Arsenal",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 20.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Serie A",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "versatile defender",
+      "aerial"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Mikel Arteta",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 8,
+    "replacing_player": "Hector Bellerin",
+    "position_need_evidence": "Bellerin loaned to Real Betis same day (ESPN/Sky)."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 21,
+      "league_starts": 20,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Good when fit; persistent injuries later; contract terminated 2025."
+  },
+  "sources": [
+    "https://global.espn.com/football/story/_/id/37620296/arsenal-land-bologna-defender-takehiro-tomiyasu-hector-bellerin-joins-real-betis-loan",
+    "https://www.skysports.com/football/news/12691/12395963/arsenal-transfer-news-takehiro-tomiyasu-joins-from-bologna-and-hector-bellerin-loaned-to-real-betis",
+    "https://www.sporting-heroes.net/football/arsenal-fc/takehiro-tomiyasu-16538/premier-league-appearances_a42401/",
+    "https://www.arsenal.com/node/75675"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee conflicting: GBP 16m (Goal), GBP 17m (Wikipedia), GBP 19.8m (AFP/Sky), ~EUR 20m (ESPN). Season-1 21 PL apps, 20 starts (club). Pre Bologna 2020/21 stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

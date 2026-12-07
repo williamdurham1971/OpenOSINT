@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_takefusa_kubo_real_sociedad",
+  "window": "2022-summer",
+  "player_name": "Takefusa Kubo",
+  "date_of_birth": "2001-06-04",
+  "age_at_transfer": 21,
+  "nationality": [
+    "JPN"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "Real Madrid",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Real Sociedad",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 6.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Imanol Alguacil",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 6,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 35,
+      "league_starts": 29,
+      "league_minutes": null,
+      "goals": 9,
+      "assists": 4
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Breakout: 2,439 league minutes; Real Sociedad finished 4th."
+  },
+  "sources": [
+    "https://www.soccerway.com/players/takefusa-kubo/482505/",
+    "https://fbref.com:443/en/players/16aa3654/Takefusa-Kubo",
+    "https://www.statscrew.com/worldfootball/stats/t-REASO607/y-2022"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR 6.5m (Soccerway); Real Madrid reportedly retained 50% sell-on (not verified). Pre-transfer 2021/22 was a loan at Mallorca - stats not verified -> null. Lower-fee mid-table sample."
+  }
+}

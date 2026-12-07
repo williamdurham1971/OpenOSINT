@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2021_martin_odegaard_arsenal",
+  "window": "2021-summer",
+  "player_name": "Martin Odegaard",
+  "date_of_birth": "1998-12-17",
+  "age_at_transfer": 22,
+  "nationality": [
+    "NOR"
+  ],
+  "position": "AM",
+  "secondary_positions": [],
+  "from_club": "Real Madrid",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Arsenal",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 35.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Premier League (loan at Arsenal, second half)",
+    "apps": 20,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "playmaker",
+      "press-leader"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Mikel Arteta",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 8,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Converted from loan (20 apps, 2 goals all comps in 2020/21 loan per reports) to permanent; became captain in 2022. Success."
+  },
+  "sources": [
+    "https://www.skysports.com/football/news/11095/12384814/martin-odegaard-arsenal-sign-attacking-midfielder-from-real-madrid-on-permanent-transfer",
+    "https://www.euronews.com/2021/08/20/uk-soccer-england-ars-odegaard",
+    "https://www.irishtimes.com/sport/soccer/english-soccer/arsenal-complete-signing-for-martin-degaard-1.4651728",
+    "https://www.soccerway.com/player/odegaard-martin/ID32TGhp/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee conflicting: GBP 30m + up to 6m add-ons; EUR ~35m (Euronews) vs EUR 40m (Irish Times). Season-1 league stats not verified with labelled columns (Soccerway row 36/7/4 unlabelled) -> null. Pre-transfer 20 apps/2 goals is the 2020/21 loan, competition scope unclear. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

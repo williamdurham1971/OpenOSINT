@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_jules_kounde_fc_barcelona",
+  "window": "2022-summer",
+  "player_name": "Jules Koundé",
+  "date_of_birth": "1998-11-12",
+  "age_at_transfer": 23,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [
+    "RB"
+  ],
+  "from_club": "Sevilla FC",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "FC Barcelona",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 50.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "La Liga",
+    "apps": 29,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Xavi Hernández",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 29,
+      "league_starts": 28,
+      "league_minutes": null,
+      "goals": 1,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Mostly deployed at right-back. Registration delayed to 26 Aug 2022 due to salary-cap issues."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jules_Kound%C3%A9",
+    "https://www.vavel.com/en/data/jules-kounde/stats/",
+    "https://foxsports.com/soccer/barcelona-team?p=38"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 verified by two sources. Pre-transfer Sevilla La Liga line from VAVEL table (season label inferred as 2021/22 - medium). Fee EUR 50m base widely reported but NOT confirmed in search snippets."
+  }
+}

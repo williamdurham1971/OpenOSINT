@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_caglar_soyuncu_atletico_madrid",
+  "window": "2023-summer",
+  "player_name": "Çağlar Söyüncü",
+  "date_of_birth": "1996-05-23",
+  "age_at_transfer": 27,
+  "nationality": [
+    "TUR"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "Leicester City",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Atlético Madrid",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 0.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Diego Simeone",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 6,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": true,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop: 6 league apps (115 min) before loan to Fenerbahce on 29 Jan 2024 (~EUR 2m loan fee); move made permanent 1 July 2024."
+  },
+  "sources": [
+    "https://en.atleticodemadrid.com/noticias/agreement-with-fenerbahce-for-the-loan-of-s-y-nc",
+    "https://www.football-espana.net/2024/01/29/atletico-madrid-confirm-loan-move-for-defender-in-exchange-for-e2m-fee",
+    "https://en.atleticodemadrid.com/noticias/s-y-nc-to-fenerbah-e-on-a-permanent-basis",
+    "https://wikiwand.com/en/articles/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Free transfer (contract expired at Leicester) - fee 0 from knowledge, consistent with sources not citing a fee; not a top-fee signing, included as low-fee/flop sample. Season-1 apps from a Wikipedia mirror (single source). Permanent exit fee not verified -> null."
+  }
+}

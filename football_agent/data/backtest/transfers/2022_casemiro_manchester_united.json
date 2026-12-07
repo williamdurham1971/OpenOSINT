@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2022_casemiro_manchester_united",
+  "window": "2022-summer",
+  "player_name": "Casemiro",
+  "date_of_birth": "1992-02-23",
+  "age_at_transfer": 30,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "DM",
+  "secondary_positions": [],
+  "from_club": "Real Madrid",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 70.65,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "La Liga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "ball-winner",
+      "experienced",
+      "positional"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Erik ten Hag",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 6,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 28,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Strong first season (signed 22 Aug 2022; debut 27 Aug); also 2 FA Cup + 1 EFL Cup goals. Decline in later seasons."
+  },
+  "sources": [
+    "https://www.premierleague.com/players/5793/",
+    "https://www.sporting-heroes.net/football/manchester-united/casemiro-13820/premier-league-appearances_a43596",
+    "https://www.manutd.com/en/news/detail/casemiro-facts-and-figures-from-his-first-year-at-man-utd-after-signing-on-22-august-2022",
+    "https://theanalyst.com/eu/2023/01/the-quiet-influence-of-casemiro/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 league apps ambiguous: PL site '28 (4)' read as 28 apps incl. 4 sub (=24 starts) but could mean 28 starts + 4 sub; recorded 28 apps, starts null. 4 PL goals verified. Pre-transfer La Liga stats not researched -> null. Fee EUR 70.65m (base, reported). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

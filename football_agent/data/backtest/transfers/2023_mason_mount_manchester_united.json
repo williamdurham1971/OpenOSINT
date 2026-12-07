@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2023_mason_mount_manchester_united",
+  "window": "2023-summer",
+  "player_name": "Mason Mount",
+  "date_of_birth": "1999-01-10",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Chelsea",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 64.2,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "pressing",
+      "creative",
+      "versatile midfielder"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Erik ten Hag",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 14,
+      "league_starts": 5,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop/injury: hamstring (Aug) and calf (Nov-Mar) injuries; 14 PL apps, 5 starts, 2 goal contributions all comps (20 apps)."
+  },
+  "sources": [
+    "https://www.goal.com/en/lists/erik-ten-hag-mason-mount-debut-season-man-utd-2024-25-make-or-break/blta933e59d95bc3110",
+    "https://global.espn.com/soccer/story/_/id/41042705/man-united-mason-mount-frustrated-injury",
+    "https://www.thescore.com/news/2866755/sms:"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 14 apps/5 starts from Goal; goals unverified (null). Fee ~GBP 55m (+5m add-ons; one report GBP 60m). Pre-transfer Chelsea 2022/23 not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

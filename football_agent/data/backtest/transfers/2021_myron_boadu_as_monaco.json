@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2021_myron_boadu_as_monaco",
+  "window": "2021-summer",
+  "player_name": "Myron Boadu",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "AZ Alkmaar",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "AS Monaco",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 17.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Eredivisie",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Squad listing: 31 apps/4 goals in 2021/22 (unclear if league-only, so left out of season1 fields). Later loaned to Twente (Feb 2024) and Bochum - outside 12 months. Underwhelming relative to fee."
+  },
+  "sources": [
+    "https://www.maxifoot.fr/football/article-48313.htm",
+    "https://Www.Wikipedia.org/wiki/2021%E2%80%9322_AS_Monaco_FC_season",
+    "https://en.wikipedia.org/wiki/Myron_Boadu"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee 17 (Maxifoot). Season-1 league split unverified -> null; pre-transfer AZ stats not retrieved -> null. Included anyway for sampling balance (likely flop) with low confidence. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

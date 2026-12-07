@@ -1,0 +1,76 @@
+{
+  "transfer_id": "2022_marc_cucurella_chelsea",
+  "window": "2022-summer",
+  "player_name": "Marc Cucurella",
+  "date_of_birth": "1998-07-22",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ESP"
+  ],
+  "position": "LB",
+  "secondary_positions": [
+    "CB"
+  ],
+  "from_club": "Brighton & Hove Albion",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Chelsea",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 65.3,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": 35,
+    "starts": 35,
+    "minutes": null,
+    "goals": 1,
+    "assists": 2,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "wing-back",
+      "press-resistant",
+      "high work-rate"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Thomas Tuchel",
+    "formation": "3-4-2-1",
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 24,
+      "league_starts": 21,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Difficult first season (called 'tough season' by ESPN); later established starter, Euro 2024 winner with Spain."
+  },
+  "sources": [
+    "https://www.brightonandhovealbion.com/media-article/Marc-Cucurella-makes-record-move-to-Chelsea",
+    "https://www.chelseafc.com/en/news/article/everything-you-need-to-know-about-marc-cucurella",
+    "https://irishtimes.com/sport/soccer/2022/08/05/marc-cucurella-chelsea-brighton-transfer-move-complete",
+    "https://africa.espn.com/football/story/_/id/38039859/chelseas-cucurella-aiming-put-tough-season-him",
+    "https://www.wikipedia.com/wiki/Marc_Cucurella"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee GBP 55m guaranteed + up to 7m add-ons (EUR 65.3m commonly cited). Pre Brighton 2021/22: 35 apps (all starts), 1G 2A - club figure possibly all comps. Season-1 24 apps/21 starts (Wikipedia/futbolfantasy). Formation 3-4-2-1 under Tuchel is general knowledge-level, low certainty. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

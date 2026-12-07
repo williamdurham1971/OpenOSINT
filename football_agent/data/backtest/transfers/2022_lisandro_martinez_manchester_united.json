@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2022_lisandro_martinez_manchester_united",
+  "window": "2022-summer",
+  "player_name": "Lisandro Martinez",
+  "date_of_birth": "1998-01-18",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "CB",
+  "secondary_positions": [
+    "DM",
+    "LB"
+  ],
+  "from_club": "Ajax",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 57.4,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Eredivisie",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "left-footed",
+      "ball-playing",
+      "aggressive"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Erik ten Hag",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 6,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Success when fit: 45 apps all comps, Carabao Cup winner; season ended April 2023 with fractured metatarsal; recurring foot problems after."
+  },
+  "sources": [
+    "https://www.skysports.com/football/news/11095/12857379/lisandro-martinez-manchester-united-defender-to-miss-rest-of-season-with-fractured-foot",
+    "https://www.cbssports.com/soccer/news/lisandro-martinez-injury-manchester-united-defender-s-season-is-over-now-manager-erik-ten-hag-must-adjust",
+    "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Season-1 PL-only totals not verified (45 apps all comps only) -> null. Pre-transfer Eredivisie stats not researched. Fee ~EUR 57m reported, not verified in search. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

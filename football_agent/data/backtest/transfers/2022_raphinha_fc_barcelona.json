@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_raphinha_fc_barcelona",
+  "window": "2022-summer",
+  "player_name": "Raphinha",
+  "date_of_birth": "1996-12-14",
+  "age_at_transfer": 25,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "Leeds United",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "FC Barcelona",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 58.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Xavi Hernández",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 36,
+      "league_starts": 25,
+      "league_minutes": null,
+      "goals": 7,
+      "assists": 7
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Barcelona won 2022/23 La Liga. Rotational starter in season 1; became a Ballon d'Or-level performer in 2024/25 (later context, not season-1)."
+  },
+  "sources": [
+    "https://www.fcbarcelona.com/en/news/3530026/fc-barcelonas-liga-by-the-numbers",
+    "https://aws.fbref.com/en/players/3423f250/matchlogs/2022-2023/Raphinha-Match-Logs",
+    "https://wikipedia.com/wiki/2022-23_FC_Barcelona_season"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 36 apps/25 starts/7G/7A from search snippets; some sources quote 34 apps. Fee EUR 58m (base) widely reported but not confirmed in snippets. Pre-transfer stats null (not verified)."
+  }
+}

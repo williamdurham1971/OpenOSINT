@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_christian_pulisic_ac_milan",
+  "window": "2023-summer",
+  "player_name": "Christian Pulisic",
+  "date_of_birth": "1998-09-18",
+  "age_at_transfer": 24,
+  "nationality": [
+    "USA"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW",
+    "AM"
+  ],
+  "from_club": "Chelsea",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "AC Milan",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Stefano Pioli",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 36,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 12,
+      "assists": 8
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Strong debut: 15 G / 10 A in 50 apps all comps (3,611 min). Successful revival after limited Chelsea role."
+  },
+  "sources": [
+    "https://www.si.com/soccer/one-key-statistic-highlights-christian-pulisic-s-serie-a-impact-for-ac-milan",
+    "https://nbcsports.com/soccer/news/christian-pulisic-tracker-usmnt-star-dealing-with-injury-latest-updates-video-highlights",
+    "https://www.goal.com/en/lists/christian-pulisic-ac-milan-signing-statistic-summer-transfer-business/blt9c8f54f0177d7d68"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee (commonly cited ~EUR 20m) NOT verified in search -> null. Season-1 verified (SI + NBC). Pre-transfer null."
+  }
+}

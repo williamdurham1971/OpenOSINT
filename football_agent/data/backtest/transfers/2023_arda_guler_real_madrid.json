@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2023_arda_guler_real_madrid",
+  "window": "2023-summer",
+  "player_name": "Arda Güler",
+  "date_of_birth": "2005-02-25",
+  "age_at_transfer": 18,
+  "nationality": [
+    "TUR"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "RW"
+  ],
+  "from_club": "Fenerbahçe",
+  "from_league": "Süper Lig",
+  "from_country": "TUR",
+  "to_club": "Real Madrid",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 20.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Carlo Ancelotti",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 10,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 6,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Injury-hit first half of 2023/24; scored 6 league goals in ~330 minutes late in season."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arda_G%C3%BCler",
+    "https://www.vavel.com/en-us/data/arda-guler/bio/",
+    "https://theanalyst.com/eu/2023/07/how-good-is-arda-guler-real-madrid/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee: initial EUR 20m (release clause EUR 17.5m); other trackers EUR 24-30m with add-ons. Season-1 apps conflict (Wikipedia versions 6/2 vs 10/6; VAVEL 12/6 all comps); 10/6 chosen as consistent with the 6-goal record. Pre-transfer null."
+  }
+}

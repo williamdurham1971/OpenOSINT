@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menajer Motoru</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#EDF0F4; --panel:#FFFFFF; --panel2:#F4F6F9; --ink:#141A24; --ink2:#4A5566; --ink3:#7A8494; --line:#D8DEE6; --grid:#E6EAF0;
+  --accent:#0F8F7E; --accent-ink:#0A6B5F; --accent-soft:#D9F1EC;
+  --good:#0ca30c; --warn:#B5720A; --warn-soft:#FBEFD6; --crit:#C43B3B; --crit-soft:#F8E1DD;
+  --display:"Barlow Condensed","Arial Narrow",Impact,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F141C; --panel:#171E29; --panel2:#1E2735; --ink:#EDF0F4; --ink2:#B4BDCB; --ink3:#7E899A; --line:#2A3443; --grid:#232D3B;
+  --accent:#22A896; --accent-ink:#7EDCCB; --accent-soft:#143530;
+  --warn:#E0A43A; --warn-soft:#3A2D12; --crit:#E0705E; --crit-soft:#3F1F1A;}}
+:root[data-theme="dark"]{
+  --bg:#0F141C; --panel:#171E29; --panel2:#1E2735; --ink:#EDF0F4; --ink2:#B4BDCB; --ink3:#7E899A; --line:#2A3443; --grid:#232D3B;
+  --accent:#22A896; --accent-ink:#7EDCCB; --accent-soft:#143530;
+  --warn:#E0A43A; --warn-soft:#3A2D12; --crit:#E0705E; --crit-soft:#3F1F1A;}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.5;margin:0}
+a{color:var(--accent-ink)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{display:flex;align-items:center;gap:16px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+h1{font-family:var(--display);font-weight:700;font-size:26px;margin:0;letter-spacing:.5px}
+h2{font-family:var(--display);font-size:22px;margin:0 0 4px}
+h3{font-family:var(--display);font-size:17px;margin:16px 0 6px;color:var(--ink2);text-transform:uppercase;letter-spacing:.6px}
+.tabs{display:flex;gap:4px}
+.tab{border:1px solid var(--line);background:var(--panel2);padding:4px 12px;border-radius:6px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.meta{color:var(--ink3);font-size:12px;margin-left:auto}
+main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:16px;padding:16px;max-width:1400px;margin:0 auto}
+@media (max-width:820px){main{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.filters input,.filters select{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--panel2)}
+.filters .wide{grid-column:1/-1}
+.list{list-style:none;margin:0;padding:0}
+.row{display:flex;justify-content:space-between;gap:8px;padding:8px;border-bottom:1px solid var(--grid);cursor:pointer;border-radius:6px}
+.row:hover,.row[aria-current="true"]{background:var(--accent-soft)}
+.row .n{font-weight:600}
+.row .s{color:var(--ink3);font-size:12px}
+.mono{font-family:var(--mono);font-size:12px}
+.pill{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;background:var(--panel2);border:1px solid var(--line);margin-right:4px}
+.pill.low{background:var(--warn-soft);color:var(--warn)}
+.pager{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px}
+.pager button{border:1px solid var(--line);background:var(--panel2);border-radius:6px;padding:4px 10px;cursor:pointer}
+.pager button:disabled{opacity:.4;cursor:default}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.kv div{background:var(--panel2);border-radius:6px;padding:6px 8px}
+.kv b{display:block;font-size:11px;color:var(--ink3);font-weight:500;text-transform:uppercase}
+.null{color:var(--ink3);font-style:italic}
+.match{border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:8px}
+.bar{height:6px;background:var(--grid);border-radius:3px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--accent)}
+.empty{color:var(--ink3);padding:30px;text-align:center}
+.err{background:var(--crit-soft);color:var(--crit);padding:8px;border-radius:6px}
+blockquote{margin:6px 0;padding:6px 10px;border-left:3px solid var(--accent);background:var(--panel2)}
+details summary{cursor:pointer;color:var(--accent-ink)}
+.src{word-break:break-all;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Menajer Motoru</h1>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-view="players" aria-selected="true">Oyuncular</button>
+    <button class="tab" role="tab" data-view="clubs" aria-selected="false">Kulüpler</button>
+  </div>
+  <span class="meta" id="meta">yükleniyor…</span>
+</header>
+<main>
+  <section class="panel" id="left">
+    <div id="playerFilters" class="filters">
+      <input class="wide" id="q" type="search" placeholder="İsim veya kulüp ara (aksan duyarsız)" aria-label="Ara">
+      <select id="pos" aria-label="Pozisyon"><option value="">Tüm pozisyonlar</option></select>
+      <select id="league" aria-label="Lig"><option value="">Tüm ligler</option></select>
+      <input id="minAge" type="number" min="14" max="45" placeholder="Min yaş" aria-label="Min yaş">
+      <input id="maxAge" type="number" min="14" max="45" placeholder="Maks yaş" aria-label="Maks yaş">
+      <select id="conf" aria-label="Güven"><option value="">Tüm güven seviyeleri</option></select>
+      <select id="sort" aria-label="Sırala">
+        <option value="name">Ada göre</option><option value="age">Yaşa göre</option><option value="fee">Bonservise göre</option>
+      </select>
+    </div>
+    <ul class="list" id="list"></ul>
+    <div class="pager" id="pager">
+      <button id="prev">‹ Önceki</button><span class="mono" id="pageInfo"></span><button id="next">Sonraki ›</button>
+    </div>
+  </section>
+  <section class="panel" id="detail"><div class="empty">Ayrıntı görmek için soldan bir kayıt seçin.</div></section>
+</main>
+<script>
+const API = "/api/v2";
+const PAGE = 50;
+const st = {view: "players", offset: 0, total: 0, sel: null, clubs: null};
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = (u) => /^https?:\/\//i.test(String(u ?? "")) ? esc(u) : "#";
+const val = (v, unit = "") => v === null || v === undefined || v === "" ? '<span class="null">veri yok</span>' : esc(v) + unit;
+const POS_TR = {GK:"Kaleci",CB:"Stoper",LB:"Sol bek",RB:"Sağ bek",DM:"Ön libero",CM:"Merkez orta saha",AM:"10 numara",LW:"Sol kanat",RW:"Sağ kanat",ST:"Santrfor"};
+
+async function get(path) {
+  const r = await fetch(API + path);
+  if (!r.ok) throw new Error(r.status + " " + (await r.text()));
+  return r.json();
+}
+
+async function init() {
+  try {
+    const f = await get("/facets");
+    $("meta").textContent = `${f.players} oyuncu · ${f.clubs} kulüp`;
+    for (const p of f.positions) $("pos").insertAdjacentHTML("beforeend", `<option value="${esc(p.name)}">${esc(p.name)} (${p.count})</option>`);
+    for (const l of f.leagues) $("league").insertAdjacentHTML("beforeend", `<option value="${esc(l.name)}">${esc(l.name)} (${l.count})</option>`);
+    for (const c of Object.keys(f.confidence)) $("conf").insertAdjacentHTML("beforeend", `<option value="${esc(c)}">${esc(c)} (${f.confidence[c]})</option>`);
+  } catch (e) { $("meta").textContent = "API erişilemedi"; }
+  loadPlayers();
+}
+
+let timer;
+function debounce() { clearTimeout(timer); timer = setTimeout(() => { st.offset = 0; loadPlayers(); }, 250); }
+["q","minAge","maxAge"].forEach(id => $(id).addEventListener("input", debounce));
+["pos","league","conf","sort"].forEach(id => $(id).addEventListener("change", () => { st.offset = 0; loadPlayers(); }));
+$("prev").onclick = () => { st.offset = Math.max(0, st.offset - PAGE); loadPlayers(); };
+$("next").onclick = () => { st.offset += PAGE; loadPlayers(); };
+
+let reqId = 0;
+async function loadPlayers() {
+  const p = new URLSearchParams({limit: PAGE, offset: st.offset, sort: $("sort").value});
+  const map = {q:"q", pos:"pos", league:"league", min_age:"minAge", max_age:"maxAge", confidence:"conf"};
+  for (const [k, id] of Object.entries(map)) if ($(id).value.trim()) p.set(k, $(id).value.trim());
+  const my = ++reqId;
+  try {
+    const d = await get("/players?" + p);
+    if (my !== reqId) return;
+    st.total = d.total;
+    $("list").innerHTML = d.items.length ? d.items.map(r => `
+      <li class="row" tabindex="0" data-id="${esc(r.id)}" ${r.id === st.sel ? 'aria-current="true"' : ""}>
+        <div><div class="n">${esc(r.name)}</div><div class="s">${esc(r.club ?? "—")} · ${esc(r.league ?? "")}</div></div>
+        <div style="text-align:right"><span class="pill">${esc(r.position)}</span><div class="s">${esc(r.age ?? "?")} yaş${r.estimated_fee_eur_m != null ? " · €" + r.estimated_fee_eur_m + "m" : ""}</div></div>
+      </li>`).join("") : '<li class="empty">Sonuç yok.</li>';
+    bindRows(showPlayer);
+    pager();
+  } catch (e) { $("list").innerHTML = `<li class="err">${esc(e.message)}</li>`; }
+}
+
+function pager() {
+  const end = Math.min(st.offset + PAGE, st.total);
+  $("pageInfo").textContent = st.total ? `${st.offset + 1}–${end} / ${st.total}` : "0";
+  $("prev").disabled = st.offset === 0;
+  $("next").disabled = end >= st.total;
+}
+
+function bindRows(fn) {
+  document.querySelectorAll("#list .row").forEach(el => {
+    const go = () => { st.sel = el.dataset.id; document.querySelectorAll("#list .row").forEach(x => x.removeAttribute("aria-current")); el.setAttribute("aria-current","true"); fn(el.dataset.id); };
+    el.onclick = go; el.onkeydown = (e) => { if (e.key === "Enter") go(); };
+  });
+}
+
+async function showPlayer(id) {
+  const box = $("detail");
+  box.innerHTML = '<div class="empty">Profil yükleniyor…</div>';
+  try {
+    const p = await get("/players/" + encodeURIComponent(id));
+    const raw = p.raw || {}, s = raw.stats_2025_26 || {};
+    box.innerHTML = `
+      <h2>${esc(p.name)}</h2>
+      <div><span class="pill">${esc(p.position)} · ${esc(POS_TR[p.position] || "")}</span>
+        <span class="pill ${p.confidence === "low" ? "low" : ""}">güven: ${esc(p.confidence)}</span>
+        <span class="pill">as_of: ${esc(p.as_of ?? "—")}</span></div>
+      <h3>Künye</h3>
+      <div class="kv">
+        <div><b>Yaş</b>${val(p.age)}</div><div><b>Uyruk</b>${val((p.nationality||[]).join(", "))}</div>
+        <div><b>Kulüp</b>${val(p.club)}</div><div><b>Lig</b>${val(p.league)}</div>
+        <div><b>Sözleşme</b>${val(p.contract_until)}</div><div><b>Piyasa değeri</b>${val(p.market_value_eur_m, " m€")}</div>
+        <div><b>Tahmini bonservis</b>${val(p.estimated_fee_eur_m, " m€")}</div><div><b>Durum</b>${val(p.availability)}</div>
+      </div>
+      <h3>2025/26 istatistik</h3>
+      <div class="kv">
+        <div><b>Maç</b>${val(s.apps)}</div><div><b>Dakika</b>${val(s.minutes)}</div>
+        <div><b>Gol</b>${val(s.goals)}</div><div><b>Asist</b>${val(s.assists)}</div>
+        <div><b>Turnuva</b>${val(s.competition)}</div>
+      </div>
+      <h3>Mutluluk & istek listesi</h3>
+      <div class="kv"><div><b>Mutluluk</b>${val(p.happiness.status)}</div></div>
+      ${p.happiness.notes ? `<p>${esc(p.happiness.notes)}</p>` : ""}
+      ${(p.wishlist||[]).length ? "<ul>" + p.wishlist.map(w => `<li>${esc(w.club || w.name || JSON.stringify(w))}${w.source ? ` — <a class="src" href="${safeUrl(w.source)}" target="_blank" rel="noopener">kaynak</a>` : ""}</li>`).join("") + "</ul>" : '<p class="null">Kaynaklı tercih/istek listesi yok.</p>'}
+      <h3>Açıklamalar</h3>
+      ${(p.statements||[]).length ? p.statements.map(x => `<blockquote>${esc(typeof x === "string" ? x : (x.quote || x.text || JSON.stringify(x)))}</blockquote>`).join("") : '<p class="null">Kaynaklı kamuya açık açıklama yok.</p>'}
+      <h3>En iyi kulüp eşleşmeleri</h3>
+      <div id="matches"><div class="empty">Eşleşmeler hesaplanıyor…</div></div>
+      <h3>Kaynaklar</h3>
+      <ul>${(p.sources||[]).map(u => `<li class="src"><a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join("") || '<li class="null">kaynak yok</li>'}</ul>
+      ${p.data_notes ? `<p class="s"><i>${esc(p.data_notes)}</i></p>` : ""}`;
+    const m = await get(`/players/${encodeURIComponent(id)}/matches?limit=6`);
+    if (st.sel !== id) return;
+    $("matches").innerHTML = m.items.map(r => `
+      <div class="match">
+        <div style="display:flex;justify-content:space-between"><b>${esc(r.club_name)}</b><span class="mono">${r.total}/100 · ${esc(r.verdict)}</span></div>
+        <div class="bar"><i style="width:${Math.max(0, Math.min(100, r.total))}%"></i></div>
+        <div class="s" style="margin-top:4px">${esc(r.summary)}</div>
+        <details><summary>Boyutlar & prim planı</summary>
+          <ul>${r.dimensions.map(d => `<li>${esc(d.label)}: <span class="mono">${esc(d.score)}</span> — ${esc(d.explanation)}</li>`).join("")}</ul>
+          ${(r.red_flags||[]).length ? `<p class="err">${r.red_flags.map(esc).join("<br>")}</p>` : ""}
+          <button class="tab" data-plan="${esc(r.club_id)}">Prim planını getir</button><div class="plan"></div>
+        </details>
+      </div>`).join("") || '<p class="null">Eşleşme yok.</p>';
+    $("matches").querySelectorAll("[data-plan]").forEach(b => b.onclick = async () => {
+      const out = b.nextElementSibling;
+      out.textContent = "yükleniyor…";
+      try {
+        const d = await get(`/players/${encodeURIComponent(id)}/bonus-plan/${encodeURIComponent(b.dataset.plan)}`);
+        const pl = d.plan;
+        out.innerHTML = `<p class="s">Havuz: ${pl.pool_eur_m} m€ (brüt maaş varsayımı ${pl.gross_salary_eur_m} m€ × %${(pl.bonus_rate*100).toFixed(1)} — maaş kaynaklı değilse varsayımdır)</p>
+          <ul>${(pl.kpis||[]).map(k => `<li><b>${esc(k.title)}</b>: ${esc(k.metric)} ≥ ${esc(k.target)} ${esc(k.unit)} <span class="s">(${esc(k.verify)})</span></li>`).join("")}</ul>`;
+      } catch (e) { out.innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+    });
+  } catch (e) { box.innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+}
+
+async function loadClubs() {
+  if (!st.clubs) st.clubs = (await get("/clubs")).items;
+  $("list").innerHTML = st.clubs.map(c => `
+    <li class="row" tabindex="0" data-id="${esc(c.id)}"><div><div class="n">${esc(c.name)}</div><div class="s">${esc(c.league ?? "")} · ${esc(c.coach ?? "")}</div></div>
+    <div><span class="pill">Torba ${esc(c.pot ?? "?")}</span></div></li>`).join("");
+  bindRows(showClub);
+  $("pageInfo").textContent = `${st.clubs.length} kulüp`; $("prev").disabled = $("next").disabled = true;
+}
+
+async function showClub(id) {
+  const box = $("detail");
+  box.innerHTML = '<div class="empty">Kulüp yükleniyor…</div>';
+  try {
+    const c = await get("/clubs/" + encodeURIComponent(id));
+    const raw = c.raw || {};
+    const needs = raw.positional_needs || [];
+    box.innerHTML = `
+      <h2>${esc(c.name)}</h2>
+      <div><span class="pill">${esc(c.country ?? "")}</span><span class="pill">güven: ${esc(c.confidence)}</span><span class="pill">as_of: ${esc(raw.as_of ?? "—")}</span></div>
+      <h3>Künye</h3>
+      <div class="kv"><div><b>Lig</b>${val(c.league)}</div><div><b>Teknik direktör</b>${val(c.coach)}</div>
+        <div><b>Diziliş</b>${val(c.formation)}</div><div><b>UCL torbası</b>${val(c.pot)}</div></div>
+      <h3>Pozisyon ihtiyaçları</h3>
+      ${needs.length ? "<ul>" + needs.map(n => `<li><b>${esc(n.position)}</b> · ${esc(n.priority ?? "")} — ${esc(n.notes || n.reason || n.profile || "")}</li>`).join("") + "</ul>" : '<p class="null">Kaynaklı ihtiyaç kaydı yok.</p>'}
+      <h3>Güçlü / zayıf yönler</h3>
+      <ul>${(raw.strengths||[]).map(x => `<li>+ ${esc(typeof x === "string" ? x : JSON.stringify(x))}</li>`).join("")}${(raw.weaknesses||[]).map(x => `<li>− ${esc(typeof x === "string" ? x : JSON.stringify(x))}</li>`).join("")}</ul>
+      <h3>Kaynaklar</h3>
+      <ul>${(raw.sources||[]).map(u => `<li class="src"><a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>`;
+  } catch (e) { box.innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+}
+
+document.querySelectorAll(".tab[data-view]").forEach(t => t.onclick = () => {
+  document.querySelectorAll(".tab[data-view]").forEach(x => x.setAttribute("aria-selected", x === t));
+  st.view = t.dataset.view; st.sel = null;
+  $("playerFilters").style.display = st.view === "players" ? "" : "none";
+  $("detail").innerHTML = '<div class="empty">Ayrıntı görmek için soldan bir kayıt seçin.</div>';
+  st.view === "players" ? loadPlayers() : loadClubs();
+});
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_charles_de_ketelaere_ac_milan",
+  "window": "2022-summer",
+  "player_name": "Charles De Ketelaere",
+  "date_of_birth": "2001-03-10",
+  "age_at_transfer": 21,
+  "nationality": [
+    "BEL"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "ST"
+  ],
+  "from_club": "Club Brugge",
+  "from_league": "Belgian Pro League",
+  "from_country": "BEL",
+  "to_club": "AC Milan",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 35.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Stefano Pioli",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 32,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": null
+    },
+    "loaned_out_within_12m": true,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop: 0 goals in 40 apps all comps (32 Serie A, ~9 starts). Loaned to Atalanta Aug 2023 (EUR 3m loan fee, ~EUR 22-23m option), option exercised 2024. At Atalanta: 14 G / 11 A in 50 apps all comps (2023/24)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Charles_De_Ketelaere",
+    "https://www.statmuse.com/fc/ask/charles-de-katelaere-stats",
+    "https://futdados.com/cl/charles-de-ketelaere-numeros-estadisticas/",
+    "https://www.thescore.com/seri/news/2927033"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 'in the range of EUR 35m' (Wikipedia) vs ~32m base in other reports. Season-1 32 apps / 0 G (Wikipedia + StatMuse). Exit option value conflicts (22.06m vs 23m) -> null. Pre-transfer null."
+  }
+}

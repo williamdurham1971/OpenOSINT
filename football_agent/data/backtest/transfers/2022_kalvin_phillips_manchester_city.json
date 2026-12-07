@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2022_kalvin_phillips_manchester_city",
+  "window": "2022-summer",
+  "player_name": "Kalvin Phillips",
+  "date_of_birth": "1995-12-02",
+  "age_at_transfer": 26,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "DM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Leeds United",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Manchester City",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 49.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": 20,
+    "starts": null,
+    "minutes": null,
+    "goals": 0,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "deep-lying",
+      "ball-winner"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Pep Guardiola",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": "Fernandinho",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 12,
+      "league_starts": 2,
+      "league_minutes": 300,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Clear flop: 300 PL minutes in season 1 (10 of 12 apps as sub). Loaned to West Ham Jan 2024 (~18 months) and Ipswich 2024/25."
+  },
+  "sources": [
+    "https://aws.fbref.com/en/squads/b8fd03ef/2022-2023/c9/Manchester-City-Stats-Premier-League",
+    "https://live.mancity.com/news/mens/kalvin-phillips-2022-23-season-review-63824232",
+    "https://www.sporting-heroes.net/football/manchester-city/kalvin-phillips-14297/premier-league-appearances_a43605",
+    "https://en.wikipedia.org/wiki/Kalvin_Phillips"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 12 apps/2 starts/300 min from FBref. Pre Leeds 2021/22: 20 PL apps/0 goals (Sporting Heroes); he missed time injured that season but days unsourced. left_within_24m=true reflects the Jan 2024 loan exit. Fee GBP 42m (EUR ~49m) widely reported, not re-verified. replacing_player Fernandinho (left summer 2022) is contextual. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

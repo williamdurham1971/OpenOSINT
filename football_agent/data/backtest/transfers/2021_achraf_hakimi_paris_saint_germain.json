@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2021_achraf_hakimi_paris_saint_germain",
+  "window": "2021-summer",
+  "player_name": "Achraf Hakimi",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "MAR"
+  ],
+  "position": "RB",
+  "secondary_positions": [
+    "RW"
+  ],
+  "from_club": "Inter Milan",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Paris Saint-Germain",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 60.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Serie A",
+    "apps": 37,
+    "starts": null,
+    "minutes": 2672,
+    "goals": 7,
+    "assists": 8,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Mauricio Pochettino",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 32,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Immediate starter; still at PSG years later."
+  },
+  "sources": [
+    "https://sport.sky.it/calciomercato/2021/08/05/ligue-1-calciomercato-acquisti-piu-costosi",
+    "https://www.goal.com/en/player/a-hakimi/career/1vr896w03yky9kmu8x5tjkicp",
+    "https://footballtransfers.com/en/players/achraf-hakimi/stats"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 60 (Sky Italia; up to ~70 with add-ons). Season-1 goals/assists conflict (6G/4A Goal.com vs 4G/6A footballtransfers) -> null. Coach Pochettino from general knowledge. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

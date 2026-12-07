@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_rasmus_kristensen_leeds_united",
+  "window": "2022-summer",
+  "player_name": "Rasmus Kristensen",
+  "date_of_birth": "1997-07-11",
+  "age_at_transfer": 25,
+  "nationality": [
+    "DNK"
+  ],
+  "position": "RB",
+  "secondary_positions": [
+    "CB"
+  ],
+  "from_club": "Red Bull Salzburg",
+  "from_league": "Austrian Bundesliga",
+  "from_country": "AUT",
+  "to_club": "Leeds United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Austrian Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jesse Marsch",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": "YEP: Marsch's Leeds blueprint convinced him to sign (Marsch coached him at Salzburg)."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 26,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": null
+    },
+    "loaned_out_within_12m": true,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Loaned to Roma 14 Jul 2023 (29 Serie A apps, 1 goal), later loan/sale elsewhere (Frankfurt). Leeds relegated 2022/23."
+  },
+  "sources": [
+    "https://www.skysports.com/football/news/11065/12629858/rasmus-kristensen-leeds-united-complete-signing-of-denmark-right-back-from-red-bull-salzburg",
+    "https://YorkshireEveningPost.co.uk/sport/football/leeds-united/rasmus-kristensen-contract-length-and-transfer-fee-revealed-as-leeds-united-agree-second-summer-signing-3724906",
+    "https://en.wikipedia.org/wiki/Rasmus_Kristensen",
+    "https://www.sportinglife.com/football/news/rasmus-kristensen-leeds-defender-joins-roma-on-season-long-loan/210746"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee conflicting: ~GBP10m (Leeds per YEP), GBP8.5m (AFP), EUR13m (Soccerway) -> null. Pre-transfer stats not found -> null. Season-1 26 PL apps/3 goals (Wikipedia). Loan to Roma ~13 months after signing (June 2022 -> July 2023) flagged as next-window loan. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

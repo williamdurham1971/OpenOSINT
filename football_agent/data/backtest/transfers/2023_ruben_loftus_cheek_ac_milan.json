@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2023_ruben_loftus_cheek_ac_milan",
+  "window": "2023-summer",
+  "player_name": "Ruben Loftus-Cheek",
+  "date_of_birth": "1996-01-23",
+  "age_at_transfer": 27,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "Chelsea",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "AC Milan",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 16.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Stefano Pioli",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 6,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "10 goals in 40 apps all comps (6 Serie A, 4 Europa League) per Milan official bio."
+  },
+  "sources": [
+    "https://www.acmilan.com/en/teams/men-first-team/players/ruben-loftus-cheek/biography",
+    "https://wikipedia.com/wiki/2023%E2%80%9324_AC_Milan_season",
+    "https://football-italia.net/loftus-cheek-milan-made-bargain-signing-in-getting-e15m-midfielder-from-chelsea/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR 16m + 4m add-ons (Wikipedia) vs EUR 15m (Football Italia). League goals verified; league apps not verified -> null. Pre-transfer null."
+  }
+}

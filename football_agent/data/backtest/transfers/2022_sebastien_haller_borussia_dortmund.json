@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2022_sebastien_haller_borussia_dortmund",
+  "window": "2022-summer",
+  "player_name": "Sébastien Haller",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "CIV"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Ajax",
+  "from_league": "Eredivisie",
+  "from_country": "NLD",
+  "to_club": "Borussia Dortmund",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 31.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Eredivisie",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 21,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Erling Haaland",
+    "position_need_evidence": "Signed as Haaland's replacement (Fox Sports/AP headline)."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Diagnosed with testicular cancer days after signing; missed first half of 2022/23. Season-1 league stats not cleanly verified -> null."
+  },
+  "sources": [
+    "https://english.ajax.nl/articles/ajax-and-borussia-dortmund-reach-agreement-for-sebastien-haller",
+    "https://www.foxsports.com/articles/soccer/dortmund-signs-ajax-striker-haller-to-replace-haaland",
+    "https://english.ajax.nl/articles/the-22-magnificent-stats-for-our-departing-striker-haller/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee 31 base (up to 34.5) per Ajax. Pre: Eredivisie top scorer 21 goals 2021/22 (apps not retrieved). Season-1 numbers not verified -> null; illness is a non-football confounder for backtests. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2021_jack_grealish_manchester_city",
+  "window": "2021-summer",
+  "player_name": "Jack Grealish",
+  "date_of_birth": "1995-09-10",
+  "age_at_transfer": 25,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "Aston Villa",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Manchester City",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 117.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "ball-carrier",
+      "chance-creator"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Pep Guardiola",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 26,
+      "league_starts": 22,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Won PL title in season 1 but low output (3G/3A) vs GBP 100m club-record fee. Missed ~12 games of 2020/21 with a shin injury (exact days unsourced)."
+  },
+  "sources": [
+    "https://www.premierleague.com/players/4260/player/stats",
+    "https://aws.fbref.com/en/squads/b8fd03ef/2021-2022/c9/Manchester-City-Stats-Premier-League",
+    "https://www.premierleague.com/news/2710360",
+    "https://www.fantasyfootballscout.co.uk/2021/07/09/fpl-team-guide-2021-22-aston-villa-best-players-stats-and-more/",
+    "https://en.wikipedia.org/wiki/Jack_Grealish"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Season-1 apps (26, 4 as sub) and 3G/3A from PL site + FBref (starts 22 read from FBref table). Pre-transfer 2020/21 totals not verified (only mid-season snapshots found) so null. Fee is common EUR conversion of GBP 100m. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

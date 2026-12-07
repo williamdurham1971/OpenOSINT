@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_joaquin_correa_inter_milan",
+  "window": "2021-summer",
+  "player_name": "Joaquín Correa",
+  "date_of_birth": "1994-08-13",
+  "age_at_transfer": 27,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "ST",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "SS Lazio",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Inter Milan",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 30.0,
+  "loan": true,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Serie A",
+    "apps": 28,
+    "starts": null,
+    "minutes": null,
+    "goals": 8,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Simone Inzaghi",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": "Romelu Lukaku (sold to Chelsea, Aug 2021)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 26,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 6,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Loan (EUR 5m + up to 1m bonuses) with obligation to buy for EUR 25m + VAT; fee_eur_m = 5 + 25. Peripheral player afterwards; later loaned to Marseille (timing vs 24m window not verified)."
+  },
+  "sources": [
+    "https://www.inter.it/en/news/2021-08-26-joaquin-correa-signs-for-inter",
+    "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Correa",
+    "https://ansa.it/english/news/2021/08/25/soccer-correa-moves-from-lazio-to-inter_29d73b4e-ba98-4e3f-a1cc-288b66f72b08.html",
+    "https://www.beinsports.com/en-us/soccer/serie-a/articles-video/joaquin-correa-seals-inter-move-from-inter"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Structure verified (loan + obligation). Pre-transfer 2020/21 Lazio 28 apps / 8 G per beIN. Season-1 26 apps / 6 G per Wikipedia. Lukaku link is contextual (Inzaghi's attack rebuild), not a sourced statement."
+  }
+}

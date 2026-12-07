@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2023_sebastian_szymanski_fenerbahce",
+  "window": "2023-summer",
+  "player_name": "Sebastian Szymański",
+  "date_of_birth": "1999-05-10",
+  "age_at_transfer": 24,
+  "nationality": [
+    "POL"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "CM",
+    "RW"
+  ],
+  "from_club": "Dynamo Moscow",
+  "from_league": "Russian Premier League",
+  "from_country": "RUS",
+  "to_club": "Fenerbahçe",
+  "to_league": "Süper Lig",
+  "to_country": "TUR",
+  "fee_eur_m": 9.75,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Eredivisie (on loan at Feyenoord)",
+    "apps": 29,
+    "starts": 24,
+    "minutes": 1966,
+    "goals": 9,
+    "assists": 4,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "İsmail Kartal",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 37,
+      "league_starts": 34,
+      "league_minutes": 2887,
+      "goals": 10,
+      "assists": 11
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Strong season 1; Fenerbahçe finished 2nd."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+    "https://fbref.com/en/squads/ae1e2d7d/2023-2024/c26/Fenerbahce-Stats-Super-Lig",
+    "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2022",
+    "https://www.dailysabah.com/sports/football/turkish-super-lig-giants-go-all-in-for-transfers-ahead-of-new-season"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR9.75m (press). Pre stats FBref/StatsCrew agree. Coach Kartal is general record, not confirmed in search. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_ernest_nuamah_olympique_lyonnais",
+  "window": "2023-summer",
+  "player_name": "Ernest Nuamah",
+  "date_of_birth": "2003-11-01",
+  "age_at_transfer": 19,
+  "nationality": [
+    "GHA"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "FC Nordsjælland",
+  "from_league": "Danish Superliga",
+  "from_country": "DNK",
+  "to_club": "Olympique Lyonnais",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 25.0,
+  "loan": true,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Danish Superliga",
+    "apps": 30,
+    "starts": null,
+    "minutes": null,
+    "goals": 12,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Laurent Blanc",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 29,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": 2
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Structured as sale to sister club RWDM (EUR25m) + loan with obligation to Lyon; made permanent Jul 2024 for EUR28.5m. Low output season 1 (3 goals)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ernest_Nuamah",
+    "https://ligue1.com/articles/l1_article_424-",
+    "https://www.belganewsagency.eu/belgian-club-rwdm-buys-striker-for-record-fee-but-loans-him-out-immediately-to-lyon",
+    "https://sporza.be/nl/2024/07/07/spooktransfer-is-voltooid-lyon-neemt-ernest-nuamah-voor-28-5-mi~1720380467118/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "loan=true reflects legal structure (RWDM ownership, loan to Lyon); fee_eur_m 25.0 is the Nordsjaelland->RWDM fee. Pre/Season-1 Wikipedia & Ligue1.com agree. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

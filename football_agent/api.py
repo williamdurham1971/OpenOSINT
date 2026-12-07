@@ -36,6 +36,21 @@ def engine() -> MatchEngine:
 app.include_router(live_router)
 
 
+def _mount_workstreams() -> None:
+    from .backtest.api import router as backtest_router
+    from .compliance.api import router as compliance_router
+    from .crm.api import router as crm_router
+    from .quality.api import router as quality_router
+    from .web import mount as mount_web
+
+    for r in (quality_router, crm_router, backtest_router, compliance_router):
+        app.include_router(r)
+    mount_web(app)  # /api/v2 + /app
+
+
+_mount_workstreams()
+
+
 @app.get("/health")
 def health() -> dict:
     e = engine()

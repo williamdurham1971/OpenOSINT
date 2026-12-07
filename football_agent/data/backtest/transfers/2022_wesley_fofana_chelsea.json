@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_wesley_fofana_chelsea",
+  "window": "2022-summer",
+  "player_name": "Wesley Fofana",
+  "date_of_birth": "2000-12-17",
+  "age_at_transfer": 21,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "Leicester City",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Chelsea",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 80.4,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "ball-carrier",
+      "aggressive"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Thomas Tuchel",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 15,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Injury-plagued: knee injury Oct 2022, ACL surgery July 2023 -> missed all of 2023/24. Had broken leg Aug 2021 (out ~7 months) before the transfer - pre-transfer red flag."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wesley_Fofana_(footballer)",
+    "https://foxsports.com/stories/soccer/chelsea-defender-wesley-fofana-has-acl-surgery-to-continue-injury-woes",
+    "https://www.tsn.ca/soccer/chelsea-defender-wesley-fofana-could-miss-rest-of-the-season-with-hamstring-injury-1.2229269"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee GBP 75m (EUR ~80m conversion). Season-1 15 PL apps verified. Pre-transfer injury: broken leg Aug 2021 ~7 months; precise days not sourced so injury_days null. Coach at signing Tuchel (sacked Sept 2022). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

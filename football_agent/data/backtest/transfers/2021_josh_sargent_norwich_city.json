@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2021_josh_sargent_norwich_city",
+  "window": "2021-summer",
+  "player_name": "Josh Sargent",
+  "date_of_birth": "2000-02-20",
+  "age_at_transfer": 21,
+  "nationality": [
+    "USA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Werder Bremen",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Norwich City",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 9.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "work-rate",
+      "pressing"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Daniel Farke",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": "Promoted club (Championship winners 2020/21) needing PL-level striker depth."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 26,
+      "league_starts": 18,
+      "league_minutes": null,
+      "goals": 2,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Lower-fee signing at a relegated club: 2 PL goals, Norwich relegated 2021/22; Sargent later prolific in Championship."
+  },
+  "sources": [
+    "https://www.skysports.com/football/news/11709/12377560/josh-sargent-norwich-city-sign-striker-from-werder-bremen-for-8m",
+    "https://www.espn.com/soccer/story/37619714/",
+    "https://www.sporting-heroes.net/football/norwich-city-fc/josh-sargent-17300/league-appearances_a44028/",
+    "https://en.wikipedia.org/wiki/Josh_Sargent"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee undisclosed; EUR 9.5m (AP/Soccerway) vs GBP 8m (Sky). Norwich prev season was Championship (1st) so league_position_prev_season null for PL. Season-1 26 apps/18 starts/2G verified. Pre-transfer: Bremen career 15 goals/83 games all comps; 2020/21 season line not verified. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

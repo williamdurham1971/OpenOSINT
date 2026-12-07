@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_sadio_mane_bayern_munich",
+  "window": "2022-summer",
+  "player_name": "Sadio Mané",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "SEN"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "ST"
+  ],
+  "from_club": "Liverpool",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Bayern Munich",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 32.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Julian Nagelsmann",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Robert Lewandowski",
+    "position_need_evidence": "Signed the same summer Lewandowski left for Barcelona."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 25,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 7,
+      "assists": 5
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Underwhelming one-year spell (7 BL goals); sold to Al-Nassr 1 Aug 2023 (reported ~GBP 24-35m, conflicting)."
+  },
+  "sources": [
+    "https://bundesliga.com/en/bundesliga/news/sadio-mane-s-bayern-munich-career-in-numbers-goals-assists-stats-21020",
+    "https://www.skysports.com/football/news/11065/12932011/sadio-mane-bayern-munich-winger-joins-al-nassr-in-24m-deal-and-on-650000-a-week",
+    "https://fcbayern.com/en/news/2023/08/sadio-mane-moves-from-bayern-to-al-nassr",
+    "https://www.goal.com/en/news/bayern-munich-sadio-mane-bundesliga-cristiano-ronaldo-al-nassr/blt1e0f5da64c54e0c2"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee: Goal reports initial GBP 27.5m + 7.5m add-ons; EUR 32m is the commonly cited base and NOT confirmed in a retrieved EUR source -> treat as approximate. Exit fee conflicting (GBP 24m vs 35m) -> null. Pre-transfer Liverpool stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

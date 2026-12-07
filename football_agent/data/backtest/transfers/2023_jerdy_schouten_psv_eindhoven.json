@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_jerdy_schouten_psv_eindhoven",
+  "window": "2023-summer",
+  "player_name": "Jerdy Schouten",
+  "date_of_birth": "1997-01-12",
+  "age_at_transfer": 26,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "DM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Bologna FC",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "PSV Eindhoven",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 12.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Serie A",
+    "apps": 33,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Peter Bosz",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Season-1 Eredivisie apps conflict (Wikipedia 29 apps/4 goals vs LiveSoccerTV 22/1) -> null. PSV won 2023/24 Eredivisie (general record)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jerdy_Schouten",
+    "https://www.fantacalcio.it/calciomercato/16_08_2023/ufficiale-bologna-schouten-ai-saluti-ceduto-al-psv-447746",
+    "https://www.omroepbrabant.nl/nieuws/4324297/jerdy-schouten-tekent-contract-tot-2028-bij-psv",
+    "https://www.livesoccertv.com/player/j-schouten/328678/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee ~EUR12m (Soccerway; 12.4 FootballTransfers). Contract to 2028 per Omroep Brabant. Pre 33 Serie A apps (Wikipedia). Season-1 conflicting -> null. Coach Bosz general record. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

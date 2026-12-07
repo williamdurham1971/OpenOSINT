@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_renato_sanches_paris_saint_germain",
+  "window": "2022-summer",
+  "player_name": "Renato Sanches",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "PRT"
+  ],
+  "position": "CM",
+  "secondary_positions": [],
+  "from_club": "Lille OSC",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "Paris Saint-Germain",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Ligue 1",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Christophe Galtier",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 23,
+      "league_starts": 6,
+      "league_minutes": 717,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop: repeated muscle/adductor injuries, 717 league minutes. Left PSG on loan in summer 2023 (Roma loan per general reporting; not verified in this pass)."
+  },
+  "sources": [
+    "https://Www.Wikipedia.org/wiki/2022%E2%80%9323_Paris_Saint-Germain_F.C._season",
+    "https://aws.fbref.com/en/squads/e2d8892c/2022-2023/Paris-Saint-Germain-Stats",
+    "https://sportsmole.co.uk/football/psg/news/renato-sanches-complains-to-psg-over-lack-of-game-time_511087.html",
+    "https://www.90min.com/posts/psg-2022-23-season-review-more-trophies-more-headaches"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee conflicting (EUR 10m Wikipedia vs GBP 12.5m 90min, others ~15) -> null. loaned_out_within_12m null: summer-2023 loan date vs Aug-2022 arrival not verified. left_within_24m=true reflects leaving on loan (not permanent) - interpret carefully. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

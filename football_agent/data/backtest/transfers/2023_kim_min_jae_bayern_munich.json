@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_kim_min_jae_bayern_munich",
+  "window": "2023-summer",
+  "player_name": "Kim Min-jae",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "KOR"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "SSC Napoli",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Bayern Munich",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 50.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Serie A",
+    "apps": 35,
+    "starts": 35,
+    "minutes": 3055,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Thomas Tuchel",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 24,
+      "league_starts": 21,
+      "league_minutes": 1895,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Started strongly, lost place in spring 2024 (Korea JoongAng Daily 'what happened' piece). Still at Bayern after 24 months."
+  },
+  "sources": [
+    "https://www.newsbytesapp.com/news/sports/decoding-bayern-munich-s-top-five-most-expensive-signings/story",
+    "https://www.Livesoccertv.Com/player/kim-min-jae/329018/",
+    "https://www.bundesliga.com:443/en/bundesliga/player/minjae-kim",
+    "https://www.koreajoongangdaily.com/news/2024-05-28/sports/football/What-happened-to-Kim-Minjae-The-Monsters-first-year-in-munich/2051239"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 50 (NewsBytes). Season-1 apps conflict across sources (22/24/25); 24/21/1895 used (bundesliga.com + LiveSoccerTV). Pre-transfer line single-source (LiveSoccerTV). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

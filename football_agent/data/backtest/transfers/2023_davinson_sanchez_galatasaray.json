@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_davinson_sanchez_galatasaray",
+  "window": "2023-summer",
+  "player_name": "Davinson Sánchez",
+  "date_of_birth": "1996-06-12",
+  "age_at_transfer": 27,
+  "nationality": [
+    "COL"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "Tottenham Hotspur",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Galatasaray",
+  "to_league": "Süper Lig",
+  "to_country": "TUR",
+  "fee_eur_m": 9.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": 18,
+    "starts": 8,
+    "minutes": 858,
+    "goals": 0,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Okan Buruk",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 23,
+      "league_starts": 17,
+      "league_minutes": 1591,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Rotation-to-regular CB in title-winning season. Season-1 league goals conflict (0 vs 1) -> null."
+  },
+  "sources": [
+    "https://fbref.com/en/players/da7b447d/",
+    "https://tottenhamhotspur.com/news/2023/september/davinson-moves-to-galatasaray",
+    "https://www.goal.com/en-my/player/d-sanchez/career/4k0ni039sbjs4sqipk4v7k79x",
+    "https://www.flashscore.com/news/soccer-super-lig-turkish-clubs-take-financial-hit-to-attract-big-names-in-transfer-market/OdmBunv1"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee ~EUR9.5m (press). Pre/season-1 FBref & Goal agree on apps/minutes. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

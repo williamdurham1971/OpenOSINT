@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2023_tahith_chong_luton_town",
+  "window": "2023-summer",
+  "player_name": "Tahith Chong",
+  "date_of_birth": "1999-12-04",
+  "age_at_transfer": 23,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW",
+    "AM"
+  ],
+  "from_club": "Birmingham City",
+  "from_league": "Championship",
+  "from_country": "ENG",
+  "to_club": "Luton Town",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Championship",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "dribbler"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Rob Edwards",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": "Newly promoted via Championship play-offs 2022/23."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 33,
+      "league_starts": 20,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Lower-fee signing at relegated club (Luton relegated 2023/24): 4 PL goals."
+  },
+  "sources": [
+    "https://www.premierleague.com/players/20858",
+    "https://www.lutontown.co.uk/en/teams/luton-town/tahith-chong",
+    "https://www.sporting-heroes.net/football/luton-town-fc/tahith-chong-15377/league-appearances_a44466"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee undisclosed -> null. Season-1: 33 PL apps/4 goals (club); PL site '33 (13)' read as 13 sub apps -> 20 starts (interpretation). Relegation of Luton is general knowledge not confirmed in search. left_within_24m not verified -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

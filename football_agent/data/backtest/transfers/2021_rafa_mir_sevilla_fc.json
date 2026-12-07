@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2021_rafa_mir_sevilla_fc",
+  "window": "2021-summer",
+  "player_name": "Rafa Mir",
+  "date_of_birth": "1997-06-18",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ESP"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Wolverhampton Wanderers",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Sevilla FC",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 16.0,
+  "loan": false,
+  "contract_years": 6,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Julen Lopetegui",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 34,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 10,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Spent 2020/21 on loan at Huesca before this move. Later loaned to Valencia (2024/25), outside the 24m window."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rafa_Mir",
+    "https://sevillafc.es/en/actual/news/rafa-mir-signs",
+    "https://www.wolves.co.uk/news/first-team/20210820-mir-completes-move-to-sevilla/",
+    "https://www.besoccer.com/new/agreement-reached-between-wolves-and-sevilla-for-rafa-mir-1032549"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 'potentially rising to EUR 16m' - 16 is a ceiling incl. variables. Season-1 34 apps/10 G from Wikipedia table only (single source). Pre-transfer (Huesca loan 2020/21) not verified -> null."
+  }
+}

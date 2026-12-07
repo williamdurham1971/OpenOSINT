@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2022_brian_brobbey_afc_ajax",
+  "window": "2022-summer",
+  "player_name": "Brian Brobbey",
+  "date_of_birth": "2002-02-01",
+  "age_at_transfer": 20,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "RB Leipzig",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "AFC Ajax",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 16.35,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Bundesliga (Jul-Dec 2021) + Eredivisie loan at Ajax (Jan-Jun 2022)",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Alfred Schreuder",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": "Sébastien Haller",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "14 goals in 44 apps all comps 2022/23; rotating starter. Eredivisie-only split not found -> null."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brian_Brobbey",
+    "https://nos.nl/artikel/2476771-ajacied-brobbey-in-rijtje-met-van-basten-en-romario-nu-slaap-ik-beter",
+    "https://eredivisie.nl/nieuws/tweede-johan-cruijff-talent-van-de-maand-prijs-voor-brobbey/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR16.35m + EUR3m add-ons. Pre-transfer: only 252 Bundesliga minutes at Leipzig before Jan 2022 loan back to Ajax; loan-spell stats not found -> null. replacing_player Haller (sold to Dortmund Jul 2022) is general record, not sourced here. left_within_24m=false based on Wikipedia showing him still at Ajax into 2023/24. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2023_gianluca_scamacca_atalanta",
+  "window": "2023-summer",
+  "player_name": "Gianluca Scamacca",
+  "date_of_birth": "1999-01-01",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ITA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "West Ham United",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Atalanta",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 25.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Gian Piero Gasperini",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 5,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 29,
+      "league_starts": 17,
+      "league_minutes": null,
+      "goals": 12,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "12 league goals (joint club top scorer); Atalanta won 2023/24 Europa League. ACL injury in pre-season 2024 (outside season 1)."
+  },
+  "sources": [
+    "https://en.atalanta.it/news/gianluca-scamaccas-2023-2024-season-in-stats",
+    "https://www.wikipedia.org/wiki/2023%E2%80%9324_Atalanta_BC_season",
+    "https://fbref.com:443/en/squads/922493f3/2023-2024/c11/Atalanta-Stats-Serie-A"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "high",
+    "notes": "Fee EUR 25m + 5m add-ons (Wikipedia season page). Season-1 from Atalanta official + FBref (1,453-1,459 min). Pre-transfer null. Prev-season position 5th from knowledge."
+  }
+}

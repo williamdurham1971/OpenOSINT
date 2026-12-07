@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_carlos_forbs_afc_ajax",
+  "window": "2023-summer",
+  "player_name": "Carlos Forbs",
+  "date_of_birth": "2004-03-19",
+  "age_at_transfer": 19,
+  "nationality": [
+    "PRT"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "Manchester City",
+  "from_league": "Premier League 2 (academy)",
+  "from_country": "ENG",
+  "to_club": "AFC Ajax",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 14.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League 2",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Maurice Steijn",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 22,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 2,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": 6.0,
+    "still_at_club_as_of": null,
+    "notes": "38 Ajax apps/3 goals in 1.5 seasons; loaned to Wolves 30 Aug 2024 (just >12 months); sold to Club Brugge Jul 2025 for ~EUR6m (Soccerway). Flop at Ajax."
+  },
+  "sources": [
+    "https://english.ajax.nl/articles/forbs-sees-ajax-as-the-right-move-the-club-gives-opportunities-to-young-players/",
+    "https://en.wikipedia.org/wiki/Carlos_Forbs",
+    "https://wolves.co.uk/news/mens-first-team/20240831-forbs-deal-concludes-transfer-window",
+    "https://english.ajax.nl/articles/carlos-forbs-to-club-brugge/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR14m (Ajax), up to 19m. Pre-transfer academy stats not found -> null. Season-1 22 apps/2 goals read from Wikipedia table (flagged provisional). Exit fee 6.0 Soccerway only; Dutch press reported varying figures. left_within_24m=true via Aug 2024 loan. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

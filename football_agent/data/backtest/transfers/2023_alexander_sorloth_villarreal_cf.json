@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_alexander_sorloth_villarreal_cf",
+  "window": "2023-summer",
+  "player_name": "Alexander Sørloth",
+  "date_of_birth": "1995-12-05",
+  "age_at_transfer": 27,
+  "nationality": [
+    "NOR"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "RB Leipzig",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Villarreal CF",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 10.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Quique Setién",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 5,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 23,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "23 league goals (2nd in La Liga 2023/24, incl. 4 vs Real Madrid). Sold to Atletico Madrid Aug 2024, ~EUR 32m reported (beIN: 35m)."
+  },
+  "sources": [
+    "https://rbleipzig.com/en/news/2023-2024/alexander-sorloth-leaves-rb-leipzig-and-moves-to-villarreal-cf/",
+    "https://www.football-espana.net/2023/07/25/villarreal-announce-signing-of-former-real-sociedad-striker-alexander-sorloth",
+    "https://global.espn.com/football/story/_/id/40717246/atletico-madrid-transfer-alexander-sorloth-villarreal-norway",
+    "https://en.wikipedia.org/wiki/Alexander_S%C3%B8rloth"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Was on loan at Real Sociedad in 2022/23 (pre-transfer stats not verified -> null). Fee EUR 10m press-reported. League apps null. Coach at signing Setien (later replaced by Marcelino) from knowledge; Villarreal 2022/23 5th from knowledge - medium."
+  }
+}

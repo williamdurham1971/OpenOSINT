@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2021_gerson_olympique_de_marseille",
+  "window": "2021-summer",
+  "player_name": "Gerson",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "CM",
+  "secondary_positions": [],
+  "from_club": "Flamengo",
+  "from_league": "Série A (Brazil)",
+  "from_country": "BRA",
+  "to_club": "Olympique de Marseille",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 25.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Série A (Brazil)",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jorge Sampaoli",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 35,
+      "league_starts": 29,
+      "league_minutes": 2544,
+      "goals": 9,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Strong season 1 (9 league goals); OM finished 2nd. Assists conflict (7 Ligue1.com vs 4 StatsCrew/FBref) -> null."
+  },
+  "sources": [
+    "https://www.maxifoot.fr/football/article-48313.htm",
+    "https://www.ligue1.com/Articles/OPINION/2022/05/24/ligue-1-2021-22-firsts-nubel-delort-gerson-monaco-nice-marseille",
+    "https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2021"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 25 (Maxifoot). Pre-transfer Flamengo stats not retrieved -> null. Coach Sampaoli from general knowledge. Exit timing not researched -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

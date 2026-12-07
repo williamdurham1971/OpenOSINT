@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2022_lucas_torreira_galatasaray",
+  "window": "2022-summer",
+  "player_name": "Lucas Torreira",
+  "date_of_birth": "1996-02-11",
+  "age_at_transfer": 26,
+  "nationality": [
+    "URY"
+  ],
+  "position": "DM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Arsenal",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Galatasaray",
+  "to_league": "Süper Lig",
+  "to_country": "TUR",
+  "fee_eur_m": 6.0,
+  "loan": false,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Serie A (on loan at Fiorentina)",
+    "apps": 31,
+    "starts": null,
+    "minutes": null,
+    "goals": 5,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Okan Buruk",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 31,
+      "league_starts": 28,
+      "league_minutes": 2406,
+      "goals": 0,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Regular starter in Galatasaray's 2022/23 title (88 pts). 133 Gala apps cumulatively per Wikipedia."
+  },
+  "sources": [
+    "https://uk.sports.yahoo.com/news/arsenal-sell-lucas-torreira-galatasaray-183619356.html",
+    "https://en.wikipedia.org/wiki/Lucas_Torreira",
+    "https://www.statscrew.com/worldfootball/stats/t-GALAY956/y-2022",
+    "https://fbref.com/en/squads/ecd11ca2/2022-2023/c26/Galatasaray-Stats-Super-Lig"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee undisclosed; reported GBP5.5m / EUR6m / 6.5m / 7m -> 6.0. Pre 31 apps/5 goals Fiorentina loan per Wikipedia (Arsenal: 35 all comps). Season-1 StatsCrew + FBref agree. Coach Buruk general record. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

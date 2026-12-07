@@ -1,0 +1,138 @@
+[
+ {
+  "rule_id": "FFAR-15-fee-cap",
+  "topic": "Service fee caps",
+  "statement": "FFAR Art. 15(1)-(4) caps: individual/engaging entity side 5% of remuneration (3% if annual remuneration > USD 200,000); permitted dual representation 10% (6% above USD 200k); releasing entity 10% of transfer compensation. These cap provisions are SUSPENDED worldwide (FIFA Circular 1873, 30 Dec 2023; Bureau of the FIFA Council, 'until further notice'). CJEU judgments of July 2026 (16 July 2026 on the cap) held the cap is not a restriction 'by object' but did not reinstate it; only FIFA can withdraw the suspension, and secondary sources found no lifting circular as of Aug/Sep 2026. FIFA's own press release frames the CJEU ruling as confirming the cap is 'sound' — this is FIFA's characterisation, not a reinstatement. The FA 2026-27 rules (in force 1 June 2026) still mark the provisions as suspended per Circular 1873.",
+  "status": "suspended",
+  "applies_to": "all FIFA-licensed agents, international and (via member-association implementation) domestic transfers",
+  "numbers": {
+   "threshold_usd": 200000,
+   "cap_individual_low_pct": 5,
+   "cap_individual_high_pct": 3,
+   "cap_dual_low_pct": 10,
+   "cap_dual_high_pct": 6,
+   "cap_releasing_entity_pct": 10
+  },
+  "sources": [
+   "https://digitalhub.fifa.com/m/76b4cdc63e42e03f/original/1873_FIFA-Football-Agent-Regulations-update-on-implementation.pdf",
+   "https://inside.fifa.com/news/information-on-the-preliminary-injunction-granted-by-the-landgericht",
+   "https://inside.fifa.com/news/welcomes-court-of-justice-european-union-decision-football-agent-regulations",
+   "https://www.sportadvocaten.be/en/fee-cap-football-agents-judgment/",
+   "https://euroneo.eu/2026/07/19/eu-top-court-rules-on-fifa-s-football-agent-rules",
+   "https://www.thefa.com/-/media/files/thefaportal/governance-docs/rules-of-the-association/2026-27/section-17---football-agent-regulations.ashx",
+   "https://agentpro.academy/guide/ffar-fifa-agent-regulations-status",
+   "https://digitalhub.fifa.com/m/1e7b741fa0fae779/original/FIFA-Football-Agent-Regulations.pdf"
+  ],
+  "as_of": "2026-12-07",
+  "confidence": "medium",
+  "notes": "Adversarial check 2026-12-07: tried to refute 'suspended' — no source found reinstating the cap; strongest counter-signal is FIFA's July 2026 press release and its undated FAQ still describing the cap. A later circular (after Sep 2026) cannot be excluded; FIFA announced a new transfer system from 1 Jan 2027 (secondary source). Percentages still recalled, not quoted verbatim from fetched text. Confidence kept medium."
+ },
+ {
+  "rule_id": "FFAR-14-payment",
+  "topic": "Who pays the agent fee",
+  "statement": "Circular 1873 / the Dortmund injunction list suspends Art. 14 paragraphs 2, 6, 7, 8, 10, 11 and 12 (fee payment mechanics incl. engaging entity paying on behalf of the individual, and the FIFA Clearing House) worldwide alongside the cap. Under the suspended text an engaging entity could pay on behalf of the individual (up to 50% in dual representation). While suspended, payment by a club on the player's behalf is governed by the representation agreement and national rules (e.g. FA), not verified for Turkey.",
+  "status": "suspended",
+  "applies_to": "payment of agent service fees",
+  "numbers": {
+   "dual_rep_engaging_entity_max_share_pct": 50
+  },
+  "sources": [
+   "https://digitalhub.fifa.com/m/76b4cdc63e42e03f/original/1873_FIFA-Football-Agent-Regulations-update-on-implementation.pdf",
+   "https://inside.fifa.com/news/information-on-the-preliminary-injunction-granted-by-the-landgericht",
+   "https://agentpro.academy/guide/ffar-fifa-agent-regulations-status",
+   "https://www.fsf.fo/wp-content/uploads/2023/10/FIFA_Football_Agent_Regulations_FAQs_EN_05-10-2023.pdf"
+  ],
+  "as_of": "2026-12-07",
+  "confidence": "medium",
+  "notes": "Paragraph list from search snippet of the FIFA injunction notice/Circular 1873 (PDF not fetched: egress). The 'general principle' sentence is an interpretation, not quoted."
+ },
+ {
+  "rule_id": "FFAR-licence-exam",
+  "topic": "Licensing exam",
+  "statement": "Agents must hold a FIFA football agent licence, obtained by passing the FIFA exam (plus CPD and annual fee). Licensing/exam requirements were NOT suspended and remain in force. TFF announced FIFA exam information on 14.01.2025.",
+  "status": "in_force",
+  "applies_to": "anyone providing football agent services",
+  "numbers": {},
+  "sources": [
+   "https://agentpro.academy/guide/ffar-fifa-agent-regulations-status",
+   "https://www.tff.org/Default.aspx?pageId=132",
+   "https://inside.fifa.com/news/information-on-the-preliminary-injunction-granted-by-the-landgericht",
+   "https://inside.fifa.com/news/welcomes-court-of-justice-european-union-decision-football-agent-regulations"
+  ],
+  "as_of": "2026-12-07",
+  "confidence": "high",
+  "notes": "Not on the Circular 1873 suspension list; FIFA states the CJEU (July 2026) upheld the licensing requirement. Exam dates/fees not verified."
+ },
+ {
+  "rule_id": "FFAR-12-dual-rep",
+  "topic": "Dual / multiple representation",
+  "statement": "CORRECTED 2026-12-07: the FFAR prohibition of multiple/double representation (Art. 12 paras 8-10: one party only, except permitted dual representation of individual + engaging entity with prior explicit written consent; releasing entity never with another party) is on the Circular 1873 / Dortmund-injunction list of SUSPENDED provisions, suspended worldwide 'until further notice'. The earlier entry ('in force') was wrong. Law-firm commentary describes the practical position as: agents may represent multiple parties provided all parties give prior written consent and can take independent legal advice; national rules (e.g. FA) may impose their own conflict rules. FIFA says the CJEU (July 2026) found the multiple-representation prohibition sound, but no reinstatement was found.",
+  "status": "suspended",
+  "applies_to": "transactions",
+  "numbers": {
+   "suspended_paragraphs": "12(8)-12(10)",
+   "cap_dual_low_pct_suspended": 10
+  },
+  "sources": [
+   "https://inside.fifa.com/news/information-on-the-preliminary-injunction-granted-by-the-landgericht",
+   "https://digitalhub.fifa.com/m/76b4cdc63e42e03f/original/1873_FIFA-Football-Agent-Regulations-update-on-implementation.pdf",
+   "https://www.lewissilkin.com/insights/2024/01/03/the-new-football-agent-regulations-where-are-we-now",
+   "https://inside.fifa.com/news/welcomes-court-of-justice-european-union-decision-football-agent-regulations",
+   "https://www.fsf.fo/wp-content/uploads/2023/10/FIFA_Football_Agent_Regulations_FAQs_EN_05-10-2023.pdf"
+  ],
+  "as_of": "2026-12-07",
+  "confidence": "medium",
+  "notes": "Refuted the prior 'in force' claim via FIFA injunction notice snippets listing 'prohibition of double representation (art. 12 pars 8-10)'. Consent-of-all-parties practice is from one law-firm source (Lewis Silkin) — treat as prudent practice, not a confirmed binding rule. Turkey not verified."
+ },
+ {
+  "rule_id": "FFAR-benefit-to-client",
+  "topic": "Agent paying/giving financial benefit to client player",
+  "statement": "UNVERIFIED. No FFAR text found expressly prohibiting an agent from paying a success bonus or fee rebate to his own client. Verified fragments: Art. 16(2) lists prohibited conduct incl. giving/offering consideration to another football agent and accepting undue advantages from an agent (FIFA PDF snippet); FIFA's Regulatory Help Centre summarises Art. 16 as prohibiting agents from 'offering undue benefits to obtain business' — a client bonus could fall under this reading, but the exact operative text was not read. Note Art. 16(2)(h),(j),(k) are themselves among the suspended provisions (contents not confirmed). The earlier claim that FFAR minors rules prohibit offering benefits to minors/guardians was NOT found in Art. 13 snippets and is withdrawn.",
+  "status": "unknown",
+  "applies_to": "agents and client players",
+  "numbers": {},
+  "sources": [
+   "https://support.fifatms.com/en/support/solutions/articles/7000101560-rights-and-responsibilities-of-football-agents-and-clients",
+   "https://digitalhub.fifa.com/m/1e7b741fa0fae779/original/FIFA-Football-Agent-Regulations.pdf",
+   "https://inside.fifa.com/news/information-on-the-preliminary-injunction-granted-by-the-landgericht"
+  ],
+  "as_of": "2026-12-07",
+  "confidence": "low",
+  "notes": "Status stays unknown, confidence low. Read Art. 16 in full and national (TFF) rules before any client-payment feature."
+ },
+ {
+  "rule_id": "FFAR-13-minors",
+  "topic": "Representing minors",
+  "statement": "CORRECTED 2026-12-07: FFAR Art. 13(1) (Dec 2024 edition): an agent may approach a minor or the guardian no earlier than six months before the minor reaches the age at which he may sign his first professional contract under the law where he will be employed (NOT 'six months before the 16th birthday' as previously recalled), and only after prior written consent of the legal guardian. Art. 13(2): agent must complete the designated CPD course on minors and meet local legal requirements. Art. 13(3): a representation agreement with a minor is enforceable only if it meets Art. 12(7) and paras 1-2 were complied with. Art. 13 is not on the Circular 1873 suspension list. No Art. 13 rule on benefits to minors was found; a claim that no fee may be paid until the first professional contract comes from a blog only and is unverified.",
+  "status": "in_force",
+  "applies_to": "minor players (under 18)",
+  "numbers": {
+   "earliest_approach_months_before_first_pro_contract_age": 6,
+   "minor_age_below": 18
+  },
+  "sources": [
+   "https://cdn.fifa.sportsagentinstitute.com/wp-content/uploads/2025/11/25163103/FIFA-Football-Agent-Regulations-DEC-2024-EN.pdf",
+   "https://hns.family/files/documents/30663/FIFA%20Football%20Agent%20Regulations%20DEC%202024%20EN%20v2.pdf",
+   "https://inside.fifa.com/transfer-system/agents/education/representation-of-minors",
+   "https://inside.fifa.com/news/information-on-the-preliminary-injunction-granted-by-the-landgericht"
+  ],
+  "as_of": "2026-12-07",
+  "confidence": "medium",
+  "notes": "Text from search snippets of third-party-hosted copies of the FIFA Dec 2024 PDF, not fetched directly. Minimum age for a first professional contract varies by country (not verified for Turkey)."
+ },
+ {
+  "rule_id": "TFF-agents",
+  "topic": "Turkey (TFF) agent rules",
+  "statement": "TFF lists a 'Futbol Menajerleri Talimatı' dated June 2025 implementing FIFA agent rules domestically; contents (fee caps, minors, payment) not verified.",
+  "status": "unknown",
+  "applies_to": "agents operating in Turkish football",
+  "numbers": {},
+  "sources": [
+   "https://www.tff.org/Default.aspx?pageId=132",
+   "https://www.tff.org/Resources/TFF/Documents/TALIMATLAR/Profesyonel-Futbolcularin-Statusu-ve-Transferleri-Talimati.pdf"
+  ],
+  "as_of": "2026-12-07",
+  "confidence": "low",
+  "notes": "Existence of June 2025 instruction from search summary only; text not read."
+ }
+]

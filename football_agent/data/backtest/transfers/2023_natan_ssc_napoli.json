@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_natan_ssc_napoli",
+  "window": "2023-summer",
+  "player_name": "Natan",
+  "date_of_birth": "2001-02-06",
+  "age_at_transfer": 22,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [
+    "LB"
+  ],
+  "from_club": "Red Bull Bragantino",
+  "from_league": "Brasileirão Série A",
+  "from_country": "BRA",
+  "to_club": "SSC Napoli",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 10.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Rudi Garcia",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": "Kim Min-jae (sold to Bayern, July 2023)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 14,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": true,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Bit-part (14 Serie A apps). Loaned to Real Betis for 2024/25 (<EUR 1m loan fee, ~12 months after signing - borderline for loan12), option (~EUR 9m) exercised 1 July 2025."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Natan_(footballer,_born_2001)",
+    "https://ca.soccerway.com/player/natan/dpUJtnsM/transfers",
+    "https://en.realbetisbalompie.es/news/first_team/real-betis-and-ssc-napoli-agree-on-natan-s-loan-30416",
+    "https://en.realbetisbalompie.es/news/first_team/real-betis-exercises-buy-option-for-natan-31462"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR 10m (Soccerway). Season-1 apps from Wikipedia only; goals null. Exit fee EUR 9m per Soccerway (permanent July 2025, ~23 months after arrival). Kim replacement is contextual. Pre-transfer null."
+  }
+}

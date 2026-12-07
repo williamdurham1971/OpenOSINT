@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_harry_kane_bayern_munich",
+  "window": "2023-summer",
+  "player_name": "Harry Kane",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Tottenham Hotspur",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Bayern Munich",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 95.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Thomas Tuchel",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 36,
+      "assists": 8
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "36 BL goals, Torjägerkanone and European Golden Boot in season 1; Bayern still finished 3rd."
+  },
+  "sources": [
+    "https://www.teamtalk.com/news/most-expensive-bundesliga-signings",
+    "https://www.bundesliga.com/de/bundesliga/news/harry-kane-fc-bayern-munchen-torschutzen-konig-torjager-kanone-saison-2023-24-27477",
+    "https://bundesliga.com/en/bundesliga/news/harry-kane-england-bayern-munich-bundesliga-career-in-numbers-25080",
+    "https://fcbayern.com/en/news/2024/05/harry-kane-wins-european-golden-boot-top-scorer-haaland-mbappe"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 95 (TeamTalk; other reports up to ~100 with add-ons). Season-1 apps not cleanly retrieved -> null. Pre-transfer Spurs 2022/23 stats not retrieved. Coach Tuchel from Bundesliga.com debut article. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

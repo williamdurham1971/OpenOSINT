@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2021_loic_bade_stade_rennais",
+  "window": "2021-summer",
+  "player_name": "Loïc Badé",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "RC Lens",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "Stade Rennais",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 17.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Ligue 1",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 14,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Flop at Rennes: 14 league apps in season 1; loaned to Nottingham Forest for 2022/23 (0 apps, terminated Jan 2023), then loaned to Sevilla and later sold there."
+  },
+  "sources": [
+    "https://www.maxifoot.fr/football/article-48313.htm",
+    "https://en.wikipedia.org/wiki/Lo%C3%AFc_Bad%C3%A9",
+    "https://www.inkl.com/news/club-release-statement-after-securing-transfer-for-nottingham-forest-player"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 17 (Maxifoot). loaned_out_within_12m null: Forest loan was at the start of 2022/23, roughly 12-13 months after arrival; exact dates not verified. left_within_24m null (permanent Sevilla sale date not verified). Pre-transfer Lens stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

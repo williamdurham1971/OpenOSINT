@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_nico_schlotterbeck_borussia_dortmund",
+  "window": "2022-summer",
+  "player_name": "Nico Schlotterbeck",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "DEU"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "SC Freiburg",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Borussia Dortmund",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 20.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 28,
+      "league_starts": 27,
+      "league_minutes": 2256,
+      "goals": 4,
+      "assists": 5
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Regular starter until April 2023, then missed six of last eight games. Still at BVB beyond 24 months."
+  },
+  "sources": [
+    "https://ie.soccerway.com/player/schlotterbeck-nico/hKLN8mA7/transfers",
+    "https://bulinews.com/news/12481/official-schlotterbecks-transfer-dortmund-finalized-ginter-possibly-headed-freiburg-replacement",
+    "https://statmuse.com/fc/ask/nico-schlotterbeck-stats-with-dortmund",
+    "https://www.foxsports.com/soccer/nico-schlotterbeck-player?p=5"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 20 base (+5 bonuses per Sport Bild/Sport1; Bild reported 25). Pre-transfer Freiburg 2021/22 numbers not retrieved -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

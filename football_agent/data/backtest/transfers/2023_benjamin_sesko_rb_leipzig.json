@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_benjamin_sesko_rb_leipzig",
+  "window": "2023-summer",
+  "player_name": "Benjamin Šeško",
+  "date_of_birth": "2003-05-31",
+  "age_at_transfer": 20,
+  "nationality": [
+    "SVN"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Red Bull Salzburg",
+  "from_league": "Austrian Bundesliga",
+  "from_country": "AUT",
+  "to_club": "RB Leipzig",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 24.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Austrian Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Marco Rose",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "18 goals all comps in season 1. Sold to Manchester United Aug 2025 (~25 months)."
+  },
+  "sources": [
+    "https://rbleipzig.com/en/news/2022-2023/benjamin-sesko-to-join-rb-leipzig",
+    "https://www.bundesliga.com/de/bundesliga/news/benjamin-sesko-transfer-rb-leipzig-red-bull-salzburg-20813",
+    "https://www.bundesliga.com/en/bundesliga/news/benjamin-sesko-manchester-united-rb-leipzig-slovenia-striker-33400",
+    "https://www.aljazeera.com/sports/2025/8/9/manchester-united-complete-benjamin-sesko-signing-from-rp-leipzig"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Deal agreed Aug 2022, effective Jul 2023 (pre-agreed transfer). Fee ~EUR24m (Leipzig/Soccerway; AiScore 31.65). Pre: only combined two-season figure (21g/7a in 54 Austrian BL apps 2021-23) -> season fields null. Season-1 league split not found (arithmetic estimate ~14 deliberately NOT recorded). age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2021_pepe_fc_porto",
+  "window": "2021-summer",
+  "player_name": "Pepê",
+  "date_of_birth": "1997-02-24",
+  "age_at_transfer": 24,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW",
+    "RB"
+  ],
+  "from_club": "Grêmio",
+  "from_league": "Campeonato Brasileiro Série A",
+  "from_country": "BRA",
+  "to_club": "FC Porto",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 15.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Campeonato Brasileiro Série A",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Sérgio Conceição",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Rotation winger in season 1; 42 apps/6 goals all comps (Wikipedia). League line conflicts (28 apps/4g vs 26/20 starts/6g) -> null."
+  },
+  "sources": [
+    "https://www.rtp.pt/noticias/fc-porto/fc-porto-anuncia-contratacao-de-extremo-brasileiro-pepe-por-15-milhoes-de-euros_d1298500",
+    "https://gremio.net/noticias/detalhes/24074/gremio-e-porto-chegam-a-acordo-por-pepe",
+    "https://en.wikipedia.org/wiki/Pep%C3%AA_(footballer,_born_1997)",
+    "https://www.livesoccertv.com/tr/player/eduardo/291623/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Agreed Jan 2021, joined 1 Jul 2021. Fee EUR15m (Porto, CMVM) + solidarity 0.49m; contract to 2026. Pre-transfer Grêmio stats not found -> null. Season-1 conflicting -> null. left_within_24m=false assumed from Wikipedia listing Porto spell beyond 2023 - not explicitly verified. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_ibrahima_konate_liverpool",
+  "window": "2021-summer",
+  "player_name": "Ibrahima Konate",
+  "date_of_birth": "1999-05-25",
+  "age_at_transfer": 22,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "RB Leipzig",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Liverpool",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 40.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Bundesliga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "athletic",
+      "aerial"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jurgen Klopp",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 11,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Rotation CB in season 1 (11 PL, 29 all comps, 3 goals); key cup/European player."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ibrahima_Konat%C3%A9",
+    "https://www.sporting-heroes.net/football/liverpool-fc/ibrahima-konate-16567/premier-league-appearances_a42452",
+    "https://www.lfchistory.net/players/player/profile/1383"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee GBP 36m per Wikipedia (EUR ~40m). Season-1 11 PL apps verified by multiple sources. Pre-transfer Bundesliga stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

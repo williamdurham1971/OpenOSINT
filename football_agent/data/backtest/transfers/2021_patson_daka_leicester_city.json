@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2021_patson_daka_leicester_city",
+  "window": "2021-summer",
+  "player_name": "Patson Daka",
+  "date_of_birth": "1998-10-09",
+  "age_at_transfer": 22,
+  "nationality": [
+    "ZMB"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Red Bull Salzburg",
+  "from_league": "Austrian Bundesliga",
+  "from_country": "AUT",
+  "to_club": "Leicester City",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 30.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Austrian Bundesliga",
+    "apps": 28,
+    "starts": null,
+    "minutes": null,
+    "goals": 27,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "pace",
+      "runs-in-behind",
+      "finisher"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Brendan Rodgers",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 5,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 23,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 5,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Back-up to Vardy; 5 PL goals (11 all comps). Leicester relegated 2022/23."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Patson_Daka",
+    "https://www.sporting-heroes.net/football/leicester-city-fc/patson-daka-16490/league-appearances_a42281",
+    "https://www.lcfc.com/media-article/Maddison-Vardy-Barnes-and-Daka-City's-202122-Top-Scorers"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre 27 goals in 28 Austrian BL games (player of season) verified. Season-1 23 apps/5G verified by Wikipedia + Sporting Heroes (Fox gives a conflicting all-comps line). Fee ~EUR 30m not verified in search, approximate. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2022_guus_til_psv_eindhoven",
+  "window": "2022-summer",
+  "player_name": "Guus Til",
+  "date_of_birth": "1997-12-22",
+  "age_at_transfer": 24,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Spartak Moscow",
+  "from_league": "Russian Premier League",
+  "from_country": "RUS",
+  "to_club": "PSV Eindhoven",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 3.0,
+  "loan": false,
+  "contract_years": 4,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Eredivisie (on loan at Feyenoord)",
+    "apps": 32,
+    "starts": null,
+    "minutes": null,
+    "goals": 15,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Ruud van Nistelrooy",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 30,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 9,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Later signed contract extension at PSV as Eredivisie champions (Flashscore)."
+  },
+  "sources": [
+    "https://nos.nl/l/2435250",
+    "https://www.fcupdate.nl/voetbalnieuws/2022/07/psv-betaalt-vier-miljoen-voor-til-langdurig-contract-ligt-klaar",
+    "https://en.wikipedia.org/wiki/Guus_Til",
+    "https://wikiwand.com/en/articles/Guus_Til",
+    "https://www.flashscore.com/news/soccer-eredivisie-guus-til-signs-two-year-contract-extension-at-eredivisie-champions-psv/MPHhcgv9"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR3m (aggregators) vs EUR4m (fcupdate) -> 3.0. Pre 32 apps/15 goals Feyenoord loan (Wikipedia). Season-1 30/9 from Wikiwand mirror only (single source). Coach van Nistelrooy general record. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_takumi_minamino_as_monaco",
+  "window": "2022-summer",
+  "player_name": "Takumi Minamino",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "JPN"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "Liverpool",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "AS Monaco",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 17.8,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 18,
+      "league_starts": 10,
+      "league_minutes": 724,
+      "goals": 1,
+      "assists": 3
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Poor first season (724 league minutes, 1 goal); later recovered at Monaco (stayed beyond 24 months)."
+  },
+  "sources": [
+    "https://en.wikipedia.com/wiki/2022%E2%80%9323_AS_Monaco_FC_season",
+    "https://aws.fbref.com/en/squads/fd6114db/2022-2023/Monaco-Stats",
+    "https://www.asmonaco.com/en/joueurs/takumi-minamino"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 17.8 per Wikipedia Monaco season page. Season-1 from FBref squad row. Pre-transfer Liverpool 2021/22 stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

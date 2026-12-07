@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2021_mohamed_simakan_rb_leipzig",
+  "window": "2021-summer",
+  "player_name": "Mohamed Simakan",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [
+    "RB"
+  ],
+  "from_club": "RC Strasbourg",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "RB Leipzig",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Ligue 1",
+    "apps": 19,
+    "starts": 19,
+    "minutes": 1619,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 28,
+      "league_starts": 23,
+      "league_minutes": 2012,
+      "goals": 1,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Regular in season 1 (23 BL starts)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mohamed_Simakan",
+    "https://www.livesoccertv.com/player/m-simakan/375942/",
+    "https://www.football365.com/news/top-ten-biggest-spenders-in-europe-so-far-this-summer-man-utd-liverpool-leicester-norwich"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee only found as GBP 13.5m (Football365); no reliable EUR figure -> fee null. Pre-transfer line from LiveSoccerTV only (single source). Season-1 apps/goal from Wikipedia, starts/minutes from LiveSoccerTV. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

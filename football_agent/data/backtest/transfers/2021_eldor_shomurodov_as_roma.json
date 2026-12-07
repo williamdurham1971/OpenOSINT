@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2021_eldor_shomurodov_as_roma",
+  "window": "2021-summer",
+  "player_name": "Eldor Shomurodov",
+  "date_of_birth": "1995-06-29",
+  "age_at_transfer": 26,
+  "nationality": [
+    "UZB"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Genoa CFC",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "AS Roma",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": null,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Serie A",
+    "apps": 31,
+    "starts": null,
+    "minutes": null,
+    "goals": 8,
+    "assists": 1,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "José Mourinho",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 7,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 28,
+      "league_starts": 5,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": true,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Bench role (5 league starts); loaned to Spezia for 2022/23 (~12 months after signing), later loaned to Bologna/Cagliari."
+  },
+  "sources": [
+    "https://www.asroma.com/en/news/62114/eldor-shomurodov-completes-roma-move",
+    "https://www.rotowire.com/soccer/player/eldor-shomurodov-33397",
+    "https://www.goal.com/en-us/player/e-shomurodov/career/a21winmltx1h9oiwqtfditkut"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee (commonly cited EUR 17.5m) NOT verified -> null. Season-1 goals/assists conflict (Rotowire 3G/4A vs Goal 4G/3A) -> null. Pre-transfer Genoa 2020/21 line from Rotowire. Loan to Spezia start date ~Aug 2022 is borderline 12m."
+  }
+}

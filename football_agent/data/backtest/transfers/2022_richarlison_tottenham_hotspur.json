@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2022_richarlison_tottenham_hotspur",
+  "window": "2022-summer",
+  "player_name": "Richarlison",
+  "date_of_birth": "1997-05-10",
+  "age_at_transfer": 25,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "ST",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "Everton",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Tottenham Hotspur",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 58.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": 30,
+    "starts": null,
+    "minutes": null,
+    "goals": 10,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "aggressive",
+      "aerial",
+      "versatile forward"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Antonio Conte",
+    "formation": "3-4-3",
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 27,
+      "league_starts": 12,
+      "league_minutes": null,
+      "goals": 1,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Season-1 flop ('flop of the season' per pundits): 1 PL goal. Rebounded with 10+ PL goals in 2023/24."
+  },
+  "sources": [
+    "https://www.sporting-heroes.net/football/tottenham-hotspur/richarlison-14446/premier-league-appearances_a43655/default.aspx",
+    "https://www.sportskeeda.com/football/he-flop-season-gabby-agbonlahor-rips-tottenham-summer-signing-performances-pl",
+    "https://tottenhamhotspur.com/news/2024/february/players-to-have-scored-10-goals-for-us-in-a-premier-league-season"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre Everton 2021/22 30 apps/10G (single source). Season-1 27 apps/12 starts/1G/3A verified. Fee ~GBP 50m initial (EUR ~58m) not re-verified. Formation 3-4-3 under Conte - general characterisation. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

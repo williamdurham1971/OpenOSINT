@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2022_steven_bergwijn_afc_ajax",
+  "window": "2022-summer",
+  "player_name": "Steven Bergwijn",
+  "date_of_birth": "1997-10-08",
+  "age_at_transfer": 24,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "RW",
+    "ST"
+  ],
+  "from_club": "Tottenham Hotspur",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "AFC Ajax",
+  "to_league": "Eredivisie",
+  "to_country": "NLD",
+  "fee_eur_m": 31.25,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Alfred Schreuder",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 32,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 12,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "12 Eredivisie goals in 32 apps; Ajax finished 3rd in 2022/23."
+  },
+  "sources": [
+    "https://nos.nl/l/2436390",
+    "https://www.skysports.com/football/news/11675/12645454/ajax-sign-bergwijn-from-tottenham",
+    "https://en.wikipedia.org/wiki/Steven_Bergwijn",
+    "https://fbref.com/en/squads/19c3f8c4/2022-2023/Ajax-Stats",
+    "https://en.wikipedia.org/wiki/2022%E2%80%9323_AFC_Ajax_season"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR31.25m (NOS; GBP26.4m Sky). Pre-transfer 2021/22 Spurs season stats not separable in snippets -> null. Season-1 12 goals/32 apps per Wikipedia and FBref. Ajax were 2021/22 champions (general record). age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2021_andre_silva_rb_leipzig",
+  "window": "2021-summer",
+  "player_name": "André Silva",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "PRT"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Eintracht Frankfurt",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "RB Leipzig",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 23.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Bundesliga",
+    "apps": 32,
+    "starts": null,
+    "minutes": null,
+    "goals": 28,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 33,
+      "league_starts": 24,
+      "league_minutes": null,
+      "goals": 11,
+      "assists": 3
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Clear regression from 28 to ~11 league goals in season 1."
+  },
+  "sources": [
+    "https://bulinews.com/news/9866/the-20-most-expensive-bundesliga-transfers-2021-summer-window",
+    "https://www.bundesliga.com/en/bundesliga/player/andre-silva",
+    "https://www.foxsports.com/soccer/andre-silva-player?p=3",
+    "https://rbleipzig.com/en/news/2021-2022/player-portrait-andre-silva/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 23 (BuliNews). Season-1 33 apps/24 starts/11G/3A from Fox Sports snippet, season window not 100% confirmed. Exit info not researched -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

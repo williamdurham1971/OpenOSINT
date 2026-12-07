@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2023_james_maddison_tottenham_hotspur",
+  "window": "2023-summer",
+  "player_name": "James Maddison",
+  "date_of_birth": "1996-11-23",
+  "age_at_transfer": 26,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "AM",
+  "secondary_positions": [],
+  "from_club": "Leicester City",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Tottenham Hotspur",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 46.3,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": 28,
+    "minutes": null,
+    "goals": 10,
+    "assists": 9,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "creator",
+      "set-pieces",
+      "long-shots"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Ange Postecoglou",
+    "formation": "4-3-3",
+    "style_keywords": [],
+    "league_position_prev_season": 8,
+    "replacing_player": "Harry Kane",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 28,
+      "league_starts": 26,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": 7
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Excellent start, then ankle injury 7 Nov 2023 - 31 Jan 2024 and loss of form. Leicester were relegated in 2022/23 (seller context)."
+  },
+  "sources": [
+    "https://tottenhamhotspur.com/teams/men/players/james-maddison",
+    "https://global.espn.com/football/player/stats/_/id/194450/james-maddison",
+    "https://www.premierleague.com/en/news/3561184",
+    "https://www.soccerway.com/players/james-maddison/317810"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre 2022/23: 28 starts, 10G, 9A (PL analysis). Season-1: 28 PL apps/26 starts (club), 4G/7A PL (ESPN; Flashscore 9A all comps). Ankle injury dates from Soccerway. Fee ~GBP 40m (EUR ~46m) not re-verified. Kane left for Bayern Aug 2023 (contextual). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

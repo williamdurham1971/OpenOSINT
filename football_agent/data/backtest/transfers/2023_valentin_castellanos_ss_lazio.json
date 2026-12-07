@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2023_valentin_castellanos_ss_lazio",
+  "window": "2023-summer",
+  "player_name": "Valentín Castellanos",
+  "date_of_birth": "1998-10-03",
+  "age_at_transfer": 24,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "New York City FC",
+  "from_league": "MLS",
+  "from_country": "USA",
+  "to_club": "SS Lazio",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 15.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "La Liga (loan at Girona)",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Maurizio Sarri",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 35,
+      "league_starts": 16,
+      "league_minutes": null,
+      "goals": 4,
+      "assists": 3
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Underwhelming first season behind Immobile (4 league goals); 0 in 7 UCL apps."
+  },
+  "sources": [
+    "https://www.flashscore.com/news/soccer-serie-a-lazio-sign-argentine-striker-valentin-castellanos-from-mls-side-new-york-city/GQWDsmh5",
+    "https://espndeportes.espn.com/futbol/italia/nota/_/id/12338774/lazio-anuncio-oficial-fichaje-taty-valentin-castellanos",
+    "https://www.statscrew.com/worldfootball/stats/p-castetat001",
+    "https://sporza.be/nl/tag/voetbal/spelers/~1767363"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee ~EUR 15m + 5m add-ons per Italian media (unconfirmed by club). Pre-transfer 2022/23 Girona loan: conflicting (13 G in 35 vs 14 G in 37 all comps) -> null. Season-1 agreed by two sources."
+  }
+}

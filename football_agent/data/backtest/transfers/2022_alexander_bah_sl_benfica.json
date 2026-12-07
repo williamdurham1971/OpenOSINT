@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_alexander_bah_sl_benfica",
+  "window": "2022-summer",
+  "player_name": "Alexander Bah",
+  "date_of_birth": "1997-12-09",
+  "age_at_transfer": 24,
+  "nationality": [
+    "DNK"
+  ],
+  "position": "RB",
+  "secondary_positions": [],
+  "from_club": "Slavia Prague",
+  "from_league": "Czech First League",
+  "from_country": "CZE",
+  "to_club": "SL Benfica",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 8.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Czech First League",
+    "apps": 26,
+    "starts": null,
+    "minutes": null,
+    "goals": 3,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Roger Schmidt",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": "Observador framed him as Benfica's solution to a long-standing right-back problem."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Became undisputed starter; later renewed to 2029. Season-1 league split not found."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_Bah",
+    "https://observador.pt/2022/06/07/alexander-bah-um-dinamarques-que-vem-de-praga-para-ser-a-nova-solucao-do-benfica-para-um-problema-antigo/",
+    "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/benfica-revela-quanto-pagou-por-bah-e-musa",
+    "https://pt.soccerway.com/noticias/futebol-liga-portugal-betclic-oficial-alexander-bah-renova-com-o-benfica-ate-2029/dGoZBaBO"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR8m (Soccerway, press). Pre 26 apps/3 goals + Czech league Defender of the Season (Wikipedia sentence partly garbled - season attribution 2021/22 assumed). Season-1 null. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_raphael_varane_manchester_united",
+  "window": "2021-summer",
+  "player_name": "Raphael Varane",
+  "date_of_birth": "1993-04-25",
+  "age_at_transfer": 28,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "CB",
+  "secondary_positions": [],
+  "from_club": "Real Madrid",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 40.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "La Liga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "recovery-pace",
+      "experienced"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Ole Gunnar Solskjaer",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Injury-disrupted first season: 29 apps all comps, missed ~16 matches (groin, hamstring)."
+  },
+  "sources": [
+    "https://www.manutd.com/en/players-and-staff/detail/RaphaelVarane",
+    "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2021-10-how-injury-prone-is-raphael-varane",
+    "https://en.wikipedia.org/wiki/Rapha%C3%ABl_Varane"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Season-1 PL-only totals not verified (only all-comps 29); league fields null. Pre-transfer La Liga stats not researched -> null. Fee ~EUR 40m reported (plus add-ons). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

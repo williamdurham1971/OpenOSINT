@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_matheus_cunha_atletico_madrid",
+  "window": "2021-summer",
+  "player_name": "Matheus Cunha",
+  "date_of_birth": "1999-05-27",
+  "age_at_transfer": 22,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "ST",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "Hertha BSC",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Atlético Madrid",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 30.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Diego Simeone",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 29,
+      "league_starts": 8,
+      "league_minutes": null,
+      "goals": 6,
+      "assists": 4
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Bit-part role (1,063 league minutes in 2021/22). Loaned to Wolves from 1 Jan 2023 with conditions to make it permanent; became permanent in 2023. Exit fee reported inconsistently (TNT: GBP 44m obligation; ESPN: EUR 40m + variables) -> null."
+  },
+  "sources": [
+    "https://www.statscrew.com/worldfootball/stats/t-ATLMA989/y-2021",
+    "https://en.wikipedia.org/wiki/2021%E2%80%9322_Atl%C3%A9tico_Madrid_season",
+    "https://en.wikipedia.org/wiki/Matheus_Cunha",
+    "https://global.espn.com/football/story/_/id/37635051/wolves-sign-matheus-cunha-loan-atletico-madrid"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee conflict: Wikipedia EUR 30m, Soccerway EUR 35m, a Spanish report EUR 26m; 30 used. Season-1 line from StatsCrew + FBref (agree). Pre-transfer null."
+  }
+}

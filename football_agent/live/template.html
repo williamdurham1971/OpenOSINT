@@ -43,6 +43,7 @@ svg text{font-family:var(--body)}
 .ins .h b{font-family:var(--display);font-size:19px;font-weight:600}
 .ins .min{font-family:var(--mono);color:var(--ink3);font-size:12px}
 .ins .ev{font-size:12.5px;color:var(--ink2);margin:4px 0}
+.ins .acc{font-size:11.5px;color:var(--ink3);margin:2px 0 4px;font-family:var(--mono)}
 .ins .sg{font-size:12.5px;margin:4px 0 6px}
 .tag{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.07em;padding:2px 7px;border-radius:4px;border:1px solid var(--line);color:var(--ink2)}
 .tag.act{color:var(--crit);border-color:var(--crit)}.tag.watch{color:var(--warn);border-color:var(--warn)}.tag.info{color:var(--good);border-color:var(--good)}
@@ -98,8 +99,13 @@ td.num,th.num{text-align:right;font-family:var(--mono)}
 </main>
 
 <script id="data" type="application/json">__DATA__</script>
+<script id="evaldata" type="application/json">null</script>
 <script>
 const T = JSON.parse(document.getElementById('data').textContent);
+let EV = null; try { EV = JSON.parse(document.getElementById('evaldata').textContent); } catch (e) { EV = null; }
+function accLine(key){ const r=EV&&EV.insights&&EV.insights[key]; if(!r||r.precision==null) return '';
+  const ci=r.precision_ci95?` (%95 GA ${Math.round(r.precision_ci95[0]*100)}–${Math.round(r.precision_ci95[1]*100)}%)`:'';
+  return `<div class="acc" title="Doğruluk ölçütü: ${esc(r.ground_truth||'')}. Taban oran ${r.base_rate!=null?Math.round(r.base_rate*100)+'%':'—'}; lift = isabet / taban oran. Kaynak: ${esc(EV.matches)} gerçek maç, StatsBomb Open Data.">Bu uyarının gerçek maçlardaki isabeti: ${Math.round(r.precision*100)}%${ci} · lift ×${r.lift} · n=${r.evaluable}</div>`; }
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const KIT = {arsenal:['#EF0107','#FFFFFF','ARS'],real_madrid:['#FEBE10','#FFFFFF','RMA'],barcelona:['#A50044','#004D98','FCB'],bayern_munich:['#DC052D','#FFFFFF','FCB'],liverpool:['#C8102E','#00B2A9','LIV'],manchester_city:['#6CABDD','#1C2C5B','MCI'],psg:['#004170','#DA291C','PSG'],inter:['#010E80','#000000','INT'],fenerbahce:['#FFED00','#00205B','FB'],galatasaray:['#A90432','#FDB912','GS'],aston_villa:['#670E36','#95BFE5','AVL'],borussia_dortmund:['#FDE100','#000000','BVB'],napoli:['#12A0D7','#FFFFFF','NAP']};
@@ -108,7 +114,7 @@ const textOn = hex => { const c=hex.replace('#',''); const r=parseInt(c.slice(0,
 const initials = n => n.split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
 const F = T.focus, OPP = F===T.home.id ? T.away.id : T.home.id;
 const SLOT = {GK:[[6,50]],CB:[[20,36],[20,64],[20,50]],LB:[[24,10]],RB:[[24,90]],DM:[[38,50],[38,36],[38,64]],CM:[[50,34],[50,66],[50,50]],AM:[[63,50],[63,34],[63,66]],LW:[[74,14]],RW:[[74,86]],ST:[[88,50],[88,36],[88,64]]};
-$('#note').textContent = T.note + ' Değişiklikler sahaya işlenir; skor ve rakip metrikleri kaydedilmiş akıştan gelir, bu yüzden müdahalenin gerçek etkisi ancak canlı beslemede ölçülür — panel etkiyi izlemeniz için ilgili metriği takip eder. Panel odak takım: ' + (F===T.home.id?T.home.name:T.away.name) + '.';
+$('#note').textContent = (T.simulated===false ? '' : 'SİMÜLASYON: bu panel kurgusal bir maç akışı oynatır. Gerçek bir maçtan kurmak için: python -m football_agent live-dashboard --statsbomb <match_id> (StatsBomb Open Data; atıf zorunlu). ') + T.note + (EV ? ` İçgörü isabetleri ${EV.matches} gerçek maçtaki geri testten (${(EV.competitions||[]).join(', ')}); ${EV.source&&EV.source.attribution?EV.source.attribution:''} Lift 1'e yakınsa uyarı taban orandan pek iyi değildir.` : '') + ' Değişiklikler sahaya işlenir; skor ve rakip metrikleri kaydedilmiş akıştan gelir, bu yüzden müdahalenin gerçek etkisi ancak canlı beslemede ölçülür — panel etkiyi izlemeniz için ilgili metriği takip eder. Panel odak takım: ' + (F===T.home.id?T.home.name:T.away.name) + '.';
 const tip=$('#tip'); function showTip(e,h){tip.innerHTML=h;tip.style.display='block';moveTip(e)} function moveTip(e){tip.style.left=Math.min(e.clientX+12,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=Math.min(e.clientY+12,innerHeight-tip.offsetHeight-8)+'px'} function hideTip(){tip.style.display='none'}
 function bindTips(root){root.querySelectorAll('[data-tip]').forEach(el=>{el.addEventListener('mouseenter',e=>showTip(e,el.dataset.tip));el.addEventListener('mousemove',moveTip);el.addEventListener('mouseleave',hideTip)})}
 
@@ -156,7 +162,7 @@ function insEl(ins, minute, handledBy, verdict){
   if(handledBy){ el.style.opacity='.75'; }
   const subs=(ins.subs||[]).map(s=>`<div class="sub"><span class="nm">${esc(s.player)} <span class="tag">${esc(s.position)}</span>${s.represented_by_us?' <span class="tag" style="color:var(--accent-ink);border-color:var(--accent)">temsil</span>':''}<small>${esc((s.reasons||[]).join(' · '))}${s.replaces?` · yerine: ${esc(s.replaces)}`:''}</small></span><span class="sc">${Math.round(s.score)}</span><button data-on="${esc(s.player)}" data-off="${esc(s.replaces||'')}" data-pos="${esc(ins.position||s.position)}" data-key="${esc(ins.key)}" data-lane="${esc((ins.metrics||{}).lane||'')}" data-title="${esc(ins.title)}" data-min="${minute}">Oyuna al</button></div>`).join('');
   const hb = handledBy ? `<div class="ev" style="color:var(--accent-ink)">↳ ${Math.floor(handledBy.minute)}' müdahale edildi (${esc(handledBy.on)} girdi, ${esc(handledBy.off)} çıktı). ${esc((verdict&&verdict.note)||'')}</div>` : '';
-  el.innerHTML=`<div class="h"><b>${esc(ins.title)}</b><span><span class="tag ${ins.severity}">${ins.severity==='act'?'müdahale':ins.severity==='watch'?'izle':'bilgi'}</span> <span class="min">${Math.floor(minute)}'</span></span></div><div class="ev">${esc(ins.evidence)}</div><div class="sg">→ ${esc(ins.suggestion)}</div>${hb}${handledBy?'':subs}`;
+  el.innerHTML=`<div class="h"><b>${esc(ins.title)}</b><span><span class="tag ${ins.severity}">${ins.severity==='act'?'müdahale':ins.severity==='watch'?'izle':'bilgi'}</span> <span class="min">${Math.floor(minute)}'</span></span></div><div class="ev">${esc(ins.evidence)}</div>${accLine(ins.key)}<div class="sg">→ ${esc(ins.suggestion)}</div>${hb}${handledBy?'':subs}`;
   el.querySelectorAll('button[data-on]').forEach(b=>b.addEventListener('click',()=>makeSub(b)));
   return el;
 }

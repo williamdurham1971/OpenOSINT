@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2022_david_raum_rb_leipzig",
+  "window": "2022-summer",
+  "player_name": "David Raum",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "DEU"
+  ],
+  "position": "LB",
+  "secondary_positions": [],
+  "from_club": "TSG Hoffenheim",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "RB Leipzig",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 26.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Bundesliga",
+    "apps": 32,
+    "starts": null,
+    "minutes": null,
+    "goals": 3,
+    "assists": 13,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 28,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": 4
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Assist output fell from 13 to 4 in season 1; DFB-Pokal winner."
+  },
+  "sources": [
+    "https://ca.soccerway.com/player/raum-david/2XVqEh8k/transfers",
+    "https://www.sport1.de/news/transfermarkt/2022/07/david-raum-wird-zum-rekord-einkauf-wie-rb-leipzig-den-bvb-ausgestochen-hat",
+    "https://bundesliga.com/en/bundesliga/news/germany-international-david-raum-swaps-hoffenheim-for-rb-leipzig-20691",
+    "https://en.wikipedia.org/wiki/David_Raum"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 26 (Soccerway); ~25 per German media, ~30 incl. add-ons (90min). Pre assists conflict: 13 (RB Leipzig/Bundesliga.com) vs 11 (another report). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

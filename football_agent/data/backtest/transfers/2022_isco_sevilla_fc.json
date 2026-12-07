@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_isco_sevilla_fc",
+  "window": "2022-summer",
+  "player_name": "Isco",
+  "date_of_birth": "1992-04-21",
+  "age_at_transfer": 30,
+  "nationality": [
+    "ESP"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Real Madrid",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Sevilla FC",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 0.0,
+  "loan": false,
+  "contract_years": 2,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Julen Lopetegui",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 12,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Early exit/flop: contract (to June 2024) mutually terminated 21 Dec 2022 after ~4 months; 19 apps all comps (12 La Liga), 1 goal, 3 assists all comps. Lopetegui sacked in October; Sampaoli said Isco 'failed to meet expectations'. Joined Betis as free agent July 2023."
+  },
+  "sources": [
+    "https://sevillafc.es/en/actual/news/isco-contract-terminated",
+    "https://global.espn.com/football/story/_/id/37634984/isco-leaves-sevilla-five-months-mutual-contract-termination",
+    "https://www.goal.com/en-gh/news/sevilla-boss-sampaoli-explains-isco-exit-former-real-madrid-star-contract-terminated/blta3a19dd0eaa31918"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "high",
+    "notes": "Free transfer (contract ended at Real Madrid) - fee 0. Season-1 La Liga apps 12 verified; league-only goals/assists split not verified -> null. Pre-transfer null."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "transfer_id": "2023_rasmus_hojlund_manchester_united",
+  "window": "2023-summer",
+  "player_name": "Rasmus Hojlund",
+  "date_of_birth": "2003-02-04",
+  "age_at_transfer": 20,
+  "nationality": [
+    "DNK"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Atalanta",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 73.9,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Serie A",
+    "apps": 32,
+    "starts": null,
+    "minutes": null,
+    "goals": 9,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "pace",
+      "runs-in-behind",
+      "young"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Erik ten Hag",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 30,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 10,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Mixed: 10 PL goals (club top scorer 16 all comps) but long early PL drought. Loaned to Napoli ~Sept 2025 (just over 24 months)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rasmus_H%C3%B8jlund",
+    "https://www.manutd.com/en/news/detail/rasmus-hojlund-top-scorer-2023-24-man-utd-list-of-leading-marksmen",
+    "https://www.goal.com/en-gb/lists/twelve-games-no-goals-why-can-t-man-utd-gbp72m-striker-rasmus-hojlund-score-premier-league/blta74c7ad22ff059e0"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre Serie A 2022/23 32 apps/9G and season-1 30 apps/10G from Wikipedia + club. Fee GBP 72m headline (Goal) incl. add-ons; EUR 73.9m approximate. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

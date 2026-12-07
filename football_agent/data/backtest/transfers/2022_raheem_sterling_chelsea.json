@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2022_raheem_sterling_chelsea",
+  "window": "2022-summer",
+  "player_name": "Raheem Sterling",
+  "date_of_birth": "1994-12-08",
+  "age_at_transfer": 27,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "RW"
+  ],
+  "from_club": "Manchester City",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Chelsea",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 56.2,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Premier League",
+    "apps": 30,
+    "starts": null,
+    "minutes": null,
+    "goals": 13,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "inside-forward",
+      "pace",
+      "experienced"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Thomas Tuchel",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 3,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 28,
+      "league_starts": 23,
+      "league_minutes": null,
+      "goals": 6,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Disappointing first season (9 goals all comps, first time below double figures in 9 years). Loaned to Arsenal Sept 2024 (~26 months after joining)."
+  },
+  "sources": [
+    "https://theanalyst.com/articles/raheem-sterling-chelsea-stats-2023-24-premier-league/",
+    "https://aws.fbref.com/en/squads/cff3d9bb/2022-2023/Chelsea-Stats",
+    "https://www.goal.com/en-ke/news/chelsea-star-raheem-sterling-on-nightmare-first-season-at-stamford-bridge-one-of-the-lowest-points-in-my-career/blt38b35138735a949b"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre 2021/22 City: 13 goals in 30 PL apps verified. Season-1 28 apps/23 starts/6G read from FBref squad table (search-tool interpretation). Fee GBP 47.5m (EUR ~56m) - widely reported, not re-verified. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_soualiho_meite_sl_benfica",
+  "window": "2021-summer",
+  "player_name": "Soualiho Meïté",
+  "date_of_birth": "1994-03-17",
+  "age_at_transfer": 27,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "DM"
+  ],
+  "from_club": "Torino FC",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "SL Benfica",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 7.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Serie A",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jorge Jesus",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 17,
+      "league_starts": 10,
+      "league_minutes": 885,
+      "goals": 0,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Fringe midfielder in season 1 (17 league apps, 885 min). Later movements not verified in this pass."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2021%E2%80%9322_S.L._Benfica_season",
+    "https://www.statscrew.com/worldfootball/stats/p-meitesou001",
+    "https://www.footmercato.net/joueur/soualiho-meite/",
+    "https://www.noticiasaominuto.com/desporto/1801597/oficial-meite-e-o-quarto-reforco-de-verao-do-benfica"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR7m per Wikipedia season table / foot-direct. Pre-season 2020/21 split between Torino (14 Serie A, 11 starts, 920 min) and a loan at AC Milan from Jan 2021 (16 apps, 4 starts per Rotowire) -> combined totals not reconciled, apps left null. Season-1 per StatsCrew/FBref. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

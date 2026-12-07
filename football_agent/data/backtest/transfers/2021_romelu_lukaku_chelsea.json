@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2021_romelu_lukaku_chelsea",
+  "window": "2021-summer",
+  "player_name": "Romelu Lukaku",
+  "date_of_birth": "1993-05-13",
+  "age_at_transfer": 28,
+  "nationality": [
+    "BEL"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Inter",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Chelsea",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 113.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Serie A",
+    "apps": 36,
+    "starts": null,
+    "minutes": null,
+    "goals": 24,
+    "assists": 11,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "target-man",
+      "physical",
+      "penalty-box-finisher"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Thomas Tuchel",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 4,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 26,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 8,
+      "assists": null
+    },
+    "loaned_out_within_12m": true,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Classic flop: 8 PL goals; loaned back to Inter June 2022 (<12 months after joining Aug 2021). All comps 2021/22: 44 apps, 15 goals (Chelsea) / 14 (The National)."
+  },
+  "sources": [
+    "https://inter.it/en/news/2021-05-31-lukaku-2020-21-serie-a-mvp",
+    "https://www.sporting-heroes.net/football/chelsea-fc/romelu-lukaku-11677/premiership-appearances_a29066",
+    "https://www.chelseafc.com/en/news/article/end-of-term-report--romelu-lukaku-s-2021-222",
+    "https://thenationalnews.com/sport/football/2022/06/30/romelu-lukaku-delighted-to-be-back-after-rejoining-inter-milan-from-chelsea"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre: Serie A 2020/21 36 apps/24G/11A (Serie A MVP) verified. Season-1 26 apps/8G PL verified. Fee: reported GBP 97.5m; EUR figure ~113-115m varies by source. left_within_24m counts the loan exit. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2021_tammy_abraham_as_roma",
+  "window": "2021-summer",
+  "player_name": "Tammy Abraham",
+  "date_of_birth": "1997-10-02",
+  "age_at_transfer": 23,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Chelsea",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "AS Roma",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 40.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "José Mourinho",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 7,
+    "replacing_player": "Edin Džeko (left for Inter, Aug 2021)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 17,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "17 Serie A goals in debut season (record for an Englishman in Serie A); Roma won the 2021/22 Conference League. ACL injury in 2023; loaned to Milan in 2024 (outside window)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tammy_Abraham",
+    "https://www.goal.com/en/news/abraham-on-fire-at-roma-did-chelsea-make-a-massive-mistake/blt295b7dc7931d7487",
+    "https://theanalyst.com/articles/tammy-abraham-serie-a-roma",
+    "https://footballtransfers.com/en/transfer-news/uk-premier-league/2022/05/tammy-abraham-roma-striker-makes-serie-history-debut-season-chelsea-transfer"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR 40m (Goal); The Analyst GBP 34m (consistent). Goals verified; final league apps not verified -> null. Dzeko link contextual. Pre-transfer null."
+  }
+}

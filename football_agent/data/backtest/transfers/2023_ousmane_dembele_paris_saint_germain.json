@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2023_ousmane_dembele_paris_saint_germain",
+  "window": "2023-summer",
+  "player_name": "Ousmane Dembélé",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "RW",
+  "secondary_positions": [],
+  "from_club": "FC Barcelona",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Paris Saint-Germain",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 50.4,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "La Liga",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Luis Enrique",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": 8
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Modest goal output in season 1 (3 L1 goals, 8 assists); later became Ballon d'Or-level player (outside the season-1 window)."
+  },
+  "sources": [
+    "https://www.soccerway.com/players/-/320112/",
+    "https://kwese.espn.com/soccer/player/_/id/229744/ousmane-dembele",
+    "https://www.newsbytesapp.com/news/sports/decoding-most-expensive-transfers-of-the-2023-24-ligue-1-summer/story"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 50.4 (release clause ~50). Season-1 apps 24-26 across sources -> null. Ballon d'Or remark is general knowledge, not used in fields. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

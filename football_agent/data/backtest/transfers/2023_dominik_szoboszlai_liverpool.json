@@ -1,0 +1,75 @@
+{
+  "transfer_id": "2023_dominik_szoboszlai_liverpool",
+  "window": "2023-summer",
+  "player_name": "Dominik Szoboszlai",
+  "date_of_birth": "2000-10-25",
+  "age_at_transfer": 22,
+  "nationality": [
+    "HUN"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "AM"
+  ],
+  "from_club": "RB Leipzig",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Liverpool",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 70.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Bundesliga",
+    "apps": 31,
+    "starts": null,
+    "minutes": null,
+    "goals": 6,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "long-shots",
+      "set-pieces",
+      "high work-rate"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jurgen Klopp",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 5,
+    "replacing_player": "Jordan Henderson",
+    "position_need_evidence": "Midfield rebuild: Henderson, Fabinho, Milner, Keita, Oxlade-Chamberlain left summer 2023."
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 33,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": 2
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Bright start, faded with hamstring issue; key player in 2024/25 title."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dominik_Szoboszlai",
+    "https://anfieldindex.com/?p=68625",
+    "https://www.thisisanfield.com/?p=304442",
+    "https://www.liverpoolfc.com/news/opta-analysis-10-eye-catching-themes-liverpool-2023-24"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre Bundesliga 2022/23 31 apps/6G (Wikipedia). Season-1 33 apps/3G/2A (multiple). Fee: release clause ~EUR 70m reported (not re-verified). Midfield exits are general knowledge-level context. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

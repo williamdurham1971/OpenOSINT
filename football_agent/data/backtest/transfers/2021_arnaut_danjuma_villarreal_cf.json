@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_arnaut_danjuma_villarreal_cf",
+  "window": "2021-summer",
+  "player_name": "Arnaut Danjuma",
+  "date_of_birth": "1997-01-31",
+  "age_at_transfer": 24,
+  "nationality": [
+    "NLD"
+  ],
+  "position": "LW",
+  "secondary_positions": [
+    "ST"
+  ],
+  "from_club": "AFC Bournemouth",
+  "from_league": "EFL Championship",
+  "from_country": "ENG",
+  "to_club": "Villarreal CF",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 25.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "EFL Championship",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 17,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Unai Emery",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 7,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 10,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "10 league + 6 UCL goals in 2021/22 (Villarreal reached UCL semi-final). Loaned to Tottenham in Jan 2023 (~17 months after signing), later loans to Everton and Girona; 'left_within_24m' = true refers to loan departures, not a sale."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2021%E2%80%9322_Villarreal_CF_season",
+    "https://en.wikipedia.org/wiki/Arnaut_Danjuma",
+    "https://villarrealcf.es/en/100-goal-villarreal/",
+    "https://theanalyst.com/articles/arnaut-danjuma-villarreal"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee conflict: ~EUR 25m (Wikipedia / The Athletic via Goal) vs GBP 14m (Goal profile). Season-1 league apps not verified -> null. Pre-transfer 17 Championship goals per search snippet; apps null. Villarreal prev-season league position 7th (2020/21) from memory-consistent Wikipedia season context - medium. Tottenham loan from my knowledge; not in snippets."
+  }
+}

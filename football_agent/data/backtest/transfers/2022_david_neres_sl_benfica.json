@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2022_david_neres_sl_benfica",
+  "window": "2022-summer",
+  "player_name": "David Neres",
+  "date_of_birth": "1997-03-03",
+  "age_at_transfer": 25,
+  "nationality": [
+    "BRA"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "Shakhtar Donetsk",
+  "from_league": "Ukrainian Premier League",
+  "from_country": "UKR",
+  "to_club": "SL Benfica",
+  "to_league": "Primeira Liga",
+  "to_country": "PRT",
+  "fee_eur_m": 15.3,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Ukrainian Premier League (season abandoned Feb 2022)",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Roger Schmidt",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 31,
+      "league_starts": 22,
+      "league_minutes": null,
+      "goals": 6,
+      "assists": 8
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": null,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Benfica won 2022/23 league (87 pts). 40 apps/9g/9a all comps per FBref."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/David_Neres",
+    "https://fbref.com/en/squads/a77c513e/2022-2023/c32/Benfica-Stats-Primeira-Liga",
+    "https://www.statscrew.com/worldfootball/stats/t-SLBBE415/y-2022"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee EUR15.3m reported; Wikipedia notes net cost only EUR0.3m due to a Benfica-Shakhtar agreement. Pre-transfer stats not found (UPL suspended by war) -> null. Season-1 FBref and StatsCrew agree. age_at_transfer computed from DOB vs 1 Aug of window year."
+  }
+}

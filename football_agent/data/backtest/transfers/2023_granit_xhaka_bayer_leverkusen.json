@@ -1,0 +1,70 @@
+{
+  "transfer_id": "2023_granit_xhaka_bayer_leverkusen",
+  "window": "2023-summer",
+  "player_name": "Granit Xhaka",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "CHE"
+  ],
+  "position": "DM",
+  "secondary_positions": [
+    "CM"
+  ],
+  "from_club": "Arsenal",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Bayer Leverkusen",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 25.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "Premier League",
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Xabi Alonso",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": null,
+      "league_starts": 30,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Key starter in Leverkusen's first Bundesliga title (2023/24). Goals conflict 2 vs 3 -> null."
+  },
+  "sources": [
+    "https://livesoccertv.com/player/g-xhaka/95923/",
+    "https://africa.espn.com/football/player/stats/_/id/149981/Granit-Xhaka",
+    "https://www.sportsdunia.com/news/granit-xhaka-stats-insane-record"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee 25 (LiveSoccerTV). Season-1 apps conflict (30 vs 31) -> league_apps null, 30 starts per ESPN. Pre-transfer Arsenal stats not retrieved. Coach Xabi Alonso from general knowledge. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

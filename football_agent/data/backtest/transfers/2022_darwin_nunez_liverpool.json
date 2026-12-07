@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2022_darwin_nunez_liverpool",
+  "window": "2022-summer",
+  "player_name": "Darwin Nunez",
+  "date_of_birth": "1999-06-24",
+  "age_at_transfer": 23,
+  "nationality": [
+    "URY"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Benfica",
+  "from_league": "Primeira Liga",
+  "from_country": "PRT",
+  "to_club": "Liverpool",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 75.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2021/22",
+    "competition": "Primeira Liga",
+    "apps": 28,
+    "starts": null,
+    "minutes": null,
+    "goals": 26,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "runs-in-behind",
+      "pace",
+      "chaotic finisher"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Jurgen Klopp",
+    "formation": "4-3-3",
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": "Sadio Mane",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2022/23",
+      "league_apps": 29,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 9,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Mixed: 9 PL / 15 all comps in season 1; 'agent of chaos'. Sold to Al-Hilal in 2025 (outside 24 months)."
+  },
+  "sources": [
+    "https://theanalyst.com/articles/darwin-nunez-embrace-the-chaos",
+    "https://drewfarmer.substack.com/p/stop-doubting-liverpool-striker-darwin",
+    "https://legacy.liverpoolfc.com/team/first-team/player/darwin-nunez",
+    "https://www.lfchistory.net/Players/Player/GoalsPerSeason/1398-132"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre 26 goals in 28 Primeira Liga apps verified (Opta/Analyst). Season-1 29 apps/9G from a Substack column + consistent with club all-comps 42/15. Fee EUR 75m base (up to 100m with add-ons) reported. replacing_player Mane (sold to Bayern same window) is contextual. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

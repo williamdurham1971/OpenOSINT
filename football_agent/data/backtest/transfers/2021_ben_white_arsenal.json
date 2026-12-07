@@ -1,0 +1,73 @@
+{
+  "transfer_id": "2021_ben_white_arsenal",
+  "window": "2021-summer",
+  "player_name": "Ben White",
+  "date_of_birth": "1997-10-08",
+  "age_at_transfer": 23,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "CB",
+  "secondary_positions": [
+    "RB"
+  ],
+  "from_club": "Brighton & Hove Albion",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Arsenal",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 58.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Premier League",
+    "apps": 36,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "ball-playing"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Mikel Arteta",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 8,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": null,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": null,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Played centre-back in 2021/22 then moved to right-back in 2022/23; long-term starter. Debut 13 Aug 2021 v Brentford (0-2)."
+  },
+  "sources": [
+    "https://www.skysports.com/transfer/news/11670/12341314/ben-white-arsenal-sign-defender-from-brighton-in-50m-transfer",
+    "https://www.arsenal.com/men/players/ben-white",
+    "https://en.wikipedia.org/wiki/Ben_White_(footballer)",
+    "https://www.premierleague.com/news/2202251"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee GBP 50m (EUR conversion ~58.5m). Pre 2020/21: 36 PL apps verified. Season-1 league stats NOT verified in searches -> null. Arsenal finished 5th in 2021/22. age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

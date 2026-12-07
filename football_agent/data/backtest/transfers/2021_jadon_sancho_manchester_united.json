@@ -1,0 +1,74 @@
+{
+  "transfer_id": "2021_jadon_sancho_manchester_united",
+  "window": "2021-summer",
+  "player_name": "Jadon Sancho",
+  "date_of_birth": "2000-03-25",
+  "age_at_transfer": 21,
+  "nationality": [
+    "ENG"
+  ],
+  "position": "RW",
+  "secondary_positions": [
+    "LW"
+  ],
+  "from_club": "Borussia Dortmund",
+  "from_league": "Bundesliga",
+  "from_country": "DEU",
+  "to_club": "Manchester United",
+  "to_league": "Premier League",
+  "to_country": "ENG",
+  "fee_eur_m": 85.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Bundesliga",
+    "apps": 26,
+    "starts": 24,
+    "minutes": null,
+    "goals": 8,
+    "assists": 11,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [
+      "dribbler",
+      "chance-creator"
+    ],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Ole Gunnar Solskjaer",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 29,
+      "league_starts": 20,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Underwhelming: 3 PL goals in season 1 vs 8G/11A in final BVB season. Later loaned to Dortmund (Jan 2024) and Chelsea (2024), outside 24 months."
+  },
+  "sources": [
+    "https://www.bundesliga.com/en/bundesliga/news/how-does-jadon-sancho-get-his-goals-and-assists-borussia-dortmund-england-11981",
+    "https://bundesliga.com/en/bundesliga/news/most-assists-2020-21-sane-sancho-kimmich-muller-lewandowski-12923",
+    "https://www.sporting-heroes.net/football/manchester-united/jadon-sancho-14921/premier-league-appearances_a42280",
+    "https://en.wikipedia.org/wiki/Jadon_Sancho"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Pre-transfer Bundesliga 2020/21 26 apps(24 starts)/8G/11A verified. Season 1: 29 apps (9 as sub -> 20 starts)/3G verified; assists conflicting (3 in one table) so null. Missed 7 BL matches through injury in 2020/21 (days unsourced). age_at_transfer computed from DOB against 1 Aug of the window year."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "transfer_id": "2021_taiwo_awoniyi_union_berlin",
+  "window": "2021-summer",
+  "player_name": "Taiwo Awoniyi",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "NGA"
+  ],
+  "position": "ST",
+  "secondary_positions": [],
+  "from_club": "Liverpool",
+  "from_league": "Premier League",
+  "from_country": "ENG",
+  "to_club": "Union Berlin",
+  "to_league": "Bundesliga",
+  "to_country": "DEU",
+  "fee_eur_m": 7.5,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": "Bundesliga (on loan at Union Berlin)",
+    "apps": 22,
+    "starts": null,
+    "minutes": null,
+    "goals": 5,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": null,
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 31,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 15,
+      "assists": null
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": true,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Lower-fee success: 15 BL goals in 31, Union finished 5th. Sold to Nottingham Forest June 2022 for a club-record fee (EUR figure not captured)."
+  },
+  "sources": [
+    "https://bulinews.com/news/9269/confirmed-union-spend-record-sum-acquire-awoniyi",
+    "https://www.goal.com/en/news/liverpool-striker-awoniyi-union-berlin-transfer/1lb7vkl5nk1qt1405ljsvjttv8",
+    "https://www.bundesliga.com/en/bundesliga/news/who-is-taiwo-awoniyi-ex-liverpool-striker-union-berlin-nigeria-19470",
+    "https://www.thescore.com/epl/news/2377686"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "high",
+    "notes": "Fee EUR 7.5m confirmed by Union (club record). Pre-transfer = 2020/21 loan spell at the same buyer (22 apps/5 goals; may be all comps). Exit fee null (reported in GBP only). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

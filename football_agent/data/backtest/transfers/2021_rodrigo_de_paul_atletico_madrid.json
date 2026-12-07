@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2021_rodrigo_de_paul_atletico_madrid",
+  "window": "2021-summer",
+  "player_name": "Rodrigo De Paul",
+  "date_of_birth": "1994-05-24",
+  "age_at_transfer": 27,
+  "nationality": [
+    "ARG"
+  ],
+  "position": "CM",
+  "secondary_positions": [
+    "RW"
+  ],
+  "from_club": "Udinese",
+  "from_league": "Serie A",
+  "from_country": "ITA",
+  "to_club": "Atlético Madrid",
+  "to_league": "La Liga",
+  "to_country": "ESP",
+  "fee_eur_m": 35.0,
+  "loan": false,
+  "contract_years": 5,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Diego Simeone",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 1,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 36,
+      "league_starts": 24,
+      "league_minutes": null,
+      "goals": 3,
+      "assists": 1
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Stayed through 2024/25; left for Inter Miami in 2025 (outside 24m window)."
+  },
+  "sources": [
+    "https://www.vavel.com/en/data/rodrigo-de-paul/stats/",
+    "https://www.statscrew.com/worldfootball/stats/t-ATLMA989/y-2021",
+    "https://theanalyst.com/articles/rodrigo-de-paul-meet-la-ligas-new-most-important-argentine",
+    "https://en.wikipedia.org/wiki/Rodrigo_De_Paul"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee conflict: VAVEL EUR 35m vs The Analyst EUR 30m; 35 used. Five-year deal per Wikipedia. Season-1 line verified by two sources. Pre-transfer null."
+  }
+}

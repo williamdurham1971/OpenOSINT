@@ -1,0 +1,68 @@
+{
+  "transfer_id": "2021_mike_maignan_ac_milan",
+  "window": "2021-summer",
+  "player_name": "Mike Maignan",
+  "date_of_birth": "1995-07-03",
+  "age_at_transfer": 25,
+  "nationality": [
+    "FRA"
+  ],
+  "position": "GK",
+  "secondary_positions": [],
+  "from_club": "Lille OSC",
+  "from_league": "Ligue 1",
+  "from_country": "FRA",
+  "to_club": "AC Milan",
+  "to_league": "Serie A",
+  "to_country": "ITA",
+  "fee_eur_m": 15.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2020/21",
+    "competition": null,
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Stefano Pioli",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": 2,
+    "replacing_player": "Gianluigi Donnarumma (left on free to PSG)",
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2021/22",
+      "league_apps": 32,
+      "league_starts": null,
+      "league_minutes": null,
+      "goals": 0,
+      "assists": null
+    },
+    "loaned_out_within_12m": false,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Won Serie A 2021/22 and named Serie A best goalkeeper; 17 league clean sheets (sources range 16-17; apps 31-32)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mike_Maignan",
+    "https://acmilan.com/en/teams/men-first-team/players/mike-maignan/biography",
+    "https://sempremilan.com/official-maignan-named-goalkeeper-of-the-season-by-lega-serie-a-photo/amp"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Fee EUR 15m (Wikipedia). Apps 32 per Milan official bio vs 31 starts per SempreMilan. Donnarumma replacement is widely documented context but not in snippets. Pre-transfer null. Age at 27 May 2021 announcement (from knowledge) - verify."
+  }
+}

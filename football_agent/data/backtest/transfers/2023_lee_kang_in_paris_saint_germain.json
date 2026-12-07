@@ -1,0 +1,71 @@
+{
+  "transfer_id": "2023_lee_kang_in_paris_saint_germain",
+  "window": "2023-summer",
+  "player_name": "Lee Kang-in",
+  "date_of_birth": null,
+  "age_at_transfer": null,
+  "nationality": [
+    "KOR"
+  ],
+  "position": "AM",
+  "secondary_positions": [
+    "RW",
+    "CM"
+  ],
+  "from_club": "RCD Mallorca",
+  "from_league": "La Liga",
+  "from_country": "ESP",
+  "to_club": "Paris Saint-Germain",
+  "to_league": "Ligue 1",
+  "to_country": "FRA",
+  "fee_eur_m": 22.0,
+  "loan": false,
+  "contract_years": null,
+  "wage_eur_m_net": null,
+  "pre_transfer": {
+    "season": "2022/23",
+    "competition": "La Liga",
+    "apps": 36,
+    "starts": 33,
+    "minutes": 2841,
+    "goals": 6,
+    "assists": 6,
+    "injury_days_prev_2_seasons": null,
+    "intl_caps": null,
+    "style_tags": [],
+    "languages": []
+  },
+  "destination_context": {
+    "coach": "Luis Enrique",
+    "formation": null,
+    "style_keywords": [],
+    "league_position_prev_season": null,
+    "replacing_player": null,
+    "position_need_evidence": null
+  },
+  "outcome": {
+    "season1": {
+      "season": "2023/24",
+      "league_apps": 23,
+      "league_starts": 18,
+      "league_minutes": 1472,
+      "goals": 3,
+      "assists": 0
+    },
+    "loaned_out_within_12m": null,
+    "left_within_24m": false,
+    "exit_fee_eur_m": null,
+    "still_at_club_as_of": null,
+    "notes": "Rotation player in season 1 (1472 league minutes)."
+  },
+  "sources": [
+    "https://www.soccerway.com/player/lee-kangin/YTVIJfxO",
+    "https://www.statscrew.com/worldfootball/stats/p-lee00kan004",
+    "https://en.psg.fr/teams/first-team/squad/lee-kang-in"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Fee 22 single source (Soccerway). Pre and season-1 lines from StatsCrew only; LiveSoccerTV shows 19 apps -> conflicting. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+  }
+}

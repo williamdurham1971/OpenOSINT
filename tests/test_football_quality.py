@@ -1,0 +1,192 @@
+"""Network-free tests for football_agent.quality and football_agent.providers."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+from datetime import date
+
+import pytest
+
+from football_agent.providers import ProviderError, ProviderNotConfigured
+from football_agent.providers.opta import OptaProvider
+from football_agent.providers.refresh import propose_update
+from football_agent.providers.statsbomb_api import StatsbombApiProvider
+from football_agent.providers.statsbomb_open import BASE_URL, StatsBombOpenProvider
+from football_agent.providers.wyscout import WyscoutProvider
+from football_agent.quality import cli_hooks
+from football_agent.quality import conflicts as cf
+from football_agent.quality.staleness import classify_age, player_completeness, report
+
+EXPECTED_OPEN = {
+    "gjivai_zechiel__feyenoord", "troy_parrott__real_betis", "gabriel_martinelli__arsenal",
+    "oleksandr_zinchenko__arsenal", "mohamed_bayo__lille", "freddie_potts__club_brugge",
+}
+
+
+@pytest.fixture
+def registry(tmp_path, monkeypatch):
+    dst = tmp_path / "conflicts.json"
+    shutil.copy(cf.DATA_DIR / "conflicts.json", dst)
+    monkeypatch.setattr(cf, "CONFLICTS_PATH", dst)
+    return dst
+
+
+# ---------------------------------------------------------------- staleness
+def test_classify_age_bands():
+    t = date(2026, 12, 7)
+    assert classify_age("2026-12-01", t) == (6, "fresh")
+    assert classify_age("2026-10-01", t)[1] == "aging"
+    assert classify_age("2026-09-01", t)[1] == "stale"
+    assert classify_age(None, t) == (None, "unknown")
+
+
+def test_player_completeness_counts_nulls():
+    p = {"stats_2025_26": {"apps": 3, "goals": 0}, "contract_until": 2028}
+    c = player_completeness(p)
+    assert c["contract_fee_pct"] == 20.0
+    assert c["stats_pct"] == round(200 / 14, 1)
+
+
+def test_report_on_real_dataset():
+    rep = report(date(2026, 12, 7))
+    assert rep["players"]["count"] >= 1000 and rep["clubs"]["count"] == 36
+    assert sum(rep["players"]["freshness"].values()) == rep["players"]["count"]
+
+
+# ---------------------------------------------------------------- conflicts
+def test_detector_finds_known_conflicts():
+    found = {c["id"]: c for c in cf.detect()}
+    assert EXPECTED_OPEN <= {k for k, v in found.items() if v["status"] == "open"}
+    # Bayo's dossier loan note expired before the dossier as_of -> stays open, with evidence
+    assert any("ended 2026-06-30" in e for e in found["mohamed_bayo__lille"]["evidence"])
+    # Club-name strictness: Inter Miami / Barcelona SC are not pilot clubs
+    assert not any(c["club_id"] == "inter" and "Miami" in str(c["player_file_says"])
+                   for c in found.values())
+
+
+def test_loan_in_dossier_is_not_a_conflict():
+    clubs = [{"club_id": "x", "name": "X FC", "as_of": "2026-09-01",
+              "squad": [{"name": "Jöhn Döe", "note": "on loan at Y until 30 June 2027"}]}]
+    players = [{"player_id": "john_doe", "name": "John Doe", "current_club": "Y"}]
+    (c,) = cf.detect(players, clubs)
+    assert c["status"] == "loan_ok"
+
+
+def test_seeded_registry_matches_detector():
+    reg = cf.load_registry()
+    ids = {c["id"] for c in reg["conflicts"]}
+    assert EXPECTED_OPEN <= ids
+    for c in reg["conflicts"]:
+        assert set(c) >= {"id", "player_id", "club_id", "player_file_says", "dossier_says",
+                          "status", "evidence", "opened", "resolved_at", "resolution"}
+        assert c["status"] in cf.STATUSES
+
+
+def test_resolve_records_audit_and_does_not_touch_data(registry):
+    before = (cf.DATA_DIR / "players" / "troy_parrott.json").read_bytes()
+    with pytest.raises(cf.ConflictError):
+        cf.resolve("troy_parrott__real_betis", by="", reason="x")
+    c = cf.resolve("troy_parrott__real_betis", by="analyst", reason="Betis signing confirmed",
+                   evidence=["https://example.org/x"])
+    assert c["status"] == "resolved" and c["resolution"]["by"] == "analyst" and c["resolved_at"]
+    assert json.loads(registry.read_text())["conflicts"]
+    assert (cf.DATA_DIR / "players" / "troy_parrott.json").read_bytes() == before
+    with pytest.raises(KeyError):
+        cf.resolve("nope", by="a", reason="b")
+
+
+# ---------------------------------------------------------------- providers
+@pytest.mark.parametrize("cls", [WyscoutProvider, StatsbombApiProvider, OptaProvider])
+def test_licensed_providers_require_credentials(cls):
+    with pytest.raises(ProviderNotConfigured) as ei:
+        cls(env={})
+    assert ei.value.missing
+    prov = cls(env={v: "k" for v in cls.env_vars})
+    with pytest.raises(ProviderError):  # no placeholder data even when configured
+        prov.fetch_player_season_stats("x", "2025/2026")
+
+
+FAKE = {
+    "competitions.json": [{"competition_id": 1, "season_id": 2, "season_name": "2025/2026",
+                           "competition_name": "Test"}],
+    "matches/1/2.json": [{"match_id": 9, "home_team": {"home_team_name": "A"},
+                          "away_team": {"away_team_name": "B"}}],
+    "lineups/9.json": [{"team_name": "A", "lineup": [
+        {"player_id": 5, "player_name": "Troy Parrott", "jersey_number": 9,
+         "country": {"name": "Ireland"}, "positions": [{"start_reason": "Starting XI"}]},
+        {"player_id": 6, "player_name": "Bench Guy", "positions": []}]}],
+}
+
+
+def _fake_fetch(calls):
+    def f(url):
+        calls.append(url)
+        return json.dumps(FAKE[url[len(BASE_URL) + 1:]]).encode()
+    return f
+
+
+def test_statsbomb_open_with_cache(tmp_path):
+    calls = []
+    p = StatsBombOpenProvider(fetch=_fake_fetch(calls), cache=tmp_path)
+    squad = p.fetch_squad("A", "2025/2026")
+    assert [r["name"] for r in squad] == ["Bench Guy", "Troy Parrott"]
+    n = len(calls)
+    StatsBombOpenProvider(fetch=_fake_fetch(calls), cache=tmp_path).fetch_squad("A", "2025/2026")
+    assert len(calls) == n  # served from cache
+    st = p.fetch_player_season_stats("Troy Parrott", "2025/2026")
+    assert st["fields"] == {"apps": 1, "starts": 1}
+    with pytest.raises(ProviderError):
+        p.fetch_transfers("A", "2025/2026")
+
+
+def test_refresh_proposes_without_writing(tmp_path):
+    src = cf.DATA_DIR / "players" / "troy_parrott.json"
+    shutil.copy(src, tmp_path / "troy_parrott.json")
+    p = StatsBombOpenProvider(fetch=_fake_fetch([]), cache=tmp_path / "c")
+    before = (tmp_path / "troy_parrott.json").read_text()
+    diff = propose_update("troy_parrott", p, "2025/2026", players_dir=tmp_path)
+    assert not diff["applied"] and diff["changes"]
+    assert all(ch["source"].startswith(BASE_URL) for ch in diff["changes"])
+    assert (tmp_path / "troy_parrott.json").read_text() == before
+    diff = propose_update("troy_parrott", p, "2025/2026", players_dir=tmp_path, apply=True)
+    data = json.loads((tmp_path / "troy_parrott.json").read_text())
+    assert diff["applied"] and data["stats_2025_26"]["apps"] == 1
+    assert diff["source"] in data["sources"]
+
+
+# ---------------------------------------------------------------- cli + api
+def test_cli_hooks(registry, capsys):
+    parser = argparse.ArgumentParser()
+    register_sub = parser.add_subparsers()
+    cli_hooks.register(register_sub)
+    args = parser.parse_args(["quality", "--today", "2026-12-07"])
+    assert args.fn(args) == 0
+    args = parser.parse_args(["conflicts", "list", "--status", "open"])
+    assert args.fn(args) == 0 and "troy_parrott" in capsys.readouterr().out
+    args = parser.parse_args(["conflicts", "resolve", "freddie_potts__club_brugge",
+                              "--by", "me", "--reason", "loan confirmed", "--as", "loan_ok"])
+    assert args.fn(args) == 0
+    assert cf.list_conflicts("loan_ok")[0]["id"] == "freddie_potts__club_brugge"
+
+
+def test_api_router(registry):
+    pytest.importorskip("fastapi")
+    from fastapi import FastAPI
+    from fastapi.testclient import TestClient
+
+    from football_agent.quality import api as qapi
+
+    app = FastAPI()
+    app.include_router(qapi.router)
+    cl = TestClient(app)
+    s = cl.get("/quality/summary", params={"today": "2026-12-07"}).json()
+    assert s["clubs"]["count"] == 36 and s["conflicts"]["open"] >= 6
+    assert len(cl.get("/quality/conflicts", params={"status": "open"}).json()) >= 6
+    r = cl.post("/quality/conflicts/gabriel_martinelli__arsenal/resolve",
+                json={"by": "ops", "reason": "Al Hilal move confirmed"})
+    assert r.status_code == 200 and r.json()["status"] == "resolved"
+    assert cl.post("/quality/conflicts/zzz/resolve", json={"by": "a", "reason": "b"}).status_code == 404
+    assert cl.post("/quality/conflicts/troy_parrott__real_betis/resolve",
+                   json={"by": "a", "reason": "b", "status": "bogus"}).status_code == 422
