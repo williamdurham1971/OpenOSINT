@@ -59,7 +59,149 @@ def cmd_conflicts(args) -> int:
     return 2
 
 
+# ---- data providers (API-Football) --------------------------------------------------------
+def _data_dir():
+    from pathlib import Path
+    return Path(__file__).resolve().parent.parent / "data"
+
+
+def _load_rec(kind: str, rid: str) -> dict:
+    return json.loads((_data_dir() / kind / f"{rid}.json").read_text(encoding="utf-8"))
+
+
+def _api_provider():
+    from ..providers.api_football import APIFootballProvider
+    return APIFootballProvider()
+
+
+def cmd_provider_status(args) -> int:
+    import os
+
+    from ..providers.base import ProviderError
+    print("statsbomb_open: available (public, no key)")
+    from ..providers.opta import OptaProvider
+    from ..providers.statsbomb_api import StatsbombApiProvider
+    from ..providers.wyscout import WyscoutProvider
+    for cls in (StatsbombApiProvider, OptaProvider, WyscoutProvider):
+        name, envs = cls.name, cls.env_vars
+        print(f"{name}: {'env set' if all(os.environ.get(e) for e in envs) else 'not configured'}")
+    try:
+        prov = _api_provider()
+    except ProviderError as exc:
+        print(f"api_football: {exc}")
+        return 0
+    via = "via proxy" if not os.environ.get("API_FOOTBALL_KEY") else "key in env"
+    try:
+        st = prov.status()
+        print(f"api_football: configured ({via}); plan={st['plan']} used_today={st['requests_today']} "
+              f"limit_day={st['limit_day']} remaining={st['remaining_today']}")
+    except ProviderError as exc:
+        print(f"api_football: configured ({via}) but /status failed: {exc}")
+        return 1
+    return 0
+
+
+def _print_link(res: dict) -> int:
+    if res["status"] == "linked":
+        print(f"linked -> api id {res['api_id']} ({res['confidence']}; {res['how']})")
+        return 0
+    print(f"{res['status']}: not auto-accepted. Candidates (pin with --accept API_ID):")
+    for c in res.get("candidates", []):
+        print("  " + json.dumps(c, ensure_ascii=False))
+    return 3
+
+
+def cmd_provider_link(args) -> int:
+    from ..providers.api_football import load_id_map
+    from ..providers.base import ProviderError
+    try:
+        prov = _api_provider()
+        if args.club:
+            return _print_link(prov.link_club(_load_rec("clubs", args.club), accept=args.accept))
+        player = _load_rec("players", args.player)
+        if args.accept is not None:
+            return _print_link(prov.link_player(player, args.season, accept=args.accept))
+        team = None
+        for path in (_data_dir() / "clubs").glob("*.json"):
+            club = json.loads(path.read_text(encoding="utf-8"))
+            if player.get("current_club") in (club.get("name"), club.get("short_name")):
+                entry = load_id_map(prov.id_map_path)["clubs"].get(club["club_id"])
+                team = entry and entry["api_id"]
+        league = None
+        if not team and player.get("current_club_league"):
+            lg = prov.league_id(player["current_club_league"])
+            if lg["status"] != "linked":
+                print("league not resolvable automatically; link the club first (provider-link --club)")
+                return _print_link(lg)
+            league = lg["api_id"]
+        return _print_link(prov.link_player(player, args.season, team_api_id=team, league_api_id=league))
+    except ProviderError as exc:
+        print(str(exc))
+        return 2
+
+
+def _refresh_player(prov, pid: str, season: str, apply: bool) -> dict:
+    from ..providers.refresh import propose_update
+    return propose_update(pid, prov, season, apply=apply)
+
+
+def cmd_refresh(args) -> int:
+    from ..providers.api_football import QuotaExhausted, load_id_map, squad_diff
+    from ..providers.base import ProviderError
+    try:
+        prov = _api_provider()
+        if args.club:
+            club = _load_rec("clubs", args.club)
+            diff = squad_diff(club.get("squad") or [], prov.fetch_squad(args.club, args.season))
+            print(json.dumps({"club_id": args.club, "squad_diff": diff, "applied": False,
+                              "note": "squad changes are review-only; edit the dossier with sources"},
+                             ensure_ascii=False, indent=2))
+            return 0
+        if args.player:
+            print(json.dumps(_refresh_player(prov, args.player, args.season, args.apply), ensure_ascii=False, indent=2))
+            return 0
+        if args.stale:
+            linked = load_id_map(prov.id_map_path)["players"]
+            recs = sorted(((_load_rec("players", pid).get("as_of") or "", pid) for pid in linked
+                           if (_data_dir() / "players" / f"{pid}.json").exists()))
+            for _, pid in recs[: args.limit]:
+                try:
+                    d = _refresh_player(prov, pid, args.season, args.apply)
+                except QuotaExhausted as exc:
+                    print(f"stopping: {exc}")
+                    return 4
+                print(f"{pid}: {len(d['changes'])} change(s){' applied' if d['applied'] else ' (dry run)'}")
+            return 0
+        print("give --player, --club or --stale")
+        return 2
+    except ProviderError as exc:
+        print(str(exc))
+        return 2
+
+
 def register(subparsers) -> None:
+    s = subparsers.add_parser("provider-status", help="which data providers are configured (+ API-Football quota)")
+    s.set_defaults(fn=cmd_provider_status)
+
+    s = subparsers.add_parser("provider-link", help="find/store API-Football ids for a player or club")
+    g = s.add_mutually_exclusive_group(required=True)
+    g.add_argument("--player")
+    g.add_argument("--club")
+    s.add_argument("--season", default="2026/27")
+    s.add_argument("--accept", type=int, help="pin this API id")
+    s.set_defaults(fn=cmd_provider_link)
+
+    s = subparsers.add_parser("refresh", help="propose (or --apply) a sourced refresh from API-Football")
+    g = s.add_mutually_exclusive_group(required=True)
+    g.add_argument("--player")
+    g.add_argument("--club")
+    g.add_argument("--stale", action="store_true")
+    s.add_argument("--season", default="2025/26",
+                   help="must be 2025/26 for --apply (player files only have stats_2025_26)")
+    s.add_argument("--limit", type=int, default=5)
+    s.add_argument("--apply", action="store_true", help="write changes (default: dry run)")
+    s.set_defaults(fn=cmd_refresh)
+
     s = subparsers.add_parser("quality", help="data freshness / completeness / confidence report")
     s.add_argument("--today", help="reference date YYYY-MM-DD (default: today)")
     s.add_argument("--json", action="store_true")
