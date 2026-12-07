@@ -1,0 +1,538 @@
+{
+  "club_id": "werder_bremen",
+  "name": "SV Werder Bremen",
+  "short_name": "Werder Bremen",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Bremen",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "2025/26 Bundesliga 15th, three points above relegated Wolfsburg (bundesliga.com); no European football; established top-flight club with relegation-zone risk.",
+    "sources": [
+      "https://bundesliga.com/en/bundesliga/news/werder-bremen-2026-27-season-preview-fullkrug-chuki-thioune-38886"
+    ]
+  },
+  "competitions_2026_27": "Bundesliga, DFB-Pokal",
+  "head_coach": {
+    "name": "Daniel Thioune",
+    "since": "2026-02",
+    "nationality": "GER",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "lone target striker (Fullkrug)",
+      "4-2-3-1"
+    ],
+    "note": "In charge by Feb 2026 (FC Bayern opponent profile 'new start with Thioune'); replaced Horst Steffen - exact date not verified"
+  },
+  "identity": {
+    "playing_style": "Thioune's Bremen set up 4-2-3-1 around returning centre-forward Niclas Fullkrug, who reached 10 Bundesliga goals in 10 games of 2026/27 including a Nordderby win.",
+    "principles": [
+      "austerity / forced savings despite sales (ms-aktuell)",
+      "academy graduates sold for profit (Backhaus, Coulibaly)",
+      "low-cost and loan arrivals"
+    ],
+    "club_character": "Traditional northern club, four-time German champion; passionate fanbase at Weserstadion; recent seasons spent near relegation zone.",
+    "ownership": "SV Werder Bremen GmbH & Co KGaA majority-controlled by the member association (50+1)",
+    "political_and_social_context": null,
+    "languages": [
+      "de"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "net seller: ligainsider snapshot 14 in (~EUR 6m) / 11 out (~EUR 12m); press framed summer as 'sell-off'",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 15,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Jens Stage",
+      "goals": 10
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Niclas Fullkrug",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Oskar Wojcik",
+        "from": "Cracovia",
+        "fee_eur_m": 3,
+        "position": null
+      },
+      {
+        "name": "Karl Hein",
+        "from": "Arsenal",
+        "fee_eur_m": 3,
+        "position": "GK"
+      },
+      {
+        "name": "Alexander Schlager",
+        "from": "Red Bull Salzburg",
+        "fee_eur_m": 0,
+        "position": "GK"
+      },
+      {
+        "name": "Ludovit Reis",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Dariusz Stalmach",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Mio Backhaus",
+        "to": "SC Freiburg",
+        "fee_eur_m": 12,
+        "position": "GK"
+      },
+      {
+        "name": "Karim Coulibaly",
+        "to": "RC Strasbourg",
+        "fee_eur_m": 20,
+        "position": "CB"
+      },
+      {
+        "name": "Romano Schmid",
+        "to": "Frosinone",
+        "fee_eur_m": 8.5,
+        "position": "AM"
+      },
+      {
+        "name": "Leonardo Bittencourt",
+        "to": "Energie Cottbus",
+        "fee_eur_m": 0,
+        "position": "AM"
+      },
+      {
+        "name": "Samuel Mbangula",
+        "to": "Bologna (loan, EUR 2m fee)",
+        "fee_eur_m": 2,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": null,
+    "net_spend_note": "fee totals conflict between sources"
+  },
+  "squad": [
+    {
+      "name": "Karl Hein",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "EST",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alexander Schlager",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Amos Pieper",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marco Friedl",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 28,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Olivier Deman",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arthur",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oskar Wojcik",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ludovit Reis",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jordan Regeer",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jens Stage",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh muscle injury (Aug 2026), expected out until 2027"
+    },
+    {
+      "name": "Chuki",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dariusz Stalmach",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Eren Dinkci",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Erevbenagie",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marco Grull",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Justin Njinmah",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "reported out for an extended spell (Volksstimme, date unclear)"
+    },
+    {
+      "name": "Niclas Fullkrug",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "In-form striker: Fullkrug 10 goals in first 10 league games of 2026/27",
+    "Settled back line led by captain Friedl and Pieper",
+    "Clear structure under Thioune (4-2-3-1)"
+  ],
+  "weaknesses": [
+    "Finished only 3 points clear of relegation in 2025/26",
+    "Sold key young players (Coulibaly, Backhaus, Schmid)",
+    "Over-reliance on 33-year-old Fullkrug for goals",
+    "2025/26 top scorer Stage injured until 2027"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "second striker / Fullkrug successor 21-26",
+      "reason": "Fullkrug is 33 and the sole prolific scorer; Njinmah reported injured.",
+      "budget_eur_m": 6,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "young left-sided CB 20-25",
+      "reason": "Karim Coulibaly sold to Strasbourg (~EUR 20m).",
+      "budget_eur_m": 5,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "AM",
+      "priority": "medium",
+      "profile": "creative 10 22-27",
+      "reason": "Romano Schmid sold to Frosinone; Bittencourt left.",
+      "budget_eur_m": 5,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box midfielder",
+      "reason": "Jens Stage (2025/26 top scorer) out until 2027 with thigh injury.",
+      "budget_eur_m": 4,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://bundesliga.com/en/bundesliga/news/werder-bremen-2026-27-season-preview-fullkrug-chuki-thioune-38886",
+    "https://bulinews.com/werder-bremen-2026/27-season-preview-transfers-pre-season-predicted-lineup-predictions",
+    "https://fcbayern.com/en/news/2026/02/bremen-profile-how-thioune-is-setting-up-the-new-werder",
+    "https://www.365scores.com/de/werder-bremen/team/germany-332/transfers",
+    "https://ms-aktuell.de/?p=157033",
+    "https://www.90min.de/so-chaotisch-wie-letztes-jahr-das-transferzeugnis-von-werder-bremen",
+    "https://ligainsider.de/bundesliga/transfers/sv-werder-bremen/2/",
+    "https://bulinews.com/confirmed-lineups-werder-bremen-borussia-monchengladbach-1",
+    "https://www.oddschecker.com/insight/football/cng102-20261127-werder-bremen-vs-borussia-mgladbach-confirmed-lineups-match-prediction",
+    "https://bundesliga.com/en/bundesliga/news/niclas-fullkrug-hits-10-goal-milestone-in-resounding-nordderby-triumph-40104",
+    "https://bulinews.com/bulinews-player-the-season-awards-werder-bremen-player-the-season-1",
+    "https://www.volksstimme.de/panorama/bremens-derbyheld-njinmah-fallt-weiter-aus-grull-zuruck-4367410"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: 15th in 2025/26 (bundesliga.com) - points null; Stage top scorer with 10 (bulinews awards); Thioune coach (bundesliga.com, FC Bayern Feb 2026 profile); departures with fees (365scores/DeichStube via ms-aktuell/90min); Stage injury to 2027; Fullkrug 10 goals (bundesliga.com). Fullkrug and Reis origin clubs/fees not found. Squad based on confirmed XI v Gladbach 27 Nov 2026 (bulinews) plus arrivals and named reports; players 'Arthur', 'Chuki', 'Erevbenagie' given as in the lineup snippet - full names/nationalities unknown. Many squad members (bench) not identified - squad below 18. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable)."
+  }
+}

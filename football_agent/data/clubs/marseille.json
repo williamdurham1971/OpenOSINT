@@ -1,0 +1,607 @@
+{
+  "club_id": "marseille",
+  "name": "Olympique de Marseille",
+  "short_name": "Marseille",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Marseille",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "5th in Ligue 1 2025/26 (59 pts) and qualified for the 2026/27 UEFA Europa League league phase; historically one of France's biggest clubs but not a current UCL participant. Not verified against UEFA coefficient or Deloitte Money League rank.",
+    "sources": [
+      "https://www.rsssf.org/tablesf/fran2026.html",
+      "https://www.skysports.com/football/toulouse-vs-marseille/table/535133",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+      "https://ligue1.com/en/articles/l1_article_5675-26-27-preview-10-olympique-de-marseille",
+      "https://europeanleague.co.uk/europa-league-team/marseille/"
+    ]
+  },
+  "head_coach": {
+    "name": "Bruno Genesio",
+    "since": "2026-07",
+    "nationality": "FRA",
+    "preferred_formation": null,
+    "style_keywords": [
+      "proactive approach (coach statement, Aug 2026)"
+    ]
+  },
+  "identity": {
+    "playing_style": "New era under Bruno Genesio (appointed July 2026, replacing Habib Beye) after a turbulent 2025/26; Genesio publicly demanded a 'proactive approach' before the opener vs Strasbourg. Detailed tactical data for 2026/27 not sourced.",
+    "principles": [
+      "squad rebuilt by new sporting lead Gregory Lorenzi (ex-Brest)",
+      "heavy summer 2026 sales of senior players"
+    ],
+    "club_character": "One of France's best-supported clubs with very high fan and media pressure; reshaped hierarchy in 2026 with Stephane Richard replacing Pablo Longoria as club head.",
+    "ownership": "Private (Frank McCourt) - not re-verified in this run",
+    "political_and_social_context": null,
+    "languages": [
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026 was predominantly a sales window (Greenwood, Medina, Rulli, Timber sold; Balerdi loaned) with Weah the main permanent signing.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 5,
+    "points": 59,
+    "played": 34,
+    "won": 18,
+    "drawn": 5,
+    "lost": 11,
+    "goals_for": 63,
+    "goals_against": 45,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Europa League qualification secured for 2026/27 via 5th place; 2025/26 European campaign result not verified",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Timothy Weah",
+        "from": "Juventus",
+        "fee_eur_m": 14,
+        "position": "RB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Mason Greenwood",
+        "to": "Fenerbahce",
+        "fee_eur_m": 39,
+        "position": "RW"
+      },
+      {
+        "name": "Facundo Medina",
+        "to": "Bayer Leverkusen",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Geronimo Rulli",
+        "to": "Manchester City (reported; conflicting source)",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Quinten Timber",
+        "to": "Crystal Palace",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Leonardo Balerdi",
+        "to": "Roma (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Pierre-Emerick Aubameyang",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Bilal Nadir",
+        "to": "Hamburg (free)",
+        "fee_eur_m": null,
+        "position": "AM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Jeffrey de Lange",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jelle Van Neck",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": 40,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Theo Vermot",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 92,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "CJ Egan-Riley",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Derek Cornelius",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CAN",
+      "contract_until": null,
+      "shirt_no": 13,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nayef Aguerd",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": 21,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bamo Meite",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Timothy Weah",
+      "position": "RB",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": null,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": 22,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ulisses Garcia",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": 25,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emerson Palmieri",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 33,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tochukwu Nnadi",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Himad Abdelli",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Geoffrey Kondogbia",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CAF",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pierre-Emile Hojbjerg",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": 23,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Angel Gomes",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Amine Harit",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": 77,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Keyliane Abdallah",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 48,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Amine Gouiri",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Neal Maupay",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Igor Paixao",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": 14,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Faris Moumbagna",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CMR",
+      "contract_until": null,
+      "shirt_no": 29,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hamed Traore",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh injury reported (date unverified; may be older coverage)"
+    }
+  ],
+  "strengths": [
+    "Attacking core of Paixao, Gouiri and Hojbjerg retained (ligue1.com preview names them key players)",
+    "Scored 63 league goals in 2025/26 (3rd-best tally among the top 6 per standings)",
+    "Experienced CB options (Aguerd, Cornelius)"
+  ],
+  "weaknesses": [
+    "Lost a lot of senior quality in summer 2026 (Greenwood, Medina, Timber, Rulli/Balerdi)",
+    "New coach and new hierarchy - project still settling",
+    "Conceded 45 league goals in 2025/26, most among the top 6"
+  ],
+  "positional_needs": [
+    {
+      "position": "RW",
+      "priority": "high",
+      "profile": "left-footed goal-scoring wide forward, 21-26",
+      "reason": "Mason Greenwood (main attacking output) sold to Fenerbahce for ~EUR 39m; Weah is a RB/RW hybrid rather than a like-for-like scorer",
+      "budget_eur_m": 20,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "left-footed starter CB, 23-28",
+      "reason": "Medina sold to Leverkusen and Balerdi loaned to Roma; earlier OM coverage also cites defence as the reinforcement priority",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "medium",
+      "profile": "established No.1, 25-31",
+      "reason": "Sources conflict on whether Rulli left; if he did, de Lange is the only proven option",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box CM, 22-27",
+      "reason": "Quinten Timber sold to Crystal Palace",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "RW": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "dribbles_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "progressive_passes_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablesf/fran2026.html",
+    "https://www.skysports.com/football/toulouse-vs-marseille/table/535133",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+    "https://ligue1.com/en/articles/l1_article_5675-26-27-preview-10-olympique-de-marseille",
+    "https://europeanleague.co.uk/europa-league-team/marseille/",
+    "https://www.footballdatabase.eu/en/club/team/2-marseille/2026-2027",
+    "https://tribuna.com/en/clubs/marseille/squad/2026-2027/",
+    "https://starting11.com/marseille/squad",
+    "https://www.livescore.com/en/football/team/marseille/206/squad/",
+    "https://www.beinsports.com/en-nz/football/ligue-1/articles/genesio-demands-proactive-approach-from-marseille-2026-08-20?hl=en-GB"
+  ],
+  "data_quality": {
+    "confidence": "low",
+    "notes": "League record (5th, 59 pts, 18-5-11, 63-45) from Wikipedia/Sky table snippets. Coach and departures from ligue1.com preview/europeanleague snippets. Sources conflict on Rulli (one says sold to Man City, a squad page still lists him) and on Hamed Traore (signing vs loan to Genoa). Squad compiled from aggregator squad lists (tribuna/livescore/starting11), not the official club site; shirt numbers may be stale. Nationalities from those squad listings / general player records, not individually re-verified. Ages, contracts, stats not sourced (null). Roles only given where the ligue1.com preview names a key player. Budgets are ESTIMATES, not sourced. 2026/27 league position/form not found. Top scorer 2025/26 not verified. Formation under Genesio not sourced."
+  },
+  "as_of": "2026-12-07"
+}

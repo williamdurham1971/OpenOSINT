@@ -1,0 +1,723 @@
+{
+  "club_id": "basaksehir",
+  "name": "İstanbul Başakşehir FK",
+  "short_name": "Başakşehir",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "Istanbul",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "5th in Süper Lig 2025/26 (57 pts, RSSSF) but eliminated in 2026/27 UECL Q2 by Inter Turku, so no European football in 2026/27; established top-flight club, not in UEFA top-20 or Deloitte top 20. Borderline 2/3.",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://bulinews.com/former-dortmund-coach-nuri-ahin-suffers-shock-conference-league-exit-finnish-underdogs"
+    ]
+  },
+  "head_coach": {
+    "name": "Nuri Şahin",
+    "since": "2025-07",
+    "nationality": "TUR",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [],
+    "note": "Since date per okayfootball/sahadan snippets; formation from turkishleague.net most-used XI."
+  },
+  "identity": {
+    "playing_style": "Nuri Şahin's side uses a 4-2-3-1 (turkishleague.net most-used XI) and is heavily reliant on striker Eldor Shomurodov (22 league goals 2025/26; 8 of the team's early 2026/27 goals per turkishleague.net). Only one shot on target in the UECL exit at Inter Turku.",
+    "principles": [
+      "club-backed project with modest crowds",
+      "experienced foreign forwards plus Turkish core",
+      "coach continuity since 2025"
+    ],
+    "club_character": "Municipality-founded Istanbul club; small fanbase and low media pressure relative to the big three (general description, not sourced in-session).",
+    "ownership": "unknown (not verified in-session)",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "loans and free transfers of experienced players (Skov Olsen loan from Wolfsburg, Karbownik free)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 5,
+    "points": 57,
+    "played": 34,
+    "won": 16,
+    "drawn": 9,
+    "lost": 9,
+    "goals_for": 58,
+    "goals_against": 35,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Eldor Shomurodov",
+      "goals": 22
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Andreas Skov Olsen",
+        "from": "VfL Wolfsburg (loan)",
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Michał Karbownik",
+        "from": "Hertha BSC (free)",
+        "fee_eur_m": 0,
+        "position": "LB",
+        "note": "window not confirmed"
+      },
+      {
+        "name": "Emin Bayram",
+        "from": "Westerlo",
+        "fee_eur_m": 4,
+        "position": "CB",
+        "note": "fotmob listing; window not confirmed"
+      },
+      {
+        "name": "Umut Bozok",
+        "from": "Eyüpspor",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "window not confirmed"
+      }
+    ],
+    "departures": [],
+    "net_spend_eur_m": null,
+    "note": "Departures not verified; sources conflict (e.g. Višća)."
+  },
+  "squad": [
+    {
+      "name": "Muhammed Şengezer",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Deniz Dilmen",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ege Öztürk",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luca Stancic",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Volkan Babacan",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ömer Ali Şahiner",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Michał Karbownik",
+      "position": "LB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": null,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emin Bayram",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ousseynou Ba",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jerome Opoku",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GHA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Efe Arda Koyuncu",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hamza Güreler",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Onur Bulut",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Saba Kharebashvili",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GEO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christopher Operi",
+      "position": "DM",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": null,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jakub Kałużiński",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Olivier Kemen",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Umut Güneş",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Berkay Özcan",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Onur Ergün",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Andreas Skov Olsen",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Edin Višća",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BIH",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ivan Brnić",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Abbosbek Fayzullaev",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "UZB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yusuf Sarı",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Eldor Shomurodov",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "UZB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": 22,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Davie Selke",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bertuğ Yıldırım",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Umut Bozok",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Batuhan Çelik",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Proven scorer: Shomurodov joint Süper Lig top scorer 2025/26 (22)",
+    "Solid defence 2025/26 (35 conceded, joint-3rd best per RSSSF table)",
+    "Coach continuity under Şahin"
+  ],
+  "weaknesses": [
+    "Over-reliance on one scorer (Shomurodov)",
+    "Early European exit to Inter Turku; one shot on target in the decisive leg",
+    "Inconsistent 2026/27 start (reported 14th after 5 games)"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "second scorer / successor to Shomurodov",
+      "reason": "turkishleague.net flags dependence on Shomurodov (8 goals vs max 2 for any team-mate).",
+      "budget_eur_m": 5,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "AM",
+      "priority": "medium",
+      "profile": "creative 10 / chance creator",
+      "reason": "Only one shot on target in the UECL exit; low secondary goal output.",
+      "budget_eur_m": 4,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RW",
+      "priority": "low",
+      "profile": "permanent wide forward",
+      "reason": "Starter Skov Olsen is on loan; Višća's status disputed in sources.",
+      "budget_eur_m": 4,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://turkishleague.net/club/basaksehir",
+    "https://www.fotmob.com/teams/1933/transfers/basaksehir",
+    "https://okayfootball.dk/basaksehir/",
+    "https://www.sahadan.com/haberler/futbol/yeni-sezona-on-bakis-basaksehir/1c24bdad-1f8c-4f78-bb89-140db80bc8aa",
+    "https://www.besoccer.com/player/e-shomurodov-275364",
+    "https://bulinews.com/former-dortmund-coach-nuri-ahin-suffers-shock-conference-league-exit-finnish-underdogs",
+    "https://www.aksam.com.tr/spor/nuri-sahin-cok-buyuk-hayal-kirikligi-yasiyoruz/haber-1686877",
+    "https://soccernet.ng/2026/11/paul-onuachu-trabzonspor-goals-salah-reis-super-lig.html"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "League record from RSSSF; Shomurodov 22 goals from Soccernet/Fanatik. Squad (30) and predicted XI from turkishleague.net via snippet; nationalities from general public record for known internationals and Turkish-named players, not verified per player; ages null. Summer 2026 arrivals partly unconfirmed as to window; departures unknown. Cup run 2025/26 unknown. Ownership not verified. Budgets are analyst estimates."
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "club_id": "atalanta",
+  "name": "Atalanta Bergamasca Calcio",
+  "short_name": "Atalanta",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Bergamo",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "Strong top-flight/European club: ~22nd in an early-2026/27 Sky Sport UEFA club-coefficient snapshot (2024 Europa League winners window), 7th in Serie A 2025/26 -> UEFA Conference League 2026/27; not in Deloitte top 20.",
+    "sources": [
+      "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+      "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+      "https://en.ilsole24ore.com/art/europa-league-juve-to-face-two-spanish-sides-milan-two-english-ones-AJh3TQx"
+    ]
+  },
+  "head_coach": {
+    "name": "Maurizio Sarri",
+    "since": "2026-06",
+    "nationality": "ITA",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "positional possession ('Sarrismo')",
+      "short passing",
+      "high defensive line"
+    ]
+  },
+  "identity": {
+    "playing_style": "First Sarri season (summer 2026) after the Gasperini/Juric/Palladino era; reported line-ups list Atalanta in a 4-2-3-1 with De Ketelaere and Elmas behind Krstovic. Style keywords reflect Sarri's documented career approach, not 2026/27 metrics.",
+    "principles": [
+      "sell-high model (Palestra EUR 57m and Ahanor EUR 46.7m to Chelsea, Lookman to Atletico)",
+      "selective low-cost reinvestment (loans, free agents)",
+      "sporting director Cristiano Giuntoli runs the market (TMW)"
+    ],
+    "club_character": "Provincial club turned European regular; Percassi-led management publicly insists 'everyone useful, nobody indispensable' after the Lookman and Koopmeiners sale sagas.",
+    "ownership": "Percassi family with US investors (Pagliuca group) - general knowledge, not re-verified",
+    "political_and_social_context": null,
+    "languages": [
+      "it",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Buy-to-sell with record player-trading profits; 2026 summer: heavy sales funding a selective incoming market (TMW).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": 59,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "2025/26 UCL participation outcome not verified; 2026/27 Conference League (via play-off)",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Nikola Krstovic / Gianluca Scamacca",
+      "goals": 10
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Gianluca Gaetano",
+        "from": "Cagliari",
+        "fee_eur_m": 12.0,
+        "position": "AM"
+      },
+      {
+        "name": "Jonathan Rowe",
+        "from": "Bologna (loan)",
+        "fee_eur_m": 5.0,
+        "position": "LW"
+      },
+      {
+        "name": "Thomas Kristensen",
+        "from": "Udinese (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Eljif Elmas",
+        "from": "RB Leipzig (loan)",
+        "fee_eur_m": 2.0,
+        "position": "AM"
+      },
+      {
+        "name": "Franck Kessie",
+        "from": "free agent (ex-Al-Ahli)",
+        "fee_eur_m": 0,
+        "position": "CM"
+      },
+      {
+        "name": "Ljubo Puljic",
+        "from": "Bayern Munich",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Diego Perillo",
+        "from": "Empoli",
+        "fee_eur_m": null,
+        "position": null
+      }
+    ],
+    "departures": [
+      {
+        "name": "Marco Palestra",
+        "to": "Chelsea",
+        "fee_eur_m": 57.0,
+        "position": "RB"
+      },
+      {
+        "name": "Honest Ahanor",
+        "to": "Chelsea",
+        "fee_eur_m": 46.7,
+        "position": "CB"
+      },
+      {
+        "name": "Marco Brescianini",
+        "to": "Fiorentina (option exercised)",
+        "fee_eur_m": 10.0,
+        "position": "CM"
+      },
+      {
+        "name": "Berat Djimsiti",
+        "to": "Al Diriyah",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Marten de Roon",
+        "to": "Roma",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "El Bilal Toure",
+        "to": "Parma",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Ibrahim Sulemana",
+        "to": "Sassuolo or Cagliari (sources conflict)",
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Marco Carnesecchi",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marco Sportiello",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thomas Kristensen",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Giorgio Scalvini",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Isak Hien",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Left semimembranosus tendon injury, Aug 2026 (expected back ~11 Oct 2026)"
+    },
+    {
+      "name": "Odilon Kossounou",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sead Kolasinac",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "BIH",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Raoul Bellanova",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "RWB"
+    },
+    {
+      "name": "Davide Zappacosta",
+      "position": "LB",
+      "secondary_positions": [
+        "RWB"
+      ],
+      "age": 34,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "LWB"
+    },
+    {
+      "name": "Nicola Zalewski",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "LWB"
+    },
+    {
+      "name": "Ederson",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mario Pasalic",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 31,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Franck Kessie",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Charles De Ketelaere",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Eljif Elmas",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "MKD",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gianluca Gaetano",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jonathan Rowe",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nikola Krstovic",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "MNE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gianluca Scamacca",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Giacomo Raspadori",
+      "position": "ST",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 26,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Multiple Serie A-proven forwards (Krstovic, Scamacca, Raspadori)",
+    "Creative depth behind the striker (De Ketelaere, Elmas, Gaetano, Pasalic)",
+    "Proven player-trading model funds rebuilding"
+  ],
+  "weaknesses": [
+    "Lost two young starting defenders (Palestra, Ahanor) and long-time leaders (De Roon, Djimsiti) in one summer",
+    "Ageing wide defenders (Zappacosta 34, Kolasinac 33)",
+    "Several arrivals are loans (Rowe, Kristensen, Elmas) - squad continuity risk",
+    "Recurring injuries reported (Hien, De Ketelaere, Scalvini, Scamacca, Bellanova)"
+  ],
+  "positional_needs": [
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "athletic right-back/wing-back, 20-25, resale profile",
+      "reason": "Palestra sold to Chelsea for ~EUR 57m; Bellanova has injury reports and Zappacosta is 34.",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "DM",
+      "priority": "medium",
+      "profile": "positional No.6 suited to Sarri's build-up, 22-27",
+      "reason": "De Roon (captain-type DM) left for Roma; Kessie (29, free) and Ederson are box-to-box profiles. Inference from departures, no club statement.",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "low",
+      "profile": "left-sided CB, 21-26",
+      "reason": "Ahanor and Djimsiti left; Kristensen is on loan; Hien injured Aug-Oct 2026.",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.eurosport.it/calcio/serie-a/2025-2026/miglior-marcatore.shtml",
+    "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+    "https://www.atalanta.it/news/le-formazioni-di-lazio-atalanta-serie-a-enilive-2026-27",
+    "https://www.sportpress24.com/2026/12/06/serie-a-enilive-lazio-atalanta-le-formazioni-ufficiali-2/",
+    "https://www.tuttomercatoweb.com/serie-a/svolta-giuntoli-ultimi-giorni-atalanta-acquisti-cessioni-ufficiali-2269494",
+    "https://sport.sky.it/calciomercato/calciomercato-serie-a-estate-2026-acquisti-ufficiali",
+    "https://www.settecalcio.it/serie-a-affari-ufficiali-tutti-gli-arrivi-e-le-partenze/",
+    "https://www.fantamaster.it/infortunati-atalanta-sarri-condizioni-raspadori-bellanova-news-seriea/",
+    "https://www.fantacalcio-online.com/it/infortunati-serie-a",
+    "https://www.calciomercato.com/liste/atalanta-accordo-con-l-atletico-madrid-per-lookman/bltf56443d8882fe1cb",
+    "https://www.tuttomercatoweb.com/serie-a/l-atalanta-non-vuole-piu-casi-koop-e-lookman-tutti-utili-ma-nessuno-indispensabile-2240659",
+    "https://www.ilgiorno.it/sport/i-gioielli-della-dea-da-349ec207",
+    "https://en.ilsole24ore.com/art/europa-league-juve-to-face-two-spanish-sides-milan-two-english-ones-AJh3TQx"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Coach Sarri and summer moves confirmed by TMW/Sky/Settecalcio. 2025/26 7th, 59 pts (record null). Top scorer: Krstovic and Scamacca both 10 per Eurosport/Wikipedia snippets. Lookman sold to Atletico Madrid in Jan 2026 (EUR 35m + 5m bonus) - a 2025/26 winter move, so not listed in summer departures. Squad (20) assembled from the 6 Dec 2026 Lazio-Atalanta XI (atalanta.it) plus Sky rosa page and injury reports; Sportiello started 6 Dec but the snippet naming him returning to Atalanta was inferential; Carnesecchi described as first-choice in mid-2026, so his current role/fitness is unknown -> role null. Kolasinac, Kossounou, Raspadori, Pasalic membership based on 2026/27-dated injury/rosa snippets. Hien injury flag may be outdated (expected return Oct 2026). Ages from publicly known birth dates. Contracts unsourced. Budgets are estimates. [Verification 2026-12-07] 3 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

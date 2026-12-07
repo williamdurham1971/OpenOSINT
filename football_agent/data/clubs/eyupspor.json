@@ -1,0 +1,555 @@
+{
+  "club_id": "eyupspor",
+  "name": "Eyüpspor",
+  "short_name": "Eyüpspor",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "Istanbul",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 4,
+    "basis": "15th in Süper Lig 2025/26 (33 pts, RSSSF; survived on final day with 3-3 at Fenerbahçe); last in 2026/27 (18th, 4 pts from 14 per tr.wikipedia); small stadium (Necmi Kadıoğlu, 4,274).",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig",
+      "https://www.flashscore.com/news/soccer-super-lig-super-lig-weekly-eyupspor-snatch-draw-at-fenerbahce-to-avoid-relegation-besiktas-in-limbo/2ZwQD21N/"
+    ]
+  },
+  "head_coach": {
+    "name": "Mustafa Dalcı",
+    "since": "2026-09",
+    "nationality": "TUR",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "Appointed ~29 Sep 2026 after Özhan Pulat (appointed 29 Jun 2026, succeeding Atila Gerin) left. A haber61 headline reports a dismissal after the Trabzonspor match; not confirmed — current coach UNCERTAIN."
+  },
+  "identity": {
+    "playing_style": "Not sourced in-session. Results: 1 win, 1 draw, 12 defeats from 14 league games in 2026/27 (tr.wikipedia); GD -27 after 11 (tribunvoice).",
+    "principles": [
+      "frequent coaching changes (three coaches by Sept 2026)"
+    ],
+    "club_character": "Small Istanbul club with a 4,274-capacity stadium; facing relegation in 2026/27.",
+    "ownership": "unknown (not verified in-session)",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "en",
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "unknown; first-period spending limit TRY 801,174,603 (tr.wikipedia transfers page)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 15,
+    "points": 33,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [],
+    "departures": [
+      {
+        "name": "Umut Bozok",
+        "to": "Başakşehir",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "per fotmob listing on Başakşehir page; window not confirmed"
+      }
+    ],
+    "net_spend_eur_m": null,
+    "note": "No reliable player-level summer 2026 transfer list found."
+  },
+  "squad": [
+    {
+      "name": "H. Moldovan",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "Ömer (surname not given)",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "Jawad El Yamiq",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "Zak Jules",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "Anıl Yaşar",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "Chandrel Géraud Massanga",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "C. Raux Yao",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "B. Boutobba",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "A. Sabiri",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "L. Pintor",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "A. Abdullahi",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "in Kocaelispor-match XI (noktagazetesi; match date unverified)"
+    },
+    {
+      "name": "Lucas Calegari",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "club captain (tr.wikipedia 2026-27 Süper Lig)"
+    },
+    {
+      "name": "Burak Işık",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed as defender on ESPN squad page (2026-27 label; snapshot date unclear); exact position unverified"
+    },
+    {
+      "name": "Yunus Tuzluoğlu",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed as defender on ESPN squad page (2026-27 label; snapshot date unclear); exact position unverified"
+    },
+    {
+      "name": "Levent Deniz",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed as defender on ESPN squad page (2026-27 label; snapshot date unclear); exact position unverified"
+    },
+    {
+      "name": "Ertuğrul Bedir",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed as defender on ESPN squad page (2026-27 label; snapshot date unclear); exact position unverified"
+    },
+    {
+      "name": "Sabri Burak Bilgiç",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed as defender on ESPN squad page (2026-27 label; snapshot date unclear); exact position unverified"
+    },
+    {
+      "name": "Arda Yavuz",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed as defender on ESPN squad page (2026-27 label; snapshot date unclear); exact position unverified"
+    },
+    {
+      "name": "Talha Ülvan",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed as defender on ESPN squad page (2026-27 label; snapshot date unclear); exact position unverified"
+    },
+    {
+      "name": "Taşkın İlter",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 28,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Baran Gezek",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 55,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Some Süper Lig experienced defenders (El Yamiq, Jules)"
+  ],
+  "weaknesses": [
+    "Bottom of the table: 4 pts from 14 games (2026/27)",
+    "Worst defence: GD -27 after 11 games",
+    "Coaching instability (Gerin, Pulat, Dalcı within four months)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "experienced organiser, cheap/loan",
+      "reason": "GD -27 after 11 games indicates a collapsing defence.",
+      "budget_eur_m": 1,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "proven goalscorer on loan/free",
+      "reason": "Only one win in 14; Umut Bozok reportedly left for Başakşehir.",
+      "budget_eur_m": 1.5,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "medium",
+      "profile": "experienced keeper",
+      "reason": "Heavy concessions; no verified first-choice keeper data.",
+      "budget_eur_m": 0.5,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig",
+    "https://www.aspor.com.tr/eyupspor/2026/09/29/super-lig-ekibinin-yeni-teknik-direktoru-aciklandi-eyupsporda-mustafa-dalci-donemi-basladi",
+    "https://www.haber61.net/trabzonspor/trabzonspor-maci-sonrasi-gorevine-son-verildi/650248",
+    "https://www.noktagazetesi.com.tr/spor/iste-eyupspor-kocaelispor-macinda-ilk-11ler-391835",
+    "https://www.espn.com/soccer/team/squad/_/id/20729/eyupspor",
+    "https://global.espn.com/football/team/squad/_/id/20729/eyupspor",
+    "https://www.aksam.com.tr/spor/eyupsporun-yeni-teknik-direktoru-ozhan-pulat-oldu/haber-1678734",
+    "https://www.flashscore.com/news/soccer-super-lig-super-lig-weekly-eyupspor-snatch-draw-at-fenerbahce-to-avoid-relegation-besiktas-in-limbo/2ZwQD21N/",
+    "https://tribunvoice.com/takim/kasimpasa"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Relegation check: still in Süper Lig 2026/27 (15th in 2025/26). Squad is a best-effort assembly of 21 names from a Kocaelispor-match XI (date not verified, could be 2025/26) plus ESPN squad-page defenders/midfielders; FotMob says 35-38 players — the list is partial and may include departed players. No forwards/goalkeepers beyond that XI were found. Abbreviated first names kept as in source. Nationalities only for known internationals/Turkish names, unverified per player. Current head coach uncertain (possible Dalcı dismissal). 2025/26 W/D/L and goals not retrieved. Budgets are analyst estimates. Recommend re-research before use."
+  }
+}

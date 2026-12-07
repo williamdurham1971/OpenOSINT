@@ -1,0 +1,816 @@
+{
+  "club_id": "sevilla",
+  "name": "Sevilla FC",
+  "short_name": "Sevilla",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Seville",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Finished 13th in La Liga 2025/26 (43 pts, -14 GD) with no European football in 2026/27; historically a tier-1/2 club (multiple Europa League titles - general knowledge, not re-sourced) but current sporting/financial position is mid-table, undergoing a squad overhaul. Dec 2026 reports have them near the European places.",
+    "sources": [
+      "https://lastseason.co.uk/la-liga/2025-26/",
+      "https://orgullobiri.com/el-sevilla-puede-dejar-atras-a-tres-rivales-y-consolidar-su-plaza-en-europa-si-gana-al-malaga/"
+    ]
+  },
+  "head_coach": {
+    "name": "Luis Garcia Plaza",
+    "since": null,
+    "nationality": "ESP",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "notes": "Named as 2026/27 coach by El Mira and in Dec 2026 squad-list reports; appointment date not sourced."
+  },
+  "identity": {
+    "playing_style": "Not sourced in detail this session.",
+    "principles": [
+      "2026 'revolution': squad average age cut from ~30 to 25.8 (El Mira)",
+      "sporting director Jose Ignacio Navarro's first window: 11 arrivals, 10 sales, 7 contract terminations"
+    ],
+    "club_character": "Big-city Andalusian club with demanding fanbase at Ramon Sanchez-Pizjuan; in rebuild after a 13th-place 2025/26.",
+    "ownership": "SAD - ownership details not verified this session",
+    "political_and_social_context": null,
+    "languages": [
+      "es"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Rejuvenation; sold Juanlu (Bournemouth ~EUR 11m) and Oso (Strasbourg ~EUR 10m); let veterans (Azpilicueta, Gudelj, Alexis Sanchez, Januzaj) leave.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 13,
+    "points": 43,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 46,
+    "goals_against": 60,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Tanguy Sangante",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Juan Iglesias",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Jon Guridi",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Odysseas Vlachodimos",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Julio Diaz",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Fran Gonzalez",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Robbie Ure",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Saba Kochorashvili",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Correia",
+        "from": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Lucas Stassin",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Youssouf Fofana",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Juanlu Sanchez",
+        "to": "Bournemouth",
+        "fee_eur_m": 11,
+        "position": "RB"
+      },
+      {
+        "name": "Oso",
+        "to": "Strasbourg",
+        "fee_eur_m": 10,
+        "position": "LB"
+      },
+      {
+        "name": "Cesar Azpilicueta",
+        "to": "contract ended",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "Nemanja Gudelj",
+        "to": "contract ended",
+        "fee_eur_m": 0,
+        "position": "DM"
+      },
+      {
+        "name": "Alexis Sanchez",
+        "to": "contract ended",
+        "fee_eur_m": 0,
+        "position": "FW"
+      },
+      {
+        "name": "Adnan Januzaj",
+        "to": "contract ended",
+        "fee_eur_m": 0,
+        "position": "RW"
+      },
+      {
+        "name": "Tanguy Nianzou",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Akor Adams",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Djibril Sow",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Joan Jordan",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Federico Gattoni",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Rafa Mir",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Adria Pedrosa",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Alberto Flores",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Odysseas Vlachodimos",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "GRE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fran Gonzalez",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rafa Romero",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Juan Iglesias",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jose Angel Carmona",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out of MD15 squad for medical reasons (Dec 2026), nature not specified"
+    },
+    {
+      "name": "Adrian Perez",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tanguy Sangante",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fabio Cardoso",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Castrin",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kike Salas",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marcao",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out of MD15 squad for medical reasons (Dec 2026), nature not specified"
+    },
+    {
+      "name": "Julio Diaz",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gabriel Suazo",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "CHI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lucien Agoume",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Youssouf Fofana",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Saba Kochorashvili",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "GEO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jon Guridi",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Manu Bueno",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nico Guillen",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marc Scuri",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Chidera Ejuke",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ruben Vargas",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 28,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Peque Fernandez",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Felix",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "FW"
+    },
+    {
+      "name": "Alfon Gonzalez",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out of MD15 squad for medical reasons (Dec 2026), nature not specified"
+    },
+    {
+      "name": "Miguel Sierra",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out of MD15 squad for medical reasons (Dec 2026), nature not specified"
+    },
+    {
+      "name": "Isaac Romero",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lucas Stassin",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Robbie Ure",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Younger, rebuilt squad with depth (25-man matchday lists)",
+    "Multiple wide options (Ejuke, Vargas, Peque, Alfon)",
+    "Experienced goalkeeper Vlachodimos",
+    "Midfield reinforced with Fofana, Kochorashvili, Agoume"
+  ],
+  "weaknesses": [
+    "Defence leaked 60 goals in 2025/26",
+    "Squad cohesion risk after 27 transfer operations in one window",
+    "Injury cluster late 2026 (Marcao, Carmona, Alfon, Miguel Sierra out for medical reasons) forcing academy call-ups (Adrian, Scuri)",
+    "No proven 15+ goal striker identified in sources"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "experienced starting centre-back 25-30",
+      "reason": "Marcao injured, Cardoso 32 and transfer-listed at window close; Azpilicueta, Gattoni, Nianzou left; academy CB Adrian called up due to injuries (El Sevillista, Dec 2026).",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "athletic right-back",
+      "reason": "Juanlu sold; Carmona out (medical), leaving Juan Iglesias as the only senior option.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "ST",
+      "priority": "low",
+      "profile": "proven La Liga goalscorer",
+      "reason": "Akor Adams and Rafa Mir left; replacements Stassin (21) and Ure (22) are young.",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://www.futbolfantasy.com/laliga/noticias/156595-castrin-fofana-vargas-y-guridi-vuelven-a-la-lista-ante-el-malaga",
+    "https://orgullobiri.com/convocatoria-garcia-plaza-cita-a-25-para-el-malaga-y-tendra-que-dejar-a-dos-fuera/",
+    "https://www.elsevillista.es/2026/12/scuri-y-adrian-dentro-de-la.html",
+    "https://www.muchodeporte.com/sevilla-fc/la-historica-revolucion-del-sevilla-culminada-con-fofana-11-fichajes-y-16-salidas/",
+    "https://www.elpespunte.es/articulo/sevilla-fc/todas-salidas-sevilla-verano-revolucion-nervion/20260902130911148995.html",
+    "https://www.eldesmarque.com/futbol/mercado-de-fichajes/20260902/sevilla-fc-jose-ignacio-navarro-balance-mercado_18_020069104.html",
+    "https://www.elmira.es/articulo/futbol/sevilla-fc-rejuvenece-cuatro-anos-mercado-asi-ha-cambiado-jose-ignacio-navarro-plantilla/20260903162733614867.html",
+    "https://orgullobiri.com/el-sevilla-puede-dejar-atras-a-tres-rivales-y-consolidar-su-plaza-en-europa-si-gana-al-malaga/",
+    "https://lastseason.co.uk/la-liga/2025-26/",
+    "https://laligatable.co/tables/2025-26/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Verified: 13th 43 pts 46-60 in 2025/26, coach Garcia Plaza, summer-window names, 25-man MD15 list (vs Malaga, Dec 2026) and medical absentees. Not verified: W/D/L, cup result, top scorer, positions/ages of several new or academy players (null), arrival clubs/fees, contracts, roles (all null - no starting XI source). 'Correia' arrival listed by one source; identity/position unknown. Departure count conflicts (10 vs 16). Ages computed from widely published birth dates for established players, not individually re-verified. Budgets are estimates. [Verification 2026-12-07] 1 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

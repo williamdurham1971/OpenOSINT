@@ -1,0 +1,552 @@
+{
+  "club_id": "brentford",
+  "name": "Brentford FC",
+  "short_name": "Brentford",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "London",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight club: 9th in 2025/26 Premier League (53 pts, joint-highest finish in club history), no European football 2026/27; smaller revenue base than tier-2 clubs.",
+    "sources": [
+      "https://www.beesunited.org.uk/news/brentford-2025-26-season-review/",
+      "https://www.brentfordfc.com/en/news/interviews-keith-andrews-2025-26-premier-league-season"
+    ]
+  },
+  "head_coach": {
+    "name": "Keith Andrews",
+    "since": "2025-06",
+    "nationality": "IRL",
+    "preferred_formation": null,
+    "style_keywords": [
+      "direct",
+      "dangerous"
+    ],
+    "note": "First season as head coach was 2025/26 (succeeded Thomas Frank); style keywords from technosports headline 'direct, dangerous' - weak source"
+  },
+  "identity": {
+    "playing_style": null,
+    "principles": [
+      "data-led recruitment and buy-to-sell model (club-record GBP 42m Ouattara signing in 2025)",
+      "mid-season Andrews appointment from within the coaching staff"
+    ],
+    "club_character": "West London club at Gtech Community Stadium; overachieved relative to budget in 2025/26 (9th, near Europe).",
+    "ownership": "Private: Matthew Benham (model knowledge, not re-verified in this run).",
+    "political_and_social_context": null,
+    "languages": [
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Data-led buy-to-sell (model knowledge); summer 2026 spending on Sangare (Lens) and Diouf (West Ham).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 9,
+    "points": 53,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Igor Thiago",
+      "goals": 22,
+      "note": "22 league goals (FotMob; club-record PL tally), 25 all competitions (FourFourTwo); league's 2nd-top scorer (Squawka)"
+    },
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Mamadou Sangare",
+        "from": "RC Lens",
+        "fee_eur_m": 47,
+        "position": "CM",
+        "note": "Squawka GBP 41m; Roundtable GBP 39m"
+      },
+      {
+        "name": "El Hadji Malick Diouf",
+        "from": "West Ham United",
+        "fee_eur_m": 40,
+        "position": "LB",
+        "note": "GBP 35m (Squawka)"
+      },
+      {
+        "name": "Jaidon Anthony",
+        "from": "Burnley",
+        "fee_eur_m": 17,
+        "position": "LW",
+        "note": "GBP 15m (Squawka)"
+      },
+      {
+        "name": "Jannik Schuster",
+        "from": "Red Bull Salzburg",
+        "fee_eur_m": 14,
+        "position": "CB",
+        "note": "GBP 12m (Sports Mole)"
+      },
+      {
+        "name": "Callum Wilson",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "in squad per Dec 2026 team news; arrival details not verified"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Frank Onyeka",
+        "to": "Coventry City",
+        "fee_eur_m": 7,
+        "position": "CM"
+      },
+      {
+        "name": "Ryan Trevitt",
+        "to": "free agent",
+        "fee_eur_m": 0,
+        "position": "CM"
+      }
+    ],
+    "net_spend_eur_m": null,
+    "note": "Squawka counts 8 departures; only 2 identified in snippets"
+  },
+  "squad": [
+    {
+      "name": "Caoimhin Kelleher",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Michael Kayode",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sepp van den Berg",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kristoffer Ajer",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "NOR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nathan Collins",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee (out, Dec 2026)"
+    },
+    {
+      "name": "Jannik Schuster",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Keane Lewis-Potter",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "El Hadji Malick Diouf",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rico Henry",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "groin (out, Dec 2026)"
+    },
+    {
+      "name": "Aaron Hickey",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh (out, Dec 2026)"
+    },
+    {
+      "name": "Mamadou Sangare",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "MLI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vitaly Janelt",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mikkel Damsgaard",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Antoni Milambo",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "fitness (out, Dec 2026)"
+    },
+    {
+      "name": "Dango Ouattara",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "BFA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jaidon Anthony",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kevin Schade",
+      "position": "LW",
+      "secondary_positions": [
+        "ST"
+      ],
+      "age": 25,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kaye Furo",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ankle (out, Dec 2026)"
+    },
+    {
+      "name": "Igor Thiago",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "missing from early-Dec 2026 matchday squads (headline 'Igor Thiago injury latest'); detail unverified"
+    },
+    {
+      "name": "Callum Wilson",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ankle (out, Dec 2026)"
+    }
+  ],
+  "strengths": [
+    "Elite 2025/26 striker output: Igor Thiago 22 league goals",
+    "Strong 2025/26 finish (9th, joint-highest in club history) under first-year coach",
+    "Summer 2026 investment in midfield and left-back (Sangare, Diouf)"
+  ],
+  "weaknesses": [
+    "Striker crisis in Dec 2026: Thiago, Wilson and Furo all unavailable (Sports Mole)",
+    "Defensive injuries: Collins, Hickey, Henry out",
+    "Heavy dependence on a single goalscorer"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "physical penalty-box striker, 22-28, able to start immediately",
+      "reason": "Sports Mole reports a 'striker crisis' before the Arsenal game (Thiago and Wilson out; Furo ankle); Thiago was transfer-linked to Milan/Juventus/Atletico in summer 2026 - succession risk.",
+      "budget_eur_m": 30,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "right-sided starter, 22-27",
+      "reason": "Nathan Collins out with a knee injury; Schuster (20) still developing.",
+      "budget_eur_m": 20,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "cover full-back",
+      "reason": "Hickey (thigh) out, Kayode the only fit specialist.",
+      "budget_eur_m": 8,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null,
+      "note": "Thiago 22 league goals in 2025/26; minutes not sourced so p90 not computed"
+    }
+  },
+  "sources": [
+    "https://www.beesunited.org.uk/news/brentford-2025-26-season-review/",
+    "https://www.brentfordfc.com/en/news/interviews-keith-andrews-2025-26-premier-league-season",
+    "https://www.brentfordfc.com/en/news/article/first-team-igor-thiago-mathias-jensen-brentford-player-of-the-year-award-winners-2025-26",
+    "https://fourfourtwo.com/team/brentford-were-on-the-verge-of-european-football-last-time-out-but-can-it-get-even-better-for-bees-fans-brentford-2026-27-season-preview",
+    "https://www.fotmob.com/en-GB/teams/9937/squad/undefined,teams,players,players,players",
+    "https://www.squawka.com/en/transfers/brentford/",
+    "https://www.sportsmole.co.uk/football/brentford/transfer-talk/feature/brentford-summer-transfers-all-confirmed-ins-and-outs-for-2026_599228.html",
+    "https://roundtable.io/sports/soccer/premier-league/brentford/news/brentford-transfers-2026-every-summer-signing-and-departure",
+    "https://www.sportsmole.co.uk/football/brentford/injury-news/team-news/brentford-vs-man-city-injury-suspension-list-predicted-xis_610386.html",
+    "https://www.sportsmole.co.uk/football/brentford/injury-news/news/andrews-confirms-wilson-injury-blow-as-brentford-face-striker-crisis-ahead-of-arsenal-clash_610290.html",
+    "https://www.sportsmole.co.uk/football/brentford/predicted-lineups/no-thiago-what-about-wilson-predicted-brentford-xi-vs-arsenal_610215.html",
+    "https://thefootballfaithful.com/brentford-vs-arsenal-2/",
+    "https://www.inkl.com/news/brentford-xi-vs-arsenal-igor-thiago-injury-latest-predicted-lineup-and-confirmed-team-news"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Verified: 9th, 53 pts (Bees United fan review + club site 'joint-highest finish'); W/D/L and goals not found -> null. Thiago 22 league goals (FotMob). Summer arrivals from Squawka/Sports Mole/Roundtable with conflicting counts. Squad assembled from Dec 2026 team-news injury list and a predicted XI (thefootballfaithful) - 'starter' roles are based ONLY on that predicted XI vs Arsenal and are weak evidence. Players like Mathias Jensen, Yoane Wissa, Nathan Collins status etc. not separately verified; Jensen omitted (2026/27 status not checked). Callum Wilson's arrival details unverified. Ages approximate from publicly known birth dates (model knowledge). Contracts/stats null. Budgets are estimates. GBP->EUR ~1.15."
+  }
+}

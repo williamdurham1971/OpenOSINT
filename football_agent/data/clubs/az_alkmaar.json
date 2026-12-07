@@ -1,0 +1,496 @@
+{
+  "club_id": "az_alkmaar",
+  "name": "AZ Alkmaar",
+  "short_name": "AZ",
+  "country": "NED",
+  "league": "Eredivisie",
+  "city": "Alkmaar",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "2025/26 Eredivisie 7th (Flashscore review) and KNVB Cup winner 2025/26 (FCUpdate: 'bekerwinnaar'); playing UEFA Europa League 2026/27 league phase (Sunderland 16 Sep, Juventus Nov 2026). Club coefficient rank not retrieved.",
+    "sources": [
+      "https://www.flashscore.com/news/soccer-eredivisie-eredivisie-in-review-psv-s-winning-formula-what-went-wrong-for-ajax/fsd3AqYa/",
+      "https://www.fcupdate.nl/voetbalnieuws/2026/05/de-transferzomer-van-az-bekerwinnaar-ondergaat-metamorfose",
+      "https://www.voetbalprimeur.nl/nieuws/2136488/moedig-az-verliest-nipt-bij-europa-league-ouverture-tegen-sunderland.html"
+    ]
+  },
+  "head_coach": {
+    "name": "Leeroy Echteld",
+    "since": null,
+    "nationality": "NED",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "courageous, competitive in Europe (VoetbalPrimeur)"
+    ]
+  },
+  "identity": {
+    "playing_style": "Confirmed XI vs Sunderland (EL, 16 Sep 2026, lost 0-1) was a 4-2-3-1: De Busser; Dijkstra, Goes, Schouten, Chávez; Clasie, Koopmeiners; Oufkir, Smit, Daal; Meerdink. Further tactical data not sourced.",
+    "principles": [
+      "academy pathway (Smit, Meerdink, Daal, Buurmeester-type sales)",
+      "develop and sell (Parrott, Mijnans, Buurmeester, Dekker sold in 2026)",
+      "returnees with Eredivisie experience (Stengs, Hoedt)"
+    ],
+    "club_character": "Stichting-structured, financially stable club; 2025/26 net profit EUR 12.2m before summer 2026 sales.",
+    "ownership": "private / foundation structure (Stichting AZ) - details not sourced",
+    "political_and_social_context": null,
+    "languages": [
+      "nl",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "sell-on model; record sale-type exits of attackers and academy midfielders, reinvested in ~9 arrivals",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": "KNVB Beker winner",
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Calvin Stengs",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Wesley Hoedt",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Andrea Natali",
+        "from": "Bayer Leverkusen",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Jari De Busser",
+        "from": "Go Ahead Eagles",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Jerolldino Bergraaf",
+        "from": "Excelsior (loan)",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Maximilian Ibrahimovic",
+        "from": "Ajax",
+        "fee_eur_m": null,
+        "position": "ST"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Troy Parrott",
+        "to": "Real Betis",
+        "fee_eur_m": 16,
+        "position": "ST"
+      },
+      {
+        "name": "Sven Mijnans",
+        "to": "PSV",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Zico Buurmeester",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Maxim Dekker",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Mayckel Lahdo",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Ibrahim Sadiq",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Jari De Busser",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Elijah Dijkstra",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wouter Goes",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Peer Koopmeiners",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Chávez",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Schouten",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jordy Clasie",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ro-Zangelo Daal",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kees Smit",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oufkir",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mexx Meerdink",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Calvin Stengs",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wesley Hoedt",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Andrea Natali",
+      "position": null,
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jerolldino Bergraaf",
+      "position": null,
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Maximilian Ibrahimovic",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alexandre Penetra",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Cup-winning side (KNVB Beker 2025/26) with European group-stage experience",
+    "Productive academy supplying starters (Smit, Meerdink, Daal)",
+    "Financially healthy: EUR 12.2m net profit in 2025/26 plus summer sales (Parrott ~EUR 16m)"
+  ],
+  "weaknesses": [
+    "Lost first-choice striker Parrott (Aug 2026); Meerdink promoted to No.9",
+    "High turnover: several starters/academy midfielders sold (Mijnans, Buurmeester, Dekker)",
+    "Only 7th in the 2025/26 Eredivisie"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "experienced No.9 to compete with/support Meerdink",
+      "reason": "Parrott sold to Real Betis in Aug 2026; Meerdink became first striker; depth behind him is Ibrahimovic (young)",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "low",
+      "profile": "young CB to replace Dekker",
+      "reason": "Maxim Dekker sold; Penetra reportedly wanted to leave; Hoedt veteran signing",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.flashscore.com/news/soccer-eredivisie-eredivisie-in-review-psv-s-winning-formula-what-went-wrong-for-ajax/fsd3AqYa/",
+    "https://www.voetbalprimeur.nl/nieuws/2136488/moedig-az-verliest-nipt-bij-europa-league-ouverture-tegen-sunderland.html",
+    "https://starting11.com/es/fixtures/sunderland-vs-az-alkmaar",
+    "https://www.nhnieuws.nl/nieuws/363491/az-begint-europese-campagne-tegen-sunderland-smit-en-oufkir-starten",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/08/az-bevestigt-vertrek-parrott-naar-betis-deze-stap-is-hem-enorm-gegund",
+    "https://www.nhnieuws.nl/nieuws/362671/az-zwaait-troy-parrott-uit-naar-real-betis-beste-twee-jaar-uit-mijn-leven",
+    "https://www.rodi.nl/alkmaar/sport/505223/transferoverzicht-az-2026-alle-inkomende-en-vertrokken-spelers-op-een-rij",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/05/de-transferzomer-van-az-bekerwinnaar-ondergaat-metamorfose",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/10/az-alkmaar-jaarrekening-nettowinst-seizoen-2025-2026",
+    "https://www.fotmob.com/teams/10229/overview/az-alkmaar",
+    "https://club.betcity.nl/voorbeschouwingen/az-alkmaar-juventus"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Squad built mainly from the confirmed XI vs Sunderland (16 Sep 2026) and summer transfer reports; first names for Chávez, Schouten and Oufkir not given in sources. Ages, contracts, shirt numbers not sourced (null). Positions of Natali and Bergraaf not sourced. Coach start date not sourced. Departure destinations for Buurmeester/Dekker/Lahdo/Sadiq not given. Parrott fee is a reported ~EUR 16m (up to 20m with bonuses). Fewer than 18 players identified. Budgets not estimated (no basis)."
+  }
+}

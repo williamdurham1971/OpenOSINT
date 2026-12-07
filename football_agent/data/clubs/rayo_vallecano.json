@@ -1,0 +1,595 @@
+{
+  "club_id": "rayo_vallecano",
+  "name": "Rayo Vallecano de Madrid",
+  "short_name": "Rayo Vallecano",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Madrid",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "8th in La Liga 2025/26 (50 pts), not in European competition in 2026/27 per sources found; small-budget club (net summer balance ~ -EUR 5m) - established top-flight mid-table.",
+    "sources": [
+      "https://lastseason.co.uk/la-liga/2025-26/",
+      "https://www.betfair.es/blog/futbol/futbol-espanol/laliga/rayo-vallecano-fichajes-plantilla-y-alineacion-ideal-para-la-temporada-202627-080826-1377.html"
+    ]
+  },
+  "head_coach": {
+    "name": "Benat San Jose",
+    "since": "2026-06",
+    "nationality": "ESP",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [],
+    "notes": "Arrived from Eibar on 18 Jun 2026 replacing Inigo Perez (to Villarreal). Formation from simuladorfutbol.com projection (low reliability)."
+  },
+  "identity": {
+    "playing_style": "Not sourced in detail this session; projections list a 4-2-3-1.",
+    "principles": [
+      "low-budget, value signings and loans",
+      "veteran core (Lejeune, Isi, Alvaro Garcia, Unai Lopez)"
+    ],
+    "club_character": "Working-class Vallecas neighbourhood club with strongly identified fanbase and small Estadio de Vallecas.",
+    "ownership": "private - Raul Martin Presa (not re-verified this session)",
+    "political_and_social_context": null,
+    "languages": [
+      "es"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Sells high-value assets (Chavarria to Chelsea ~EUR 19-22m, Nobel Mendy to Hull ~EUR 23-25m) and replaces with loans/frees; window rated 'insufficient' by VAVEL.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 8,
+    "points": 50,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 41,
+    "goals_against": 44,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Emil Audero",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Mujaid Sadick",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Adria Pedrosa",
+        "from": "Sevilla (loan)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Marash Kumbulla",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Giorgi Tsitaishvili",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Rayane Belaid",
+        "from": "Atletico Madrid",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Jozhua Vertrouwd",
+        "from": "Castellon",
+        "fee_eur_m": 1.5,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Pep Chavarria",
+        "to": "Chelsea",
+        "fee_eur_m": 19,
+        "position": "LB"
+      },
+      {
+        "name": "Nobel Mendy",
+        "to": "Hull City",
+        "fee_eur_m": 23.4,
+        "position": "CB"
+      },
+      {
+        "name": "Oscar Trejo",
+        "to": "retired",
+        "fee_eur_m": 0,
+        "position": "AM"
+      },
+      {
+        "name": "Alfonso Espino",
+        "to": "free",
+        "fee_eur_m": 0,
+        "position": "LB"
+      },
+      {
+        "name": "Abdul Mumin",
+        "to": "free",
+        "fee_eur_m": 0,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Emil Audero",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dani Cardenas",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Andrei Ratiu",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ROU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ivan Balliu",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "ALB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Florian Lejeune",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marash Kumbulla",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ALB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mujaid Sadick",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pelayo Fernandez",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jozhua Vertrouwd",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adria Pedrosa",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pathe Ciss",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Unai Lopez",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pedro Diaz",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Isi Palazon",
+      "position": "RW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 32,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jorge de Frutos",
+      "position": "RW",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alvaro Garcia",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Giorgi Tsitaishvili",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "GEO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rayane Belaid",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Randy Nteka",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alemao",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sergio Camello",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "suspended for MD15 vs Levante (not injury)"
+    }
+  ],
+  "strengths": [
+    "Experienced, cohesive core used to fighting above budget",
+    "Wide attacking depth (De Frutos, Isi, Alvaro Garcia, Tsitaishvili)",
+    "Solid 2025/26 defence: 44 conceded",
+    "Two established goalkeepers (Audero, Cardenas)"
+  ],
+  "weaknesses": [
+    "Ageing core: Lejeune 35, Balliu 34, Alvaro Garcia 34, Isi 32, Ciss 32",
+    "Lost two key defenders (Chavarria, Nobel Mendy) in summer 2026",
+    "Limited scoring: 41 goals in 2025/26",
+    "Thin budget - window judged insufficient by press"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "starting centre-back 23-28 to succeed Lejeune",
+      "reason": "Nobel Mendy sold to Hull, Mumin left; Lejeune is 35.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "attacking left-back",
+      "reason": "Chavarria sold to Chelsea; Espino left; Pedrosa is only on loan.",
+      "budget_eur_m": 4,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "10+ goal striker",
+      "reason": "Team scored 41 league goals in 2025/26; Camello suspended and options (Nteka, Alemao) not prolific per available evidence.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    }
+  ],
+  "position_benchmarks": {
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.vavel.com/es/futbol/2026/12/05/rayo-vallecano/1282328-el-rayo-vallecano-recibe-al-levante-sin-camello.html",
+    "https://www.futbolfantasy.com/laliga/noticias/150633-audero-mujaid-y-rayane-entran-en-la-lista-de-benat-san-jose",
+    "https://en.wikipedia.org/wiki/Be%C3%B1at_San_Jos%C3%A9",
+    "https://www.vavel.com/es/futbol/2026/10/27/rayo-vallecano/1277016-la-convocatoria-de-benat-san-jose-para-el-estreno-en-copa.html",
+    "https://www.vavel.com/es/futbol/2026/09/02/rayo-vallecano/1269921-el-rayo-vallecano-cierra-un-mercado-con-nota-insuficiente.html",
+    "https://news.bet365.es/es-es/article/mercado-fichajes-rayo-vallecano-altas-bajas/2026090312535751683",
+    "https://www.fichajes.com/equipo/rayo-vallecano/altas-bajas/",
+    "https://www.betfair.es/blog/futbol/futbol-espanol/laliga/rayo-vallecano-fichajes-plantilla-y-alineacion-ideal-para-la-temporada-202627-080826-1377.html",
+    "https://footypedia.org/es/fichajes-rayo-vallecano-2026-27/",
+    "https://www.rayovallecano.es/noticias/rayo-vallecano-2-levante-ud-1",
+    "https://lastseason.co.uk/la-liga/2025-26/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: 8th 50 pts 41-44; coach Benat San Jose (from Eibar, 18 Jun 2026); MD15 squad list vs Levante (VAVEL, 5 Dec 2026); summer moves (fees vary by source: Chavarria EUR 19-22m, Mendy EUR 23.4-25m - lower figures used). Not verified: W/D/L, 2025/26 European/cup results, top scorer, starting roles (all null), contracts, origin clubs of several arrivals. Rayo.es '2-1 Levante' MD15 result not confirmed as 2026/27. Ages from widely published birth dates, not individually re-verified. Budgets are estimates."
+  }
+}

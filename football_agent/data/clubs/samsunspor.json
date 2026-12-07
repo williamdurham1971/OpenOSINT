@@ -1,0 +1,672 @@
+{
+  "club_id": "samsunspor",
+  "name": "Samsunspor",
+  "short_name": "Samsunspor",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "Samsun",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "7th in Süper Lig 2025/26 (51 pts, RSSSF); reached UECL round of 16 in 2025/26 but no 2026/27 European campaign found; reported 17th (7 pts from 12) in 2026/27, so borderline 3/4.",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://turkishleague.net/super-lig",
+      "https://www.turkiyetoday.com/sports/samsunspor-keeps-european-dream-alive-with-draw-against-rayo-vallecano-3215248"
+    ]
+  },
+  "head_coach": {
+    "name": "Nenad Bjelica",
+    "since": "2026-10",
+    "nationality": "CRO",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "Signed 15 Oct 2026 until end of 2026/27 after Thorsten Fink was dismissed 12 Oct 2026."
+  },
+  "identity": {
+    "playing_style": "In 2025/26 Samsunspor finished 7th and reached the UECL round of 16 (UEFA highlighted a 'defensive masterclass' in the league phase); the 2025/26 head coach was not verified in-session. 2026/27 started poorly, leading to Thorsten Fink's dismissal on 12 Oct 2026; detailed style under Bjelica not sourced.",
+    "principles": [
+      "multinational squad with many loans out",
+      "European experience 2025/26"
+    ],
+    "club_character": "Black Sea regional club; coach changes during 2026/27 indicate pressure.",
+    "ownership": "unknown (not verified in-session)",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "unknown; several expiring contracts released summer 2026 (Zeki Yavru, Soner Gönül, Ntcham, Satka)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": 51,
+    "played": 34,
+    "won": 13,
+    "drawn": 12,
+    "lost": 9,
+    "goals_for": 46,
+    "goals_against": 45,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "europe_result": "UEFA Conference League round of 16 (lost to Rayo Vallecano); league phase 12th, play-off win 5-0 agg v Shkëndija",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Gabriele Guarino",
+        "from": "Empoli",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Antoine Sekongo",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Fatih Kaya",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Strahinja Eraković",
+        "from": "Zenit (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Zeki Yavru",
+        "to": "contract expired",
+        "fee_eur_m": 0,
+        "position": "RB"
+      },
+      {
+        "name": "Soner Gönül",
+        "to": "contract expired",
+        "fee_eur_m": 0,
+        "position": null
+      },
+      {
+        "name": "Olivier Ntcham",
+        "to": "contract expired",
+        "fee_eur_m": 0,
+        "position": "CM"
+      },
+      {
+        "name": "Lubomír Šatka",
+        "to": "contract expired",
+        "fee_eur_m": 0,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null,
+    "note": "Eight players loaned out to 30 Jun 2027 (Atoen, Ndiaye, Makoumbou, Omorowa, Borevković, Ceesay, Diabaté, Bülbül) per tr.wikipedia."
+  },
+  "squad": [
+    {
+      "name": "Okan Kocuk",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Efe Yiğit Üstün",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bilal Bayazıt",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joe Mendes",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Igor Drapiński",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": 3,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Strahinja Eraković",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "on loan from Zenit"
+    },
+    {
+      "name": "Logi Tómasson",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ISL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yunus Emre Çift",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Enes Albak",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gabriele Guarino",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Haluk Mustafa Tan",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bedirhan Çetin",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Elliot Watt",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Celil Yüksel",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Elayis Tavşan",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Samed Onur",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tanguy Coulibaly",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emre Kılınç",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "club captain (en.wikipedia 2026-27 Süper Lig)"
+    },
+    {
+      "name": "Oskar Øhlenschlæger",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yalçın Kayan",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Saikuba Jarju",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Antoine Sekongo",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jaurès Assoumou",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Afonso Sousa",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fatih Kaya",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mohamed Bayo",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GUI",
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Recent European experience (UECL R16 2025/26)",
+    "Large midfield pool"
+  ],
+  "weaknesses": [
+    "Poor 2026/27 start: reported 17th, 2-1-9, GD -16 after 12 games",
+    "Conceded 6 at Beşiktaş in week 14 (6-2)",
+    "Mid-season coaching change (Fink to Bjelica)",
+    "Only two recognised strikers in the September squad list"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "experienced, aerially strong centre-back",
+      "reason": "GD -16 after 12 games and 6 conceded at Beşiktaş; Šatka left on expiry.",
+      "budget_eur_m": 3,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "proven Süper Lig scorer",
+      "reason": "Only Fatih Kaya and Mohamed Bayo listed as forwards; Ndiaye loaned out.",
+      "budget_eur_m": 3,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "right-back cover",
+      "reason": "Zeki Yavru departed; Joe Mendes the only listed specialist.",
+      "budget_eur_m": 1,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://tr.wikipedia.org/wiki/Samsunspor_2026-27_sezonu",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig",
+    "https://www.haberler.com/spor/samsunspor-teknik-direktor-nenad-bjelica-ile-2026-20333557-haberi/",
+    "https://www.mackolik.com/futbol/haber/yeni-sezona-on-bakis-samsunspor/b320813e-722e-4211-beac-da197e7f2f9d",
+    "https://turkishleague.net/super-lig",
+    "https://www.turkiyetoday.com/sports/samsunspor-keeps-european-dream-alive-with-draw-against-rayo-vallecano-3215248",
+    "https://www.dailysabah.com/sports/football/samsunspor-await-fate-as-conference-league-play-off-draw-nears",
+    "https://www.ahaber.com.tr/spor/besiktas/2026/12/06/besiktasta-italiano-6-2lik-samsunspor-galibiyetine-ragmen-isyan-etti-vlahovicin-sakatligi-ciddi-mi"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "League record from RSSSF; European 2025/26 from UEFA/press snippets. Squad (26) from tr.wikipedia season page, snapshot dated 16 Sep 2026 — may be out of date. Nationalities partly from that page's snippet (Mendes SWE, Drapiński POL, Watt SCO), others from general record/Turkish names, not verified per player; ages null. No roles assigned (no lineup source). 2025/26 top scorer not found. Current position (17th, 7 pts/12) from turkishleague.net snapshot; date uncertain. Budgets are analyst estimates."
+  }
+}

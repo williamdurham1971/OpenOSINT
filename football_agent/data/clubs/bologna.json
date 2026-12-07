@@ -1,0 +1,613 @@
+{
+  "club_id": "bologna",
+  "name": "Bologna Football Club 1909",
+  "short_name": "Bologna",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Bologna",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight club: 8th in Serie A 2025/26 (56 pts); ~65th in early-2026/27 Sky Sport UEFA coefficient snapshot; 2026/27 European participation not verified. (2024/25 Coppa Italia winners and 2024/25 UCL participants keep it near tier 2.)",
+    "sources": [
+      "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+      "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club"
+    ]
+  },
+  "head_coach": {
+    "name": "Raffaele Palladino",
+    "since": "2026-09",
+    "nationality": "ITA",
+    "preferred_formation": "3-4-3",
+    "style_keywords": [
+      "back three",
+      "wing-backs",
+      "front three with Orsolini/Odgaard/Cambiaghi"
+    ]
+  },
+  "identity": {
+    "playing_style": "Vincenzo Italiano left in summer 2026; Domenico Tedesco coached rounds 1-4 before Raffaele Palladino took over from round 5 (contract to 2029). Palladino's official XI v Roma (early Dec 2026) was a 3-4-3: Skorupski; Darmian, Casale, Theate; Zortea, Ferguson, Pobega, Alhassane; Orsolini, Odgaard, Cambiaghi.",
+    "principles": [
+      "sell-high (Castro EUR 36m to Roma, Lucumi EUR 20.1m to Juventus, Rowe to Atalanta)",
+      "buy cheap/young or loans (Dovbyk loan, Theate loan with option)"
+    ],
+    "club_character": "Historic club, renewed ambitions under Saputo ownership after 2024 UCL qualification and 2025 Coppa Italia; 2026/27 turbulent with two coaches by round 5.",
+    "ownership": "Joey Saputo (Canadian) - general knowledge, not re-verified",
+    "political_and_social_context": null,
+    "languages": [
+      "it",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Net seller in summer 2026: EUR 86.6m in sales (TMW); 'illustrious sales, bets, few applause'.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 8,
+    "points": 56,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Riccardo Orsolini",
+      "goals": 10
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Artem Dovbyk",
+        "from": "Roma (loan)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Arthur Theate",
+        "from": "Eintracht Frankfurt (paid loan with option)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Tommaso Pobega",
+        "from": "AC Milan",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Samuel Mbangula",
+        "from": "Werder Bremen",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Amondarain",
+        "from": "Estudiantes",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Jay Enem",
+        "from": "Red Star Belgrade",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Alhassane",
+        "from": "Real Oviedo",
+        "fee_eur_m": null,
+        "position": "LWB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Santiago Castro",
+        "to": "Roma",
+        "fee_eur_m": 36.0,
+        "position": "ST"
+      },
+      {
+        "name": "Jhon Lucumi",
+        "to": "Juventus",
+        "fee_eur_m": 20.1,
+        "position": "CB"
+      },
+      {
+        "name": "Jonathan Rowe",
+        "to": "Atalanta (loan)",
+        "fee_eur_m": 5.0,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Lukasz Skorupski",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matteo Darmian",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 37,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nicolo Casale",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arthur Theate",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 26,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nadir Zortea",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "RWB"
+    },
+    {
+      "name": "Juan Miranda",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Returning from hamstring injury (Nov 2026)"
+    },
+    {
+      "name": "Emil Holm",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Injured for Bologna-Roma, 14th round (early Dec 2026)"
+    },
+    {
+      "name": "Lorenzo De Silvestri",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 38,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Injured for Bologna-Roma, 14th round (early Dec 2026)"
+    },
+    {
+      "name": "Ukko Happonen",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Injured for Bologna-Roma, 14th round (early Dec 2026)"
+    },
+    {
+      "name": "Lewis Ferguson",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tommaso Pobega",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oussama El Azzouzi",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Injured for Bologna-Roma, 14th round (early Dec 2026)"
+    },
+    {
+      "name": "Alhassane",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "LWB"
+    },
+    {
+      "name": "Jay Enem",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Injured for Bologna-Roma, 14th round (early Dec 2026)"
+    },
+    {
+      "name": "Amondarain",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Riccardo Orsolini",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jens Odgaard",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nicolo Cambiaghi",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Federico Bernardeschi",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Artem Dovbyk",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "UKR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Samuel Mbangula",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Badori",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced, settled core (Skorupski, Ferguson, Orsolini, Odgaard)",
+    "Orsolini a reliable scorer (10 league goals 2025/26 per Eurosport)",
+    "Multiple wide-forward options"
+  ],
+  "weaknesses": [
+    "Long injury list in Dec 2026 (Holm, El Azzouzi, Happonen, Enem, De Silvestri; Miranda returning)",
+    "Ageing defenders (Darmian 37, De Silvestri 38, Skorupski 35)",
+    "Lost starting striker Castro and CB Lucumi",
+    "Coaching instability (Italiano -> Tedesco -> Palladino in months)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "right-sided CB for a back three, 22-27",
+      "reason": "Lucumi sold; Darmian (37) playing as starting CB; Happonen injured; Theate only on loan.",
+      "budget_eur_m": 12,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "mobile No.9, 21-26, permanent",
+      "reason": "Castro sold to Roma; Dovbyk is a loan and was benched v Roma (Odgaard used as false 9).",
+      "budget_eur_m": 20,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "successor to Skorupski, 22-28",
+      "reason": "Skorupski is 35; no sourced successor.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.eurosport.it/calcio/serie-a/2025-2026/miglior-marcatore.shtml",
+    "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+    "https://www.tuttomercatoweb.com/serie-a/tante-cessioni-illustri-scommessa-pochi-applausi-bologna-acquisti-cessioni-ufficiali-2269498",
+    "https://www.calcioefinanza.it/2026/09/04/quanto-ha-speso-il-bologna-sul-mercato-estate-2026/",
+    "https://www.dazn.com/it-IT/news/calcio/rosa-aggiornata-bologna-2026-27-tutti-i-giocatori-ruoli-e-numeri-di-maglia/1nyawr92yy3xk194hsqej7r9x3",
+    "https://www.ilfattoquotidiano.it/2026/08/20/serie-a-2026-27-acquisti-cessioni-formazioni-tipo-squadre/8483691/3/",
+    "https://www.playermanager.info/2026/12/04/bologna-roma-le-formazioni-ufficiali-gasp-lascia-malen-in-panchina/",
+    "https://www.calciobologna.it/2026/11/16/bologna-miranda-cambiaghi-palladino-scelte-formazione/",
+    "https://www.calciobologna.it/2026/11/21/bologna-udinese-convocati-palladino-serie-a-2026-27/",
+    "https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/11/16-152635231/bologna_differenziato_per_cambiaghi_possibile_forfait_contro_l_udinese"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Coach sequence (Tedesco rounds 1-4, Palladino from round 5, to 2029) per DAZN + it.wikipedia snippet; Palladino's start month approximate. Official XI v Roma (4 Dec 2026 report) and injury list from playermanager.info. 2025/26: 8th, 56 pts; Orsolini 10 goals per Eurosport/Wikipedia (DAZN 8, Minuto91 7). Several new signings known only by surname (Alhassane, Amondarain, Enem first name Jay per report, Happonen, Badori) - age/nationality null. Bernardeschi status conflicting in sources. Fees only where sourced (TMW). Ages from public birth dates, not re-verified. Budgets estimates. [Verification 2026-12-07] 2 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

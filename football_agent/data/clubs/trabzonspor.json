@@ -1,0 +1,757 @@
+{
+  "club_id": "trabzonspor",
+  "name": "Trabzonspor AŞ",
+  "short_name": "Trabzonspor",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "Trabzon",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "3rd in Süper Lig 2025/26 (69 pts, RSSSF); 2026 Turkish Cup winners; in 2026/27 UEFA Conference League league phase. Not verified in UEFA top-20 coefficient or Deloitte top 20.",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://en.wikipedia.org/wiki/2026_Turkish_Cup_final",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase"
+    ]
+  },
+  "head_coach": {
+    "name": "Thomas Reis",
+    "since": "2026-09",
+    "nationality": "GER",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [],
+    "note": "Appointed 17 Sep 2026 after Fatih Tekke left 1 Sep (Hüseyin Çimşir caretaker). Formation from turkishleague.net predicted lineup."
+  },
+  "identity": {
+    "playing_style": "Under Thomas Reis (from 17 Sep 2026) Trabzonspor won all 9 Süper Lig matches he took charge of (27 pts, TRT Spor). Predicted shape 4-2-3-1 with Onana in goal and a target-man striker (Onuachu, 22 league goals 2025/26) plus Salah from the right.",
+    "principles": [
+      "experienced high-profile free/loan signings (Salah, Fabinho, Malinovskyi, Onana)",
+      "sells young assets for fees (Felipe Augusto to Zenit, EUR 15m)"
+    ],
+    "club_character": "Biggest club outside Istanbul; passionate regional fanbase; coach changes are frequent (Tekke out Sep 2026).",
+    "ownership": "member-owned sports club; football company Trabzonspor Sportif Yatırım (listed) — ownership detail not verified in-session",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "wage_structure": "hierarchical (Salah marquee contract incl. merchandise revenue share)",
+    "transfer_policy": "marquee veterans on free/loan plus selective fees (Aral Şimşir EUR 13m)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 3,
+    "points": 69,
+    "played": 34,
+    "won": 20,
+    "drawn": 9,
+    "lost": 5,
+    "goals_for": 61,
+    "goals_against": 39,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": "Winner (2-1 v Konyaspor, 22 May 2026)",
+    "top_scorer": {
+      "name": "Paul Onuachu",
+      "goals": 22
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Mohamed Salah",
+        "from": "Liverpool (free)",
+        "fee_eur_m": 0,
+        "position": "RW"
+      },
+      {
+        "name": "André Onana",
+        "from": "Manchester United (loan)",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Fabinho",
+        "from": "Al-Ittihad (free)",
+        "fee_eur_m": 0,
+        "position": "DM"
+      },
+      {
+        "name": "Ruslan Malinovskyi",
+        "from": "Genoa (free)",
+        "fee_eur_m": 0,
+        "position": "AM"
+      },
+      {
+        "name": "Aral Şimşir",
+        "from": "Midtjylland",
+        "fee_eur_m": 13,
+        "position": "LW"
+      },
+      {
+        "name": "Cenk Özkacar",
+        "from": "Valencia",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "John Lundstram",
+        "to": "Leicester City (free)",
+        "fee_eur_m": 0,
+        "position": "CM"
+      },
+      {
+        "name": "Felipe Augusto",
+        "to": "Zenit",
+        "fee_eur_m": 15,
+        "position": "ST"
+      },
+      {
+        "name": "Malkoçoğlu",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Oulaï",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "André Onana",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CMR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ahmet Yıldırım",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Erol Can Çolak",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Onuralp Çevikkan",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Stefan Savić",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "MNE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cenk Özkacar",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Chibuike Nwaiwu",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Samet Akaydin",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arseniy Batagov",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "reported among injured players Reis expects back gradually (Dec 2026); identification of 'Arsen' assumed"
+    },
+    {
+      "name": "Mustafa Eskihellaç",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wagner Pina",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sidny Lopes Cabral",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fabinho",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Okay Yokuşlu",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Batista Mendy",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Benjamin Bouchouari",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tim Jabol-Folcarelli",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ozan Tufan",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Melih Kabasakal",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ruslan Malinovskyi",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "UKR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ernest Muçi",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mohamed Salah",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "EGY",
+      "contract_until": 2028,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aral Şimşir",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Noah Saviolo",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ali Habeşoğlu",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cihan Çanak",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Metehan Mimaroğlu",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Paul Onuachu",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": 22,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Franculino",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "reported among injured players returning gradually (Dec 2026) if 'Franco' refers to him; unverified"
+    },
+    {
+      "name": "Umut Nayir",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Elite-profile attackers: Salah plus Onuachu (22 league goals 2025/26, joint top scorer)",
+    "Perfect domestic run under Reis: 9 wins from 9",
+    "Experienced spine added (Onana, Fabinho, Savić)",
+    "Cup holders and in European league phase"
+  ],
+  "weaknesses": [
+    "Ageing core (Salah, Fabinho, Savić, Onuachu in their 30s — ages not verified in-session)",
+    "Injuries: several players (incl. Franco/Arsen per Reis) out until around New Year",
+    "Coaching instability (third coach of the season by mid-September)"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "younger striker to succeed Onuachu, 21-26",
+      "reason": "Heavy reliance on Onuachu (36% of league goals 2025/26) and Felipe Augusto sold to Zenit.",
+      "budget_eur_m": 10,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "medium",
+      "profile": "long-term No.1",
+      "reason": "Onana is on loan from Manchester United only.",
+      "budget_eur_m": 6,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "low",
+      "profile": "box-to-box 22-27",
+      "reason": "Lundstram departed; midfield built around veterans Fabinho and Malinovskyi.",
+      "budget_eur_m": 5,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://turkishleague.net/club/trabzonspor",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Trabzonspor_season",
+    "https://www.espn.com/soccer/story/_/id/49546039/moahmed-salah-trabzonspor-liverpool-transfer-contract",
+    "https://www.aljazeera.com/sports/2026/8/5/salah-in-with-trabzonspor-as-egypt-forward-set-for-turkiye-move",
+    "https://www.newsy-today.com/trabzonspor-officially-appoints-thomas-reis/",
+    "https://www.fussballtransfers.com/verein/trabzonspor/transferuebersicht/",
+    "https://www.trtspor.com.tr/haber/futbol/trabzonspor-reis-ile-kusursuz-34416259",
+    "https://www.haber61.net/trabzonspor/thomas-reis-ten-trabzonspor-a-mujde-tam-kadro-icin-tarih-verdi/651737",
+    "https://soccernet.ng/2026/11/paul-onuachu-trabzonspor-goals-salah-reis-super-lig.html",
+    "https://www.soccernews.com/soccer-stats/turkish-super-lig/top-scorers-assists/2025-26/",
+    "https://en.wikipedia.org/wiki/2026_Turkish_Cup_final",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "League record, cup win and Onuachu's 22 goals sourced. Squad (30) from turkishleague.net via snippet; that page also lists 2026/27 scorers Salah 12, Franculino 7, Muçi 4, Saviolo 3 (not stored as 2025/26 stats). Nationalities filled only for widely documented internationals and Turkish-named players — not verified per-player in-session; ages null. Exact positions within groups partly analyst assignment. Starter roles only for Onana (predicted XI), Salah, Onuachu. Injury names 'Franco' and 'Arsen' from Reis quotes are mapped tentatively. Salah contract to 2028 inferred from 2-year deal signed Aug 2026. Some fees/dates conflict between sources (Malinovskyi date). Budgets are analyst estimates. Current league position reported as 2nd/6 pts behind Galatasaray (Dec 2026) — unverified."
+  }
+}

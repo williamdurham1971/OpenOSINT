@@ -1,0 +1,502 @@
+{
+  "club_id": "monaco",
+  "name": "AS Monaco FC",
+  "short_name": "Monaco",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Monaco",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "7th in Ligue 1 2025/26 (54 pts); UEFA lists a Monaco squad page under the 2026/27 Conference League (European competition club, not in UCL). Regular European participant in recent seasons. UEFA coefficient/revenue rank not verified.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+      "https://www.rsssf.org/tablesf/fran2026.html",
+      "https://www.uefa.com/uefaconferenceleague/clubs/50023--monaco/squad/"
+    ]
+  },
+  "head_coach": {
+    "name": "Filipe Luis",
+    "since": "2026-06",
+    "nationality": "BRA",
+    "preferred_formation": "3-4-2-1",
+    "style_keywords": [
+      "back three",
+      "wing-backs"
+    ]
+  },
+  "identity": {
+    "playing_style": "Under Filipe Luis (appointed summer 2026, contract to 2028 per ligue1.com) Monaco have mostly lined up with a back three and wing-backs (predicted XI vs Angers, Dec 2026: Hradecky; Dier, Sane, Teze; Nazinho, Zakaria, Camara, Vanderson; Minamino; Balogun, Abline), with one report of a 4-4-2 variant.",
+    "principles": [
+      "develop and sell young talent (e.g. Akliouche sold to PSG)",
+      "mix of experienced signings (Hradecky, Dier) with youth"
+    ],
+    "club_character": "Small domestic fanbase in a principality, low media pressure relative to Paris/Marseille, strong academy/resale reputation.",
+    "ownership": "Private (Rybolovlev family majority) - not re-verified in this run",
+    "political_and_social_context": null,
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Buy-to-sell: summer 2026 sale of Akliouche to PSG; signings of Matthis Abline (~EUR 25m from relegated Nantes) and Sadibou Sane (from relegated Metz); Ansu Fati made permanent.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": 54,
+    "played": 34,
+    "won": 16,
+    "drawn": 6,
+    "lost": 12,
+    "goals_for": 60,
+    "goals_against": 54,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Matthis Abline",
+        "from": "Nantes",
+        "fee_eur_m": 25,
+        "position": "ST"
+      },
+      {
+        "name": "Sadibou Sane",
+        "from": "Metz",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Ansu Fati",
+        "from": "Barcelona (loan made permanent)",
+        "fee_eur_m": null,
+        "position": "LW"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Maghnes Akliouche",
+        "to": "Paris Saint-Germain",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Thilo Kehrer",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Caio Henrique",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Lukas Hradecky",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FIN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Philipp Kohn",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Eric Dier",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sadibou Sane",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jordan Teze",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christian Mawissa",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vanderson",
+      "position": "RB",
+      "secondary_positions": [
+        "RWB"
+      ],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nazinho",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Denis Zakaria",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lamine Camara",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aleksandr Golovin",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "RUS",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out (reported early Dec 2026, unavailable vs Angers 5 Dec)"
+    },
+    {
+      "name": "Takumi Minamino",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Paris Brunner",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out (reported early Dec 2026, unavailable vs Angers 5 Dec)"
+    },
+    {
+      "name": "Ansu Fati",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out (reported early Dec 2026, unavailable vs Angers 5 Dec)"
+    },
+    {
+      "name": "Stanis Idumbo",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out (reported early Dec 2026, unavailable vs Angers 5 Dec)"
+    },
+    {
+      "name": "Folarin Balogun",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matthis Abline",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced spine signed/retained: Hradecky, Dier, Zakaria",
+    "Attacking pair Balogun-Abline",
+    "Strong recruitment/resale track record"
+  ],
+  "weaknesses": [
+    "Disappointing 2025/26 (7th, two coaching changes: Hutter left Oct 2025, Pocognoli then replaced)",
+    "Multiple attacking players injured in Dec 2026 (Golovin, Fati, Brunner, Idumbo)",
+    "Conceded 54 league goals in 2025/26"
+  ],
+  "positional_needs": [
+    {
+      "position": "AM",
+      "priority": "high",
+      "profile": "creative 10/inside forward, 20-26",
+      "reason": "Akliouche sold to PSG; Golovin, Fati, Brunner and Idumbo all reported unavailable in Dec 2026",
+      "budget_eur_m": 20,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "left wing-back for a back-three system, 21-26",
+      "reason": "Caio Henrique left; Nazinho/Mawissa rotating at LWB per Dec 2026 lineups",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "low",
+      "profile": "ball-playing CB, 22-27",
+      "reason": "Kehrer departed; Dier is the veteran of the back three, longer-term succession needed",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "AM": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "key_passes_p90": null,
+      "progressive_carries_p90": null
+    },
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "progressive_passes_p90": null
+    },
+    "LB": {
+      "crosses_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+    "https://www.rsssf.org/tablesf/fran2026.html",
+    "https://ligue1.com/en/articles/l1_article_5677-26-27-preview-11-as-monaco",
+    "https://www.footballdatabase.eu/en/club/team/8-monaco/2026-2027",
+    "https://www.uefa.com/uefaconferenceleague/clubs/50023--monaco/squad/",
+    "https://bsinews.id/en/monaco-balogun-angers-ligue-one",
+    "https://cwibc.co.id/en/monaco-angers-balogun-predicted-lineup",
+    "https://northstandca.ca/news/monaco-filipe-luis-le-havre-challenge",
+    "https://onefootball.com/en/news/monaco-fra-and-filipe-luis-aim-to-stay-unbeaten-and-go-top-against-lens-43484757",
+    "https://en.wikipedia.org/wiki/Filipe_Lu%C3%ADs",
+    "https://starting11.com/monaco/squad"
+  ],
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "2025/26 record (7th, 54 pts, 16-6-12, 60-54) from Wikipedia snippet; 2025/26 European/cup results not checked. Coach and transfers from ligue1.com preview and transfer-tracker snippets (fees may differ; Abline fee ~EUR 25m reported). Squad of 17 built from Dec 2026 predicted/reported lineups and injury notes - fewer than 18, and squad depth players (e.g. backup CBs, youth) not listed. Sources conflict on Monaco's recent results (5-2 loss vs 2-1 win vs Lens) and the Angers formation; one report has Monaco 8th in Dec 2026. Sadibou Sane nationality not sourced. Kehrer/Caio Henrique destinations unknown. Ages, contracts, stats null (not sourced). Budgets are ESTIMATES."
+  },
+  "as_of": "2026-12-07"
+}

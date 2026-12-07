@@ -1,0 +1,304 @@
+{
+  "club_id": "fc_twente",
+  "name": "FC Twente",
+  "short_name": "Twente",
+  "country": "NED",
+  "league": "Eredivisie",
+  "city": "Enschede",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "2025/26 Eredivisie 6th (Flashscore season review); not in UCL; a fixture page lists FC Thun vs FC Twente suggesting UEFA club competition in 2026/27 but competition/stage not verified. Tier 3 chosen conservatively (would be 2 if European participation confirmed). Coefficient rank not retrieved.",
+    "sources": [
+      "https://www.flashscore.com/news/soccer-eredivisie-eredivisie-in-review-psv-s-winning-formula-what-went-wrong-for-ajax/fsd3AqYa/",
+      "https://www.voetbalwedden.net/wedstrijden/fc-thun-fc-twente/opstellingen"
+    ]
+  },
+  "head_coach": {
+    "name": "John van den Brom",
+    "since": "2025-09",
+    "nationality": "NED",
+    "preferred_formation": "4-1-4-1",
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": "Van den Brom took over in Sept 2025 after Joseph Oosting's dismissal and had his contract extended to mid-2027 (Mar 2026). A betting preview for 8 Nov 2026 projected a 4-1-4-1; the match vs Ajax ended 2-2. No further sourced tactical data.",
+    "principles": [
+      "Erik ten Hag returned as technical director from 2026/27 ('we want to be a big club')",
+      "domestic-market recruitment (e.g. Go Ahead Eagles defender to replace Rots)"
+    ],
+    "club_character": "Provincial club with strong regional support; renewed ambition under technical director Erik ten Hag.",
+    "ownership": null,
+    "political_and_social_context": null,
+    "languages": [
+      "nl",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "sell high (Rots, reported EUR 12m) and buy value in Eredivisie (~EUR 1m for Go Ahead defender)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 6,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Danish defender from Go Ahead Eagles (name not in snippet)",
+        "from": "Go Ahead Eagles",
+        "fee_eur_m": 1,
+        "position": null
+      },
+      {
+        "name": "Juliën Mesbahi",
+        "from": "loan return",
+        "fee_eur_m": 0,
+        "position": null
+      }
+    ],
+    "departures": [
+      {
+        "name": "Mats Rots",
+        "to": null,
+        "fee_eur_m": 12,
+        "position": "LB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Joël Drommel",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lars Unnerstall",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bart van Rooij",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Robin Pröpper",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ruud Nijstad",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aske Adelgaard",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Taha",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wout Weghorst",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ramiz Zerrouki",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Juliën Mesbahi",
+      "position": null,
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Stable coaching (Van den Brom extended to 2027) under new technical director Erik ten Hag",
+    "Experienced Dutch defensive core (Van Rooij, Pröpper)",
+    "Held Ajax 2-2 (8 Nov 2026)"
+  ],
+  "weaknesses": [
+    "Lost Mats Rots (reported EUR 12m sale)",
+    "Sparse public squad information; depth unclear"
+  ],
+  "positional_needs": [
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "attacking full-back",
+      "reason": "Mats Rots departure (FCUpdate June 2026); replacement bought from Go Ahead Eagles for ~EUR 1m",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.flashscore.com/news/soccer-eredivisie-eredivisie-in-review-psv-s-winning-formula-what-went-wrong-for-ajax/fsd3AqYa/",
+    "https://nos.nl/artikel/2597200-ten-hag-vanaf-volgend-seizoen-technisch-directeur-bij-fc-twente",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/03/officieel-john-van-den-brom-blijft-langer-bij-fc-twente",
+    "https://www.vi.nl/nieuws/fc-twente-voegt-tristan-berghuis-toe-aan-technische-staf",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/06/ten-hag-slaat-toe-en-haalt-vervanger-voor-rots-uit-eigen-competitie",
+    "https://www.voetbalkrant.com/nederland/fc-twente/transfers",
+    "https://www.footmercato.net/club/fc-twente/tableau/",
+    "https://www.bettingodds.com/nl/nieuws/fc-twente-ajax-statistieken-opstellingen-acties-eredivisie-8-11-2026",
+    "https://www.voetbalwedden.net/wedstrijden/ado-den-haag-fc-twente/opstellingen",
+    "https://www.voetbalwedden.net/wedstrijden/fc-thun-fc-twente/opstellingen",
+    "https://starting11.com/ajax?fixture=1636379",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_FC_Twente_season"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Very limited 2026/27 squad data from snippets; squad has only 10 named players (target 18 not met). Sources conflict: Rots listed in a 12 Sep 2026 lineup page yet reported sold in June 2026; Voetbalkrant transfer list does not distinguish arrivals vs departures (Adelgaard, Zerrouki, Drommel listed) so their 2026/27 status is uncertain. Replacement defender's name and position not in snippet (position RB/LB guessed - treat as unknown). Ages/contracts null. Weghorst and Taha appear on aggregator lineup pages only. Points/goals 2025/26 not found."
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "club_id": "fiorentina",
+  "name": "ACF Fiorentina",
+  "short_name": "Fiorentina",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Florence",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "European-competition pedigree: ~16th in an early-2026/27 Sky Sport UEFA five-year club coefficient snapshot (three straight Conference League finals/semis 2022-25). Domestic form is tier-3/4 level: 15th in Serie A 2025/26 (42 pts) and in a relegation fight in Nov 2026 - tier 2 is on coefficient only.",
+    "sources": [
+      "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+      "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+      "https://www.lifestyleblog.it/blog/2026/11/udinese-fiorentina-1-0-lovric-serie-a-2026/"
+    ]
+  },
+  "head_coach": {
+    "name": "Paolo Vanoli",
+    "since": "2026-09",
+    "nationality": "ITA",
+    "preferred_formation": "4-3-3",
+    "style_keywords": [
+      "back four in Nov 2026 line-ups",
+      "three-man midfield (Ndour, Fagioli, Brescianini)"
+    ]
+  },
+  "identity": {
+    "playing_style": "After Fabio Grosso (appointed June 2026) was sacked after three matches (6-7 Sept 2026), Paolo Vanoli returned. Reported late-Nov line-ups: De Gea; Jimenez, Dragusin, Ranieri, Joao Mario; Ndour, Fagioli, Brescianini; Mastantuono, Pellegrino, Njie. Results poor: lost 1-0 at Udinese (29 Nov) in a 'scontro salvezza' with Vanoli reported 'sempre piu in bilico'.",
+    "principles": [
+      "summer 2026 'revolution': ~38 operations, >EUR 136m spent (FirenzeToday), 13 in / 25 out",
+      "sporting director Fabio Paratici"
+    ],
+    "club_character": "Big-city club with demanding fanbase; turbulent 2026/27 start (coach sacked after 3 games, reported Grosso-Paratici dressing-room dispute).",
+    "ownership": "Rocco Commisso family (US) - general knowledge, not re-verified",
+    "political_and_social_context": null,
+    "languages": [
+      "it",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Large turnover; sold Kean to Como (loan with obligation, EUR 10m + 25m bonus per FirenzeToday) and Gudmundsson to Lazio; net 2026/27 P&L impact of market -EUR 7.36m (Calcio e Finanza).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 15,
+    "points": 42,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Moise Kean",
+      "goals": 8
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Mateo Pellegrino",
+        "from": "Parma",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Wilfried Gnonto",
+        "from": "Leeds United",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Alieu Njie",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Beto",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Goncalves",
+        "from": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Marco Brescianini",
+        "from": "Atalanta (option exercised)",
+        "fee_eur_m": 10.0,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Moise Kean",
+        "to": "Como (loan with obligation)",
+        "fee_eur_m": 10.0,
+        "position": "ST"
+      },
+      {
+        "name": "Albert Gudmundsson",
+        "to": "Lazio",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Rolando Mandragora",
+        "to": "Torino",
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "David De Gea",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 36,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jimenez",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Radu Dragusin",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ROU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luca Ranieri",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Viery",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joao Mario",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cher Ndour",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nicolo Fagioli",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marco Brescianini",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Franco Mastantuono",
+      "position": "AM",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 19,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mateo Pellegrino",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alieu Njie",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wilfried Gnonto",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Beto",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Goncalves",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced goalkeeper (De Gea)",
+    "Young technical midfield/attack talents (Mastantuono, Ndour, Fagioli)",
+    "Ownership willing to spend (>EUR 136m in summer 2026)"
+  ],
+  "weaknesses": [
+    "Relegation-zone form in Nov 2026 and coaching instability (two coaches by September)",
+    "Lost top scorer Kean and creator Gudmundsson",
+    "Massive squad turnover - cohesion problem",
+    "Low goal output (striker Pellegrino new to club)"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "proven Serie A goalscorer, 24-30, immediate impact",
+      "reason": "Kean (2025/26 top scorer) sold to Como; team losing relegation six-pointers 1-0 (Udinese, 29 Nov 2026).",
+      "budget_eur_m": 20,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "experienced leader-type CB for a relegation fight",
+      "reason": "Back line largely new; no sourced statement, inference from results and turnover (25 departures).",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.eurosport.it/calcio/serie-a/2025-2026/miglior-marcatore.shtml",
+    "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+    "https://www.firenzetoday.it/sport/calcio/fiorentinca-calciomercato-acquisti-cessioni-2026.html",
+    "https://www.calcioefinanza.it/2026/09/04/quanto-ha-speso-la-fiorentina-sul-mercato-estate-2026/",
+    "https://www.fiorentinanews.com/news/162801815046/serie-a-2026-27-la-fiorentina-riparte-da-zero-mercato-addio-di-kean-e-primi-verdetti",
+    "https://tg24.sky.it/sport/2026/09/07/fiorentina-vanoli-allenatore",
+    "https://www.fantacalcio.it/news/calcio-italia/06_09_2026/grosso-esonerato-allenatore-fiorentina-497607",
+    "https://sport.sky.it/calcio/serie-a/2026/11/28/udinese-fiorentina-probabili-formazioni-13-giornata",
+    "https://www.sportpress24.com/2026/11/23/serie-a-le-formazioni-ufficiali-di-monza-fiorentina/",
+    "https://www.lifestyleblog.it/blog/2026/11/udinese-fiorentina-1-0-lovric-serie-a-2026/",
+    "https://www.livescore.com/en/news/football/serie-a/serie-a-udinese-1-0-fiorentina-finally-a-first-home-win-football-italia/",
+    "https://www.settecalcio.it/serie-a-affari-ufficiali-tutti-gli-arrivi-e-le-partenze/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Verified: coach change Grosso->Vanoli (7 Sept 2026), Kean/Gudmundsson/Mandragora departures, Pellegrino/Gnonto/Njie/Beto arrivals, 1-0 loss at Udinese 29 Nov 2026. 2025/26: 15th, 42 pts; top scorer Kean 8 per Eurosport (7 per Sky). Squad only 15 players (below 18 target) - limited to names in Nov 2026 line-ups; first names/identities of 'Jimenez', 'Viery', 'Joao Mario', 'Njie', 'Goncalves' not confirmed, so age/nationality null except where unambiguous. Pre-2026 players (Dodo, Parisi, Comuzzo, Gosens, Fazzini, Pongracic, Kean) deliberately excluded as current status unverified. Fees mostly unsourced. Current league position not sourced (described as relegation fight). Ages from public birth dates, not re-verified. Budgets estimates."
+  }
+}

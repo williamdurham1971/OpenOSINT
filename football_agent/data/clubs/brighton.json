@@ -1,0 +1,566 @@
+{
+  "club_id": "brighton",
+  "name": "Brighton & Hove Albion FC",
+  "short_name": "Brighton",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Brighton and Hove",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "Finished 8th in 2025/26 (53 pts) and qualified for the 2026/27 UEFA Conference League; established top-flight club with a data-led buy-to-sell model.",
+    "sources": [
+      "https://www.nbcsports.com/premier-league-table-2025-26-season-standings",
+      "https://www.11v11.com/matches/brighton-and-hove-albion-v-manchester-united-24-may-2026-393459/"
+    ]
+  },
+  "head_coach": {
+    "name": "Fabian Hurzeler",
+    "since": "2024-06",
+    "nationality": "GER",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "possession",
+      "back-four build-up",
+      "young high-resale players"
+    ]
+  },
+  "identity": {
+    "playing_style": "Nov 2026 predicted XIs (Sports Mole) show Hurzeler's 4-2-3-1: Gross and Chema Andres in the pivot, Ayari at 10, Gomez and De Cuyper wide, Kostoulas up front. Beat Man City 1-0 in early Nov 2026.",
+    "principles": [
+      "buy smart, sell well (data-led recruitment, high resale)",
+      "young signings from smaller leagues (Yohanna from AIK)"
+    ],
+    "club_character": "Data-driven, stable club; competing in Europe (Conference League) in 2026/27.",
+    "ownership": "Private: Tony Bloom (majority owner).",
+    "political_and_social_context": null,
+    "languages": [
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Buy-to-sell; sold Van Hecke to Tottenham (~EUR 60m) in June 2026.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 8,
+    "points": 53,
+    "played": 38,
+    "won": 14,
+    "drawn": 11,
+    "lost": 13,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Luka Vuskovic",
+        "from": "Tottenham Hotspur",
+        "fee_eur_m": 53.0,
+        "position": "CB"
+      },
+      {
+        "name": "Zadok Yohanna",
+        "from": "AIK",
+        "fee_eur_m": 28.0,
+        "position": "LW"
+      },
+      {
+        "name": "Pascal Struijk",
+        "from": "Leeds United",
+        "fee_eur_m": 23.0,
+        "position": "CB"
+      },
+      {
+        "name": "Costinha",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Danny Welbeck",
+        "from": "Chelsea (per one transfer list; ~EUR 5.85m)",
+        "fee_eur_m": 5.85,
+        "position": "ST"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Jan Paul van Hecke",
+        "to": "Tottenham Hotspur",
+        "fee_eur_m": 60.0,
+        "position": "CB"
+      },
+      {
+        "name": "Jeremy Sarmiento",
+        "to": "Middlesbrough",
+        "fee_eur_m": 3.5,
+        "position": "LW"
+      },
+      {
+        "name": "Joel Veltman",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Adam Webster",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Solly March",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "James Milner",
+        "to": "retired",
+        "fee_eur_m": 0,
+        "position": "CM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Bart Verbruggen",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ferdi Kadioglu",
+      "position": "RB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Costinha",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luka Vuskovic",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lewis Dunk",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Olivier Boscagli",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pascal Struijk",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pascal Gross",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Chema Andres",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jack Hinshelwood",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Diego Gomez",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yasin Ayari",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Maxim De Cuyper",
+      "position": "LW",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kaoru Mitoma",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yankuba Minteh",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Georginio Rutter",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Stefanos Tzimas",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Charalampos Kostoulas",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Danny Welbeck",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Zadok Yohanna",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Femi Azeez",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Stable coaching and recruitment model; European qualification in 2025/26.",
+    "Young, high-value players (Vuskovic, Baleba, Kostoulas, Yohanna).",
+    "Good early-season results (beat Man City 1-0 in Nov 2026)."
+  ],
+  "weaknesses": [
+    "Lost Van Hecke (starting CB) and veterans Milner, Veltman, Webster, March.",
+    "Lost 3-0 to Man United on final day of 2025/26, finishing only 8th.",
+    "Fitness doubts over Kadioglu in Nov 2026."
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "established Premier League goalscorer, 23-28",
+      "reason": "Front line relies on young Kostoulas with veteran Welbeck as backup; no sourced proven high-volume scorer.",
+      "budget_eur_m": 35,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "right-back depth",
+      "reason": "Veltman departed; Kadioglu's fitness in doubt in Nov 2026 with Costinha the alternative.",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.nbcsports.com/premier-league-table-2025-26-season-standings",
+    "https://www.11v11.com/matches/brighton-and-hove-albion-v-manchester-united-24-may-2026-393459/",
+    "https://www.squawka.com/en/transfers/brighton/",
+    "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/transfer-talk/feature/brighton--hove-albion-summer-transfers-all-confirmed-ins-and-outs-for-2026_599174.html",
+    "https://www.espn.com/soccer/story/_/id/49356655/luka-vuskovic-signs-brighton-tottenham",
+    "https://foot-africa.com/en/team/brighton/transfers/",
+    "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/chema-andres-femi-azeez-brightons-dream-starting-xi-now-the-transfer-window-has-closed-8954992",
+    "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/predicted-lineups/will-kadioglu-be-ready-predicted-brighton-xi-vs-brentford_608634.html",
+    "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-brighton-injury-suspension-list-predicted-xis_609499.html",
+    "https://www.aljazeera.com/sports/2026/8/25/carlos-baleba-joins-manchester-united-in-transfer-from-brighton"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Snippets only. 2025/26 table line (8th, 53 pts, 14-11-13, GD +6) sourced. Arrivals partially sourced (Squawka says 11 signings, 19 departures; not all listed). Squad = Nov 2026 predicted XIs + transfer lists; Baleba, Hinshelwood, Mitoma, Minteh, Rutter, Tzimas, Azeez included from 2026 preseason/transfer articles but their current status is not verified. Hurzeler start date from prior knowledge (June 2024). Ages/nationalities/contracts null. Fees GBP->EUR ~1.15. Budgets are estimates. [Verification 2026-12-07] Removed Carlos Baleba from squad: sold to Manchester United 25 Aug 2026."
+  }
+}

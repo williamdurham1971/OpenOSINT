@@ -1,0 +1,568 @@
+{
+  "club_id": "osasuna",
+  "name": "Club Atletico Osasuna",
+  "short_name": "Osasuna",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Pamplona",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "17th in La Liga 2025/26 (42 pts), one place above relegation; eighth consecutive top-flight season in 2026/27 (EFE/Infobae); no European football. Established top-flight club with modest budget.",
+    "sources": [
+      "https://lastseason.co.uk/la-liga/2025-26/",
+      "https://www.infobae.com/america/agencias/2026/08/09/osasuna-cambia-de-tecnico-y-mantiene-el-bloque-en-su-octava-campana-seguida-en-primera/"
+    ]
+  },
+  "head_coach": {
+    "name": "Jagoba Arrasate",
+    "since": "2026-10",
+    "nationality": "ESP",
+    "preferred_formation": "4-3-3",
+    "style_keywords": [
+      "intense pressing",
+      "direct, crossing-based attack",
+      "aerial target striker (Budimir)"
+    ],
+    "notes": "Returned 12 Oct 2026 (contract to 30 Jun 2029) after Luis Miguel Ramis was sacked after 8 league games (4 defeats in last 5). Previously coached Osasuna 2018-2024. Formation inferred from MD15 XI (back four, Torro-Moncayola-Aimar midfield, front three) - style keywords are a general characterisation not match-data verified."
+  },
+  "identity": {
+    "playing_style": "Under Arrasate (MD15 vs Elche): Herrera; Rosier, Catena, Boyomo, Diego Rico; Torro, Moncayola, Aimar Oroz; Ruben Garcia, Budimir, Raul Moro - wide play feeding target man Budimir.",
+    "principles": [
+      "Navarrese/Tajonar academy core (Moncayola, Aimar, Iker Munoz)",
+      "sell top asset (Victor Munoz, EUR 40m) and reinvest modestly",
+      "continuity of block"
+    ],
+    "club_character": "Member-owned club with intense El Sadar atmosphere and strong regional identity; survival-focused.",
+    "ownership": "member-owned (socios) - one of few Spanish clubs not a SAD (not re-verified this session)",
+    "political_and_social_context": null,
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Discreet market: 4 arrivals for ~EUR 8m (Dubasin EUR 4m from Sporting Gijon, Rockson, Diego Rico, Del Castillo); Victor Munoz sold for EUR 40m.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 17,
+    "points": 42,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 44,
+    "goals_against": 50,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": "Round of 16 (lost to Real Sociedad on penalties)",
+    "top_scorer": {
+      "name": "Ante Budimir",
+      "goals": 16
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Jonathan Dubasin",
+        "from": "Sporting Gijon",
+        "fee_eur_m": 4,
+        "position": "FW"
+      },
+      {
+        "name": "Rockson",
+        "from": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Diego Rico",
+        "from": "Getafe (free)",
+        "fee_eur_m": 0,
+        "position": "LB"
+      },
+      {
+        "name": "Romain Del Castillo",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RW"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Victor Munoz",
+        "to": null,
+        "fee_eur_m": 40,
+        "position": "LW"
+      },
+      {
+        "name": "Javi Galan",
+        "to": "Celta Vigo (free)",
+        "fee_eur_m": 0,
+        "position": "LB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Sergio Herrera",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aitor Fernandez",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed as out for MD16 (ComunioMagazine, Dec 2026) - nature not sourced"
+    },
+    {
+      "name": "Valentin Rosier",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alejandro Catena",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Enzo Boyomo",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "CMR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jorge Herrando",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Diego Rico",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Abel Bretones",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "doubtful for MD16 (ComunioMagazine)"
+    },
+    {
+      "name": "Lucas Torro",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jon Moncayola",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Iker Munoz",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aimar Oroz",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Moi Gomez",
+      "position": "LW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 32,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ruben Garcia",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 33,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Raul Moro",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Romain Del Castillo",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jonathan Dubasin",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "FW"
+    },
+    {
+      "name": "Ante Budimir",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Raul Garcia de Haro",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yeboah",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "doubtful for MD16 (ComunioMagazine)",
+      "position_source_label": "FW"
+    },
+    {
+      "name": "Rockson",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Proven target striker Budimir (16 league goals 2025/26)",
+    "Experienced, settled spine (Herrera, Catena, Torro, Moncayola)",
+    "Coach returning with deep knowledge of the club",
+    "Strong home atmosphere"
+  ],
+  "weaknesses": [
+    "Ageing core: Budimir 35, Aitor 35, Rosier 33, Ruben Garcia 33, Catena 32",
+    "Lost main creative/1v1 asset Victor Munoz",
+    "Narrow survival in 2025/26 (17th) and poor start to 2026/27 costing coach his job",
+    "Limited budget"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "younger centre-forward to succeed Budimir, 22-27",
+      "reason": "Budimir is 35 and the main goal source; only Raul Garcia as a natural alternative.",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "direct dribbling winger",
+      "reason": "Victor Munoz sold for EUR 40m; Ruben Garcia 33 and Moi Gomez 32.",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "right-back 22-27",
+      "reason": "Rosier 33 is the only established right-back in sourced line-ups.",
+      "budget_eur_m": 3,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/en-directo-sigue-el-osasuna-elche-en-el-sadar/",
+    "https://www.comuniate.com/noticias/38516/alineaciones-confirmadas-del-osasuna-racing-de-la-jornada-9",
+    "https://www.comuniate.com/noticias/38917/alineaciones-confirmadas-del-osasuna-athletic-club-de-la-jornada-12",
+    "https://www.futbolfantasy.com/copa-del-rey/noticias/156125-arrasate-confirma-a-rafa-del-castillo-catena-y-herrando-y-habla-de-mauro-rico-rosier-boyomo-y",
+    "https://magazine.comunio.es/jornada-16-alineaciones-probables-del-real-madrid-osasuna/",
+    "https://www.flashscore.com/news/soccer-laliga-osasuna-sack-head-coach-ramis-and-replace-him-with-former-manager-arrasate/2F5VOI3c/",
+    "https://www.elgoldigital.com/futbol/osasuna/arrasate-osasuna-regreso-2029-ramis-destituido-laliga-2026/",
+    "https://en.wikipedia.org/wiki/Jagoba_Arrasate",
+    "https://www.infobae.com/america/agencias/2026/08/09/osasuna-cambia-de-tecnico-y-mantiene-el-bloque-en-su-octava-campana-seguida-en-primera/",
+    "https://navarra.okdiario.com/articulo/osasuna/cuatro-caras-nuevas-osasuna-seis-salidas-que-cambian-plantilla-luis-miguel-ramis/20260902095537658693.html",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_CA_Osasuna_season",
+    "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/jagoba-arrasate-asume-cruda-realidad-osasuna-avisa-copa-rey-20261028_3464411.html",
+    "https://lastseason.co.uk/la-liga/2025-26/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: 17th 42 pts 44-50; Budimir 16 league / 18 total goals 2025/26 (Wikipedia); Copa exit to Real Sociedad on penalties; Ramis sacked and Arrasate appointed 12 Oct 2026; summer moves (OKDiario/EFE); XIs for MD9, MD12, MD15. Not verified: W/D/L, current league position, top assister, contracts, Victor Munoz destination, origin of Rockson/Del Castillo, full names/ages of Yeboah, Rockson, Dubasin nationality. Ages from widely published birth dates, not individually re-verified. Budgets are estimates. [Verification 2026-12-07] 2 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

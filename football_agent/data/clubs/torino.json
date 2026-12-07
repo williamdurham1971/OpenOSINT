@@ -1,0 +1,635 @@
+{
+  "club_id": "torino",
+  "name": "Torino Football Club",
+  "short_name": "Torino",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Turin",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight mid-table: 12th in Serie A 2025/26 (45 pts); no European competition 2026/27; not in Sky Sport UEFA coefficient top-60 snapshot or Deloitte top 20.",
+    "sources": [
+      "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+      "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club"
+    ]
+  },
+  "head_coach": {
+    "name": "Ignazio Abate",
+    "since": "2026-07",
+    "nationality": "ITA",
+    "preferred_formation": "4-4-2",
+    "style_keywords": [
+      "4-4-2",
+      "two strikers (Adams, Simeone)",
+      "first Serie A job after Juve Stabia (Serie B)"
+    ]
+  },
+  "identity": {
+    "playing_style": "Abate, appointed July 2026 on a two-year deal after a strong Serie B season at Juve Stabia, sets up in a 4-4-2 per the Sky Sport line-up for Genoa-Torino (6 Dec 2026): Perri; Patterson, Coco, Comuzzo, Gineitis; Vlasic, Mandragora, Casadei, Fortini; Adams, Simeone.",
+    "principles": [
+      "returning sporting director Gianluca Petrachi ran the summer market",
+      "many loans and option buys (Comuzzo, Oristanio loans)",
+      "free-transfer exits of veterans"
+    ],
+    "club_character": "Historic club (Grande Torino), Derby della Mole rivalry with Juventus; long-standing fan tension with president Urbano Cairo (general knowledge).",
+    "ownership": "Urbano Cairo (Cairo Communication) - general knowledge, not re-verified",
+    "political_and_social_context": null,
+    "languages": [
+      "it"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Last-day activity 'raised Petrachi's grade' (TMW); combination of loans, option buys and veteran releases.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 12,
+    "points": 45,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Giovanni Simeone",
+      "goals": 11
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Rolando Mandragora",
+        "from": "Fiorentina",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Alessandro Comuzzo",
+        "from": "Fiorentina (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Kian Fitz-Jim",
+        "from": "Ajax",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Oristanio",
+        "from": "Venezia (loan)",
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Mascardi",
+        "from": "Spezia",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Belghali",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Patterson",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Braganca",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Sebastian Walukiewicz",
+        "to": "Sassuolo",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Vanja Milinkovic-Savic",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Valentino Lazaro",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Guillermo Maripan",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Adrien Tameze",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Demba Seck",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Perri",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Franco Israel",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "URU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Listed absent (Betora, early Dec 2026); details not sourced"
+    },
+    {
+      "name": "Patterson",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Saul Coco",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "EQG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alessandro Comuzzo",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ardian Ismajli",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "ALB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Low-grade left adductor strain + right-hand fracture; expected back ~15 Dec 2026 / second half of Dec"
+    },
+    {
+      "name": "Ricardo Rodriguez",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Hamstring tendon lesion (early Dec 2026), doubtful"
+    },
+    {
+      "name": "Cristiano Biraghi",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Listed absent by Betora only (unconfirmed)"
+    },
+    {
+      "name": "Belghali",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Right-knee inflammation, back in group training early Dec 2026"
+    },
+    {
+      "name": "Gvidas Gineitis",
+      "position": "LB",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 22,
+      "nationality": "LTU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rolando Mandragora",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cesare Casadei",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ché Adams",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Giovanni Simeone",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nikola Vlasic",
+      "position": "AM",
+      "secondary_positions": [
+        "LM"
+      ],
+      "age": 29,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fortini",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "LM"
+    },
+    {
+      "name": "Kian Fitz-Jim",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oristanio",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tino Anjorin",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kulenovic",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Braganca",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cacciamani",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Listed absent (Betora, early Dec 2026)"
+    }
+  ],
+  "strengths": [
+    "Experienced strike pair (Simeone, Adams)",
+    "Serie A-experienced midfield (Mandragora, Vlasic, Casadei)",
+    "Young CB with upside (Comuzzo, on loan)"
+  ],
+  "weaknesses": [
+    "Defensive injuries in Dec 2026 (Ismajli, Rodriguez, Israel, Belghali)",
+    "Ageing full-back options (Rodriguez 34, Biraghi 34)",
+    "Rookie Serie A coach",
+    "Many loans - limited asset ownership"
+  ],
+  "positional_needs": [
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "natural left-back, 22-27",
+      "reason": "Rodriguez (34) has a hamstring tendon lesion and midfielder Gineitis is being used at LB in the Sky line-up.",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "permanent starting CB",
+      "reason": "Walukiewicz and Maripan left; Comuzzo only on loan; Ismajli injured.",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "established No.1",
+      "reason": "Milinkovic-Savic left; Israel listed absent; current starter 'Perri' identity unverified.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.eurosport.it/calcio/serie-a/2025-2026/miglior-marcatore.shtml",
+    "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+    "https://www.tuttomercatoweb.com/serie-a/alza-voto-petrachi-torino-acquisti-cessioni-ufficiali-2269573",
+    "https://www.toronews.net/calcio-mercato/torino-2026-2027-il-tabellone-definitivo-del-calciomercato-estivo/",
+    "https://www.ilfattoquotidiano.it/2026/08/20/serie-a-2026-27-acquisti-cessioni-formazioni-tipo-squadre/8483691/18/",
+    "https://sport.sky.it/calcio/serie-a/2026/12/05/genoa-torino-probabili-formazioni-14-giornata",
+    "https://www.dazn.com/it-IT/news/calcio/serie-a-indisponibili-squalificati-infortunati-di-tutte-le-squadre/ryouu8fhspj51gyx6liaijx2g",
+    "https://www.fantacalcio-online.com/it/infortunati-serie-a",
+    "https://betora.app/it/squadra/torino/infortunati"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Coach Abate (July 2026, 2-yr) per it.wikipedia snippet + TMW. Line-up from Sky Sport pre-match (6 Dec 2026, labelled official in headline but pre-kickoff). Transfer list: sources disagree on loans vs permanent and on some names (Simeone/Anjorin/Kulenovic described as option buys - 2025/26 loanees; Marianucci/Njie in some versions) - fees all null. Several players known only by surname (Perri, Patterson, Belghali, Fortini, Oristanio, Kulenovic, Braganca, Cacciamani, Mascardi) - age/nationality null where uncertain. 2025/26: 12th, 45 pts; top scorer Simeone 11 per Eurosport (other sources say Vlasic 8; DAZN lists Simeone at another club) - low confidence. Ages from public birth dates, not re-verified. Budgets estimates. [Verification 2026-12-07] 1 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

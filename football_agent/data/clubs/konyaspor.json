@@ -1,0 +1,729 @@
+{
+  "club_id": "konyaspor",
+  "name": "Konyaspor",
+  "short_name": "Konyaspor",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "Konya",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "9th in Süper Lig 2025/26 (40 pts, RSSSF) and 2026 Turkish Cup runner-up (lost 2-1 to Trabzonspor); no 2026/27 European campaign found; 14th (14 pts from 14) in 2026/27.",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://en.wikipedia.org/wiki/2026_Turkish_Cup_final",
+      "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig"
+    ]
+  },
+  "head_coach": {
+    "name": "İlhan Palut",
+    "since": "2026-02",
+    "nationality": "TUR",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "In post since 6 Feb 2026 per tr.wikipedia season page; assistants Osman Demir and Steven Caulker."
+  },
+  "identity": {
+    "playing_style": "Not sourced in-session beyond results: cup finalists in 2025/26 under Palut; 14th after 14 games in 2026/27.",
+    "principles": [
+      "loan returns and free/expiring-contract churn",
+      "Palut publicly pushes for reinforcements"
+    ],
+    "club_character": "Anatolian club with a strong regional fanbase (general description, not sourced in-session).",
+    "ownership": "unknown (not verified in-session)",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "budget-conscious; expiring contracts not renewed (Bazoer, Marco), Jevtović left over wage terms",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 9,
+    "points": 40,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": "Runner-up (lost 2-1 to Trabzonspor, 22 May 2026)",
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Chidozie Awaziem",
+        "from": "Nantes",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Arthur Masuaku",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Utku Eriş",
+        "from": "loan return",
+        "fee_eur_m": 0,
+        "position": null
+      },
+      {
+        "name": "Rıdvan Dönmez",
+        "from": "loan return",
+        "fee_eur_m": 0,
+        "position": null
+      },
+      {
+        "name": "Ahmet Daş",
+        "from": "loan return",
+        "fee_eur_m": 0,
+        "position": null
+      },
+      {
+        "name": "Metehan Mert",
+        "from": "loan return",
+        "fee_eur_m": 0,
+        "position": null
+      }
+    ],
+    "departures": [
+      {
+        "name": "Riechedly Bazoer",
+        "to": "contract expired",
+        "fee_eur_m": 0,
+        "position": "DM"
+      },
+      {
+        "name": "Marco (surname not given)",
+        "to": "contract expired",
+        "fee_eur_m": 0,
+        "position": null
+      },
+      {
+        "name": "Marko Jevtović",
+        "to": "left (no agreement on wages)",
+        "fee_eur_m": 0,
+        "position": "DM"
+      },
+      {
+        "name": "Adama",
+        "to": "loan ended",
+        "fee_eur_m": 0,
+        "position": null
+      },
+      {
+        "name": "Nagalo",
+        "to": "loan ended",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "Kazım",
+        "to": "loan ended",
+        "fee_eur_m": 0,
+        "position": null
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Deniz Ertaş",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bahadır Güngördü",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 13,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Egemen Aydın",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 29,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adil Demirbağ",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "captain"
+    },
+    {
+      "name": "Uğurcan Yazğılı",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rayyan Baniya",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 22,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yhoan Andzouana",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 23,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arif Boşluk",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 24,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Da Mata",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 41,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ahmet Oğuz",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed only in Wikipedia squad template, not main season page"
+    },
+    {
+      "name": "Chidozie Awaziem",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": 15,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed only in Wikipedia squad template, not main season page"
+    },
+    {
+      "name": "Arthur Masuaku",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "COD",
+      "contract_until": null,
+      "shirt_no": 26,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed only in Wikipedia squad template, not main season page"
+    },
+    {
+      "name": "Deniz Türüç",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "vice-captain"
+    },
+    {
+      "name": "Enis Bardhi",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "MKD",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Berkan Kutlu",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Esat Buğa",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 30,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sander Svendsen",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NOR",
+      "contract_until": null,
+      "shirt_no": 32,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "Palut said in July 2026 a new club was being sought for him; may have left"
+    },
+    {
+      "name": "Morten Bjørlo",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NOR",
+      "contract_until": null,
+      "shirt_no": 42,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Melih İbrahimoğlu",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 77,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emir Bars",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 45,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed only in Wikipedia squad template, not main season page"
+    },
+    {
+      "name": "Rajmund Tóth",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "HUN",
+      "contract_until": null,
+      "shirt_no": 66,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "listed only in Wikipedia squad template, not main season page"
+    },
+    {
+      "name": "Tunahan Taşçı",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Diogo Gonçalves",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ebrima Colley",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GAM",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "note": "on loan from Young Boys"
+    },
+    {
+      "name": "Eren Yağmur",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 27,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jackson Muleka",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "COD",
+      "contract_until": null,
+      "shirt_no": 40,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Blaž Kramer",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SVN",
+      "contract_until": null,
+      "shirt_no": 99,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Cup-final experience (2026 runner-up)",
+    "Experienced Süper Lig attackers/creators (Bardhi, Türüç, Muleka)",
+    "Defensive additions Awaziem and Masuaku"
+  ],
+  "weaknesses": [
+    "Lower-half 2026/27 form (14th, 14 pts from 14)",
+    "Midfield depth reduced (Bazoer, Jevtović left)",
+    "Palut repeatedly asking for reinforcements (Dec 2026)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "starting centre-back",
+      "reason": "Palut named a stopper among five summer targets (July 2026); Nagalo loan ended.",
+      "budget_eur_m": 2,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "DM",
+      "priority": "high",
+      "profile": "defensive midfielder",
+      "reason": "Bazoer (contract end) and Jevtović (wage dispute) both left; Palut asked for a midfielder.",
+      "budget_eur_m": 2,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "two wingers requested",
+      "reason": "Palut publicly asked for two wingers (July 2026) and reiterated transfer needs in Dec 2026.",
+      "budget_eur_m": 2,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LB",
+      "priority": "low",
+      "profile": "left-back",
+      "reason": "Requested by Palut in July 2026; Masuaku since added.",
+      "budget_eur_m": 1,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://tr.wikipedia.org/wiki/Konyaspor_2026-27_sezonu",
+    "https://tr.wikipedia.org/wiki/%C5%9Eablon:Konyaspor_kadrosu",
+    "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig",
+    "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig_transferleri",
+    "https://en.wikipedia.org/wiki/2026_Turkish_Cup_final",
+    "https://pusulahaber.com.tr/konyasporda-ilhan-palut-transfer-istiyor-1841826h.htm",
+    "https://konyagundem.com/spor/ilhan-paluttan-transfer-aciklamasi-67136h",
+    "https://merhabahaber.com/galibiyet-geldi-sira-transferde-1955382h.htm",
+    "https://m.dongqiudi.com/en/news/50003635"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "League position/points 2025/26 from RSSSF; W/D/L and goals not retrieved. Cup final from Wikipedia. Squad (27) from tr.wikipedia season page plus squad template (shirt numbers from main page where they conflict); Jevtović excluded as reported departed. Nationalities for known internationals/Turkish names, not verified per player; ages null; no roles assigned. Positional needs grounded in Palut's July 2026 public statement. Felipe Augusto EUR 15m row on transfers page attributed to Konyaspor is ambiguous and omitted (he went to Zenit from Trabzonspor). Budgets are analyst estimates."
+  }
+}

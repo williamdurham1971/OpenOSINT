@@ -1,0 +1,672 @@
+{
+  "club_id": "bayer_leverkusen",
+  "name": "Bayer 04 Leverkusen",
+  "short_name": "Leverkusen",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Leverkusen",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 1,
+    "basis": "UEFA 5-year club coefficient: 9th (104.000) in a 90min.de snapshot dated 27 Feb 2026 (another undated 90min snapshot: 11th, 91.000) - i.e. top-20; 2023/24 Bundesliga champions; 2025/26 Bundesliga 6th and UCL round of 16. Playing Europa League (not UCL) in 2026/27, so tier 1 is on coefficient basis only.",
+    "sources": [
+      "https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft",
+      "https://www.bayer04.de/en-us/news/bundesliga/werkself-finish-bundesliga-in-sixth-place-after-1-1-draw-with-hamburg"
+    ]
+  },
+  "competitions_2026_27": "UEFA Europa League (qualified as Bundesliga 6th); played Dinamo Zagreb in league phase (Nov 2026) per ysscores report",
+  "head_coach": {
+    "name": "Carles Martinez Novell",
+    "since": "2026-07",
+    "nationality": "ESP",
+    "preferred_formation": "4-3-3 / 4-2-3-1",
+    "style_keywords": [
+      "back four",
+      "possession",
+      "young attacking squad"
+    ],
+    "contract_until": 2028,
+    "previous_club": "Toulouse (9th in Ligue 1 2025/26)"
+  },
+  "identity": {
+    "playing_style": "Under Martinez (from July 2026) Leverkusen switched to a back four (4-2-3-1 most used per Squawka; 4-3-3 predicted by bulinews) after the Alonso/Hjulmand three-at-the-back era. Squad described as young and scoring freely; Patrik Schick started 2026/27 with 8 goals in 9 Bundesliga games (bundesliga.com).",
+    "principles": [
+      "buy-to-sell: major sales each summer (Wirtz, Frimpong, Tah 2025; Hincapie, Grimaldo, Alajbegovic 2026)",
+      "recruit young high-upside players (Maza, Moreira, Kofane, Doue)"
+    ],
+    "club_character": "Works club owned by Bayer AG; small stadium (BayArena) and modest fanbase relative to status; high expectations since 2023/24 unbeaten double. Third head coach since Xabi Alonso left in May 2025.",
+    "ownership": "Bayer 04 Leverkusen Fussball GmbH, wholly owned by Bayer AG (works-team exemption from 50+1)",
+    "political_and_social_context": null,
+    "languages": [
+      "de",
+      "es",
+      "en",
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "sell stars at peak, reinvest in young talent; fees per footmercato: Hincapie sale ~EUR 49m, Doue purchase ~EUR 30m",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 6,
+    "points": 59,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Round of 16 (eliminated by Arsenal)",
+    "domestic_cup": "DFB-Pokal semi-final (per chairman statement; opponent not verified)",
+    "top_scorer": {
+      "name": "Patrik Schick",
+      "goals": 16,
+      "note": "FotMob figure, data possibly through 2 May 2026 only"
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    },
+    "coach_changes": "Kasper Hjulmand (replaced Erik ten Hag early season) dismissed early June 2026"
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Guela Doue",
+        "from": null,
+        "fee_eur_m": 30,
+        "position": "RB"
+      },
+      {
+        "name": "Moussa Diaby",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Facundo Medina",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Miguel Gutierrez",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Afonso Moreira",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Luca Erlein",
+        "from": "Hoffenheim II",
+        "fee_eur_m": 2,
+        "position": null
+      },
+      {
+        "name": "Aleksa Damjanovic",
+        "from": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Kennet Eichhorn",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Mark Flekken",
+        "from": "Brentford",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "may be a 2025 signing; window not verified"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Piero Hincapie",
+        "to": null,
+        "fee_eur_m": 49,
+        "position": "CB"
+      },
+      {
+        "name": "Alejandro Grimaldo",
+        "to": "Atletico Madrid",
+        "fee_eur_m": 22,
+        "position": "LB"
+      },
+      {
+        "name": "Kerim Alajbegovic",
+        "to": "Juventus",
+        "fee_eur_m": 32,
+        "position": "AM"
+      },
+      {
+        "name": "Exequiel Palacios",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Alejo Sarco",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Ernest Poku",
+        "to": "Besiktas (loan)",
+        "fee_eur_m": null,
+        "position": "RW"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Mark Flekken",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Janis Blaswich",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Niklas Lomb",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jarell Quansah",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Edmond Tapsoba",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "BFA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Facundo Medina",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 27,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Loic Bade",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Miguel Gutierrez",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lucas Vazquez",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Guela Doue",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Robert Andrich",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "calf muscle injury (Nov 2026), expected out until early January 2027"
+    },
+    {
+      "name": "Ezequiel Fernandez",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aleix Garcia",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Malik Tillman",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ibrahim Maza",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Eliesse Ben Seghir",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Montrell Culbreath",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Moussa Diaby",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Afonso Moreira",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nathan Tella",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Martin Terrier",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "absent for 5 Dec 2026 v Gladbach (Sportsmole preview); nature/duration unknown"
+    },
+    {
+      "name": "Christian Kofane",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "CMR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Patrik Schick",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "CZE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "In-form centre-forward: Schick 8 goals in first 9 Bundesliga games of 2026/27 and ~16 in 2025/26",
+    "Deep, young attacking pool (Maza, Moreira, Diaby, Tillman, Ben Seghir, Kofane)",
+    "Experienced centre-back group (Tapsoba, Quansah, Medina, Bade)",
+    "Proven ability to sell high and reinvest"
+  ],
+  "weaknesses": [
+    "Coaching instability: four head coaches since May 2025",
+    "Left side rebuilt after Grimaldo and Hincapie departures",
+    "Midfield depth hit by Andrich injury (out to Jan 2027) and earlier Fernandez knee setback",
+    "Missed top-4 in 2025/26 (6th, 59 pts)"
+  ],
+  "positional_needs": [
+    {
+      "position": "DM",
+      "priority": "medium",
+      "profile": "ball-winning defensive midfielder, 22-27",
+      "reason": "Captain Andrich (32) injured to early Jan 2027 and ageing; Palacios departed in summer 2026; Fernandez had a knee setback.",
+      "budget_eur_m": 20,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "second striker to share load with Schick, 21-26",
+      "reason": "Schick (30) carries scoring; Terrier and Kofane not established starters per predicted XIs.",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "starting-calibre goalkeeper 25-30",
+      "reason": "Club admitted injury situation with Flekken 'not looking good' (getfootballnewsgermany); backups Blaswich and Lomb are 33+.",
+      "budget_eur_m": 10,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.bayer04.de/en-us/news/bundesliga/werkself-finish-bundesliga-in-sixth-place-after-1-1-draw-with-hamburg",
+    "https://www.squawka.com/en/?p=1406172",
+    "https://www.tsn.ca/soccer/bundesliga/article/bayer-leverkusen-fires-hjulmand-hires-martinez-novell-at-end-of-turbulent-season/",
+    "https://www.beinsports.com/en-mena/football/bundesliga/articles-video/martinez-novell-replaces-hjulmand-as-leverkusen-coach-2026-06-04",
+    "https://bulinews.com/bayer-leverkusen-2026/27-season-preview-transfers-pre-season-predicted-lineup-and-predictions",
+    "https://www.footmercato.net/club/bayer-04-leverkusen/tableau/",
+    "https://www.getfootballnewsgermany.com/2026/leverkusen-poku-loan-official/",
+    "https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad",
+    "https://worldsoccertalk.com/news/dortmund-vs-leverkusen-lineups-for-the-2026-27-bundesliga-match/",
+    "https://www.ysscores.com/en/news/14109291/muscle-injury-rules-robert-andrich-out-for-bayer-04-leverkusen-until-january",
+    "https://www.fotmob.com/players/540097/patrik-schick",
+    "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-2026-27-season-preview-top-four-martinez-schick-38768",
+    "https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft",
+    "https://www.getfootballnewsgermany.com/2026/leverkusen-tella-flekken/",
+    "https://www.sportsmole.co.uk/football/bayer-leverkusen/bundesliga-title-race/preview/b-leverkusen-vs-borussia-mbach-prediction-team-news-lineups_610447.html"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only (page fetches blocked). Verified: 6th place 2025/26 (club site) - 59 pts from Squawka only; Hjulmand sacked/Martinez appointed to 2028 (AP/TSN, beIN); UCL R16 exit to Arsenal; Pokal semi-final from chairman statement only. Summer 2026 arrivals/departures from a footmercato table snippet and bulinews preview - origin clubs and several fees unverified; Flekken's arrival window and Diaby/Medina origin clubs unverified. Squad from UEFA Europa League 2026/27 squad page snippet plus predicted/used XIs (Squawka, worldsoccertalk); roles derived from those XIs. Injury: Andrich (Nov 2026, to early Jan); Flekken and Tella injury report undated - not flagged. W/D/L and goals null. ucl_2026_27 null: club is in UEFA Europa League. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable)."
+  }
+}

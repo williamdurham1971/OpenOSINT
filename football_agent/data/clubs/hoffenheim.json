@@ -1,0 +1,519 @@
+{
+  "club_id": "hoffenheim",
+  "name": "TSG 1899 Hoffenheim",
+  "short_name": "Hoffenheim",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Sinsheim",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "2025/26 Bundesliga 5th, one point short of top four (bundesliga.com); playing 2026/27 UEFA Europa League league phase; not in UEFA top-20 coefficient (no ranking found in sources).",
+    "sources": [
+      "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-2026-27-season-preview-europe-de-cat-asllani-38805"
+    ]
+  },
+  "competitions_2026_27": "UEFA Europa League league phase (opponents incl. Besiktas, Crystal Palace, Sturm Graz, Lyon per fixture pages), Bundesliga, DFB-Pokal",
+  "head_coach": {
+    "name": "Christian Ilzer",
+    "since": "2024-11",
+    "nationality": "AUT",
+    "preferred_formation": "4-3-3",
+    "style_keywords": [
+      "aggressive",
+      "energetic",
+      "high intensity pressing"
+    ],
+    "note": "Succeeded Pellegrino Matarazzo; since-date from compiler knowledge of Nov 2024 appointment (ZDF report confirms he replaced Matarazzo); formation from 5 Nov 2026 lineup (back four, 3 midfielders, front three)"
+  },
+  "identity": {
+    "playing_style": "Ilzer's Hoffenheim play an aggressive, energetic game that 'caused problems for almost every Bundesliga opponent' in 2025/26 (bulinews). 2026/27 lineups show a back four, Avdullahu-Burger-Prass midfield and Kramaric/Asllani/Lemperle up front.",
+    "principles": [
+      "trading model: big sales (Toure ~EUR 50m) reinvested in young talents (De Cat ~EUR 18.5-20m)",
+      "development of young Swiss/Belgian/Dutch talents"
+    ],
+    "club_character": "Small-town, investor-backed club with modest fanbase; ambitions to reach UCL after near-miss.",
+    "ownership": "TSG 1899 Hoffenheim Fussball-Spielbetriebs GmbH; long-time patron Dietmar Hopp (majority stake handed back to member association in 2023 per public record - not re-verified in this run)",
+    "political_and_social_context": null,
+    "languages": [
+      "de",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "ligainsider: 19 arrivals (~EUR 52.7m) / 18 departures (~EUR 60m); collapsed Asllani sale cost nearly EUR 100m in summer sales potential (bulinews)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 5,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Andrej Kramaric",
+      "goals": 14,
+      "note": "14 Bundesliga goals (bulinews); whether club top scorer not confirmed"
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Nathan De Cat",
+        "from": "Anderlecht",
+        "fee_eur_m": 18.5,
+        "position": "CM",
+        "note": "~20m per Schwaebische"
+      },
+      {
+        "name": "Patrick Wimmer",
+        "from": null,
+        "fee_eur_m": 10,
+        "position": "RW"
+      },
+      {
+        "name": "Mats Rots",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Bazoumana Toure",
+        "to": null,
+        "fee_eur_m": 50,
+        "position": "LW"
+      },
+      {
+        "name": "Grischa Promel",
+        "to": "VfB Stuttgart",
+        "fee_eur_m": 0,
+        "position": "CM"
+      },
+      {
+        "name": "Ihlas Bebou",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Kevin Akpoguma",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": -7.3,
+    "net_spend_note": "ligainsider snapshot (52.7 out - 60 in)"
+  },
+  "squad": [
+    {
+      "name": "Oliver Baumann",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 36,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ozan Kabak",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Koki Machida",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Abraha",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mats Rots",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Albian Hajdari",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "plantar fascia injuries (autumn 2026), out several weeks, no return date"
+    },
+    {
+      "name": "Robin Hranac",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "CZE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee injury from DFB-Pokal at Kiel (Oct 2026), severity unconfirmed"
+    },
+    {
+      "name": "Vladimir Coufal",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "CZE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Leon Avdullahu",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wouter Burger",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alexander Prass",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "muscular complaints (20 Nov 2026), managed",
+      "position_source_label": "LM"
+    },
+    {
+      "name": "Nathan De Cat",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 18,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hennes Behrens",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Patrick Wimmer",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "injured until Nov 2026 international break (report)"
+    },
+    {
+      "name": "Andrej Kramaric",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fisnik Asllani",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "KOS",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tim Lemperle",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Intense, aggressive Ilzer pressing style - 5th in 2025/26",
+    "Evergreen scorer Kramaric (14 goals in 2025/26)",
+    "Kept striker Asllani after sale collapsed",
+    "Experienced captain/goalkeeper Baumann"
+  ],
+  "weaknesses": [
+    "Defensive injury crisis in Nov 2026 (Hajdari, Hranac; 'Abwehrnot')",
+    "Lost top creator Bazoumana Toure (~EUR 50m)",
+    "Reliance on 35-year-old Kramaric",
+    "Recent heavy home defeat (0-4 v Augsburg, 30 Nov 2026) amid Europa League double load"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "athletic CB 22-27",
+      "reason": "Defensive injury crisis (Hajdari plantar fascia, Hranac knee); Akpoguma departed; ligainsider 'Ilzer muss erneut umplanen' (27 Nov 2026).",
+      "budget_eur_m": 12,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "1v1 winger 20-25",
+      "reason": "Bazoumana Toure sold (~EUR 50m).",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "Kramaric successor 22-26",
+      "reason": "Kramaric 35; Asllani's future uncertain after near-sale.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "successor to Baumann (36)",
+      "reason": "Captain Baumann ageing.",
+      "budget_eur_m": 5,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-2026-27-season-preview-europe-de-cat-asllani-38805",
+    "https://bulinews.com/tsg-hoffenheim-2026/27-season-preview-transfers-pre-season-predicted-lineup-predictions",
+    "https://www.footmercato.net/club/tsg-1899-hoffenheim/tableau/",
+    "https://ligainsider.de/bundesliga/transfers/tsg-hoffenheim/10/",
+    "https://www.schwaebische.de/regional/baden-wuerttemberg/hoffenheims-asllani-vor-abgang-gespraeche-mit-vereinen-4713622",
+    "https://www.bundesliga.com/de/bundesliga/clubs/tsg-hoffenheim/news",
+    "https://www.vavel.com/en-us/soccer/2026/11/05/1277983-crystal-palace-vs-hoffenheim-live-score-europa-league-2026-27.html",
+    "https://bulinews.com/asllani-included-tsg-hoffenheim-europa-league-squad",
+    "https://www.ligainsider.de/tsg-hoffenheim/10/abwehrnot-bei-der-tsg-ilzer-muss-erneut-umplanen-421281/",
+    "https://ms-aktuell.de/?p=168892",
+    "https://www.ligainsider.de/alexander-prass_27057/prass-einsatz-ilzer-will-kein-risiko-eingehen-420923/",
+    "https://www.volksstimme.de/panorama/nach-tsg-pleite-ilzer-sieht-keine-auflosungserscheinungen-4365122",
+    "https://www.volksstimme.de/panorama/vor-bremen-hoffenheims-conte-und-coufal-fraglich-4347664",
+    "https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: 5th 2025/26 one point off top 4 (bundesliga.com) - points null; Europa League 2026/27; Kramaric 14 goals; De Cat/Wimmer/Toure/Promel fees from footmercato (conflicting figures elsewhere). Squad from 5 Nov 2026 confirmed XI v Crystal Palace (Vavel) plus injury reports; 'Abraha' surname only. Hajdari/Hranac/Avdullahu/Wimmer injury reports partly undated. Hoffenheim ownership detail from general knowledge, flagged. Ostigard removed (unverified). Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable). [Verification 2026-12-07] 1 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "club_id": "genoa",
+  "name": "Genoa Cricket and Football Club",
+  "short_name": "Genoa",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Genoa",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight club in the lower half: 16th in Serie A 2025/26 (41 pts, 3 pts above relegation); no European competition. Borderline tier 3/4.",
+    "sources": [
+      "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597"
+    ]
+  },
+  "head_coach": {
+    "name": "Daniele De Rossi",
+    "since": null,
+    "nationality": "ITA",
+    "preferred_formation": "3-5-2",
+    "style_keywords": [
+      "back three",
+      "wing-backs",
+      "two strikers (Messias-Osmajic)"
+    ]
+  },
+  "identity": {
+    "playing_style": "De Rossi (confirmed for 2026/27, assistant Guillermo Giacomazzi) fielded a 3-5-2 on 6 Dec 2026 v Torino: Bijlow; Ehizibue, Marcandalli, Vasquez; Ellertsson, Frendrup, Sow, Traore, Mitaj; Messias, Osmajic.",
+    "principles": [
+      "sells young assets at profit (Ekhator EUR 16.4m to Juventus, Norton-Cuffy EUR 14m to Hull)",
+      "low-cost buys from smaller leagues (Thun, Hartberg, Modena)"
+    ],
+    "club_character": "Italy's oldest football club; passionate fanbase at Marassi; Derby della Lanterna with Sampdoria.",
+    "ownership": "Dan Sucu (Romanian businessman) majority owner - general knowledge, not re-verified",
+    "political_and_social_context": null,
+    "languages": [
+      "it",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Net seller of young talent; cheap reinvestment. TMW warned the last-day sales of Norton-Cuffy and Aaron Martin 'risk weighing heavily'.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 16,
+    "points": 41,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Lorenzo Colombo",
+      "goals": 7
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Lorenzo Colombo",
+        "from": "AC Milan (option exercised)",
+        "fee_eur_m": 7.0,
+        "position": "ST"
+      },
+      {
+        "name": "Puczka",
+        "from": "Juventus",
+        "fee_eur_m": 6.0,
+        "position": "LB"
+      },
+      {
+        "name": "Meichtry",
+        "from": "FC Thun",
+        "fee_eur_m": 4.0,
+        "position": "AM"
+      },
+      {
+        "name": "Wiafe",
+        "from": "Modena",
+        "fee_eur_m": 3.0,
+        "position": "RW"
+      },
+      {
+        "name": "Havel",
+        "from": "TSV Hartberg",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Djibril Sow",
+        "from": "Sevilla",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Traore",
+        "from": "Marseille (loan)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Tommaso Baldanzi",
+        "from": "Roma (structure disputed)",
+        "fee_eur_m": null,
+        "position": "AM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Jeff Ekhator",
+        "to": "Juventus",
+        "fee_eur_m": 16.4,
+        "position": "ST"
+      },
+      {
+        "name": "Brooke Norton-Cuffy",
+        "to": "Hull City",
+        "fee_eur_m": 14.0,
+        "position": "RB"
+      },
+      {
+        "name": "Aaron Martin",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Onana",
+        "to": "end of loan / loan out",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Maxwel Cornet",
+        "to": "end of loan",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Zatterstrom",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Justin Bijlow",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kingsley Ehizibue",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 31,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alessandro Marcandalli",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Johan Vasquez",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "MEX",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mikael Ellertsson",
+      "position": "RB",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 24,
+      "nationality": "ISL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "RWB"
+    },
+    {
+      "name": "Morten Frendrup",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Djibril Sow",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Traore (loan from Marseille)",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mitaj",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ALB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "LWB"
+    },
+    {
+      "name": "Junior Messias",
+      "position": "RW",
+      "secondary_positions": [
+        "ST"
+      ],
+      "age": 35,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Milan Osmajic",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "MNE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vitinha",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Stephan El Shaarawy",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lorenzo Colombo",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tommaso Baldanzi",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Meichtry",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Puczka",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wiafe",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Havel",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced back three (Vasquez, Ehizibue) and goalkeeper Bijlow",
+    "Hard-working midfield (Frendrup, Sow)",
+    "Several attacking options (Osmajic, Colombo, Vitinha, Messias, El Shaarawy, Baldanzi)"
+  ],
+  "weaknesses": [
+    "Ageing attackers (Messias 35, El Shaarawy 34)",
+    "Lost both first-choice full-backs late in window (Norton-Cuffy, Martin)",
+    "Many new low-cost arrivals unproven in Serie A",
+    "Survived only narrowly in 2025/26"
+  ],
+  "positional_needs": [
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "athletic right wing-back, 21-26",
+      "reason": "Norton-Cuffy sold to Hull on deadline day; Ellertsson (a midfielder) used at right wing-back.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "left wing-back with crossing, 22-28",
+      "reason": "Aaron Martin sold on deadline day (TMW flagged the risk).",
+      "budget_eur_m": 4,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "low",
+      "profile": "younger goal-scoring forward",
+      "reason": "Ekhator sold; Messias is 35. Several options exist, so low priority.",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.dazn.com/en-US/news/soccer/who-are-the-top-scorers-in-serie-a-for-2025-26/k2ds3k7macnh1bhnk6af26kuy",
+    "https://www.tuttomercatoweb.com/serie-a/de-rossi-temibile-sospetto-genoa-acquisti-cessioni-ufficiali-2269517",
+    "https://www.calciogenoa.it/2026/09/01/calciomercato-estivo-2026-27-genoa-tutti-i-colpi-in-entrata-e-in-uscita/",
+    "https://www.ilfattoquotidiano.it/2026/08/20/serie-a-2026-27-acquisti-cessioni-formazioni-tipo-squadre/8483691/7/",
+    "https://www.fantacalcio.it/news/calcio-italia/06_12_2026/genoa-torino-le-formazioni-ufficiali-501633",
+    "https://www.gianlucadimarzio.com/news-calcio/genoa-torino-formazioni-ufficiali-dove-vedere-serie-a-news-500352",
+    "https://www.sosfanta.com/squadra/torino/genoa-torino-formazioni-ufficiali-fantacalcio/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Coach De Rossi confirmed (appointment date not sourced). Official XI 6 Dec 2026 (Fantacalcio, Di Marzio). Summer moves per it.wikipedia snippet/TMW; several signings known only by surname (Meichtry, Puczka, Wiafe, Havel, Traore, Mitaj) - unknown fields null. Vitinha and El Shaarawy were not in the 6 Dec squad (reason not given). 2025/26: 16th, 41 pts; top scorer Colombo 7 per DAZN (Sky: Vitinha 5). Ages from public birth dates, not re-verified. No injury data found. Budgets estimates. [Verification 2026-12-07] 2 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

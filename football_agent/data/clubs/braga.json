@@ -1,0 +1,287 @@
+{
+  "club_id": "braga",
+  "name": "Sporting Clube de Braga",
+  "short_name": "Braga",
+  "country": "POR",
+  "league": "Primeira Liga",
+  "city": "Braga",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "4th in Liga Portugal 2025/26 (59 pts) and Europa League semi-finalist 2025/26; entered 2026/27 via Conference League qualifying (2nd qualifying round v Zeleznicar Pancevo). Coefficient rank not retrieved.",
+    "sources": [
+      "https://bolanarede.pt/?p=523988",
+      "https://www.noticiasaominuto.com/desporto/3032309/sp-braga-perde-estrelas-mas-mantem-treinador-e-espreita-champions",
+      "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-sc-braga-regressa-com-26-jogadores-e-quatro-contratacoes/YuNyHgwB/"
+    ]
+  },
+  "head_coach": {
+    "name": "Franclim Carvalho",
+    "since": "2026-10",
+    "nationality": "POR",
+    "preferred_formation": null,
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": "Carlos Vicens was retained in August 2026 but replaced in October 2026 by Franclim Carvalho (ex-Botafogo; contract to end of 2026/27). No sourced tactical profile under the new coach.",
+    "principles": [
+      "'fourth big' of Portugal, regular European participant",
+      "sell stars (Hornicek, Zalazar sold summer 2026)"
+    ],
+    "club_character": "Ambitious provincial club with SAD structure; positive 2025/26 accounts (EUR 17.3m profit).",
+    "ownership": "SAD (Sporting de Braga SAD) - ownership detail not sourced",
+    "political_and_social_context": null,
+    "languages": [
+      "pt",
+      "es",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "sell-to-grow; four signings reported at pre-season start",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 4,
+    "points": 59,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "UEFA Europa League semi-final",
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [],
+    "departures": [
+      {
+        "name": "Lukáš Horníček",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Rodrigo Zalazar",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "AM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Víctor Gómez",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gustaf Lagerbielke",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sikou Niakaté",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bright Arrey-Mbi",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Diego Rodrigues",
+      "position": null,
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Florian Grillitsch",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "João Moutinho",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ricardo Horta",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pau Víctor",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "European pedigree (UEL semi-final 2025/26)",
+    "Long-serving captain Ricardo Horta",
+    "Financially positive (EUR 17.3m profit 2025/26)"
+  ],
+  "weaknesses": [
+    "Points dropped from 78 (2022/23) to 59 (2025/26)",
+    "Coaching instability: Vicens replaced by Franclim Carvalho Oct 2026",
+    "Lost starting GK Horníček and creator Zalazar"
+  ],
+  "positional_needs": [
+    {
+      "position": "GK",
+      "priority": "high",
+      "profile": "starting goalkeeper",
+      "reason": "Horníček (starter in Mar 2026 XI) sold summer 2026; replacement not identified in sources",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "AM",
+      "priority": "medium",
+      "profile": "creative No.10",
+      "reason": "Zalazar sold summer 2026; Moutinho ageing",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://bolanarede.pt/?p=523988",
+    "https://pt.soccerway.com/noticias/futebol-liga-portugal-betclic-balanco-da-liga-habitual-quarto-lugar-do-sc-braga-com-troca-precoce-de-treinador/Q9fzQ9uH",
+    "https://www.noticiasaominuto.com/desporto/3032309/sp-braga-perde-estrelas-mas-mantem-treinador-e-espreita-champions",
+    "https://www.abola.pt/noticias/sc-braga-derbi-minhoto-em-dose-dupla-para-reentrar-nos-eixos-2026102617011246885",
+    "https://tribunadosertao.com.br/esportes/2026/10/20/1001522-ex-botafogo-franclim-carvalho-e-anunciado-em-clube-europeu-saiba-qual",
+    "https://www.abola.pt/noticias/revolucao-de-farioli-o-onze-do-fc-porto-para-o-sc-braga-2026032215515021046",
+    "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-sc-braga-regressa-com-26-jogadores-e-quatro-contratacoes/YuNyHgwB/",
+    "https://www.rtp.pt/noticias/futebol-nacional/sad-do-sporting-de-braga-com-resultado-positivo-de-173-me-em-202526_d1767000",
+    "https://www.uefa.com/uefaconferenceleague/clubs/52336--braga/squad/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "No 2026/27 lineup found; squad uses the March 2026 XI minus known departures, so it may include players who left - only 9 players listed (target 18 not met). Roles left null for that reason. Summer arrivals (four signings reported) not named in snippets. Coach change reported by a Brazilian outlet and implied by an A Bola article (26 Oct 2026, 'Franclim Carvalho estreou-se no SC Braga'). RTP accounts article calls Braga 6th - contradicts final table (4th), treated as error. Diego Rodrigues position not sourced."
+  }
+}

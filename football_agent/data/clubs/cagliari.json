@@ -1,0 +1,500 @@
+{
+  "club_id": "cagliari",
+  "name": "Cagliari Calcio",
+  "short_name": "Cagliari",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Cagliari",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight club in the lower half: 14th in Serie A 2025/26 (43 pts); no European competition; not in Deloitte top 20 or UEFA coefficient snapshot. Borderline 3/4.",
+    "sources": [
+      "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597"
+    ]
+  },
+  "head_coach": {
+    "name": "Fabio Pisacane",
+    "since": null,
+    "nationality": "ITA",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "back four",
+      "double pivot (Adopo/Winks)",
+      "young centre-backs trusted (Kofler, Rodriguez)"
+    ]
+  },
+  "identity": {
+    "playing_style": "Pisacane's Cagliari v Milan (13th round, ~30 Nov 2026) lined up 4-2-3-1/4-3-2-1: Caprile; Ze Pedro, Kofler, Rodriguez, Obert; Adopo, Winks, Romano; Fadera, Maldini; Mendy - leaving out veterans Mina and Deiola.",
+    "principles": [
+      "youth trust (young CBs over veterans)",
+      "loans with options and buy-backs (Fadera from Como)"
+    ],
+    "club_character": "Sardinia's club; strong regional identity; beat Milan 2-1 at San Siro on the last day of 2025/26 to deny them UCL.",
+    "ownership": "Tommaso Giulini (president) - general knowledge, not re-verified",
+    "political_and_social_context": null,
+    "languages": [
+      "it"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: sold Gaetano (EUR 12m to Atalanta) and Luvumbo (Mallorca); signed attackers Kevin Carlos, Nzola, Maldini and loaned Fadera.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 14,
+    "points": 43,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Sebastiano Esposito",
+      "goals": 7
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Kevin Carlos",
+        "from": "Nice",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Daniel Maldini",
+        "from": "Atalanta",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "M'Bala Nzola",
+        "from": "Fiorentina",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Alessandro Romano",
+        "from": "Roma",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Alieu Fadera",
+        "from": "Como (loan with buy-back)",
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Harry Winks",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Jacopo Fazzini",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "AM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Gianluca Gaetano",
+        "to": "Atalanta",
+        "fee_eur_m": 12.0,
+        "position": "AM"
+      },
+      {
+        "name": "Zito Luvumbo",
+        "to": "Mallorca",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Gennaro Borrelli",
+        "to": "Rizespor (reported 4 Sept)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Matteo Prati",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Pintus / Gallea / Veroli / Albarracin (loans/sales)",
+        "to": "various",
+        "fee_eur_m": null,
+        "position": null
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Elia Caprile",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ze Pedro",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kofler",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Juan Rodriguez",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "URU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gabriele Obert",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yerry Mina",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "COL",
+      "contract_until": null,
+      "shirt_no": 26,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alessandro Deiola",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Michel Adopo",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Harry Winks",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alessandro Romano",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jacopo Fazzini",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alieu Fadera",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "GAM",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daniel Maldini",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mendy",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 31,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "M'Bala Nzola",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "ANG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kevin Carlos",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Promising young goalkeeper (Caprile)",
+    "Experienced midfield anchor Winks plus Adopo",
+    "Varied forward pool (Kevin Carlos, Nzola, Mendy, Maldini, Fadera)"
+  ],
+  "weaknesses": [
+    "Very young centre-back pairing in Nov 2026",
+    "Lost creative Gaetano and pacey Luvumbo",
+    "Many new attackers still integrating",
+    "Thin goal threat in 2025/26 (top scorer only 7 league goals)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "experienced starting CB, 25-30",
+      "reason": "Pisacane is starting young Kofler and Rodriguez while Mina (32) is benched; no sourced depth beyond them.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "AM",
+      "priority": "low",
+      "profile": "creative No.10 / chance creator",
+      "reason": "Gaetano sold to Atalanta; Fazzini and Maldini are the replacements.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://it.wikipedia.org/wiki/Serie_A_2025-2026",
+    "https://www.calciocasteddu.it/2026/09/01/calciomercato-estivo-2026-27-in-archivio-tutti-i-movimenti-del-cagliari/",
+    "https://www.cagliarinews24.com/tabellone-calciomercato-estivo-cagliari-2026/",
+    "https://www.isolaonline24.it/2026/08/29/live-cagliari-unestate-di-cambiamenti-tutti-gli-affari-del-calciomercato/",
+    "https://www.calciocasteddu.it/2026/11/30/cagliari-milan-le-formazioni-ufficiali-3/",
+    "https://www.pianetamilan.it/partite/formazioni-ufficiali/cagliari-milan-formazioni-ufficiali-amorim-allattacco-nonostante-le-assenze/",
+    "https://www.pazzidifanta.com/news/cagliari-numeri-maglia-stagione-2026-27-10-fazzini-serie-a-news-458643",
+    "https://www.tuttomercatoweb.com/serie-a/numeri-maglia-cagliari-10-fazzini-diego-carlos-prende-9-2262723",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Coach Pisacane per Nov 2026 match reports (appointment date not sourced). Line-up from Calcio Casteddu/PianetaMilan (~30 Nov 2026). Shirt numbers from Aug 2026 official list (Pazzi di Fanta/TMW). Sebastiano Esposito excluded: made permanent in May 2026 but later reported moving to Sassuolo - unresolved. Borrelli listed as departing on 4 Sept (Rizespor) - excluded from squad. Winks and Fazzini origin clubs not sourced. Several players known by surname only (Kofler, Mendy) - nulls. Squad 16 (below 18). 2025/26: 14th, 43 pts; Esposito 7 goals per it.wikipedia snippet. No injury data found. Ages from public birth dates, not re-verified. Budgets estimates."
+  }
+}

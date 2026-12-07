@@ -1,0 +1,550 @@
+{
+  "club_id": "ac_milan",
+  "name": "Associazione Calcio Milan",
+  "short_name": "AC Milan",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Milan",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 1,
+    "basis": "Deloitte Football Money League 2026: 15th (EUR 410.4m revenue) - inside top 20; ~26th in an early-2026/27 Sky Sport UEFA coefficient snapshot. Finished 5th in Serie A 2025/26 (Europa League 2026/27).",
+    "sources": [
+      "https://www.goal.com/en/news/deloitte-football-money-league-2026/bltedf9c4b411ec7212",
+      "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club"
+    ]
+  },
+  "head_coach": {
+    "name": "Ruben Amorim",
+    "since": "2026-06",
+    "nationality": "POR",
+    "preferred_formation": "3-4-2-1",
+    "style_keywords": [
+      "back three",
+      "wing-backs",
+      "two No.10s behind a striker",
+      "occasional 4-4-1-1"
+    ]
+  },
+  "identity": {
+    "playing_style": "Amorim (appointed June 2026, replacing Allegri) mostly uses a 3-4-2-1 with wing-backs (Moreira, Bartesaghi) and two inside forwards (Rabiot, Pulisic) behind Goncalo Ramos, per official line-ups; switched to a 4-4-1-1 v Frosinone.",
+    "principles": [
+      "big summer 2026 rebuild (~EUR 154-160m fixed outlay)",
+      "sold Leao, loaned out surplus (Gimenez, Fofana, Nkunku, Ricci)"
+    ],
+    "club_character": "Seven-time European champion; high expectations; missed UCL by finishing 5th in 2025/26 after a final-day home loss to Cagliari.",
+    "ownership": "RedBird Capital Partners (US private equity) - general knowledge, not re-verified in this pass",
+    "political_and_social_context": null,
+    "languages": [
+      "it",
+      "en",
+      "pt",
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: bought prime-age attackers (Ramos, Moreira) and Serie A-proven defender (Gila); outgoing loans with options to cut wage bill (TMW reported 29 players in squad needing trimming).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 5,
+    "points": 70,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL 2025/26 (result not verified); 2026/27 in Europa League",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Rafael Leao",
+      "goals": 9
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Goncalo Ramos",
+        "from": "Paris Saint-Germain",
+        "fee_eur_m": 65.0,
+        "position": "ST"
+      },
+      {
+        "name": "Diego Moreira",
+        "from": "Strasbourg",
+        "fee_eur_m": 50.0,
+        "position": "RW"
+      },
+      {
+        "name": "Mario Gila",
+        "from": "Lazio",
+        "fee_eur_m": 25.0,
+        "position": "CB"
+      },
+      {
+        "name": "Omari Hutchinson",
+        "from": "Nottingham Forest (loan, EUR 4m fee, EUR 50m option)",
+        "fee_eur_m": 4.0,
+        "position": "RW"
+      },
+      {
+        "name": "Diawara",
+        "from": "Troyes",
+        "fee_eur_m": 2.0,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Rafael Leao",
+        "to": "Galatasaray",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Santiago Gimenez",
+        "to": "Porto (loan)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Youssouf Fofana",
+        "to": "Sevilla (loan)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Christopher Nkunku",
+        "to": "RB Leipzig (loan, EUR 4m fee + EUR 28m option)",
+        "fee_eur_m": 4.0,
+        "position": "ST"
+      },
+      {
+        "name": "Samuele Ricci",
+        "to": "Como (loan with option)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Ismael Bennacer",
+        "to": "contract terminated",
+        "fee_eur_m": 0,
+        "position": "CM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Mike Maignan",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "FRA",
+      "contract_until": 2031,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pietro Terracciano",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 36,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lorenzo Torriani",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fikayo Tomori",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Koni De Winter",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Diawara (ex-Troyes)",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mario Gila",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Strahinja Pavlovic",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Recurring knock(s) in Nov 2026; back in group training 3 Dec 2026"
+    },
+    {
+      "name": "Davide Bartesaghi",
+      "position": "LB",
+      "secondary_positions": [
+        "LWB"
+      ],
+      "age": 20,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Muscle issue Nov 2026; reported back in group training early Dec 2026"
+    },
+    {
+      "name": "Diego Moreira",
+      "position": "RW",
+      "secondary_positions": [
+        "RWB"
+      ],
+      "age": 22,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luka Modric",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 41,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Absent Cagliari match (13th round); expected back for Parma"
+    },
+    {
+      "name": "Yunus Musah",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ardon Jashari",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Omari Hutchinson",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "JAM",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ruben Loftus-Cheek",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adrien Rabiot",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 31,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christian Pulisic",
+      "position": "AM",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 28,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Goncalo Ramos",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced spine: Maignan (renewed to 2031), Modric, Rabiot, Pulisic",
+    "Fresh pace on the right (Moreira) and a prime-age No.9 (Ramos)",
+    "Established Amorim system with clear roles"
+  ],
+  "weaknesses": [
+    "Dependence on a 41-year-old Modric in midfield",
+    "Recurring muscle issues in Nov 2026 (Pavlovic, Modric, Bartesaghi)",
+    "Squad still bloated (29 players reported by TMW), first names unverified for some",
+    "Lost main 2025/26 scorer Leao"
+  ],
+  "positional_needs": [
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "press-resistant deep playmaker, 22-27, to succeed Modric",
+      "reason": "Modric is 41 and missed matches in Nov 2026; Ricci and Fofana loaned out and Bennacer terminated, thinning central options.",
+      "budget_eur_m": 30,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "low",
+      "profile": "1v1 left-sided forward / wing-back option",
+      "reason": "Leao (2025/26 top scorer) sold to Galatasaray; Amorim's 3-4-2-1 currently uses Rabiot/Pulisic inside, so need is depth not starter. No sourced club statement.",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.eurosport.it/calcio/serie-a/2025-2026/miglior-marcatore.shtml",
+    "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+    "https://www.spaziomilan.it/rosa-milan/",
+    "https://sempremilan.com/how-ac-milans-2026-27-rebuild-is-taking-shape-under-ruben-amorim",
+    "https://www.cbssports.com/soccer/news/ac-milan-season-preview-serie-a-europa-league-champions-league-hopes/",
+    "https://www.acmilaninside.it/milan-parma-formazione-ufficiale-le-scelte-di-amorim/",
+    "https://www.virgilio.it/sport/cagliari-milan-formazioni-ufficiali-amorim-pisacane-serie-a-982382",
+    "https://www.acmilaninside.it/milan-frosinone-le-formazioni-ufficiali-diawara-e-bartesaghi-titolari-davanti-ce-ramos/",
+    "https://sport.sky.it/calciomercato/2026/09/01/calciomercato-milan-acquisti-cessioni-diretta-news",
+    "https://www.milannews.it/news/calciomercato-milan-operazioni-uscita-628602",
+    "https://sempremilan.it/2026/09/02/milan-tutti-gli-acquisti-del-mercato-2026-costi-e-dettagli/",
+    "https://sport.sky.it/calciomercato/calciomercato-serie-a-estate-2026-acquisti-ufficiali",
+    "https://www.pazzidifanta.com/news/milan-buone-notizie-amorim-pavlovic-bartesaghi-gruppo-modric-serie-a-2026-2027-461135",
+    "https://www.ilgiorno.it/sport/il-diavolo-sorride-il-milan-0e939b2c",
+    "https://www.tuttomercatoweb.com/serie-a/resta-milan-29-giocatori-rosa-servira-sfoltire-2247734",
+    "https://en.ilsole24ore.com/art/europa-league-juve-to-face-two-spanish-sides-milan-two-english-ones-AJh3TQx"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Coach, arrivals/departures and three official line-ups (rounds 12-14) verified across multiple Italian outlets. Fees: Ramos EUR 65m+5 bonus (Sky) vs 74m (Radio Rossonera) - Sky figure used; Gila 25m vs 30m - lower used; Leao fee to Galatasaray not sourced. 2025/26: 5th, 70 pts (record/goals null); top scorer Leao 9 per Eurosport/DAZN (may be partial-season count). Squad of 18 limited to players seen in Nov 2026 line-ups or official goalkeeper list; others (Saelemaekers, Estupinan, Athekame-loaned) unconfirmed and omitted; a player 'Cisse' appears in line-up coverage but identity unverified - omitted. Diawara's first name conflicts between sources (Sankhoun/Mamadou) - age/nationality null. Roles derived from the three sourced line-ups. Ages from publicly known birth dates, not re-verified. Contracts only Maignan (2031, TMW). Budgets are estimates. Benchmarks unsourced."
+  }
+}

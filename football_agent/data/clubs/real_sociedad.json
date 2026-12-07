@@ -1,0 +1,657 @@
+{
+  "club_id": "real_sociedad",
+  "name": "Real Sociedad de Futbol",
+  "short_name": "Real Sociedad",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "San Sebastian",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "2025/26 Copa del Rey winners (beat Atletico Madrid on penalties, 18 Apr 2026) and playing the 2026/27 UEFA Europa League league phase; finished 10th in La Liga 2025/26 (46 pts). Not top-20 UEFA coefficient/Deloitte (not verified).",
+    "sources": [
+      "https://rfef.es/en/noticias/Penalties-crown-Read-Sociedad-in-a-thrilling-final",
+      "https://www.uefa.com/uefaeuropaleague/clubs/50123--real-sociedad/matches/",
+      "https://lastseason.co.uk/la-liga/2025-26/"
+    ]
+  },
+  "head_coach": {
+    "name": "Pellegrino Matarazzo",
+    "since": null,
+    "nationality": "USA",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "notes": "Signed new contract to 2028 on 7 Jul 2026 and rejected USMNT approach (Wikipedia/Goal). Exact start date and formation not sourced this session; MD15 XI suggests a back four with Gorrotxategi-Turrientes-Marin-Sucic midfield."
+  },
+  "identity": {
+    "playing_style": "Not sourced in detail this session. MD15 line-up at Villarreal: Remiro; Aramburu, Jon Martin, Zubeldia, Sergio Gomez; Gorrotxategi, Turrientes, Pablo Marin, Sucic; Guedes, Oyarzabal - an academy-heavy, possession-oriented midfield.",
+    "principles": [
+      "strong Zubieta academy pathway",
+      "sell-and-reinvest model"
+    ],
+    "club_character": "Basque club with strong academy identity; Reale Arena; 2026 Copa del Rey winners.",
+    "ownership": "member-owned sporting company (SAD) - details not verified this session",
+    "political_and_social_context": null,
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Academy promotion plus selective signings; summer 2026 included Hector Fort (EUR 8.5m, Barcelona) and Mamadou Sarr (loan, Chelsea); sale of Brais Mendez (EUR 6m).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 10,
+    "points": 46,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 59,
+    "goals_against": 61,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": "Winner (beat Atletico Madrid 2-2, 4-3 on penalties, final 18 Apr 2026)",
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Hector Fort",
+        "from": "Barcelona",
+        "fee_eur_m": 8.5,
+        "position": "RB"
+      },
+      {
+        "name": "Mamadou Sarr",
+        "from": "Chelsea (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Aritz Elustondo",
+        "to": "PAOK (free)",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "Brais Mendez",
+        "to": "Columbus Crew",
+        "fee_eur_m": 6,
+        "position": "AM"
+      },
+      {
+        "name": "Javi Lopez",
+        "to": "Feyenoord (loan)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Jon Karrikaburu",
+        "to": "Burgos",
+        "fee_eur_m": 1.5,
+        "position": "ST"
+      },
+      {
+        "name": "Mikel Goti",
+        "to": "Real Oviedo (loan) - conflicts with report he kept shirt 22",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Duje Caleta-Car",
+        "to": "unverified",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Wesley",
+        "to": "unverified",
+        "fee_eur_m": null,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Alex Remiro",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Unai Marrero",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 13,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Theo Folgado",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jon Aramburu",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "VEN",
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hector Fort",
+      "position": "RB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 20,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alvaro Odriozola",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not in latest (MD15) squad list - reason not sourced"
+    },
+    {
+      "name": "Jon Martin",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Igor Zubeldia",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jon Pacheco",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 16,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mamadou Sarr",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luken Beitia",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sergio Gomez",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jon Gorrotxategi",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Benat Turrientes",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pablo Marin",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Carlos Soler",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yangel Herrera",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "VEN",
+      "contract_until": null,
+      "shirt_no": 21,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not in latest (MD15) squad list - reason not sourced"
+    },
+    {
+      "name": "Luka Sucic",
+      "position": "AM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 23,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Goncalo Guedes",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 30,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ander Barrenetxea",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not in latest (MD15) squad list - reason not sourced"
+    },
+    {
+      "name": "Mikel Oyarzabal",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Orri Oskarsson",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ISL",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Job Ochieng",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 12,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "FW"
+    },
+    {
+      "name": "Gorka Carrera",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "FW"
+    },
+    {
+      "name": "Inaki Ruperez",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not in latest (MD15) squad list - reason not sourced",
+      "position_source_label": "FW"
+    }
+  ],
+  "strengths": [
+    "Cup-winning group with leadership of Oyarzabal",
+    "Deep academy-produced midfield (Turrientes, Gorrotxategi, Pablo Marin) plus Sucic and Soler",
+    "Settled goalkeeper pair (Remiro, Marrero - Marrero the Copa final shoot-out hero)",
+    "Young defenders with upside (Jon Martin, Fort, Sarr)"
+  ],
+  "weaknesses": [
+    "Defensive record 2025/26: 61 goals conceded in 38 league games",
+    "Several attackers unavailable/out of squad late 2026 (Barrenetxea, Odriozola, Herrera)",
+    "Thin senior striker cover behind Oyarzabal and Oskarsson (Karrikaburu sold)",
+    "Fixture load: La Liga + Europa League + Copa"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "experienced left-sided centre-back 24-30",
+      "reason": "Elustondo (free) and reportedly Caleta-Car left; Sarr is a loan; 61 GA in 2025/26.",
+      "budget_eur_m": 12,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "direct winger with 1v1 ability",
+      "reason": "Barrenetxea and Wesley not available (Wesley left; Barrenetxea out of recent squads); Brais Mendez sold reduces attacking creativity.",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "ST",
+      "priority": "low",
+      "profile": "back-up No.9",
+      "reason": "Karrikaburu sold; only Oyarzabal and Oskarsson as senior strikers in MD15 list.",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    }
+  ],
+  "position_benchmarks": {
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Real_Sociedad_season",
+    "https://en.wikipedia.org/wiki/Pellegrino_Matarazzo",
+    "https://goal.com/en-ug/news/pellegrino-matarazzo-rejects-usmnt-approach-to-stay-at-real-sociedad/bltd71390431a9f4daf",
+    "https://tribuna.com/en/clubs/real-sociedad/transfers/2026-summer/",
+    "https://lllonline.substack.com/p/laliga-2026-summer-transfer-window",
+    "https://futbolfantasy.com/laliga/noticias/156362-skarsson-y-aramburu-en-la-lista-de-24-de-la-real-sociedad-para-villarreal",
+    "https://www.comuniate.com/noticias/39539/alineaciones-confirmadas-del-villarreal-real-sociedad-de-la-jornada-15",
+    "https://news.bet365.es/es-es/article/dorsales-real-sociedad-temporada-2026-27/2026082114312304101",
+    "https://www.noticiasdegipuzkoa.eus/reala/2026/08/20/real-sociedad-futuro-inaki-ruperez-sanse-dorsales-primer-equipo-11454356.html",
+    "https://rfef.es/en/noticias/Penalties-crown-Read-Sociedad-in-a-thrilling-final",
+    "https://www.elespanol.com/deportes/futbol/20260418/unai-marrero-viste-heroe-tanda-penaltis-real-sociedad-proclama-campeon-copa-ganar-atletico/1003744212651_0.html",
+    "https://www.uefa.com/uefaeuropaleague/clubs/50123--real-sociedad/matches/",
+    "https://lastseason.co.uk/la-liga/2025-26/",
+    "https://en.wikipedia.org/wiki/Template:2025%E2%80%9326_La_Liga_table"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: La Liga 2026/27 participation, 10th 46 pts 59-61, Copa del Rey win, Europa League 2026/27 fixtures, Matarazzo contract to 2028, summer moves per Wikipedia season page, MD15 XI and parts of 24-man list. Not verified: W/D/L split, top scorer/assister 2025/26, formation, contracts. Takefusa Kubo, Aihen Munoz, Arsen Zakharyan and others not found in any 2026/27 source this session - omitted rather than assumed. Odriozola/Herrera/Barrenetxea/Ruperez flagged as out of the MD15 list without a sourced reason. Ages computed from widely published birth dates, not individually re-verified; null where unknown. Budgets are estimates. [Verification 2026-12-07] 3 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "club_id": "sc_freiburg",
+  "name": "Sport-Club Freiburg",
+  "short_name": "Freiburg",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Freiburg im Breisgau",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "2025/26 UEFA Europa League finalist (lost 0-3 to Aston Villa); qualified for 2026/27 UEFA Conference League league phase via 2025/26 Bundesliga finish; UEFA 5-year coefficient outside top 20 (56th in a 27 Feb 2026 90min snapshot, 29th in a later undated one).",
+    "sources": [
+      "https://www.uefa.com/uefaeuropaleague/news/02a5-20ac3759bba4-7f91e47690b9-1000--freiburg-0-3-aston-villa-highlights-brilliant-villans-win-eu/",
+      "https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft"
+    ]
+  },
+  "competitions_2026_27": "UEFA Conference League league phase (14th of 36 after 3 matchdays, 6 pts, per Sportsmole before MD4 v Twente on 26 Nov 2026)",
+  "head_coach": {
+    "name": "Julian Schuster",
+    "since": "2024-07",
+    "nationality": "GER",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "back four",
+      "double pivot",
+      "club-grown coach succeeding Christian Streich"
+    ],
+    "note": "Contract extended (club release, 2025/26); formation inferred from Sportsmole predicted XI"
+  },
+  "identity": {
+    "playing_style": "Organised 4-2-3-1 with a double pivot (Eggestein/Engelhardt) behind a mobile three (Beste, Suzuki, Scherhant) and Matanovic up front, per the Nov 2026 predicted XI. Long-standing Freiburg model of continuity and set-piece strength (Grifo) - set-piece claim not sourced in this run.",
+    "principles": [
+      "coaching and squad continuity",
+      "develop and sell (Manzambi to Aston Villa, Atubolu to Frankfurt)",
+      "value signings from Belgian/Japanese markets (Goto, Yamamoto)"
+    ],
+    "club_character": "Small-city club with stable, low-drama management; first European final in its history in May 2026 (Istanbul).",
+    "ownership": "Member-run registered association (Sport-Club Freiburg e.V.)",
+    "political_and_social_context": null,
+    "languages": [
+      "de"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "sell high, reinvest moderately (summer 2026 arrivals 7-12m each)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "position_note": "7th inferred: IANS reports Freiburg 'locked up a Conference League spot' at season end and Frankfurt finished 8th narrowly missing it - not confirmed from a final table",
+    "ucl_result": "Not in UCL - UEFA Europa League runner-up (lost 0-3 to Aston Villa, Istanbul, 20 May 2026)",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Igor Matanovic",
+      "goals": null,
+      "note": "ESPN snapshot after 28 apps: Matanovic 8, Grifo 7 - final total unknown"
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Mio Backhaus",
+        "from": "Werder Bremen",
+        "fee_eur_m": 12,
+        "position": "GK"
+      },
+      {
+        "name": "Keisuke Goto",
+        "from": "Anderlecht",
+        "fee_eur_m": 10,
+        "position": "ST"
+      },
+      {
+        "name": "Yannik Engelhardt",
+        "from": "Como",
+        "fee_eur_m": 7,
+        "position": "DM"
+      },
+      {
+        "name": "Rihito Yamamoto",
+        "from": "Sint-Truiden",
+        "fee_eur_m": 7,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Johan Manzambi",
+        "to": "Aston Villa",
+        "fee_eur_m": 59.5,
+        "position": "AM"
+      },
+      {
+        "name": "Noah Atubolu",
+        "to": "Eintracht Frankfurt",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Junior Adamu",
+        "to": "Schalke 04",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Nicolas Hofler",
+        "to": "SC Freiburg II (internal)",
+        "fee_eur_m": null,
+        "position": "DM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Mio Backhaus",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Florian Muller",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lukas Kubler",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matthias Ginter",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Philipp Lienhart",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jordy Makengo",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Max Rosenfelder",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bruno Ogbus",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christian Gunter",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Maximilian Eggestein",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yannik Engelhardt",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Patrick Osterhage",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rihito Yamamoto",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jan-Niklas Beste",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yuito Suzuki",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Derry Scherhant",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vincenzo Grifo",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Igor Matanovic",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lucas Holer",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Keisuke Goto",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Stable coaching and leadership group (Schuster extended)",
+    "Experienced back line (Ginter, Lienhart, Kubler)",
+    "Proven in Europe: reached 2025/26 Europa League final",
+    "Strong start to 2026/27 (won first three competitive games)"
+  ],
+  "weaknesses": [
+    "Lost creative engine Manzambi and No.1 Atubolu in one window",
+    "New 22-year-old goalkeeper Backhaus untested at this level",
+    "Ageing defensive core (Kubler 34, Ginter 32)",
+    "Limited scoring depth beyond Matanovic"
+  ],
+  "positional_needs": [
+    {
+      "position": "AM",
+      "priority": "high",
+      "profile": "ball-carrying central/attacking midfielder 20-25",
+      "reason": "Johan Manzambi sold to Aston Villa (~EUR 59.5m); no direct replacement identified in sources.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "right-back 21-26 to succeed Kubler",
+      "reason": "Kubler (34) still starting per predicted XI.",
+      "budget_eur_m": 8,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "ball-playing CB 21-26",
+      "reason": "Ginter (32) and Lienhart (30) ageing; Rosenfelder reported injured for several weeks (undated bulinews).",
+      "budget_eur_m": 10,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "low",
+      "profile": "penalty-box striker 22-27",
+      "reason": "Adamu sold to Schalke; Holer ageing; Goto a prospect.",
+      "budget_eur_m": 8,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.uefa.com/uefaeuropaleague/news/02a5-20ac3759bba4-7f91e47690b9-1000--freiburg-0-3-aston-villa-highlights-brilliant-villans-win-eu/",
+    "https://www.beinsports.com/en-us/soccer/uefa-europa-league/articles/grief-prevails--schuster-despondent-after-freiburgs-europa-league-thumping-2026-05-20",
+    "https://ianslive.in/football-loose-ends-remain-as-bundesliga-wraps-up-2025-26-season--20260517190144",
+    "https://www.espn.com/soccer/team/stats/_/id/126/scoring",
+    "https://bundesliga.com/en/bundesliga/news/freiburg-2026-27-season-preview-schuster-grifo-ginter-backhaus-38841",
+    "https://www.scfreiburg.com/en/latest/news/first-team/2025-26/julian-schuster-signs-contract-extension/",
+    "https://www.bundesliga.com/en/bundesliga/news/mio-backhaus-freiburg-werder-bremen-signing-germany-youth-37531",
+    "https://bulinews.com/nicolas-hofler-moves-freiburg-second-team",
+    "https://www.flashscore.de/news/fu-ball-bundesliga-bundesliga-alle-neuzugange-abgange-im-sommer-2026/SCidvab2/",
+    "https://www.ligainsider.de/bundesliga/transfers/sc-freiburg/18/",
+    "https://www.sportsmole.co.uk/football/freiburg/europa-conference-league/preview/freiburg-vs-fc-twente-prediction-team-news-lineups_609722.html",
+    "https://www.scfreiburg.com/en/latest/first-team/news/2026-27/uecl-league-phase-draw-complete/",
+    "https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft",
+    "https://www.footlive.com/score/eintracht-frankfurt-vs-freiburg-2026-09-19/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: EL final loss to Villa (UEFA/ESPN), Schuster extension (club), Backhaus signing (bundesliga.com), Hofler to II team, Conference League 2026/27 participation (club/UEFA), arrivals with fees (Flashscore DE overview - fees vary by source: Goto/Yamamoto alternatively 8m), Adamu to Schalke. Manzambi destination conflicting in snippets (ligainsider headline: Newcastle; bundesliga.com overview: Aston Villa) - Aston Villa used, consistent with clubs/aston_villa.json; fee 59.5 from that file. Atubolu to Frankfurt from FotMob Frankfurt signings snippet. 2025/26 final position 7 is inferred not table-verified; points null. Squad from Nov 2026 Sportsmole predicted XI plus players not reported departed (Muller, Gunter, Ogbus, Osterhage, Dinkci, Holer, Grifo) - those not individually confirmed for 2026/27. Florian Muller presence unverified. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable). Eren Dinkci removed: started for Werder Bremen v Gladbach on 27 Nov 2026 (bulinews confirmed lineup), so no longer at Freiburg (transfer details not found)."
+  }
+}

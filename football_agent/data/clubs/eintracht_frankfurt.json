@@ -1,0 +1,560 @@
+{
+  "club_id": "eintracht_frankfurt",
+  "name": "Eintracht Frankfurt",
+  "short_name": "Frankfurt",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Frankfurt am Main",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "UEFA 5-year club coefficient 16th (83.000) in a 90min.de snapshot of 27 Feb 2026 but 32nd (55.000) in a later undated 90min snapshot; 2025/26 Bundesliga 8th, no European football in 2026/27 (first absence in six years). Judged tier 2 (strong top-flight club with recent European pedigree) rather than tier 1.",
+    "sources": [
+      "https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft",
+      "https://bundesliga.com/en/bundesliga/news/eintracht-frankfurt-2026-27-season-preview-europe-hutter-onyedika-burkardt-38769"
+    ]
+  },
+  "competitions_2026_27": "Bundesliga and DFB-Pokal only",
+  "head_coach": {
+    "name": "Adi Hutter",
+    "since": "2026-07",
+    "nationality": "AUT",
+    "preferred_formation": null,
+    "style_keywords": [
+      "second spell (first 2018-2021)"
+    ],
+    "note": "Replaced Albert Riera; exact appointment month not verified"
+  },
+  "identity": {
+    "playing_style": "Hutter's second spell began with a 3-1 win at Mainz on matchday 3 (Uzun brace). Reports note questions over Can Uzun's defensive duties within Hutter's preferred system. Insufficient sourced detail for a fuller tactical description.",
+    "principles": [
+      "trading club under sporting director Markus Krosche: buy low, sell high (Brown to Bayern ~EUR 50m, Amenda to Coventry ~EUR 18m)",
+      "loan-with-obligation exits (Larsson to Fulham, Bahoya to Leeds)"
+    ],
+    "club_character": "Large, intense fanbase; European pedigree (2022 Europa League winners); high expectations after missing Europe in 2026/27.",
+    "ownership": "Eintracht Frankfurt Fussball AG, majority held by member association Eintracht Frankfurt e.V. (50+1)",
+    "political_and_social_context": null,
+    "languages": [
+      "de"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Net seller in summer 2026: reported surplus ~EUR 45.75m (90min) or +EUR 53.7m (league overview); further ~EUR 55m due in 2027 if Larsson/Bahoya obligations trigger",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 8,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Jonathan Burkardt",
+      "goals": 11
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    },
+    "note": "Narrowly missed Conference League after 2-2 v Stuttgart on matchday 34; coach Albert Riera's spell described as poor"
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Noah Atubolu",
+        "from": "SC Freiburg",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Lilian Brassier",
+        "from": "Rennes",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Raphael Onyedika",
+        "from": "Club Brugge",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Otavio",
+        "from": "Estrela da Amadora",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Noel Aseko",
+        "from": "Bayern Munich",
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Nathaniel Brown",
+        "to": "Bayern Munich",
+        "fee_eur_m": 50,
+        "position": "LB"
+      },
+      {
+        "name": "Aurele Amenda",
+        "to": "Coventry City",
+        "fee_eur_m": 18,
+        "position": "CB"
+      },
+      {
+        "name": "Rasmus Kristensen",
+        "to": "Midtjylland",
+        "fee_eur_m": 6,
+        "position": "RB"
+      },
+      {
+        "name": "Ellyes Skhiri",
+        "to": "1. FC Koln",
+        "fee_eur_m": 0,
+        "position": "DM"
+      },
+      {
+        "name": "Hugo Larsson",
+        "to": "Fulham (loan, obligation >EUR 20m)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Jean-Matteo Bahoya",
+        "to": "Leeds United (loan EUR 2m, obligation EUR 25m)",
+        "fee_eur_m": 2,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": -45.75,
+    "net_spend_note": "90min figure; league overview gives -53.7; sources conflict"
+  },
+  "squad": [
+    {
+      "name": "Noah Atubolu",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kaua Santos",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Michael Zetterer",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Robin Koch",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lilian Brassier",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arthur Theate",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 26,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nnamdi Collins",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 22,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Raphael Onyedika",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oscar Hojlund",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Noel Aseko",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mario Gotze",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "GER",
+      "contract_until": 2028,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Can Uzun",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fares Chaibi",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ansgar Knauff",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ritsu Doan",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Malik Pimpong",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Otavio",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jonathan Burkardt",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced spine: Koch, Gotze, Burkardt (2025/26 top scorer, 11)",
+    "Young creative talent in Can Uzun",
+    "Financial headroom from ~EUR 45-54m net transfer surplus",
+    "No European fixtures - full focus on league"
+  ],
+  "weaknesses": [
+    "Lost both starting full-back/wing-back options (Brown, Kristensen) and midfield starters Larsson and Skhiri",
+    "Goalkeeping position described as 'up in the air' pre-season (bundesliga.com)",
+    "Failed deadline-day striker move (Kalimuendo return collapsed)",
+    "Coaching reset after poor Riera spell"
+  ],
+  "positional_needs": [
+    {
+      "position": "LB",
+      "priority": "high",
+      "profile": "attacking left-back/wing-back, 20-25",
+      "reason": "Nathaniel Brown sold to Bayern (~EUR 50m); no like-for-like arrival found in sources.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "second striker to support Burkardt, 22-27",
+      "reason": "Deadline-day return of Arnaud Kalimuendo collapsed (hessenschau); Burkardt sole established scorer.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box midfielder, 21-26",
+      "reason": "Hugo Larsson (Fulham) and Ellyes Skhiri (Koln) departed; Onyedika the only established arrival.",
+      "budget_eur_m": 12,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "right-back 22-27",
+      "reason": "Kristensen sold to Midtjylland; Collins (22) covering.",
+      "budget_eur_m": 8,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.espn.com/soccer/team/stats/_/id/125/scoring",
+    "https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-vfb-stuttgart-match-report-highlights-matchday-34-37430",
+    "https://bundesliga.com/en/bundesliga/news/eintracht-frankfurt-2026-27-season-preview-europe-hutter-onyedika-burkardt-38769",
+    "https://www.fotmob.com/teams/9810/overview",
+    "https://www.90min.de/krosche-magie-am-ende-das-grosse-transfer-zeugnis-2026-27-fur-eintracht-frankfurt-01m1panrxp6w",
+    "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/larsson-abgang-besiegelt-enttaeuschenden-deadline-day---kalimuendo-kommt-nicht-v2,abgang-larsson-100.html",
+    "https://www.ligainsider.de/mobile/eintracht-frankfurt/3/top-elf-prognose-eintracht-frankfurt-im-check-414027/",
+    "https://www.ligainsider.de/bundesliga/team/eintracht-frankfurt/3/saison-2026-2027/186626",
+    "https://www.bundesliga.com/en/bundesliga/news/mainz-eintracht-frankfurt-match-report-highlights-matchday-3-uzun-burkardt-atubolu-39155",
+    "https://www.getfootballnewsgermany.com/2026/bundesliga-frankfurt-hamburg-md8-26-ratings/",
+    "https://www.getfootballnewsgermany.com/2026/can-adi-hutter-new-look-frankfurt-challenge-bundesliga-elite/",
+    "https://www.footlive.com/score/eintracht-frankfurt-vs-freiburg-2026-09-19/",
+    "https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low-medium",
+    "notes": "Web-search snippets only. Verified: 8th place 2025/26 (ESPN) - points not found; Burkardt 11 goals top scorer (ESPN); Hutter second spell (bundesliga.com); no European football 2026/27. Arrivals from FotMob snippet ('and 7 more' unlisted); fees for arrivals not found. Departures/fees from 90min transfer report and hessenschau. Squad is a compilation of 2026/27 match/ticker mentions plus players not reported as leaving (Zetterer, Kaua Santos, Theate, Knauff, Doan, Chaibi, Gotze - Gotze contract to 2028 per 90min) - their presence in the 2026/27 squad is NOT individually confirmed. Roles assigned only for players named in 2026/27 match reports; others null. Hutter's formation not sourced. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable)."
+  }
+}

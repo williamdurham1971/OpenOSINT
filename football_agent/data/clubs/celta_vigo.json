@@ -1,0 +1,608 @@
+{
+  "club_id": "celta_vigo",
+  "name": "RC Celta de Vigo",
+  "short_name": "Celta",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Vigo",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "6th in La Liga 2025/26 (54 pts) and playing the 2026/27 UEFA Europa League league phase (matches vs Union SG, Bournemouth in Nov 2026). Mid-sized budget; 15th in La Liga with 13 pts before MD15 2026/27.",
+    "sources": [
+      "https://lastseason.co.uk/la-liga/2025-26/",
+      "https://www.elespanol.com/deportes/futbol/20260523/girona-mallorca-consuman-descenso-segunda-celta-clasifica-europa-league-getafe-conference/1003744257281_0.html",
+      "https://khelnow.com/football/celta-vigo-vs-bournemouth-preview-europa-league-202611"
+    ]
+  },
+  "head_coach": {
+    "name": "Claudio Giraldez",
+    "since": null,
+    "nationality": "ESP",
+    "preferred_formation": "3-4-3",
+    "style_keywords": [
+      "back three",
+      "wing-backs",
+      "academy-heavy"
+    ],
+    "notes": "3-4-3 confirmed across several Nov 2026 line-up sources; appointment date not re-verified this session."
+  },
+  "identity": {
+    "playing_style": "Giraldez's Celta play a 3-4-3 with a back three (Javi Rodriguez, Yoel Lago, Marcos Alonso), wing-backs (Carreira, Galan/Hugo Alvarez) and a front three drawn from Swedberg, Duran, Hugo Alvarez, Aspas, Jutgla, Driouech.",
+    "principles": [
+      "A Madroa academy pathway (Yoel Lago promoted 2026)",
+      "financial-sustainability-driven sales"
+    ],
+    "club_character": "Galician club with strong local identity; Balaidos; club icon Iago Aspas (39).",
+    "ownership": "private - majority owner/president Marian Mourino family (not re-verified)",
+    "political_and_social_context": null,
+    "languages": [
+      "es",
+      "gl"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: ~10-12 departures incl. Oscar Mingueza and Fer Lopez, free signings (Febas from Elche, Galan from Osasuna); sale needed before 30 Jun for LaLiga financial control.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 6,
+    "points": 54,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 53,
+    "goals_against": 48,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Aleix Febas",
+        "from": "Elche (free)",
+        "fee_eur_m": 0,
+        "position": "CM"
+      },
+      {
+        "name": "Javi Galan",
+        "from": "Osasuna (free)",
+        "fee_eur_m": 0,
+        "position": "LB"
+      },
+      {
+        "name": "Yoel Lago",
+        "from": "academy (Celta Fortuna) promotion",
+        "fee_eur_m": 0,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Oscar Mingueza",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Fer Lopez",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Matias Vecino",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Manu Fernandez",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Carles Perez",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Franco Cervi",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Mihailo Ristic",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Joseph Aidoo",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Ionut Radu",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ROU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ivan Villar",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Javi Rodriguez",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yoel Lago",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marcos Alonso",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 35,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sebastian Caceres",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sergio Carreira",
+      "position": "RB",
+      "secondary_positions": [
+        "RWB"
+      ],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Javi Rueda",
+      "position": "RB",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Javi Galan",
+      "position": "LB",
+      "secondary_positions": [
+        "LWB"
+      ],
+      "age": 32,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hugo Burcio",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ilaix Moriba",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "GUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aleix Febas",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Miguel Roman",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "among nine players unavailable for Real Madrid match (21 Nov 2026) - nature not sourced"
+    },
+    {
+      "name": "Pablo Duran",
+      "position": "AM",
+      "secondary_positions": [
+        "ST"
+      ],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hugo Alvarez",
+      "position": "LW",
+      "secondary_positions": [
+        "LWB"
+      ],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Williot Swedberg",
+      "position": "RW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 22,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Couhaib Driouech",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Iago Aspas",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 39,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ferran Jutgla",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Borja Iglesias",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "among nine players unavailable for Real Madrid match (21 Nov 2026) - nature not sourced; LaLiga log also shows a Aug 2025 move to Betis - status conflicting"
+    },
+    {
+      "name": "Mateo Sobral",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "among nine players unavailable for Real Madrid match (21 Nov 2026) - nature not sourced",
+      "position_source_label": "FW"
+    }
+  ],
+  "strengths": [
+    "Clear tactical identity (3-4-3) under Giraldez",
+    "Young academy-produced players (Javi Rodriguez, Yoel Lago, Hugo Alvarez, Duran)",
+    "Attacking depth across front three",
+    "European experience: 6th in 2025/26, Europa League 2026/27"
+  ],
+  "weaknesses": [
+    "Poor 2026/27 league form: 15th with 13 points before MD15",
+    "Injury crisis: nine players unavailable on 21 Nov 2026",
+    "Key 2025/26 players sold (Mingueza, Fer Lopez)",
+    "Ageing leaders: Aspas 39, Alonso 35"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "left-footed starting centre-back 23-28 for a back three",
+      "reason": "Club targeted two centre-backs before window close (El Gol Digital); Aidoo left; Marcos Alonso is 35.",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "mobile centre-forward 23-28",
+      "reason": "Aspas 39, Borja Iglesias injured/status unclear; a forward was on the summer shopping list.",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "left wing-back",
+      "reason": "Club sought a left 'carrilero' before deadline; Ristic left; Galan 32.",
+      "budget_eur_m": 4,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE",
+      "position_source_label": "LWB"
+    }
+  ],
+  "position_benchmarks": {
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://bolavip.com/en/soccer/lineups-for-real-madrid-vs-celta-vigo-today-in-2026-27-laliga-on-november-21",
+    "https://worldsoccertalk.com/news/real-madrid-vs-celta-vigo-lineups-for-the-2026-27-laliga-match/",
+    "https://www.vavel.com/en-us/soccer/2026/11/21/1280093-real-madrid-vs-celta-live-latest-score-goals-and-laliga-updates.html",
+    "https://www.ysscores.com/en/lineup/6112348/Celta-de-Vigo-vs-AFC-Bournemouth",
+    "https://khelnow.com/football/celta-vigo-vs-bournemouth-preview-europa-league-202611",
+    "https://www.ysscores.com/en/lineup/5868142/Celta-de-Vigo-vs-Villarreal-CF",
+    "https://www.clarosports.com/futbol/laliga/barcelona-vs-celta-de-vigo-en-vivo-horario-alineaciones-y-donde-ver-la-jornada-15-de-laliga-2026/",
+    "https://www.elgoldigital.com/futbol/rc-celta-de-vigo/celta-12-salidas-6-fichajes-giraldez-garces-limpia-vestuario/",
+    "https://radiomarcavigo.com/el-celta-cierra-el-mercado-seis-fichajes-una-profunda-operacion-salida-y-una-plantilla-renovada-para-giraldez/",
+    "https://betsuites.com/noticias/analisis-mercado-fichajes-celta-vigo/",
+    "https://www.laliga.com/es-GB/clubes/rc-celta/fichajes",
+    "https://www.elespanol.com/deportes/futbol/20260523/girona-mallorca-consuman-descenso-segunda-celta-clasifica-europa-league-getafe-conference/1003744257281_0.html",
+    "https://lastseason.co.uk/la-liga/2025-26/",
+    "https://en.wikipedia.org/wiki/Template:2025%E2%80%9326_La_Liga_table"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Verified: 6th 54 pts 53-48 in 2025/26; Europa League 2026/27 participation; Nov 2026 line-ups (3-4-3); summer departures list; 15th/13 pts before MD15. Not verified: full list of six summer signings (only Febas, Galan named), W/D/L, cup result, top scorer, contracts, coach start date, MD15 result vs Barcelona (4-0 vs 4-1 conflict). Borja Iglesias' status conflicts (LaLiga log shows 2025 move to Betis yet Nov 2026 reports list him as an unavailable Celta player). Sebastian Caceres appears only in a probable XI. Ages from widely published birth dates, not individually re-verified. Budgets are estimates. [Verification 2026-12-07] 2 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

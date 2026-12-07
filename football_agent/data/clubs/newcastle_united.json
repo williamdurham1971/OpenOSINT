@@ -1,0 +1,596 @@
+{
+  "club_id": "newcastle_united",
+  "name": "Newcastle United FC",
+  "short_name": "Newcastle",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Newcastle upon Tyne",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "Strong top-flight club with very wealthy state-linked ownership and recent European participation (2025/26 UCL), but finished 12th in 2025/26 (49 pts) and is not in the 2026/27 UCL league phase.",
+    "sources": [
+      "https://www.nbcsports.com/premier-league-table-2025-26-season-standings"
+    ]
+  },
+  "head_coach": {
+    "name": "Matthias Jaissle",
+    "since": "2026-08",
+    "nationality": "GER",
+    "preferred_formation": null,
+    "style_keywords": [
+      "development record (per Sporting Life)"
+    ]
+  },
+  "identity": {
+    "playing_style": "Jaissle (ex-Al-Ahli, four-year deal, ~GBP 9m compensation) was appointed on 5-6 Aug 2026. Nov 2026 predicted XI suggests a 4-2-3-1 (Joelinton/Gonzalez pivot, Willock No.10). Detailed style evidence not sourced.",
+    "principles": [
+      "sell high (Tonali, Gordon, Isak) and reduce squad age (Sporting Life)",
+      "young signings (Toure, Steur, Bamba, Jaouen, Hornicek)"
+    ],
+    "club_character": "One-club city with intense fan culture; transition season after Eddie Howe's exit.",
+    "ownership": "Majority owned by Saudi Arabia's Public Investment Fund (PIF).",
+    "political_and_social_context": null,
+    "languages": [
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: major sales banked, younger profiles bought.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 12,
+    "points": 49,
+    "played": 38,
+    "won": 14,
+    "drawn": 7,
+    "lost": 17,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Ewen Jaouen",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Bazoumana Toure",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Sean Steur",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Aladji Bamba",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Lukas Hornicek",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Amar Dedic",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Sandro Tonali",
+        "to": "Tottenham Hotspur",
+        "fee_eur_m": 115.0,
+        "position": "CM"
+      },
+      {
+        "name": "Anthony Gordon",
+        "to": "Barcelona",
+        "fee_eur_m": 80.0,
+        "position": "LW"
+      },
+      {
+        "name": "Kieran Trippier",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Bruno Guimaraes",
+        "to": "Arsenal (reported by one 19 Aug outlet; not fully confirmed)",
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Lukas Hornicek",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nick Pope",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ewen Jaouen",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "hamstring - definitely out per Sports Mole preview 2026-11-02"
+    },
+    {
+      "name": "Amar Dedic",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tino Livramento",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee - out per Sports Mole preview 2026-11-02"
+    },
+    {
+      "name": "Malick Thiaw",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sven Botman",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dan Burn",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lewis Hall",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joelinton",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gonzalez",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lewis Miley",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "muscle - doubtful per Sports Mole 2026-11-02"
+    },
+    {
+      "name": "Sean Steur",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aladji Bamba",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joe Willock",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jacob Ramsey",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh - sidelined per Sports Mole 2026-10-17"
+    },
+    {
+      "name": "Jacob Murphy",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Harvey Barnes",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bazoumana Toure",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Anthony Elanga",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh - sidelined per Sports Mole 2026-10-17"
+    },
+    {
+      "name": "Yoane Wissa",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "William Osula",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matias Fernandez-Pardo",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "illness - doubtful per Sports Mole 2026-11-02"
+    }
+  ],
+  "strengths": [
+    "Large transfer income banked (Tonali, Gordon, earlier Isak) gives reinvestment capacity.",
+    "Striker options: Wissa, Woltemade, Osula.",
+    "Experienced spine retained: Botman, Joelinton, Burn, Pope."
+  ],
+  "weaknesses": [
+    "Lost key creative/midfield players (Tonali, Gordon, likely Bruno Guimaraes) in one window.",
+    "New coach appointed only in August 2026 - limited pre-season.",
+    "Long injury list in Oct-Nov 2026 (Livramento, Jaouen, Elanga, Ramsey, Miley).",
+    "12th in 2025/26 with 17 defeats."
+  ],
+  "positional_needs": [
+    {
+      "position": "CM",
+      "priority": "high",
+      "profile": "progressive box-to-box/deep playmaker, 21-27",
+      "reason": "Tonali sold to Spurs and Bruno Guimaraes reportedly sold to Arsenal; current pivot Joelinton/Gonzalez with Miley injured.",
+      "budget_eur_m": 50,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "athletic right-back cover",
+      "reason": "Trippier departed; Livramento out with knee injury leaving Dedic as only senior option.",
+      "budget_eur_m": 20,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "direct 1v1 winger",
+      "reason": "Gordon sold to Barcelona; Toure described as long-term replacement but young; Elanga injured.",
+      "budget_eur_m": 35,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.nbcsports.com/premier-league-table-2025-26-season-standings",
+    "https://www.espn.com/soccer/story/_/id/49488797/matthias-jaissle-new-newcastle-united-head-coach-eddie-howe",
+    "https://www.itv.com/news/tyne-tees/2026-08-05/newcastle-united-confirm-appointment-of-matthias-jaissle-as-new-head-coach",
+    "https://www.beinsports.com/en-us/soccer/premier-league/articles/newcastle-squad-needs-adjustments-in-transfer-window-says-jaissle-2026-08-19",
+    "https://www.sportinglife.com/football/news/what-will-newcastle-look-like-under-matthias-jaissles-leadership/233783",
+    "https://thenationalnews.com/sport/football/2026/08/06/matthias-jaissles-newcastle-in-tray-guimaraes-exit-toney-time-and-liverpool-test",
+    "https://www.sportsmole.co.uk/football/newcastle-united/predicted-lineups/wissa-returns-in-quadruple-change-predicted-newcastle-xi-vs-everton_608135.html",
+    "https://www.sportsmole.co.uk/football/newcastle-united/predicted-lineups/joelinton-osula-dedic-decisions-predicted-newcastle-lineup-vs-aston-villa_606926.html",
+    "https://www.planetfootball.com/newcastle-united/newcastle-predicted-lineup-matthias-jaissle-new-manager",
+    "https://www.juventus.com/en/news/articles/nick-woltemade-joins-01-09-26"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Snippets only. 2025/26: 12th, 49 pts, 14-7-17 sourced (NBC). Arrivals' origin clubs and fees not sourced (Dedic previously Benfica, not re-verified). Fees GBP->EUR ~1.15. 'Gonzalez' in Nov 2026 predicted XI not further identified. Squad includes Pope, Burn and Woltemade on the basis of 2026/27 previews; whether Bruno Guimaraes actually left is unconfirmed and he is excluded. No December 2026 team news found. Ages/nationalities/contracts null. Budgets are estimates. [Verification 2026-12-07] Removed Nick Woltemade from squad: on season-long loan at Juventus (1 Sep 2026 to 30 Jun 2027); remains Newcastle-owned."
+  }
+}

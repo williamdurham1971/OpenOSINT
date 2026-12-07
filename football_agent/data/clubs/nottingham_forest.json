@@ -1,0 +1,522 @@
+{
+  "club_id": "nottingham_forest",
+  "name": "Nottingham Forest FC",
+  "short_name": "Nottingham Forest",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Nottingham",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight club: 16th in 2025/26 Premier League (44 pts) and no European football in 2026/27; 2025/26 Europa League run (reached at least the quarter-final vs Porto) adds coefficient but not enough for tier 2.",
+    "sources": [
+      "https://www.outlookindia.com/sports/football/english-premier-league-2025-26-matchday-38-final-day-wrap-west-ham-relegated-pep-guardiola-mohamed-salah-exit",
+      "https://www.uefa.com/uefaeuropaleague/clubs/52681--nott-m-forest/matches"
+    ]
+  },
+  "head_coach": {
+    "name": "Oliver Glasner",
+    "since": "2026-07",
+    "nationality": "AUT",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "Appointed 6 Jul 2026 after Vitor Pereira's departure; fifth Forest head coach in under 12 months (SI)"
+  },
+  "identity": {
+    "playing_style": null,
+    "principles": [
+      "high managerial turnover under owner Evangelos Marinakis (Nuno, Postecoglou, Dyche, Pereira, Glasner within a year)",
+      "sells top assets at record fees (Elliot Anderson to Man City GBP 116m)"
+    ],
+    "club_character": "Two-time European Cup winners with a demanding fanbase at the City Ground; 2025/26 described as 'turbulent', with a first European campaign since the 1990s.",
+    "ownership": "Private: Evangelos Marinakis (GRE).",
+    "political_and_social_context": null,
+    "languages": [
+      "en",
+      "de",
+      "pt"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: record sale of Anderson reinvested in Delap, Diomande, Munoz, Gustavo Sa.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 16,
+    "points": 44,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "uel_result": "Reached at least quarter-final (vs Porto, Apr 2026); a 7 May 2026 0-4 away loss to Aston Villa listed by FotMob suggests a semi-final exit to the eventual winners - inferred, not confirmed",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Morgan Gibbs-White",
+      "goals": 15,
+      "note": "league goals per FotMob snapshot; may predate season end"
+    },
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Liam Delap",
+        "from": "Chelsea",
+        "fee_eur_m": 52,
+        "position": "ST",
+        "note": "Squawka GBP 45m; other reports GBP 50m"
+      },
+      {
+        "name": "Ousmane Diomande",
+        "from": "Sporting CP",
+        "fee_eur_m": 39,
+        "position": "CB",
+        "note": "GBP 34m"
+      },
+      {
+        "name": "Daniel Munoz",
+        "from": "Crystal Palace",
+        "fee_eur_m": 25,
+        "position": "RB",
+        "note": "GBP 22m, 31 Aug 2026 (Vavel)"
+      },
+      {
+        "name": "Gustavo Sa",
+        "from": "Famalicao",
+        "fee_eur_m": 19.5,
+        "position": "CM",
+        "note": "GBP 17m (Squawka table)"
+      },
+      {
+        "name": "Steven Benda",
+        "from": "Fulham",
+        "fee_eur_m": 0,
+        "position": "GK"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Elliot Anderson",
+        "to": "Manchester City",
+        "fee_eur_m": 133,
+        "position": "CM",
+        "note": "club-record GBP 116m"
+      },
+      {
+        "name": "Taiwo Awoniyi",
+        "to": "Coventry City",
+        "fee_eur_m": 10.4,
+        "position": "ST"
+      }
+    ],
+    "net_spend_eur_m": null,
+    "note": "Squawka counts 7 signings and 7 departures; not all identified"
+  },
+  "squad": [
+    {
+      "name": "Matz Sels",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Steven Benda",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Murillo",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nikola Milenkovic",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ousmane Diomande",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Neco Williams",
+      "position": "RB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 25,
+      "nationality": "WAL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daniel Munoz",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "COL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nicolo Savona",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "long-term injury (Oct 2026 reports)"
+    },
+    {
+      "name": "Ryan Yates",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ruled out (autumn 2026 Leeds preview)"
+    },
+    {
+      "name": "Nicolas Dominguez",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gustavo Sa",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Morgan Gibbs-White",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "minor muscle issue Oct 2026, returned"
+    },
+    {
+      "name": "Callum Hudson-Odoi",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Omari Hutchinson",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dan Ndoye",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Chris Wood",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "NZL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Igor Jesus",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "long-term injury (Oct 2026 reports)"
+    },
+    {
+      "name": "Liam Delap",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Gibbs-White as proven creator/scorer (15 league goals 2025/26 per FotMob)",
+    "Heavy summer reinvestment after record Anderson sale",
+    "European experience from 2025/26 Europa League run"
+  ],
+  "weaknesses": [
+    "Extreme coaching instability (five head coaches in <12 months)",
+    "Lost key midfielder Elliot Anderson",
+    "Finishing problems ('recent profligacy', Glasner, Oct 2026)",
+    "Long-term injuries to Igor Jesus and Savona"
+  ],
+  "positional_needs": [
+    {
+      "position": "CM",
+      "priority": "high",
+      "profile": "press-resistant box-to-box midfielder, 22-27",
+      "reason": "Elliot Anderson sold for GBP 116m; Yates injured; Gustavo Sa (21) new to the league.",
+      "budget_eur_m": 40,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "successor to Chris Wood (35), 22-27",
+      "reason": "Wood ageing, Igor Jesus long-term injured, Awoniyi sold; Glasner publicly addressed poor finishing.",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "long-term No.1, 24-29",
+      "reason": "Matz Sels is 34.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "AM": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "key_passes_p90": null
+    },
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://www.outlookindia.com/sports/football/english-premier-league-2025-26-matchday-38-final-day-wrap-west-ham-relegated-pep-guardiola-mohamed-salah-exit",
+    "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league",
+    "https://www.fotmob.com/en-GB/teams/10203/overview",
+    "https://www.uefa.com/uefaeuropaleague/clubs/52681--nott-m-forest/matches",
+    "https://africa.espn.com/football/story/_/id/49250725/oliver-glasner-nottingham-forest-manager",
+    "https://www.si.com/soccer/nottingham-forest-confirm-appointment-fifth-manager-under-12-months",
+    "https://www.football365.com/news/oliver-glasner-confirmed-new-manager-evangelos-marinakis-praise",
+    "https://www.squawka.com/en/transfers/nottingham-forest/",
+    "https://www.vavel.com/en/football/2026/09/01/premier-league/1269876-nottingham-forest-summer-transfer-window-summary.html",
+    "https://cryptobriefing.com/nottingham-forest-signs-ousmane-diomande/",
+    "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/news/will-gibbs-white-return-glasner-delivers-mixed-nottingham-forest-injury-update_607375.html",
+    "https://www.brentfordfc.com/en/news/match-previews-brentford-v-nottingham-forest-premier-league-31-10-2026",
+    "https://yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-nottingham-forest-ryan-yates-nicola-savona-8933612",
+    "https://www.vavel.com/en/football/2026/10/16/premier-league/1275628-oliver-glasner-reveals-chris-wood-s-speech-to-help-reverse-forest-s-recent-profligacy.html"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Verified: 16th on 44 pts (Outlook India final-day wrap); Glasner appointment 6 Jul 2026; headline summer deals with fee conflicts noted. W/D/L, goals not found. UEL 2025/26 depth inferred. No December 2026 team news found - injury flags are from Oct/Nov 2026 reports and may be stale. Squad includes long-standing players not reported sold (Sels, Murillo, Milenkovic, Williams, Hudson-Odoi, Hutchinson, Ndoye, Dominguez, Wood) - 2026/27 registration not individually verified. No roles assigned (no lineup source). Ages approximate from publicly known birth dates (model knowledge). Budgets are estimates. GBP->EUR ~1.15."
+  }
+}

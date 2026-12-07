@@ -1,0 +1,498 @@
+{
+  "club_id": "toulouse",
+  "name": "Toulouse FC",
+  "short_name": "Toulouse",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Toulouse",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "9th in Ligue 1 2025/26 (45 pts); established top-flight mid-table club; no 2026/27 European competition found. Coefficient/revenue rank not verified.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+      "https://ligue1.com/en/articles/l1_article_5714-26-27-preview-17-toulouse-fc"
+    ]
+  },
+  "head_coach": {
+    "name": "Jens Berthel Askou",
+    "since": "2026-06",
+    "nationality": "DEN",
+    "preferred_formation": "4-4-2",
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": "New coach Jens Berthel Askou arrived from Motherwell (4th in the Scottish Premiership, European qualification). Predicted XI vs PSG (Dec 2026) is a 4-4-2: Restes; Tape, McKenzie, Koumbassa, Diallo; Jorgensen, Casseres, Sigur, Donnum; Tengstedt, Russell-Rowe.",
+    "principles": [
+      "data-led recruitment from smaller/Nordic markets (Oppong from Brommapojkarna, Jorgensen from Viborg, Tengstedt)",
+      "loans of high-potential players (Odogu from Milan)"
+    ],
+    "club_character": "Mid-sized Ligue 1 club, US-owned (RedBird) and part of a data-driven model; modest pressure.",
+    "ownership": "RedBird Capital Partners - not re-verified in this run",
+    "political_and_social_context": null,
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Buy undervalued players from smaller leagues, sell on (Cresswell to Rennes, Emersonn to Ipswich).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 9,
+    "points": 45,
+    "played": 34,
+    "won": 12,
+    "drawn": 9,
+    "lost": 13,
+    "goals_for": 47,
+    "goals_against": 46,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Ismail Diallo",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Christ Tape",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Sion Oppong",
+        "from": "Brommapojkarna",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "David Odogu",
+        "from": "AC Milan (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Thomas Jorgensen",
+        "from": "Viborg",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Niko Sigur",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Casper Tengstedt",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Emersonn",
+        "to": "Ipswich Town",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Charlie Cresswell",
+        "to": "Rennes",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Dayann Methalie",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Ibrahim Cissoko",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "FW"
+      },
+      {
+        "name": "Edhy Zuliani",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Guillaume Restes",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christ Tape",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mark McKenzie",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Seny Koumbassa",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rasmus Nicolaisen",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee - out several weeks (coach, Dec 2026; one source says doubtful)"
+    },
+    {
+      "name": "David Odogu",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ismail Diallo",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cristian Casseres",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "VEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thomas Jorgensen",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Niko Sigur",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aron Donnum",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NOR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rafik Messali",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh - close to returning (Dec 2026)"
+    },
+    {
+      "name": "Sion Oppong",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yann Gboho",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Casper Tengstedt",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jacen Russell-Rowe",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CAN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Balanced 2025/26 (+1 GD, 46 conceded)",
+    "Proven model of sourcing value from smaller leagues",
+    "Young GK Restes established starter"
+  ],
+  "weaknesses": [
+    "Lost 2025/26 striker Emersonn (7 goals) and CB Cresswell",
+    "New coach with no top-5-league experience",
+    "Captain Nicolaisen injured (Dec 2026)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "left-sided starting CB, 23-28",
+      "reason": "Cresswell sold to Rennes, Zuliani left, captain Nicolaisen out with knee injury",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "20-goal-potential No.9",
+      "reason": "Emersonn sold to Ipswich; scored only 47 league goals in 2025/26",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "progressive_passes_p90": null
+    },
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "LB": {
+      "crosses_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+    "https://ligue1.com/en/articles/l1_article_5714-26-27-preview-17-toulouse-fc",
+    "https://www.footmercato.net/club/tfc/tableau/",
+    "https://www.footballdatabase.eu/en/club/team/6-toulouse_fc/2026-2027",
+    "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Toulouse_Football_Club",
+    "https://www.getfootballnewsfrance.com/2026/toulouse-predicted-xi-v-psg-rasmus-nicolaisen-out-cristian-casseres-to-captain/",
+    "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261204-toulouse-vs-psg-lineups-prediction-betting-picks-odds",
+    "https://heavy.com/sports/soccer/toulouse-vs-psg-injury-news-lineups/"
+  ],
+  "data_quality": {
+    "confidence": "low",
+    "notes": "2025/26 record (9th, 45, 12-9-13, 47-46) from Wikipedia snippet. Coach and transfers from ligue1.com preview + Footmercato; Gboho listed as departure by Footmercato but as continuity player by ligue1.com - kept in squad, unresolved. Origin clubs for Diallo, Tape, Sigur, Tengstedt not sourced. Squad 16 players from Dec 2026 predicted XI and injury notes (below 18). Nationalities from general player records where not stated; null where unsure. Ages, contracts, stats null. Budgets are ESTIMATES."
+  },
+  "as_of": "2026-12-07"
+}

@@ -1,0 +1,720 @@
+{
+  "club_id": "athletic_club",
+  "name": "Athletic Club",
+  "short_name": "Athletic",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Bilbao",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "Played the 2025/26 UEFA Champions League league phase (8 games, 2W 2D 4L per UEFA club history) and a long-standing top-flight club never relegated; but finished 12th in La Liga 2025/26 and is not in European competition in 2026/27. Not top-20 in UEFA coefficient or Deloitte Money League (not verified as such in this session).",
+    "sources": [
+      "https://www.uefa.com/uefachampionsleague/history/clubs/50125/",
+      "https://lastseason.co.uk/la-liga/2025-26/"
+    ]
+  },
+  "head_coach": {
+    "name": "Edin Terzic",
+    "since": "2026-07",
+    "nationality": "GER",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "Dortmund-style vertical transitions",
+      "4-2-3-1",
+      "wide attacking play via Williams brothers"
+    ],
+    "notes": "Appointment announced 5 May 2026, contract to 2028 (Wikipedia). 'since' month approximate (start of 2026/27 season). Style keywords derived from El Gol Digital preview, not from match data."
+  },
+  "identity": {
+    "playing_style": "Under Terzic Athletic are projected to play a 4-2-3-1 (El Gol Digital preview) with Laporte, Unai Simon and Nico Williams as the spine and pace on the flanks. Historically the club relies on intense pressing and wide play, but detailed 2026/27 tactical data was not sourced.",
+    "principles": [
+      "Basque-only player policy (cantera/Basque-linked players only)",
+      "academy pathway via Lezama and Bilbao Athletic",
+      "very limited transfer market activity"
+    ],
+    "club_character": "Member-owned club with a unique Basque-only recruitment philosophy; passionate San Mames support; never relegated from La Liga.",
+    "ownership": "member-owned (socios)",
+    "political_and_social_context": "Publicly documented Basque-player-only policy is an institutional identity; no further claims made.",
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Basque-eligible players only; signings rare and mainly from Basque clubs or returning loanees; Summer 2026 business described as limited.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 12,
+    "points": 45,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 43,
+    "goals_against": 58,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "League phase: 8 played, 2W 2D 4L (UEFA club history) - not progressed per available evidence; exact final league-phase position unverified",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Alvaro Djalo",
+        "from": "loan return",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Hugo Rincon",
+        "from": "loan return",
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Peio Canales",
+        "from": "loan return",
+        "fee_eur_m": null,
+        "position": "AM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Mikel Vesga",
+        "to": "free agent",
+        "fee_eur_m": 0,
+        "position": "CM"
+      },
+      {
+        "name": "Julen Agirrezabala",
+        "to": "Racing Santander (sale EUR 4.5m or loan - sources conflict)",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Inigo Lekue",
+        "to": "retired",
+        "fee_eur_m": 0,
+        "position": "RB"
+      },
+      {
+        "name": "Unai Vencedor",
+        "to": "unverified",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Andoni Gorosabel",
+        "to": "unverified",
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Urko Izeta",
+        "to": "unverified",
+        "fee_eur_m": null,
+        "position": "ST"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Unai Simon",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alex Padilla",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "MEX",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aymeric Laporte",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dani Vivian",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "soleus strain Nov 2026 (moderate); FotMob tags calf injury, return ~mid-Dec 2026"
+    },
+    {
+      "name": "Aitor Paredes",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yeray Alvarez",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Unai Eguiluz",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee/cruciate ligament - recovering, FotMob return ~mid-Jan 2027"
+    },
+    {
+      "name": "Jesus Areso",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hugo Rincon",
+      "position": "RB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yuri Berchiche",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 36,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed doubtful with muscle injury (FotMob, Dec 2026)"
+    },
+    {
+      "name": "Benat Prados",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mikel Jauregizar",
+      "position": "CM",
+      "secondary_positions": [
+        "DM"
+      ],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Inigo Ruiz de Galarreta",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alejandro Rego",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Unai Gerenabarrena",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oihan Sancet",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Peio Canales",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Robert Navarro",
+      "position": "RW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nico Williams",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alex Berenguer",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alvaro Djalo",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nico Serrano",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Inaki Williams",
+      "position": "ST",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 32,
+      "nationality": "GHA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gorka Guruzeta",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "out for the rest of 2026/27 season (comuniate/Terzic, Nov 2026)"
+    },
+    {
+      "name": "Maroan Sannadi",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "sidelined for 'coming months' (Nov 2026)"
+    },
+    {
+      "name": "Johaneko",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vizcay",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "FW"
+    },
+    {
+      "name": "Larrea",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Elite-level spine: Laporte, Unai Simon, Nico Williams (El Gol Digital preview)",
+    "Strong academy depth - many squad players from Lezama/Bilbao Athletic",
+    "Experienced goalkeeper pair (Simon, Padilla)",
+    "Pace and 1v1 threat on the flanks (Nico Williams, Berenguer, Djalo, Navarro)"
+  ],
+  "weaknesses": [
+    "Centre-forward depth: Guruzeta out for the season and Sannadi out for months, leaving Inaki Williams as the only senior No.9 (Nov 2026)",
+    "Ageing defenders/full-backs: Laporte 32, Yeray 31, Yuri 36",
+    "Poor 2025/26 league form: 12th, 43 GF / 58 GA",
+    "Basque-only policy limits the replacement market"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "Basque-eligible centre-forward, aerial/penalty-box presence, ready now",
+      "reason": "Guruzeta out for rest of season, Sannadi out for months; Inaki Williams only available senior striker; Fichajes.net and comuniate (Nov 2026) report club working on a January signing.",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE - not sourced; Athletic historically spends little."
+    },
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "Basque-eligible left-back 21-27",
+      "reason": "Yuri Berchiche is 36 and listed doubtful with a muscle injury; Adama Boiro reportedly left on loan (sources conflict), leaving Hugo Rincon as a converted alternative.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "CB",
+      "priority": "low",
+      "profile": "Basque-eligible young centre-back",
+      "reason": "Laporte 32 and Yeray 31; Vivian and Eguiluz both injured late 2026.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://www.athletic-club.eus/en/news/2026/12/02/squad-list-athletic-club-vs-real-madrid-laliga-2026-27-md15/",
+    "https://www.athletic-club.eus/en/teams/athletic-club/2026-27/squad/",
+    "https://www.athletic-club.eus/en/news/2026/11/20/squad-list-athletic-club-vs-rcd-espanyol-laliga-2026-27-md13/",
+    "https://www.athletic-club.eus/en/news/2026/10/21/squad-list-levante-ud-vs-athletic-club-laliga-2026-27-md6/",
+    "https://en.wikipedia.org/wiki/Edin_Terzi%C4%87",
+    "https://www.elgoldigital.com/futbol/athletic-club/athletic-club-2026-27-edin-terzic-sistema-4-2-3-1-boiro-canales/",
+    "https://lllonline.substack.com/p/laliga-2026-summer-transfer-window",
+    "https://laligaexpert.com/la-liga-season-preview-2026-27/",
+    "https://www.fotmob.com/teams/8315/squad/athletic-club",
+    "https://www.fichajes.net/en/news/athletic-club-must-urgently-turn-to-the-transfer-market-20261105.html",
+    "https://www.elgoldigital.com/futbol/athletic-club/terzic-vivian-centrales-athletic-espanyol/",
+    "https://www.comuniate.com/en/noticias/38557/terzic-on-guruzeta-injury-nico-williams-return-and-attack-options",
+    "https://www.uefa.com/uefachampionsleague/history/clubs/50125/",
+    "https://lastseason.co.uk/la-liga/2025-26/",
+    "https://laligatable.co/tables/2025-26/",
+    "https://www.laliga.com/es-CO/laliga-easports/clasificacion"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: top-flight status 2026/27 (fixtures, squad lists), 12th 45 pts 43-58 (lastseason.co.uk / laligatable.co), coach Terzic, MD15 squad list (2 Dec 2026), injuries to Guruzeta/Sannadi/Vivian. Not verified: W/D/L split, top scorer (FotMob snippets conflicting), Copa del Rey 2025/26 result, exact UCL league-phase position, contracts, shirt numbers (partial), stats. Ages are computed from widely published birth dates and NOT individually re-verified this session; null where unknown. Squad = 23-man MD15 list + injured players (Vivian, Guruzeta, Sannadi, Eguiluz) + Ruiz de Galarreta (MD13 list). Unai Gomez transfer to Udinese (EUR 4.5m) reported by one tracker but conflicts with a preview listing him as squad player; omitted from both lists. Adama Boiro loan departure conflicts with preview projecting him as starting LB; omitted. Roles only where a source projected starters; others null. Budgets are estimates. [Verification 2026-12-07] 1 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

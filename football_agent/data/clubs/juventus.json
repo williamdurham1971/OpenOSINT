@@ -1,0 +1,762 @@
+{
+  "club_id": "juventus",
+  "name": "Juventus FC",
+  "short_name": "Juventus",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Turin",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 1,
+    "basis": "Deloitte Football Money League 2026 (2024/25 revenue): 16th, EUR 401.7m - inside the Money League top 20. Note: only ~35th in an early-2026/27 Sky Sport UEFA club-coefficient snapshot and finished 6th in Serie A 2025/26 (Europa League 2026/27), so tier 1 rests on revenue/stature, not recent European results.",
+    "sources": [
+      "https://www.goal.com/en/news/deloitte-football-money-league-2026/bltedf9c4b411ec7212",
+      "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club"
+    ]
+  },
+  "head_coach": {
+    "name": "Luciano Spalletti",
+    "since": null,
+    "nationality": "ITA",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "alternates 4-2-3-1 and back-three (3-4-2-1 / 3-4-3)",
+      "possession-based build-up",
+      "inverted/hybrid full-backs"
+    ]
+  },
+  "identity": {
+    "playing_style": "Under Spalletti (retained for 2026/27) Juventus have switched between a 4-2-3-1 and a back three (3-4-2-1/3-4-3) according to reported line-ups; Yildiz is the main creative forward. Detailed style metrics were not sourced.",
+    "principles": [
+      "heavy summer 2026 investment in attack (Kolo Muani, Alajbegovic, Openda obligation) with almost no senior sales",
+      "mix of Italian core (Locatelli, Gatti, Cambiaso) and international signings"
+    ],
+    "club_character": "Italy's most decorated club; very high pressure/expectation environment; missed UCL qualification in 2025/26 (6th).",
+    "ownership": "Listed company majority-controlled by Exor (Agnelli family holding) - general public knowledge, not re-verified in this research pass",
+    "political_and_social_context": null,
+    "languages": [
+      "it",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: large outlay (reported EUR 164m+) and, per La Gazzetta dello Sport, no senior player sold; departures were free releases/loans (e.g. Vlahovic left as a free agent).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 6,
+    "points": 69,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Played UCL 2025/26 (knockout result not verified); 2026/27 in UEFA Europa League (not UCL)",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Kenan Yildiz",
+      "goals": 10
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Randal Kolo Muani",
+        "from": "Paris Saint-Germain",
+        "fee_eur_m": 41.2,
+        "position": "ST"
+      },
+      {
+        "name": "Kerim Alajbegovic",
+        "from": "Bayer Leverkusen",
+        "fee_eur_m": 32.0,
+        "position": "LW"
+      },
+      {
+        "name": "Jhon Lucumi",
+        "from": "Bologna",
+        "fee_eur_m": 20.1,
+        "position": "CB"
+      },
+      {
+        "name": "Jeff Ekhator",
+        "from": "Genoa",
+        "fee_eur_m": 16.4,
+        "position": "ST"
+      },
+      {
+        "name": "Jeremie Boga",
+        "from": "Nice",
+        "fee_eur_m": 4.8,
+        "position": "LW"
+      },
+      {
+        "name": "Nick Woltemade",
+        "from": "Newcastle United (reported as loan by ESPN)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Pape Matar Sarr",
+        "from": "Tottenham Hotspur (loan, reported)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Guglielmo Vicario",
+        "from": "Tottenham Hotspur (reported)",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Kamil Grabara",
+        "from": "VfL Wolfsburg (reported)",
+        "fee_eur_m": null,
+        "position": "GK"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Dusan Vlahovic",
+        "to": "free agent (contract expired 30 June 2026)",
+        "fee_eur_m": 0,
+        "position": "ST"
+      },
+      {
+        "name": "Mattia Perin",
+        "to": "Palermo",
+        "fee_eur_m": 0,
+        "position": "GK"
+      },
+      {
+        "name": "Giovanni Daffara",
+        "to": "Parma",
+        "fee_eur_m": null,
+        "position": "GK"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Guglielmo Vicario",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 25,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kamil Grabara",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Carlo Pinsoglio",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 36,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 23,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Neto",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 37,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": 33,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Zeki Celik",
+      "position": "RB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": 29,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gleison Bremer",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": 3,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Recurring injury: reported relapse forced him out of a squad (Villarreal UCL trip, date unconfirmed); fitness to be monitored"
+    },
+    {
+      "name": "Federico Gatti",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lloyd Kelly",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pierre Kalulu",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 26,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 15,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Andrea Cambiaso",
+      "position": "LB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 26,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daniele Rugani",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 24,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jhon Lucumi",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "COL",
+      "contract_until": null,
+      "shirt_no": 26,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Juan Cabal",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "COL",
+      "contract_until": null,
+      "shirt_no": 32,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Manuel Locatelli",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Teun Koopmeiners",
+      "position": "CM",
+      "secondary_positions": [
+        "AM",
+        "CB"
+      ],
+      "age": 28,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Douglas Luiz",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": 12,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Khephren Thuram",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Knee problem listed (undated injury tracker); return date unknown"
+    },
+    {
+      "name": "Weston McKennie",
+      "position": "CM",
+      "secondary_positions": [
+        "RB",
+        "AM"
+      ],
+      "age": 28,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": 22,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pape Matar Sarr",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": 29,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Francisco Conceicao",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Randal Kolo Muani",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kenan Yildiz",
+      "position": "LW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 21,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Edon Zhegrova",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "KOS",
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jeremie Boga",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": 13,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arkadiusz Milik",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": 14,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kerim Alajbegovic",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 19,
+      "nationality": "BIH",
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jeff Ekhator",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nick Woltemade",
+      "position": "ST",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 27,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "loan": {
+        "from": "Newcastle United",
+        "until": "2027-06-30",
+        "source": "https://www.juventus.com/en/news/articles/nick-woltemade-joins-01-09-26"
+      }
+    },
+    {
+      "name": "Nicolas Gonzalez",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": 31,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Deep and expensively assembled attacking group (Yildiz, Kolo Muani, Woltemade, Zhegrova, Conceicao, Alajbegovic)",
+    "Large pool of central defenders (Bremer, Gatti, Kelly, Kalulu, Lucumi, Rugani)",
+    "Tactical flexibility between back four and back three reported under Spalletti",
+    "Revenue base among Europe's top 20 (Deloitte)"
+  ],
+  "weaknesses": [
+    "Squad bloat after a window with many arrivals and no senior sales - wage and minutes management issue",
+    "Injury concerns around key starters (Bremer relapse, Thuram knee) per undated reports",
+    "Ageing back-up goalkeepers (Pinsoglio 36, Neto 37)",
+    "No UCL football in 2026/27, reducing revenue"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "low",
+      "profile": "durable starting-level centre-back, 23-28",
+      "reason": "Bremer has a reported injury relapse history; numerically the group is large, so need is about quality/availability, not numbers. Evidence weak (undated reports).",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "ball-winning/box-to-box midfielder, 21-26",
+      "reason": "Thuram listed with a knee problem (undated); Italian reporting in the 2025/26 winter window named midfield as Juventus's priority (Ceccarini/TMW). No sourced statement for the 2027 window.",
+      "budget_eur_m": 30,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.eurosport.it/calcio/serie-a/2025-2026/miglior-marcatore.shtml",
+    "https://sport.sky.it/calcio/ranking-uefa-2026-2027-club",
+    "https://trivela.com.br/italia/juventus-continuidade-spalletti-esperanca/",
+    "https://worldsoccertalk.com/news/serie-a-summer-transfers-2026-milan-and-juventus-top-the-spending-charts/",
+    "https://ca.sports.yahoo.com/news/historic-transfer-window-juventus-zero-085000989.html",
+    "https://www.espn.com/soccer/story/_/id/48990955/summer-transfer-window-grading-big-signings-mens-soccer",
+    "https://sport.virgilio.it/calcio/squadre/juventus/rosa/",
+    "https://www.dazn.com/it-IT/news/calcio/rosa-aggiornata-juventus-2026-27-tutti-i-giocatori-ruoli-e-numeri-di-maglia/m1yvzayar1iz1bwwudyeq5iyz",
+    "https://www.oddschecker.com/us/soccer/cng202-20261122-juventus-vs-venezia-confirmed-lineups-game-prediction",
+    "https://football-italia.net/double-juventus-injury-blow-squad-villarreal/",
+    "https://www.sportsdunia.com/football-teams/juventus-injuries",
+    "https://en.ilsole24ore.com/art/europa-league-juve-to-face-two-spanish-sides-milan-two-english-ones-AJh3TQx",
+    "https://ca.sports.yahoo.com/news/juventus-january-transfer-window-three-180000783.html"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only (Wikipedia/Transfermarkt fetch blocked). Verified: Serie A 2025/26 6th, 69 pts (W/D/L and goals not sourced -> null); Spalletti retained; 2026/27 Europa League participation. Top scorer Yildiz 10 per Eurosport (Minuto91 says 8). Squad compiled from Virgilio/DAZN 2026/27 rosa lists - sources disagree on some shirt numbers (Cambiaso 20 vs 27 -> null). Excluded as ambiguous: Lois Openda (listed both as EUR 42.75m signing and as loaned out), Jonathan David and Fabio Miretti (reported loaned out). Nicolas Gonzalez listed by Virgilio only - status unconfirmed. Vicario/Grabara/Sarr/Woltemade transfer structures reported inconsistently (loan vs permanent); fees null where unsourced. Ages computed from publicly known birth dates (not re-verified per player); nationality is primary national team. Roles assigned only for Vicario (reported starter despite Grabara wearing No.1), Yildiz, Bremer; others null. Injury flags from undated reports. Contracts not sourced. Positional needs are weakly evidenced; budgets are rough estimates. Benchmarks not sourced."
+  }
+}

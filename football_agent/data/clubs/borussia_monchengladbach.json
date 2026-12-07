@@ -1,0 +1,538 @@
+{
+  "club_id": "borussia_monchengladbach",
+  "name": "Borussia VfL 1900 Monchengladbach",
+  "short_name": "Gladbach",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Monchengladbach",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "2025/26 Bundesliga 12th (survival secured late, 3 May 2026 win v Dortmund); no European football; bottom of the table early in 2026/27. Historic big club but current tier = established top-flight mid/lower table.",
+    "sources": [
+      "https://bundesliga.com/en/bundesliga/news/borussia-monchengladbach-2026-27-season-preview-kleindienst-polanski-38772",
+      "https://www.flashscore.com/news/football-bundesliga-gladbach-leave-it-late-to-stun-dortmund-and-secure-bundesliga-survival/4hmdU5Rr/"
+    ]
+  },
+  "competitions_2026_27": "Bundesliga, DFB-Pokal",
+  "head_coach": {
+    "name": "Alexander Blessin",
+    "since": "2026-09",
+    "nationality": "GER",
+    "preferred_formation": null,
+    "style_keywords": [
+      "intense pressing (reputation from St. Pauli/Union SG - not sourced here)"
+    ],
+    "contract_until": 2028,
+    "note": "Appointed 22 Sep 2026 after Eugen Polanski sacked 13 Sep 2026 (0 pts, 5-0 loss at Freiburg); Jan-Moritz Lichte interim. Blessin was relegated with St. Pauli in May 2026."
+  },
+  "identity": {
+    "playing_style": "Under Blessin, Gladbach lost his first six matches before a first league win (3-2 at Stuttgart, 23 Oct 2026). Lineups in 2026/27 have used a lone striker (Kleindienst). Main 2025/26 problem was scoring goals (bundesliga.com).",
+    "principles": [
+      "sell to balance books (Reitz ~EUR 20m, Plea to PSV ~EUR 4.5m)",
+      "academy promotion (Mohya, Ullrich, Chiarodia)"
+    ],
+    "club_character": "Traditional giant (five-time German champion) with large, demanding fanbase; current relegation fight creates high pressure.",
+    "ownership": "Member-owned registered association (Borussia VfL 1900 Monchengladbach e.V.)",
+    "political_and_social_context": null,
+    "languages": [
+      "de"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: 13 in for ~EUR 12m, 13 out for ~EUR 21m (ligainsider; net +9m)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 12,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Isac Lidberg",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Hugo Bolin",
+        "from": "Malmo FF (loan)",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Ko Itakura",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB",
+        "note": "returned to club"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Rocco Reitz",
+        "to": null,
+        "fee_eur_m": 20,
+        "position": "CM"
+      },
+      {
+        "name": "Alassane Plea",
+        "to": "PSV Eindhoven",
+        "fee_eur_m": 4.5,
+        "position": "ST"
+      },
+      {
+        "name": "Nathan Ngoumou",
+        "to": "OGC Nice",
+        "fee_eur_m": 0,
+        "position": "RW"
+      }
+    ],
+    "net_spend_eur_m": -9,
+    "net_spend_note": "ligainsider snapshot; 13 arrivals not all identified"
+  },
+  "squad": [
+    {
+      "name": "Moritz Nicolas",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jonas Omlin",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kevin Diks",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 30,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ko Itakura",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nico Elvedi",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joe Scally",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lukas Ullrich",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fabio Chiarodia",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "GER",
+      "contract_until": 2028,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Philipp Sander",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wael Mohya",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 18,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kevin Stoger",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Florian Neuhaus",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Franck Honorat",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mathieu Nguefack",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hugo Bolin",
+      "position": "LW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 22,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Robin Hack",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Shuto Machino",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tim Kleindienst",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Isac Lidberg",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced back line (Itakura, Diks, Scally)",
+    "Kleindienst back from injury as focal striker",
+    "Promising academy midfielder Wael Mohya (scored in win at Stuttgart)"
+  ],
+  "weaknesses": [
+    "Goal scoring - main problem in 2025/26 per bundesliga.com",
+    "Worst start in club memory: 0 pts after 6 matchdays, bottom of table",
+    "Lost midfield leader Rocco Reitz",
+    "Coaching instability (Polanski sacked after 3 games)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CM",
+      "priority": "high",
+      "profile": "box-to-box/creative central midfielder 22-27",
+      "reason": "Rocco Reitz sold (~EUR 20m); midfield relies on 18-year-old Mohya.",
+      "budget_eur_m": 10,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "mobile goalscorer 22-28",
+      "reason": "Scoring was the main 2025/26 problem; Plea sold; Kleindienst (31) returning from injury.",
+      "budget_eur_m": 10,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "pace winger 21-26",
+      "reason": "Ngoumou left on a free; Bolin only on loan.",
+      "budget_eur_m": 6,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://bundesliga.com/en/bundesliga/news/borussia-monchengladbach-2026-27-season-preview-kleindienst-polanski-38772",
+    "https://bulinews.com/gladbach-2026/27-season-preview-transfers-pre-season-predicted-lineup-and-predictions",
+    "https://www.getfootballnewsgermany.com/2026/gladbach-polanski-official/",
+    "https://bundesliga.com/en/bundesliga/news/alexander-blessin-appointed-borussia-monchengladbach-head-coach-39320",
+    "https://www.tsn.ca/soccer/bundesliga/article/moenchengladbach-hires-blessin-as-coach-to-fix-disastrous-bundesliga-start/",
+    "https://www.ligainsider.de/bundesliga/transfers/borussia-moenchengladbach/5/",
+    "https://www.90min.de/sommer-transfers-in-der-bundesliga-2026-alle-offiziellen-wechsel-im-uberblick",
+    "https://www.oddschecker.com/insight/football/20260905-borussia-m-gladbach-vs-elversberg-confirmed-lineups",
+    "https://www.getfootballnewsgermany.com/2026/borussia-monchengladbach-predicted-xi-vs-werder-bremen-can-the-foals-move-off-the-bottom/",
+    "https://www.bluewin.ch/en/sport/football/gladbach-pulls-off-a-surprise-in-stuttgart-li.3646797",
+    "https://www.bundesliga.com/en/bundesliga/news/borussia-monchengladbach-hoffenheim-match-report-highlights-matchday-6-39634",
+    "https://www.flashscore.com/news/football-bundesliga-gladbach-leave-it-late-to-stun-dortmund-and-secure-bundesliga-survival/4hmdU5Rr/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low-medium",
+    "notes": "Web-search snippets only. Verified: coach change (Polanski out 13 Sep, Blessin in 22 Sep 2026, contract 2028); 0 pts after MD6; first win at Stuttgart 23 Oct; 12th in 2025/26 (bulinews/bundesliga.com preview) - points not found. Transfers partial (13 in / 13 out, only a few named); Reitz destination unknown. Squad from 5 Sep 2026 confirmed XI v Elversberg plus Bremen preview; Omlin, Elvedi, Stoger, Neuhaus, Hack presence in 2026/27 not confirmed (no departure found either). Current league position (Dec 2026) not verified - was bottom in November per getfootballnewsgermany. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable)."
+  }
+}

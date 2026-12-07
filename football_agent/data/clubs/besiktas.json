@@ -1,0 +1,760 @@
+{
+  "club_id": "besiktas",
+  "name": "Beşiktaş JK",
+  "short_name": "Beşiktaş",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "Istanbul",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "4th in Süper Lig 2025/26 (60 pts, RSSSF); in 2026/27 UEFA Europa League league phase (7th, 10 pts after 5 games, Wikipedia). Historic big-three Istanbul club but not in UEFA top-20 coefficient or Deloitte top 20 (not verified in-session).",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase"
+    ]
+  },
+  "head_coach": {
+    "name": "Vincenzo Italiano",
+    "since": "2026-06",
+    "nationality": "ITA",
+    "preferred_formation": null,
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": "New coach Vincenzo Italiano (announced 6 June 2026, contract to 2028) took over for 2026/27; a high-scoring side (6-2 home win v Samsunspor in week 14) but Italiano publicly complained of defensive errors after that match. Detailed tactical data not sourced in-session.",
+    "principles": [
+      "star-driven recruitment of established internationals (Vlahović free, Trossard from Arsenal)",
+      "high squad turnover across 2025/26 winter and summer 2026 windows"
+    ],
+    "club_character": "One of Istanbul's 'big three'; very high media pressure. Turkish press described 2025/26 as 'another trophyless and inconsistent season' (Fanatik).",
+    "ownership": "member-owned sports club (president Serdal Adalı per Goal.com); football company Beşiktaş A.Ş.",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "en",
+      "it"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "star-driven; free/experienced signings (Vlahović reportedly up to EUR 8m/yr incl. bonuses)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 4,
+    "points": 60,
+    "played": 34,
+    "won": 17,
+    "drawn": 9,
+    "lost": 8,
+    "goals_for": 59,
+    "goals_against": 40,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "europe_result": "Eliminated in UEL Q2 (Shakhtar) and UECL play-off round",
+    "domestic_cup": "Not winner (Trabzonspor won 2026 final); exit stage not verified",
+    "top_scorer": {
+      "name": "Tammy Abraham (sold Jan 2026)",
+      "goals": 7,
+      "note": "league tally as of Mar 2026 snapshot, tied with Orkun Kökçü; final figure unverified"
+    },
+    "top_assister": {
+      "name": "Václav Černý",
+      "assists": 8,
+      "note": "ESPN/FotMob snapshot, final figure unverified"
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Dušan Vlahović",
+        "from": "free agent (ex-Juventus)",
+        "fee_eur_m": 0,
+        "position": "ST"
+      },
+      {
+        "name": "Leandro Trossard",
+        "from": "Arsenal",
+        "fee_eur_m": 18,
+        "position": "LW",
+        "note": "reported EUR 18m; Wikipedia gives GBP 15.3m incl. add-ons"
+      },
+      {
+        "name": "Alexander Nübel",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Kassoum Ouattara",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "İlhan Fakılı",
+        "from": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Salih Özcan",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Doğan Alemdar",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      }
+    ],
+    "departures": [],
+    "net_spend_eur_m": null,
+    "note": "Arrivals list from Wikipedia 2026-27 season page via search snippet; source clubs/fees mostly not shown. Summer 2026 departures not verified (Rafa Silva, Abraham left Jan 2026)."
+  },
+  "squad": [
+    {
+      "name": "Alexander Nübel",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Doğan Alemdar",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emir Yaşar",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Amir Murillo",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "adductor strain/swelling (left) per club MRI after 14th-week Samsunspor match, Dec 2026; duration not stated"
+    },
+    {
+      "name": "Kassoum Ouattara",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emirhan Topçu",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emmanuel Agbadou",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed injured late Nov 2026 (dongqiudi); current status unverified"
+    },
+    {
+      "name": "Tiago Djaló",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ümit Akdağ",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed injured late Nov 2026 (dongqiudi); current status unverified"
+    },
+    {
+      "name": "Rıdvan Yılmaz",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Taylan Bulut",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yasin Özcan",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Azem Yortaç",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wilfred Ndidi",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Salih Özcan",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kartal Yılmaz",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Orkun Kökçü",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": 7,
+        "assists": null
+      },
+      "injury_flag": "listed injured late Nov 2026 (dongqiudi); current status unverified"
+    },
+    {
+      "name": "Fabio Miretti",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed injured late Nov 2026 (dongqiudi); current status unverified"
+    },
+    {
+      "name": "Junior Olaitan",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Leandro Trossard",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Václav Černý",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": 8
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Milot Rashica",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ernest Poku",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "İlhan Fakılı",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Can Keleş",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mustafa Hekimoğlu",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ozan Sevim",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dušan Vlahović",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": 28,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "adductor strain/swelling (left) per club MRI after 14th-week Samsunspor match, Dec 2026; duration not stated"
+    },
+    {
+      "name": "Hyeon-gyu Oh",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Semih Kılıçsoy",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ahmet Sami Bircan",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Proven elite-level forwards added: Vlahović and Trossard",
+    "Strong scoring output (59 league goals 2025/26; 6-2 v Samsunspor Dec 2026)",
+    "European league-phase form: 10 pts from 5 UEL games",
+    "Deep attacking options (Oh, Semih, Rashica, Černý, Poku)"
+  ],
+  "weaknesses": [
+    "Defensive errors publicly criticised by Italiano (Dec 2026)",
+    "Injury cluster: Vlahović and Murillo adductor strains; Akdağ, Agbadou, Kökçü, Miretti listed out in late Nov",
+    "Squad churn and new coach: two windows of heavy turnover"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "fit back-up No.9 able to start if Vlahović is out, 22-29",
+      "reason": "Vlahović adductor strain (Dec 2026); reliance on him after free signing. Oh is the main alternative.",
+      "budget_eur_m": 8,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "available, experienced centre-back 24-30",
+      "reason": "Coach cited defensive errors; Agbadou and Akdağ both reported injured late Nov 2026.",
+      "budget_eur_m": 10,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "cover right-back",
+      "reason": "Murillo adductor strain Dec 2026; Taylan Bulut only listed alternative.",
+      "budget_eur_m": 3,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://turkishleague.net/club/besiktas",
+    "https://lineupstoday.com/super-lig/besiktas/",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Be%C5%9Fikta%C5%9F_J.K._season",
+    "https://www.fanzword.com/besiktas-secures-a-massive-coup-dusan-vlahovic-joins-on-a-free-transfer/",
+    "https://www.goal.com/en/news/besiktas-president-the-coach-did-not-want-salah-and-i-made-a-great-effort-to-convince-him/blta43f217417ee155e",
+    "https://www.ahaber.com.tr/spor/besiktas/2026/12/06/besiktasta-italiano-6-2lik-samsunspor-galibiyetine-ragmen-isyan-etti-vlahovicin-sakatligi-ciddi-mi",
+    "https://www.yeniakit.com.tr/haber/besiktasta-sakatlik-depremi-vlahovic-ve-murillodan-kotu-haber-2037799.html",
+    "https://m.dongqiudi.com/en/news/50003635",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Be%C5%9Fikta%C5%9F_J.K._season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase",
+    "https://www.fanatik.com.tr/en/another-trophyless-and-inconsistent-season-for-besiktas-2623112",
+    "https://en.wikipedia.org/wiki/2026_Turkish_Cup_final"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "League record 2025/26 from RSSSF via search snippet. Squad names and grouping from turkishleague.net squad table (31 players) via search snippet; per-player ages/nationalities only where shown in snippets (Nübel 30 GER, Vlahović 26 SRB, Trossard 31 BEL) or obvious Turkish-national players; others null. Positions within a group (e.g. LB vs RB, LW vs RW) partly analyst assignment; İlhan Fakılı's exact position unverified. Roles 'starter' from lineupstoday predicted XI plus Vlahović (marquee signing) — predicted, not official. Head coach Italiano from Wikipedia/Goal snippets; formation unknown. Arrival fees only for Trossard; Kökçü move status unclear (one snippet calls it loan made permanent) so omitted from arrivals. Summer departures not verified. Top scorer/assister are mid-season snapshots. Budgets are analyst estimates. Kartal Yılmaz/Ahmet Sami/Hekimoğlu marked prospect by analyst judgement (young academy players)."
+  }
+}

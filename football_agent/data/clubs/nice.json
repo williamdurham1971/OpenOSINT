@@ -1,0 +1,433 @@
+{
+  "club_id": "nice",
+  "name": "OGC Nice",
+  "short_name": "Nice",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Nice",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established Ligue 1 club, but finished 16th in 2025/26 and only kept its place by winning the relegation play-off against Saint-Etienne; no European competition in 2026/27 found. Coefficient/revenue rank not verified.",
+    "sources": [
+      "https://www.rsssf.org/tablesf/fran2026.html",
+      "https://groundhopperguides.com/promotion-relegation-french-football/",
+      "https://ligue1.com/en/articles/l1_article_5679-26-27-preview-12-ogc-nice"
+    ]
+  },
+  "head_coach": {
+    "name": "Olivier Pantaloni",
+    "since": "2026-06",
+    "nationality": "FRA",
+    "preferred_formation": "3-4-2-1",
+    "style_keywords": [
+      "back three"
+    ]
+  },
+  "identity": {
+    "playing_style": "Pantaloni (arrived from Lorient as a free agent) has set Nice up in a 3-4-2-1 in autumn 2026 predicted/reported XIs, with Diop and Amoura behind Wahi. Nice Premium notes he still needs to find defensive solidity.",
+    "principles": [
+      "tight budget after a near-relegation season",
+      "rebuild around Diouf, Bombito, Boudaoui, Diop (ligue1.com)"
+    ],
+    "club_character": "Established Riviera club coming off a crisis season (January 2026 firefighter Claude Puel, relegation play-off).",
+    "ownership": "INEOS (Jim Ratcliffe) - not re-verified in this run",
+    "political_and_social_context": null,
+    "languages": [
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Budget expected to stay tight (Nice Premium); experienced Ligue 1 signings (Abergel, Hein) plus Ngoumou and Amoura.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 16,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "relegation_playoff": "Won vs Saint-Etienne (0-0 first leg; RSSSF bracket shows Nice win)",
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Laurent Abergel",
+        "from": "Lorient",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Nathan Ngoumou",
+        "from": "Borussia Monchengladbach",
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Gauthier Hein",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Mohamed Amoura",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Elye Wahi",
+        "from": "return (loan/previous club not verified)",
+        "fee_eur_m": null,
+        "position": "ST"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Tom Louchet",
+        "to": "PAOK",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Kevin Carlos",
+        "to": "Cagliari (loan)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Kail Boudache",
+        "to": "Lyon (free)",
+        "fee_eur_m": 0,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Yehvann Diouf",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Moise Bombito",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CAN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "leg surgery; long absence (reported Oct 2026)"
+    },
+    {
+      "name": "Antoine Mendy",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ACL (reported Oct 2026)"
+    },
+    {
+      "name": "Laurent Abergel",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ACL (reported Oct 2026)"
+    },
+    {
+      "name": "Charles Vanhoutte",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "injured (reported before Lille match, autumn 2026)"
+    },
+    {
+      "name": "Morgan Sanson",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not yet fit (Oct 2026)"
+    },
+    {
+      "name": "Hicham Boudaoui",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tanguy Ndombele",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gauthier Hein",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sofiane Diop",
+      "position": "AM",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": null,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nathan Ngoumou",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mohamed Amoura",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Elye Wahi",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Starting goalkeeper Diouf and creative core Diop/Boudaoui retained",
+    "Several attacking options added (Amoura, Hein, Ngoumou, Wahi)"
+  ],
+  "weaknesses": [
+    "Narrowly avoided relegation in 2025/26 (16th, play-off)",
+    "Long injury list in defence/midfield (Bombito, Mendy, Abergel ACL, Vanhoutte)",
+    "Defensive solidity still lacking per local press; tight budget"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "experienced right-sided CB for back three, 24-30",
+      "reason": "Bombito out after leg surgery and Rotowire flags defensive depth as Nice's main concern in Dec 2026",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "DM",
+      "priority": "high",
+      "profile": "defensive midfielder, 23-29",
+      "reason": "Abergel (ACL) and Vanhoutte injured; Sanson not fit",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "right wing-back",
+      "reason": "Antoine Mendy ACL",
+      "budget_eur_m": 4,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "progressive_passes_p90": null
+    },
+    "DM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "RB": {
+      "crosses_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablesf/fran2026.html",
+    "https://groundhopperguides.com/promotion-relegation-french-football/",
+    "https://ligue1.com/en/articles/l1_article_5679-26-27-preview-12-ogc-nice",
+    "https://www.nice-premium.com/football-olivier-pantaloni-is-the-new-coach-of-ogc-nice/",
+    "https://www.nice-premium.com/ogc-nice-what-to-think-of-the-squad-after-the-summer-2026-transfer-window/",
+    "https://www.rotowire.com/soccer/article/marseille-vs-nice-prediction-lineups-team-news-149457",
+    "https://www.getfootballnewsfrance.com/2026/ogc-nice-predicted-xi-v-lyon-no-fresh-injury-issues-for-olivier-pantaloni-to-contend-with/",
+    "https://www.getfootballnewsfrance.com/2026/ogc-nice-predicted-xi-v-lille-tanguy-ndombele-starts-charles-vanhoutte-injured/",
+    "https://sundayguardianlive.com/sports/nice-vs-psg-preview-team-news-predicted-xi-injury-updates-head-to-head-where-to-watch-325535/"
+  ],
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Relegation check: Nice finished 16th in 2025/26 and won the play-off vs Saint-Etienne (RSSSF + groundhopperguides snippet; one source wording ambiguous) and appear in 2026/27 Ligue 1 fixtures (vs Marseille, PSG, Lyon, Lille), so they are top flight in 2026/27. Points/W-D-L/goals for 2025/26 not found (null). Squad only 13 players - below the 18 target; built from previews and injury notes. Amoura nationality (ALG for Mohamed Amoura of Wolfsburg) and his/Hein's origin clubs not sourced - left null. Injury flags date from Oct-Nov 2026 and may have changed. Ages, contracts, stats null. Budgets are ESTIMATES."
+  },
+  "as_of": "2026-12-07"
+}

@@ -1,0 +1,506 @@
+{
+  "club_id": "kasimpasa",
+  "name": "Kasımpaşa SK",
+  "short_name": "Kasımpaşa",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "Istanbul",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "13th in Süper Lig 2025/26 (35 pts, RSSSF); established top-flight club, no European football; 2026/27 reported mid/upper table (4th-8th in different snapshots).",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://turkishleague.net/super-lig"
+    ]
+  },
+  "head_coach": {
+    "name": "Alfred Schreuder",
+    "since": "2026-11",
+    "nationality": "NED",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "Appointed 4 Nov 2026 after Emre Belözoğlu left by mutual consent on 3 Nov 2026 (tr.wikipedia season page)."
+  },
+  "identity": {
+    "playing_style": "Not sourced in-session; new coach Schreuder since November 2026.",
+    "principles": [
+      "high squad turnover (reported 27 in / 28 out, salarysport)",
+      "loan-based recruitment from big clubs in prior seasons"
+    ],
+    "club_character": "Small Istanbul club with modest crowds (general description, not sourced in-session).",
+    "ownership": "unknown (not verified in-session)",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Volume turnover; record-level fee for Benedyczak (~EUR 4m from Parma). First-period spending limit TRY 647,958,968 (tr.wikipedia transfers page).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 13,
+    "points": 35,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Adrian Benedyczak",
+        "from": "Parma",
+        "fee_eur_m": 4,
+        "position": "ST"
+      },
+      {
+        "name": "Thiemoko Diarra",
+        "from": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Ognjen Mimović",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Rodrigo Becão",
+        "to": "Fenerbahçe (loan ended)",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "İrfan Can Kahveci",
+        "to": "Fenerbahçe (loan to Jun 2026 ended; status unclear)",
+        "fee_eur_m": 0,
+        "position": "AM"
+      },
+      {
+        "name": "Burak Gültekin",
+        "to": null,
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Nicholas Opoku",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Andreas Gianniotis",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GRE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ali Emre Yanar",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adem Arous",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cláudio Winck",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jakob Jessen",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kévin Mouanga",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matei Ilie",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ROU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Taylan Aydın",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kerem Demirbay",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Andri Fannar Baldursson",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ISL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Elson Mendes",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Haris Hajradinović",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BIH",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marcus Rafferty",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thiemoko Diarra",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adrian Benedyczak",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Güven Yalçın",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fousseni Diabaté",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jesurun Rak-Sakyi",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Improved 2026/27 league form (reported top-8 after 11-13 games)",
+    "Attacking signing Benedyczak (listed among top scorers on turkishleague.net)",
+    "Experienced Süper Lig midfielders (Demirbay, Hajradinović)"
+  ],
+  "weaknesses": [
+    "Mid-season coach change (Belözoğlu out Nov 2026)",
+    "Extreme squad turnover limits cohesion",
+    "Finished 13th in 2025/26, only 5 pts above relegation (Antalyaspor 32)"
+  ],
+  "positional_needs": [
+    {
+      "position": "AM",
+      "priority": "medium",
+      "profile": "creative 10",
+      "reason": "Loan of İrfan Can Kahveci (Fenerbahçe) ended June 2026.",
+      "budget_eur_m": 2,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "senior centre-back",
+      "reason": "Rodrigo Becão's loan ended and Nicholas Opoku left.",
+      "budget_eur_m": 2,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://tribunvoice.com/takim/kasimpasa",
+    "https://tr.wikipedia.org/wiki/Kas%C4%B1mpa%C5%9Fa_2026-27_sezonu",
+    "https://tr.wikipedia.org/wiki/2026-27_S%C3%BCper_Lig_transferleri",
+    "https://salarysport.com/en-us/football/kas%C4%B1mpa%C5%9Fa-a.%C5%9F./transfers/",
+    "https://turkishleague.net/club/fenerbahce",
+    "https://turkishleague.net/super-lig"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Only league position and points for 2025/26 sourced (RSSSF); W/D/L and goals not retrieved. Squad (18 names) from tribunvoice.com via snippet — partial (site lists 29); tr.wikipedia season page lists different names (Becão, Kahveci, Cenk Tosun, Barası, Fall, Szalai) that appear stale, so they are excluded. No roles assigned. Positions within groups partly analyst assignment; nationalities only for known internationals/Turkish names, not verified per player; ages null. Benedyczak fee reported as EUR 4m / USD 4.6m. Budgets are analyst estimates."
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "club_id": "udinese",
+  "name": "Udinese Calcio",
+  "short_name": "Udinese",
+  "country": "ITA",
+  "league": "Serie A",
+  "city": "Udine",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight mid-table: 10th in Serie A 2025/26 (50 pts); no European competition; not in Deloitte top 20 or Sky UEFA coefficient snapshot.",
+    "sources": [
+      "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597"
+    ]
+  },
+  "head_coach": {
+    "name": "Paolo Zanetti",
+    "since": "2026-11",
+    "nationality": "ITA",
+    "preferred_formation": "3-4-2-1",
+    "style_keywords": [
+      "back three",
+      "two No.10s behind Zaniolo",
+      "wing-backs"
+    ]
+  },
+  "identity": {
+    "playing_style": "Paolo Zanetti replaced Kosta Runjaic (official 2 Nov 2026). For Juventus-Udinese (7 Dec 2026) Sky Sport reported a 3-4-2-1 with Okoye; Lovric and Ekkelenkamp behind Zaniolo (another outlet reported a 3-5-1-1 with Abankwah-Kabasele-Solet).",
+    "principles": [
+      "Pozzo family talent-trading model ('a talent factory that never stops')",
+      "links with Watford (shared ownership) - several players moved to/from Watford"
+    ],
+    "club_character": "Provincial, long-standing Serie A club; stable, low-pressure environment.",
+    "ownership": "Pozzo family (also owns Watford) - partially corroborated by summer-2026 Watford transfers",
+    "political_and_social_context": null,
+    "languages": [
+      "it",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Buy undervalued, sell high: Atta sold to Fiorentina for ~EUR 25-27m, Kristensen to Atalanta; arrivals ~EUR 32.5m (TMW).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 10,
+    "points": 50,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Keinan Davis",
+      "goals": 10
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Lazar Jovanovic",
+        "from": "VfB Stuttgart",
+        "fee_eur_m": 6.5,
+        "position": "ST"
+      },
+      {
+        "name": "Idrissa Gueye",
+        "from": "Metz",
+        "fee_eur_m": 6.0,
+        "position": "ST"
+      },
+      {
+        "name": "Nicolo Zaniolo",
+        "from": "Galatasaray (option exercised)",
+        "fee_eur_m": 5.0,
+        "position": "AM"
+      },
+      {
+        "name": "Alessandro Zanoli",
+        "from": "Napoli",
+        "fee_eur_m": 5.0,
+        "position": "RWB"
+      },
+      {
+        "name": "Bartosz Mrozek",
+        "from": "Lech Poznan",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Unai Gomez",
+        "from": "Athletic Club",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Giorgi Chakvetadze",
+        "from": "Watford",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Mergim Vojvoda",
+        "from": "Como",
+        "fee_eur_m": null,
+        "position": "RWB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Arthur Atta",
+        "to": "Fiorentina",
+        "fee_eur_m": 25.0,
+        "position": "CM"
+      },
+      {
+        "name": "Thomas Kristensen",
+        "to": "Atalanta (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Saba Goglichidze",
+        "to": "Monza (loan with option)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Razvan Sava",
+        "to": "Universitatea Craiova",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Martin Payero",
+        "to": "Watford",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Jordan Zemura",
+        "to": "Watford",
+        "fee_eur_m": null,
+        "position": "LWB"
+      },
+      {
+        "name": "Iker Bravo",
+        "to": "Watford (reported)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Omar Traore",
+        "to": "Watford (reported)",
+        "fee_eur_m": null,
+        "position": "RWB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Maduka Okoye",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bartosz Mrozek",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "POL",
+      "contract_until": 2030,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "James Abankwah",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christian Kabasele",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oumar Solet",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "David Alaba",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matteo Palma",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 18,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alessandro Zanoli",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "RWB"
+    },
+    {
+      "name": "Mergim Vojvoda",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "KOS",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "RWB"
+    },
+    {
+      "name": "Sandi Lovric",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 28,
+      "nationality": "SVN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jesper Karlstrom",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oier Zarraga",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jurgen Ekkelenkamp",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oulai",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nicolo Zaniolo",
+      "position": "AM",
+      "secondary_positions": [
+        "ST",
+        "RW"
+      ],
+      "age": 27,
+      "nationality": "ITA",
+      "contract_until": 2029,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Keinan Davis",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Idrissa Gueye",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lazar Jovanovic",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Giorgi Chakvetadze",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "GEO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Unai Gomez",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Zaniolo as creative focal point (renewed to 2029)",
+    "Physical striker option (Davis, 10 league goals 2025/26 per Eurosport)",
+    "Deep pool of experienced centre-backs (Solet, Alaba, Kabasele)"
+  ],
+  "weaknesses": [
+    "Mid-season coaching change (Runjaic -> Zanetti, Nov 2026)",
+    "Ageing defenders (Alaba 34, Kabasele 35)",
+    "Sold midfield engine Atta and starting CB Kristensen",
+    "Weak home form early in season (first home win only on 29 Nov 2026 per Football Italia)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box midfielder with ball-carrying, 21-25 (Udinese resale profile)",
+      "reason": "Arthur Atta sold to Fiorentina and Payero moved to Watford.",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "low",
+      "profile": "young athletic CB, 20-24",
+      "reason": "Kristensen and Goglichidze left; Alaba (34) and Kabasele (35) are short-term options.",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.yardbarker.com/soccer/articles/serie_a_2025_26_final_standings_and_verdicts/s1_17344_43879597",
+    "https://www.unionesarda.it/en/serie-a-the-verdicts-juventus-and-milan-excluded-from-the-champions-league-lecce-saved-pl506tcj",
+    "https://www.eurosport.it/calcio/serie-a/2025-2026/miglior-marcatore.shtml",
+    "https://www.tuttomercatoweb.com/serie-a/e-grande-pensiero-zaniolo-udinese-acquisti-cessioni-ufficiali-2269582",
+    "https://www.tuttoudinese.it/focus/calciomercato-udinese-tabellone-acquisti-cessioni-ufficialita-183126",
+    "https://www.calcioudinese.it/2026/07/18/il-mercato-delludinese-una-fabbrica-di-talenti-che-non-si-ferma-mai/",
+    "https://sport.sky.it/calciomercato/calciomercato-serie-a-estate-2026-acquisti-ufficiali",
+    "https://www.trivenetogoal.it/2026/11/02/udinese-tutto-confermato-ufficiale-larrivo-di-zanetti/268211",
+    "https://www.pazzidifanta.com/news/udinese-zanetti-runjaic-modulo-formazione-fantacalcio-460388",
+    "https://sport.sky.it/calcio/serie-a/2026/12/05/juventus-udinese-probabili-formazioni-14-giornata",
+    "https://ameve.eu/juventus-udinese-spalletti-schiera-alajbegovic-zanetti-punta-su-zaniolo/",
+    "https://news.bet365.it/it-it/article/zanetti-nuovo-allenatore-udinese-come-gioca-modulo-formazione-tipo-cosa-cambia-al-fantacalcio-zaniolo-alaba-davis-ekkelenkamp/2026110310291410256",
+    "https://www.sosfanta.com/news/udinese-fiorentina-formazioni-ufficiali-pellegrino-njie-goncalves-oulai-alaba-palma/",
+    "https://www.livescore.com/en/news/football/serie-a/serie-a-udinese-1-0-fiorentina-finally-a-first-home-win-football-italia/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Coach Zanetti (official 2 Nov 2026, succeeded Runjaic). Summer moves from TMW/TuttoUdinese; Atta fee 25m (TMW) vs 27m+5 bonus (other) - lower used. Alaba's arrival date/route not sourced, but he appears in Nov-Dec 2026 Udinese line-up reports. 'Oulai' known only by surname from a line-up headline. 2025/26: 10th, 50 pts; Davis 10 goals per Eurosport/DAZN (Minuto91 7). Ages from public birth dates, not re-verified; Zaniolo contract 2029 (+option 2030) and Mrozek 2030 sourced. No injury report found. Budgets estimates. [Verification 2026-12-07] 2 non-schema position label(s) (RWB/LWB/FW/LM) mapped to nearest schema code; original kept in position_source_label."
+  }
+}

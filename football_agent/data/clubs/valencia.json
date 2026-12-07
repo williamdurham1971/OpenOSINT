@@ -1,0 +1,574 @@
+{
+  "club_id": "valencia",
+  "name": "Valencia CF",
+  "short_name": "Valencia",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Valencia",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "9th in La Liga 2025/26 (49 pts), no European football in 2026/27, and in the relegation zone in Sept 2026 (1 point from first 5 games) prompting a coaching change. Historic big club but currently an established mid/lower-table side with financial constraints.",
+    "sources": [
+      "https://lastseason.co.uk/la-liga/2025-26/",
+      "https://english.ahram.org.eg/News/577355.aspx"
+    ]
+  },
+  "head_coach": {
+    "name": "Javier Aguirre",
+    "since": "2026-09",
+    "nationality": "MEX",
+    "preferred_formation": "4-4-2",
+    "style_keywords": [],
+    "notes": "Appointed 23 Sep 2026 until 30 Jun 2027 after Carlos Corberan was sacked (13/14 Sep) with 1 point from 5 games; Oscar Sanchez interim. Formation inferred from the MD15 XI (back four, midfield four, Javi Guerra + Sadiq up front) - single-match inference."
+  },
+  "identity": {
+    "playing_style": "Under Aguirre (from Sept 2026) MD15 XI lined up Dimitrievski; Arnau Martinez, Tarrega, Copete, Gaya; Maffeo, Pepelu, Ugrinic, Danjuma; Javi Guerra, Umar Sadiq. Detailed style data not sourced.",
+    "principles": [
+      "academy players (Tarrega, Javi Guerra, Gaya) at core",
+      "low transfer spend under ownership constraints"
+    ],
+    "club_character": "Large fanbase; long-running supporter discontent with owner Peter Lim; Nou Mestalla stadium project. Press described the 2026 window as insufficient and blamed Lim and CEO Ron Gourlay (El Desmarque); Gourlay subsequently removed and Braulio Vazquez appointed sporting director.",
+    "ownership": "private - majority owned by Peter Lim (Meriton)",
+    "political_and_social_context": "Publicly documented fan protests against owner Peter Lim (general knowledge - not re-sourced this session).",
+    "languages": [
+      "es"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Low-cost market: ~EUR 9m invested summer 2026; net balance reported between -EUR 2.25m and -EUR 7.25m.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 9,
+    "points": 49,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 46,
+    "goals_against": 55,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Arnau Martinez",
+        "from": "Girona",
+        "fee_eur_m": 5,
+        "position": "RB"
+      },
+      {
+        "name": "Justin de Haas",
+        "from": "Famalicao",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Aliou Dieng",
+        "from": "Al Ahly",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Guido Rodriguez",
+        "from": "West Ham United",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Ryunosuke Sato",
+        "from": "FC Tokyo",
+        "fee_eur_m": null,
+        "position": "RW"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Thierry Correia",
+        "to": "Venezia",
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Eray Comert",
+        "to": "Torino",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Baptiste Santamaria",
+        "to": "PAOK",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Renzo Saravia",
+        "to": "free",
+        "fee_eur_m": 0,
+        "position": "RB"
+      },
+      {
+        "name": "Cenk Ozkacar",
+        "to": "Trabzonspor",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Stole Dimitrievski",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "MKD",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arnau Martinez",
+      "position": "RB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pablo Maffeo",
+      "position": "RB",
+      "secondary_positions": [
+        "RM"
+      ],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cesar Tarrega",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jose Copete",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Justin de Haas",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jose Luis Gaya",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "reported carrying flu-like illness before MD16 (El Gol Digital)"
+    },
+    {
+      "name": "Jesus Vazquez",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "injured (El Desmarque, 6 Dec 2026) - nature/duration not sourced"
+    },
+    {
+      "name": "Pepelu",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Guido Rodriguez",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "suspended for MD15 (not injury)"
+    },
+    {
+      "name": "Aliou Dieng",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "MLI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "injured (El Desmarque, 6 Dec 2026)"
+    },
+    {
+      "name": "Filip Ugrinic",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Javi Guerra",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arnaut Danjuma",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Diego Lopez",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 24,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luis Rioja",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sergi Canos",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed absent for MD16 (ComunioMagazine) - reason not sourced"
+    },
+    {
+      "name": "Ryunosuke Sato",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Umar Sadiq",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dani Raba",
+      "position": "ST",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 31,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Academy core with experience (Gaya, Tarrega, Javi Guerra)",
+    "Physical centre-forward option in Umar Sadiq",
+    "Experienced midfield screen (Pepelu, Guido Rodriguez, Dieng)",
+    "Veteran coach with relegation-fight experience (Aguirre)"
+  ],
+  "weaknesses": [
+    "Poor start to 2026/27 - relegation zone in September",
+    "Defence conceded 55 in 2025/26",
+    "Thin squad due to limited summer spend; unwanted players (Raba, Danjuma) not moved",
+    "Ownership instability and fan discontent"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "proven La Liga goalscorer 24-30",
+      "reason": "Press described the summer market as insufficient; only Sadiq and Raba as senior strikers in sources; team in relegation fight.",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE - club invested only ~EUR 9m in summer"
+    },
+    {
+      "position": "DM",
+      "priority": "medium",
+      "profile": "ball-winning midfielder",
+      "reason": "Dieng injured and Guido Rodriguez (32) suspended at MD15; Santamaria sold.",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "LB",
+      "priority": "medium",
+      "profile": "left-back to share load with Gaya",
+      "reason": "Gaya is 31; back-up Jesus Vazquez injured (Dec 2026).",
+      "budget_eur_m": 4,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://www.comuniate.com/noticias/39556/alineaciones-confirmadas-del-getafe-valencia-de-la-jornada-15",
+    "https://www.eldesmarque.com/futbol/liga-1a-division/20261206/alineaciones-cf-laliga-ea-sports_18_020905230.html",
+    "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-getafe-valencia-laliga-ea-sports/20261206171932164267.html",
+    "https://magazine.comunio.es/jornada-16-alineaciones-probables-del-atletico-valencia/",
+    "https://www.elgoldigital.com/futbol/atletico-de-madrid/atletico-de-madrid-perfila-alineacion-ante-valencia-cf-con-simeone-buscando-reaccion-liguera-en-el-metropolitano",
+    "https://www.flashscore.es/noticias/futbol-laliga-javier-aguirre-nuevo-entrenador-del-valencia/QaqZlTQE/",
+    "https://english.ahram.org.eg/News/577355.aspx",
+    "https://emisorasunidas.com/deportes/2026/09/23/el-mexicano-javier-aguirre-es-nuevo-tecnico-del-valencia/",
+    "https://www.tuayudantefantasy.com/blog/valencia-cf-fichajes-salidas-2026-27",
+    "https://www.betfair.es/blog/futbol/futbol-espanol/laliga/valencia-cf-fichajes-plantilla-y-alineacion-ideal-para-la-temporada-202627-120826-1377.html",
+    "https://www.fichajes.com/equipo/valencia-cf/altas-bajas/",
+    "https://www.eldesmarque.com/futbol/mercado-de-fichajes/20260901/valencia-cf-europa-gourlay-corberan_18_020057750.html",
+    "https://www.eldesmarque.com/futbol/mercado-de-fichajes/20260902/valencia-cf-mestalla-clasificandose-europa_18_020059238.html",
+    "https://lastseason.co.uk/la-liga/2025-26/",
+    "https://laligatable.co/tables/2025-26/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: 9th 49 pts 46-55 in 2025/26; coach change Corberan -> Aguirre (Sep 2026, multiple outlets); MD15 XI vs Getafe (6 Dec 2026, three outlets); summer moves (Wikipedia-style lists in Spanish press). Not verified: W/D/L, cup result, top scorer, current league position in December, contracts, full 25-man list (squad of 20 built from MD15 XI, absentee reports and summer signings). Guido Rodriguez reported both as a 'renewal' (3 Jul 2026) and as an arrival from West Ham - listed as arrival. Ages from widely published birth dates, not individually re-verified. Budgets are estimates."
+  }
+}

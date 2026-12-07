@@ -1,0 +1,339 @@
+{
+  "club_id": "genk",
+  "name": "KRC Genk",
+  "short_name": "Genk",
+  "country": "BEL",
+  "league": "Belgian Pro League",
+  "city": "Genk",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "2025/26: missed the top-six championship play-offs (RSSSF shows 7th / Europe play-off group, tentative); 7th in the league at the November 2026 international break when coach Thorup was sacked. Big-spending for Belgium (club-record EUR 10.5m signing) - could be tier 2 by resources. Coefficient rank not retrieved.",
+    "sources": [
+      "https://www.rsssf.org/tablesb/belg2026.html",
+      "https://sporza.be/nl/2026/11/10/racing-genk-neemt-al-na-4-wisselvallige-maanden-afscheid-van-jess-thorup-niet-het-niveau-dat-club-van-zichzelf-verwacht~1794302955652/",
+      "https://sporza.be/nl/2026/07/23/genk-pakt-uit-met-recordtransfer-het-betaalt-10-5-miljoen-euro~1784800012303/"
+    ]
+  },
+  "head_coach": {
+    "name": "Timmy Simons",
+    "since": "2026-11-17",
+    "nationality": null,
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "Officially appointed 17 Nov 2026 (contract to 2029, from OH Leuven), succeeding Jess Thorup (sacked 10 Nov 2026; interim Balette/Olivieri). Assistant Igor de Camargo. Source: Sporza. Previous dossier value: Interim: Peter Balette and Domenico Olivieri (after Jess Thorup sacked 10 Nov 2026); a subsequent appointment of Timmy Simons is reported by Sporza but undated in sources"
+  },
+  "identity": {
+    "playing_style": "No sourced tactical profile for 2026/27. Jess Thorup (appointed July 2026 to replace Nicky Hayen, who left for Burnley) was sacked after four months with Genk 7th after a 0-from-6 run.",
+    "principles": [
+      "elite academy producing high-value sales (Karetsas, Murenzi)",
+      "record-spending 'recordmercato' in 2026 (Durosinmi EUR 10.5m, Erenbjerg EUR 5m)"
+    ],
+    "club_character": "Limburg club with strong academy and high ambition ('wants to compete for the title again'); pressure led to fast coaching change.",
+    "ownership": null,
+    "political_and_social_context": null,
+    "languages": [
+      "nl",
+      "en",
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "academy sales fund record purchases",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": null,
+    "played": null,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Rafiu Durosinmi",
+        "from": "Pisa",
+        "fee_eur_m": 10.5,
+        "position": "ST"
+      },
+      {
+        "name": "Jeppe Erenbjerg",
+        "from": "Zulte Waregem",
+        "fee_eur_m": 5,
+        "position": "AM"
+      },
+      {
+        "name": "Kevin Amaro",
+        "from": "Liverpool Montevideo",
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Benjamin Tahirović",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Christiaan Ravych",
+        "from": "Cercle Brugge",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Murenzi",
+        "to": "Levante",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Erabi",
+        "to": "Championship club (loan/transfer, per Sporza headline)",
+        "fee_eur_m": null,
+        "position": null
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Rafiu Durosinmi",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jeppe Erenbjerg",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kevin Amaro",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "URU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Benjamin Tahirović",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BIH",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christiaan Ravych",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daan Heymans",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Brughmans",
+      "position": null,
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Noah Adedeji-Sternberg",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Zakaria El Ouahdi",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yira Sor",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kos Karetsas",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Record investment in 2026 squad",
+    "Strong academy pipeline"
+  ],
+  "weaknesses": [
+    "Coaching instability: Hayen left, Thorup sacked after 4 months",
+    "Only 7th at the November 2026 break; pundit (Wijnants) sees deeper squad questions",
+    "Possible sales of key youngsters (Karetsas to Dortmund ~EUR 33m reported, Adedeji-Sternberg to Club Brugge) - unconfirmed"
+  ],
+  "positional_needs": [],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.rsssf.org/tablesb/belg2026.html",
+    "https://sporza.be/nl/2026/07/14/tweede-keer-goede-keer-racing-genk-kiest-voor-oude-bekende-jess-thorup-als-opvolger-van-nicky-hayen~1784031590395/",
+    "https://sporza.be/nl/2026/11/10/racing-genk-neemt-al-na-4-wisselvallige-maanden-afscheid-van-jess-thorup-niet-het-niveau-dat-club-van-zichzelf-verwacht~1794302955652/",
+    "https://sporza.be/nl/2026/11/10/stef-wijnants-ziet-na-ontslag-jess-thorup-groter-probleem-bij-genk-ik-denk-dat-ze-met-veel-vraagtekens-zitten~1794308515227/",
+    "https://sporza.be/nl/2026/07/23/genk-pakt-uit-met-recordtransfer-het-betaalt-10-5-miljoen-euro~1784800012303/",
+    "https://www.voetbalkrant.com/nieuws/2026-08-18/live-transfernieuws-18-8-genk-slaat-tweede-keer-toe-op-een-dag",
+    "https://sporza.be/nl/2026/09/03/-die-bedragen-maken-mij-niet-uit-de-genkse-recordmercato-door-de-ogen-van-dimitri-de-conde-die-ambities-duidelijk-maakt~1788448211057/",
+    "https://sporza.be/nl/2026/05/21/zomertransfers-jpl-genk-ziet-talent-murenzi-vertrekken-naar-levante~1779354064682/",
+    "https://news.bet365.nl/nl-nl/article/preview-2026-2027-genk-wil-eindelijk-opnieuw-om-titel-meedoen/2026073111493048507",
+    "https://www.dhnet.be/sports/football/division-1a/anderlecht/2026/09/06/amane-le-seul-nouveau-dans-le-onze-a-anderlecht-brughmans-liverpool-joue-encore-avec-genk-voici-les-compos-probables-avant-anderlecht-genk-5H5XOQ3XUBAQ5N2OIQ7UI7PLGQ/",
+    "https://sporza.be/nl/2026/11/17/nu-is-het-officieel-timmy-simons-volgt-ontslagen-jess-thorup-op-bij-racing-genk-igor-de-camargo-wordt-assistent~1794905814848/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "No 2026/27 lineup found. Squad = confirmed arrivals plus players named in pre-season/rumour reports; Karetsas, Adedeji-Sternberg, El Ouahdi, Sor may have left (reported transfer talks, not verified) - roles left null. Only 11 names (target 18 not met). Head coach after interim period unclear (Timmy Simons debut article undated). 2025/26 position from a partly garbled RSSSF table. Positional needs left empty - no sourced evidence strong enough. [Verification 2026-12-07] Head coach corrected from interim pair to Timmy Simons (Sporza 17 Nov 2026)."
+  }
+}

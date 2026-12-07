@@ -1,0 +1,371 @@
+{
+  "club_id": "union_saint_gilloise",
+  "name": "Royale Union Saint-Gilloise",
+  "short_name": "Union SG",
+  "country": "BEL",
+  "league": "Belgian Pro League",
+  "city": "Brussels (Saint-Gilles / Forest)",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "Top of the 2025/26 Pro League regular season (66 pts from 30) and runner-up behind Club Brugge after play-offs; lost UCL 3rd qualifying round 5-6 on aggregate to Bodø/Glimt (Aug 2026) and dropped into the Europa League 2026/27 league phase. Coefficient rank not retrieved.",
+    "sources": [
+      "https://www.wikiwand.com/en/articles/2025%E2%80%9326_Belgian_Pro_League",
+      "https://www.flashscore.com/news/soccer-jupiler-pro-league-club-brugge-win-belgian-top-flight-for-20th-time-after-union-saint-gilloise-slip-up/rsog3MHP/",
+      "https://www.sofascore.com/news/bodo-glimt-outlast-usg-3-2-aet-to-clinch-ucl-qualifying-tie"
+    ]
+  },
+  "head_coach": {
+    "name": "David Hubert",
+    "since": null,
+    "nationality": "BEL",
+    "preferred_formation": null,
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": "Under David Hubert, Union were reported in both a 3-1-4-2 (predicted) and a 4-3-3 (reported official) for the EL match vs Real Sociedad (15 Oct 2026, 1-1 per LaLiga page). No consistent sourced formation.",
+    "principles": [
+      "data-led recruitment and sell-on (2026 window: positive balance est. EUR 11-21m depending on source)",
+      "replace departures like-for-like (Hubert: arrivals depend on departures)"
+    ],
+    "club_character": "Historic Brussels club revived into a perennial title contender; small stadium (Parc Duden), high-performing model.",
+    "ownership": null,
+    "political_and_social_context": null,
+    "languages": [
+      "fr",
+      "nl",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "buy undervalued, sell high; 9-11 arrivals and 9-10 departures in summer 2026",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 2,
+    "points": null,
+    "played": null,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null,
+    "regular_season": {
+      "position": 1,
+      "played": 30,
+      "won": 19,
+      "drawn": 9,
+      "lost": 2,
+      "points": 66
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Nikki Havenaar",
+        "from": "Austrian club (not named in snippet)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Ondřej Kričfaluši",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Hervé Koffi",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Darius Olaru",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Christian Burgess",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Guillaume François",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Sofiane Boufal",
+        "to": "Le Havre",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Kjell Scherpen",
+        "to": "Ipswich Town (NOS liveblog headline)",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Fedde Leysen",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": -11.1
+  },
+  "squad": [
+    {
+      "name": "Hervé Koffi",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BFA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nikki Havenaar",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Massiré Sylla",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nohim Chibani",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Patris",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Schoofs",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Darius Olaru",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ROU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ondřej Kričfaluši",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CZE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mac Allister",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Anan Khalaili",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ISR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Zorgane",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Best regular-season record in Belgium 2025/26 (19W 9D 2L)",
+    "Proven trading model generating surplus",
+    "Competitive in Europe (3-3 and narrow AET loss vs Bodø/Glimt; EL league phase)"
+  ],
+  "weaknesses": [
+    "Lost long-time leaders (Burgess, François) and first-choice GK Scherpen",
+    "Slipped up at the end of 2025/26 allowing Club Brugge to win the title",
+    "Heavy turnover (9-11 arrivals)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "leader CB",
+      "reason": "Burgess (34) left after six seasons and Leysen also departed; Havenaar (31) is the main replacement",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.flashscore.com/news/soccer-jupiler-pro-league-club-brugge-win-belgian-top-flight-for-20th-time-after-union-saint-gilloise-slip-up/rsog3MHP/",
+    "https://sporza.be/nl/2026/04/06/gent-mag-nog-dromen-van-europa-kv-mechelen-valt-uit-de-boot-dit-is-het-finale-klassement-van-de-jpl~1775477127627/",
+    "https://bx1.be/?p=680613",
+    "https://www.wikiwand.com/en/articles/2025%E2%80%9326_Belgian_Pro_League",
+    "https://www.lalibre.be/dernieres-depeches/2026/08/04/ligue-des-champions-lunion-et-bodoglimt-partagent-3-3-en-match-aller-du-3e-tour-de-qualification-NJCOHLA62JHCLESHFBDA3EP6VY/",
+    "https://www.sofascore.com/news/bodo-glimt-outlast-usg-3-2-aet-to-clinch-ucl-qualifying-tie",
+    "https://www.dhnet.be/dernieres-depeches/2026/09/17/europa-league-david-hubert-a-titularise-havenaar-schoofs-et-olaru-P6QI3WOC5VAYXHGOOTBF5RN7P4/",
+    "https://africasoccer.com/?p=637340",
+    "https://africatopsports.com/football/ligue-europa-herve-koffi-attendu-dans-les-buts-face-a-la-real-sociedad/",
+    "https://www.lavenir.net/sports/2026/05/28/cest-parti-pour-le-mercato-de-lunion-saint-gilloise-qui-officialise-deja-un-premier-renfort-de-taille-pour-2026-27-YIXSERINNVFXJACF4BZDBGUQOY/",
+    "https://www.lavenir.net/sports/football/2026/07/30/comment-lunion-saint-gilloise-a-grille-la-politesse-a-de-grands-clubs-pour-faire-signer-lex-zebre-herve-koffi-72J6Y2XFEJEOTPQLMRXMYGYN3Q/",
+    "https://www.rtbf.be/article/union-saint-gilloise-encore-jouer-les-premiers-roles-malgre-le-depart-de-certains-cadres-11764938",
+    "https://salarysport.com/fr/football/union-sg/transfers/",
+    "https://www.laliga.com/en-IN/match/temporada-2026-2027-europa-league-union-sg-real-sociedad-2"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Final 2025/26 position: 2nd behind Club Brugge per Flashscore/BX1 (Sporza snippet ambiguous). Squad from Sept/Oct 2026 EL lineups (sources conflict on formation) plus window reports; only 11 players named (target 18 not met). Mac Allister, Khalaili, Zorgane listed as potential departures in summer - current status not verified. Net spend: salarysport gives EUR 24.4m in vs 35.5m out (=-11.1); another source says +21.3m balance - conflict. Scherpen-to-Ipswich from a NOS liveblog headline only. Hubert start date not sourced. Several first names missing."
+  }
+}

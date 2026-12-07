@@ -1,0 +1,367 @@
+{
+  "club_id": "crystal_palace",
+  "name": "Crystal Palace FC",
+  "short_name": "Crystal Palace",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "London",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Finished 15th in 2025/26 but won the 2025/26 UEFA Conference League (1-0 v Rayo Vallecano), qualifying for the 2026/27 Europa League; bottom of the Premier League in Dec 2026 (7 pts from 12). Tier 3 = established top-flight club with recent cup success.",
+    "sources": [
+      "https://www.sportsmole.co.uk/football/crystal-palace/feature/crystal-palace-2025-26-season-summary-glasner-feeling-glad-all-over-after-conference-league-glory_597470.html",
+      "https://www.vavel.com/en/football/2026/12/02/premier-league/1281823-chelsea-vs-crystal-palace-premier-league-preview-gameweek-13-2026.html"
+    ]
+  },
+  "head_coach": {
+    "name": "Thomas Frank",
+    "since": "2026-11-16",
+    "nationality": "DEN",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "Appointed 16 Nov 2026 (contract to June 2029), replacing Pierre Sage (appointed June 2026, sacked 12 Nov 2026). Verified 2026-12-07 via cpfc.co.uk and cyprus-mail."
+  },
+  "identity": {
+    "playing_style": "Coaching turmoil: Glasner left (to Nottingham Forest) after winning the Conference League; Pierre Sage (appointed 15 Jun 2026, three-year deal) was sacked on 12 Nov 2026 with the club bottom (2 wins in 10, 24 goals conceded - most in the league). Club site team news for the 2 Dec 2026 Chelsea game refers to 'Frank'. Predicted XI v Chelsea: back four, Wharton-Timber pivot, Kamada central.",
+    "principles": [
+      "sell high (Lacroix to Chelsea GBP 52m)",
+      "free-transfer recruitment (Tomiyasu, Mingueza)"
+    ],
+    "club_character": "South London club; first major European trophy in 2026 followed by a relegation-zone start in 2026/27.",
+    "ownership": null,
+    "political_and_social_context": null,
+    "languages": [
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Reported 11 incoming deals in summer 2026 (single lower-quality source).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 15,
+    "points": null,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL - won UEFA Conference League (1-0 v Rayo Vallecano, Mateta goal)",
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Takehiro Tomiyasu",
+        "from": "free transfer",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "Oscar Mingueza",
+        "from": "free transfer",
+        "fee_eur_m": 0,
+        "position": "RB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Maxence Lacroix",
+        "to": "Chelsea",
+        "fee_eur_m": 59.8,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Dean Henderson",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oscar Mingueza",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Takehiro Tomiyasu",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jaydee Canvot",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Chris Richards",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tyrick Mitchell",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adam Wharton",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Timber",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daichi Kamada",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dwight McNeil",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yeremy Pino",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jean-Philippe Mateta",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jorgen Strand Larsen",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Reigning Conference League winners with Europa League football in 2026/27.",
+    "Adam Wharton as midfield creator; Mateta as proven finisher (scored the European final winner).",
+    "Squad retained several 2025/26 core players (Henderson, Richards, Mitchell, Wharton, Mateta)."
+  ],
+  "weaknesses": [
+    "Bottom of the Premier League with 7 points from 12 games (Vavel, 2 Dec 2026).",
+    "Most goals conceded in the league (24 in 10) at Sage's sacking.",
+    "Three head coaches in six months (Glasner, Sage, Frank).",
+    "Lost starting CB Lacroix."
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "commanding, experienced Premier League centre-back",
+      "reason": "Lacroix sold to Chelsea and the team conceded a league-high 24 goals in its first 10 games.",
+      "budget_eur_m": 30,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "DM",
+      "priority": "medium",
+      "profile": "ball-winning screen beside Wharton",
+      "reason": "Defensive record suggests the midfield is under-protected; no sourced specialist DM in the current XI.",
+      "budget_eur_m": 20,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.sportsmole.co.uk/football/crystal-palace/feature/crystal-palace-2025-26-season-summary-glasner-feeling-glad-all-over-after-conference-league-glory_597470.html",
+    "https://www.espn.com/soccer/story/_/id/49018297/pierre-sage-announced-oliver-glasner-successor-crystal-palace",
+    "https://cyprus-mail.com/2026/11/12/palace-manager-sage-sacked-with-club-bottom-of-premier-league",
+    "https://www.lbc.co.uk/news/sport/pierre-sage-sacked-as-palace-manager-after-less-than-5-months-in-role/",
+    "https://rg.org/en-ca/news/soccer/crystal-palace-pierre-sage-leaves-manager-bottom-premier-league-thomas-frank",
+    "https://www.cpfc.co.uk/news/first-team/team-news-frank-makes-four-changes-as-palace-face-chelsea/",
+    "https://www.vavel.com/en/football/2026/12/02/premier-league/1281823-chelsea-vs-crystal-palace-premier-league-preview-gameweek-13-2026.html",
+    "https://www.chelseafc.com/en/news/article/chelsea-vs-crystal-palace-key-statistics-and-facts-26-27",
+    "https://cryptobriefing.com/crystal-palace-pierre-sage-transfer-window/",
+    "https://www.cpfc.co.uk/news/first-team/thomas-frank-appointed-crystal-palace-manager/",
+    "https://cyprus-mail.com/2026/11/16/frank-takes-charge-at-struggling-palace-after-sage-dismissal"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Snippets only. 15th in 2025/26 sourced; points/record not found. Thomas Frank as coach inferred from club-site team news for 2 Dec 2026 ('Frank makes four changes') plus reports naming him as candidate - appointment date not directly sourced. Squad of 13 only, built from one predicted XI (v Chelsea, 2 Dec 2026) plus Strand Larsen (scorer, per Chelsea stats page) and Tomiyasu; below 18-player target. 'Timber' first name not sourced. The 11 summer signings are not itemised. Ownership not re-verified. Ages/nationalities/contracts null. Budgets are estimates. [Verification 2026-12-07] Head coach Thomas Frank confirmed (no longer inferred): appointed 16 Nov 2026 per cpfc.co.uk."
+  }
+}

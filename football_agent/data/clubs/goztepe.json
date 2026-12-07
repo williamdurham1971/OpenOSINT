@@ -1,0 +1,657 @@
+{
+  "club_id": "goztepe",
+  "name": "Göztepe SK",
+  "short_name": "Göztepe",
+  "country": "TUR",
+  "league": "Süper Lig",
+  "city": "İzmir",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "6th in Süper Lig 2025/26 (55 pts, RSSSF; 2nd-best defence, 32 conceded); no 2026/27 European campaign found; reported ~10th in 2026/27.",
+    "sources": [
+      "https://www.rsssf.org/tablest/tur2026.html",
+      "https://turkishleague.net/club/goztepe"
+    ]
+  },
+  "head_coach": {
+    "name": "Stanimir Stoilov",
+    "since": null,
+    "nationality": "BUL",
+    "preferred_formation": "3-4-1-2",
+    "style_keywords": [
+      "back three",
+      "two strikers"
+    ],
+    "note": "Formation from turkishleague.net most-used XI (1-3-4-1-2)."
+  },
+  "identity": {
+    "playing_style": "Stoilov's Göztepe line up in a back-three system (3-4-1-2 most-used XI per turkishleague.net) with two forwards (Juan, André Henrique) and wing-backs. 2025/26 was built on defence: 42 scored, 32 conceded (RSSSF), 13 draws.",
+    "principles": [
+      "defence-first",
+      "coach-led squad stability (Stoilov blocked sales of Miroshi and Bokele, summer 2026)",
+      "sells to fund (Anthony Dennis to Al Jazira reported ~EUR 5m)",
+      "foreign-player quota management"
+    ],
+    "club_character": "İzmir club with strong local support; ownership not verified in-session.",
+    "ownership": "unknown (not verified in-session)",
+    "political_and_social_context": null,
+    "languages": [
+      "tr",
+      "pt",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Brazil-heavy recruitment; limited sales (max ~3 per summer per reports)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 6,
+    "points": 55,
+    "played": 34,
+    "won": 14,
+    "drawn": 13,
+    "lost": 7,
+    "goals_for": 42,
+    "goals_against": 32,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Richard Akonnor",
+        "from": "Al Jazira (loan with option, to end 2026/27)",
+        "fee_eur_m": null,
+        "position": "LB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Anthony Dennis",
+        "to": "Al Jazira (reported)",
+        "fee_eur_m": 5,
+        "position": "CM",
+        "note": "reported as expected, completion not verified"
+      },
+      {
+        "name": "Cherni",
+        "to": "left squad (foreign quota)",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Guilherme",
+        "to": "left squad (foreign quota)",
+        "fee_eur_m": null,
+        "position": null
+      }
+    ],
+    "net_spend_eur_m": null,
+    "note": "Stoilov said 'very serious moves' were made in the window; full arrivals list not verified. Gugeshashvili reported heading for exit (Sep 2026)."
+  },
+  "squad": [
+    {
+      "name": "Arda Özçimen",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luka Gugeshashvili",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GEO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nevzat Üzel",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Şamil Öztürk",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Allan Godói",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Malcom Bokele",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CMR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Noah Sonko Sundberg",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "reported injured 26 Sep 2026 (Gazete Vatan/Fanatik snippet); current status unverified"
+    },
+    {
+      "name": "Furkan Bayır",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ege Yıldırım",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Taha Altıkardeş",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Novatus Miroshi",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TAN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rhaldney",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alex Matos",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alexis Antunes",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tino Anjorin",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Efkan Bekiroğlu",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arda Okan Kurtulan",
+      "position": "RB",
+      "secondary_positions": [
+        "RM"
+      ],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ogün Bayrak",
+      "position": "RB",
+      "secondary_positions": [
+        "RM"
+      ],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Richard Akonnor",
+      "position": "LB",
+      "secondary_positions": [
+        "LM"
+      ],
+      "age": null,
+      "nationality": "GHA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Juan",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "André Henrique",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Janderson",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ibrahim Sabra",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sinclair Armstrong",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bekir Turaç Böke",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gökdeniz Bayrakdar",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Strong defensive organisation (32 conceded in 2025/26)",
+    "Coach continuity and clear system (3-4-1-2)",
+    "Retained key players Miroshi and Bokele despite offers"
+  ],
+  "weaknesses": [
+    "Low scoring (42 goals 2025/26)",
+    "Goals concentrated on Juan (4 of the reported early 2026/27 tally)",
+    "Foreign-player quota forces squad trimming"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "mobile scorer to partner Juan",
+      "reason": "Only 42 league goals in 2025/26; Juan's near-move to a Russian club in summer 2026 shows succession risk.",
+      "budget_eur_m": 3,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box replacement",
+      "reason": "Anthony Dennis reported sold to Al Jazira.",
+      "budget_eur_m": 3,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "back-up keeper",
+      "reason": "Gugeshashvili reported heading for exit (Sep 2026).",
+      "budget_eur_m": 0.5,
+      "budget_note": "analyst estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "pass_completion_pct": null
+    },
+    "GK": {
+      "save_pct": null,
+      "goals_prevented_p90": null
+    }
+  },
+  "sources": [
+    "https://www.rsssf.org/tablest/tur2026.html",
+    "https://turkishleague.net/club/goztepe",
+    "https://en.wikipedia.org/wiki/Stanimir_Stoilov",
+    "https://www.ntvspor.net/foto-galeri/goztepede-stoilov-son-noktayi-koydu-satilmayacak-iki-isim-belli-oldu-424346",
+    "https://www.yeniasir.com.tr/spor/2026/07/14/goztepe-teknik-direktoru-stoilovdan-transfer-aciklamasi",
+    "https://www.sabah.com.tr/spor/futbol/2026/08/23/goztepede-stanimir-stoilovdan-transfer-sozleri",
+    "https://www.sabah.com.tr/spor/futbol/2026/08/21/stanimir-stoilov-transferde-cok-ciddi-hamleler-yaptik",
+    "https://www.gazetevatan.com/sehirler/izmir/goztepede-yeni-transferler-stanimir-stoilovu-yakti-2411484",
+    "https://www.fanatik.com.tr/goztepe/goztepe-teknik-diretoru-stanimir-stoilovdan-transfer-aciklamasi-2630757"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "League record from RSSSF. Squad (26) and predicted XI from turkishleague.net via search snippet (aggregator; internal inconsistencies noted). Positions for wing-backs and some attackers are analyst assignments; nationalities only for widely known players/Turkish names, not verified per player; ages null. Coach start date not verified. Transfer info from Turkish press snippets (Jun-Sep 2026); completion of Dennis sale and full arrivals unverified. 2025/26 top scorer/cup not found. Budgets are analyst estimates."
+  }
+}

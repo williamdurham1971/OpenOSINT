@@ -1,0 +1,478 @@
+{
+  "club_id": "rennes",
+  "name": "Stade Rennais FC",
+  "short_name": "Rennes",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Rennes",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "6th in Ligue 1 2025/26 (59 pts) - qualified for the 2026/27 UEFA Europa League league phase (UEFA UEL squad page; lost 3-1 at NEC Nijmegen in UEL Nov 2026). Coefficient/revenue rank not verified.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+      "https://www.uefa.com/uefaeuropaleague/clubs/55031--rennes/squad/",
+      "https://www.stade-rennais-online.com/Franck-Haise-ecarte-Sebastien-Tambouret-de-nouveau-a-l-interim.html"
+    ]
+  },
+  "head_coach": {
+    "name": "Sebastien Tambouret (interim)",
+    "since": "2026-11",
+    "nationality": "FRA",
+    "preferred_formation": "3-4-3",
+    "style_keywords": [
+      "back three",
+      "wing-backs"
+    ],
+    "note": "Franck Haise dismissed 27 Nov 2026 after a 5th game without a win (3-1 loss at NEC in UEL). Reserve coach Tambouret interim (his 3rd interim spell); won 4-3 vs Brest. Thiago Motta, Rui Borges, Walid Regragui reported as candidates - no appointment confirmed as of 2026-12-07."
+  },
+  "identity": {
+    "playing_style": "Under Haise in autumn 2026 Rennes used a back three (Goncalo Oliveira, Cresswell, Rouault) with wing-backs Nagida and Reynolds (predicted XI vs Lille). Style under a permanent successor unknown.",
+    "principles": [
+      "sell high (Jacquet to Liverpool ~EUR 63.6m)",
+      "squad trimming: Haise wanted '23-24 outfield players rather than 35'"
+    ],
+    "club_character": "Well-funded, stable mid-to-upper Ligue 1 club with frequent European participation; coaching instability in 2025-26.",
+    "ownership": "Artemis (Pinault family) - not re-verified in this run",
+    "political_and_social_context": null,
+    "languages": [
+      "fr"
+    ],
+    "wage_structure": "unknown (Capology page exists, not read)",
+    "transfer_policy": "Large-squad reduction in 2026 alongside high-value sale of Jacquet and reinvestment (Mayenda ~EUR 22m, Cresswell, Lepaul).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 6,
+    "points": 59,
+    "played": 34,
+    "won": 17,
+    "drawn": 8,
+    "lost": 9,
+    "goals_for": 59,
+    "goals_against": 50,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Eliezer Mayenda",
+        "from": "Sunderland",
+        "fee_eur_m": 22,
+        "position": "ST"
+      },
+      {
+        "name": "Charlie Cresswell",
+        "from": "Toulouse",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Esteban Lepaul",
+        "from": "Angers",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Goncalo Oliveira",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Issa Soumare",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Adrien Thomasson",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Nicolas Lemaitre",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Jeremy Jacquet",
+        "to": "Liverpool",
+        "fee_eur_m": 63.6,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Brice Samba",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "hip surgery - spell out (Dec 2026)"
+    },
+    {
+      "name": "Kilian Belazzoug",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nicolas Lemaitre",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Goncalo Oliveira",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Charlie Cresswell",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Anthony Rouault",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bryan Reynolds",
+      "position": "RB",
+      "secondary_positions": [
+        "RWB"
+      ],
+      "age": null,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aboubakar Nagida",
+      "position": "LB",
+      "secondary_positions": [
+        "LWB"
+      ],
+      "age": null,
+      "nationality": "CMR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Quentin Merlin",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Djaoui Cisse",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "returning from injury (Dec 2026)"
+    },
+    {
+      "name": "Adrien Thomasson",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ludovic Blas",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": 2027,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Issa Soumare",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Esteban Lepaul",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ankle - absent (Nov 2026)"
+    },
+    {
+      "name": "Eliezer Mayenda",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Scored 59 league goals in 2025/26",
+    "Big Jacquet fee gives financial flexibility",
+    "Back-three defensive unit with Ligue 1 experience (Cresswell, Rouault)"
+  ],
+  "weaknesses": [
+    "Coaching vacuum after Haise's Nov 2026 dismissal",
+    "Five-match winless run before the 4-3 Brest win",
+    "GK Samba out after hip surgery"
+  ],
+  "positional_needs": [
+    {
+      "position": "GK",
+      "priority": "medium",
+      "profile": "experienced starting GK",
+      "reason": "Samba out after hip surgery, Belazzoug deputising",
+      "budget_eur_m": 5,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "left-footed CB, 21-26",
+      "reason": "Jacquet sold to Liverpool; conceded 50 league goals 2025/26",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "low",
+      "profile": "controlling midfielder",
+      "reason": "Djaoui Cisse injury; midfield options unclear after squad trimming",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "GK": {
+      "save_pct": null,
+      "psxg_minus_ga": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "progressive_passes_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+    "https://www.skysports.com/football/toulouse-vs-marseille/table/535133",
+    "https://footballtoday.com/2026/08/10/ligue-1-2026-27-season-preview-top-transfers/",
+    "https://pfcenglish.substack.com/p/ligue-1-season-202627-preview",
+    "https://ligue1.com/en/articles/l1_article_5714-26-27-preview-17-toulouse-fc",
+    "https://www.goal.mu/featured/19594/ligue-1-2026-27-season-preview-predicted-final-table.html",
+    "https://www.stade-rennais-online.com/Franck-Haise-ecarte-Sebastien-Tambouret-de-nouveau-a-l-interim.html",
+    "https://news.footeo.com/2026/12/07/stade-rennais-sebastien-tambouret-pourrait-rester-sur-le-banc-apres-sa-victoire-contre-brest-19582",
+    "https://www.mediasportif.fr/2026/12/03/stade-rennais-trois-coachs-en-finale-pour-succeder-a-haise-dont-thiago-motta/",
+    "https://www.whoscored.com/matches/1984105/preview/france-ligue-1-2026-2027-rennes-brest",
+    "https://www.getfootballnewsfrance.com/2026/rennes-predicted-xi-v-lille-esteban-lepaul-remains-absent/",
+    "https://www.uefa.com/uefaeuropaleague/clubs/55031--rennes/squad/",
+    "https://www.topmercato.com/2117948-rennes-23-24-joueurs-de-champ-plutot-que-35-qui-fera-partie-de-la-saignee-au-mercato/",
+    "https://capology.com/club/rennes/salaires/"
+  ],
+  "data_quality": {
+    "confidence": "low",
+    "notes": "2025/26 record (6th, 59 pts, 17-8-9, 59-50) from Sky/Wikipedia snippets. Coach situation sourced to Dec 2026 French press. Squad only 15 named players (below 18 target) from predicted XIs, UEFA page snippet and transfer lists; sources disagree whether Cresswell/Lepaul are listed in some squad pages. Origin clubs for Oliveira, Soumare, Lemaitre and Thomasson not sourced; nationalities from general player records. Ages, contracts (except Blas 2027), stats null. Formation 3-4-3 inferred from back three + wing-backs predicted XI. Budgets are ESTIMATES."
+  },
+  "as_of": "2026-12-07"
+}

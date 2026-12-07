@@ -1,0 +1,540 @@
+{
+  "club_id": "mainz_05",
+  "name": "1. FSV Mainz 05",
+  "short_name": "Mainz",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Mainz",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "2025/26 Bundesliga 10th with 40 points (bundesliga.com); played 2025/26 UEFA Conference League; no European football in 2026/27. Established mid-table top-flight club.",
+    "sources": [
+      "https://www.bundesliga.com/en/bundesliga/news/heidenheim-mainz-match-report-highlights-matchday-34-37423"
+    ]
+  },
+  "competitions_2026_27": "Bundesliga, DFB-Pokal (beat Krieschow 9-0 in round 1)",
+  "head_coach": {
+    "name": "Urs Fischer",
+    "since": "2025-12",
+    "nationality": "SUI",
+    "preferred_formation": "3-5-2 / 3-4-1-2",
+    "style_keywords": [
+      "back three",
+      "compact, defensively organised",
+      "two strikers"
+    ],
+    "note": "Replaced Bo Henriksen; formation from Nov 2026 v Bayern lineup (3-5-2) and bulinews 3-3-2-2"
+  },
+  "identity": {
+    "playing_style": "Fischer's Mainz play with a back three and two forwards (3-5-2 v Bayern, 7 Nov 2026), Amiri and Lee Jae-sung as creative midfielders. Strong second half of 2025/26 (28 points from 17 games) after Fischer's arrival.",
+    "principles": [
+      "convert loanees into permanent signings cheaply (Posch, Becker, Kawasaki)",
+      "free-transfer recruitment (Martel, Konigsdorffer)"
+    ],
+    "club_character": "Carnival-city club with a modest budget and long-standing coaching-development reputation (Klopp, Tuchel); calm media environment.",
+    "ownership": "Member-owned registered association (1. FSV Mainz 05 e.V.)",
+    "political_and_social_context": null,
+    "languages": [
+      "de"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "low-spend: ligainsider 14 in (~EUR 1.5m) / 16 out (~EUR 6.4m) - figures internally inconsistent",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 10,
+    "points": 40,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL - played UEFA Conference League (outcome not verified)",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Stefan Posch",
+        "from": "Como (loan made permanent)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Sheraldo Becker",
+        "from": "Osasuna (loan made permanent)",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Sota Kawasaki",
+        "from": "Kyoto Sanga",
+        "fee_eur_m": 1,
+        "position": "CM"
+      },
+      {
+        "name": "Eric Martel",
+        "from": "1. FC Koln",
+        "fee_eur_m": 0,
+        "position": "DM"
+      },
+      {
+        "name": "Ransford-Yeboah Konigsdorffer",
+        "from": "Hamburger SV",
+        "fee_eur_m": 0,
+        "position": "ST"
+      },
+      {
+        "name": "Alexander Schwolow",
+        "from": "Hearts",
+        "fee_eur_m": null,
+        "position": "GK"
+      },
+      {
+        "name": "Fabio Gruber",
+        "from": "1. FC Nurnberg",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Hong Hyun-seok",
+        "from": "KAA Gent (after loan)",
+        "fee_eur_m": null,
+        "position": "AM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Daniel Batz",
+        "to": "Borussia Monchengladbach",
+        "fee_eur_m": 0,
+        "position": "GK"
+      },
+      {
+        "name": "Nikolas Veratschnig",
+        "to": "Austria (club not given)",
+        "fee_eur_m": null,
+        "position": "RB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Robin Zentner",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alexander Schwolow",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Danny da Costa",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 33,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Stefan Posch",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fabio Gruber",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Anthony Caci",
+      "position": "LB",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 29,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Silvan Widmer",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kaishu Sano",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Eric Martel",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nadiem Amiri",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lee Jae-sung",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "KOR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sota Kawasaki",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hong Hyun-seok",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "KOR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Potulski",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sheraldo Becker",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "SUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ransford-Yeboah Konigsdorffer",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Phillip Tietz",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Silas",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "COD",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Strong finish to 2025/26 under Fischer (28 pts in second half)",
+    "Experienced creative midfield (Amiri, Lee Jae-sung)",
+    "Several attacking options (Tietz, Konigsdorffer, Becker, Silas)",
+    "Squad continuity: loanees retained"
+  ],
+  "weaknesses": [
+    "Low goal output: 33 goals per a bundesliga.com stats snapshot in 2025/26 (may be partial)",
+    "Ageing key players (Lee 34, da Costa 33, Widmer 33, Zentner 32)",
+    "Sluggish starts noted (2025/26)"
+  ],
+  "positional_needs": [
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "wing-back 21-26 for a back three",
+      "reason": "Widmer (33) and da Costa (33) ageing; Veratschnig departed.",
+      "budget_eur_m": 5,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "AM",
+      "priority": "medium",
+      "profile": "creative 10 to succeed Lee Jae-sung (34)",
+      "reason": "Key playmaker ageing.",
+      "budget_eur_m": 6,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "long-term No.1 successor",
+      "reason": "Zentner 32, Schwolow 34; Batz left.",
+      "budget_eur_m": 3,
+      "budget_note": "estimate, not sourced - derived from club's recent transfer fees",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://bundesliga.com/en/bundesliga/news/mainz-2026-27-season-preview-fischer-amiri-gruber-38776",
+    "https://bulinews.com/1-fsv-mainz-05-2026/27-season-preview-transfers-pre-season-predicted-lineup-and-predictions",
+    "https://www.bundesliga.com/en/bundesliga/news/heidenheim-mainz-match-report-highlights-matchday-34-37423",
+    "https://www.fotmob.com/teams/9905",
+    "https://ligainsider.de/bundesliga/transfers/1-fsv-mainz-05/17/",
+    "https://www.mainz05.de/en/news-en/four-departures-10052026",
+    "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/1-fsv-mainz-05-fc-bayern-muenchen-07-11-2026/lineup",
+    "https://bulinews.com/1-fsv-mainz-05-bayer-04-leverkusen-confirmed-lineups",
+    "https://www.getfootballnewsgermany.com/2026/bundesliga-mainz-preview-26/",
+    "https://www.mainz05.de/en/news-en/dfb-pokal-it’s-all-about-the-right-mindset"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: 10th, 40 pts (bundesliga.com MD34 report); Fischer since Dec 2025 (bundesliga.com/bulinews); arrivals per bulinews/FotMob/ligainsider; Batz to Gladbach (ligainsider) - note clubs/borussia_monchengladbach.json lists Moritz Nicolas as starter, consistent. Squad mostly from the 7 Nov 2026 lineup v Bayern (fcbayern.com) + bulinews Leverkusen lineup + arrivals; 'Potulski' given by surname only. Kohr, Nebel, Hanche-Olsen not confirmed in 2026/27 and omitted. 2025/26 top scorer and Conference League outcome not found. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable)."
+  }
+}

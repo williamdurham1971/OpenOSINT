@@ -1,0 +1,594 @@
+{
+  "club_id": "everton",
+  "name": "Everton FC",
+  "short_name": "Everton",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Liverpool",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight mid-table: finished 13th in 2025/26 Premier League (49 pts), missed Europe by four points; not in European competition 2026/27.",
+    "sources": [
+      "https://www.vavel.com/en/football/premier-league/everton/2026/06/05/1262798-everton-season-review-2025-26-toffees-have-best-points.html"
+    ]
+  },
+  "head_coach": {
+    "name": "David Moyes",
+    "since": "2025-01",
+    "nationality": "SCO",
+    "preferred_formation": null,
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": null,
+    "principles": [
+      "second Moyes spell (appointed January 2025)",
+      "moved into new stadium at Bramley-Moore Dock (Hill Dickinson Stadium) for 2025/26"
+    ],
+    "club_character": "Historic founder member of the Football League with a large Merseyside fanbase; 2025/26 described as 'a season of two halves' with a seven-match winless finish; reports of Moyes being 'on thin ice' among parts of the fanbase.",
+    "ownership": "Private: The Friedkin Group (US) - majority owner since December 2024 (model knowledge, not re-verified in this run).",
+    "political_and_social_context": null,
+    "languages": [
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: sold Ndiaye (~GBP 60m) and McNeil, reinvested in mid-20s Premier League/Championship/Bundesliga profiles (Hackney, Rohl, Brennan Johnson, Tyrique George).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 13,
+    "points": 49,
+    "played": 38,
+    "won": 13,
+    "drawn": 10,
+    "lost": 15,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Beto",
+      "goals": 10,
+      "note": "10 goals in all competitions per FourFourTwo preview; league-only top scorer not verified"
+    },
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Hayden Hackney",
+        "from": "Middlesbrough",
+        "fee_eur_m": 27.6,
+        "position": "CM",
+        "note": "Sky Sports GBP 24m; Squawka GBP 16m"
+      },
+      {
+        "name": "Merlin Rohl",
+        "from": "SC Freiburg",
+        "fee_eur_m": 24.2,
+        "position": "CM",
+        "note": "Squawka GBP 21m; Sports Mole GBP 18m"
+      },
+      {
+        "name": "Brennan Johnson",
+        "from": "Crystal Palace",
+        "fee_eur_m": 25.3,
+        "position": "RW",
+        "note": "GBP 22m (Squawka)"
+      },
+      {
+        "name": "Tyrique George",
+        "from": "Chelsea",
+        "fee_eur_m": 20.7,
+        "position": "LW",
+        "note": "GBP 18m (Squawka)"
+      },
+      {
+        "name": "Christian Norgaard",
+        "from": "Arsenal",
+        "fee_eur_m": 7.8,
+        "position": "DM",
+        "note": "GBP 6.8m reported"
+      },
+      {
+        "name": "Arthur Barratt",
+        "from": "Chelsea academy",
+        "fee_eur_m": null,
+        "position": "CM",
+        "note": "16-year-old prospect"
+      },
+      {
+        "name": "Jack Grealish",
+        "from": "Manchester City",
+        "fee_eur_m": null,
+        "position": "LW",
+        "note": "status disputed: Squawka lists a loan arrival, others list a loan return to Man City"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Iliman Ndiaye",
+        "to": "Manchester City (Squawka) / Manchester United (Sports Mole) - disputed",
+        "fee_eur_m": 69,
+        "position": "LW"
+      },
+      {
+        "name": "Dwight McNeil",
+        "to": "Crystal Palace",
+        "fee_eur_m": 25.3,
+        "position": "LW"
+      },
+      {
+        "name": "Tim Iroegbunam",
+        "to": "Hull City",
+        "fee_eur_m": 15,
+        "position": "DM"
+      },
+      {
+        "name": "Idrissa Gueye",
+        "to": "Al Diriyah",
+        "fee_eur_m": 0,
+        "position": "DM"
+      },
+      {
+        "name": "Seamus Coleman",
+        "to": "released",
+        "fee_eur_m": 0,
+        "position": "RB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Jordan Pickford",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mark Travers",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "James Tarkowski",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jarrad Branthwaite",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "workload previously managed; Moyes said 1 Dec 2026 he is 'in a better place'"
+    },
+    {
+      "name": "Jake O'Brien",
+      "position": "CB",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 25,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": 15,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Michael Keane",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vitalii Mykolenko",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "UKR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nathan Patterson",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "James Garner",
+      "position": "CM",
+      "secondary_positions": [
+        "RB",
+        "DM"
+      ],
+      "age": 25,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 37,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kiernan Dewsbury-Hall",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hayden Hackney",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Merlin Rohl",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christian Norgaard",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "Achilles problem under specialist review (Moyes, 1 Dec 2026); groin injury earlier in season"
+    },
+    {
+      "name": "Brennan Johnson",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "WAL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tyrique George",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tyler Dibling",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jack Grealish",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "registration status for 2026/27 disputed between sources"
+    },
+    {
+      "name": "Beto",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thierno Barry",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Arthur Barratt",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 16,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced England goalkeeper (Pickford) and veteran centre-back core",
+    "Midfield depth substantially rebuilt in summer 2026 (Hackney, Rohl, Norgaard)",
+    "New stadium revenue base from 2025/26"
+  ],
+  "weaknesses": [
+    "Late-season collapse in 2025/26: seven matches without a win to finish (Vavel)",
+    "Lost primary creator/dribbler Iliman Ndiaye and winger McNeil",
+    "Ageing defensive spine (Tarkowski 34, Keane 33)",
+    "Goal threat thin: top scorer Beto had only 10 goals in all competitions"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "mobile 20-25 goals-per-season striker, 22-27",
+      "reason": "Top scorer Beto managed 10 goals in all competitions in 2025/26 (FourFourTwo); attack lost Ndiaye's output.",
+      "budget_eur_m": 35,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "left- or right-sided starter, 22-26, to succeed Tarkowski",
+      "reason": "Tarkowski (34) and Keane (33) ageing; Branthwaite's workload had been managed.",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "direct ball-carrier, 21-26",
+      "reason": "Ndiaye and McNeil sold; Grealish status unclear; George is 20 and developing.",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "long-term starter, 21-25",
+      "reason": "Seamus Coleman released; O'Brien/Garner/Patterson cover the role.",
+      "budget_eur_m": 12,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.vavel.com/en/football/premier-league/everton/2026/06/05/1262798-everton-season-review-2025-26-toffees-have-best-points.html",
+    "https://www.fourfourtwo.com/team/everton-were-noticeably-improved-last-season-but-there-is-still-a-way-to-go-if-the-merseyside-club-wish-to-be-competitive-everton-2026-27-season-preview",
+    "https://www.squawka.com/en/transfers/everton/",
+    "https://www.sportsmole.co.uk/football/everton/transfer-talk/feature/everton-summer-transfers-all-confirmed-ins-and-outs-for-2026_599217.html",
+    "https://readeverton.com/everton-2026-summer-transfer-tracker-every-deal-live/",
+    "https://www.skysports.com/share/13559023",
+    "https://readeverton.com/everton-2026-27-squad-numbers-confirmed/",
+    "https://www.toffeeweb.com/season/26-27/squad.php",
+    "https://readeverton.com/everton-injury-news-norgaard-branthwaite-update/index.md",
+    "https://www.sportsmole.co.uk/football/everton/injury-news/news/triple-everton-injury-update-debut-decision-for-moyes-before-chelsea-clash_607073.html",
+    "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league",
+    "https://www.toffeeweb.com/season/25-26/news/evertons-summer-and-the-need-for-urgency/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only; page fetches not used. Verified: 13th, 49 pts, 13-10-15 (Vavel); Moyes in charge; main summer deals (with conflicting fees/destinations noted per entry; GBP->EUR ~1.15). Goals for/against, xG, cup results, top assister: not found -> null. Squad list assembled from 2026/27 squad-number reporting plus transfer roundups; players not reported sold are assumed still registered - unverified. Contracts, roles (only Pickford/Tarkowski/Branthwaite marked starter based on long-standing status), stats not sourced -> null. Ages are approximate, derived from publicly documented dates of birth (not re-verified in this run, age as of 2026-12). Preferred formation and style keywords not sourced -> null/empty. Budgets are estimates."
+  }
+}

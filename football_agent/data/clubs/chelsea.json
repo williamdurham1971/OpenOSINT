@@ -1,0 +1,627 @@
+{
+  "club_id": "chelsea",
+  "name": "Chelsea FC",
+  "short_name": "Chelsea",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "London",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 1,
+    "basis": "Elite-revenue club (long-standing Deloitte Money League top-10 member) despite 10th place in 2025/26 and no European football in 2026/27; record GBP 120m signing of Morgan Rogers in summer 2026 shows spending power. Money League rank itself not re-verified this session.",
+    "sources": [
+      "https://www.sportsmole.co.uk/football/chelsea/feature/chelsea-2025-26-season-summary-blueco-chaos-as-summer-success-proves-false-dawn_597449.html",
+      "https://www.squawka.com/en/transfers/chelsea/"
+    ]
+  },
+  "head_coach": {
+    "name": "Xabi Alonso",
+    "since": "2026-07",
+    "nationality": "ESP",
+    "preferred_formation": "3-4-3",
+    "style_keywords": [
+      "back three or back four",
+      "used 4-2-2-2, 3-4-3, 4-4-2 in pre-season",
+      "3-4-3 most likely (final pre-season friendlies)"
+    ]
+  },
+  "identity": {
+    "playing_style": "Under new coach Xabi Alonso, Chelsea alternated 4-2-2-2, 3-4-3 and 4-4-2 in pre-season, settling on 3-4-3 in the final friendlies (Sports Mole). Detailed in-season style metrics not sourced.",
+    "principles": [
+      "very large senior squad (30+) with heavy trading: 11 signings and ~24-39 departures in summer 2026",
+      "record spending on young attackers (Rogers GBP 120m, Palestra GBP 47m)"
+    ],
+    "club_character": "High-pressure London club; 2025/26 was described as 'BlueCo chaos' with three coaching changes (Maresca, Rosenior Jan-Apr 2026, interim McFarlane) and a 10th-place finish.",
+    "ownership": "Private: BlueCo consortium (Todd Boehly / Clearlake Capital).",
+    "political_and_social_context": null,
+    "languages": [
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "High-volume buy-and-sell of young players on long contracts; net spend summer 2026 disputed between outlets.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 10,
+    "points": 52,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Joao Pedro",
+      "goals": null
+    },
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Morgan Rogers",
+        "from": "Aston Villa",
+        "fee_eur_m": 138.0,
+        "position": "AM"
+      },
+      {
+        "name": "Maxence Lacroix",
+        "from": "Crystal Palace",
+        "fee_eur_m": 59.8,
+        "position": "CB"
+      },
+      {
+        "name": "Marco Palestra",
+        "from": "Atalanta",
+        "fee_eur_m": 54.0,
+        "position": "RB"
+      },
+      {
+        "name": "Jordan Henderson",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Enzo Fernandez",
+        "to": "Manchester City",
+        "fee_eur_m": 143.0,
+        "position": "CM"
+      },
+      {
+        "name": "Marc Cucurella",
+        "to": "Real Madrid (single outlet; unconfirmed)",
+        "fee_eur_m": 59.6,
+        "position": "LB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Robert Sanchez",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Teddy Sharman-Lowe",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 28,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gabriel Slonina",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 44,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Wesley Fofana",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Levi Colwill",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Maxence Lacroix",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable per Al Jazeera team news 2026-12-04 (nature/return date not sourced)"
+    },
+    {
+      "name": "Benoit Badiashile",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tosin Adarabioyo",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Josh Acheampong",
+      "position": "RB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Reece James",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable per Al Jazeera team news 2026-12-04 (nature/return date not sourced)"
+    },
+    {
+      "name": "Malo Gusto",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marco Palestra",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jorrel Hato",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable per Al Jazeera team news 2026-12-04 (nature/return date not sourced)"
+    },
+    {
+      "name": "Alfie Chavarria",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mamadou Sarr",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Moises Caicedo",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Romeo Lavia",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jordan Henderson",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 14,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Cole Palmer",
+      "position": "AM",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Morgan Rogers",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Estevao",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pedro Neto",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jamie Gittens",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable per Al Jazeera team news 2026-12-04 (nature/return date not sourced)"
+    },
+    {
+      "name": "Joao Pedro",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable per Al Jazeera team news 2026-12-04 (nature/return date not sourced); reported as possible return"
+    },
+    {
+      "name": "Emanuel Emegha",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Deep, expensive and young attacking pool (Rogers, Estevao, Neto, Palmer, Joao Pedro, Gittens).",
+    "Joao Pedro was the club's 2025/26 Player of the Year and leading scorer (No.9 shirt).",
+    "Caicedo-Lavia-Henderson midfield combination with experience added via Henderson.",
+    "Elite-level financial resources (record GBP 120m signing)."
+  ],
+  "weaknesses": [
+    "Instability: three coaches in 2025/26 and a new coach (Alonso) plus 11 new signings in 2026/27.",
+    "Injury load in December 2026: James, Lacroix, Hato, Gittens and Joao Pedro all unavailable for the Liverpool game.",
+    "Lost Enzo Fernandez (to Man City) from central midfield.",
+    "No European football in 2026/27 after finishing 10th."
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "proven Premier League-ready No.9 to complement/cover Joao Pedro",
+      "reason": "Leading scorer Joao Pedro injured in Dec 2026 and Emanuel Emegha is carrying the line in predicted XIs (Al Jazeera, Sports Mole GW13 'Emegha or Welbeck').",
+      "budget_eur_m": 60,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "right-sided CB suited to a back three",
+      "reason": "Lacroix injured; Caicedo predicted to play in defence vs Liverpool (Al Jazeera 2026-12-04), indicating a shortage of fit centre-backs.",
+      "budget_eur_m": 40,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "deep-lying playmaker, 22-27",
+      "reason": "Enzo Fernandez sold to Manchester City; Henderson is a short-term veteran solution.",
+      "budget_eur_m": 50,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://www.sportsmole.co.uk/football/chelsea/feature/chelsea-2025-26-season-summary-blueco-chaos-as-summer-success-proves-false-dawn_597449.html",
+    "https://www.si.com/soccer/chelsea-2026-27-season-preview-xabi-alonso-spearheads-new-era",
+    "https://www.squawka.com/en/transfers/chelsea/",
+    "https://www.livescore.com/en/news/football/more/chelsea-transfers-2026-every-summer-signing-departure-and-deal-in-the-summer-transfer-window-the-pride-of-london/",
+    "https://thehardtackle.com/opinion/chelsea-summer-transfer-window-2026-verdict-tht-opinions/?noamp=mobile",
+    "https://www.chelseafc.com/en/news/article/chelsea-squad-numbers-confirmed-for-the-2026-27-season",
+    "https://notjustok.com/sports/chelsea-confirm-2026-27-squad-numbers-as-joao-pedro-takes-no-9-shirt/",
+    "https://www.sportsmole.co.uk/football/chelsea/title-race/feature/chelsea-2026-27-premier-league-preview-prediction-fixtures-squad-depth-chart_603205.html",
+    "https://www.aljazeera.com/sports/2026/12/4/chelsea-vs-liverpool-premier-league-teams-prediction-lineups-start",
+    "https://bolavip.com/en/premier-league/lineups-for-chelsea-vs-crystal-palace-today-in-2026-27-premier-league-on-december-2",
+    "https://www.nbcsports.com/premier-league-table-2025-26-season-standings"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only (fetches blocked). Points 52 derived from snippet '33 points behind Arsenal' (85). W/D/L/GF/GA, player ages, contracts and nationalities not sourced -> null. Fees converted GBP->EUR at ~1.15; outlets disagree on fees and net spend (+GBP193m vs -GBP67m), so net_spend is null. Squad assembled from squad-number lists, Sports Mole depth chart and Dec 2026 predicted XIs; some players may have left on loan. Goalkeeper named 'Martinez' in Al Jazeera predicted XI could not be identified and is omitted. Henderson's previous club not sourced. Cole Palmer's current status unverified. Budgets are estimates."
+  }
+}

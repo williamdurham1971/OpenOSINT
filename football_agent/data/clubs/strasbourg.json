@@ -1,0 +1,530 @@
+{
+  "club_id": "strasbourg",
+  "name": "RC Strasbourg Alsace",
+  "short_name": "Strasbourg",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Strasbourg",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "8th in Ligue 1 2025/26 (53 pts); no 2026/27 European qualification found. Upper-mid-table club with multi-club (BlueCo/Chelsea) ownership backing; ligue1.com preview says repeating the challenge for Europe is far from guaranteed. Coefficient/revenue rank not verified.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+      "https://ligue1.com/en/articles/l1_article_5713-26-27-preview-16-rc-strasbourg-alsace"
+    ]
+  },
+  "head_coach": {
+    "name": "Hugo Oliveira",
+    "since": "2026-06",
+    "nationality": "POR",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [],
+    "contract": "three-year deal (ligue1.com)"
+  },
+  "identity": {
+    "playing_style": "New coach Hugo Oliveira (ex-Famalicao, 5th in Portugal) on a three-year deal. Probable XI vs Lorient (Dec 2026): Jorgensen; Antwi, Coulibaly, Hogsberg, del Blanco; Diop, El Mourabet; Yassine, Nanasi, Godo; Harder - i.e. a 4-2-3-1.",
+    "principles": [
+      "young high-potential recruitment and resale (Moreira EUR 50m, Doue EUR 30m)",
+      "loans from Chelsea network (Essugo, Jorgensen reported)"
+    ],
+    "club_character": "Passionate, well-supported Alsace club; fan opposition to BlueCo multi-club ownership has been publicly reported in prior seasons (not re-verified here).",
+    "ownership": "BlueCo (Chelsea ownership group) - not re-verified in this run",
+    "political_and_social_context": null,
+    "languages": [
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Sell high, buy young: summer 2026 reportedly ~EUR 81.5m in, ~EUR 38m spent.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 8,
+    "points": 53,
+    "played": 34,
+    "won": 15,
+    "drawn": 8,
+    "lost": 11,
+    "goals_for": 58,
+    "goals_against": 47,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Joaquin Panichelli",
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Hugo Oliveira (coach)",
+        "from": "Famalicao",
+        "fee_eur_m": null,
+        "position": "coach"
+      },
+      {
+        "name": "Diogo Sousa",
+        "from": "Vitoria Guimaraes",
+        "fee_eur_m": null,
+        "position": null
+      },
+      {
+        "name": "Giovanni Reyna",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Karim Coulibaly",
+        "from": "Werder Bremen",
+        "fee_eur_m": 20,
+        "position": "CB"
+      },
+      {
+        "name": "Conrad Harder",
+        "from": "RB Leipzig (loan)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Dario Essugo",
+        "from": "Chelsea (loan)",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Julio Enciso",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Filip Jorgensen",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "GK"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Diego Moreira",
+        "to": "AC Milan",
+        "fee_eur_m": 50,
+        "position": "LW"
+      },
+      {
+        "name": "Guela Doue",
+        "to": "Bayer Leverkusen",
+        "fee_eur_m": 30,
+        "position": "RB"
+      }
+    ],
+    "net_spend_eur_m": -43.5
+  },
+  "squad": [
+    {
+      "name": "Filip Jorgensen",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Genesis Antwi",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "adductor - out until Jan 2027"
+    },
+    {
+      "name": "Karim Coulibaly",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lucas Hogsberg",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mateo del Blanco",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ismael Doukoure",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ankle - out until the New Year"
+    },
+    {
+      "name": "Jeyland Mitchell",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "sidelined (Dec 2026)"
+    },
+    {
+      "name": "Dario Essugo",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "sidelined (Dec 2026)"
+    },
+    {
+      "name": "Pape Diop",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Samir El Mourabet",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gessime Yassine",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sebastian Nanasi",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Martial Godo",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Giovanni Reyna",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Julio Enciso",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "PAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oso",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not ready (Dec 2026)"
+    },
+    {
+      "name": "Conrad Harder",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joaquin Panichelli",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "season-ending ACL reported (timing - 2025/26 or 2026/27 - not confirmed)"
+    }
+  ],
+  "strengths": [
+    "Strong 2025/26 attack (58 goals) and +11 goal difference",
+    "Rich pipeline of young talent and network loans",
+    "Significant transfer profit in 2026 (~EUR 81.5m in)"
+  ],
+  "weaknesses": [
+    "Lost key players Moreira and Doue in summer 2026",
+    "Many defensive injuries in Dec 2026 (Antwi, Doukoure, Mitchell)",
+    "Another coaching change; new project"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "experienced CB, 24-30",
+      "reason": "Doukoure (ankle) and Mitchell out; Antwi also out to Jan",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "penalty-box No.9",
+      "reason": "Panichelli ACL reported; Harder is on loan",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "attacking RB",
+      "reason": "Doue sold to Leverkusen; Antwi injured",
+      "budget_eur_m": 8,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "progressive_passes_p90": null
+    },
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "RB": {
+      "crosses_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "AM": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "key_passes_p90": null,
+      "progressive_carries_p90": null
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+    "https://ligue1.com/en/articles/l1_article_5713-26-27-preview-16-rc-strasbourg-alsace",
+    "https://www.allfootballapp.com/articles/5278159-rc-strasbourg-alsace-transfers-38m-spent",
+    "https://www.aiscore.com/transfer/football-team-rc-strasbourg-alsace-xo17pjimjji27jw",
+    "https://www.getfootballnewsfrance.com/2026/strasbourg-predicted-xi-v-lorient-genesis-antwi-and-ismael-doukoure-out/",
+    "https://oddschecker.com/us/picks-parlays/soccer/cng201-20261205-strasbourg-vs-lorient-lineups-prediction-betting-picks-odds",
+    "https://www.whoscored.com/articles/Mb4sKdhMkUyFsJOLe073JQ/show/cng111-20261121-strasbourg-vs-brest-prediction-1795261863"
+  ],
+  "data_quality": {
+    "confidence": "low",
+    "notes": "2025/26 record (8th, 53, 15-8-11, 58-47) from Wikipedia snippet. Panichelli described as Ligue 1 top scorer with 16 goals when injured - final 2025/26 total and whether ACL occurred in 2025/26 or 2026/27 not confirmed, so goals left null. Net spend -43.5 is derived from aggregator totals (EUR 38m spent, EUR 81.5m in) - aggregator figure, low confidence. Reyna, Enciso, Jorgensen origin clubs not sourced. Squad 17 players from probable XI and injury reports; nationalities left null where not sourced. Ages, contracts, stats null. Budgets are ESTIMATES."
+  },
+  "as_of": "2026-12-07"
+}

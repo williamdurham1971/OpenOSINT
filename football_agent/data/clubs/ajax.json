@@ -1,0 +1,541 @@
+{
+  "club_id": "ajax",
+  "name": "AFC Ajax",
+  "short_name": "Ajax",
+  "country": "NED",
+  "league": "Eredivisie",
+  "city": "Amsterdam",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "2025/26 Eredivisie 5th place (won the European play-off vs Utrecht on penalties) and plays UEFA Conference League 2026/27 (Thun, Atalanta fixtures listed); historic European giant but not a current top-20 coefficient/Money League club. UEFA club-coefficient rank could not be retrieved (search returned no club-level table).",
+    "sources": [
+      "https://www.flashscore.com/news/soccer-eredivisie-eredivisie-in-review-psv-s-winning-formula-what-went-wrong-for-ajax/fsd3AqYa/",
+      "https://english.ajax.nl/teams/ajax-1/",
+      "https://starting11.com/ajax?fixture=1636379"
+    ]
+  },
+  "head_coach": {
+    "name": "Míchel (Miguel Ángel Sánchez Muñoz)",
+    "since": "2026-06",
+    "nationality": "ESP",
+    "preferred_formation": "4-3-3",
+    "style_keywords": [
+      "possession-based (Girona reputation)",
+      "heavy rotation reported by Dutch media"
+    ]
+  },
+  "identity": {
+    "playing_style": "Under Míchel (ex-Girona, appointed June 2026 on a deal to 30 June 2028) Ajax were listed in a 4-3-3 at Twente on 8 Nov 2026 (third-party lineup). Dutch media (FCUpdate) report frequent rotation, including several multi-change XIs in Nov-Dec 2026. Detailed tactical data not sourced.",
+    "principles": [
+      "youth pathway via De Toekomst (Bouwman, Mokio, Steur, Bounida promoted)",
+      "squad overhaul under director of football Jordi Cruijff (around 11 arrivals in summer 2026 per club)",
+      "mix of experienced returnees/veterans (Klaassen, Blind, Brandt) with academy players"
+    ],
+    "club_character": "Most successful Dutch club; very high pressure. 2025/26 was turbulent with multiple coaching changes (Heitinga sacked Nov 2025; Óscar García left June 2026 after 5th place).",
+    "ownership": "public limited company (AFC Ajax NV) listed on Euronext Amsterdam, majority held by the member association",
+    "political_and_social_context": null,
+    "languages": [
+      "nl",
+      "en",
+      "es"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "historically develop-and-sell; summer 2026 combined many arrivals (Marcos Leonardo, Brandt, Fitz-Jim, Kehrer loan, Blind, Caio Henrique) with sales and a 21-player 'available' list",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 5,
+    "points": null,
+    "played": 34,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "League phase (coach Heitinga sacked Nov 2025 after UCL results)",
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Marcos Leonardo",
+        "from": "Al-Hilal",
+        "fee_eur_m": 19.9,
+        "position": "ST"
+      },
+      {
+        "name": "Julian Brandt",
+        "from": "Borussia Dortmund (free)",
+        "fee_eur_m": 0,
+        "position": "AM"
+      },
+      {
+        "name": "Kian Fitz-Jim",
+        "from": "Torino",
+        "fee_eur_m": 2.5,
+        "position": "CM"
+      },
+      {
+        "name": "Thilo Kehrer",
+        "from": "AS Monaco (season loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Daley Blind",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Caio Henrique",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Marc-André ter Stegen",
+        "from": "FC Barcelona (loan reported, single non-club source)",
+        "fee_eur_m": null,
+        "position": "GK"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Ko Itakura",
+        "to": "Borussia Mönchengladbach",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Ahmetcan Kaplan",
+        "to": "NEC",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Marc-André ter Stegen",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Maarten Paes",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lucas Rosa",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Aaron Bouwman",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Youri Baas",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Owen Wijndal",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thilo Kehrer",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daley Blind",
+      "position": "CB",
+      "secondary_positions": [
+        "LB"
+      ],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Caio Henrique",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jorthy Mokio",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yves Bissouma",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sofyan Amrabat",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Janse",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Davy Klaassen",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oscar Gloukh",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ISR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Julian Brandt",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "returned from absence late Nov 2026 (FCUpdate)"
+    },
+    {
+      "name": "Kian Fitz-Jim",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tolu Arokodare",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marcos Leonardo",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rayane Bounida",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Experienced core added in summer 2026 (Brandt, Blind, Kehrer, Klaassen, Amrabat) alongside academy defenders",
+    "Two senior goalkeepers (Ter Stegen reported, Paes) competing",
+    "Unbeaten in league until a 1-3 home loss to PSV (club site); 4-0 Conference League win vs Thun 26 Nov 2026"
+  ],
+  "weaknesses": [
+    "Instability: three head coaches across 2025/26 and a new coach in 2026/27",
+    "Heavy rotation and many new arrivals (Dutch media report up to 7 changes per match) limit cohesion",
+    "Draws in big away games (2-2 Twente, 1-1 Feyenoord, Nov 2026)",
+    "Centre-back depth reduced by sales of Itakura and Kaplan"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "starting-level CB, 22-27, to sit alongside Baas/Bouwman",
+      "reason": "Itakura and Kaplan sold in Aug 2026; Kehrer only on a season loan and Blind is a veteran, so medium-term CB depth thins in 2027",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "GK",
+      "priority": "low",
+      "profile": "long-term No.1",
+      "reason": "Ter Stegen reported only as a loan (single, unverified source); Paes selected over him on 22 Nov 2026 - long-term ownership of the position unresolved",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.flashscore.com/news/soccer-eredivisie-eredivisie-in-review-psv-s-winning-formula-what-went-wrong-for-ajax/fsd3AqYa/",
+    "https://www.foxsports.com/articles/soccer/dutch-club-ajax-parts-ways-with-oscar-garcia-after-a-turbulent-season-of-coaching-changes",
+    "https://www.flashscore.com/news/soccer-eredivisie-ajax-officially-present-former-girona-boss-michel-as-manager/IFHf1UUI/",
+    "https://english.ajax.nl/articles/jordi-cruyff-looks-back-positively-on-busy-transfer-window/",
+    "https://dailysports.net/team/ajax/transfers/",
+    "https://www.ziggo.nl/entertainment/sport/voetbal/ajax-kijken/ajax-transfers",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/08/ajax-krijgt-miljoenen-en-verkoopt-in-een-half-uur-twee-verdedigers",
+    "https://starting11.com/ajax?fixture=1636379",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/11/vermoedelijke-opstelling-ajax-ziekenboeg-stroomt-leeg-voor-duel-met-ado",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/11/michel-sanchez-opstelling-ajax-ado-den-haag",
+    "https://english.ajax.nl/teams/ajax-1/",
+    "https://www.voetbalprimeur.nl/nieuws/2112808/zo-komt-het-nieuwe-ajax-van-cruijff-en-michel-eruit-te-zien.html",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/06/ajax-opent-deur-voor-vertrek-van-21-spelers",
+    "https://www.fcupdate.nl/voetbalnieuws/2025/09/ajax-openbaart-rugnummers-dolberg-en-mcconnell-verwijderde-speler-terug-op-de-lijst",
+    "https://english.ajax.nl/articles/sean-steur-joins-newcastle-united/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "WebSearch snippets only. Ages, contracts, nationalities (except well-known internationals) and shirt numbers left null - not sourced for 2026/27. Roles derived from a third-party 8 Nov 2026 lineup (starting11.com) and FCUpdate predicted/actual lineups; Ajax rotate heavily so roles are tentative. 'Janse' given as surname only in source. Bissouma at Ajax and Ter Stegen loan appear in sources but are not corroborated by club announcements I could see. Point totals/goals for 2025/26 not found. Budgets not estimated (no basis). Club coefficient rank not retrieved; tier based on league position and European competition. [Verification 2026-12-07] Removed Sean Steur from squad: sold to Newcastle United July 2026."
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "club_id": "bournemouth",
+  "name": "AFC Bournemouth",
+  "short_name": "Bournemouth",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Bournemouth",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "Strong top-flight club in European competition: 6th in 2025/26 Premier League (57 pts, highest-ever finish), playing UEFA Europa League league phase 2026/27. Not tier 1: no UEFA coefficient history, small stadium/revenue base.",
+    "sources": [
+      "https://www.squawka.com/en/?p=1394122",
+      "https://www.outlookindia.com/sports/football/english-premier-league-2025-26-matchday-38-final-day-wrap-west-ham-relegated-pep-guardiola-mohamed-salah-exit",
+      "https://www.vavel.com/en/football/2026/08/17/bournemouth/1268174-bournemouth-2026-27-season-preview-the-european-tour-awaits.html"
+    ]
+  },
+  "head_coach": {
+    "name": "Marco Rose",
+    "since": "2026-07",
+    "nationality": "GER",
+    "preferred_formation": null,
+    "style_keywords": [],
+    "note": "Three-year deal from end of 2025/26; succeeded Andoni Iraola"
+  },
+  "identity": {
+    "playing_style": null,
+    "principles": [
+      "buy young, sell high (e.g. multiple sales of starters 2025)",
+      "refused to sell Alex Scott, Eli Junior Kroupi and Rayan in summer 2026 (Flashscore/Sports Mole)"
+    ],
+    "club_character": "Small south-coast club (Vitality Stadium) that achieved a historic 6th place and first European campaign in 2026/27 after the Iraola era.",
+    "ownership": "Private: Black Knight Football Club led by Bill Foley (US) (model knowledge, not re-verified in this run).",
+    "political_and_social_context": null,
+    "languages": [
+      "en",
+      "de"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Develop and resell young talent; owners kept key young players in 2026.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 6,
+    "points": 57,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": null,
+    "goals_against": null,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Eli Junior Kroupi",
+      "goals": 9,
+      "note": "ESPN stats snapshot likely before season end (9 goals in 26 apps); final total unconfirmed"
+    },
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Alvaro Rodriguez",
+        "from": "Elche",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "Rose's first signing (beIN, 14 Jul 2026)"
+      },
+      {
+        "name": "Antonio Silva",
+        "from": "Benfica",
+        "fee_eur_m": null,
+        "position": "CB",
+        "note": "listed as incoming in an ambiguous table; appears in predicted XIs - unverified"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Marcos Senesi",
+        "to": "Tottenham Hotspur",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "Luis Sinisterra",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Enes Unal",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Hamed Traore",
+        "to": "loan",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Romain Faivre",
+        "to": "loan",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Alex Jimenez",
+        "to": "loan",
+        "fee_eur_m": null,
+        "position": "RB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Djordje Petrovic",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adam Smith",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "James Hill",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Antonio Silva",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adrien Truffert",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Julian Araujo",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "MEX",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh (reported autumn 2026)"
+    },
+    {
+      "name": "Tyler Adams",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ryan Christie",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alex Scott",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh (reported autumn 2026)"
+    },
+    {
+      "name": "Alex Toth",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "HUN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh (reported autumn 2026)"
+    },
+    {
+      "name": "Marcus Tavernier",
+      "position": "AM",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 27,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Justin Kluivert",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rayan",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ben Gannon-Doak",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "SCO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "questionable (late Nov 2026, RotoWire)"
+    },
+    {
+      "name": "Eli Junior Kroupi",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Evanilson",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alvaro Rodriguez",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "URU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Highest-ever finish (6th) and European football for the first time",
+    "Retained key young assets (Scott, Kroupi, Rayan) despite elite interest",
+    "Reported 'outstanding form' in late Nov 2026 (RotoWire)"
+  ],
+  "weaknesses": [
+    "Squad stretched by Europa League fixture load; multiple injuries noted after European matches (RotoWire)",
+    "Lost starting CB Marcos Senesi on a free",
+    "Head coach change from Iraola to Rose in summer 2026",
+    "Recurring thigh injuries (Scott, Toth, Araujo)"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "left-footed starter, 22-27",
+      "reason": "Marcos Senesi left on a free to Tottenham; rumoured targets included Jhon Lucumi and Arthur Theate (left-sided CBs).",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box depth, 22-28",
+      "reason": "Scott and Toth thigh injuries; Europa League fixture load.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "medium",
+      "profile": "direct winger, 20-25",
+      "reason": "Sinisterra sold; Mathys Tel reported as a target (Sports Mole); club linked with a GBP 26m winger (Football Whispers).",
+      "budget_eur_m": 30,
+      "budget_note": "estimate based on reported GBP 26m target",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "successor to Adam Smith (35)",
+      "reason": "Smith ageing; Jimenez loaned out; Araujo injured.",
+      "budget_eur_m": 12,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.squawka.com/en/?p=1394122",
+    "https://sport-histoire.fr/en/Sport/Football/Club/Bournemouth.php",
+    "https://www.outlookindia.com/sports/football/english-premier-league-2025-26-matchday-38-final-day-wrap-west-ham-relegated-pep-guardiola-mohamed-salah-exit",
+    "https://global.espn.com/football/story/_/id/48483590/andoni-iraola-leave-bournemouth-end-season",
+    "https://www.nbcsports.com/soccer/news/bournemouth-hire-marco-rose-to-replace-andoni-iraola-for-2026-27-premier-league-season",
+    "https://www.vavel.com/en/football/2026/08/17/bournemouth/1268174-bournemouth-2026-27-season-preview-the-european-tour-awaits.html",
+    "https://www.sportsmole.co.uk/football/bournemouth/transfer-talk/feature/bournemouth-summer-transfers-all-confirmed-ins-and-outs-for-2026_599225.html",
+    "https://prod.beinsports.com/en-us/soccer/premier-league/articles/rodriguez-becomes-roses-first-bournemouth-signing-2026-07-14",
+    "https://www.flashscore.co.uk/news/football-premier-league-bournemouth-boss-rose-thanks-owners-for-keeping-hold-of-young-star-scott/ddFfXg0N/",
+    "https://www.rotowire.com/soccer/article/fulham-vs-bournemouth-prediction-lineups-team-news-148748",
+    "https://news.bet365.com/en-gb/article/bournemouth-v-nottingham-forest-team-news-and-predicted-lineups/2026111910012876552",
+    "https://news.bet365.com/en-gb/article/bournemouth-v-leeds-united-confirmed-lineups-and-team-news/2026103113403146647",
+    "https://global.espn.com/soccer/team/stats/_/id/349/afc-bournemouth"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only. Verified: 6th, 57 pts (Outlook/Squawka/stats page), first Europa League qualification; Iraola exit and Marco Rose appointment; Rodriguez signing; Senesi/Sinisterra/Unal exits. W/D/L and goals not verified (Footystats 13-17-7 totals 37 games, rejected). Top scorer from pre-season-end ESPN snapshot. Squad assembled from autumn 2026 predicted/confirmed lineups and injury lists - Antonio Silva's transfer is unverified; Juanlu Sanchez (reported incoming in ambiguous table) omitted. Roles 'starter' only for Petrovic and Evanilson (consistent in multiple previews). Ages approximate from publicly known birth dates (model knowledge). Contracts/stats null. Budgets are estimates. Added 'uel_2026_27' field beyond schema."
+  }
+}

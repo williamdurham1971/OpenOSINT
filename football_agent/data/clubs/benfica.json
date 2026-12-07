@@ -1,0 +1,462 @@
+{
+  "club_id": "benfica",
+  "name": "Sport Lisboa e Benfica",
+  "short_name": "Benfica",
+  "country": "POR",
+  "league": "Primeira Liga",
+  "city": "Lisbon",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 1,
+    "basis": "Perennial UEFA competition club: 2025/26 UCL league phase reached the knockout play-offs after beating Real Madrid 4-2 (Jan 2026); 3rd in Liga Portugal 2025/26 with 80 pts unbeaten. Not in UCL 2026/27 (3rd place missed UCL). Summer 2026 sales ~EUR 110m indicate elite-scale finances. UEFA club coefficient rank and Money League rank not retrieved; tier 1 is a judgement on European pedigree - could be argued as tier 2 for 2026/27.",
+    "sources": [
+      "https://www.flashscore.com/news/champions-league-benfica-real-madrid-report-28-01/zBURPmSj",
+      "https://www.flashscore.es/noticias/futbol-liga-portugal-la-inutil-imbatibilidad-del-benfica-entra-en-la-historia/0hzAxtzH/",
+      "https://www.abola.pt/noticias/menos-compras-de-peso-e-mais-de-euro100m-em-vendas-os-numeros-do-mercado-do-benfica-2026090617594048606"
+    ]
+  },
+  "head_coach": {
+    "name": "Marco Silva",
+    "since": "2026-06",
+    "nationality": "POR",
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": "Marco Silva replaced José Mourinho in June 2026 (contract to 2028 + option). Cup XI vs Torreense (Nov 2026) was a 4-2-3-1: Trubin; Bah, Circati, Lenglet, Dahl; Palhinha, Sudakov; Schjelderup, Echeverri, Prestianni; Durán. Media describe the start of 2026/27 as unconvincing.",
+    "principles": [
+      "academy (Seixal) sales fund the model (summer 2026 sales ~EUR 110m, purchases ~EUR 59m)",
+      "experienced reinforcements (Palhinha, Lenglet)",
+      "high domestic pressure - title expected"
+    ],
+    "club_character": "Member-owned giant, one of Portugal's 'três grandes'; President Rui Costa; huge pressure after missing the title despite an unbeaten 2025/26 league season.",
+    "ownership": "member-owned club; SAD (Benfica SAD) listed",
+    "political_and_social_context": null,
+    "languages": [
+      "pt",
+      "en",
+      "es"
+    ],
+    "wage_structure": "hierarchical",
+    "transfer_policy": "sell high, reinvest selectively; loans with option (Echeverri, >EUR 6m loan cost)",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 3,
+    "points": 80,
+    "played": 34,
+    "won": 23,
+    "drawn": 11,
+    "lost": 0,
+    "goals_for": 74,
+    "goals_against": 28,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Knockout play-off round (reached via 4-2 win v Real Madrid; play-off outcome reported as elimination by Real Madrid in one unconfirmed source)",
+    "domestic_cup": null,
+    "top_scorer": null,
+    "top_assister": null
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Clément Lenglet",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "João Palhinha",
+        "from": null,
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Claudio Echeverri",
+        "from": "loan with purchase option (loan cost > EUR 6m)",
+        "fee_eur_m": 6,
+        "position": "AM"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Nicolás Otamendi",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Sidny Lopes Cabral",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Richard Ríos",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      }
+    ],
+    "net_spend_eur_m": -51
+  },
+  "squad": [
+    {
+      "name": "Anatoliy Trubin",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "UKR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Samuel Soares",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alexander Bah",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tomás Araújo",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Clément Lenglet",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Circati",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Samuel Dahl",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "João Palhinha",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fredrik Aursnes",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NOR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Georgiy Sudakov",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "UKR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Claudio Echeverri",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dodi Lukebakio",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Andreas Schjelderup",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "NOR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gianluca Prestianni",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vangelis Pavlidis",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GRE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jhon Durán",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "COL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "António Silva",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "POR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Unbeaten in all 34 league games of 2025/26 (first ever in an 18-team Liga)",
+    "Strong attacking depth (Pavlidis, Durán, Lukebakio, Schjelderup, Prestianni)",
+    "Proven European competitor (beat Real Madrid 4-2 in 2025/26 UCL)",
+    "Large sales income (~EUR 110m in summer 2026)"
+  ],
+  "weaknesses": [
+    "Too many draws in 2025/26 (11) - finished only 3rd",
+    "Missed UCL 2026/27",
+    "Squad described by media as unbalanced; Sudakov (EUR 27m) underperformed",
+    "Loss of leader Otamendi at centre-back"
+  ],
+  "positional_needs": [
+    {
+      "position": "CB",
+      "priority": "high",
+      "profile": "experienced leader CB plus a second CB",
+      "reason": "Club priority reported as signing two centre-backs, one experienced to replace Otamendi; only Lenglet arrived among cited signings; António Silva's future questioned in media",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box CM",
+      "reason": "Ríos sold late in window; reliance on Aursnes/Palhinha",
+      "budget_eur_m": null,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {},
+  "sources": [
+    "https://www.flashscore.es/noticias/futbol-liga-portugal-la-inutil-imbatibilidad-del-benfica-entra-en-la-historia/0hzAxtzH/",
+    "https://executivedigest.sapo.pt/?p=763869",
+    "https://maisfutebol.iol.pt/liga/benfica/benfica-invicto-repete-pontuacao-mas-fica-fora-da-champions-como-aconteceu",
+    "https://www.abola.pt/noticias/o-que-esperar-do-novo-benfica-de-marco-silva-2026060922142632567",
+    "https://rr.pt/bola-branca/noticia/benfica/2026/06/12/marco-silva-maior-desafio-da-minha-carreira/474172/",
+    "https://www.abola.pt/noticias/fechado-o-mercado-benfica-pronto-para-lutar-raio-x-ao-plantel-encarnado-2026090310332414575",
+    "https://www.abola.pt/noticias/menos-compras-de-peso-e-mais-de-euro100m-em-vendas-os-numeros-do-mercado-do-benfica-2026090617594048606",
+    "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-2026-27-benfica-sob-pressao-e-sem-grandes-reforcos-na-montra/ShFdmlWp/",
+    "https://observador.pt/liveblogs/benfica-alverca-lukebakio-mantem-se-no-onze-prestianni-e-schjelderup-sao-titulares-em-simultaneo/",
+    "https://www.abola.pt/noticias/eis-o-onze-de-marco-silva-para-defrontar-o-torreense-no-jamor-2026112219302927188",
+    "https://www.flashscore.com/news/champions-league-benfica-real-madrid-report-28-01/zBURPmSj",
+    "https://www.abola.pt/noticias/benfica-tem-plano-para-atacar-a-epoca-e-uma-ideia-que-recusa-2026060312463451971"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "2025/26 league record well sourced (Flashscore/Executive Digest). Squad from two sourced Nov 2026 XIs; Circati first name not given; António Silva included as squad member per Sep 2026 media but status uncertain. Ages/contracts/shirt numbers null. Net spend -51 derived from reported ~EUR 110m sales vs ~EUR 59m purchases (A Bola) - approximate. Arrival fees for Lenglet/Palhinha and departure fees not sourced; Ríos destination not sourced. Nationalities are well-known internationals' national teams. UCL 2025/26 play-off outcome unconfirmed. Budgets not estimated."
+  }
+}

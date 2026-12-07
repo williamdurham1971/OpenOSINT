@@ -1,0 +1,545 @@
+{
+  "club_id": "lyon",
+  "name": "Olympique Lyonnais",
+  "short_name": "Lyon",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Lyon",
+  "ucl_2026_27": null,
+  "ucl_2026_27_note": "Entered UCL qualifying via 4th place (preview mentions a first-leg draw with Fenerbahce); Wikipedia 2026-27 season page lists Champions League play-off round then Europa League league phase, i.e. eliminated and dropped to the UEL.",
+  "club_tier": {
+    "tier": 2,
+    "basis": "4th in Ligue 1 2025/26 (60 pts), reached UCL play-off round 2026/27 then Europa League league phase; seven-time French champion. UEFA coefficient/revenue rank not verified.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Olympique_Lyonnais_season",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Olympique_Lyonnais_season"
+    ]
+  },
+  "head_coach": {
+    "name": "Carlos Vicens",
+    "since": "2026-11",
+    "nationality": "ESP",
+    "preferred_formation": "4-3-3",
+    "style_keywords": []
+  },
+  "identity": {
+    "playing_style": "Paulo Fonseca left in autumn 2026 (to Sporting CP, Lyon receiving a EUR 5m fee); Jorge Maciel was interim before Carlos Vicens was listed as head coach from 9 Nov 2026. Expected XIs under Vicens show a 4-3-3 (Greif; Abner, Niakhate, Bacher, Athekame; Tolisso, Tessmann, Nartey; Nakamura, Merah, Nuamah). Style data for Vicens not sourced.",
+    "principles": [
+      "sell young assets (Fofana to Sunderland)",
+      "renowned academy pathway (Merah, Nartey-type young players in XI)"
+    ],
+    "club_character": "Historic big club, seven straight titles 2002-08, high expectations; recent seasons marked by financial/ownership turbulence (not re-verified here).",
+    "ownership": "Eagle Football Group - not re-verified in this run",
+    "political_and_social_context": null,
+    "languages": [
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: sold Malick Fofana (EUR 30.8m to Sunderland); brought in Nakamura, Bidstrup, Openda (loan) and young players.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 4,
+    "points": 60,
+    "played": 34,
+    "won": 18,
+    "drawn": 6,
+    "lost": 10,
+    "goals_for": 53,
+    "goals_against": 40,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL (played UEFA Europa League 2025/26, result not verified); lost a direct UCL league-phase place after two defeats at the end of the season",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Keito Nakamura",
+        "from": "Reims",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Lois Openda",
+        "from": "Juventus (loan)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Mads Bidstrup",
+        "from": "RB Salzburg",
+        "fee_eur_m": 10.5,
+        "position": "CM"
+      },
+      {
+        "name": "Kail Boudache",
+        "from": "Nice (free)",
+        "fee_eur_m": 0,
+        "position": "LW"
+      },
+      {
+        "name": "Noham Kamara",
+        "from": "Paris Saint-Germain",
+        "fee_eur_m": null,
+        "position": "LB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Malick Fofana",
+        "to": "Sunderland",
+        "fee_eur_m": 30.8,
+        "position": "LW"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Dominik Greif",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SVK",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Abner",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Moussa Niakhate",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Felix Bacher",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Zachary Athekame",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Clinton Mata",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ANG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable (absentee list before Troyes match, late 2026)"
+    },
+    {
+      "name": "Noham Kamara",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Corentin Tolisso",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tanner Tessmann",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Noah Nartey",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tyler Morton",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "groin surgery - medium-term absence (reported late 2026)"
+    },
+    {
+      "name": "Mads Bidstrup",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "DEN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable (before Troyes match)"
+    },
+    {
+      "name": "Pavel Sulc",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "CZE",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable (before Troyes match)"
+    },
+    {
+      "name": "Mohamed Ouedraogo",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee - expected to miss most of the season"
+    },
+    {
+      "name": "Keito Nakamura",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Khalis Merah",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ernest Nuamah",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GHA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lois Openda",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable (before Troyes match)"
+    },
+    {
+      "name": "Julien Duranville",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "unavailable (before Troyes match)"
+    },
+    {
+      "name": "Kail Boudache",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Best defensive record among the 4th-9th group in 2025/26 (40 conceded)",
+    "Experienced leaders Tolisso and Niakhate",
+    "Pacey wide options (Nuamah, Nakamura)"
+  ],
+  "weaknesses": [
+    "Major injury list late 2026 (Openda, Morton, Bidstrup, Sulc, Duranville, Mata, Ouedraogo)",
+    "Coaching instability: Fonseca exit, interim, then Vicens in Nov 2026",
+    "Failed to reach UCL league phase in 2026/27"
+  ],
+  "positional_needs": [
+    {
+      "position": "DM",
+      "priority": "high",
+      "profile": "ball-winning 6, 22-28",
+      "reason": "Morton out medium-term after groin surgery and Ouedraogo out most of the season (knee); Bidstrup also unavailable",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "mobile No.9, 22-27",
+      "reason": "Openda (loan) injured; Merah used as false nine",
+      "budget_eur_m": 15,
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LW",
+      "priority": "low",
+      "profile": "1v1 winger",
+      "reason": "Fofana sold to Sunderland; covered by Nakamura/Boudache but thin with Duranville injured",
+      "budget_eur_m": 10,
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "DM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    },
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "LW": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "dribbles_p90": null
+    },
+    "CB": {
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null,
+      "progressive_passes_p90": null
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Olympique_Lyonnais_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Olympique_Lyonnais_season",
+    "https://ligue1.com/en/articles/l1_article_5690-preview-9-olympique-lyonnais",
+    "https://www.getfootballnewsfrance.com/2026/official-portuguese-manager-paulo-fonseca-leaves-lyon/",
+    "https://www.footballdatabase.eu/en/club/team/27-lyon/2026-2027",
+    "https://www.getfootballnewsfrance.com/2026/lyon-predicted-xi-v-troyes-carlos-vicens-contending-with-multiple-big-name-absences/",
+    "https://sports.yahoo.com/soccer/articles/lyon-predicted-xi-v-monaco-095800348.html",
+    "https://sports.yahoo.com/articles/lyon-predicted-xi-v-lens-081500837.html"
+  ],
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "2025/26 record (4th, 60 pts, 18-6-10, 53-40) from Wikipedia snippet. Coach chain (Fonseca -> Maciel interim -> Vicens from 9 Nov 2026) from Wikipedia 2026-27 page and GFFN; Vicens nationality from general knowledge of the ex-Braga coach (not re-sourced). UCL exit inferred from Wikipedia competitions listing - opponent who eliminated Lyon not verified. Squad from expected XIs and absentee lists; roles 'starter' = named in L'Equipe-reported likely XI vs Troyes. Ouedraogo nationality not sourced. Ages, contracts, stats null. Budgets are ESTIMATES. Extra field ucl_2026_27_note added for context."
+  },
+  "as_of": "2026-12-07"
+}

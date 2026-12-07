@@ -1,0 +1,577 @@
+{
+  "club_id": "getafe",
+  "name": "Getafe CF",
+  "short_name": "Getafe",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Getafe",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 2,
+    "basis": "7th in La Liga 2025/26 (51 pts) and playing the 2026/27 UEFA Conference League league phase (beat Partizan in play-off). Small budget/suburban club - would be tier 3 on revenue (not sourced), tier 2 on current European participation.",
+    "sources": [
+      "https://lastseason.co.uk/la-liga/2025-26/",
+      "https://www.footballwebpages.co.uk/match/2026-2027/uefa-conference-league/getafe/fk-partizan/590867"
+    ]
+  },
+  "head_coach": {
+    "name": "Jose Bordalas",
+    "since": null,
+    "nationality": "ESP",
+    "preferred_formation": "4-4-2",
+    "style_keywords": [
+      "compact low/mid block",
+      "physical, direct play",
+      "two strikers"
+    ],
+    "notes": "Renewed for two years after 7th-place finish (Wikipedia). Formation from tips.gg 4-4-2 projection and MD15 XI; style keywords are a widely reported characterisation of Bordalas's Getafe, not match-data derived."
+  },
+  "identity": {
+    "playing_style": "Bordalas's Getafe play a 4-4-2 with two strikers (Satriano, Unal), compact defending and a direct approach; they scored only 32 league goals but conceded only 38 in 2025/26 (third fewest goals scored among the top half).",
+    "principles": [
+      "defence-first, low-cost competitive squad",
+      "loans and free transfers",
+      "long-serving coach"
+    ],
+    "club_character": "Small suburban Madrid club with limited budget; Coliseum stadium; overperformed to reach Europe in 2026.",
+    "ownership": "private - president Angel Torres (not re-verified this session)",
+    "political_and_social_context": null,
+    "languages": [
+      "es"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Loans with purchase options (Satriano bought from Lyon), free agents; lost midfield leaders Luis Milla and Mauro Arambarri in 2026.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": 51,
+    "played": 38,
+    "won": null,
+    "drawn": null,
+    "lost": null,
+    "goals_for": 32,
+    "goals_against": 38,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Martin Satriano",
+        "from": "Lyon (permanent after loan)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "unnamed left-back",
+        "from": "Mallorca",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "unnamed midfielder",
+        "from": "Lyon (loan)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "unnamed defender",
+        "from": "Aston Villa (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Luis Milla",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Mauro Arambarri",
+        "to": null,
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Allan Nyom",
+        "to": "contract ended",
+        "fee_eur_m": 0,
+        "position": "RB"
+      },
+      {
+        "name": "Juan Iglesias",
+        "to": "Sevilla",
+        "fee_eur_m": 0,
+        "position": "RB"
+      },
+      {
+        "name": "Diego Rico",
+        "to": "contract ended",
+        "fee_eur_m": 0,
+        "position": "LB"
+      },
+      {
+        "name": "Domingos Duarte",
+        "to": "contract ended",
+        "fee_eur_m": 0,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "David Soria",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kiko Femenia",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "injured in Sept 2026 (Bordalas); current status unverified"
+    },
+    {
+      "name": "Zaid Romero",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "ARG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nemanja Gudelj",
+      "position": "CB",
+      "secondary_positions": [
+        "DM"
+      ],
+      "age": 35,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sebastian Boselli",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "URU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Saba Sazonov",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "GEO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Abdel Abqar",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed injured Sept 2026; current status unverified"
+    },
+    {
+      "name": "Johan Mojica",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "COL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "David Cordon",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Orel Mangala",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mario Martin",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ramon Terrats",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Francho Serrano",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christantus Uche",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 23,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed absent Sept 2026; current status unverified"
+    },
+    {
+      "name": "Andres Garcia",
+      "position": "RW",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Juanmi",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "listed injured Sept 2026; current status unverified"
+    },
+    {
+      "name": "Martin Satriano",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "URU",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Enes Unal",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "TUR",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Borja Mayoral",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ivan Azon",
+      "position": "ST",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 23,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Defensive solidity: 38 goals conceded in 2025/26",
+    "Settled coach and clear 4-4-2 identity",
+    "Striker depth: Satriano, Unal, Mayoral, Azon",
+    "Experienced leaders (Soria, Gudelj, Mojica)"
+  ],
+  "weaknesses": [
+    "Low scoring: 32 league goals in 2025/26",
+    "Lost midfield core (Milla, Arambarri)",
+    "Ageing key players: Femenia 35, Gudelj 35, Mojica 34, Soria 33",
+    "Thin squad stretched by Conference League"
+  ],
+  "positional_needs": [
+    {
+      "position": "CM",
+      "priority": "high",
+      "profile": "ball-playing central midfielder/set-piece taker 24-29",
+      "reason": "Luis Milla and Mauro Arambarri both left in summer 2026; Uche absent in autumn.",
+      "budget_eur_m": 6,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "younger right-back",
+      "reason": "Nyom and Iglesias left; Femenia is 35 and was injured in Sept; Andres Garcia covering.",
+      "budget_eur_m": 3,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    },
+    {
+      "position": "LB",
+      "priority": "low",
+      "profile": "left-back succession",
+      "reason": "Mojica 34; Diego Rico left.",
+      "budget_eur_m": 3,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE"
+    }
+  ],
+  "position_benchmarks": {
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.comuniate.com/noticias/39556/alineaciones-confirmadas-del-getafe-valencia-de-la-jornada-15",
+    "https://tips.gg/article/getafe-vs-valencia-06-12-2026/",
+    "https://www.comuniate.com/en/noticias/36978/getafe-cf-fantasy-guide-202627-squad-likely-starting-xi-and-recommended-players",
+    "https://www.comuniate.com/en/noticias/37955/betis-getafe-match-preview-likely-lineups-and-fantasy-tips-matchday-6-of-laliga",
+    "https://www.comuniate.com/noticias/39240/bordalas-recupera-a-zaid-romero-confirma-las-bajas-de-gudelj-y-uche-y-descarta-rotaciones-ante-el-atletico",
+    "https://www.comuniate.com/noticias/37871/bordalas-confirma-las-bajas-de-femenia-y-romero-y-habla-de-gudelj-boselli-y-mayoral",
+    "https://www.comuniate.com/noticias/37915/ultima-hora-en-el-getafe-andres-garcia-se-cae-de-la-lista-y-vuelve-francho-serrano",
+    "https://en.wikipedia.org/wiki/Jos%C3%A9_Bordal%C3%A1s",
+    "https://www.infobae.com/espana/agencias/2026/05/25/bordalas-fichajes-y-el-coliseum-el-getafe-entra-en-su-verano-clave/",
+    "https://www.eldesmarque.com/futbol/mercado-de-fichajes/20260630/getafe-anuncia-salidas-mercado-fichajes_18_019593218.html",
+    "https://ingeniospodcast.com/mercado-fichajes-getafe-2026-27/",
+    "https://www.uefa.com/uefaconferenceleague/clubs/87960--getafe/matches/",
+    "https://www.footballwebpages.co.uk/match/2026-2027/uefa-conference-league/getafe/fk-partizan/590867",
+    "https://diario.elmundo.sv/deportes/el-getafe-rescata-un-empate-agonico-ante-el-universidad-de-craiova-en-su-debut-en-la-conference-league",
+    "https://www.elespanol.com/deportes/futbol/20260523/girona-mallorca-consuman-descenso-segunda-celta-clasifica-europa-league-getafe-conference/1003744257281_0.html",
+    "https://lastseason.co.uk/la-liga/2025-26/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only. Verified: 7th 51 pts 32-38; Bordalas renewal; Conference League play-off win vs Partizan (3-1, 1-2) and league-phase participation; MD15 XI vs Valencia (6 Dec 2026); summer departures. Not verified: W/D/L, top scorer, names of three summer signings (described only by origin club), current injury list (Sept 2026 reports may be stale), contracts, Djene's status (omitted). Ages from widely published birth dates, not individually re-verified. Budgets are estimates."
+  }
+}
