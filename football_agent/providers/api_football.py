@@ -300,6 +300,9 @@ class APIFootballProvider:
         cands = [{"api_id": r["league"]["id"], "name": r["league"]["name"], "type": r["league"].get("type"),
                   "country": (r.get("country") or {}).get("name")} for r in resp]
         leagues = [c for c in cands if c["type"] == "League"]
+        exact = [c for c in leagues if norm(c["name"]) == norm(league_name)]
+        if len(leagues) > 1 and len(exact) == 1:
+            leagues = exact
         if len(leagues) == 1:
             entry = {**leagues[0], "confidence": "medium", "how": f"/leagues search {league_name!r}: single League hit"}
             idmap["leagues"][key] = entry
@@ -316,17 +319,19 @@ class APIFootballProvider:
             save_id_map(idmap, self.id_map_path)
             return {"status": "linked", **idmap["clubs"][cid]}
         name = club.get("short_name") or club["name"]
+        # The live API rejects `country` combined with `search` on /teams, so filter by country here.
         params = {"search": name}
-        if club.get("country") in COUNTRY_NAMES:
-            params["country"] = COUNTRY_NAMES[club["country"]]
         resp = self.client.get("teams", params).get("response") or []
         cands = [{"api_id": r["team"]["id"], "name": r["team"]["name"], "country": r["team"].get("country"),
                   "founded": r["team"].get("founded")} for r in resp]
+        want_country = COUNTRY_NAMES.get(club.get("country"))
+        if want_country:
+            cands = [c for c in cands if c["country"] == want_country]
         wanted = {norm(club.get("name")), norm(club.get("short_name"))} - {""}
         exact = [c for c in cands if norm(c["name"]) in wanted]
         if len(exact) == 1:
             idmap["clubs"][cid] = {"api_id": exact[0]["api_id"], "confidence": "high",
-                                   "how": f"/teams search {name!r} (+country): unique exact name match",
+                                   "how": f"/teams search {name!r} (country filtered client-side): unique exact name match",
                                    "linked_on": self.today.isoformat()}
             save_id_map(idmap, self.id_map_path)
             return {"status": "linked", **idmap["clubs"][cid]}

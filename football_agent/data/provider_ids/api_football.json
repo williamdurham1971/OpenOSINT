@@ -1,0 +1,21 @@
+{
+  "clubs": {
+    "galatasaray": {
+      "api_id": 645,
+      "confidence": "high",
+      "how": "/teams search 'Galatasaray' (country filtered client-side): unique exact name match",
+      "linked_on": "2026-12-07"
+    }
+  },
+  "leagues": {
+    ":Süper Lig": {
+      "api_id": 203,
+      "confidence": "medium",
+      "country": "Turkey",
+      "how": "/leagues search 'Süper Lig': single League hit",
+      "name": "Süper Lig",
+      "type": "League"
+    }
+  },
+  "players": {}
+}
