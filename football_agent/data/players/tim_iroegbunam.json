@@ -8,7 +8,7 @@
   "secondary_positions": ["CM"],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Everton",
+  "current_club": "Hull City",
   "current_club_league": "Premier League",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -61,11 +61,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1203512/tim-iroegbunam",
-    "https://global.espn.com/football/player/_/id/310599/tim-iroegbunam"
+    "https://global.espn.com/football/player/_/id/310599/tim-iroegbunam",
+    "https://www.evertonfc.com/news/2026/september/01/iroegbunam-leaves-everton",
+    "https://www.premierleague.com/en/news/4705815/iroegbunam-leaves-everton"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 Premier League stats (938 min, 0 goals, 2 assists) from FotMob snippet; age (22) also from FotMob. DOB, contract-until, apps/starts breakdown, market value, height and foot not found -> null. Limited public profile beyond basic stats at time of research."
+    "notes": "2025/26 Premier League stats (938 min, 0 goals, 2 assists) from FotMob snippet; age (22) also from FotMob. DOB, contract-until, apps/starts breakdown, market value, height and foot not found -> null. Limited public profile beyond basic stats at time of research. UPDATE 2026-12-07: current_club changed Everton -> Hull City; Everton confirmed he left to sign for Hull on 2026-09-01 for an undisclosed fee (evertonfc.com, premierleague.com). availability was not re-researched."
   }
 }

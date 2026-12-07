@@ -2,7 +2,7 @@
 
 **Ligue 1 (FRA) · UCL 2026/27'de değil · Tier 3 · Coach: Hugo Oliveira · System: 4-2-3-1**  
 Data confidence: `low` · as of 2026-12-07
-> 2025/26 record (8th, 53, 15-8-11, 58-47) from Wikipedia snippet. Panichelli described as Ligue 1 top scorer with 16 goals when injured - final 2025/26 total and whether ACL occurred in 2025/26 or 2026/27 not confirmed, so goals left null. Net spend -43.5 is derived from aggregator totals (EUR 38m spent, EUR 81.5m in) - aggregator figure, low confidence. Reyna, Enciso, Jorgensen origin clubs not sourced. Squad 17 players from probable XI and injury reports; nationalities left null where not sourced. Ages, contracts, stats null. Budgets are ESTIMATES.
+> 2025/26 record (8th, 53, 15-8-11, 58-47) from Wikipedia snippet. Panichelli described as Ligue 1 top scorer with 16 goals when injured - final 2025/26 total and whether ACL occurred in 2025/26 or 2026/27 not confirmed, so goals left null. Net spend -43.5 is derived from aggregator totals (EUR 38m spent, EUR 81.5m in) - aggregator figure, low confidence. Reyna, Enciso, Jorgensen origin clubs not sourced. Squad 17 players from probable XI and injury reports; nationalities left null where not sourced. Ages, contracts, stats null. Budgets are ESTIMATES. UPDATE 2026-12-07: Julio Enciso removed from squad and from summer-2026 arrivals, added to departures. He signed for Strasbourg in September 2025 (rcstrasbourgalsace.fr), not summer 2026, and joined Ipswich Town permanently in August 2026 (itfc.co.uk player page; premierleague.com summer transfer list; Reuters 2026-08-17, five-year deal). Fee not disclosed (media figures conflict) so fee_eur_m null; net_spend_eur_m not adjusted.
 
 ## 2025/26 in numbers
 
@@ -40,8 +40,8 @@ Character: Passionate, well-supported Alsace club; fan opposition to BlueCo mult
 - IN: Karim Coulibaly (CB) from Werder Bremen — €20m
 - IN: Conrad Harder (ST) from RB Leipzig (loan) — €n/am
 - IN: Dario Essugo (DM) from Chelsea (loan) — €n/am
-- IN: Julio Enciso (AM) from None — €n/am
 - IN: Filip Jorgensen (GK) from None — €n/am
+- OUT: Julio Enciso (AM) to Ipswich Town — €n/am
 - OUT: Diego Moreira (LW) to AC Milan — €50m
 - OUT: Guela Doue (RB) to Bayer Leverkusen — €30m
 
@@ -63,7 +63,6 @@ Character: Passionate, well-supported Alsace club; fan opposition to BlueCo mult
 | Sebastian Nanasi | AM | n/a | SWE | n/a | starter | n/a | n/a | n/a |
 | Martial Godo | LW | n/a | n/a | n/a | starter | n/a | n/a | n/a |
 | Giovanni Reyna | AM | n/a | USA | n/a | n/a | n/a | n/a | n/a |
-| Julio Enciso | AM | n/a | PAR | n/a | n/a | n/a | n/a | n/a |
 | Oso | LW | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 | Conrad Harder | ST | n/a | DEN | n/a | starter | n/a | n/a | n/a |
 | Joaquin Panichelli | ST | n/a | ARG | n/a | n/a | n/a | n/a | n/a |
@@ -116,3 +115,7 @@ Budget: €8m · wage ceiling €n/am net
 - https://www.getfootballnewsfrance.com/2026/strasbourg-predicted-xi-v-lorient-genesis-antwi-and-ismael-doukoure-out/
 - https://oddschecker.com/us/picks-parlays/soccer/cng201-20261205-strasbourg-vs-lorient-lineups-prediction-betting-picks-odds
 - https://www.whoscored.com/articles/Mb4sKdhMkUyFsJOLe073JQ/show/cng111-20261121-strasbourg-vs-brest-prediction-1795261863
+- https://www.rcstrasbourgalsace.fr/en/julio-enciso-signs-with-racing/
+- https://www.itfc.co.uk/players/julioenciso/
+- https://www.premierleague.com/en/transfers/2026-27/summer
+- https://www.thestar.com.my/sport/football/2026/08/17/soccer-ipswich-sign-paraguay-playmaker-enciso-from-strasbourg

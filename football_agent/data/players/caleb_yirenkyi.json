@@ -11,7 +11,7 @@
   "preferred_foot": "right",
   "height_cm": 182,
   "current_club": "Coventry City",
-  "current_club_league": "EFL Championship (England)",
+  "current_club_league": "Premier League",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 27,
@@ -67,11 +67,12 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Caleb_Yirenkyi",
     "https://www.fotmob.com/en-GB/players/1615927/caleb-yirenkyi",
-    "https://www.bellanaija.com/2026/06/caleb-yirenkyi-ghana-world-cup-goal-panama/"
+    "https://www.bellanaija.com/2026/06/caleb-yirenkyi-ghana-world-cup-goal-panama/",
+    "https://www.premierleague.com/en/clubs/9/coventry-city/squad"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Career stats line (56 apps, 4 goals, 8 assists) is his cumulative FC Nordsjælland (Denmark) record before his reported ~EUR27m (rising to ~EUR30m) move to Coventry City (England Championship) in August 2026, used here as estimated_fee_eur_m since it is a specific reported transfer figure rather than a pure guess. Only 3 Coventry apps recorded so far in the sources found. Already moved into a European lower-tier league, included per scope's allowance for 'lower-profile European leagues'."
+    "notes": "Career stats line (56 apps, 4 goals, 8 assists) is his cumulative FC Nordsjælland (Denmark) record before his reported ~EUR27m (rising to ~EUR30m) move to Coventry City (England Championship) in August 2026, used here as estimated_fee_eur_m since it is a specific reported transfer figure rather than a pure guess. Only 3 Coventry apps recorded so far in the sources found. Already moved into a European lower-tier league, included per scope's allowance for 'lower-profile European leagues'. UPDATE 2026-12-07: current_club_league corrected to Premier League - Coventry City were promoted and play in the 2026/27 Premier League (premierleague.com club page); the Championship / lower-tier wording above is outdated."
   }
 }

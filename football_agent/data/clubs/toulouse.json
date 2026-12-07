@@ -108,6 +108,12 @@
     ],
     "departures": [
       {
+        "name": "Yann Gboho",
+        "to": "Coventry City",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
         "name": "Emersonn",
         "to": "Ipswich Town",
         "fee_eur_m": null,
@@ -376,24 +382,6 @@
       "injury_flag": null
     },
     {
-      "name": "Yann Gboho",
-      "position": "LW",
-      "secondary_positions": [],
-      "age": null,
-      "nationality": "CIV",
-      "contract_until": null,
-      "shirt_no": null,
-      "role": null,
-      "stats_2025_26": {
-        "apps": null,
-        "starts": null,
-        "minutes": null,
-        "goals": null,
-        "assists": null
-      },
-      "injury_flag": null
-    },
-    {
       "name": "Casper Tengstedt",
       "position": "ST",
       "secondary_positions": [],
@@ -488,11 +476,13 @@
     "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Toulouse_Football_Club",
     "https://www.getfootballnewsfrance.com/2026/toulouse-predicted-xi-v-psg-rasmus-nicolaisen-out-cristian-casseres-to-captain/",
     "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261204-toulouse-vs-psg-lineups-prediction-betting-picks-odds",
-    "https://heavy.com/sports/soccer/toulouse-vs-psg-injury-news-lineups/"
+    "https://heavy.com/sports/soccer/toulouse-vs-psg-injury-news-lineups/",
+    "https://www.ccfc.co.uk/news/2026/september/04/yann-gboho-joins-coventry-city-from-toulouse/",
+    "https://www.premierleague.com/en/news/4706636/winger-gboho-joins-coventry-from-toulouse"
   ],
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 record (9th, 45, 12-9-13, 47-46) from Wikipedia snippet. Coach and transfers from ligue1.com preview + Footmercato; Gboho listed as departure by Footmercato but as continuity player by ligue1.com - kept in squad, unresolved. Origin clubs for Diallo, Tape, Sigur, Tengstedt not sourced. Squad 16 players from Dec 2026 predicted XI and injury notes (below 18). Nationalities from general player records where not stated; null where unsure. Ages, contracts, stats null. Budgets are ESTIMATES."
+    "notes": "2025/26 record (9th, 45, 12-9-13, 47-46) from Wikipedia snippet. Coach and transfers from ligue1.com preview + Footmercato; Gboho listed as departure by Footmercato but as continuity player by ligue1.com (resolved 2026-12-07, see end of note). Origin clubs for Diallo, Tape, Sigur, Tengstedt not sourced. Squad 15 players from Dec 2026 predicted XI and injury notes (below 18). Nationalities from general player records where not stated; null where unsure. Ages, contracts, stats null. Budgets are ESTIMATES. UPDATE 2026-12-07: Yann Gboho removed from squad and added to departures - Coventry City announced his permanent signing from Toulouse on 2026-09-04 (ccfc.co.uk; premierleague.com). Fee undisclosed by the club (media: EUR 12m to ~EUR 15m, GBP 10.3m) so fee_eur_m null."
   },
   "as_of": "2026-12-07"
 }

@@ -2,7 +2,7 @@
 
 **Ligue 1 (FRA) · UCL 2026/27'de değil · Tier 3 · Coach: Jens Berthel Askou · System: 4-4-2**  
 Data confidence: `low` · as of 2026-12-07
-> 2025/26 record (9th, 45, 12-9-13, 47-46) from Wikipedia snippet. Coach and transfers from ligue1.com preview + Footmercato; Gboho listed as departure by Footmercato but as continuity player by ligue1.com - kept in squad, unresolved. Origin clubs for Diallo, Tape, Sigur, Tengstedt not sourced. Squad 16 players from Dec 2026 predicted XI and injury notes (below 18). Nationalities from general player records where not stated; null where unsure. Ages, contracts, stats null. Budgets are ESTIMATES.
+> 2025/26 record (9th, 45, 12-9-13, 47-46) from Wikipedia snippet. Coach and transfers from ligue1.com preview + Footmercato; Gboho listed as departure by Footmercato but as continuity player by ligue1.com (resolved 2026-12-07, see end of note). Origin clubs for Diallo, Tape, Sigur, Tengstedt not sourced. Squad 15 players from Dec 2026 predicted XI and injury notes (below 18). Nationalities from general player records where not stated; null where unsure. Ages, contracts, stats null. Budgets are ESTIMATES. UPDATE 2026-12-07: Yann Gboho removed from squad and added to departures - Coventry City announced his permanent signing from Toulouse on 2026-09-04 (ccfc.co.uk; premierleague.com). Fee undisclosed by the club (media: EUR 12m to ~EUR 15m, GBP 10.3m) so fee_eur_m null.
 
 ## 2025/26 in numbers
 
@@ -41,6 +41,7 @@ Character: Mid-sized Ligue 1 club, US-owned (RedBird) and part of a data-driven 
 - IN: Thomas Jorgensen (CM) from Viborg — €n/am
 - IN: Niko Sigur (CM) from None — €n/am
 - IN: Casper Tengstedt (ST) from None — €n/am
+- OUT: Yann Gboho (LW) to Coventry City — €n/am
 - OUT: Emersonn (ST) to Ipswich Town — €n/am
 - OUT: Charlie Cresswell (CB) to Rennes — €n/am
 - OUT: Dayann Methalie (None) to None — €n/am
@@ -64,7 +65,6 @@ Character: Mid-sized Ligue 1 club, US-owned (RedBird) and part of a data-driven 
 | Aron Donnum | RW | n/a | NOR | n/a | starter | n/a | n/a | n/a |
 | Rafik Messali | AM | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 | Sion Oppong | LW | n/a | SWE | n/a | n/a | n/a | n/a | n/a |
-| Yann Gboho | LW | n/a | CIV | n/a | n/a | n/a | n/a | n/a |
 | Casper Tengstedt | ST | n/a | DEN | n/a | starter | n/a | n/a | n/a |
 | Jacen Russell-Rowe | ST | n/a | CAN | n/a | starter | n/a | n/a | n/a |
 
@@ -105,3 +105,5 @@ Budget: €8m · wage ceiling €n/am net
 - https://www.getfootballnewsfrance.com/2026/toulouse-predicted-xi-v-psg-rasmus-nicolaisen-out-cristian-casseres-to-captain/
 - https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261204-toulouse-vs-psg-lineups-prediction-betting-picks-odds
 - https://heavy.com/sports/soccer/toulouse-vs-psg-injury-news-lineups/
+- https://www.ccfc.co.uk/news/2026/september/04/yann-gboho-joins-coventry-city-from-toulouse/
+- https://www.premierleague.com/en/news/4706636/winger-gboho-joins-coventry-from-toulouse

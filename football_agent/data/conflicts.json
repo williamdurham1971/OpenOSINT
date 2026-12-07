@@ -199,6 +199,21 @@
       "resolution": null
     },
     {
+      "id": "calvin_okike__hull_city",
+      "player_id": "calvin_okike",
+      "club_id": "hull_city",
+      "player_file_says": "Hull City",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/calvin_okike.json current_club='Hull City' (as_of 2026-09-11)",
+        "clubs/hull_city.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-07",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
       "id": "cedric_itten__werder_bremen",
       "player_id": "cedric_itten",
       "club_id": "werder_bremen",
@@ -355,14 +370,21 @@
       "club_id": "brentford",
       "player_file_says": "Brentford",
       "dossier_says": "not in this club's dossier squad",
-      "status": "open",
+      "status": "resolved",
       "evidence": [
         "players/ethan_pinnock.json current_club='Brentford' (as_of 2026-09-09)",
         "clubs/brentford.json as_of 2026-12-07"
       ],
       "opened": "2026-12-07",
-      "resolved_at": null,
-      "resolution": null
+      "resolved_at": "2026-12-07T17:08:12+00:00",
+      "resolution": {
+        "by": "claude-agent",
+        "reason": "Player file updated 2026-12-07: current_club Brentford -> Coventry City; Brentford confirmed the permanent transfer. Brentford dossier correctly omits him.",
+        "at": "2026-12-07T17:08:12+00:00",
+        "evidence": [
+          "https://www.brentfordfc.com/en/news/first-team-ethan-pinnock-brentford-coventry-city-transfer"
+        ]
+      }
     },
     {
       "id": "evan_ferguson__brighton",
@@ -1531,14 +1553,21 @@
       "club_id": "everton",
       "player_file_says": "Everton",
       "dossier_says": "not in this club's dossier squad",
-      "status": "open",
+      "status": "resolved",
       "evidence": [
         "players/tim_iroegbunam.json current_club='Everton' (as_of 2026-09-27)",
         "clubs/everton.json as_of 2026-12-07"
       ],
       "opened": "2026-12-07",
-      "resolved_at": null,
-      "resolution": null
+      "resolved_at": "2026-12-07T17:08:12+00:00",
+      "resolution": {
+        "by": "claude-agent",
+        "reason": "Player file updated 2026-12-07: current_club Everton -> Hull City; Everton confirmed he left for Hull on 2026-09-01. Everton dossier correctly omits him.",
+        "at": "2026-12-07T17:08:12+00:00",
+        "evidence": [
+          "https://www.evertonfc.com/news/2026/september/01/iroegbunam-leaves-everton"
+        ]
+      }
     },
     {
       "id": "troy_parrott__az_alkmaar",

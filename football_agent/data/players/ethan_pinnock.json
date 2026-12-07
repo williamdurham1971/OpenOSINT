@@ -8,7 +8,7 @@
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Brentford",
+  "current_club": "Coventry City",
   "current_club_league": "Premier League",
   "contract_until": 2027,
   "market_value_eur_m": 4.0,
@@ -44,11 +44,12 @@
   "off_pitch": {"languages": ["en"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
   "sources": [
     "https://uk.soccerway.com/player/pinnock-ethan/EsUW9DS3/",
-    "https://www.fotmob.com/ja/players/711357/ethan-pinnock"
+    "https://www.fotmob.com/ja/players/711357/ethan-pinnock",
+    "https://www.brentfordfc.com/en/news/first-team-ethan-pinnock-brentford-coventry-city-transfer"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Market value EUR 4.0m per fotmob/soccerway. Only 4 Premier League apps recorded through late March in the 2025/26 season snippet retrieved, suggesting reduced role behind other CBs - not confirmed why (rotation vs injury). estimated_fee_eur_m is a researcher estimate reflecting age and reduced playing time."
+    "notes": "Market value EUR 4.0m per fotmob/soccerway. Only 4 Premier League apps recorded through late March in the 2025/26 season snippet retrieved, suggesting reduced role behind other CBs - not confirmed why (rotation vs injury). estimated_fee_eur_m is a researcher estimate reflecting age and reduced playing time. UPDATE 2026-12-07: current_club changed Brentford -> Coventry City; Brentford confirmed the permanent transfer (Aug 2026, brentfordfc.com). contract_until (2027), availability, market value and estimated fee still describe his Brentford situation and were NOT re-researched; media report a Coventry deal to 2029 (not club-confirmed)."
   }
 }

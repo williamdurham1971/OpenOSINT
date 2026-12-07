@@ -1,6 +1,6 @@
 # football_agent — AI destekli futbolcu menajerliği & eşleştirme motoru
 
-> Pilot: **100 kulüp** — 2026/27 UEFA Şampiyonlar Ligi lig aşamasındaki 36 kulüp + 64 büyük lig kulübü (UCL dışı).
+> Pilot: **103 kulüp** — 2026/27 UEFA Şampiyonlar Ligi lig aşamasındaki 36 kulüp + 67 büyük lig kulübü (UCL dışı).
 > Tez: doğru transfer, salt istatistik değil; takım kimyası, mental uyum, sakatlık geçmişi,
 > kulüp prensipleri ve bağlam birlikte okunduğunda ortaya çıkar — ve bu iş otomatikleştiğinde
 > menajerlik komisyonu **%2** ile sürdürülebilir.
@@ -195,13 +195,15 @@ API uçları: `/clubs`, `/clubs/{id}`, `/clubs/{id}/recommendations`, `/clubs/{i
 Araştırma yalnızca web arama özetleriyle yapıldı: egress proxy transfermarkt, fbref, uefa.com, wikipedia ve
 kulüp sitelerini engelliyor (WebFetch 403). Buna rağmen:
 
-* **100 kulüp dosyası** (36 UCL 2026/27 + 64 UCL dışı: Premier League 17, Serie A 14, La Liga 14, Bundesliga 13,
-  Süper Lig 10, Ligue 1 11, Eredivisie 5, Primeira Liga 4, Belçika 4 dahil toplam). **93/100** eşleştirmeye uygun;
+* **103 kulüp dosyası** (36 UCL 2026/27 + 67 UCL dışı: Premier League 20/20, Serie A 14, La Liga 14, Bundesliga 13,
+  Süper Lig 10, Ligue 1 11, Eredivisie 5, Primeira Liga 4, Belçika 4 dahil toplam). **96/103** eşleştirmeye uygun;
   Braga, Crystal Palace, FC Twente, Genk, Nice, Union Berlin, Union Saint-Gilloise henüz eşik altında (kadro/ihtiyaç
   eksik veya pozisyonu kaynaksız oyuncular). UCL dışı kulüplerde `ucl_2026_27` null; harcama kademesi kaynaklı
-  `club_tier.tier` alanından gelir (yoksa UCL pot, o da yoksa 4). Güven: 56 `medium`, 42 `low`, 2 `low-medium`.
+  `club_tier.tier` alanından gelir (yoksa UCL pot, o da yoksa 4). Güven: 59 `medium`, 42 `low`, 2 `low-medium`.
   100 kulüp hedefi tamamlandı: küme düşen West Ham, Wolves, Wolfsburg, Nantes ve Girona yerine Leeds United, Sunderland,
   1. FC Köln, Paris FC ve Espanyol eklendi (2026-12-07; arama özetlerinden, Köln ve Paris FC `low` güven).
+  Ardından yükselen Coventry City, Ipswich Town ve Hull City eklendi (2026-12-07; üçü de `medium`, yalnızca arama
+  özetlerinden) — 2026/27 Premier League'in 20 kulübünün tamamı artık veri setinde.
 * UCL kulüplerinden **36/36** eşleştirmeye uygun (kadro ≥ 15, ihtiyaçlar tanımlı). 30 kulüp `medium` (hoca + 2025/26
   tablosu + kura rakipleri + kadro kaynaklı), 6 kulüp `low` (Stuttgart, Sabah, Slovan, Club Brugge, Real Madrid,
   Viking): eksik alanlar her dosyanın `data_quality.notes` alanında yazılı.
@@ -234,7 +236,7 @@ kulüp sitelerini engelliyor (WebFetch 403). Buna rağmen:
 
 `football_agent` is a self-contained Python package (independent of the OSINT tooling in this repo)
 implementing an explainable player↔club matching engine for an AI-assisted, 2%-commission player
-agency. Pilot dataset: 100 clubs — the 36 clubs of the 2026/27 UEFA Champions League league phase plus 64 non-UCL top-league clubs — current squad,
+agency. Pilot dataset: 103 clubs — the 36 clubs of the 2026/27 UEFA Champions League league phase plus 67 non-UCL top-league clubs — current squad,
 coach & system, 2025/26 numbers, strengths/weaknesses, positional needs with budgets, and club identity
 (principles, character, ownership, documented institutional context). Scores are deterministic across
 eight weighted dimensions, every dimension carries a justification, soft/social signals are weight-capped

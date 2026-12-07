@@ -3,14 +3,14 @@
 Dal: `claude/ai-football-agent-system-uoo48c`. Depo `williamdurham1971/OpenOSINT` adresine taşındı.
 
 ## Durum
-- 1004 oyuncu, 100 kulüp (36 UCL 2026/27 + 64 diğer; 93/100 eşleştirmeye uygun). 321 test geçiyor (`uv run pytest tests/test_football_*.py tests/test_backtest_*.py -q`).
+- 1004 oyuncu, 103 kulüp (36 UCL 2026/27 + 67 diğer; 96/103 eşleştirmeye uygun; Premier League 20/20). 321 test geçiyor (`uv run pytest tests/test_football_*.py tests/test_backtest_*.py -q`).
 - Paneller: `python -m football_agent dashboard --out X`, `live-dashboard --statsbomb 3869685 --out X`; servis: `python -m football_agent serve` (`/app`, `/api/v2`).
 - Raporlar: `football_agent/reports/` (backtest.md, compliance.md, live_eval.md, squad_diff_2026-12-07.md, quality_summary.json).
 
 ## Açık işler
 1. API-Football hesabı askıda (dakikalık sınır aşıldı). Açılınca: `API_FOOTBALL_KEY=... python -m football_agent provider-status`, sonra kalan 35 kulüp için `provider-link --club ID` ve `refresh --club ID`. İstekler arası 7 sn bekleme kodda zorunlu. `atletico_madrid` aramasında aksansız terim gerekir. Ücretsiz plan yalnızca 2022–2024 sezon istatistiği verir; güncel kadro çağrısı çalışır.
-2. ÇÖZÜLDÜ (2026-12-07): 100 kulüp tamam. Küme düşen West Ham, Wolves, Wolfsburg, Nantes, Girona yerine leeds_united, sunderland, fc_koln, paris_fc, espanyol eklendi ve doğrulandı (Köln ve Paris FC `low` güven; Espanyol 2025/26 puanı ikinci kez teyit edilemedi).
-3. `data/conflicts.json`: 110 kayıt, 104 açık (4 `loan_ok`, 2 çözüldü); 41 isim iki kadroda (aksan-duyarsız ad eşleşmesi; biri eşadlı: Paris FC'nin Otávio'su ≠ Frankfurt'un Otavio'su). Eski 36 kulüp dosyası bayat (>90 gün).
+2. ÇÖZÜLDÜ (2026-12-07): 100 kulüp tamam. Küme düşen West Ham, Wolves, Wolfsburg, Nantes, Girona yerine leeds_united, sunderland, fc_koln, paris_fc, espanyol eklendi ve doğrulandı (Köln ve Paris FC `low` güven; Espanyol 2025/26 puanı ikinci kez teyit edilemedi). Sonra yükselen coventry_city, ipswich_town, hull_city eklendi (103 kulüp; üçü `medium`, yalnızca arama özetleri; ücretler çoğunlukla basın rakamı, GBP→EUR çevrimleri notlarda işaretli). Bu sırada kulüp kaynağıyla düzeltilenler: Gboho Toulouse kadrosundan, Enciso Strasbourg kadrosundan çıkarıldı; oyuncu dosyalarında Pinnock → Coventry City, Iroegbunam → Hull City, Yirenkyi ve Ansah ligi → Premier League.
+3. `data/conflicts.json`: 111 kayıt, 103 açık (4 `loan_ok`, 4 çözüldü; yeni: `calvin_okike__hull_city`, akademi oyuncusu, açık); 41 isim iki kadroda (aksan-duyarsız ad eşleşmesi; biri eşadlı: Paris FC'nin Otávio'su ≠ Frankfurt'un Otavio'su). Eski 36 kulüp dosyası bayat (>90 gün).
 4. Eşleştirmeye uygun olmayan 7 kulüp (kadro <15): braga, crystal_palace, fc_twente, genk, nice, union_berlin, union_saint_gilloise.
 5. Oyuncu verisi 2025/26 ağırlıklı; 2026/27 ilk yarı işlenmedi.
 6. `/crm` ve `/quality/conflicts/*/resolve` uç noktalarında kimlik doğrulama yok.

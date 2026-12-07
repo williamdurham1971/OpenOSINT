@@ -1,0 +1,1068 @@
+{
+  "club_id": "hull_city",
+  "name": "Hull City AFC",
+  "short_name": "Hull City",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Kingston upon Hull",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Newly promoted: 6th in the 2025/26 Championship (73 pts) and promoted via the play-offs (1-0 v Middlesbrough at Wembley, 23 May 2026); first Premier League season since 2016/17, no European football. 9th in the 2026/27 Premier League with 21 pts from 14 games after the 2-0 win at Bournemouth on 5 Dec 2026 (premierleague.com club page snippet), but a promoted club whose stated target is survival (Jakirovic): tier 3.",
+    "sources": [
+      "https://www.premierleague.com/en/news/4664386/all-you-need-to-know-as-hull-city-are-promoted-to-premier-league",
+      "https://www.premierleague.com/en/clubs/88/hull-city/overview",
+      "https://footballrates.com/tables/championship/2025_26"
+    ]
+  },
+  "head_coach": {
+    "name": "Sergej Jakirovic",
+    "since": "2025-06",
+    "nationality": "BIH",
+    "preferred_formation": "3-4-2-1",
+    "style_keywords": [
+      "3-4-2-1 (Sports Mole predicted XI, Sep 2026; Squawka: used throughout 2025/26)",
+      "TNT listed a 5-4-1 v Bournemouth on 5 Dec 2026",
+      "low possession, direct, no build-up from the back",
+      "counter-press after losing the ball"
+    ],
+    "notes": "Named as head coach in Sep-Dec 2026 coverage (Sports Mole previews, Nogomania, dongqiudi); in charge for the play-off final (May 2026). 'since' June 2025 per FotMob coaching history. Nationality BIH: Fanatik calls him Hull's 'Bosnian head coach', Flashscore lists 'Bosnia and Herzegovina', Wikipedia gives birthplace Mostar (search snippets; he is also widely linked to Croatian football, so treat as snippet-level). One fan-forum explainer describes the base shape as 'mostly a 4-3-3' - conflicts with the 3-4-2-1/5-4-1 line-up sources, which are preferred here. New contract signed in early Sep 2026 (beIN Sports 4 Sep: two years; Fanatik: 2+1; Yorkshire Post headline 'Hull City hand perfect coach Sergej Jakirovic new contract') - length conflicting."
+  },
+  "identity": {
+    "playing_style": "Counter-attacking, low-possession side. A 2026/27 data analysis says Hull rank bottom of the Premier League for successful passes into and out of their own first third and have the fewest critical ball losses - a safety-first direct game without building from the back; they had 28% possession in a 2-0 win over Manchester United. Nogomania headline: 'Just 33 per cent possession and only three defeats'. Base shape is a back three with wing-backs (3-4-2-1; listed as 5-4-1 by TNT at Bournemouth), two players behind a lone striker (McBurnie). Sep 2026 predicted XI (Sports Mole): Tzolakis; Ajayi, Egan, Mendy; Coyle, Slater, Iroegbunam, Giles; Belloumi, Stroud; McBurnie.",
+    "principles": [
+      "cede the ball, defend deep and play direct to a target striker",
+      "counter-press on turnovers; wing-backs rarely both advance at once",
+      "high-volume recruitment across many markets (18-19 summer-2026 signings from Spain, Greece, Germany, MLS, Scandinavia, Austria, Portugal)"
+    ],
+    "club_character": "One-club city at the MKM Stadium; back in the Premier League for the first time since 2016/17 after a play-off win preceded by a transfer embargo in 2025 (three windows, reduced to two on appeal). Captain: Lewie Coyle.",
+    "ownership": null,
+    "political_and_social_context": null,
+    "languages": [
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Heavy, wide-net spending after promotion: reported 17-19 signings in summer 2026 for roughly GBP 146m-178m gross (PSRwatch GBP 146m; Squawka ~GBP 150m; Valuball via Yahoo GBP 178m) against ~GBP 17m in sales. Flashscore described the approach as 'unique'. Squad had to be cut to the 25-man Premier League limit after the window (Yorkshire Post).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league": "EFL Championship",
+    "league_position": 6,
+    "points": 73,
+    "played": 46,
+    "won": 21,
+    "drawn": 10,
+    "lost": 15,
+    "goals_for": 70,
+    "goals_against": 66,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Oli McBurnie",
+      "goals": 17,
+      "note": "17 Championship goals per FBref snippet; also scored the 95th-minute play-off final winner"
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    },
+    "note": "Promoted via the play-offs as the 6th-placed side; outside the play-off places going into the final day. Opta's xG table had Hull 23rd with 53 expected points (premierleague.com)."
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Nobel Mendy",
+        "from": "Rayo Vallecano",
+        "fee_eur_m": 23.4,
+        "position": "CB",
+        "note": "club record; GBP 20m (Squawka), GBP 19.7m (PSRwatch), GBP 17m (bet365); EUR figure as in rayo_vallecano.json (~EUR 23-25m)"
+      },
+      {
+        "name": "Konstantinos Tzolakis",
+        "from": "Olympiacos",
+        "fee_eur_m": 23.0,
+        "position": "GK",
+        "note": "GBP 20m (Squawka/Wikipedia), GBP 19.6m (PSRwatch); ~EUR 23m per one tracker"
+      },
+      {
+        "name": "Ilyas Ansah",
+        "from": "Union Berlin",
+        "fee_eur_m": 17.0,
+        "position": "ST",
+        "note": "EUR 17m (bet365); GBP 15m (Squawka, dated 1 Sep); GBP 14.3m, five-year contract (PSRwatch); 'up to GBP 21m' in another source"
+      },
+      {
+        "name": "Tim Iroegbunam",
+        "from": "Everton",
+        "fee_eur_m": 15.0,
+        "position": "DM",
+        "note": "EUR 15m in one source, GBP 13m in another"
+      },
+      {
+        "name": "Lucas Herrington",
+        "from": "Colorado Rapids",
+        "fee_eur_m": 14.8,
+        "position": "CB",
+        "note": "GBP 13m / ~EUR 14.8m; move sealed 12 Aug 2026 (beIN Sports)"
+      },
+      {
+        "name": "Brooke Norton-Cuffy",
+        "from": "Genoa",
+        "fee_eur_m": 14.0,
+        "position": "RB",
+        "note": "GBP 12m (Squawka, deadline day); EUR 14m as in genoa.json"
+      },
+      {
+        "name": "Mohamed-Ali Cho",
+        "from": "Nice",
+        "fee_eur_m": null,
+        "position": "RW",
+        "note": "reported GBP 13m, 27 Aug 2026 (Wikipedia season page) vs GBP 15.4m (Sky Sports transfer list); EUR figure not sourced"
+      },
+      {
+        "name": "Christos Mouzakitis",
+        "from": "Olympiacos",
+        "fee_eur_m": null,
+        "position": "CM",
+        "note": "GBP 13m (Squawka) / GBP 12.85m (Wikipedia); EUR figure not sourced"
+      },
+      {
+        "name": "Sorba Thomas",
+        "from": "Stoke City",
+        "fee_eur_m": null,
+        "position": "RW",
+        "note": "GBP 7.5m, deadline day; EUR figure not sourced"
+      },
+      {
+        "name": "Joe Gelhardt",
+        "from": "Leeds United",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "undisclosed (Sports Mole); GBP 6.5m per Football365; club squad-numbers article calls it a 'permanent return' after his earlier loan"
+      },
+      {
+        "name": "Lucas Gourna-Douath",
+        "from": "Red Bull Salzburg",
+        "fee_eur_m": null,
+        "position": "DM",
+        "note": "GBP 3m-3.5m depending on source"
+      },
+      {
+        "name": "Jack Butland",
+        "from": "Rangers",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "GBP 3m, 2 Jul 2026 (Wikipedia/Sports Mole)"
+      },
+      {
+        "name": "Elliot Stroud",
+        "from": "Mjallby",
+        "fee_eur_m": null,
+        "position": "AM",
+        "note": "GBP 2.1m (Sports Mole) / GBP 2.14m (Football365)"
+      },
+      {
+        "name": "Oscar Zambrano",
+        "from": "Maribor",
+        "fee_eur_m": null,
+        "position": "DM",
+        "note": "undisclosed; permanent return from Maribor confirmed 21 Jul 2026 (Yorkshire Post, Wikipedia; 4+1-year deal). Left out of the 25-man Premier League squad list in Sep 2026 (Yorkshire Post)"
+      },
+      {
+        "name": "Jens Hjerto-Dahl",
+        "from": "Tromso",
+        "fee_eur_m": 9.3,
+        "position": "CM",
+        "note": "officially undisclosed (Yorkshire Post relaying the club, 7 Aug 2026; five-year deal); reported EUR 9.3m (Sofascore), ~GBP 10m (beIN Sports), EUR 9.5m (Sportsdunia), up to EUR 12m with bonuses (Posta) - EUR 9.3m is a media figure, not club-confirmed"
+      },
+      {
+        "name": "Hidemasa Morita",
+        "from": "Sporting CP",
+        "fee_eur_m": 0,
+        "position": "DM",
+        "note": "free transfer"
+      },
+      {
+        "name": "Matt Targett",
+        "from": "Newcastle United",
+        "fee_eur_m": 0,
+        "position": "LB",
+        "note": "free transfer"
+      },
+      {
+        "name": "Robinio Vaz",
+        "from": "Roma (loan)",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "season loan, 1 Sep 2026; roma.json records a EUR 30m option; French media report a EUR 2m loan fee. Late-2026 reports (Foot Mercato, Tuttomercatoweb via Dailymercato) say Hull want to end the loan in January 2027 - not officially confirmed"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Ivor Pandur",
+        "to": "Rangers",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "GBP 6m (Squawka/Wikipedia); EUR 7m per a German-language tracker"
+      },
+      {
+        "name": "Kyle Joseph",
+        "to": "Middlesbrough",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "GBP 4m (Squawka)"
+      },
+      {
+        "name": "Cody Drameh",
+        "to": "Genoa",
+        "fee_eur_m": null,
+        "position": "RB",
+        "note": "permanent, 1 Sep 2026, linked to the Norton-Cuffy deal. Fee undisclosed; 'believed to be around GBP 3.4m' (Yorkshire Post) vs GBP 3.9m (Squawka) vs EUR 4.5m (Transferfeed citing Romano). One search summary called it a loan - not supported by Yorkshire Post/Wikipedia"
+      },
+      {
+        "name": "Abu Kamara",
+        "to": "Portsmouth",
+        "fee_eur_m": null,
+        "position": null,
+        "note": "GBP 2.5m (Squawka) vs undisclosed (Sports Mole); position not sourced"
+      },
+      {
+        "name": "Aidon Shehu",
+        "to": "Panathinaikos",
+        "fee_eur_m": null,
+        "position": "CM",
+        "note": "GBP 2.5m reported (Reuters via The Star; Yorkshire Post), confirmed 1 Jul 2026; sold with Pandur to satisfy PSR before the 30 Jun deadline. Under-21 midfielder, not a first-team regular"
+      },
+      {
+        "name": "Kasey Palmer",
+        "to": "Luton Town",
+        "fee_eur_m": null,
+        "position": "AM",
+        "note": "permanent, 4 Jul 2026 after a loan there from Jan 2026; officially undisclosed (Hull statement), 'just under GBP 500k' per fan-site report / Luton's Wikipedia season page"
+      },
+      {
+        "name": "Enis Destan",
+        "to": "Konyaspor",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "undisclosed (Squawka)"
+      },
+      {
+        "name": "Akin Famewo",
+        "to": "Bolton Wanderers",
+        "fee_eur_m": null,
+        "position": "CB",
+        "note": "permanent move confirmed (Yorkshire Post; bwfc.co.uk); Soccerway dates it 1 Jul 2026; fee/free status not sourced"
+      },
+      {
+        "name": "Harry Vaughan",
+        "to": "released",
+        "fee_eur_m": 0,
+        "position": null,
+        "note": "left on contract expiry 30 Jun 2026 per the club's retained list (10 Jun 2026); he had been on loan at Bohemians - a permanent destination is not confirmed (Football365/Wikipedia list Bohemians)"
+      },
+      {
+        "name": "David Akintola",
+        "to": "Omonia",
+        "fee_eur_m": null,
+        "position": null,
+        "note": "permanent move confirmed 9 Sep 2026, contract to May 2028 (Africa Soccer, Wikipedia) - after the English window closed; he had been given No 30 on 21 Aug and was one of five left out of Hull's 25-man list (Yorkshire Post). Fee not sourced"
+      },
+      {
+        "name": "Joao Mendes",
+        "to": "Portimonense",
+        "fee_eur_m": 0,
+        "position": null,
+        "note": "released on the retained list (Yorkshire Post); joined Portimonense 6 Aug 2026 per Wikipedia season page (single source for destination)"
+      },
+      {
+        "name": "Liam Millar",
+        "to": "Birmingham City (loan)",
+        "fee_eur_m": null,
+        "position": "LW",
+        "note": "season-long loan confirmed on deadline day 1 Sep 2026 (Yorkshire Post, TSN, Wikipedia); Birmingham boss Chris Davies says Hull cannot recall him. He scored for Hull before leaving ('Saturday's hero ... loaned out on Tuesday', Yorkshire Post), which explains the 2026/27 Hull goal on aggregators"
+      },
+      {
+        "name": "Mason Burstow",
+        "to": "Sheffield Wednesday (loan)",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "season loan, 30/31 Jul 2026 (Yorkshire Post; 11v11)"
+      },
+      {
+        "name": "Cathal McCarthy",
+        "to": "Kilmarnock (loan)",
+        "fee_eur_m": null,
+        "position": "CB",
+        "note": "season loan from 18 Aug 2026 after signing a new five-year Hull deal (Yorkshire Post; kilmarnockfc.co.uk)"
+      },
+      {
+        "name": "Harvey Cartwright",
+        "to": "Grimsby Town (loan)",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "season loan, 27/28 Jul 2026 (11v11, Squawka)"
+      },
+      {
+        "name": "Thimothee Lo-Tutala",
+        "to": "Colchester United (loan)",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "season loan, 6 Aug 2026 (11v11) - aggregator only"
+      },
+      {
+        "name": "Matty Jacob",
+        "to": "Newport County (loan)",
+        "fee_eur_m": null,
+        "position": "LB",
+        "note": "loan confirmed by Yorkshire Post (deadline day); short-term / until January per 11v11"
+      }
+    ],
+    "net_spend_eur_m": null,
+    "note": "Net spend not set: sources disagree (GBP 129m PSRwatch, GBP 132m Squawka, GBP 161m Valuball via Yahoo). Signing count 17-19 depending on source; Yorkshire Post: 18 signings, six on deadline day. Abdulkadir Omur and Eliot Matazo were already at the club in 2025/26 (general knowledge, not re-verified) and no summer-2026 signing record was found for them. Academy/development arrivals on the Wikipedia page (George Goodman, Kieran Wilson, Damari Daley) omitted."
+  },
+  "squad": [
+    {
+      "name": "Konstantinos Tzolakis",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GRE",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jack Butland",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dillon Phillips",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 12,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lewie Coyle",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "quad issue around 1-2 Dec 2026 - reports conflict (one 2 Dec preview says fit again); not in the reported XI at Bournemouth on 5 Dec; captain"
+    },
+    {
+      "name": "Brooke Norton-Cuffy",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee - fresh doubt in early Dec 2026 (Sports Mole); nevertheless listed in the TNT line-up extract v Bournemouth 5 Dec"
+    },
+    {
+      "name": "Ryan Giles",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 3,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "abductor issue early Dec 2026; listed in TNT line-up extract v Bournemouth 5 Dec"
+    },
+    {
+      "name": "Matt Targett",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 23,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "ankle - slow recovery, gym work only (early Dec 2026)"
+    },
+    {
+      "name": "Semi Ajayi",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "John Egan",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": 15,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nobel Mendy",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 32,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "head knock doubt in early Dec 2026 (Sports Mole) but started at Bournemouth on 5 Dec (line-up via match reports)"
+    },
+    {
+      "name": "Charlie Hughes",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ENG",
+      "contract_until": 2028,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Paddy McNair",
+      "position": "CB",
+      "secondary_positions": [
+        "DM"
+      ],
+      "age": 31,
+      "nationality": "NIR",
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lucas Herrington",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 19,
+      "nationality": "AUS",
+      "contract_until": null,
+      "shirt_no": 22,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hidemasa Morita",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 31,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "groin - unavailable, no return date (early Dec 2026)"
+    },
+    {
+      "name": "Tim Iroegbunam",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 42,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "hamstring surgery, ~3 months recovery reported; unavailable (early Dec 2026)"
+    },
+    {
+      "name": "Lucas Gourna-Douath",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 29,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Eliot Matazo",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "knee - long-term; not in Hull's 25-man Premier League squad list (Sep 2026, Yorkshire Post) - ineligible for league games until the list reopens in January 2027"
+    },
+    {
+      "name": "Oscar Zambrano",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 20,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not in Hull's 25-man Premier League squad list (Sep 2026, Yorkshire Post) - ineligible for league games until the list reopens in January 2027"
+    },
+    {
+      "name": "Regan Slater",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 27,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Christos Mouzakitis",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 19,
+      "nationality": "GRE",
+      "contract_until": null,
+      "shirt_no": 36,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Darko Gyabi",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 24,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "recovering from a significant injury and not in Hull's 25-man Premier League squad list (Sep 2026, Yorkshire Post) - ineligible for league games until the list reopens in January 2027. An aggregator's 'thigh, 75% FPL status' item (early Dec 2026) conflicts with this and is not relied on"
+    },
+    {
+      "name": "Jens Hjerto-Dahl",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 14,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matt Crooks",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 25,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kieran Dowell",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 26,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not in Hull's 25-man Premier League squad list (Sep 2026, Yorkshire Post) - ineligible for league games until the list reopens in January 2027; was offered to Championship clubs late in the window"
+    },
+    {
+      "name": "Abdulkadir Omur",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 33,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Elliot Stroud",
+      "position": "AM",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": null,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": 21,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "calf - expected to miss Tottenham on 14 Dec 2026 (Sports Mole; FPL status 25%)"
+    },
+    {
+      "name": "Mohamed Belloumi",
+      "position": "RW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sorba Thomas",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "WAL",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mohamed-Ali Cho",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 50,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Oli McBurnie",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": 17,
+        "assists": null
+      },
+      "injury_flag": "suspended for Bournemouth (5 Dec 2026); ban reported to end by the Tottenham game on 14 Dec"
+    },
+    {
+      "name": "Joe Gelhardt",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "thigh - conflicting reports: FPL status return 14 Dec 2026; Sports Mole says full training only the following week"
+    },
+    {
+      "name": "Ilyas Ansah",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": null,
+      "contract_until": 2031,
+      "shirt_no": 28,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Robinio Vaz",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 47,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "not injured - dropped from the squad after an unauthorised trip to France and police questioning (released without charge per reports); Jakirovic called the behaviour 'unacceptable' (Yorkshire Post); Hull reportedly want to end the loan in January 2027 (unconfirmed)"
+    }
+  ],
+  "strengths": [
+    "Results far above expectation: 9th with 21 pts from 14 games after winning 2-0 at Bournemouth (5 Dec 2026); Nogomania called it the club's second-best Premier League start, with 'only three defeats' at the time of writing",
+    "Clear, well-drilled low-possession plan: fewest critical ball losses in the league and a 2-0 win over Manchester United with 28% possession (tactical data analysis)",
+    "Deep centre-back group for a back three (Ajayi, Egan, Mendy, Hughes, McNair, Herrington) behind a GBP 20m goalkeeper (Tzolakis)",
+    "McBurnie as a reference point: 17 Championship goals in 2025/26, the play-off final winner, and the club's league top scorer again in 2026/27 (6 per Wikipedia)",
+    "Belloumi's end product from the right/half-space (3 goals, 2-3 assists by early Nov per ESPN/dongqiudi; scored at Bournemouth)",
+    "Very large squad after 18-19 summer signings gives numerical cover"
+  ],
+  "weaknesses": [
+    "Underlying numbers questioned: Opta's 2025/26 xG table had Hull 23rd in the Championship (53 expected pts); Jakirovic himself calls the top-half position a possible 'trap' - regression risk",
+    "Lack of firepower flagged by Squawka: McBurnie had 13 goals in 96 top-flight appearances before this season; Vaz's loan has not worked (Jakirovic unimpressed, off-field issue reported by the Yorkshire Post)",
+    "Central-midfield injuries in Dec 2026: Iroegbunam (hamstring surgery), Morita (groin), Matazo (knee) all unavailable; nine players were out at Fulham earlier in the autumn",
+    "Wing-back/full-back fitness: Coyle (quad), Norton-Cuffy (knee), Giles (abductor) carried issues and Targett (ankle) is on a slow recovery",
+    "Bottom of the league for passing out of and into the first third - little control when chasing games",
+    "Squad churn: 18-19 new players and more than 25 senior players, so some are unregistered or surplus"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "proven finisher able to play alone up front in a counter-attacking side, or run off McBurnie; loan acceptable",
+      "reason": "Squawka: Hull 'lack firepower' and must sign a striker 'who knows where the back of the net is'; Yorkshire Post: Hull 'could also be on the lookout for a striker' given the Vaz situation, and Jakirovic expects to explore the January market, 'maybe' with loans. Gelhardt has had ankle and thigh injuries.",
+      "budget_eur_m": null,
+      "budget_note": "no sourced budget; not estimated",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "DM",
+      "priority": "medium",
+      "profile": "fit, physical central midfielder for the double pivot; short-term/loan cover",
+      "reason": "Iroegbunam (hamstring surgery, ~3 months), Morita (groin) and Matazo (knee) all unavailable in early Dec 2026. Inferred from the injury list - no club statement found; several alternatives exist in the squad (Slater, Gourna-Douath, Mouzakitis, Zambrano, Gyabi).",
+      "budget_eur_m": null,
+      "budget_note": "no sourced budget; not estimated",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "LB",
+      "priority": "low",
+      "profile": "left wing-back able to cover Giles",
+      "reason": "Targett's ankle recovery is slow and Giles has an abductor issue; Matty Jacob was loaned out. Inferred from squad composition - no club statement found.",
+      "budget_eur_m": null,
+      "budget_note": "no sourced budget; not estimated",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.premierleague.com/en/news/4664386/all-you-need-to-know-as-hull-city-are-promoted-to-premier-league",
+    "https://www.espn.com/soccer/story/_/id/48852636/hull-city-promoted-premier-league-beating-middlesbrough-championship-playoff-final",
+    "https://www.skysports.com/football/news/11714/13545447/hull-city-1-0-middlesbrough-oli-mcburnie-scores-stoppage-time-winner-to-send-tigers-to-premier-league",
+    "https://footballrates.com/tables/championship/2025_26",
+    "https://www.goal.com/en-in/team/hull/table/f0figafm2v9h8ofo6slajj7xf",
+    "https://fbref.com/en/squads/bd8769d1/2025-2026/Hull-City-Stats",
+    "https://www.premierleague.com/en/clubs/88/hull-city/overview",
+    "https://www.premierleague.com/en/clubs/88/hull-city/squad",
+    "https://www.premierleague.com/en/news/4725682",
+    "https://www.wearehullcity.co.uk/news/2026/august/21/squad-numbers-2026-27/",
+    "https://www.vavel.com/en-us/data/hull-city/squad/",
+    "https://www.interestingfootball.com/2026/10/hull-city-fc-players-football-20262027.html",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+    "https://www.squawka.com/en/transfers/hull-city/",
+    "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-summer-transfers-all-confirmed-ins-and-outs-for-2026_599295.html",
+    "https://psrwatch.com/insights/hull-summer-2026-transfer-window-review",
+    "https://news.bet365.com/en-gb/article/every-signing-hull-city-have-made-in-the-2026-27-summer-transfer-window/2026073013253977815",
+    "https://www.football365.com/news/every-premier-league-transfer-confirmed-in-the-summer-of-2026",
+    "https://www.nbcsports.com/soccer/news/premier-league-transfers-for-summer-2026-list-of-every-in-and-out-for-each-club",
+    "https://sports.yahoo.com/articles/premier-league-clubs-biggest-net-121500708.html",
+    "https://www.beinsports.com/en-au/football/premier-league/articles/socceroos-rising-star-herrington-seals-hull-move-2026-08-12",
+    "https://www.yorkshirepost.co.uk/sport/football/why-hull-city-must-slim-30-players-down-to-25-this-week-8959306",
+    "https://www.yorkshirepost.co.uk/sport/football/sergej-jakirovic-open-to-more-hull-city-signings-and-finds-strikers-behaviour-unacceptable-9379779",
+    "https://www.sportsmole.co.uk/football/hull-city/predicted-lineups/jakirovic-to-stick-or-twist-predicted-hull-lineup-vs-aston-villa_604338.html",
+    "https://www.sportsmole.co.uk/football/hull-city/predicted-lineups/belloumi-recall-mendy-blow-predicted-hull-lineup-vs-fulham_606931.html",
+    "https://www.espn.co.uk/football/match/_/gameId/401879216",
+    "https://www.tntsports.co.uk/football/premier-league/2026-2027/bournemouth-hull-city_mtc21883073/live.shtml",
+    "https://thefalse9.com/2026/12/hull-city-news-today-7-december-2026.html",
+    "https://dave.sport/news/hull-v-nottingham-forest-injury-news-december-2026/",
+    "https://en.nogomania.com/read/Just-33-per-cent-possession-and-only-three-defeats-How-Sergej-Jakirovic-is-defying-expectations-with-Hull-City",
+    "https://m.dongqiudi.com/en/news/301389",
+    "https://tacticalfootball.substack.com/p/sergej-jakirovic-tactics-at-hull",
+    "https://www.squawka.com/en/features/tactical-analysis-hull-city-premier-league/",
+    "https://coachnotes.co.uk/blogs/coaching-analysis/sergej-jakirovic",
+    "https://www.fotmob.com/players/9012/sergej-jakirovic",
+    "https://www.espn.com/soccer/team/stats/_/id/306/hull-city",
+    "https://www.yorkshirepost.co.uk/sport/football/leeds-united/the-five-hull-city-players-unable-to-play-for-them-in-2026-as-leeds-united-leave-options-in-premier-league-squad-list-8959782",
+    "https://uk.sports.yahoo.com/news/hull-citys-25-man-premier-085705470.html",
+    "https://www.yorkshirepost.co.uk/sport/football/hull-city-transfer-latest-premier-league-club-confirm-departure-of-teenage-midfielder-to-greek-giants-8771998",
+    "https://www.thestar.com.my/sport/football/2026/07/01/soccer-promoted-hull-sell-pandur-and-shehu-to-satisfy-financial-rules",
+    "https://www.yorkshirepost.co.uk/sport/football/hull-city-transfer-latest-south-american-midfielder-makes-return-to-tigers-8814453",
+    "https://www.sofascore.com/news/hull-sign-jens-hjerto-dahl-e9-3m-and-sofascore-rating",
+    "https://www.beinsports.com/en-asia/football/premier-league/articles/hull-make-tromso-midfielder-hjerto-dahl-their-sixth-summer-signing-2026-08-07",
+    "https://www.yorkshirepost.co.uk/sport/football/hull-city-transfer-news-former-rotherham-united-defender-joins-with-cody-drameh-going-the-other-way-8954550",
+    "https://www.yorkshirepost.co.uk/sport/football/hull-city-transfer-news-saturdays-hero-liam-millar-loaned-out-on-tuesday-8954456",
+    "https://www.tsn.ca/soccer/article/millar-joining-birmingham-city-on-season-long-loan/",
+    "https://africasoccer.com/david-akintola-nigeria-winger-joins-omonia-nicosia-from-hull-city/",
+    "https://www.wearehullcity.co.uk/news/2026/june/10/retained-list--2025-26",
+    "https://www.yorkshirepost.co.uk/sport/football/hull-city-transfer-latest-former-sheffield-wednesday-and-norwich-city-defender-akin-famewo-joins-bolton-wanderers-8771584",
+    "https://www.yorkshirepost.co.uk/sport/football/hull-city-matty-jacob-newport-county-8955411",
+    "https://kilmarnockfc.co.uk/?p=68554",
+    "https://www.beinsports.com/en-au/football/premier-league/articles/hull-city-boss-jakirovic-signs-new-contract-2026-09-04",
+    "https://www.fanatik.com.tr/en/hull-city-has-extended-sergej-jakirovics-contract-a-new-3-year-deal-2636729",
+    "https://www.skysports.com/football/bournemouth-vs-hull-city/report/559575",
+    "https://www.dailymercato.com/news/mercato-robinio-vaz-hull-city-pret-rompu-as-roma-ecarte-ancien-om",
+    "https://sportsnewsreport.com/stories/hull-city-faces-tottenham-hotspur-in-upcoming-epl-match-mx7zph0q-z5b1",
+    "https://www.sportsmole.co.uk/football/championship/2025-26/table.html"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only: every direct page fetch (premierleague.com, wearehullcity.co.uk, squawka, starting11, yorkshirepost) failed in this session, so no page was read in full. VERIFIED (multiple sources): promotion via 1-0 play-off final win v Middlesbrough on 23 May 2026 (PL, ESPN, Sky); 6th, 73 pts, 21-10-15, 70-66 (Goal.com, FootballRates, Wikipedia); Jakirovic as head coach; 9th, 14 played, 5 wins, 21 pts after a 2-0 win at Bournemouth on 5 Dec 2026 (premierleague.com club page snippet; ESPN/TNT/VAVEL for the result) - one aggregator (sportsnewsreport.com) gives the record as 5W 6D 3L, consistent with 21 pts; goals for/against not sourced. McBurnie 17 league goals in 2025/26 from an FBref snippet (the same snippet wrongly said 'semi-final exit', so treat as single-source); top assister, cups, xG, possession not sourced -> null (a FotMob snippet shows a 0-4 FA Cup loss at Chelsea on 13 Feb, round not stated, so domestic_cup left null). SQUAD: 33 players, each from the 2026/27 premierleague.com squad-page snippet and/or the club's 21 Aug 2026 squad-numbers article; Ansah (28) and Vaz (47) numbers from the PL page per one snippet plus interestingfootball.com. Butland is No 1 per the club but missing from several third-party lists; Tzolakis is treated as first choice from predicted XIs and the Bournemouth line-up extract. Excluded: Archie Howard (55, academy GK), David Akintola (given No 30 but listed as sold to Omonia), Liam Millar (loan to Birmingham per Squawka, though one aggregator still lists him with a 2026/27 goal). The Premier League 25-man registration list was not obtained, so some listed players may be unregistered. POSITIONS: the PL page only groups players as GK/DEF/MID/FWD; schema codes are my mapping using the Sep 2026 Sports Mole XI (back three Ajayi-Egan-Mendy, wing-backs Coyle/Giles, Slater-Iroegbunam, Belloumi and Stroud behind McBurnie), Wikipedia (Cho, Thomas RW) and the selling clubs' dossiers in this repo; wing-backs coded RB/LB. Mapping for Hjerto-Dahl, Zambrano, Gyabi, Crooks, Dowell, Omur, Matazo, Gourna-Douath, McNair rests on general knowledge, not a per-player source. AGES/NATIONALITIES: only where a snippet gave them (Vavel squad page, Wikipedia, club article) or this repo's player files give a birth date (Hughes 2003-10-16, Ansah 2004-11-08); otherwise null. Tzolakis age null (Vavel 23 vs expected 24); Mendy age and nationality null (Vavel: 22, France; Wikipedia: 21, Senegal). Names stored without diacritics (Hjerto-Dahl, Omur, Oscar Zambrano). ROLES mostly null - no full 2026/27 line-up was retrieved. FEES: fee_eur_m filled only where a EUR figure was reported or already recorded in this repo; GBP-only fees are left null with the GBP figure in the note (no currency conversion performed). Fees vary between trackers; net spend null. Zambrano's selling club ('Maribor') is single-snippet. INJURIES: from Sports Mole/FPL-status items relayed by aggregator sites dated 2-7 Dec 2026; no official club bulletin read. Robinio Vaz: the Yorkshire Post reports an off-field arrest in France and that Jakirovic found his behaviour 'unacceptable'; a 4 Dec headline mentions 'Vaz Loan' - current status of the loan not verified, he is kept in the squad list. Club ownership not sourced -> null. Formation: 3-4-2-1 from line-up sources; a fan-forum piece says 4-3-3. Positional needs: striker need is sourced (Squawka, Yorkshire Post, undated relative to the January 2027 window); DM and LB are inferred from injuries; no budgets estimated. Extra non-template key last_season_2025_26.league = 'EFL Championship' to flag that the record is second-tier (46 games). CROSS-FILE CHECK: no Hull squad player appears in another club's squad list; Norton-Cuffy (genoa), Mendy (rayo_vallecano), Iroegbunam (everton), Gelhardt (leeds_united), Vaz (roma) appear only as departures to Hull, consistent. Stale player files: data/players/tim_iroegbunam.json still has current_club Everton; data/players/ilyas_ansah.json has Hull City but league 'EFL Championship'. data/players/cristhoper_zambrano.json is a different player from Oscar Zambrano. ADVERSARIAL VERIFICATION (2026-12-07, independent web searches, snippets only): confirmed promotion/play-off final (Sky, ESPN, RTE), 6th/73 pts/21-10-15/70-66 (Sports Mole table, Wikipedia; Sky: 10 pts behind 3rd-placed Millwall), Jakirovic in charge with a new contract in Sep 2026, 2-0 at Bournemouth on 5 Dec with XI Tzolakis; Norton-Cuffy, Egan, Ajayi, Giles, Mendy; Thomas, Slater, Gourna-Douath, Crooks; Cho (5-4-1). Corrections: added departure Aidon Shehu (Panathinaikos, GBP 2.5m); Vaughan changed from 'Bohemians' to released (destination unconfirmed); Hjerto-Dahl fee EUR 9.3m (media figure, officially undisclosed); Drameh/Palmer/Cho fee conflicts recorded; Zambrano-from-Maribor now multi-source; Millar loan confirmed. REGISTRATION: Yorkshire Post names the five left out of the 25-man list as Zambrano, Akintola (since sold), Dowell, Gyabi and Matazo - the four still at the club are kept in the squad with that status in injury_flag. The premierleague.com squad-list snippet includes Butland and Crooks. Omur: listed by PL preview/Wikipedia/ESPN at No 33 and under contract (bet365, Jun 2026), but no 2026/27 appearance evidence found. Dillon Phillips, McNair: only squad-list evidence. Vaz remains a Hull player on loan but is out of the squad."
+  }
+}

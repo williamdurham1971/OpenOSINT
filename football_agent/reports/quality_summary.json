@@ -20,17 +20,17 @@
     "no_sources": 0
   },
   "clubs": {
-    "count": 100,
+    "count": 103,
     "freshness": {
-      "fresh": 64,
+      "fresh": 67,
       "stale": 36
     },
     "confidence": {
-      "medium": 56,
+      "medium": 59,
       "low": 42,
       "low-medium": 2
     },
-    "mean_completeness_pct": 12.1,
+    "mean_completeness_pct": 12.4,
     "median_age_days": 0,
     "no_sources": 0
   }
