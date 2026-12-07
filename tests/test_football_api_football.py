@@ -93,7 +93,8 @@ def test_rate_limit_stop_and_minute_sleep(tmp_path):
         c.get("b")
     c.daily_remaining = 50
     c.get("b")
-    assert slept == [60]
+    assert 60 in slept  # the per-minute wait; shorter entries are the inter-request floor
+    assert all(w <= 60 for w in slept)
 
 
 def test_season_conversion():
@@ -235,3 +236,12 @@ def test_squad_diff_tiers_synthetic_names():
     assert d["in_api_not_dossier"] == ["C. Ikiz", "Yeni Gelen"]
     assert d["in_dossier_not_api"] == ["Can Ikiz", "Cem Ikiz", "Yok Burada"]
     assert d["counts"] == {"matched": 1, "strong": 2, "weak": 1}
+
+
+def test_min_interval_between_live_requests(tmp_path):
+    slept, now = [], [1000.0]
+    c = client(tmp_path, [("a", envelope([])), ("b", envelope([]))], {}, sleep=slept.append)
+    c._clock = lambda: now[0]
+    c.get("a")
+    c.get("b")  # same instant: must wait the full floor before the second live call
+    assert slept == [af.MIN_INTERVAL_S]

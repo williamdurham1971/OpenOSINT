@@ -40,6 +40,7 @@ from .statsbomb_open import cache_dir
 
 BASE_URL = "https://v3.football.api-sports.io"
 KEY_HEADER = "x-apisports-key"
+MIN_INTERVAL_S = 7.0
 PROXY_PLACEHOLDER = "proxy-injected"
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 ID_MAP_PATH = DATA_DIR / "provider_ids" / "api_football.json"
@@ -122,6 +123,20 @@ class APIFootballClient:
         self.daily_remaining: int | None = None
         self.minute_remaining: int | None = None
         self.requests_made = 0
+        # Hard floor between live requests, shared across processes via a stamp file: back-to-back
+        # CLI calls once tripped the per-minute limit and got the account suspended.
+        self.min_interval_s = float(env.get("API_FOOTBALL_MIN_INTERVAL") or MIN_INTERVAL_S)
+
+    def _throttle(self) -> None:
+        stamp = self.cache / ".last_request"
+        try:
+            wait = self.min_interval_s - (self._clock() - float(stamp.read_text()))
+        except (OSError, ValueError):
+            wait = 0
+        if wait > 0:
+            self._sleep(wait)
+        self.cache.mkdir(parents=True, exist_ok=True)
+        stamp.write_text(str(self._clock()))
 
     def __repr__(self) -> str:  # keep the key out of reprs/tracebacks
         return f"APIFootballClient(cache={self.cache}, daily_remaining={self.daily_remaining})"
@@ -146,6 +161,7 @@ class APIFootballClient:
         if self.minute_remaining is not None and self.minute_remaining <= 0:
             self._sleep(60)
             self.minute_remaining = None
+        self._throttle()
         try:
             status, headers, raw = self._transport(url, {KEY_HEADER: self._key,
                                                         "User-Agent": "football-agent/0.1"})
