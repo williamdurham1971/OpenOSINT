@@ -2,7 +2,7 @@
 
 **Premier League (ENG) · Pot 1 · Tier 1 · Coach: Enzo Maresca · System: 4-2-3-1**  
 Data confidence: `medium` · as of 2026-09-02
-> Verified: Maresca appointed 29 June 2026 on a three-year contract after Guardiola's departure; 2nd place 78 pts, 23-9-6, +42 GD; UCL draw; Stones and Bernardo Silva exits (destinations unknown). NOT verified: GF/GA (only GD known), UCL 2025/26 exit round, FA Cup/Carabao results, top scorer, and all summer-2026 ARRIVALS (list left empty, not asserted as zero). Maresca's formation/style is inferred from his Chelsea tenure, not from City matches. Squad is the 2025/26 roster minus verified exits. Squad = last known first-team roster adjusted ONLY for summer-2026 moves that were source-verified; further unreported exits/loans may be missing. Per-player 2025/26 stats left null unless a source gave the number. Ages computed from public birthdates as of 2026-09-02. Research constraint: web fetch was blocked on all data sites (transfermarkt, fbref, uefa, wikipedia, club sites) and only search snippets were available. CORRECTED 2026-09-09: Iliman Ndiaye's £65m deadline-day arrival from Everton (Sky Sports) added to squad/arrivals; the rest of the summer window (per the earlier note) remains otherwise unverified.
+> Verified: Maresca appointed 29 June 2026 on a three-year contract after Guardiola's departure; 2nd place 78 pts, 23-9-6, +42 GD; UCL draw; Stones and Bernardo Silva exits (destinations unknown). NOT verified: GF/GA (only GD known), UCL 2025/26 exit round, FA Cup/Carabao results, top scorer, and all summer-2026 ARRIVALS (list left empty, not asserted as zero). Maresca's formation/style is inferred from his Chelsea tenure, not from City matches. Squad is the 2025/26 roster minus verified exits. Squad = last known first-team roster adjusted ONLY for summer-2026 moves that were source-verified; further unreported exits/loans may be missing. Per-player 2025/26 stats left null unless a source gave the number. Ages computed from public birthdates as of 2026-09-02. Research constraint: web fetch was blocked on all data sites (transfermarkt, fbref, uefa, wikipedia, club sites) and only search snippets were available. CORRECTED 2026-09-09: Iliman Ndiaye's £65m deadline-day arrival from Everton (Sky Sports) added to squad/arrivals; the rest of the summer window (per the earlier note) remains otherwise unverified. || 2026-12-07 correction: James Trafford removed from squad - joined Leeds United permanently ~2026-08-06 (https://www.leedsunited.com/en/news/james-trafford-signs-for-leeds-united).
 
 ## 2025/26 in numbers
 
@@ -46,7 +46,6 @@ Character: Abu Dhabi-backed ownership with vast resources but a decade of legal/
 | Player | Pos | Age | Nat | Contract | Role | 25/26 Apps | G | A |
 |---|---|---|---|---|---|---|---|---|
 | Gianluigi Donnarumma | GK | 27 | ITA | n/a | starter | n/a | n/a | n/a |
-| James Trafford | GK | 23 | ENG | n/a | backup | n/a | n/a | n/a |
 | Marcus Bettinelli | GK | 34 | ENG | n/a | backup | n/a | n/a | n/a |
 | Ruben Dias | CB | 29 | POR | n/a | starter | n/a | n/a | n/a |
 | Josko Gvardiol | CB | 24 | CRO | n/a | starter | n/a | n/a | n/a |
@@ -137,3 +136,4 @@ Budget: €40m · wage ceiling €6m net
 - https://sports.yahoo.com/articles/manchester-city-2026-27-premier-090500155.html
 - https://footballtoday.com/2026/08/14/manchester-city-2026-27-premier-league-preview-can-maresca-deliver-the-title/
 - https://www.skysports.com/football/news/11095/13579541/iliman-ndiaye-transfer-news-man-city-agree-lb65m-deal-for-everton-winger-as-tottenham-turn-attention-to-mykhailo-mudryk
+- https://www.leedsunited.com/en/news/james-trafford-signs-for-leeds-united

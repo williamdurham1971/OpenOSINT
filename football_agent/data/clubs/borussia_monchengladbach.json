@@ -186,24 +186,6 @@
       "injury_flag": null
     },
     {
-      "name": "Nico Elvedi",
-      "position": "CB",
-      "secondary_positions": [],
-      "age": 30,
-      "nationality": "SUI",
-      "contract_until": null,
-      "shirt_no": null,
-      "role": null,
-      "stats_2025_26": {
-        "apps": null,
-        "starts": null,
-        "minutes": null,
-        "goals": null,
-        "assists": null
-      },
-      "injury_flag": null
-    },
-    {
       "name": "Joe Scally",
       "position": "RB",
       "secondary_positions": [],
@@ -528,11 +510,12 @@
     "https://www.getfootballnewsgermany.com/2026/borussia-monchengladbach-predicted-xi-vs-werder-bremen-can-the-foals-move-off-the-bottom/",
     "https://www.bluewin.ch/en/sport/football/gladbach-pulls-off-a-surprise-in-stuttgart-li.3646797",
     "https://www.bundesliga.com/en/bundesliga/news/borussia-monchengladbach-hoffenheim-match-report-highlights-matchday-6-39634",
-    "https://www.flashscore.com/news/football-bundesliga-gladbach-leave-it-late-to-stun-dortmund-and-secure-bundesliga-survival/4hmdU5Rr/"
+    "https://www.flashscore.com/news/football-bundesliga-gladbach-leave-it-late-to-stun-dortmund-and-secure-bundesliga-survival/4hmdU5Rr/",
+    "https://www.leedsunited.com/en/news/leeds-united-sign-nico-elvedi"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low-medium",
-    "notes": "Web-search snippets only. Verified: coach change (Polanski out 13 Sep, Blessin in 22 Sep 2026, contract 2028); 0 pts after MD6; first win at Stuttgart 23 Oct; 12th in 2025/26 (bulinews/bundesliga.com preview) - points not found. Transfers partial (13 in / 13 out, only a few named); Reitz destination unknown. Squad from 5 Sep 2026 confirmed XI v Elversberg plus Bremen preview; Omlin, Elvedi, Stoger, Neuhaus, Hack presence in 2026/27 not confirmed (no departure found either). Current league position (Dec 2026) not verified - was bottom in November per getfootballnewsgermany. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable)."
+    "notes": "Web-search snippets only. Verified: coach change (Polanski out 13 Sep, Blessin in 22 Sep 2026, contract 2028); 0 pts after MD6; first win at Stuttgart 23 Oct; 12th in 2025/26 (bulinews/bundesliga.com preview) - points not found. Transfers partial (13 in / 13 out, only a few named); Reitz destination unknown. Squad from 5 Sep 2026 confirmed XI v Elversberg plus Bremen preview; Omlin, Elvedi, Stoger, Neuhaus, Hack presence in 2026/27 not confirmed (no departure found either). Current league position (Dec 2026) not verified - was bottom in November per getfootballnewsgermany. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable). || 2026-12-07 correction: Nico Elvedi removed from squad - joined Leeds United permanently 2026-08-19 (https://www.leedsunited.com/en/news/leeds-united-sign-nico-elvedi)."
   }
 }

@@ -12,8 +12,8 @@
   ],
   "preferred_foot": "right",
   "height_cm": null,
-  "current_club": "RSC Anderlecht",
-  "current_club_league": "Belgian Pro League",
+  "current_club": "Sunderland",
+  "current_club_league": "Premier League",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 6,
@@ -76,6 +76,6 @@
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26: 3 goals, 1 assist in 20 matches (search snippet, competition assumed league). Contract length not found. Not re-verified at Anderlecht after summer 2026 -> low confidence. DOB from general knowledge. Fee is researcher's estimate."
+    "notes": "2025/26: 3 goals, 1 assist in 20 matches (search snippet, competition assumed league). Contract length not found. Not re-verified at Anderlecht after summer 2026 -> low confidence. DOB from general knowledge. Fee is researcher's estimate. || 2026-12-07 correction: current_club changed from RSC Anderlecht to Sunderland - permanent transfer on 2026-02-02 (https://www.rsca.be/en/news/nilson-angulo). Other fields not re-verified."
   }
 }

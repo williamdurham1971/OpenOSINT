@@ -1,0 +1,701 @@
+{
+  "club_id": "leeds_united",
+  "name": "Leeds United FC",
+  "short_name": "Leeds",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Leeds",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Established top-flight club in its second season back: 14th in the 2025/26 Premier League (47 pts, 11-14-13) after promotion, FA Cup semi-finalist 2025/26, no European football in 2026/27. Reported 7th in the Premier League in late Nov 2026 (YEP), but one strong autumn does not justify tier 2.",
+    "sources": [
+      "https://www.leedsunited.com/en/news/2025-26-revisited-may",
+      "https://www.fourfourtwo.com/team/leeds-survived-the-drop-last-season-but-work-must-be-done-for-the-whites-to-cement-themselves-as-here-to-stay-in-the-premier-league-leeds-2026-27-season-preview"
+    ]
+  },
+  "head_coach": {
+    "name": "Daniel Farke",
+    "since": "2023-07",
+    "nationality": "GER",
+    "preferred_formation": "3-5-2",
+    "style_keywords": [
+      "3-5-2 with wing-backs (Sports Mole opening-day projection)",
+      "back-four alternative (Roundtable strongest XI)",
+      "target striker Calvert-Lewin"
+    ],
+    "notes": "Farke in charge throughout 2025/26 and in Nov 2026 press conferences (YEP). 'since' 2023-07 is general public knowledge, not re-verified in this session. Formation: Sports Mole projected a 3-5-2 for the 2026/27 opener; Roundtable's 'strongest XI' used a back four - not settled from match data."
+  },
+  "identity": {
+    "playing_style": "Pre-season previews projected a 3-5-2 with Calvert-Lewin and Okafor up front, Aaronson behind them, Ampadu and Tanaka in central midfield and Gudmundsson at left wing-back (Sports Mole); another preview built a back four of Bogle, Rodon, Muharemovic and Gudmundsson in front of Trafford (Roundtable). Detailed style metrics were not sourced.",
+    "principles": [
+      "spine rebuilt with record signings in goal and at centre-back (Trafford, Muharemovic) in summer 2026",
+      "selective recruitment - Farke quoted in an earlier window: quality has to be right, 'we won't add just a number'",
+      "stated 2026/27 aim of progress into the top half rather than survival (Sports Mole preview)"
+    ],
+    "club_character": "One-club city with a large, demanding Elland Road support; survived comfortably in the first season back (14th, eight points clear of the bottom three per FourFourTwo) and reached the FA Cup semi-final.",
+    "ownership": "49ers Enterprises (US investment group) - general public knowledge, not re-verified in this research pass",
+    "political_and_social_context": null,
+    "languages": [
+      "en",
+      "de"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: two large fees on the spine (Trafford, reported club-record GBP 40m+; Muharemovic GBP 34m), experienced low-cost additions (Wilson free, Elvedi ~GBP 7-8.5m) and deadline loans (Bard, Bahoya); funded partly by Struijk sale to Brighton and release of fringe/out-of-contract players.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 14,
+    "points": 47,
+    "played": 38,
+    "won": 11,
+    "drawn": 14,
+    "lost": 13,
+    "goals_for": 49,
+    "goals_against": 56,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": "FA Cup semi-final; League Cup second round (FourFourTwo)",
+    "top_scorer": {
+      "name": "Dominic Calvert-Lewin",
+      "goals": 15,
+      "note": "Club site clip 'all 15 of DCL's goals from 2025/26' - competition split (league vs all comps) not confirmed"
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "James Trafford",
+        "from": "Manchester City",
+        "fee_eur_m": 46,
+        "position": "GK",
+        "note": "club record; initial GBP 40m plus add-ons (Sky Sports); club site says undisclosed club-record fee; Goal reports EUR 47m. Signed ~2026-08-06, five-year deal to June 2031. fee_eur_m is the reported initial fee converted at ~1.15."
+      },
+      {
+        "name": "Tarik Muharemovic",
+        "from": "Sassuolo",
+        "fee_eur_m": 39.2,
+        "position": "CB",
+        "note": "GBP 34.1m (Sports Mole)"
+      },
+      {
+        "name": "Nico Elvedi",
+        "from": "Borussia Monchengladbach",
+        "fee_eur_m": null,
+        "position": "CB",
+        "note": "announced 2026-08-19, three-year contract; 'up to EUR 10m (GBP 8.5m)' per YEP, EUR 8m per Sofascore, GBP 6.8m per Leeds Times -> fee left null"
+      },
+      {
+        "name": "Harry Wilson",
+        "from": "Fulham",
+        "fee_eur_m": 0,
+        "position": "RW",
+        "note": "free transfer (ESPN)"
+      },
+      {
+        "name": "Michael Zetterer",
+        "from": "Eintracht Frankfurt",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "announced 2026-08-29, three-year deal, back-up to Trafford; EUR 5m (YEP) vs EUR 6m (Maxifoot) -> fee left null"
+      },
+      {
+        "name": "Melvin Bard",
+        "from": "Nice (loan)",
+        "fee_eur_m": null,
+        "position": "LB",
+        "note": "deadline-day loan"
+      },
+      {
+        "name": "Jean-Matteo Bahoya",
+        "from": "Eintracht Frankfurt (loan)",
+        "fee_eur_m": null,
+        "position": "LW"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Pascal Struijk",
+        "to": "Brighton & Hove Albion",
+        "fee_eur_m": null,
+        "position": "CB",
+        "note": "fee conflict: GBP 20m (Squawka), GBP 18m (Sports Mole), GBP 15-18m (others), undisclosed (ESPN)"
+      },
+      {
+        "name": "Illan Meslier",
+        "to": "Arsenal (free, per search summary of NBC/Leeds Times; ESPN lists 'released')",
+        "fee_eur_m": 0,
+        "position": "GK"
+      },
+      {
+        "name": "Karl Darlow",
+        "to": "Manchester United (free, contract expired)",
+        "fee_eur_m": 0,
+        "position": "GK"
+      },
+      {
+        "name": "Isaac Schmidt",
+        "to": "Young Boys",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Jack Harrison",
+        "to": "New England Revolution",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Joe Gelhardt",
+        "to": "Hull City",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Sam Byram",
+        "to": "released",
+        "fee_eur_m": 0,
+        "position": "RB"
+      },
+      {
+        "name": "Joel Piroe",
+        "to": "unverified (Sports Mole versions list Celtic and loan to West Ham)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Wilfried Gnonto",
+        "to": "Fiorentina (loan to end of 2026/27 with option to buy, 2026-09-01)",
+        "fee_eur_m": null,
+        "position": "LW",
+        "note": "loan fee ~EUR 1m and option ~GBP 18m / EUR 21m total package reported; figures conflict"
+      },
+      {
+        "name": "Lucas Perri",
+        "to": "Torino (season-long loan)",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "per Yorkshire Evening Post / Yorkshire Post, late Aug 2026"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "James Trafford",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "ENG",
+      "contract_until": "2031-06",
+      "shirt_no": 1,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Michael Zetterer",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "GER",
+      "contract_until": "2029-06",
+      "shirt_no": 16,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alex Cairns",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 33,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 21,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jayden Bogle",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "James Justin",
+      "position": "RB",
+      "secondary_positions": [
+        "LB",
+        "CB"
+      ],
+      "age": 28,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 24,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gabriel Gudmundsson",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": 3,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Melvin Bard",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 26,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joe Rodon",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "WAL",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "returned from injury to the bench in late Nov 2026 (YEP)"
+    },
+    {
+      "name": "Jaka Bijol",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "SVN",
+      "contract_until": null,
+      "shirt_no": 15,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tarik Muharemovic",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "BIH",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nico Elvedi",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "SUI",
+      "contract_until": "2029-06",
+      "shirt_no": 30,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ethan Ampadu",
+      "position": "DM",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": 26,
+      "nationality": "WAL",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ilia Gruev",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "BUL",
+      "contract_until": null,
+      "shirt_no": 44,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Anton Stach",
+      "position": "CM",
+      "secondary_positions": [
+        "DM"
+      ],
+      "age": 28,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "broken toe in autumn 2026; back in full training during Nov 2026 international break (YEP)"
+    },
+    {
+      "name": "Ao Tanaka",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "JPN",
+      "contract_until": null,
+      "shirt_no": 22,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sean Longstaff",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Brenden Aaronson",
+      "position": "AM",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "USA",
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Harry Wilson",
+      "position": "RW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 29,
+      "nationality": "WAL",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daniel James",
+      "position": "RW",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 29,
+      "nationality": "WAL",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Noah Okafor",
+      "position": "LW",
+      "secondary_positions": [
+        "ST"
+      ],
+      "age": 26,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jean-Matteo Bahoya",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 23,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dominic Calvert-Lewin",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": 15,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lukas Nmecha",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 14,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Proven Premier League goalscorer in Calvert-Lewin (15 goals in 2025/26 per club site)",
+    "Deep centre-back group after summer 2026 (Rodon, Bijol, Muharemovic, Elvedi, with Ampadu able to drop in)",
+    "Goalkeeping upgraded with club-record signing Trafford",
+    "Squad reported fully fit for two consecutive weeks in late Nov 2026 and 7th in the table after a 4-1 win at Chelsea (YEP)",
+    "Stable head coach with a settled core from the promotion and survival seasons"
+  ],
+  "weaknesses": [
+    "Negative goal difference in 2025/26 (49-56) and 14 draws - struggled to turn draws into wins",
+    "Heavy reliance on Calvert-Lewin for goals; cover is Nmecha only (Piroe status unverified)",
+    "No individual assist leader identifiable from sources; earlier-window reporting flagged a creativity gap at No 10",
+    "Two wide players (Bard, Bahoya) are loans, so depth is not owned"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "medium",
+      "profile": "mobile second striker able to rotate with Calvert-Lewin, 21-26",
+      "reason": "Calvert-Lewin carried the scoring load in 2025/26; coverage of earlier windows said cover at No 9 'feels equally important'. No sourced statement for the January 2027 window.",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "AM",
+      "priority": "medium",
+      "profile": "creative No 10 / right-sided playmaker, 21-26",
+      "reason": "Reporting from the 2025/26 windows named a right winger and a No 10 as Farke's recurring wishes; Wilson (free) partly addressed it. Evidence is from earlier windows, not January 2027.",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.nbcsports.com/soccer/news/who-is-in-the-2026-27-premier-league-teams-tables-storylines",
+    "https://www.leedsunited.com/en/news/2026-27-squad-numbers-announced",
+    "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season",
+    "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-squad-numbers-james-trafford-tarik-muharemovic-harry-wilson-nico-elvedi-8933967",
+    "https://www.leedsunited.com/en/news/2025-26-revisited-may",
+    "https://www.legz.com.au/epl/teams/leeds-united/draw?season=2025-26",
+    "https://www.sportsmole.co.uk/football/Premier-League/2025-26/table.html",
+    "https://www.fourfourtwo.com/team/leeds-survived-the-drop-last-season-but-work-must-be-done-for-the-whites-to-cement-themselves-as-here-to-stay-in-the-premier-league-leeds-2026-27-season-preview",
+    "https://www.leedsunited.com/en/news/summer-2026-leeds-united-transfers-ins-and-outs",
+    "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/feature/leeds-united-summer-transfers-all-confirmed-ins-and-outs-for-2026_599328.html",
+    "https://www.squawka.com/en/?p=1480089",
+    "https://africa.espn.com/football/story/_/id/48955344/premier-league-2026-summer-transfers-all-confirmed-ins-outs-every-club",
+    "https://leedstimes.co.uk/sports/leeds-united/leeds-united-complete-major-summer-transfers-ahead-of-2026-season-leeds-2026/",
+    "https://www.footballfancast.com/leeds-transfers-signings/",
+    "https://www.sportsmole.co.uk/football/leeds-united/feature/leeds-united-2026-27-premier-league-preview-prediction-fixtures-squad-depth-chart_603183.html",
+    "https://roundtable.io/sports/soccer/premier-league/leeds-united/news/daniel-farkes-strongest-leeds-united-xi-if-james-trafford-completes-transfer",
+    "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-coventry-city-joe-rodon-anton-stach-noah-okafor-9373306",
+    "https://www.vavel.com/en/data/leeds-united/squad/",
+    "https://www.leedsunited.com/en/news/wilfried-gnonto-joins-acf-fiorentina-on-loan",
+    "https://www.acffiorentina.com/en/news/gnonto-01-09-2026",
+    "https://www.leedsunited.com/en/news/james-trafford-signs-for-leeds-united",
+    "https://www.skysports.com/football/news/11661/13567585/leeds-united-transfer-news-james-trafford-agrees-deal-for-club-record-move-from-man-city",
+    "https://www.leedsunited.com/en/news/leeds-united-sign-nico-elvedi",
+    "https://www.leedsunited.com/en/news/michael-zetterer-joins-leeds-united",
+    "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-michael-zetterer-eintracht-frankfurt-lucas-perri-torino-8948731"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only (page fetches to club/Sports Mole sites blocked in this session). Verified by 2+ sources: 14th, 47 pts, 49-56; W-D-L 11-14-13 from one fixtures page (another snippet said 14 losses, which does not sum to 38 with 47 pts - 11-14-13 does). Calvert-Lewin 15 goals from club-site clip title; league/all-comps split unconfirmed; top assister not found -> null. Squad and shirt numbers from the club's 2026/27 squad-number announcement plus the Premier League roundup (Zetterer 16, Bahoya 23, Bard 26 - later arrivals). Conflict: club list had Lucas Perri at 23, Premier League roundup gives 23 to Bahoya -> Perri excluded: loaned to Torino for 2026/27 (YEP/Yorkshire Post). Gnonto was on the club number list (29) but joined Fiorentina on loan with an option to buy on 2026-09-01 (leedsunited.com, acffiorentina.com) -> REMOVED from squad, listed under departures. Joel Piroe not on the number list; destination reported inconsistently -> listed under departures as unverified. Mateo Joseph reported out with a knee injury in Nov 2026 but not on the number list -> excluded. Academy numbers (Chambers 42, Chadwick 47, Mahady 48, Ombang 49, Cresswell 50, Lienou 65, Mills 72) omitted - positions/ages not sourced. Transfer fees converted GBP->EUR at ~1.15; conflicting fees set to null with both figures in the note; net spend null. A stray snippet attributing the GBP 116m Elliot Anderson sale to Leeds is an ESPN list-parsing error (he was a Nottingham Forest player) and was ignored. Ages computed from publicly known birth dates as of 2026-12-07 (not re-verified per player; Vavel shows Daniel James as 28, computed 29); nationality = national team. Roles left null except where evident (Trafford record signing, Calvert-Lewin top scorer). Positions from general knowledge of the players plus source groupings. Head-coach start date, ownership: general knowledge, not re-verified. Contracts, per-player 2025/26 stats, xG, possession, benchmarks: not sourced -> null. Positional needs rest on earlier-window reporting; no January 2027 source found; budgets are estimates. No injury update dated December 2026 found. || VERIFICATION PASS 2026-12-07 (fresh web-search snippets): Farke confirmed as head coach in 2026/27 coverage (FourFourTwo, Sky); 14th/47 pts/11-14-13 re-confirmed (club site, FotMob, StatMuse); Trafford, Elvedi, Zetterer arrivals confirmed by club-site announcements; Gnonto removed (Fiorentina loan); Perri loan to Torino added. Squad now 23."
+  }
+}

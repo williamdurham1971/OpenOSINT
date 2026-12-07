@@ -2,7 +2,7 @@
 
 **Bundesliga (GER) · UCL 2026/27'de değil · Tier 3 · Coach: Alexander Blessin · System: n/a**  
 Data confidence: `low-medium` · as of 2026-12-07
-> Web-search snippets only. Verified: coach change (Polanski out 13 Sep, Blessin in 22 Sep 2026, contract 2028); 0 pts after MD6; first win at Stuttgart 23 Oct; 12th in 2025/26 (bulinews/bundesliga.com preview) - points not found. Transfers partial (13 in / 13 out, only a few named); Reitz destination unknown. Squad from 5 Sep 2026 confirmed XI v Elversberg plus Bremen preview; Omlin, Elvedi, Stoger, Neuhaus, Hack presence in 2026/27 not confirmed (no departure found either). Current league position (Dec 2026) not verified - was bottom in November per getfootballnewsgermany. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable).
+> Web-search snippets only. Verified: coach change (Polanski out 13 Sep, Blessin in 22 Sep 2026, contract 2028); 0 pts after MD6; first win at Stuttgart 23 Oct; 12th in 2025/26 (bulinews/bundesliga.com preview) - points not found. Transfers partial (13 in / 13 out, only a few named); Reitz destination unknown. Squad from 5 Sep 2026 confirmed XI v Elversberg plus Bremen preview; Omlin, Elvedi, Stoger, Neuhaus, Hack presence in 2026/27 not confirmed (no departure found either). Current league position (Dec 2026) not verified - was bottom in November per getfootballnewsgermany. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable). || 2026-12-07 correction: Nico Elvedi removed from squad - joined Leeds United permanently 2026-08-19 (https://www.leedsunited.com/en/news/leeds-united-sign-nico-elvedi).
 
 ## 2025/26 in numbers
 
@@ -50,7 +50,6 @@ Character: Traditional giant (five-time German champion) with large, demanding f
 | Jonas Omlin | GK | 32 | SUI | n/a | n/a | n/a | n/a | n/a |
 | Kevin Diks | CB | 30 | NED | n/a | starter | n/a | n/a | n/a |
 | Ko Itakura | CB | 29 | JPN | n/a | starter | n/a | n/a | n/a |
-| Nico Elvedi | CB | 30 | SUI | n/a | n/a | n/a | n/a | n/a |
 | Joe Scally | RB | 23 | USA | n/a | starter | n/a | n/a | n/a |
 | Lukas Ullrich | LB | 22 | GER | n/a | starter | n/a | n/a | n/a |
 | Fabio Chiarodia | CB | 21 | GER | 2028 | n/a | n/a | n/a | n/a |
@@ -122,3 +121,4 @@ Budget: €6m · wage ceiling €n/am net
 - https://www.bluewin.ch/en/sport/football/gladbach-pulls-off-a-surprise-in-stuttgart-li.3646797
 - https://www.bundesliga.com/en/bundesliga/news/borussia-monchengladbach-hoffenheim-match-report-highlights-matchday-6-39634
 - https://www.flashscore.com/news/football-bundesliga-gladbach-leave-it-late-to-stun-dortmund-and-secure-bundesliga-survival/4hmdU5Rr/
+- https://www.leedsunited.com/en/news/leeds-united-sign-nico-elvedi

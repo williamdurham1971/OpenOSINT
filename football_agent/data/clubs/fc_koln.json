@@ -1,0 +1,861 @@
+{
+  "club_id": "fc_koln",
+  "name": "1. FC Köln",
+  "short_name": "Köln",
+  "country": "GER",
+  "league": "Bundesliga",
+  "city": "Cologne",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Finished 14th of 18 in the 2025/26 Bundesliga (first season back after promotion; Wikipedia club page via search snippet); no European football in 2026/27; 15th after matchday 9 of 2026/27 (news.de). Established large-membership club but currently a lower-mid-table / relegation-risk side. Coefficient and revenue rank not verified.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln",
+      "https://www.news.de/sport/860204392/1-fc-koeln-gegen-fc-bayern-muenchen-am-20-11-2026-spielplan-fuer-naechste-spiele/1/"
+    ]
+  },
+  "competitions_2026_27": [
+    "Bundesliga",
+    "DFB-Pokal"
+  ],
+  "head_coach": {
+    "name": "René Wagner",
+    "since": "2026-03",
+    "nationality": null,
+    "preferred_formation": "4-2-3-1",
+    "style_keywords": [
+      "4-2-3-1 or flat 4-4-2 (season previews)",
+      "wide attackers El Mala / Thielmann / Maina",
+      "single striker Ache"
+    ],
+    "notes": "DFB Datencenter: Wagner took over on 2026-03-23 after Lukas Kwasniok (until 2026-03-22). Bundesliga.com Teamcheck and the Bulinews/Yahoo 2026/27 preview name him as coach for 2026/27; contract length not sourced. Nationality not sourced -> null."
+  },
+  "identity": {
+    "playing_style": "Season previews expect a 4-2-3-1 (Bundesliga.com Teamcheck) or a flat 4-4-2/4-2-3-1 (Bulinews) under Wagner, with Schwäbe in goal, a double pivot around Tom Krauß and the attack built around Saïd El Mala from the left with Ragnar Ache as the striker. Detailed style metrics (possession, pressing) were not sourced.",
+    "principles": [
+      "attack built around academy-developed Saïd El Mala (13 league goals 2025/26 per FotMob)",
+      "low-fee and free-transfer recruitment (Lochoshvili EUR 4.9m, Krauß EUR 3.5m, Mensah free)",
+      "loans from bigger clubs to add quality (Sosa, Moore, Dallinga reported)",
+      "teenage prospects with resale upside (Heskey 18, Gil Neves 18)"
+    ],
+    "club_character": "Traditional big-city club with a very large membership and fan base; promoted in 2025 and finished 14th in 2025/26; coaching change in March 2026 (Kwasniok -> Wagner). Pressure level and media environment described from general public knowledge, not re-verified in this pass.",
+    "ownership": "member-owned (e.V.-controlled, 50+1) - general public knowledge, not re-verified in this research pass",
+    "political_and_social_context": null,
+    "languages": [
+      "de",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: reported spending of about EUR 25.65m against about EUR 18m income (neunzigplus.de); main sale Jakub Kaminski to Benfica for EUR 17m plus resale share (come-on-fc.com); several contract expiries (Heintz, Huseinbasic).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 14,
+    "points": 32,
+    "played": 34,
+    "won": 7,
+    "drawn": 11,
+    "lost": 16,
+    "goals_for": 49,
+    "goals_against": 63,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UEFA competition in 2025/26",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Saïd El Mala",
+      "goals": 13
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "current_season_2026_27": {
+    "league_position": 15,
+    "as_of_matchday": 9,
+    "points": null,
+    "notes": "15th after matchday 9, level on points with FC Augsburg (news.de, before the 2026-11-20 game at Bayern, which ended 1-1). An earlier start-check reported 4 points and 9 goals conceded after 4 games. Result of Augsburg v Köln (2026-12-05, matchday 12) not found."
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Jakub Kaminski",
+        "from": "VfL Wolfsburg (purchase option after loan, per neunzigplus.de; sold on in the same window)",
+        "fee_eur_m": 5.5,
+        "position": "LW"
+      },
+      {
+        "name": "Jahmai Simpson-Pusey",
+        "from": "Manchester City (permanent after loan since January 2026; fee per 90min)",
+        "fee_eur_m": 6.0,
+        "position": "CB"
+      },
+      {
+        "name": "Luka Lochoshvili",
+        "from": "1. FC Nürnberg",
+        "fee_eur_m": 4.9,
+        "position": "CB"
+      },
+      {
+        "name": "Tom Krauß",
+        "from": "1. FSV Mainz 05 (made permanent)",
+        "fee_eur_m": 3.5,
+        "position": "DM"
+      },
+      {
+        "name": "Reigan Heskey",
+        "from": "Manchester City",
+        "fee_eur_m": 2.0,
+        "position": "LW"
+      },
+      {
+        "name": "Gideon Mensah",
+        "from": "AJ Auxerre (free transfer, contract to June 2028)",
+        "fee_eur_m": 0,
+        "position": "LB"
+      },
+      {
+        "name": "Gil Neves",
+        "from": "Benfica U23 (fee undisclosed)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Paul Okon-Engstler",
+        "from": "Sydney FC (fee not sourced)",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Borna Sosa",
+        "from": "Crystal Palace (loan until 2027-06-30; no purchase option per Sky/ntv)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Mikey Moore",
+        "from": "Tottenham Hotspur (one-year loan, no purchase option per 90min)",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Ellyes Skhiri",
+        "from": "Eintracht Frankfurt (return confirmed by bundesliga.com; terms not sourced)",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Thijs Dallinga",
+        "from": "Bologna (season loan, confirmed by fc.de; purchase option reported by Sky only)",
+        "fee_eur_m": null,
+        "position": "ST"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Jakub Kaminski",
+        "to": "Benfica",
+        "fee_eur_m": 17.0,
+        "position": "LW"
+      },
+      {
+        "name": "Eric Martel",
+        "to": "1. FSV Mainz 05 (fee not clearly sourced)",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Denis Huseinbasic",
+        "to": "Sporting Braga (free)",
+        "fee_eur_m": 0,
+        "position": "CM"
+      },
+      {
+        "name": "Dominique Heintz",
+        "to": "Fortuna Düsseldorf (contract expired)",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "Cenk Özkacar",
+        "to": "Valencia (reported; structure not sourced)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Kristoffer Lund",
+        "to": "Palermo (reported; structure not sourced)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Felipe Chávez",
+        "to": "Bayern Munich (loan return)",
+        "fee_eur_m": null,
+        "position": "AM"
+      },
+      {
+        "name": "Luca Kilian",
+        "to": "without club (reported)",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": 7.65,
+    "net_spend_note": "Derived from neunzigplus.de reported totals (EUR 25.65m spent, EUR 18m received); individual fees listed above do not sum exactly to those totals."
+  },
+  "squad": [
+    {
+      "name": "Marvin Schwäbe",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ron-Robert Zieler",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 37,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 20,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Martin James",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 21,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Matthias Köbbing",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 44,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Joël Schmied",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": 2,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Julian Pauli",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 3,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Timo Hübers",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jahmai Simpson-Pusey",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 22,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luka Lochoshvili",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GEO",
+      "contract_until": null,
+      "shirt_no": 24,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rav van den Berg",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": 33,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gideon Mensah",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GHA",
+      "contract_until": 2028,
+      "shirt_no": 14,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Borna Sosa",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "CRO",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alessio Castro-Montes",
+      "position": "RB",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 29,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Sebastian Sebulonsen",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "NOR",
+      "contract_until": 2028,
+      "shirt_no": 28,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Tom Krauß",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 25,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Paul Okon-Engstler",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "AUS",
+      "contract_until": null,
+      "shirt_no": 23,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ellyes Skhiri",
+      "position": "DM",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "TUN",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Isak Jóhannesson",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 23,
+      "nationality": "ISL",
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Fayssal Harchaoui",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 34,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gil Neves",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 18,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luca Waldschmidt",
+      "position": "AM",
+      "secondary_positions": [
+        "ST"
+      ],
+      "age": 30,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Saïd El Mala",
+      "position": "LW",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 20,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 13,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Reigan Heskey",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 18,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Mikey Moore",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 19,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Linton Maina",
+      "position": "RW",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 27,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 37,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jan Thielmann",
+      "position": "RW",
+      "secondary_positions": [
+        "RB"
+      ],
+      "age": 24,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 29,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ragnar Ache",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marius Bülter",
+      "position": "ST",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 33,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 30,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thijs Dallinga",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Malek El Mala",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Saïd El Mala: 13 league goals and 17 goal involvements in 2025/26 (FotMob) and retained after Dortmund reportedly withdrew from talks",
+    "Experienced goalkeeper pairing (Schwäbe, Zieler)",
+    "Rebuilt back line with Lochoshvili, Simpson-Pusey (made permanent), Mensah and loanee Sosa",
+    "Numerous wide-attack options (El Mala, Maina, Thielmann, Heskey, Moore)",
+    "Drew 1-1 away at Bayern Munich on 2026-11-20"
+  ],
+  "weaknesses": [
+    "Conceded 63 goals in 34 league games in 2025/26 (derived from matchday-33 table plus 1-5 final-day loss) and 9 in the first 4 games of 2026/27",
+    "15th after matchday 9 of 2026/27 - relegation-zone risk",
+    "Lost Kaminski (7 league goals in 2025/26) and midfielders Martel and Huseinbasic in one window",
+    "Transfer deficit two summers running with limited sale income (come-on-fc.com)",
+    "Reliance on loans (Sosa, Moore, Dallinga) limits squad value retention"
+  ],
+  "positional_needs": [
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box / ball-progressing midfielder, 22-27",
+      "reason": "Martel (Mainz) and Huseinbasic (Braga) both left in summer 2026; replacements are Okon-Engstler, 18-year-old Gil Neves and 31-year-old Skhiri. Inference from squad composition, no sourced club statement.",
+      "budget_eur_m": 5,
+      "budget_note": "estimate, not sourced - in line with the club's summer 2026 fees (EUR 2-6m per signing)",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "CB",
+      "priority": "medium",
+      "profile": "quick, defensively dominant centre-back, 23-28",
+      "reason": "63 league goals conceded in 2025/26 and a poor defensive start to 2026/27 despite the summer rebuild. Inference, no sourced club statement.",
+      "budget_eur_m": 5,
+      "budget_note": "estimate, not sourced - in line with Lochoshvili (EUR 4.9m) / Simpson-Pusey (EUR 6m)",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "ST",
+      "priority": "low",
+      "profile": "permanent goalscoring striker, 22-27",
+      "reason": "Dallinga is reported as a loan and Bülter is 33; Ache (7 league goals 2025/26) is the only established permanent striker. Inference.",
+      "budget_eur_m": 6,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/1-fc-koeln",
+    "https://datencenter.dfb.de/competitions/bundesliga/seasons/2025-2026/teams/1-fc-koeln",
+    "https://datencenter.dfb.de/competitions/dfb-pokal/seasons/2026-27/teams/1-fc-koeln",
+    "https://www.bundesliga.com/de/bundesliga/news/teamcheck-saisonvorschau-2026-27-1-fc-koln-el-mala-38615",
+    "https://bulinews.com/1-koln-2026/27-season-preview-transfers-pre-season-predicted-lineup-and-predictions",
+    "https://sports.yahoo.com/articles/1-fc-koln-2026-27-100000318.html",
+    "https://de.wikipedia.org/wiki/1._FC_K%C3%B6ln/Saison_2026/27",
+    "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln",
+    "https://www.tntsports.co.uk/football/bundesliga/2025-2026/live-1.-fc-koeln-1.-fc-heidenheim_mtc1609109/live-table.shtml",
+    "https://fc.de/en/news/all-news/beaten-by-bayern",
+    "https://www.fotmob.com/teams/8722/overview/koln",
+    "https://www.sportschau.de/fussball/bundesliga/die-transfers-fc-koeln-zur-saison-2026-27,wechselboerse-fc-koeln-saison-26-27-100.html",
+    "https://neunzigplus.de/bundesliga/1-fc-koeln-transferbilanz-2026-2565-mio-ausgaben-18-mio-einnahmen-alle-zugaenge-abgaenge-und-die-prognose/",
+    "https://come-on-fc.com/profis/1-fc-koeln-2026-acht-abgaenge-wenig-einnahmen-was-nun/",
+    "https://www.90min.de/das-grosse-transfer-zeugnis-2026-27-fur-den-1-fc-koln",
+    "https://www.ligainsider.de/gideon-mensah_16759/fix-koeln-verpflichtet-gideon-mensah-414950/",
+    "https://www.sport.de/fussball/te9/1-fc-koeln/transfers/",
+    "https://www.news.de/sport/860204392/1-fc-koeln-gegen-fc-bayern-muenchen-am-20-11-2026-spielplan-fuer-naechste-spiele/1/",
+    "https://www.news.de/sport/860207410/fc-bayern-muenchen-ergebnis-aktuell-1-1-gegen-1-fc-koeln-tabelle-und-statistik/1/",
+    "https://www.fussballnationalmannschaft.net/bundesliga-start-check-2026-27-alle-18-teams-im-ueberblick-123303097.html",
+    "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma11200871/bayern-muenchen_1-fc-koeln/blitztabelle",
+    "https://bundesliga.com/en/bundesliga/news/cologne-2026-27-season-preview-said-el-mala-rene-wagner-relegation-battle-38830",
+    "https://fc.de/en/news/all-news/fc-sign-thijs-dallinga-on-loan",
+    "https://www.bundesliga.com/de/bundesliga/news/1-fc-koln-ellyes-skhiri-transfer-wechsel-eintracht-frankfurt-38725"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only (page fetches blocked). 2026/27 Bundesliga membership confirmed by DFB Datencenter squad page and the matchday-13 fixture Köln v RB Leipzig. 2025/26: 14th place per Wikipedia snippet; W/D/L 7-11-16, 49:63 goals and 32 points are DERIVED from a matchday-33 table snapshot (7-11-15, 48:58, 32 pts) plus the 1-5 final-day defeat at Bayern, cross-checked with bundesliga.com's 49 season goals - not read from a final table. El Mala 13 league goals per FotMob (an older snapshot showed 11). DFB-Pokal 2025/26 result not sourced -> null. Squad: shirt numbers and squad membership from the DFB Datencenter 2026/27 Bundesliga list; Sosa, Moore, Skhiri and Dallinga are NOT in that snippet but are listed as arrivals by Sportschau/sport.de and in the DFB-Pokal squad list, so they are included without shirt numbers (loan vs permanent status partly conflicting). Excluded as ambiguous: Youssoupha Niang (DFB lists him, Wikipedia lists him as departed to St. Pauli), Rasmus Carstensen and Jusuf Gazibegovic (appear in transfer tables with unclear direction), Fynn Schenten, Jonathan Friemel. Positions are schema-code mappings from DFB line groups, predicted line-ups and general knowledge; DFB lists Sebulonsen and Castro-Montes outside defence. Malek El Mala's exact position is unverified (DFB: attack). Ages computed from publicly known birth dates (not re-verified per player; null where unsure); Heskey/Neves ages from the Bulinews preview. Roles only where a predicted XI supports them. Coach nationality, contracts (except Mensah, Sebulonsen), per-player stats, xG and possession not sourced -> null. Need budgets are estimates. current_season_2026_27 is an extra informational block. || VERIFICATION PASS 2026-12-07 (fresh web-search snippets): 2025/26 final table now read directly: Sportschau matchday-34 table gives 14th, 32 pts, 7-11-16, 49:63 (supersedes the 'derived' caveat above); Bayern 5-1 Köln on 2026-05-16. René Wagner confirmed as 2026/27 coach by the bundesliga.com season preview, which also says Saïd El Mala signed a new contract in summer 2026. Dallinga/Moore/Sosa loans and Skhiri return confirmed. Result of Augsburg v Köln (2026-12-05) still not found."
+  }
+}

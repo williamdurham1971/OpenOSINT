@@ -2,7 +2,7 @@
 
 **Bundesliga (GER) · UCL 2026/27'de değil · Tier 2 · Coach: Adi Hutter · System: n/a**  
 Data confidence: `low-medium` · as of 2026-12-07
-> Web-search snippets only. Verified: 8th place 2025/26 (ESPN) - points not found; Burkardt 11 goals top scorer (ESPN); Hutter second spell (bundesliga.com); no European football 2026/27. Arrivals from FotMob snippet ('and 7 more' unlisted); fees for arrivals not found. Departures/fees from 90min transfer report and hessenschau. Squad is a compilation of 2026/27 match/ticker mentions plus players not reported as leaving (Zetterer, Kaua Santos, Theate, Knauff, Doan, Chaibi, Gotze - Gotze contract to 2028 per 90min) - their presence in the 2026/27 squad is NOT individually confirmed. Roles assigned only for players named in 2026/27 match reports; others null. Hutter's formation not sourced. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable).
+> Web-search snippets only. Verified: 8th place 2025/26 (ESPN) - points not found; Burkardt 11 goals top scorer (ESPN); Hutter second spell (bundesliga.com); no European football 2026/27. Arrivals from FotMob snippet ('and 7 more' unlisted); fees for arrivals not found. Departures/fees from 90min transfer report and hessenschau. Squad is a compilation of 2026/27 match/ticker mentions plus players not reported as leaving (Zetterer, Kaua Santos, Theate, Knauff, Doan, Chaibi, Gotze - Gotze contract to 2028 per 90min) - their presence in the 2026/27 squad is NOT individually confirmed. Roles assigned only for players named in 2026/27 match reports; others null. Hutter's formation not sourced. Player ages are as of Dec 2026 computed from publicly known birth years (compiler reference knowledge, not re-verified against a source in this run) - treat as +/-1 year; ages null where unknown. Per-player 2025/26 stats, contracts and shirt numbers null unless stated. Positional-need budgets are compiler estimates, not sourced. Position benchmarks null (no per-90 data reachable). || 2026-12-07 correction: Michael Zetterer removed from squad - joined Leeds United permanently 2026-08-29 (https://www.leedsunited.com/en/news/michael-zetterer-joins-leeds-united).
 
 ## 2025/26 in numbers
 
@@ -54,7 +54,6 @@ Character: Large, intense fanbase; European pedigree (2022 Europa League winners
 |---|---|---|---|---|---|---|---|---|
 | Noah Atubolu | GK | 24 | GER | n/a | starter | n/a | n/a | n/a |
 | Kaua Santos | GK | 23 | BRA | n/a | n/a | n/a | n/a | n/a |
-| Michael Zetterer | GK | 31 | GER | n/a | n/a | n/a | n/a | n/a |
 | Robin Koch | CB | 30 | GER | n/a | starter | n/a | n/a | n/a |
 | Lilian Brassier | CB | 27 | FRA | n/a | starter | n/a | n/a | n/a |
 | Arthur Theate | CB | 26 | BEL | n/a | rotation | n/a | n/a | n/a |
@@ -137,3 +136,4 @@ Budget: €8m · wage ceiling €n/am net
 - https://www.getfootballnewsgermany.com/2026/can-adi-hutter-new-look-frankfurt-challenge-bundesliga-elite/
 - https://www.footlive.com/score/eintracht-frankfurt-vs-freiburg-2026-09-19/
 - https://www.90min.de/neue-uefa-klubrangliste-bundesliga-klar-die-dritte-kraft
+- https://www.leedsunited.com/en/news/michael-zetterer-joins-leeds-united

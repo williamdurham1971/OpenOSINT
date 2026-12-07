@@ -1,0 +1,725 @@
+{
+  "club_id": "sunderland",
+  "name": "Sunderland AFC",
+  "short_name": "Sunderland",
+  "country": "ENG",
+  "league": "Premier League",
+  "city": "Sunderland",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "Promoted in 2025, finished 7th in the 2025/26 Premier League (54 pts) and qualified for the 2026/27 UEFA Europa League - first European football in over 50 years (Flashscore). One strong season and a small UEFA coefficient: tier 3, not tier 2. Opta's xG model had them in the bottom three for 2025/26 (The Analyst).",
+    "sources": [
+      "https://www.flashscore.com/news/football-premier-league-how-sunderland-secured-european-football-for-the-first-time-in-over-50-years/jaUU2KEE/",
+      "https://theanalyst.com/articles/premier-league-2025-26-one-of-most-competitive-seasons-ever-stats"
+    ]
+  },
+  "head_coach": {
+    "name": "Regis Le Bris",
+    "since": "2024-07",
+    "nationality": "FRA",
+    "preferred_formation": "4-3-3",
+    "style_keywords": [
+      "4-3-3 / 4-2-3-1",
+      "switched to 4-4-2 in the 2025 play-offs",
+      "midfield built around Xhaka, Sadiki, Diarra, Le Fee"
+    ],
+    "notes": "Listed as coach on UEFA's 2026/27 Europa League squad page and in Dec 2026 team news. 'since' is general public knowledge (appointed summer 2024), not re-verified in this session. Formations per pre-season preview coverage."
+  },
+  "identity": {
+    "playing_style": "Previews describe Le Bris primarily using a 4-3-3 or 4-2-3-1, having also shifted to a 4-4-2 in the play-offs. In 2025/26 the side out-performed its underlying numbers: 7th with 42 goals scored and 48 conceded, while The Analyst's xG model placed it in the bottom three. Le Bris has described his four central midfielders as 'designed to play together' (Vavel, Mar 2026).",
+    "principles": [
+      "young, high-resale recruitment mainly from France/Belgium (Fofana 21, Methalie, Ahoka, Talbi, Diarra, Sadiki)",
+      "experienced leaders added around the youth (Xhaka, Meunier, Reinildo)",
+      "sells developed players (Mayenda to Rennes, summer 2026)"
+    ],
+    "club_character": "Large one-club-city fanbase at the Stadium of Light; back in the top flight since 2025 and in Europe for the first time in over 50 years; Tyne-Wear derby rivalry with Newcastle.",
+    "ownership": "Private - majority owner Kyril Louis-Dreyfus (general public knowledge, not re-verified in this research pass)",
+    "political_and_social_context": null,
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Data-led, youth and resale oriented under sporting director Kristjaan Speakman; summer 2026 reported at ~GBP 64m on six signings (Squawka) after ~GBP 162m in summer 2025 (Sports Mole).",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 7,
+    "points": 54,
+    "played": 38,
+    "won": 14,
+    "drawn": 12,
+    "lost": 12,
+    "goals_for": 42,
+    "goals_against": 48,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": null,
+    "domestic_cup": "FA Cup fifth round; League Cup second round (FourFourTwo)",
+    "top_scorer": {
+      "name": "Brian Brobbey",
+      "goals": 7,
+      "note": "club-high 7 Premier League goals, 1 assist in 31 apps (FourFourTwo/bet365)"
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Malick Fofana",
+        "from": "Lyon",
+        "fee_eur_m": 29.6,
+        "position": "LW",
+        "note": "club record; GBP 25.7m rising to GBP 30m (11v11); Squawka GBP 26m"
+      },
+      {
+        "name": "Dayann Methalie",
+        "from": "Toulouse",
+        "fee_eur_m": 27.6,
+        "position": "LB",
+        "note": "GBP 24m, up to GBP 25.7m (11v11)"
+      },
+      {
+        "name": "Jules Ahoka",
+        "from": "Royal Antwerp",
+        "fee_eur_m": 9.9,
+        "position": "CM",
+        "note": "reported GBP 8.6m (Squawka)"
+      },
+      {
+        "name": "Thomas Meunier",
+        "from": "Lille",
+        "fee_eur_m": 0,
+        "position": "RB",
+        "note": "free transfer"
+      },
+      {
+        "name": "Kevin Danso",
+        "from": "Tottenham Hotspur (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Eliezer Mayenda",
+        "to": "Rennes",
+        "fee_eur_m": null,
+        "position": "ST",
+        "note": "GBP 19m per Squawka; undisclosed per 11v11"
+      },
+      {
+        "name": "Dan Neil",
+        "to": "Rangers",
+        "fee_eur_m": 0,
+        "position": "CM",
+        "note": "free"
+      },
+      {
+        "name": "Luis Semedo",
+        "to": "Clermont Foot",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Timothee Pembele",
+        "to": "Le Havre",
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Anthony Patterson",
+        "to": "Wrexham",
+        "fee_eur_m": null,
+        "position": "GK",
+        "note": "per starting11 squad page"
+      },
+      {
+        "name": "Bertrand Traore",
+        "to": "Wolverhampton Wanderers",
+        "fee_eur_m": null,
+        "position": "RW",
+        "note": "per starting11; Sports Mole listed him as a free-agent departure"
+      },
+      {
+        "name": "Milan Aleksic",
+        "to": "Partizan Belgrade (loan)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Simon Adingra",
+        "to": "Ajax (season-long loan with option to buy)",
+        "fee_eur_m": null,
+        "position": "LW",
+        "note": "beIN Sports 2026-09-02: loan fee ~EUR 3.8m, option ~EUR 15.9m; no club statement read"
+      }
+    ],
+    "net_spend_eur_m": null,
+    "note": "Nilson Angulo is NOT a summer-2026 arrival: he joined from Anderlecht on 2026-02-02 (winter window; rsca.be, Sky). Fee reported EUR 17.3m (Soccerway) to ~EUR 20m (Sporza)."
+  },
+  "squad": [
+    {
+      "name": "Robin Roefs",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": 22,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Melker Ellborg",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "SWE",
+      "contract_until": null,
+      "shirt_no": 31,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Simon Moore",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 36,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 21,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kevin Danso",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "AUT",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Daniel Ballard",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 27,
+      "nationality": "NIR",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "injured; expected back in training mid-Dec 2026, available late Dec/early Jan (Le Bris)"
+    },
+    {
+      "name": "Omar Alderete",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "PAR",
+      "contract_until": null,
+      "shirt_no": 15,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luke O'Nien",
+      "position": "CB",
+      "secondary_positions": [
+        "CM",
+        "RB"
+      ],
+      "age": 32,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 13,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nordi Mukiele",
+      "position": "RB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": 29,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 20,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Trai Hume",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "NIR",
+      "contract_until": null,
+      "shirt_no": 32,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thomas Meunier",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": 12,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Reinildo Mandava",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 32,
+      "nationality": "MOZ",
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Dayann Methalie",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Granit Xhaka",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 34,
+      "nationality": "SUI",
+      "contract_until": null,
+      "shirt_no": 34,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "calf problem, 'spell out' reported autumn 2026; missed Europa League game v Jagiellonia - current status unverified"
+    },
+    {
+      "name": "Noah Sadiki",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 21,
+      "nationality": "COD",
+      "contract_until": null,
+      "shirt_no": 27,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Habib Diarra",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alan Browne",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "IRL",
+      "contract_until": null,
+      "shirt_no": 8,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Chris Rigg",
+      "position": "CM",
+      "secondary_positions": [
+        "AM"
+      ],
+      "age": 19,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jules Ahoka",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 29,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Enzo Le Fee",
+      "position": "AM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 26,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 28,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "forced off 29 Nov 2026; Le Bris: 'does not look minor', ACL feared, diagnosis unclear (Sports Mole/bet365)"
+    },
+    {
+      "name": "Chemsdine Talbi",
+      "position": "RW",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 21,
+      "nationality": "MAR",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Malick Fofana",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 21,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": 39,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Romaine Mundle",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "ENG",
+      "contract_until": null,
+      "shirt_no": 14,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "injured; expected back in training mid-Dec 2026 (Le Bris)"
+    },
+    {
+      "name": "Nilson Angulo",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "ECU",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Brian Brobbey",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "NED",
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": 31,
+        "starts": null,
+        "minutes": null,
+        "goals": 7,
+        "assists": 1
+      },
+      "injury_flag": "thigh injury autumn 2026 ('not a big injury', assessed weekly); FCUpdate reports return to training in Dec 2026"
+    },
+    {
+      "name": "Wilson Isidor",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Outperformed expectations: 7th and 54 points as a promoted side, a total bettered by only six promoted teams in a 38-game Premier League season (The Analyst)",
+    "Strong home record in 2025/26 (9-6-4 per FourFourTwo)",
+    "Experienced midfield leadership (Xhaka) alongside young high-ceiling midfielders (Sadiki, Diarra, Rigg)",
+    "Good depth at right-back/centre-back (Mukiele, Hume, Meunier, Danso, Alderete, Ballard)",
+    "Europa League football raises profile and recruitment pull"
+  ],
+  "weaknesses": [
+    "Low scoring: 42 league goals in 2025/26 and top scorer on 7; xG model had them bottom three (The Analyst) - regression risk",
+    "Injury crisis reported in Nov/Dec 2026 (Le Fee, Ballard, Mundle, Brobbey, Xhaka) while playing Thursday-Sunday",
+    "Heavy dependence on a 34-year-old Xhaka with no proven successor (flagged in pre-season previews)",
+    "Squad described pre-season as talented but thin in key areas",
+    "Sold a young striker (Mayenda) without a like-for-like senior replacement"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "mobile goalscoring forward, 21-26, able to rotate with or play off Brobbey",
+      "reason": "Mayenda sold to Rennes; Brobbey (7 league goals in 2025/26) had a thigh injury in autumn 2026; pre-season reporting listed a striker after Mayenda as a target.",
+      "budget_eur_m": 30,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "DM",
+      "priority": "medium",
+      "profile": "press-resistant controlling midfielder, 21-26, Xhaka successor",
+      "reason": "Pre-season reporting named a Xhaka successor as a recruitment aim; Xhaka is 34 and had a calf lay-off in autumn 2026; Dan Neil left on a free.",
+      "budget_eur_m": 25,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "AM",
+      "priority": "medium",
+      "profile": "creative midfielder/No 10, short-term cover possible via loan",
+      "reason": "Le Fee injury on 29 Nov 2026 reported as 'not minor' with ACL fears; diagnosis not confirmed, so priority depends on it.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://www.nbcsports.com/soccer/news/who-is-in-the-2026-27-premier-league-teams-tables-storylines",
+    "https://www.premierleague.com/en/clubs/56/sunderland/squad",
+    "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season",
+    "https://sunderlandafcnews.co.uk/squad",
+    "https://www.uefa.com/uefaeuropaleague/clubs/53360--sunderland/squad/",
+    "https://starting11.com/sunderland/squad",
+    "https://fbref.com/en/squads/8ef52968/history/",
+    "https://fourfourtwo.com/team/sunderland-went-from-the-championship-to-almost-playing-european-football-in-the-space-of-a-year-but-just-how-much-can-regis-le-bris-men-achieve-in-their-second-season-sunderland-2026-27-season-preview",
+    "https://theanalyst.com/articles/premier-league-2025-26-one-of-most-competitive-seasons-ever-stats",
+    "https://www.flashscore.com/news/football-premier-league-how-sunderland-secured-european-football-for-the-first-time-in-over-50-years/jaUU2KEE/",
+    "https://www.squawka.com/en/transfers/sunderland/",
+    "https://www.11v11.com/teams/sunderland/option/transfers/",
+    "https://news.bet365.com/en-gb/article/sunderland-2026-27-season-preview/2026071409074251584",
+    "https://www.sportsmole.co.uk/football/sunderland/injury-news/news/le-fee-injury-does-not-look-minor-amid-acl-fears_610145.html",
+    "https://news.bet365.com/en-gb/article/enzo-le-fee-injury-update-sunderland/2026113011043945236",
+    "https://www.sportsmole.co.uk/football/sunderland/predicted-lineups/le-bris-faces-selection-headache-amid-injury-crisis-predicted-sunderland-xi-vs-newcastle_610528.html",
+    "https://www.livescore.com/en/news/football/premier-league/key-sunderland-duo-set-for-spells-out-with-injury-hayters/",
+    "https://www.soccernews.com/xhaka-and-brobbey-improving-but-unavailable-for-clash-with-jagiellonia/408890/",
+    "https://www.fcupdate.nl/voetbalnieuws/2026/12/brian-brobbey-hervat-training-sunderland",
+    "https://www.vavel.com/en/football/2026/03/02/sunderland/1252716-those-four-players-are-designed-to-play-together-regis-le-bris-affirms-value-of-sunderlands-midfield-amid-injury-hit-squad.amp.html",
+    "https://www.rsca.be/en/news/nilson-angulo",
+    "https://www.beinsports.com/en-us/soccer/eredivisie/articles/adingra-departs-sunderland-for-ajax-on-season-long-loan-2026-09-02"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only (page fetches blocked in this session). Verified: 7th, 54 pts (multiple); 14-12-12 and 42-48 from FBref snippet, consistent with FourFourTwo home/away split (9-6-4, 5-6-8). Europa League 2026/27 participation confirmed (UEFA squad page, Jagiellonia/Lech Poznan fixtures in team news); ucl_2026_27 null because the club is not in the Champions League; Europa League results not sourced. Brobbey 7 PL goals, 1 assist, 31 apps (FourFourTwo); top assister not found -> null. Squad and numbers from the Premier League squad page snippet cross-checked with sunderlandafcnews.co.uk (28 listed) and the PL squad-number roundup. Excluded: Jocelin Ta Bi (37), Jenson Jones (48), Jack Whittaker (40), Tom Proctor (77), Tymur Tutierov (57) and academy keepers - positions/ages not sourced; Simon Adingra - on loan at Ajax for 2026/27 (beIN Sports 2026-09-02), listed under departures. Lutsharel Geertruida, Dennis Cirkin, Arthur Masuaku not found in 2026/27 lists (presumed departed, unsourced). Nilson Angulo: joined from Anderlecht on 2026-02-02 (rsca.be) - a winter 2025/26 signing, removed from the summer-2026 arrivals; the 'Juan Riquelme Angulo'/Independiente del Valle snippet refers to a different player or is an error. Luke O'Nien listed as midfielder by PL, defender by Goal/Vavel -> CB with CM secondary. Methalie described as 'left-winger' in one snippet but grouped with defenders by PL/UEFA -> LB. Ahoka: age/nationality not sourced -> null; CM from PL 'midfielder' grouping only. Ages computed from publicly known birth dates as of 2026-12-07 (not re-verified per player); null where I could not be sure (Ellborg, Methalie, Ahoka, Angulo). Fees GBP->EUR at ~1.15; Squawka's totals (GBP 64m spent; '15 departures'/'9 departures', GBP 27m net) are internally inconsistent -> net spend null. Injury flags from Nov/early Dec 2026 reports; Le Fee diagnosis unconfirmed. Roles mostly null (no line-up data sourced). Head-coach start date and ownership: general knowledge, not re-verified. Contracts, per-player stats, xG values, possession, benchmarks: not sourced -> null. Positional needs combine pre-season reporting with current injuries; no January 2027 club statement found; budgets are estimates. || VERIFICATION PASS 2026-12-07 (fresh web-search snippets): Le Bris confirmed as coach (Sports Mole preview of Newcastle v Sunderland, 2026-12-06; result not found); 54 pts confirmed (The Analyst), 7th consistent with table snippet; Angulo transfer date corrected; Adingra loan added. data/players/nilson_angulo.json still shows Anderlecht (stale; in conflict registry)."
+  }
+}

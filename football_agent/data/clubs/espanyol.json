@@ -1,0 +1,797 @@
+{
+  "club_id": "espanyol",
+  "name": "RCD Espanyol de Barcelona",
+  "short_name": "Espanyol",
+  "country": "ESP",
+  "league": "La Liga",
+  "city": "Barcelona",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "11th in La Liga 2025/26 (46 pts, 12W 10D 16L, 43-55), no European football in 2026/27, 13th-14th with 17 pts after 15 matchdays of 2026/27 and a coaching change in Oct 2026. Established top-flight club (promoted 2024) operating close to its salary limit per sporting director Monchi. Not in UEFA competition.",
+    "sources": [
+      "https://www.besoccer.com/competition/table/primera_division/2026",
+      "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-domingo/",
+      "https://lagrada.org/monchi-dazn-espanyol-atletico-manolo-gonzalez-mercado-invierno-limite-salarial/"
+    ]
+  },
+  "head_coach": {
+    "name": "Eder Sarabia",
+    "since": "2026-10",
+    "nationality": null,
+    "preferred_formation": "3-5-2",
+    "style_keywords": [
+      "3-5-2 with wing-backs",
+      "heavy rotation",
+      "back three"
+    ],
+    "notes": "Appointed 28 Oct 2026 on a contract to 30 June 2028, less than 24h after Manolo Gonzalez was dismissed following Copa del Rey elimination by Sestao River (extra time) with the team in the relegation zone. Formation from match previews/lineups (3-5-2; some previews describe 5-3-2/5-4-1). Used 21-22 players in his first 2-3 games. Nationality not sourced this session (null). Detailed style metrics not sourced."
+  },
+  "identity": {
+    "playing_style": "Under Eder Sarabia (since late Oct 2026) Espanyol line up in a 3-5-2 with wing-backs (Dolan, Alejandro Santiago, Hartman, Jofre) and two strikers, with heavy rotation of the XI (seven changes for the trip to Alaves on 4 Dec 2026). EFE described the side as 'in full metamorphosis'; La Grada noted improved points return but attack as the pending subject (four goals in his first five games). No pressing/possession data was sourced.",
+    "principles": [
+      "academy (Dani Jarque) pathway - e.g. Alejandro Santiago, Roger Hinojo, Javi Hernandez, Fortuno promoted/used in 2026/27",
+      "loan-heavy recruitment (Hartman, Unai Nunez, Gorosabel, Bryan Zaragoza on loan)",
+      "sporting director-led squad building (Monchi)"
+    ],
+    "club_character": "Barcelona's second club with a loyal 'perico' fan base at the RCDE Stadium; survival-first expectations since 2024 promotion, with ambitions raised after a strong first half of 2025/26. Majority-owned since Oct 2025 by Velocity Sports Partners (Alan Pace), in multi-club ownership with Burnley.",
+    "ownership": "private investment group - Velocity Sports Partners / ALK Capital (Alan Pace), majority stake announced 9 Oct 2025; multi-club with Burnley FC",
+    "political_and_social_context": "Ownership passed from Rastar Group (nine years) to Velocity Sports Partners in Oct 2025; club stated each club in the group keeps its own leadership and identity. No further claims made.",
+    "languages": [
+      "es",
+      "ca"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Low-fee and loan market; biggest 2026 summer fee reported ~EUR 5m (Calatrava). Monchi said in autumn 2026 the club is very close to its LaLiga salary limit and would need 'solutions' to sign in January.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 11,
+    "points": 46,
+    "played": 38,
+    "won": 12,
+    "drawn": 10,
+    "lost": 16,
+    "goals_for": 43,
+    "goals_against": 55,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UCL",
+    "domestic_cup": null,
+    "top_scorer": {
+      "name": "Kike Garcia",
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "season_2026_27_snapshot": {
+    "as_of": "2026-12-07",
+    "matchday": 15,
+    "league_position": 14,
+    "points": 17,
+    "note": "Position 14th per La Grada MD15 roundup (another outlet says 13th). Last result: Alaves 2-2 Espanyol, 4 Dec 2026 (Riedel, Roberto Fernandez). Copa del Rey 2026/27: eliminated by Sestao River in extra time (late Oct 2026). Next: Espanyol-Celta, MD16, 13 Dec 2026."
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Alex Calatrava",
+        "from": "CD Castellon",
+        "fee_eur_m": 5,
+        "position": "CM",
+        "note": "fee ~EUR 5m per fichajes.com (approximate); announced 2 Jul 2026"
+      },
+      {
+        "name": "Quilindschy Hartman",
+        "from": "Burnley (loan)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Gabriel Moscardo",
+        "from": "PSG (loan per several outlets; one lists it without loan tag)",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Unai Nunez",
+        "from": "Celta Vigo (loan)",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Vanja Drkusic",
+        "from": "Zenit",
+        "fee_eur_m": null,
+        "position": "CB"
+      },
+      {
+        "name": "Bryan Zaragoza",
+        "from": "Bayern Munich (loan, announced 27 Aug 2026; purchase clause ~EUR 8m reported as option or conditional obligation - sources conflict)",
+        "fee_eur_m": null,
+        "position": "LW"
+      },
+      {
+        "name": "Andoni Gorosabel",
+        "from": "Athletic Club (loan to end of season)",
+        "fee_eur_m": null,
+        "position": "RB"
+      },
+      {
+        "name": "Javi Hernandez",
+        "from": "loan return",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Marcos Fernandez",
+        "from": "loan return",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Rafel Bauza",
+        "from": "loan return",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Roger Hinojo",
+        "from": "loan return",
+        "fee_eur_m": null,
+        "position": "LB"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Fernando Calero",
+        "to": "Malaga (free)",
+        "fee_eur_m": 0,
+        "position": "CB"
+      },
+      {
+        "name": "Carlos Romero",
+        "to": "Villarreal (loan return)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Ramon Terrats",
+        "to": "Villarreal (loan return)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Charles Pickel",
+        "to": "Sharjah (per one tracker)",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Cyril Ngonge",
+        "to": "Napoli (loan return)",
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Jose Gragera",
+        "to": "Burgos loan or Deportivo - sources conflict",
+        "fee_eur_m": null,
+        "position": "DM"
+      },
+      {
+        "name": "Antoniu Roca",
+        "to": "Mallorca (loan)",
+        "fee_eur_m": null,
+        "position": "RW"
+      },
+      {
+        "name": "Jose Salinas",
+        "to": "Malaga (loan)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Pablo Ramon",
+        "to": "Racing Santander (one tracker; another lists him as an arrival - conflict)",
+        "fee_eur_m": null,
+        "position": "CB"
+      }
+    ],
+    "net_spend_eur_m": null
+  },
+  "squad": [
+    {
+      "name": "Angel Fortuno",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 1,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Marko Dmitrovic",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "SRB",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Leandro Cabrera",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 35,
+      "nationality": "URU",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Clemens Riedel",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vanja Drkusic",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 16,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Unai Nunez",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Omar El Hilali",
+      "position": "RB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": 23,
+      "nationality": null,
+      "contract_until": 2027,
+      "shirt_no": 23,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "suspended: straight red card at Alaves 4 Dec 2026 (length of ban not verified)"
+    },
+    {
+      "name": "Andoni Gorosabel",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "started loan with adductor muscle injury; had not officially debuted as of mid-Nov 2026 (Deia / La Grada)"
+    },
+    {
+      "name": "Quilindschy Hartman",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 3,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Roger Hinojo",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 21,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "pubis discomfort - left out of MD15 squad (La Grada, Dec 2026)"
+    },
+    {
+      "name": "Urko Gonzalez de Zarate",
+      "position": "DM",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "doubt / not in MD15 squad; return expected mid-Dec 2026 (comuniate / La Grada)"
+    },
+    {
+      "name": "Pol Lozano",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 27,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Gabriel Moscardo",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 21,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "went off injured at Alaves on 4 Dec 2026 (ara.cat); diagnosis not sourced"
+    },
+    {
+      "name": "Edu Exposito",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": 2027,
+      "shirt_no": 8,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Javi Hernandez",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": 28,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rafel Bauza",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 26,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Alex Calatrava",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "cruciate ligament rupture 18 Nov 2026; expected return May 2027 (comuniate)"
+    },
+    {
+      "name": "Tyrhys Dolan",
+      "position": "RW",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 24,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "used as wing-back (carrilero) in Sarabia's 3-5-2"
+    },
+    {
+      "name": "Alejandro Santiago",
+      "position": "RW",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 19,
+      "nationality": "ESP",
+      "contract_until": 2029,
+      "shirt_no": 36,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null,
+      "position_source_label": "extremo derecho; used as wing-back (carrilero) by Sarabia"
+    },
+    {
+      "name": "Jofre Carreras",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Bryan Zaragoza",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 25,
+      "nationality": "ESP",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pere Milla",
+      "position": "LW",
+      "secondary_positions": [
+        "ST"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": 2027,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Javi Puado",
+      "position": "ST",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "returning from ACL rupture (right knee, Jan 2026); back starting late Nov 2026 but not yet at full fitness per Sarabia"
+    },
+    {
+      "name": "Roberto Fernandez",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 9,
+      "role": "starter",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Kike Garcia",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "rotation",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": "hamstring injury - missed MD15 (4 Dec 2026); return date not verified"
+    },
+    {
+      "name": "Marcos Fernandez",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": 18,
+      "role": "backup",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Squad depth across the back line: four senior centre-backs (Cabrera, Riedel, Drkusic, Unai Nunez) for a back three",
+    "Goalkeeper Fortuno has taken the No.1 shirt role and impressed (Sarabia confirmed him as starter; 4.8 saves/match in a small sample per Jornada Perfecta)",
+    "Set-piece delivery via Edu Exposito (highlighted by coaching staff in 2025/26)",
+    "Academy contributions: 19-year-old Alejandro Santiago went from the B team to regular starter in weeks",
+    "Points return improved after the coaching change (6 of first 12 points under Sarabia per La Grada)"
+  ],
+  "weaknesses": [
+    "Goal output: 43 league goals in 2025/26; only four goals in Sarabia's first five games (La Grada)",
+    "Striker availability: Kike Garcia (hamstring) out, Puado only just back from an ACL rupture",
+    "Midfield hit by Calatrava's cruciate ligament rupture (out until ~May 2027) and Urko Gonzalez de Zarate's fitness",
+    "Very close to the LaLiga salary limit - limited room for January business (Monchi)",
+    "Instability: coach dismissed Oct 2026 after Copa exit to Sestao River while in the relegation zone; 18-game winless run in 2025/26",
+    "Reliance on loanees (Hartman, Nunez, Gorosabel, Zaragoza) with uncertain futures; Zaragoza's purchase reportedly in doubt"
+  ],
+  "positional_needs": [
+    {
+      "position": "ST",
+      "priority": "high",
+      "profile": "mobile, finishing-first striker able to pair with Roberto Fernandez in a 3-5-2; loan or low fee",
+      "reason": "Low scoring under both coaches; Kike Garcia injured (hamstring) and ageing, Puado returning from ACL; attack flagged as the main pending issue by La Grada.",
+      "budget_eur_m": 4,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE - not sourced; club near salary limit, loan most likely."
+    },
+    {
+      "position": "CM",
+      "priority": "medium",
+      "profile": "box-to-box midfielder with legs, available immediately, loan",
+      "reason": "Calatrava (summer's biggest signing) out with cruciate rupture until ~May 2027; Urko doubtful; Moscardo forced off early at Alaves (reason unverified).",
+      "budget_eur_m": 2,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE - not sourced."
+    },
+    {
+      "position": "RB",
+      "priority": "low",
+      "profile": "right wing-back / right-sided cover able to play in a back three",
+      "reason": "El Hilali suspended after red card and described as hard to replace (La Grada); Gorosabel has not debuted; 19-year-old Santiago is a converted winger.",
+      "budget_eur_m": 2,
+      "wage_ceiling_eur_m_net": null,
+      "budget_note": "ESTIMATE - not sourced."
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    }
+  },
+  "sources": [
+    "https://www.laliga.com/es-CO/laliga-easports/clasificacion",
+    "https://www.laliga.com/es-CA/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16",
+    "https://www.besoccer.com/competition/table/primera_division/2026",
+    "https://www.libertaddigital.com/deportes/liga/2025-2026/",
+    "https://www.goleadores.es/la-liga/clasificacion-y-partidos-2025/2026",
+    "https://www.52spain.com/d/144440-Espanyol-11-Real-Sociedad-Finishes-2025-26-La-Liga-Season-in-11th-Place",
+    "https://es.wikipedia.org/wiki/Anexo:Goleadores_de_Primera_Divisi%C3%B3n_de_Espa%C3%B1a_2025-26",
+    "https://en.wikipedia.org/wiki/Eder_Sarabia",
+    "https://ahora.com.pe/deportes/eder-sarabia-nuevo-entrenador-espanyol-2028",
+    "https://www.futbolfantasy.com/laliga/noticias/153748-monchi-explica-el-cese-de-manolo-defiende-la-eleccion-de-sarabia-y-analiza-la-plantilla-y-el-",
+    "https://lagrada.org/monchi-dazn-espanyol-atletico-manolo-gonzalez-mercado-invierno-limite-salarial/",
+    "https://www.infobae.com/espana/agencias/2026/12/03/un-crecido-alaves-recibe-al-espanyol-equipo-en-plena-metamorfosis/",
+    "https://lagrada.org/convocatoria-espanyol-alaves-eder-sarabia-riedel-roger-hinojo/",
+    "https://lagrada.org/once-titular-espanyol-alaves-eder-sarabia-cambios-alineacion/",
+    "https://www.comuniate.com/noticias/39518/alineaciones-confirmadas-del-alaves-espanyol-de-la-jornada-15-cabrera-hartman-y-lozano-suplentes",
+    "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-alaves-se-enfrentara-ante-espanyol-por-la-fecha-15-noticia-1721049",
+    "https://www.elgoldigital.com/futbol/alaves/alaves-espanyol-resultado-cronica-toni-martinez-jornada-15",
+    "https://lagrada.org/laliga-26-27-jornada-15-resultados-clasificacion-cronica-resumen-partidos-alaves-espanyol-domingo/",
+    "https://www.elgoldigital.com/futbol/rcd-espanyol/espanyol-eder-sarabia-jerarquias-once-titular-3-5-2",
+    "https://lagrada.org/espanyol-sarabia-problema-plantilla-potencial-futbolistas/",
+    "https://lagrada.org/el-efecto-sarabia-en-cifras-mas-puntos-menos-miedo-y-nuevos-deberes/",
+    "https://lagrada.org/espanyol-eder-sarabia-alternativas-omar-el-hilali-celta/",
+    "https://www.jornadaperfecta.com/blog/sarabia-previa-alaves-espanyol-j15-26-27/",
+    "https://www.jornadaperfecta.com/blog/angel-fortuno-chollo-fantasy-porteria-espanyol/",
+    "https://www.jornadaperfecta.com/blog/alejandro-santiago-debut-espanyol/",
+    "https://www.comuniate.com/jugadores/4178/alejandro-santiago",
+    "https://www.jornadaperfecta.com/blog/mercado-fichajes-verano-26-27/",
+    "https://www.eldesmarque.com/futbol/mercado-de-fichajes/20260901/altas-bajas-laliga-ea-sports-mercado-fichajes-2026_18_020055376.html",
+    "https://www.fichajes.com/equipo/rcd-espanyol/altas-bajas/",
+    "https://es.wikipedia.org/wiki/Anexo:Temporada_2026-27_del_Real_Club_Deportivo_Espanyol",
+    "https://www.rcdespanyol.com/es/noticia/bryan-zaragoza,-nuevo-futbolista-del-espanyol/20655",
+    "https://el1900.com/el-espanyol-cumple-su-deseo-con-bryan-zaragoza/",
+    "https://www.fichajes.net/noticias/bryan-zaragoza-plantea-volver-bayern-20261201.html",
+    "https://www.deia.eus/athletic/2026/11/18/sarabia-confia-reactivar-gorosabel-repetir-11771475.html",
+    "https://www.futbolfantasy.com/laliga/noticias/154424-sarabia-espera-al-mejor-javi-puado-en-un-mes",
+    "https://pericos.es/2026/08/15/el-espanyol-hace-oficial-la-lista-oficial-de-dorsales-para-la-nueva-temporada/",
+    "https://lagrada.org/dorsales-espanyol-2026-27-drkusic-hartman-calatrava-moscardo/",
+    "https://www.vavel.com/en-us/data/espanyol/squad/",
+    "https://www.fichajeslive.com/equipo/rcd-espanyol/Plantilla",
+    "https://www.eldesmarque.com/futbol/20251009/oficial-velocity-alan-pace-nuevos-propietarios-espanyol_18_017542280.html",
+    "https://www.rcdespanyol.com/es/noticia/comunicado-oficial/19216",
+    "https://es.ara.cat/deportes/rcd-espanyol/coitus-interruptus-espanyol-vitoria_1_5934082.html",
+    "https://fcbayern.com/es/noticias/2026/08/el-fc-bayern-cede-a-bryan-zaragoza-al-espanyol",
+    "https://www.rcdespanyol.com/en/new/bryan-zaragoza-joins-rcd-espanyol/20655"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Web-search snippets only (direct fetch of club/fotmob/comuniate pages blocked). Verified by 2+ snippets: La Liga 2026/27 membership (laliga.com fixtures/table), 2025/26 finish 11th 46 pts 12-10-16 43-55 (besoccer/libertaddigital/goleadores.es), coach Eder Sarabia since 28 Oct 2026 to 2028, MD15 XI and result (Alaves 2-2 Espanyol, 4 Dec 2026), injuries to Calatrava and Kike Garcia, Velocity Sports Partners ownership. Not verified / null: 2025/26 top-scorer goals (es.wikipedia annex says Kike Garcia 8 league goals, an undated ESPN table says 12 - left null), top assister, Copa del Rey 2025/26 round, xG/possession, all player stats, most contracts, net spend, most fees. Squad (26) assembled from MD15 lineup/bench reports, the Aug 2026 official shirt-number list and injury reports - the full 24-man MD15 squad list itself was not readable, so membership of fringe players is not individually confirmed. Omitted because status conflicts or is unconfirmed: Ruben Sanchez (shirt 2 in Aug list, but El Desmarque lists a move to Elche), Miguel Rubio (shirt 15 in Aug; reported likely to leave), Timera, 'Makar' (mentioned by Sarabia, identity not verified), Justin Smith, Pablo Ramon. Ages and nationalities only where a snippet gave them (Vavel/fichajeslive/comuniate); null otherwise (Fortuno 24 vs 25 and Drkusic 26 vs 27 conflict -> null). Shirt numbers from pericos.es/La Grada Aug 2026 lists only where sources agree; conflicting ones (Dmitrovic 13/14, Pol Lozano 10/11, Pere Milla, Kike Garcia, Moscardo, Calatrava, Hinojo, Unai Nunez) null. Positions mapped to schema codes: wing-backs Dolan/Santiago coded RW with position_source_label; Urko Gonzalez de Zarate coded DM (listed among defenders in the club shirt list); Javi Hernandez and Bauza coded CM from Vavel's 'midfielder' grouping (exact role unverified). Roles are inferred from Sarabia's rotation reports and are soft - he rotates heavily. Moscardo loan vs permanent and Zaragoza option vs obligation conflict between outlets. 2026/27 league position 14th vs 13th conflicts between outlets. Extra key season_2026_27_snapshot is outside SCHEMA.md and informational only. Budgets are ESTIMATES, not sourced. ucl_2026_27 null: club is not in the 2026/27 Champions League. || VERIFICATION PASS 2026-12-07 (fresh web-search snippets): Sarabia confirmed in charge for Alaves 2-2 Espanyol on 2026-12-04 (ara.cat; goals Boye 12', Riedel 44', Roberto 77', Toni Martinez 90+3'); Moscardo left injured. Zaragoza loan to end of 2026/27 confirmed by fcbayern.com and rcdespanyol.com (27 Aug 2026; option amount unpublished). The 2025/26 final line (11th, 46 pts) could NOT be re-confirmed in this pass (only mid-season ESPN snapshots surfaced) - it rests on the three table sources cited by the original research."
+  }
+}

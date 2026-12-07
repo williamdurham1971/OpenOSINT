@@ -892,6 +892,21 @@
       "resolution": null
     },
     {
+      "id": "leonard_ngenge__leeds_united",
+      "player_id": "leonard_ngenge",
+      "club_id": "leeds_united",
+      "player_file_says": "Leeds United",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/leonard_ngenge.json current_club='Leeds United' (as_of 2026-09-11)",
+        "clubs/leeds_united.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-07",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
       "id": "linus_guther__union_berlin",
       "player_id": "linus_guther",
       "club_id": "union_berlin",
@@ -1119,6 +1134,29 @@
       "resolution": null
     },
     {
+      "id": "nilson_angulo__sunderland",
+      "player_id": "nilson_angulo",
+      "club_id": "sunderland",
+      "player_file_says": "RSC Anderlecht",
+      "dossier_says": "listed in this club's dossier squad",
+      "status": "resolved",
+      "evidence": [
+        "players/nilson_angulo.json current_club='RSC Anderlecht' (as_of 2026-09-08)",
+        "clubs/sunderland.json as_of 2026-12-07",
+        "data_quality.notes: ...angulo transfer date corrected adingra loan added data players nilson angulo json still shows anderlecht stale in conflict registry..."
+      ],
+      "opened": "2026-12-07",
+      "resolved_at": "2026-12-07T16:49:57+00:00",
+      "resolution": {
+        "by": "verification-pass-2026-12-07",
+        "reason": "Player file was stale: permanent transfer Anderlecht -> Sunderland on 2026-02-02; players/nilson_angulo.json current_club corrected to Sunderland. Not a loan.",
+        "at": "2026-12-07T16:49:57+00:00",
+        "evidence": [
+          "https://www.rsca.be/en/news/nilson-angulo"
+        ]
+      }
+    },
+    {
       "id": "noah_saviolo__trabzonspor",
       "player_id": "noah_saviolo",
       "club_id": "trabzonspor",
@@ -1314,6 +1352,28 @@
       "opened": "2026-12-07",
       "resolved_at": null,
       "resolution": null
+    },
+    {
+      "id": "reinildo_mandava__sunderland",
+      "player_id": "reinildo_mandava",
+      "club_id": "sunderland",
+      "player_file_says": "Sunderland",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "resolved",
+      "evidence": [
+        "players/reinildo_mandava.json current_club='Sunderland' (as_of 2026-09-09)",
+        "clubs/sunderland.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-07",
+      "resolved_at": "2026-12-07T16:49:57+00:00",
+      "resolution": {
+        "by": "verification-pass-2026-12-07",
+        "reason": "Name mismatch only: dossier listed him as 'Reinildo'; squad entry renamed to 'Reinildo Mandava' so both files agree on Sunderland.",
+        "at": "2026-12-07T16:49:57+00:00",
+        "evidence": [
+          "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        ]
+      }
     },
     {
       "id": "relebohile_mofokeng__union_saint_gilloise",

@@ -1,0 +1,727 @@
+{
+  "club_id": "paris_fc",
+  "name": "Paris FC",
+  "short_name": "Paris FC",
+  "country": "FRA",
+  "league": "Ligue 1",
+  "city": "Paris",
+  "ucl_2026_27": null,
+  "club_tier": {
+    "tier": 3,
+    "basis": "11th in Ligue 1 2025/26 in its first top-flight season after promotion (Maxifoot / Wikipedia snippets); no European competition in 2026/27. Heavy summer 2026 investment (about EUR 79-83.5m in reported incoming fees) and 2nd in Ligue 1 after 13 matchdays of 2026/27 (Maxifoot, 2026-12-04) suggest an upward trajectory, but there is no European record or verified coefficient/revenue rank to justify tier 2 yet.",
+    "sources": [
+      "https://m.maxifoot.fr/pfc/neppe-fait-le-bilan-de-la-saison-foot-456076.htm",
+      "https://m.maxifoot.fr/ligue-1/le-classement-provisoire-foot-468922.htm",
+      "https://betimate.com/en/news/football-finance/8-biggest-ligue-1-transfer-fees-summer-2026-2971367"
+    ]
+  },
+  "competitions_2026_27": [
+    "Ligue 1",
+    "Coupe de France"
+  ],
+  "head_coach": {
+    "name": "Liam Rosenior",
+    "since": "2026-07",
+    "nationality": "ENG",
+    "preferred_formation": null,
+    "style_keywords": [
+      "described by sporting director Marco Neppe as a modern, demanding coach",
+      "track record with young squads (Strasbourg)"
+    ],
+    "notes": "Appointment announced 2026-07-07, contract to June 2028 (AFP/France 24; Goal reports an option for a further season). Replaced Antoine Kombouaré. Previously Strasbourg (7th in Ligue 1) and Chelsea (appointed January 2026, later dismissed). Formation at Paris FC not sourced -> null."
+  },
+  "identity": {
+    "playing_style": "No sourced tactical data for Rosenior's Paris FC (formation, possession and pressing numbers not found). The club cited his 'philosophy of play' and work with young teams when appointing him; the squad combines experienced Ligue 1 players (Trapp, Lees-Melou, Lopez, Kebbal) with young, expensive signings (Zabi, Coppola, Pagis, Koleosho).",
+    "principles": [
+      "heavy investment in under-23 players with resale value (Zabi 20, Coppola 22, Pagis 23, Koleosho 22)",
+      "experienced spine (Trapp, Lees-Melou, Hamari Traoré)",
+      "stated 2026/27 objective: finish 6th-10th with possible European qualification (Maxifoot)"
+    ],
+    "club_character": "Second Paris club, back in Ligue 1 since 2025; ambitious, well-funded project; lower fan and media pressure than PSG. Characterisation from general public knowledge plus French press framing ('projet de la famille Arnault').",
+    "ownership": "Arnault family majority with Red Bull as minority partner - general public knowledge, not re-verified in this research pass (TopMercato refers to the 'projet de la famille Arnault')",
+    "political_and_social_context": null,
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "wage_structure": "unknown",
+    "transfer_policy": "Summer 2026: among Ligue 1's biggest spenders - incoming fees reported at EUR 79.0m (Betimate) to EUR 83.5m incl. add-ons (TransferFlow); Pronor gives a balance of EUR -72.2m for 9 arrivals and 8 departures. Sud Radio's figure of EUR 173m conflicts and is not used.",
+    "injury_management_reputation": null
+  },
+  "last_season_2025_26": {
+    "league_position": 11,
+    "points": 44,
+    "played": 34,
+    "won": 11,
+    "drawn": 11,
+    "lost": 12,
+    "goals_for": 47,
+    "goals_against": 50,
+    "xg_for": null,
+    "xg_against": null,
+    "possession_pct": null,
+    "ucl_result": "Not in UEFA competition in 2025/26",
+    "domestic_cup": "Coupe de France: eliminated at Lorient (0-2, 2026-02-04) - round of 16 per Wikipedia season table",
+    "top_scorer": {
+      "name": null,
+      "goals": null
+    },
+    "top_assister": {
+      "name": null,
+      "assists": null
+    }
+  },
+  "current_season_2026_27": {
+    "league_position": 2,
+    "as_of_matchday": 13,
+    "points": 23,
+    "notes": "Maxifoot provisional table of 2026-12-04: PSG 32 pts after 13 games, Paris FC 2nd with 23 (provisional - matchday not complete)."
+  },
+  "summer_2026_window": {
+    "arrivals": [
+      {
+        "name": "Patrick Zabi",
+        "from": "Stade de Reims (EUR 25.0m, dated 2026-07-01 per Betimate; had joined in the winter 2025/26 window per Red Bull recap)",
+        "fee_eur_m": 25.0,
+        "position": "CM"
+      },
+      {
+        "name": "Diego Coppola",
+        "from": "Brighton (permanent after loan; EUR 17.5m Betimate / EUR 18m + 2m TransferFlow)",
+        "fee_eur_m": 17.5,
+        "position": "CB"
+      },
+      {
+        "name": "Pablo Pagis",
+        "from": "Lorient (EUR 15m + 1.5m per TransferFlow; BeSoccer lists 7.5m)",
+        "fee_eur_m": 15.0,
+        "position": "AM"
+      },
+      {
+        "name": "Luca Koleosho",
+        "from": "Burnley (EUR 10m + 4m add-ons per TransferFlow, single source)",
+        "fee_eur_m": 10.0,
+        "position": "LW"
+      },
+      {
+        "name": "Lassine Sinayoko",
+        "from": "AJ Auxerre (signed 2026-07-21, contract to 2029 per search snippet; EUR 8m per TransferFlow, single source)",
+        "fee_eur_m": 8.0,
+        "position": "ST"
+      }
+    ],
+    "departures": [
+      {
+        "name": "Willem Geubbels",
+        "to": "Lecce (fee not sourced)",
+        "fee_eur_m": null,
+        "position": "ST"
+      },
+      {
+        "name": "Lohann Doucet",
+        "to": "Vitoria Guimaraes (fee not sourced)",
+        "fee_eur_m": null,
+        "position": "CM"
+      },
+      {
+        "name": "Mathieu Cafaro",
+        "to": "Nantes (free)",
+        "fee_eur_m": 0,
+        "position": "RW"
+      },
+      {
+        "name": "Sofiane Alakouch",
+        "to": "free agent",
+        "fee_eur_m": 0,
+        "position": "RB"
+      },
+      {
+        "name": "Lamine Gueye",
+        "to": "end of contract",
+        "fee_eur_m": 0,
+        "position": "RW"
+      },
+      {
+        "name": "Pierre-Yves Hamel",
+        "to": "end of contract",
+        "fee_eur_m": 0,
+        "position": "ST"
+      },
+      {
+        "name": "Tuomas Ollila",
+        "to": "Guingamp (terms not sourced)",
+        "fee_eur_m": null,
+        "position": "LB"
+      },
+      {
+        "name": "Ylan El Hadary",
+        "to": "Nancy (loan)",
+        "fee_eur_m": null,
+        "position": null
+      }
+    ],
+    "net_spend_eur_m": 72.2,
+    "net_spend_note": "Pronor reported balance (9 arrivals, 8 departures); single source, individual sale fees not found."
+  },
+  "squad": [
+    {
+      "name": "Kevin Trapp",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 36,
+      "nationality": "GER",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Obed Nkambadio",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": 23,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ibrahim Meïté",
+      "position": "GK",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": null,
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Diego Coppola",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 22,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": 42,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Otávio",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 24,
+      "nationality": "BRA",
+      "contract_until": null,
+      "shirt_no": 6,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Moustapha Mbow",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "SEN",
+      "contract_until": null,
+      "shirt_no": 5,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Emmanuel Mbemba",
+      "position": "CB",
+      "secondary_positions": [],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 3,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Hamari Traoré",
+      "position": "RB",
+      "secondary_positions": [],
+      "age": 34,
+      "nationality": "MLI",
+      "contract_until": null,
+      "shirt_no": 14,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Samir Chergui",
+      "position": "RB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": null,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": 31,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Yoan Koré",
+      "position": "RB",
+      "secondary_positions": [
+        "CB"
+      ],
+      "age": null,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 25,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Thibault De Smet",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "BEL",
+      "contract_until": null,
+      "shirt_no": 28,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Nhoa Sangui",
+      "position": "LB",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 19,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pierre Lees-Melou",
+      "position": "DM",
+      "secondary_positions": [
+        "CM"
+      ],
+      "age": 33,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 33,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Maxime Lopez",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Patrick Zabi",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 20,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Vincent Marchetti",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 4,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Adama Camara",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 30,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 17,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Rudy Matondo",
+      "position": "CM",
+      "secondary_positions": [],
+      "age": 18,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": "prospect",
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Pablo Pagis",
+      "position": "AM",
+      "secondary_positions": [
+        "LW"
+      ],
+      "age": 23,
+      "nationality": "FRA",
+      "contract_until": null,
+      "shirt_no": 7,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Ilan Kebbal",
+      "position": "AM",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 28,
+      "nationality": "ALG",
+      "contract_until": null,
+      "shirt_no": 10,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Luca Koleosho",
+      "position": "LW",
+      "secondary_positions": [
+        "RW"
+      ],
+      "age": 22,
+      "nationality": "ITA",
+      "contract_until": null,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Moses Simon",
+      "position": "LW",
+      "secondary_positions": [],
+      "age": 31,
+      "nationality": "NGA",
+      "contract_until": null,
+      "shirt_no": 27,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jonathan Ikoné",
+      "position": "RW",
+      "secondary_positions": [],
+      "age": 28,
+      "nationality": "FRA",
+      "contract_until": 2027,
+      "shirt_no": null,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Lassine Sinayoko",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 26,
+      "nationality": "MLI",
+      "contract_until": "2029-06",
+      "shirt_no": 9,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    },
+    {
+      "name": "Jean-Philippe Krasso",
+      "position": "ST",
+      "secondary_positions": [],
+      "age": 29,
+      "nationality": "CIV",
+      "contract_until": null,
+      "shirt_no": 11,
+      "role": null,
+      "stats_2025_26": {
+        "apps": null,
+        "starts": null,
+        "minutes": null,
+        "goals": null,
+        "assists": null
+      },
+      "injury_flag": null
+    }
+  ],
+  "strengths": [
+    "Second in Ligue 1 after 13 matchdays of 2026/27 (provisional, Maxifoot 2026-12-04)",
+    "Financial power: roughly EUR 80m of reported incoming fees in summer 2026",
+    "Young core with resale value (Zabi, Coppola, Pagis, Koleosho, Otávio)",
+    "Proven Ligue 1 attackers added and retained (Sinayoko 12 L1 goals for Auxerre in 2025/26, Kebbal, Simon, Krasso)",
+    "Experienced leaders in goal and midfield (Trapp, Lees-Melou, Lopez)"
+  ],
+  "weaknesses": [
+    "Conceded 50 goals in 34 league games in 2025/26 (negative goal difference)",
+    "New head coach since July 2026 - his third club in under a year (AFP)",
+    "Ageing key positions: Trapp 36, Hamari Traoré 34, Lees-Melou 33",
+    "No European experience as a club; squad continuity limited after two heavy-spending summers",
+    "French press already flags several players as possible summer 2027 departures (TopMercato)"
+  ],
+  "positional_needs": [
+    {
+      "position": "GK",
+      "priority": "medium",
+      "profile": "starting-level goalkeeper, 23-28, to succeed Trapp",
+      "reason": "Trapp is 36; back-ups are Nkambadio (23) and a youth keeper. Inference from squad ages, no sourced club statement.",
+      "budget_eur_m": 12,
+      "budget_note": "estimate, not sourced - scaled to the club's summer 2026 fees (EUR 8-25m per signing)",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "RB",
+      "priority": "medium",
+      "profile": "athletic attacking right-back, 21-26",
+      "reason": "Hamari Traoré is 34 and Alakouch left on a free in summer 2026. Inference.",
+      "budget_eur_m": 12,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    },
+    {
+      "position": "DM",
+      "priority": "low",
+      "profile": "ball-winning holding midfielder, 21-26",
+      "reason": "Lees-Melou is 33; long-term successor not identified in sourced squad lists. Inference.",
+      "budget_eur_m": 15,
+      "budget_note": "estimate, not sourced",
+      "wage_ceiling_eur_m_net": null
+    }
+  ],
+  "position_benchmarks": {
+    "ST": {
+      "goals_p90": null,
+      "assists_p90": null,
+      "shots_p90": null,
+      "pressures_p90": null
+    },
+    "CB": {
+      "pass_completion_pct": null,
+      "aerials_won_pct": null,
+      "tackles_interceptions_p90": null
+    },
+    "CM": {
+      "pass_completion_pct": null,
+      "progressive_passes_p90": null,
+      "tackles_interceptions_p90": null
+    }
+  },
+  "sources": [
+    "https://m.maxifoot.fr/ligue-1/le-classement-provisoire-foot-468922.htm",
+    "https://m.maxifoot.fr/pfc/neppe-fait-le-bilan-de-la-saison-foot-456076.htm",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Paris_FC_season",
+    "https://www.espn.com/soccer/team/_/id/6851",
+    "https://www.france24.com/en/live-news/20260707-paris-fc-confirm-rosenior-taking-over-as-coach",
+    "https://www.espn.com/soccer/story/_/id/49294332/liam-rosenior-chelsea-paris-fc",
+    "https://www.goal.com/en/lists/official-ex-chelsea-boss-liam-rosenior-returns-management-new-job-paris-fc/blt4f245fb9b9b95c37",
+    "https://www.redbull.com/fr-fr/paris-fc-mercato-arrivees-departs",
+    "https://www.maxifoot.fr/football/article-65430.htm",
+    "https://ligue1.com/en/articles/l1_article_5556-paris-fc-a-closer-look-at-a-busy-mercato",
+    "https://betimate.com/en/news/football-finance/8-biggest-ligue-1-transfer-fees-summer-2026-2971367",
+    "https://www.thetransferflow.com/p/psg-might-have-pulled-off-the-best-selling-window-ever",
+    "https://www.pronor.fr/mercato-ligue-1-resume/",
+    "https://www.lensois.com/maj-retrouvez-les-dernieres-officialisations-du-marche-des-transferts-dete-2026/",
+    "https://dicodusport.fr/blog/mercato-paris-fc-2026-2027-le-tableau-complet-des-transferts-arrivees-et-departs/",
+    "https://www.sudradio.fr/sud-radio/ligue-1-le-paris-fc-et-la-saison-de-la-confirmation",
+    "https://vavel.fr/data/paris-fc/effectif/",
+    "https://m.dongqiudi.com/fr/squad/50002258-27400",
+    "https://sport-doku.com/foot/ligue-1-2026-2027/equipes/paris-fc",
+    "https://www.butfootballclub.fr/actualites/ligue-1/paris-fc/effectif/",
+    "https://www.espn.com/soccer/team/squad/_/id/6851/paris-fc",
+    "https://www.worldfootball.net/teams/te1456/paris-fc/squad/",
+    "https://www.mercato.fr/equipe/paris-fc/effectif",
+    "https://www.topmercato.com/2156319-mercato-paris-fc-le-projet-de-la-famille-arnault-sera-t-il-mort-ne-a-lete-2027/",
+    "https://www.eurosport.fr/football/ligue-1/2025-2026/classements.shtml",
+    "https://www.maxifoot.fr/resultat-ligue-1-france-2026.htm",
+    "https://ligue1.com/en/articles/l1_article_5692-26-27-preview-13-paris-fc",
+    "https://www.flashscore.fr/actualites/le-paris-fc-co-leader-provisoire-apres-sa-victoire-a-auxerre/YB5LKRED/",
+    "https://www.flashscore.fr/actualites/football-ligue-1-les-effectifs-complets-des-clubs-de-ligue-1-pour-la-saison-2026-2027/OOK8A1bs/"
+  ],
+  "as_of": "2026-12-07",
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Web-search snippets only (page fetches blocked). 2026/27 Ligue 1 membership confirmed by Maxifoot's table (2nd, 23 pts after 13 games on 2026-12-04, provisional). 2025/26: 11th (Maxifoot), 11W-11D-12L, 47:50 (Wikipedia season table snippet); points 44 are DERIVED from W/D/L, not read from a table. Coupe de France round: Wikipedia table says round of 16, another summary said round of 32 - exit at Lorient 0-2 on 2026-02-04 per ESPN. Club top scorer 2025/26 not sourced -> null (Sinayoko's 12 L1 goals were for Auxerre). Transfers: fees conflict between sources (Coppola 17.5 vs 18+2; Pagis 15+1.5 vs 7.5; Zabi EUR 25m vs GBP 21.4m); Koleosho and Sinayoko fees are single-source; Dicodusport's table appears to invert direction for several deals and was only used for Ollila/El Hadary; Sud Radio's EUR 173m total conflicts with EUR 79-83.5m elsewhere. Zabi and Coppola were at the club from January 2026 and made permanent in summer. Squad compiled from VAVEL / Dongqiudi / Sport Doku / Butfootball / ESPN snippets, which disagree in places: Adama Camara is a defender on Dongqiudi but a midfielder on ESPN (CM used); Kebbal forward vs attacking midfielder; shirt 7 given to both Pagis and Gory, 8 to Zabi by one source only (-> null). Excluded as unconfirmed: Alimami Gory (contract listed to 06/2026), Marshall Munetsi (2025/26 loan). Positions are schema-code mappings from line groups plus general knowledge (full-back sides and CB/RB splits for Chergui, Koré, Mbemba not individually sourced). Ages from source snippets where given, otherwise computed from publicly known birth dates (not re-verified; null where unsure). Roles, contracts (except Ikoné 06/2027 per Mercato.fr), per-player stats, formation, xG and possession not sourced -> null. Ownership from general public knowledge. Need budgets are estimates. current_season_2026_27 is an extra informational block. || VERIFICATION PASS 2026-12-07 (fresh web-search snippets): 11th, 44 pts, 11-11-12, 47:50 now read from Maxifoot (2026-05-17) and Eurosport 2025/26 tables (points no longer only derived). Rosenior confirmed (ligue1.com 2026/27 preview, Flashscore). Sinayoko: joined from Auxerre 2026-07-21, 9 league goals by 2026-11-07 (Paris FC 20 pts after 1-0 at Auxerre). Trapp, Kebbal, Ikoné, Simon, Krasso are in Flashscore's provisional 2026/27 squad list. NAME COLLISION: 'Otávio' here is the Paris FC centre-back (shirt 6, ESPN); Eintracht Frankfurt signed a different Brazilian defender called Otávio (born 2005, from Estrela Amadora, 2026-07-28) - not a double registration."
+  }
+}
