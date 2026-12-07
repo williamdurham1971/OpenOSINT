@@ -212,10 +212,26 @@ def test_squad_transfers_injuries(tmp_path):
     assert len(tr) == 1 and tr[0]["to"] == "X"
     assert prov.fetch_injuries("p", "2026/27")[0]["reason"] == "Knee Injury"
     diff = af.squad_diff([{"name": "Bravo Beta"}], sq)
-    assert diff == {"in_api_not_dossier": ["A. Alpha"], "in_dossier_not_api": ["Bravo Beta"]}
+    assert diff["in_api_not_dossier"] == ["A. Alpha"] and diff["in_dossier_not_api"] == ["Bravo Beta"]
 
 
 def test_unlinked_player_errors(tmp_path):
     prov = af.APIFootballProvider(client(tmp_path, []), id_map_path=tmp_path / "ids.json")
     with pytest.raises(af.ProviderError):
         prov.fetch_player_season_stats("nobody", "2026/27")
+
+
+def test_squad_diff_tiers_synthetic_names():
+    # SYNTHETIC names only (not real players): exercise accent folding, initials, surname-only.
+    dossier = [{"name": "Zeki Örnekoğlu"}, {"name": "Ayşe Deneme"}, {"name": "Bora Tekyüz"},
+               {"name": "Can Ikiz"}, {"name": "Cem Ikiz"}, {"name": "Yok Burada"}, {"name": "Işık Kırmızı"}]
+    api = [{"name": "Zeki Ornekoglu"}, {"name": "A. Deneme"}, {"name": "Tekyuz"},
+           {"name": "C. Ikiz"}, {"name": "Yeni Gelen"}, {"name": "I. Kirmizi"}]
+    d = af.squad_diff(dossier, api)
+    tiers = {m["dossier"]: m["tier"] for m in d["matches"]}
+    assert tiers == {"Zeki Örnekoğlu": "matched", "Ayşe Deneme": "strong", "Bora Tekyüz": "weak",
+                     "Işık Kırmızı": "strong"}  # dotless-ı folded
+    # 'C. Ikiz' is ambiguous between two dossier players -> not matched at any tier
+    assert d["in_api_not_dossier"] == ["C. Ikiz", "Yeni Gelen"]
+    assert d["in_dossier_not_api"] == ["Can Ikiz", "Cem Ikiz", "Yok Burada"]
+    assert d["counts"] == {"matched": 1, "strong": 2, "weak": 1}

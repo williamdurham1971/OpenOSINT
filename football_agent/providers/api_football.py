@@ -80,8 +80,14 @@ def season_label(year: int) -> str:
     return f"{year}/{str(year + 1)[-2:]}"
 
 
+_FOLD = str.maketrans({"ı": "i", "ø": "o", "Ø": "O", "ß": "ss", "æ": "ae", "Æ": "AE", "đ": "d", "Đ": "D",
+                       "ł": "l", "Ł": "L", "þ": "th", "œ": "oe"})
+
+
 def norm(s: str | None) -> str:
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    # dotless i / ø / ß etc. have no NFKD decomposition and would otherwise be dropped ('Aydın' -> 'aydn')
+    s = (s or "").translate(_FOLD)
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return " ".join(re.sub(r"[^a-z0-9 ]+", " ", s.lower()).split())
 
 
@@ -442,13 +448,51 @@ class APIFootballProvider:
                 and req.get("current") is not None else None}
 
 
+def _name_parts(name: str | None) -> tuple[str, str]:
+    """(first initial, surname) from an accent-folded name; ('', '') if empty."""
+    toks = norm(name).split()
+    if not toks:
+        return "", ""
+    return (toks[0][0] if len(toks) > 1 else ""), toks[-1]
+
+
 def squad_diff(dossier_squad: list[dict], api_squad: list[dict]) -> dict:
-    ours = {norm(p.get("name")): p.get("name") for p in dossier_squad or []}
-    theirs = {norm(p.get("name")): p.get("name") for p in api_squad}
-    # API squad names are often abbreviated ("K. Mbappé"); match on surname as a weaker signal
-    def surname(n):
-        return n.split()[-1] if n else ""
-    our_surn = {surname(k) for k in ours}
-    their_surn = {surname(k) for k in theirs}
-    return {"in_api_not_dossier": sorted(v for k, v in theirs.items() if k not in ours and surname(k) not in our_surn),
-            "in_dossier_not_api": sorted(v for k, v in ours.items() if k not in theirs and surname(k) not in their_surn)}
+    """Compare dossier vs API current squad.
+
+    Tiers: ``matched`` = identical accent-folded full name; ``strong`` = same surname + same first
+    initial (handles 'E. Aydin' vs 'Eyüp Aydın'); ``weak`` = same surname only, and that surname is
+    unique on both sides. Unmatched names are listed for review (never auto-applied).
+    """
+    ours = [p.get("name") for p in dossier_squad or [] if p.get("name")]
+    theirs = [p.get("name") for p in api_squad or [] if p.get("name")]
+    free_o, free_t = list(range(len(ours))), list(range(len(theirs)))
+    matches: list[dict] = []
+
+    def take(tier, key_fn, unique=False):
+        idx_t: dict = {}
+        for j in free_t:
+            k = key_fn(theirs[j])
+            if k:
+                idx_t.setdefault(k, []).append(j)
+        cnt_o: dict = {}
+        for i in free_o:
+            k = key_fn(ours[i])
+            if k:
+                cnt_o[k] = cnt_o.get(k, 0) + 1
+        for i in list(free_o):
+            k = key_fn(ours[i])
+            cands = idx_t.get(k) or []
+            if not cands or (unique and (len(cands) > 1 or cnt_o[k] > 1)):
+                continue
+            j = cands.pop(0)
+            free_o.remove(i)
+            free_t.remove(j)
+            matches.append({"dossier": ours[i], "api": theirs[j], "tier": tier})
+
+    take("matched", lambda n: norm(n))
+    take("strong", lambda n: _name_parts(n) if _name_parts(n)[0] else None, unique=True)
+    take("weak", lambda n: _name_parts(n)[1] or None, unique=True)
+    return {"in_api_not_dossier": sorted(theirs[j] for j in free_t),
+            "in_dossier_not_api": sorted(ours[i] for i in free_o),
+            "matches": matches,
+            "counts": {t: sum(m["tier"] == t for m in matches) for t in ("matched", "strong", "weak")}}

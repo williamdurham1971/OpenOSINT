@@ -1,5 +1,47 @@
 {
   "clubs": {
+    "aek_athens": {
+      "api_id": 575,
+      "confidence": "high",
+      "how": "/teams search 'AEK' (country filtered client-side): unique exact name match",
+      "linked_on": "2026-12-07"
+    },
+    "arsenal": {
+      "api_id": 42,
+      "confidence": "high",
+      "how": "/teams search 'Arsenal' (country filtered client-side): unique exact name match",
+      "linked_on": "2026-12-07"
+    },
+    "aston_villa": {
+      "api_id": 66,
+      "confidence": "high",
+      "how": "/teams search 'Aston Villa' (country filtered client-side): unique exact name match",
+      "linked_on": "2026-12-07"
+    },
+    "barcelona": {
+      "api_id": 529,
+      "confidence": "high",
+      "how": "/teams search 'Barcelona' (country filtered client-side): unique exact name match",
+      "linked_on": "2026-12-07"
+    },
+    "bayern_munich": {
+      "api_id": 157,
+      "confidence": "high",
+      "how": "pinned manually (--accept)",
+      "linked_on": "2026-12-07"
+    },
+    "borussia_dortmund": {
+      "api_id": 165,
+      "confidence": "high",
+      "how": "/teams search 'Dortmund' (country filtered client-side): unique exact name match",
+      "linked_on": "2026-12-07"
+    },
+    "club_brugge": {
+      "api_id": 569,
+      "confidence": "high",
+      "how": "/teams search 'Club Brugge' (country filtered client-side): unique exact name match",
+      "linked_on": "2026-12-07"
+    },
     "galatasaray": {
       "api_id": 645,
       "confidence": "high",

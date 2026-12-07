@@ -1,0 +1,255 @@
+{
+  "generated_on": "2026-12-07",
+  "season": "2026/27",
+  "review_only": true,
+  "provider": "api_football (FREE plan)",
+  "status": "ABORTED_PROVIDER_SUSPENDED",
+  "status_note": "After a burst of /teams link calls the API returned HTTP 429, then {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'} for every request. No further squads could be fetched. Galatasaray's squad came from the local cache (fetched 2026-12-07, before suspension); no new request was spent on it.",
+  "quota": {
+    "remaining_at_start": 96,
+    "remaining_now": null,
+    "remaining_now_note": "unknown: /status itself fails while the account is suspended"
+  },
+  "clubs": [
+    {
+      "club_id": "galatasaray",
+      "api_team_id": 645,
+      "source": "https://v3.football.api-sports.io/players/squads?team=645",
+      "as_of": "2026-12-07",
+      "dossier_as_of": "2026-09-03",
+      "in_api_not_dossier": [
+        "A. Yilmaz",
+        "A. Yuzgec",
+        "Berat Luş",
+        "C. Guner",
+        "E. C. Karasu",
+        "E. E. Buyuk",
+        "F. Koçak",
+        "N. Ogulcan Yancel",
+        "Y. Kahraman"
+      ],
+      "in_dossier_not_api": [
+        "Siraçhan Nas"
+      ],
+      "matches": [
+        {
+          "dossier": "Gabriel Sara",
+          "api": "Gabriel Sara",
+          "tier": "matched"
+        },
+        {
+          "dossier": "Renato Nhaga",
+          "api": "Renato Nhaga",
+          "tier": "matched"
+        },
+        {
+          "dossier": "Rafael Leão",
+          "api": "Rafael Leão",
+          "tier": "matched"
+        },
+        {
+          "dossier": "Uğurcan Çakır",
+          "api": "U. Çakır",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Günay Güvenç",
+          "api": "G. Güvenç",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Jankat Yılmaz",
+          "api": "J. Yılmaz",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Davinson Sánchez",
+          "api": "D. Sánchez",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Abdülkerim Bardakcı",
+          "api": "A. Bardakcı",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Kaan Ayhan",
+          "api": "K. Ayhan",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Arda Ünyay",
+          "api": "A. Ünyay",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Wilfried Singo",
+          "api": "W. Singo",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Ismail Jakobs",
+          "api": "I. Jakobs",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Eren Elmalı",
+          "api": "E. Elmalı",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Kazımcan Karataş",
+          "api": "K. Karataş",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Lucas Torreira",
+          "api": "L. Torreira",
+          "tier": "strong"
+        },
+        {
+          "dossier": "İlkay Gündoğan",
+          "api": "İ. Gündoğan",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Mario Lemina",
+          "api": "M. Lemina",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Lesley Ugochukwu",
+          "api": "L. Ugochukwu",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Aleksey Batrakov",
+          "api": "A. Batrakov",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Eyüp Aydın",
+          "api": "E. Aydin",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Roland Sallai",
+          "api": "R. Sallai",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Leroy Sané",
+          "api": "L. Sané",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Yunus Akgün",
+          "api": "Y. Akgün",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Barış Alper Yılmaz",
+          "api": "B. Yılmaz",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Victor Osimhen",
+          "api": "V. Osimhen",
+          "tier": "strong"
+        },
+        {
+          "dossier": "El Chadaille Bitshiabu",
+          "api": "E. Bitshiabu",
+          "tier": "strong"
+        },
+        {
+          "dossier": "Deniz Gül",
+          "api": "D. Gül",
+          "tier": "strong"
+        }
+      ],
+      "counts": {
+        "matched": 3,
+        "strong": 24,
+        "weak": 0
+      },
+      "interpretation": "API names absent from the dossier are mostly abbreviated academy/youth or fringe players (e.g. 'A. Yuzgec', 'E. E. Buyuk'); the API squad list can include youth and loaned players and can lag. 'Siraçhan Nas' is in the dossier but not the API squad: verify (loan/departure or API lag). No dossier edits made."
+    }
+  ],
+  "links": {
+    "aek_athens": {
+      "api_id": 575,
+      "how": "/teams search 'AEK' (country filtered client-side): unique exact name match"
+    },
+    "arsenal": {
+      "api_id": 42,
+      "how": "/teams search 'Arsenal' (country filtered client-side): unique exact name match"
+    },
+    "aston_villa": {
+      "api_id": 66,
+      "how": "/teams search 'Aston Villa' (country filtered client-side): unique exact name match"
+    },
+    "barcelona": {
+      "api_id": 529,
+      "how": "/teams search 'Barcelona' (country filtered client-side): unique exact name match"
+    },
+    "bayern_munich": {
+      "api_id": 157,
+      "how": "pinned manually (--accept)"
+    },
+    "borussia_dortmund": {
+      "api_id": 165,
+      "how": "/teams search 'Dortmund' (country filtered client-side): unique exact name match"
+    },
+    "club_brugge": {
+      "api_id": 569,
+      "how": "/teams search 'Club Brugge' (country filtered client-side): unique exact name match"
+    },
+    "galatasaray": {
+      "api_id": 645,
+      "how": "/teams search 'Galatasaray' (country filtered client-side): unique exact name match"
+    }
+  },
+  "link_notes": {
+    "bayern_munich": "pinned 157 'Bayern München' (Germany): the only senior men's team among candidates; others were W/II/U19 or different clubs (Bayern Alzenau, Bayern Hof).",
+    "atletico_madrid": "search rejected: API search field allows only alphanumerics/spaces ('Atlético'); needs an ASCII search term. Not linked."
+  },
+  "not_processed": [
+    "aek_athens",
+    "arsenal",
+    "aston_villa",
+    "atletico_madrid",
+    "barcelona",
+    "bayern_munich",
+    "bodo_glimt",
+    "borussia_dortmund",
+    "club_brugge",
+    "como",
+    "fenerbahce",
+    "feyenoord",
+    "inter",
+    "lask",
+    "lens",
+    "lille",
+    "liverpool",
+    "manchester_city",
+    "manchester_united",
+    "napoli",
+    "porto",
+    "psg",
+    "psv",
+    "rb_leipzig",
+    "real_betis",
+    "real_madrid",
+    "roma",
+    "sabah",
+    "shakhtar_donetsk",
+    "slavia_praha",
+    "slovan_bratislava",
+    "sporting_cp",
+    "stuttgart",
+    "viking",
+    "villarreal"
+  ],
+  "out_of_scope_new_files": "club dossiers added during this run by another workflow step (untracked); not part of the original 36"
+}
