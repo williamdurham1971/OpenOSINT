@@ -1,0 +1,129 @@
+{
+  "id": "xz7Oft6C-ZI",
+  "title_tr": "Batı'da az bilinen Çinli spor giyim grubu Anta ve marka satın alma stratejisi",
+  "category": "Şirket vakası",
+  "region": ["Çin", "Hong Kong", "Almanya", "ABD", "Birleşik Krallık"],
+  "summary_tr": "Video, Fujian kökenli Anta'nın Nike ve Adidas'ın ardından dünyanın üçüncü büyük spor giyim grubu olduğunu ve Batı'da adı bilinmese de birçok tanınmış markaya ortak ya da hak sahibi olduğunu anlatıyor. Grubun asıl gücü, mağazaların büyük kısmını kendisinin ya da doğrudan satış modelinin işletmesi; bu sayede fiyatı ve stoğu kendisi yönetiyor. Bu düzeni Çin'de zarar eden yabancı markalara uyguluyor: Fila'nın Çin haklarını ucuza alıp kâr makinesine çevirdi, aynı yöntemi Amer Sports (Arc'teryx, Salomon, Wilson) ve Descente ile tekrarladı, son olarak Puma'nın yaklaşık üçte birine yakın payını indirimli fiyattan aldı. Video, Nike'ı tek başına büyüyerek yakalamanın uzun süreceğini, bu yüzden Anta'nın zor durumdaki Batılı markaları satın alarak büyümeye devam edeceğini savunuyor.",
+  "key_points": [
+    "Anta, Çin spor giyim pazarında Nike ve Adidas'tan daha büyük pay tutuyor; satıştan çok kârlılığı hızlı büyüyor.",
+    "Mağazaların büyük çoğunluğu doğrudan satış modelinde; aracı olmadığı için fiyat ve stok kararlarını grup veriyor.",
+    "Fila'nın yalnızca Çin haklarını zarar ederken alıp kendi mağaza ağına bağladı; birkaç yıl içinde grubun kârının yaklaşık yarısını getirir hale geldi.",
+    "Anta adını taşımayan markaların büyümesi Anta ve Fila'nın yavaşlamasını telafi ediyor.",
+    "Puma'daki pay, Çin satışı zayıf bir markayı büyütmek ve Avrupa-ABD raflarına erişmek için alındı.",
+    "Video, bir sonraki hedefin satışı küçülen ve sahipleri çıkmak isteyen bir Batılı marka olacağını öngörüyor; İngiliz Castore adı ortaya atılıyor ama imzalanmış bir şey yok."
+  ],
+  "numbers": [
+    {"label": "Anta piyasa değeri", "value": 28, "unit": "milyar $", "context": "Hong Kong borsasında yılın başındaki değer"},
+    {"label": "Çin spor giyim pazar payı", "value": 23, "unit": "%", "context": "Anta'nın Çin pazarındaki yaklaşık payı"},
+    {"label": "Grup satışı (geçen yıl)", "value": 11, "unit": "milyar $", "context": "Rekor satış"},
+    {"label": "Satış büyümesi", "value": 13.3, "unit": "%", "context": "Geçen yılki grup satış artışı"},
+    {"label": "Faaliyet kârı", "value": 2.7, "unit": "milyar $", "context": "Satıştan hızlı büyüdü"},
+    {"label": "100 $ satıştan kalan faaliyet kârı", "value": 27, "unit": "$", "context": "Bu yılın ilk yarısı"},
+    {"label": "Anta markası büyümesi", "value": 3.7, "unit": "%", "context": "Geçen yıl"},
+    {"label": "Fila büyümesi", "value": 6.9, "unit": "%", "context": "Geçen yıl, Çin'de"},
+    {"label": "Diğer markaların büyümesi", "value": 59.2, "unit": "%", "context": "Descente vb. markaların toplam gelir artışı; yaklaşık 2,4 milyar $'a ulaştı"},
+    {"label": "Halka arz geliri (2007)", "value": 406, "unit": "milyon $", "context": "600 milyon yeni hisse, şirketin dörtte biri"},
+    {"label": "Toplam mağaza", "value": 12000, "unit": "mağaza", "context": "12 binden fazla mağaza; 10 bini aşkını doğrudan satış modelinde (2024 ortası)"},
+    {"label": "Anta'nın kendi işlettiği mağaza", "value": 6000, "unit": "mağaza", "context": "6 binden fazla"},
+    {"label": "Fila Çin hakları bedeli (2009)", "value": 65, "unit": "milyon $", "context": "O sırada Çin'de 50 mağazası vardı ve yılda yaklaşık 4,5 milyon $ zarar ediyordu"},
+    {"label": "Amer Sports satın alma bedeli", "value": 5.1, "unit": "milyar $", "context": "FountainVest, Tencent ve Chip Wilson ile ortak alım"},
+    {"label": "Amer Sports satışı (2025)", "value": 6.6, "unit": "milyar $", "context": "Bir yılda %27 artış"},
+    {"label": "Amer Büyük Çin satışı (2026 2. çeyrek)", "value": 556, "unit": "milyon $", "context": "%35,5 artış"},
+    {"label": "Serbest nakit (2026 ilk yarı)", "value": 1.6, "unit": "milyar $", "context": "Puma payına ödenen tutara yakın"},
+    {"label": "Puma payı bedeli", "value": 1.8, "unit": "milyar $", "context": "Puma'nın %29'u için hisse başına 35 euro, nakit"},
+    {"label": "Puma satışı (2025)", "value": 8.2, "unit": "milyar $", "context": "%8,1 düşüş; şirket zarara geçti"},
+    {"label": "Puma'nın Çin satış payı", "value": 7, "unit": "%", "context": "Anta'nın doldurmak istediği boşluk"},
+    {"label": "Nike satışı (geçen yıl)", "value": 46.4, "unit": "milyar $", "context": "Anta'nın dört katından fazla"},
+    {"label": "Adidas satışı (geçen yıl)", "value": 29.6, "unit": "milyar $", "context": "Anta'nın iki katından fazla"},
+    {"label": "Anta + Amer + Puma toplam satış", "value": 26, "unit": "milyar $", "context": "Anlatıcının kendi toplamı; Amer ve Puma'da yalnızca pay sahibi"},
+    {"label": "Nike'ı yakalama süresi", "value": 12, "unit": "yıl", "context": "Nike hiç büyümezse ve Anta yılda %13 büyürse"}
+  ],
+  "chart": {
+    "type": "hbar",
+    "title": "Spor giyim devlerinin yıllık satışı",
+    "unit": "milyar $",
+    "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Anta+Amer+Puma toplamı anlatıcının kendi hesabıdır ve Anta'nın konsolide satışı değildir.",
+    "data": [
+      {"label": "Nike", "value": 46.4},
+      {"label": "Adidas", "value": 29.6},
+      {"label": "Anta + Amer + Puma (toplam)", "value": 26},
+      {"label": "Anta grubu", "value": 11},
+      {"label": "Puma (2025)", "value": 8.2},
+      {"label": "Amer Sports (2025)", "value": 6.6}
+    ]
+  },
+  "diagram": {
+    "type": "cycle",
+    "title": "Anta'nın marka dönüştürme döngüsü",
+    "steps": [
+      {"label": "Mağaza ağını kontrol et", "detail": "Mağazaların çoğu doğrudan satış modelinde; fiyat ve stok kararı grupta."},
+      {"label": "Yüksek kâr marjı", "detail": "Aracı payı olmadığı için satış büyüdükçe kârlılık da artıyor."},
+      {"label": "Zor durumdaki markayı al", "detail": "Çin'de zayıf satan yabancı markanın hakları ya da payı indirimli fiyattan alınıyor."},
+      {"label": "Markayı mağazalara bağla", "detail": "Tanınmış logo, Anta'nın binlerce mağazası ve fiyat disipliniyle satılıyor."},
+      {"label": "Nakit üret", "detail": "Dönüşen marka gruba kâr ve serbest nakit getiriyor."},
+      {"label": "Sıradaki markaya yatır", "detail": "Biriken nakit bir sonraki satın almanın bütçesi oluyor."}
+    ]
+  },
+  "business_ideas": [
+    {
+      "name": "Türkiye'de zayıf satan yabancı spor ve outdoor markalarının ülke haklarını devralıp işletme",
+      "insight": "Anta, Fila'nın yalnızca Çin haklarını zarar ederken ucuza alıp kendi satış kanalına bağlayarak kâra geçirdi.",
+      "problem": "Birçok orta ölçekli Avrupa spor ve outdoor markası Türkiye'de ya hiç yok ya da zayıf bir distribütörle zarar ediyor; marka sahibi bu pazarı yönetecek kaynak ayırmıyor.",
+      "solution": "Mevcut bir mağaza ve online kanal üzerine, Türkiye'de performansı düşük 2-3 markanın ülke lisansını ya da münhasır dağıtım hakkını düşük peşin bedel + satış payı ile alıp fiyat ve stok disipliniyle işleten bir marka işletme şirketi.",
+      "target": "Türkiye'de distribütörü zayıf ya da hiç olmayan Avrupa outdoor, koşu ve raket sporu markaları",
+      "revenue_model": "Perakende ve online satış marjı; marka sahibine satış üzerinden lisans payı",
+      "first_step": "Türkiye'de resmi distribütörü olmayan ya da birden fazla kez distribütör değiştirmiş 20 markayı listele, 5'inin ihracat sorumlusuyla görüşüp ülke hakkı koşullarını öğren.",
+      "capital": "Yüksek",
+      "difficulty": 4,
+      "turkey_angle": "Türkiye'nin büyük ve genç spor giyim pazarı ile Avrupa'ya yakın tedarik, bu modeli Türkiye'den yürütülebilir kılıyor; ancak stok finansmanı ve kur riski ciddi.",
+      "risks": "Stok ve kur riski; marka sahibinin hakları geri alması; büyük perakendecilerle rekabet; Anta gibi bir mağaza ağı olmadan model zayıflar.",
+      "originality": 3,
+      "problem_solving": 3,
+      "score_note": "Ülke distribütörlüğü bilinen bir iş; farklılık 'zarar eden markayı seç ve kendi kanalınla dönüştür' disiplininde, mağaza ağı olmayan biri için sorunu kısmen çözer.",
+      "similar": [{"id": "NNUQi3-8vB4", "name": "Türk bölgesel perakende ve kafe markaları için yurt dışı master lisans paketi"}]
+    },
+    {
+      "name": "Bayi kanalıyla satan giyim ve ayakkabı markaları için mağaza bazlı satış ve stok görünürlük aracı",
+      "insight": "Anta mağazaların çoğunu doğrudan modele geçirdiği için bir ürün satmayı bıraktığında bunu kendi hesaplarında görüp fiyatla hemen tepki veriyor.",
+      "problem": "Bayi ve franchise ağıyla satan orta ölçekli markalar, hangi mağazada hangi ürünün durduğunu haftalar sonra öğreniyor; yanlış stok dağılımı indirime ve iadeye dönüşüyor.",
+      "solution": "Bayilerin kasa ya da ön muhasebe sistemlerinden günlük satış ve stok verisini otomatik çeken, markaya mağaza-ürün bazında satış hızı, duran stok ve transfer önerisi veren abonelik aracı; bayiye karşılığında otomatik sipariş önerisi.",
+      "target": "50-300 bayi noktası olan Türk ayakkabı, giyim ve spor markaları",
+      "revenue_model": "Marka başına aylık abonelik + bağlanan mağaza başına ücret",
+      "first_step": "Bayi ağıyla çalışan 10 markanın satış müdürüyle görüş; bayilerin hangi kasa ve muhasebe programlarını kullandığını ve verinin bugün nasıl toplandığını çıkar.",
+      "capital": "Orta",
+      "difficulty": 3,
+      "turkey_angle": "Türkiye'de ayakkabı ve giyimde bayi modeli yaygın; yerel kasa ve muhasebe programlarına bağlantı yerel bir oyuncuya avantaj sağlar.",
+      "risks": "Bayilerin veri paylaşmak istememesi; dağınık yazılımlarla entegrasyon maliyeti; büyük perakende yazılımlarının aynı özelliği eklemesi; kişisel veri ve ticari sır sözleşmeleri gerekli.",
+      "originality": 3,
+      "problem_solving": 4,
+      "score_note": "Perakende analitiği var ama bayi ağına özel, kasa verisini çeken hafif bir araç Türkiye'de sınırlı; sorun gerçek ve kayıp ölçülebilir.",
+      "similar": [{"id": "9OORw8yLcwA", "name": "Çok satıcılı markalar için yetkili satıcı fiyat ve vitrin denetimi"}]
+    },
+    {
+      "name": "Satışı küçülen tüketici markalarında hissedar değişimi ve satın alma sinyali takip servisi",
+      "insight": "Video, Anta'nın bir sonraki hamlesini görmek için satışı küçülen Batılı markaları ve onların hisselerini kimin topladığını izlemeyi öneriyor.",
+      "problem": "Yatırımcılar, tedarikçiler ve distribütörler, zor durumdaki bir markanın el değiştireceğini genellikle haber çıktığında öğreniyor; bu da sözleşme ve fiyatlama kararlarını geç kılıyor.",
+      "solution": "Halka açık tüketici markalarının çeyreklik satış düşüşünü, borsa önemli pay bildirimlerini ve büyük hissedar çıkışlarını birleştirip 'satın alma adayı' skoruyla haftalık uyarı veren veri servisi.",
+      "target": "Markaların tedarikçileri ve distribütörleri, küçük yatırım fonları, birleşme-satın alma danışmanları",
+      "revenue_model": "Aylık abonelik; sektör bazlı özel rapor satışı",
+      "first_step": "Avrupa ve ABD'de halka açık 40 spor ve moda markası için son iki yılın satış ve önemli pay bildirimi verisini topla; geçmişteki satın almaların bu sinyallerle önceden görülüp görülemeyeceğini test et.",
+      "capital": "Düşük",
+      "difficulty": 3,
+      "turkey_angle": "Tamamen uzaktan yürütülebilir; Türk tekstil fason üreticileri için müşterisinin el değiştirme riskini önceden görme aracı olarak da satılabilir.",
+      "risks": "Sinyalin isabeti düşük olabilir; büyük veri sağlayıcılarının benzer filtreleri var; yatırım tavsiyesi sayılmaması için içerik bilgi amaçlı tutulmalı.",
+      "originality": 3,
+      "problem_solving": 3,
+      "score_note": "Pay bildirimi ve finansal veri servisleri mevcut; tedarikçi ve fasoncu bakışıyla dar bir nişe uyarlanması farklılık, ama etki dolaylı.",
+      "similar": []
+    }
+  ],
+  "skeptic_notes": [
+    "Açılıştaki 'beğendiğin her spor markası Çin'e ait' iddiası abartılı: video ilerde Anta'nın Fila'da yalnızca Çin haklarına, Amer Sports ve Puma'da ise yalnızca paya sahip olduğunu kendisi söylüyor.",
+    "Anta+Amer+Puma toplam 26 milyar $ rakamı anlatıcının kendi toplamı; konsolide bir satış değil ve Adidas ile doğrudan karşılaştırılamaz.",
+    "Castore'un satın alma hedefi olduğu yalnızca 'adı çıktı' düzeyinde; videoda da imzalanmış bir şey olmadığı belirtiliyor.",
+    "Puma payının 35 euro'dan alındığı, Artemis'in 40 euronun üzerini beklediği ve işlemin 7 Ekim'de kapandığı tek kaynaklı; bağımsız doğrulanmadı.",
+    "12 yılda Nike'ı yakalama hesabı Nike'ın hiç büyümemesi gibi gerçek dışı bir varsayıma dayanıyor; videoda da bu açıkça söyleniyor.",
+    "Farklı yıllara ve kur çevrimlerine ait rakamlar (geçen yıl, 2025, 2026 ilk yarısı) karışık kullanılıyor; dolar karşılıkları muhtemelen yaklaşık.",
+    "Videoda Statrys'in Asya iş bülteninin reklamı var (reklam içeriği)."
+  ]
+}
