@@ -1,0 +1,132 @@
+{
+  "id": "x8ouy6UyTN8",
+  "title_tr": "Singapur'un asıl sorunu para değil, nüfus",
+  "category": "Güneydoğu Asya",
+  "region": ["Singapur", "Güneydoğu Asya"],
+  "summary_tr": "Video, Singapur'un ailelere ve hanelere büyük nakit ödemeler yapıp yine de bütçe fazlası verebilmesini ülkenin rezerv kuralına bağlıyor: devlet, GIC, MAS ve Temasek'in yönettiği rezervlerden beklenen getirinin en fazla yarısını harcayabiliyor, ana para ise dokunulmadan büyüyor. Bu birikimin kaynağı olarak 1965'te yoksul bir liman şehri olan ülkenin ithalat ikamesi yerine ihracata ve çok uluslu şirketlere kapı açmasını gösteriyor. Fonların son yılı rekor olsa da on yıllık getirinin basit bir hisse endeksinin gerisinde kaldığını ve bunun mecliste tartışıldığını not ediyor. Asıl sorunun doğurganlığın tarihi dip seviyeye inmesi olduğunu, devletin buna göç ve aile ödemeleriyle, girişimcileri çekmeye yönelik düşük vergi ve bölge merkezi avantajlarıyla yanıt verdiğini anlatıyor. Son bölüm Singapur'da şirket kurmanın yerleşik direktör, şirket sekreteri ve banka hesabı zorluklarını sıralayıp Statrys'in hizmetini tanıtıyor.",
+  "key_points": [
+    "Devlet, rezervlerden beklenen getirinin en fazla yarısını harcayabiliyor; kalan yarı yeniden yatırılıyor ve ana para korunuyor.",
+    "2025 mali yılında bütçe fazlası planlanan rakamın iki katını aştı.",
+    "Temasek son 12 ayda rekor değere ulaştı ama on yıllık getirisi küresel hisse endeksinin ve Singapur endeksinin gerisinde kaldı.",
+    "Doğurganlık hızı kadın başına 0,87 ile tarihi dibe indi; vatandaş sayısının 2040'ların başında azalmaya başlayabileceği uyarısı var.",
+    "Devlet hem yılda on binlerce yeni vatandaş almayı hem de çocuk başına ödemeleri artırmayı planlıyor.",
+    "Yeni şirketlere ilk üç yıl tanınan kısmi vergi muafiyetiyle düşük kârda etkin vergi oranı yaklaşık %6'ya iniyor; ancak yerleşik direktör ve sıkılaşan banka kontrolleri kuruluşu zorlaştırıyor."
+  ],
+  "numbers": [
+    {"label": "Çocuk başına toplam destek", "value": 55000, "unit": "$", "context": "Doğumdan 17 yaşına kadar çocuk başına yaklaşık ödeme"},
+    {"label": "Doğumdaki ilk ödeme", "value": 7800, "unit": "$", "context": "Bebekle birlikte gelen ilk ödeme"},
+    {"label": "Beklenen bütçe fazlası (2025 mali yılı)", "value": 5.3, "unit": "milyar $", "context": "Hükümetin planladığı fazla"},
+    {"label": "Gerçekleşen bütçe fazlası (2025 mali yılı)", "value": 11.8, "unit": "milyar $", "context": "Planın iki katından fazla"},
+    {"label": "Bütçe fazlasının ekonomiye oranı", "value": 1.9, "unit": "%", "context": "Gerçekleşen fazlanın ekonominin büyüklüğüne oranı"},
+    {"label": "Kişi başı gelir 1965", "value": 500, "unit": "$", "context": "Meksika ve Güney Afrika ile aynı seviye"},
+    {"label": "Kişi başı gelir 1990", "value": 13000, "unit": "$", "context": "Güney Kore, İsrail ve Portekiz'in önüne geçtiği seviye"},
+    {"label": "Kişi başı gelir 2015", "value": 56000, "unit": "$", "context": "Elli yılda yüz katın üzerinde artış"},
+    {"label": "Temasek portföyü (Mart 2026)", "value": 404, "unit": "milyar $", "context": "Rekor değer; bir yılda yaklaşık 38 milyar $ artış"},
+    {"label": "Temasek bir yıllık getiri", "value": 10.5, "unit": "%", "context": "Mart 2026'ya kadar 12 ay"},
+    {"label": "Temasek on yıllık yıllık getiri", "value": 5, "unit": "%", "context": "Son on yılın yıllık ortalaması"},
+    {"label": "Küresel hisse endeksi on yıllık getiri", "value": 9, "unit": "%", "context": "Aynı dönemde yıllık"},
+    {"label": "Singapur endeksi on yıllık getiri", "value": 6, "unit": "%", "context": "Aynı dönemde yıllık"},
+    {"label": "Büyüme 2025", "value": 5, "unit": "%", "context": "Singapur ekonomisinin 2025 büyümesi"},
+    {"label": "Büyüme 2026 ilk yarı", "value": 6.1, "unit": "%", "context": "2026'nın ilk yarısı"},
+    {"label": "Doğurganlık hızı 2015", "value": 1.24, "unit": "çocuk/kadın", "context": "Karşılaştırma yılı"},
+    {"label": "Doğurganlık hızı (önceki yıl)", "value": 0.97, "unit": "çocuk/kadın", "context": "Son rakamdan bir yıl önce"},
+    {"label": "Doğurganlık hızı (geçen yıl)", "value": 0.87, "unit": "çocuk/kadın", "context": "Tarihi dip"},
+    {"label": "Yıllık yeni vatandaş hedefi (üst sınır)", "value": 30000, "unit": "kişi", "context": "Önümüzdeki beş yılda yılda 25.000-30.000"},
+    {"label": "Aile desteği bütçesi", "value": 5.5, "unit": "milyar $", "context": "Bu mali yıl için planlanan"},
+    {"label": "Hane başı kupon", "value": 390, "unit": "$", "context": "Ocak 2027'den Haziran 2026'ya öne çekildi"},
+    {"label": "Enerji şoku ek yardımı", "value": 780, "unit": "milyon $", "context": "Nisan'da ayrılan ek destek"},
+    {"label": "Nakit ödeme alan yetişkin vatandaş", "value": 2.4, "unit": "milyon kişi", "context": "Eylül 2026'dan itibaren kişi başı yaklaşık 310-470 $"},
+    {"label": "Kurumlar vergisi", "value": 17, "unit": "%", "context": "Yabancı ve yerli için aynı düz oran"},
+    {"label": "Yeni şirket etkin vergi oranı", "value": 6, "unit": "%", "context": "Yaklaşık 155.000 Singapur doları kârda, ilk üç yıl muafiyetiyle"},
+    {"label": "Güneydoğu Asya tüketicisi", "value": 684, "unit": "milyon kişi", "context": "Singapur merkezli erişilebilir bölge pazarı"},
+    {"label": "Bölge merkezi olan çok uluslu şirket (2023)", "value": 4200, "unit": "şirket", "context": "Hong Kong'un üç katından fazla"},
+    {"label": "Kara para davası (2023)", "value": 2.3, "unit": "milyar $", "context": "Ülke tarihinin en büyüğü; 9 finans kuruluşu parayı işlemiş"}
+  ],
+  "chart": {
+    "type": "hbar",
+    "title": "Son on yılda yıllık ortalama getiri: Temasek ve hisse endeksleri",
+    "unit": "%",
+    "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Para birimi ve dönem sınırları videoda belirtilmedi.",
+    "data": [
+      {"label": "Küresel hisse endeksi", "value": 9},
+      {"label": "Singapur hisse endeksi", "value": 6},
+      {"label": "Temasek", "value": 5}
+    ]
+  },
+  "diagram": {
+    "type": "cycle",
+    "title": "Singapur'un rezerv kuralı ve harcama döngüsü",
+    "steps": [
+      {"label": "İhracat birikimi", "detail": "On yıllarca ihracata dayalı büyüme devlet rezervlerini doldurdu."},
+      {"label": "Fonlar yatırım yapar", "detail": "GIC, MAS ve Temasek rezervleri dünya genelinde hisse, tahvil ve şirketlere yatırır."},
+      {"label": "Getirinin yarısı harcanır", "detail": "Devlet beklenen getirinin en fazla yarısını bütçeye alabilir."},
+      {"label": "Diğer yarı geri döner", "detail": "Kalan yarı yeniden yatırılır, ana paraya dokunulmaz."},
+      {"label": "Havuz büyür", "detail": "Büyüyen havuz bir sonraki yıl harcanabilir payı da büyütür."},
+      {"label": "Aileye ve haneye ödeme", "detail": "Harcanabilir pay çocuk desteği ve hane ödemelerine gider; fonlar kötü bir on yıl geçirirse bu pay küçülür."}
+    ]
+  },
+  "business_ideas": [
+    {
+      "name": "BES ve kamu fonları için on yıllık endeks kıyas karnesi",
+      "insight": "Temasek'in bir yıllık rekoru güzel görünürken on yıllık getirisinin basit bir hisse endeksinin gerisinde kaldığı ortaya çıktı ve bu mecliste tartışıldı.",
+      "problem": "Türkiye'de BES katılımcıları ve kurumsal yatırımcılar fon getirilerini çoğunlukla kısa dönemli ve enflasyonla bulanık rakamlarla görüyor; aynı riskteki basit bir endeks sepetine göre uzun vadede ne kaybettiklerini bilmiyor.",
+      "solution": "Her BES fonu ve kamuya açık kurumsal fon için 5 ve 10 yıllık getiriyi, aynı varlık dağılımındaki düşük maliyetli endeks sepetiyle ve kesilen yönetim ücretiyle yan yana koyan, aylık güncellenen bir karne sitesi ve bireysel 'fon değiştirirsem ne olurdu' hesaplayıcısı.",
+      "target": "BES katılımcıları, işveren katkılı emeklilik planı yöneten insan kaynakları birimleri, finans içerik üreticileri",
+      "revenue_model": "Bireysel kullanıcıya ücretsiz karne; ayrıntılı rapor ve işveren panosu için yıllık abonelik; finans medyasına veri lisansı",
+      "first_step": "Kamuya açık fon fiyat verisinden en büyük 30 BES fonunun 10 yıllık endeks kıyasını çıkarıp tek sayfalık karne olarak yayınlamak ve 200 kullanıcıdan hesaplayıcı için ödeme isteği ölçmek.",
+      "capital": "Düşük",
+      "difficulty": 2,
+      "turkey_angle": "Fon fiyat verisi Türkiye'de kamuya açık; Türkçe ve yerel fonlara odaklı bağımsız bir karne boşluğu var. Yatırım tavsiyesi sınırına girmemek için yalnız geçmiş veri karşılaştırması sunulmalı.",
+      "risks": "Yatırım danışmanlığı izni gerektirecek öneri diline kayma; enflasyon ve kur dönemlerinde doğru kıyas endeksi seçimi tartışmalı; fon şirketlerinin itirazı.",
+      "originality": 3,
+      "problem_solving": 3,
+      "score_note": "Fon karşılaştırma siteleri var ama on yıllık endeks kıyasını ücretle birlikte sade bir karneye döken Türkçe araç az; fayda bilgi düzeyinde kalıyor.",
+      "similar": [{"id": "IF6UdjjiHh0", "name": "Emeklilik/BES fonu dolaylı maruziyet şeffaflık aracı"}]
+    },
+    {
+      "name": "Yeni ebeveynler için devlet ve işveren destekleri hak takip uygulaması",
+      "insight": "Singapur doğurganlık düşüşüne karşı ailelere tek bir ödeme değil, doğumdan 17 yaşa kadar parçalı birçok ödeme ve destek kanalıyla yanıt veriyor; doğum oranı düşen ülkelerde bu destekler çoğalıyor.",
+      "problem": "Türkiye'de doğum yardımı, doğum izni ödeneği, yarı zamanlı çalışma ödeneği, belediye ve işveren destekleri farklı kurumlarda dağınık; aileler hak ettikleri ödemeleri ve başvuru sürelerini kaçırabiliyor.",
+      "solution": "Doğum tarihi, çalışma durumu ve ikamet ilçesine göre ailenin alabileceği tüm destekleri, başvuru takvimini ve gereken belgeleri çıkaran, süre dolmadan hatırlatan bir mobil uygulama; işverenlere yan hak olarak lisanslanır.",
+      "target": "Yeni ebeveynler; çalışanlarına doğum ve ebeveynlik desteği sunmak isteyen orta ve büyük işverenler",
+      "revenue_model": "İşverenlere çalışan başı yıllık lisans; bireysel kullanım ücretsiz; bebek ürünü markalarıyla reklamsız iş birliği yerine sponsorlu rehber içeriği",
+      "first_step": "İstanbul'daki üç büyük ilçe için tüm merkezi ve belediye desteklerini tek tabloda toplayıp 50 yeni ebeveynle 'kaçırdığınız destek var mıydı' görüşmesi yapmak.",
+      "capital": "Düşük",
+      "difficulty": 2,
+      "turkey_angle": "Türkiye'de de doğurganlık düşüşü gündemde ve destekler artıyor; mevzuat değişikliklerini hızlı takip eden yerel bir ekip avantajlı.",
+      "risks": "Kurallar sık değiştiği için hatalı bilgi verme riski ve sorumluluk; e-Devlet entegrasyonu olmadan başvuru adımı kullanıcıda kalır; ödeme isteği düşük olabilir.",
+      "originality": 3,
+      "problem_solving": 3,
+      "score_note": "Hak bilgilendirme siteleri var ama kişiye özel takvim ve işveren yan hakkı olarak satılan bir araç yaygın değil; kaybedilen para gerçek ama ölçeği belirsiz.",
+      "similar": []
+    },
+    {
+      "name": "Singapur'daki şirketin Türkiye'de kontrol edilen yabancı kurum olarak vergilenme riski hesaplayıcısı",
+      "insight": "Video, yeni Singapur şirketinin ilk yıllarda etkin vergi oranının yaklaşık %6'ya, bu yıl ek indirimle daha da aşağı indiğini öne çıkarıyor; Türkiye'de yaşayan ortak için bu düşük oran kendi ülkesinde vergilenme kuralını tetikleyebilir.",
+      "problem": "Singapur'da şirket kurmayı düşünen Türk girişimciler başlıktaki düşük vergi oranına bakıp karar veriyor; Türkiye'deki kontrol edilen yabancı kurum kuralları nedeniyle kârın Türkiye'de vergilenebileceğini sonradan öğreniyor.",
+      "solution": "Kâr, gelir türü, ortaklık payı ve Singapur muafiyet dilimlerini girerek Singapur'da ödenecek vergiyi ve Türkiye'deki kontrol edilen yabancı kurum kuralına göre ek vergi riskini yıl yıl gösteren hesaplayıcı; sonucu yeminli mali müşavire iletilecek rapor olarak verir.",
+      "target": "Singapur veya Hong Kong'da şirket kurmayı düşünen, Türkiye'de vergi mukimi girişimciler ve onların mali müşavirleri",
+      "revenue_model": "Rapor başına ücret; mali müşavir bürolarına yıllık lisans; kuruluş hizmeti sağlayıcılarına yönlendirme ortaklığı",
+      "first_step": "Bir vergi uzmanıyla birlikte kuralın koşullarını tabloya döküp beş gerçek senaryoyla örnek rapor hazırlamak ve 10 mali müşavire ödeme isteğini sormak.",
+      "capital": "Düşük",
+      "difficulty": 3,
+      "turkey_angle": "Doğrudan Türk vergi mukimlerine yönelik; Türkçe ve Türk mevzuatına göre hesap yapan araç az.",
+      "risks": "Vergi danışmanlığı sorumluluğu: araç bir yeminli mali müşavir görüşünün yerini tutmamalı ve bunu açıkça yazmalı; mevzuat değiştikçe güncelleme şart; yasal vergi planlamasının ötesine geçen kaçınma kurgularına destek verilmemeli.",
+      "originality": 2,
+      "problem_solving": 4,
+      "score_note": "Daha önceki offshore uyum fikirlerine çok yakın; fark yalnızca Singapur'un yeni şirket muafiyetine odaklanması, ama hatalı karar maliyeti gerçek.",
+      "similar": [
+        {"id": "pira0yipY9c", "name": "Türk vergi mukimleri için offshore yapı uyum kontrol aracı"},
+        {"id": "-po2y1lRN8E", "name": "Türk e-ihracatçılar için HK/Singapur yapı karar ve uyum aracı"}
+      ]
+    }
+  ],
+  "skeptic_notes": [
+    "Videonun son bölümü Statrys'in Singapur şirket kuruluşu, yerleşik direktör ve hesap hizmetinin reklamı; 'beş günde kuruluş' iddiası şirketin kendi beyanı.",
+    "Para birimleri karışık: bazı tutarlar açıkça Singapur doları ile verilirken (vergi muafiyeti dilimleri), çoğu tutar dolara çevrilmiş görünüyor; hangi rakamın hangi para biriminde olduğu her zaman belli değil.",
+    "Kişi başı gelirin elli yılda yüz katın üzerinde arttığı iddiası enflasyondan arındırılmamış cari dolar rakamlarına dayanıyor gibi; gerçek artış çok daha düşüktür.",
+    "Temasek ile endekslerin on yıllık getiri karşılaştırmasında dönem sınırları, para birimi ve getiri tanımı (hissedar getirisi mi, portföy getirisi mi) belirtilmedi; kıyas tam olarak aynı ölçüde olmayabilir.",
+    "Yaklaşık %6 etkin vergi oranı yalnız ilk üç yıl ve düşük kâr seviyesi için geçerli; Türkiye'de yaşayan ortaklar için kendi ülkelerindeki vergi kuralları bu avantajı ortadan kaldırabilir, videoda bu konuya değinilmiyor.",
+    "Devletin flört uygulamasında kullanılan 'Nobel ödüllü formül' adı ve uygulamanın ayrıntıları videoda belirtilmiyor; doğrulanmadı."
+  ]
+}
