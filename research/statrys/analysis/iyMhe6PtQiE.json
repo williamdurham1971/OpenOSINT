@@ -1,0 +1,127 @@
+{
+  "id": "iyMhe6PtQiE",
+  "title_tr": "Çin'in havacılık sektörü: elektrikli uçak, C919 ve uçak kiralama gücü",
+  "category": "Jeopolitik & ticaret",
+  "region": ["Çin", "ABD", "Avrupa", "Güneydoğu Asya"],
+  "summary_tr": "Video, Çin'in yolcu taşıyan 19 koltuklu elektrikli uçağının Boeing ve Airbus için bir tehdit olmadığını, asıl bakılması gereken uçağın Comac C919 olduğunu savunuyor. C919 teslimatta hedefin çok gerisinde kaldı ve motoru dahil kritik parçalarının çoğu Batılı şirketlerden geliyor; anlatıcıya göre Çin otomobilde motoru atlayarak kazandı ama uçakta atlanacak bir basamak yok. Buna karşılık daha küçük C909, Çin finansmanı ve komşu ülkelerin onayıyla Güneydoğu Asya'da müşteri buluyor. Çin'in havacılıktaki asıl gücü ise üretimde değil kiralamada: ucuz devlet bankası parasıyla Boeing ve Airbus alıp dünyadaki havayollarına kiralıyor. Sonuç, karşılıklı bağımlılık: Batı'da motor ve sertifika, Çin'de ucuz para ve nadir toprak elementleri var.",
+  "key_points": [
+    "Elektrikli uçak kısa mesafe için tasarlanmış küçük bir model; anlatıcı bunu havayolu pazarına değil, Çin'in alçak irtifa ekonomisi planına bağlıyor.",
+    "Bataryanın ağırlığı, büyük yolcu uçaklarının elektrikle uçmasını bugünkü teknolojiyle engelliyor; Boeing ve Airbus bu yüzden başka çözümlere yatırım yapıyor.",
+    "C919'u Çin tasarlayıp monte ediyor, ancak büyük tedarikçilerinin çoğu Amerikalı ve Avrupalı; motoru GE ve Safran'ın ortak şirketi CFM üretiyor.",
+    "Comac'ın küçük bölgesel jeti C909; Endonezya, Laos, Vietnam ve Kamboçya'dan havayollarıyla kiralama veya sipariş anlaşmaları yaptı.",
+    "ABD ve Avrupa sertifikasının olmaması Comac'ın önündeki en büyük engellerden biri; şirket onayı komşu ülkelerden tek tek alıyor.",
+    "Çinli kiralama şirketleri Batı yapımı uçakları satın alıp dünyaya kiralıyor; Rusya'da mahsur kalan uçaklar bu işin siyasi riskini gösterdi."
+  ],
+  "numbers": [
+    {"label": "Elektrikli uçak kapasitesi", "value": 19, "unit": "yolcu", "context": "Rakam Comac ve Çin devlet medyasından"},
+    {"label": "Elektrikli uçak menzili", "value": 400, "unit": "km", "context": "Tek şarjla; rakam Comac ve Çin devlet medyasından"},
+    {"label": "C919 teslimat hedefi (2025, ilk)", "value": 75, "unit": "uçak", "context": "Sonradan 25'e indirildi"},
+    {"label": "C919 teslimatı (2025)", "value": 13, "unit": "uçak", "context": "Aralık sonu itibarıyla; önceki yılla aynı sayı"},
+    {"label": "Airbus teslimatı (2025)", "value": 793, "unit": "uçak", "context": "Her C919'a karşılık yaklaşık 60 Airbus"},
+    {"label": "Boeing teslimatı (2025)", "value": 600, "unit": "uçak", "context": "Ticari uçak teslimatı"},
+    {"label": "C919 toplam teslimat", "value": 35, "unit": "uçak", "context": "2026 baharı itibarıyla"},
+    {"label": "C919'un Amerikalı büyük tedarikçileri", "value": 48, "unit": "şirket", "context": "Büyük tedarikçi sayımı"},
+    {"label": "C919'un Avrupalı büyük tedarikçileri", "value": 26, "unit": "şirket", "context": "Büyük tedarikçi sayımı"},
+    {"label": "C919'un Çinli büyük tedarikçileri", "value": 14, "unit": "şirket", "context": "Büyük tedarikçi sayımı"},
+    {"label": "Airbus A320 parça sayısı", "value": 340000, "unit": "parça", "context": "Uçak üretiminin zorluğunu anlatmak için; yaklaşık değer"},
+    {"label": "A320 ailesi teknik zamanında kalkış oranı", "value": 99.7, "unit": "%", "context": "Teknik gecikme olmadan kalkış; C919 için bağımsız karşılığı yok"},
+    {"label": "C909 toplam teslimat", "value": 166, "unit": "uçak", "context": "2025 ortası itibarıyla, 12 havayolunda"},
+    {"label": "VietJet C909 kiralama anlaşması", "value": 10, "unit": "uçak", "context": "Nisan 2026"},
+    {"label": "Kamboçya ulusal havayolu C909 anlaşması", "value": 20, "unit": "uçak", "context": "Yarısı kesin sipariş"},
+    {"label": "Alçak irtifa ekonomisi pazarı", "value": 148, "unit": "milyar $", "context": "2026 için beklenti"},
+    {"label": "EHang uçan taksi satışı", "value": 4, "unit": "adet", "context": "2026'nın ilk çeyreği"},
+    {"label": "BOC Aviation filosu", "value": 450, "unit": "uçak", "context": "2025 sonunda 450'den fazla; 46 ülkede 87 havayoluna kiralık"},
+    {"label": "BOC Aviation siparişteki uçak", "value": 337, "unit": "uçak", "context": "Mevcut filoya ek"},
+    {"label": "BOC Aviation geliri (2025)", "value": 2.6, "unit": "milyar $", "context": "Yıllık gelir"},
+    {"label": "BOC Aviation'ın Rusya zararı", "value": 804, "unit": "milyon $", "context": "2022'de Rusya'da kalan 17 uçak için zarar yazıldı"},
+    {"label": "Tianjin özel bölgesinden kiralanan uçak", "value": 2000, "unit": "uçak", "context": "2009'dan bu yana 2.000'den fazla"}
+  ],
+  "chart": {
+    "type": "hbar",
+    "title": "2025 uçak teslimatları: Airbus, Boeing ve C919",
+    "unit": "uçak",
+    "source_note": "Videoda belirtilen rakamlar; bağımsız doğrulanmadı. Airbus ve Boeing rakamları tüm ticari uçakları, Comac rakamları yalnızca C919'u kapsar.",
+    "data": [
+      {"label": "Airbus teslimatı", "value": 793},
+      {"label": "Boeing teslimatı", "value": 600},
+      {"label": "C919 ilk hedefi", "value": 75},
+      {"label": "C919 indirilen hedefi", "value": 25},
+      {"label": "C919 teslimatı", "value": 13}
+    ]
+  },
+  "diagram": {
+    "type": "flow",
+    "title": "Çin uçak üretmeden havacılıkta nasıl söz sahibi oldu",
+    "steps": [
+      {"label": "Ucuz banka parası", "detail": "Çin devlet bankaları kiralama şirketlerine düşük maliyetli kaynak sağlıyor."},
+      {"label": "Toplu uçak alımı", "detail": "Kiralama şirketleri Boeing ve Airbus uçaklarını çok sayıda satın alıyor."},
+      {"label": "Uzun süreli kiralama", "detail": "Uçaklar dünyadaki havayollarına 6-12 yıllığına kiralanıyor."},
+      {"label": "Düzenli kira geliri", "detail": "Uçak üretmeden dünya filosunun bir bölümünün sahibi olunuyor."},
+      {"label": "Siyasi risk", "detail": "Savaş ya da yaptırım çıktığında uçak geri alınamayabiliyor; Rusya bunun örneği."},
+      {"label": "Karşılıklı bağımlılık", "detail": "Batı motor ve sertifikayı, Çin para ve nadir toprakları elinde tutuyor; biri kesince ikisi de zarar görüyor."}
+    ]
+  },
+  "business_ideas": [
+    {
+      "name": "Yurt dışına kiralanan ekipman için geri alınabilirlik puanı ve takip servisi",
+      "insight": "BOC Aviation'ın 17 uçağı Rusya'da kaldı ve şirket 804 milyon $ zarar yazdı; kiralanan malın hangi ülkede olduğu, kiracının kendisi kadar önemli.",
+      "problem": "Yurt dışına iş makinesi, jeneratör, vinç ya da kalıp kiralayan şirketler kiracının ödeme gücüne bakıyor, ama malı o ülkeden fiilen geri alıp alamayacaklarını ölçmüyor.",
+      "solution": "Her ekipman için ülke riski, mülkiyet kaydı, sigortanın savaş ve el koyma kapsamı, sözleşmedeki geri alma hükmü ve konum verisini tek puanda toplayan; puan düşünce malı erken çekme ya da sigortayı genişletme uyarısı veren servis.",
+      "target": "Yurt dışı şantiyelere ekipman gönderen müteahhitler, iş makinesi kiralama şirketleri ve finansal kiralama kuruluşları",
+      "revenue_model": "Ekipman başına aylık ücret; sözleşme öncesi tek seferlik ülke ve sözleşme raporu",
+      "first_step": "Yurt dışına ekipman gönderen 10 şirketle görüş; son beş yılda geri alınamayan ya da geç dönen ekipmanın değerini sor ve üç gerçek sözleşmeyi bu puanla sına.",
+      "capital": "Düşük",
+      "difficulty": 3,
+      "turkey_angle": "Yurt dışında iş yapan Türk müteahhitlerle Türkiye'den satılabilir; ilk sürüm hukukçu ve sigorta aracısı desteğiyle elle hazırlanan rapor olabilir.",
+      "risks": "Yanlış puan sorumluluk doğurur; ülke riski ani değişir; müşteri sayısı sınırlı kalabilir ve sigorta şirketleri benzer hizmeti ücretsiz sunabilir.",
+      "originality": 4,
+      "problem_solving": 4,
+      "score_note": "Ülke riski raporu ve ekipman takip cihazı ayrı ayrı var, ikisini geri alınabilirlikte birleştirmek daha az görülen bir açı; kayıp büyük ama seyrek.",
+      "similar": []
+    },
+    {
+      "name": "Kurumsal seyahat ve tur şirketleri için uçak tipi ve sertifika kontrolü",
+      "insight": "Comac uçakları ABD ve Avrupa sertifikası olmadan, komşu ülkelerin onayıyla uçuyor; C919 için bağımsız güvenilirlik verisi de yayımlanmadı.",
+      "problem": "Çalışanını ya da müşterisini Asya'da iç hat veya bölgesel uçuşa bindiren şirketler, uçağın tipini ve hangi otoritenin onayladığını rezervasyon sırasında görmüyor; şirketin seyahat ya da sigorta kuralına uyup uymadığı sonradan anlaşılıyor.",
+      "solution": "Uçuş planındaki uçak tipini, hangi otoritelerin onayladığını ve işleten havayolunun durumunu tek ekranda gösteren, şirketin kendi kuralına uymayan uçuşta alternatif öneren rezervasyon eklentisi.",
+      "target": "Güneydoğu Asya'ya çalışan veya grup gönderen şirketler, tur operatörleri ve kurumsal seyahat acenteleri",
+      "revenue_model": "Acente başına aylık abonelik; kontrol edilen uçuş başına ücret",
+      "first_step": "Asya'ya grup gönderen 5 acente ve 5 şirketin seyahat kuralını incele; uçak tipi ya da sertifika şartı olup olmadığını ve sigorta poliçelerinin bunu sorup sormadığını öğren.",
+      "capital": "Düşük",
+      "difficulty": 2,
+      "turkey_angle": "Asya turu satan Türk acenteleriyle denenebilir; yazılım her pazara uyar, ancak uçuş verisi için lisans gerekir.",
+      "risks": "Uçak tipi son anda değişebilir; batı sertifikası olmaması uçağın güvensiz olduğu anlamına gelmez, yanlış sunum itibar ve hukuk sorunu yaratır; talep doğrulanmadı.",
+      "originality": 4,
+      "problem_solving": 2,
+      "score_note": "Uçak tipi bilgisi birçok yerde var, sertifika ve şirket kuralıyla eşleştirme farklı; ancak kimin ödeyeceği belirsiz.",
+      "similar": []
+    },
+    {
+      "name": "Uçak kira dönüşü için bakım kaydı tamlık denetimi",
+      "insight": "Dünyadaki ticari uçakların yarısından fazlası kiralama şirketlerinin ve uçaklar 6-12 yıllığına kiralanıyor; yani her uçak belirli aralıklarla el değiştiriyor.",
+      "problem": "Uçak iade edilirken parça ve bakım kayıtlarındaki eksikler teslimi geciktirebilir ve havayoluna ek kira ya da parça maliyeti çıkarabilir; eksik genellikle iade yaklaşınca aranıyor.",
+      "solution": "Bakım kayıtlarını iadeden 12-18 ay önce tarayıp sözleşmedeki iade şartlarıyla karşılaştıran, eksik belgeyi ve sorumlusunu listeleyen denetim hizmeti ve yazılımı.",
+      "target": "Kiralık filosu olan orta ölçekli havayolları, bakım kuruluşları ve küçük kiralama şirketleri",
+      "revenue_model": "Uçak başına sabit denetim ücreti; filo için yıllık yazılım aboneliği",
+      "first_step": "Kira dönüşü yönetmiş 5 teknik kayıt uzmanıyla görüş; en sık eksik çıkan 20 belgeyi ve gecikmenin maliyetini çıkar, sonra kimliği gizlenmiş bir kayıt setinde dene.",
+      "capital": "Orta",
+      "difficulty": 4,
+      "turkey_angle": "Türkiye'deki havayolu ve bakım ekosisteminden emekli ya da serbest uzmanlarla başlanabilir; işin sektör deneyimi olan bir ortak olmadan yürümesi zor.",
+      "risks": "Yerleşik havacılık yazılımlarıyla rekabet; gizli teknik kayıtlara erişim; hatalı denetimde sorumluluk; uzun satış süreci.",
+      "originality": 3,
+      "problem_solving": 4,
+      "score_note": "Kayıt dijitalleştirme ve iade danışmanlığı var; erken eksik tespiti somut fayda sağlar ama alıcı dar. Sorunun tanımı videodan değil, kiralama modelinden çıkarımdır.",
+      "similar": []
+    }
+  ],
+  "skeptic_notes": [
+    "Batarya karşılaştırması altyazıda 'kerosenin yaklaşık dörtte biri' gibi geçiyor. Bu oran fiziksel olarak tutmuyor: kerosenin kilogramı kabaca 12.000 watt-saat enerji taşır (bu bilgi videoda yok), 300 watt-saatlik batarya yaklaşık kırkta biri eder. Muhtemelen 'kırkta bir' yanlış yazıya dökülmüş; oran sayılara alınmadı.",
+    "Elektrikli uçağın kapasite ve menzil rakamları, videonun kendi ifadesiyle yalnızca Comac'tan ve Çin devlet medyasından geliyor.",
+    "Sertifika bölümü iki uçağı karıştırıyor: cümle C919'dan söz ederken Endonezya'nın 2022'deki onayı ve TransNusa örneği, videonun geri kalanına göre C909 ile ilgili olmalı.",
+    "Teslimat kıyası birebir değil: Airbus ve Boeing'de tüm ticari uçaklar, Comac'ta yalnızca C919 sayılıyor; C909 teslimatları bu kıyasa dahil değil.",
+    "Büyük tedarikçi sayımı (48-26-14) şirket adedini gösterir, parça değerindeki payı göstermez; videoda sayımın kaynağı ve tarihi söylenmiyor.",
+    "148 milyar $'lık alçak irtifa pazarı bir beklenti; kaynağı ve neleri kapsadığı belirtilmiyor. EHang'ın dört adetlik satışı da tek çeyreklik veri, eğilim göstermez.",
+    "2025'te nadir toprak kısıtı ile motor ihracat yasağının 'birbiriyle takas edildiği' anlatıcının yorumu; altyazıda bu cümle bozuk, anlaşmanın ayrıntısı verilmiyor.",
+    "Kapanıştaki 'Airbus daha az kaza yapıyor' sözü kişisel tercih olarak söyleniyor, veriyle desteklenmiyor."
+  ]
+}
