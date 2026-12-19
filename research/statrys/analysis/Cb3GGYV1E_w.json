@@ -1,0 +1,126 @@
+{
+  "id": "Cb3GGYV1E_w",
+  "title_tr": "Avustralya'nın Çin'e ekonomik bağımlılığı ve Çin'in yedek tedarik planı",
+  "category": "Jeopolitik & ticaret",
+  "region": ["Avustralya", "Çin", "Japonya", "Gine", "ABD"],
+  "summary_tr": "Video, Avustralya ile Çin'in birbirine bağımlı olduğunu, ama bu bağımlılığı yalnızca Çin'in azalttığını savunuyor. Avustralya'nın mal ihracat gelirinin üçte birinden fazlası Çin'den geliyor; demir cevherinde bu oran on tonda sekiz. Pandemi dönemindeki boykotta Japonya devreye girdi, fakat Çin kapıyı yeniden açınca ihracatçılar eski müşterilerine döndü. Çin ise aynı kavgadan ders çıkardı: demir cevheri alımını tek bir devlet alıcısında topladı ve Gine'deki Simandou madenine yöneldi. Anlatıcıya göre kopuş ani olmayacak; alımlar yıllar içinde azalacak ve bu, Avustralya'nın bütçesine, istihdamına, emeklilik birikimlerine ve para birimine yansıyacak.",
+  "key_points": [
+    "Avustralya yeni müşteri bulmak için Asya'da ticaret anlaşmaları imzaladı, ancak on yılın ve bir boykotun sonunda Çin'in ihracattaki payı azalmadı, biraz arttı.",
+    "Boykot sırasında Çin neredeyse her ürünü hedef aldı ama demir cevherine dokunamadı; o miktarı başka yerden alamıyordu ve rekor fiyat ödedi.",
+    "Çin buna karşı kendi madenlerini, yurt dışındaki Çin sahipli madenleri ve tek elden pazarlık yapan bir devlet alıcısını devreye soktu.",
+    "Avustralya güvenliğini ve sermayesini Batı'dan, gelirini Asya'dan sağlıyor; anlatıcı Çin'in yeni tedarikçi aramasının bir nedenini de bu ittifaklara bağlıyor.",
+    "Aynı yöntem kömür ve lityumda da görülüyor: Çin ikinci, sonra üçüncü tedarikçiyi buluyor ve Avustralya'nın pazarlık gücü ürün ürün azalıyor.",
+    "Ters yönde bağımlılık büyüyor: Avustralya bilgisayar, telefon ve otomobilde Çin'den giderek daha fazla alıyor."
+  ],
+  "numbers": [
+    {"label": "Çin'in Avustralya'dan alımı", "value": 126, "unit": "milyar $", "context": "Geçen yıl, mal ve hizmet toplamı; yaklaşık değer"},
+    {"label": "Çin'e giden demir cevheri", "value": 80, "unit": "%", "context": "Videoda 'on tonda sekiz' olarak söyleniyor"},
+    {"label": "Çin'e giden arpa", "value": 79, "unit": "%", "context": "Bugünkü pay; gümrük vergilerinden önce yüzde 57 idi"},
+    {"label": "Çin'in toplam ihracattaki payı", "value": 37, "unit": "%", "context": "'Neredeyse yüzde 37'; on yıl önce yaklaşık yüzde 35"},
+    {"label": "Japonya'nın ihracattaki payı", "value": 13.6, "unit": "%", "context": "Boykot sırasında neredeyse yüzde 20'ye çıkmıştı"},
+    {"label": "Boykotta hedef alınan ihracat", "value": 13, "unit": "milyar $", "context": "Çin'in hedef aldığı Avustralya ürünleri; yaklaşık değer"},
+    {"label": "Çinli öğrencilerin üniversitelere getirisi", "value": 9.5, "unit": "milyar $", "context": "Yıllık, yaklaşık"},
+    {"label": "Madenciliğin kurumlar vergisindeki payı", "value": 40, "unit": "%", "context": "İyi bir yılda yüzde 40'a yakın"},
+    {"label": "Rekor demir cevheri fiyatı", "value": 230, "unit": "$/ton", "context": "Boykotun ortasında bu düzeyin üzerine çıktı"},
+    {"label": "Simandou hedef sevkiyatı", "value": 120, "unit": "milyon ton/yıl", "context": "Birkaç yıl içinde; Avustralya'nın Çin'e sattığının yaklaşık yüzde 15'i"},
+    {"label": "Simandou cevherinin demir oranı", "value": 65, "unit": "%", "context": "Pilbara cevherinin çoğunda yaklaşık yüzde 62"},
+    {"label": "Avustralya'nın Çin lityum ithalatındaki payı", "value": 64, "unit": "%", "context": "İki yıl önce; geçen yıl yaklaşık yarıya indi"},
+    {"label": "Çin yapımı yeni otomobillerin payı", "value": 40, "unit": "%", "context": "Avustralya'da satılan yeni otomobiller içinde; 'neredeyse yüzde 40'"},
+    {"label": "Çin'den mal ithalatı", "value": 89, "unit": "milyar $", "context": "Son 12 ay; önceki yıla göre yüzde 16 artış"},
+    {"label": "Çoğunluğu tek ülkeden alınan ürün", "value": 292, "unit": "ürün", "context": "Hükümetin 2021'de yaptırdığı sayım; üçte ikisi Çin kaynaklı"},
+    {"label": "Beklenen yıllık ihracat geliri kaybı", "value": 18, "unit": "milyar $", "context": "Demir cevherinde 2031'den önce yaklaşık dörtte bir düşüş beklentisi"},
+    {"label": "1 $'lık fiyat düşüşünün Batı Avustralya bütçesine etkisi", "value": 60, "unit": "milyon $", "context": "Ton fiyatındaki her 1 $ düşüş için; para biriminin ABD doları olup olmadığı söylenmiyor"},
+    {"label": "Batı Avustralya'da demir cevheri istihdamı", "value": 66000, "unit": "kişi", "context": "66.000'den fazla tam zamanlı iş"},
+    {"label": "Cevheri ülkede işleme fonu", "value": 650, "unit": "milyon $", "context": "Cevherin sevkten önce Avustralya'da demire dönüştürülmesi için; ABD doları"}
+  ],
+  "chart": {
+    "type": "hbar",
+    "title": "İki yönlü bağımlılık: Çin'in Avustralya ticaretindeki payı",
+    "unit": "%",
+    "source_note": "Videoda belirtilen yaklaşık rakamlar; bağımsız doğrulanmadı. Satışta Çin'e giden pay, alımda Çin'den gelen pay gösterilir. Bilgisayar ve telefon rakamları birkaç yıl öncesine ait; otomobil payı yeni araç satışları içindedir.",
+    "data": [
+      {"label": "Satış: demir cevheri", "value": 80},
+      {"label": "Satış: arpa", "value": 79},
+      {"label": "Satış: toplam ihracat", "value": 37},
+      {"label": "Alım: bilgisayar ve mobilya", "value": 70},
+      {"label": "Alım: telefon", "value": 60},
+      {"label": "Alım: yeni otomobil", "value": 40}
+    ]
+  },
+  "diagram": {
+    "type": "flow",
+    "title": "En büyük müşteri tedarikçisinden nasıl uzaklaşıyor",
+    "steps": [
+      {"label": "Karşılıklı bağımlılık", "detail": "Avustralya cevherini Çin'e satıyor, Çin çeliğini bu cevherle üretiyor."},
+      {"label": "Siyasi kriz ve boykot", "detail": "Virüsün kökeni için soruşturma çağrısından sonra Çin birçok Avustralya ürününü engelliyor."},
+      {"label": "Zayıf nokta ortaya çıkıyor", "detail": "Çin demir cevherini engelleyemiyor ve boykot sürerken rekor fiyat ödüyor."},
+      {"label": "Tek elden alım", "detail": "Devlet alıcısı, çelik fabrikalarının dev madencilerle ayrı ayrı pazarlık etmesine son veriyor."},
+      {"label": "İkinci kaynak", "detail": "Gine'deki Simandou madeninden daha zengin cevher gelmeye başlıyor."},
+      {"label": "Talep azalıyor", "detail": "Çin daha az çelik üretiyor ve kalan ihtiyacın daha büyük bölümünü başka yerden almayı planlıyor."},
+      {"label": "Gelir ve kur baskısı", "detail": "Avustralya'nın ihracat ve vergi geliri düşerse para birimi de zayıflıyor, ithal ürünler pahalanıyor."}
+    ]
+  },
+  "business_ideas": [
+    {
+      "name": "Tek ülkeye satan gıda ihracatçısı için yedek pazar tatbikatı",
+      "insight": "Boykotta Japonya devreye girdi ama kapı açılınca herkes Çin'e döndü; arpada Çin'in payı yüzde 57'den yüzde 79'a çıktı.",
+      "problem": "Satışının büyük bölümü tek ülkeye giden ihracatçı, sınır kapandığında ikinci pazarın kayıt, etiket, analiz ve alıcı onayı işlerine sıfırdan başlıyor; ürün beklerken değer kaybediyor.",
+      "solution": "İki yedek ülke için kayıt, etiket ve analiz dosyasını önceden tamamlayan, her yıl küçük bir deneme sevkiyatı yaptıran ve 'kapı bugün kapansa kaç günde mal gönderebilirsin' süresini ölçen hizmet.",
+      "target": "Cirosunun yarısından fazlası tek ülkeye bağlı taze meyve, sebze, su ürünleri ve işlenmiş gıda ihracatçıları",
+      "revenue_model": "Ülke başına hazırlık ücreti ve dosyaları güncel tutmak için yıllık abonelik",
+      "first_step": "Tek ülkeye yoğunlaşmış 10 gıda ihracatçısıyla görüş; son sınır kapanmasında kaybettikleri tutarı ve yeni pazara ilk sevkiyatın kaç gün sürdüğünü sor, ikisiyle tek ürün ve tek ülke için ücretli deneme yap.",
+      "capital": "Düşük",
+      "difficulty": 3,
+      "turkey_angle": "İhracatçı birlikleri üzerinden Türkiye'den satılabilir; ilk sürüm gümrük müşaviri ve gıda laboratuvarıyla ortaklık halinde elle yürütülebilir.",
+      "risks": "İşler iyi giderken ihracatçı hazırlığa para ayırmak istemeyebilir; yedek pazar daha düşük fiyat verebilir; kayıt kuralları sık değişir.",
+      "originality": 3,
+      "problem_solving": 4,
+      "score_note": "İhracat danışmanlığı yaygın; farkı, hazırlığı gün cinsinden ölçmesi ve deneme sevkiyatıyla sınaması. Kayıp büyük ama seyrek.",
+      "similar": []
+    },
+    {
+      "name": "İthalat beyannamesinden tek ülke bağımlılığı taraması ve ikinci kaynak denemesi",
+      "insight": "Avustralya hükümeti çoğunluğu tek ülkeden alınan 292 ürün saptadı; aynı sayımı şirketler kendi alımları için yapabilir.",
+      "problem": "Üretici KOBİ, hangi parçasının tek ülkeye bağlı olduğunu ve o parça gelmezse hangi ürününün duracağını çoğu zaman ancak sevkiyat aksayınca öğreniyor.",
+      "solution": "Şirketin gümrük beyannamelerini ve ürün reçetesini okuyup tek ülkeye bağlı kalemleri, durduracağı ciroya göre sıralayan; en kritik beş kalem için farklı ülkeden numune ve fiyat getiren hizmet.",
+      "target": "İthal parça kullanan orta ölçekli makine, beyaz eşya yan sanayi ve elektronik üreticileri",
+      "revenue_model": "Tarama için sabit ücret; onaylanan her ikinci kaynak için başarı ücreti",
+      "first_step": "Beş üreticinin son 12 aylık beyannamelerini gizlilik sözleşmesiyle incele; tek ülkeye bağlı kalemlerin cirodaki etkisini çıkar ve birinin en kritik parçası için iki numune getir.",
+      "capital": "Düşük",
+      "difficulty": 3,
+      "turkey_angle": "Türk üreticilerin kendi beyanname verisiyle doğrudan uygulanabilir; gümrük müşavirleri satış kanalı olabilir.",
+      "risks": "İkinci kaynak da aynı ülkeden ara malı kullanıyor olabilir; küçük adetler pahalıya gelir; beyanname verisi ticari sırdır.",
+      "originality": 2,
+      "problem_solving": 4,
+      "score_note": "Büyük şirketler için tedarik riski yazılımları var; beyannameden başlayıp numuneyle biten KOBİ sürümü faydalı ama defterde de benzeri bulunan bir kategori.",
+      "similar": [{"id": "qf78SpQj37o", "name": "Elektronik üreticileri için tek kaynak tedarik riski denetimi"}]
+    },
+    {
+      "name": "Maden taşeronları için cevher fiyatına bağlı sözleşme ve nakit uyarısı",
+      "insight": "Demir cevheri fiyatı düştüğünde etki yalnızca madenciye değil, bütçeye, istihdama ve maden çevresindeki kasabalara yayılıyor.",
+      "problem": "Madene nakliye, bakım ya da yemek hizmeti veren küçük şirket, geliri dolaylı olarak cevher fiyatına bağlı olduğu halde sabit kredi ve personel yükü taşıyor; iş kesintisini geç fark ediyor.",
+      "solution": "Müşteri madenin ürününe göre fiyat eşiği belirleyen, eşik aşılınca nakit planını ve alacak limitini güncelleyen; yeni sözleşmelere asgari iş hacmi ve fiyata bağlı ödeme maddesi öneren araç.",
+      "target": "Gelirinin çoğu bir ya da iki madenden gelen nakliye, bakım, iş makinesi ve hizmet taşeronları",
+      "revenue_model": "Aylık abonelik; sözleşme incelemesi için ek ücret",
+      "first_step": "Maden bölgelerinde 10 taşeronla görüş; son fiyat düşüşünde iş hacminin kaç ay sonra azaldığını öğren ve üç şirketin geçmiş faturalarını cevher fiyatıyla karşılaştır.",
+      "capital": "Düşük",
+      "difficulty": 3,
+      "turkey_angle": "Krom, bakır ya da mermer ocaklarına çalışan Türk taşeronlarla denenebilir; hangi ürünün fiyatının iş hacmini gerçekten etkilediği önce veriyle sınanmalı.",
+      "risks": "Fiyat ile iş hacmi arasındaki bağ zayıf çıkabilir; taşeronun sözleşme şartlarını değiştirecek gücü olmayabilir; müşteri kitlesi dar.",
+      "originality": 4,
+      "problem_solving": 3,
+      "score_note": "Emtia fiyat takibi bol, taşeronun nakit akışına ve sözleşmesine bağlanması az görülüyor; ancak sorunun büyüklüğü videodan çıkarım, doğrulanmadı.",
+      "similar": []
+    }
+  ],
+  "skeptic_notes": [
+    "Anlatım tek yönlü: Simandou'nun tam kapasitede bile Avustralya'nın Çin'e sattığının yalnızca yaklaşık yüzde 15'i kadar olacağı söyleniyor; bu tek başına Avustralya'nın yerini almaya yetmez.",
+    "Simandou'nun çoğunun Çinli gruplara ait olduğu söyleniyor, ancak projedeki diğer ortaklardan söz edilmiyor; ortaklık yapısı ayrıca doğrulanmalı.",
+    "Devlet alıcısının Avustralya'dan aylarca alım yapmadığı izlenimi veriliyor; durdurmanın hangi şirketi ve hangi ürünleri kapsadığı belirtilmiyor, doğrulanmalı.",
+    "Çin yapımı otomobillerin payının bir yılda ikiye katlanarak yüzde 40'a yaklaştığı iddiası çok hızlı bir artış; kaynağı söylenmiyor. Çin'de üretilen Batılı markaların sayıma girip girmediği de belirsiz.",
+    "Paylar farklı yıllara ve ölçülere ait: demir cevheri tonajla anlatılıyor, bilgisayar ve telefon rakamları 'birkaç yıl önce' diye veriliyor. Grafik kesin sıralama değil, genel tablo olarak okunmalı.",
+    "Para birimi her yerde açık değil: bazı tutarlarda ABD doları deniyor, bazılarında yalnızca dolar geçiyor. Batı Avustralya bütçesindeki 60 milyonluk etki Avustralya doları olabilir.",
+    "Gelirde dörtte bir düşüş resmi bir tahmin olarak aktarılıyor, gerçekleşmiş veri değil. Videonun kendi örneğinde Hazine'nin 60 $'lık fiyat beklentisi tutmamış, fiyat 105 $ civarında kalmıştı.",
+    "AUKUS denizaltı maliyeti 180-245 milyar ABD doları gibi geniş bir aralıkla veriliyor; kapsadığı süre söylenmiyor."
+  ]
+}
