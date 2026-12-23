@@ -17,7 +17,8 @@ if (tocJson) await page.evaluate(m => window.setTocPages(m), JSON.parse(readFile
 await page.emulateMedia({ media: "print" });
 await page.waitForTimeout(300);
 await page.pdf({
-  path: out, format: "A4", printBackground: true, outline: true, tagged: true,
+  // Fixed scale: without it Chrome shrinks the whole document whenever one element overflows, so density varied by content.
+  path: out, format: "A4", scale: Number(process.env.PDF_SCALE || 0.68), printBackground: true, outline: true, tagged: true,
   margin: { top: "14mm", right: "13mm", bottom: "16mm", left: "13mm" },
   displayHeaderFooter: true,
   headerTemplate: "<span></span>",

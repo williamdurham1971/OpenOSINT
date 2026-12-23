@@ -87,7 +87,7 @@ details.video > summary::-webkit-details-marker { display: none; }
 .bar-track { display: flex; align-items: center; gap: 6px; min-width: 0; }
 .bar-fill { height: 14px; border-radius: 3px; background: var(--jade); flex: none; }
 .bar-fill.neg { background: var(--seal); }
-.bar-val { font-family: var(--font-data); font-size: .78rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bar-val { font-family: var(--font-data); font-size: .78rem; min-width: 0; font-variant-numeric: tabular-nums; }
 @media (max-width: 480px) { .bar-row { grid-template-columns: 1fr; } }
 .pie { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .pie svg { flex: none; }
@@ -275,8 +275,10 @@ function chartSVG(ch) {
   // bar / hbar: HTML rows so long Turkish labels wrap and stay readable on phones.
   // Bar length is |value| / max|value|; negative values are drawn in the warning color.
   const amax = Math.max(...data.map(d => Math.abs(d.value))) || 1;
+  // Room for the longest value label is taken off the track once, so bars stay proportional.
+  const labW = (Math.max(...data.map(d => String(withUnit(d.value)).length)) * 0.62 + 1).toFixed(1);
   return `<div class="bars" role="img" aria-label="${esc(ch.title)}">${data.map(d =>
-    `<div class="bar-row"><span class="bl">${esc(d.label)}</span><span class="bar-track"><span class="bar-fill ${d.value < 0 ? "neg" : ""}" style="width:calc(${(Math.abs(d.value) / amax * 100).toFixed(1)}% - 4.5em)"></span><span class="bar-val">${withUnit(d.value)}</span></span></div>`).join("")}</div>`;
+    `<div class="bar-row"><span class="bl">${esc(d.label)}</span><span class="bar-track"><span class="bar-fill ${d.value < 0 ? "neg" : ""}" style="width:calc((100% - min(${labW}em, 60%)) * ${(Math.abs(d.value) / amax).toFixed(4)});min-width:${d.value ? 2 : 0}px"></span><span class="bar-val">${withUnit(d.value)}</span></span></div>`).join("")}</div>`;
 }
 
 function diagramHTML(dg) {

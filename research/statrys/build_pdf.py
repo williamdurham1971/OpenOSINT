@@ -8,6 +8,7 @@ import datetime, functools, http.server, json, os, pathlib, re, subprocess, sys,
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SITE, OUT = ROOT / "site", ROOT / "Statrys-Fikir-Defteri.pdf"
+SCALES = (0.68, 0.69, 0.67, 0.70, 0.66, 0.65)
 WRAP = SITE / ".print.html"  # local stand-in for the artifact's page skeleton; gitignored
 SKELETON = ('<!doctype html><html lang="tr"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
@@ -31,9 +32,15 @@ def serve(directory):
     return srv
 
 
-def render(url, out, pw, toc=None):
+def render(url, out, pw, toc=None, scale=0.68):
     cmd = ["node", str(ROOT / "pdf.mjs"), url, str(out)] + ([str(toc)] if toc else [])
-    subprocess.run(cmd, check=True, env={**os.environ, "PW_MODULE": pw})
+    subprocess.run(cmd, check=True, env={**os.environ, "PW_MODULE": pw, "PDF_SCALE": str(scale)})
+
+
+def blank_pages(pdf):
+    """Pages holding only the footer. Chrome drops the content of some pages at some layouts."""
+    from pypdf import PdfReader
+    return [i for i, p in enumerate(PdfReader(str(pdf)).pages, 1) if len(p.extract_text() or "") < 60]
 
 
 def squash(s):
@@ -86,10 +93,18 @@ def main():
     url = f"http://127.0.0.1:{srv.server_port}/{WRAP.name}#print"
     tmp_pdf, toc_json = ROOT / ".pass1.pdf", ROOT / ".toc_pages.json"
     try:
-        render(url, tmp_pdf, pw)
-        pages, n = outline_pages(tmp_pdf, title_to_id)
-        toc_json.write_text(json.dumps(pages))
-        render(url, tmp_pdf, pw, toc_json)
+        for scale in SCALES:  # stop at the first scale with every page drawn and every video in the outline
+            render(url, tmp_pdf, pw, scale=scale)
+            pages, n = outline_pages(tmp_pdf, title_to_id)
+            if blank_pages(tmp_pdf) or len(pages) < len(title_to_id):
+                continue
+            toc_json.write_text(json.dumps(pages))
+            render(url, tmp_pdf, pw, toc_json, scale)
+            blank = blank_pages(tmp_pdf)
+            if not blank:
+                break
+        else:
+            sys.exit(f"every scale in {SCALES} left blank pages or missing videos; PDF not written")
         from pypdf import PdfReader, PdfWriter
         writer = PdfWriter(clone_from=str(tmp_pdf))
         tidy_outline_titles(writer)
@@ -103,7 +118,7 @@ def main():
         kept = count(PdfReader(str(OUT)).outline)
         missing = [v["id"] for v in data["videos"] if v["id"] not in pages]
         print(json.dumps({"pdf": str(OUT.relative_to(ROOT)), "pages": n, "bookmarks": kept,
-                          "toc_without_page": missing, "bytes": OUT.stat().st_size}, ensure_ascii=False))
+                          "toc_without_page": missing, "blank_pages": blank, "scale": scale, "bytes": OUT.stat().st_size}, ensure_ascii=False))
     finally:
         srv.shutdown()
         for p in (WRAP, tmp_pdf, toc_json):

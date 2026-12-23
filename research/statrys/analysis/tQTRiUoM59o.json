@@ -1,0 +1,129 @@
+{
+  "id": "tQTRiUoM59o",
+  "title_tr": "Huawei ve Çin'in çip bağımsızlığı: Nvidia ve ASML'ye ne kadar yaklaşıldı",
+  "category": "Teknoloji & YZ",
+  "region": ["Çin", "ABD", "Tayvan", "Hollanda", "Malezya"],
+  "summary_tr": "Video, ABD'nin 2019'da kara listeye aldığı Huawei'nin bugün Çin'in çip bağımsızlığı planının merkezine yerleştiğini anlatıyor. Şirket yapay zekâ çiplerini tasarlıyor, SMIC üretiyor, devlet fonları da eksik kalan üretim makinelerini finanse ediyor. Anlatıcının vardığı sonuç başlıktan daha temkinli: Shenzhen'deki EUV makinesi henüz tek bir çip basmadı ve TSMC ile arada yaklaşık beş yıl var. Huawei katmanları üst üste dizerek engelin bir kısmını dolaşıyor, bedelini de düşen kârıyla ödüyor. Video, çipler eşitlenirse Nvidia ile ASML'nin gelir kaybedeceğini, Washington'ın en güçlü baskı aracının zayıflayacağını ve üçüncü ülkelerin iki taraf arasında seçim yapmak zorunda kalacağını savunuyor.",
+  "key_points": [
+    "Huawei 1987'de telefon santrali satıcısı olarak başladı; yabancı santralleri söküp inceleyerek kendi ürününü geliştirdi ve devlet bankasının müşterilere açtığı krediyle dünyaya yayıldı.",
+    "TSMC'nin 2020'de üretimi kesmesi, çip tasarlamanın yetmediğini gösterdi; asıl eksik, fabrika ve fabrikanın içindeki makinelerdi.",
+    "Pekin iki boşluğu ayrı ayrı doldurdu: üretimi kısmen devlete ait SMIC, makineleri ise Shenzhen yönetiminin kurduğu SiCarrier üstlendi.",
+    "Çin'in EUV prototipi gerekli ışığı üretiyor ama hassas ayna gibi parçaları eksik; Pekin'in çip üretimi için hedefi 2028.",
+    "Huawei, devreleri küçültmek yerine üst üste dizen bir tasarım yöntemine geçti; bu yöntemle çıkan ilk telefon çipi bağımsız incelemelerde son Apple çipinin gerisinde kaldı.",
+    "Malezya'nın ikilemi yayılabilir: ucuz Huawei çipi seçen ülke ve şirketler ABD ihracat kurallarını ihlal etme riskiyle karşılaşıyor."
+  ],
+  "numbers": [
+    {"label": "Huawei yapay zekâ çipi satışı", "value": 12, "unit": "milyar $", "context": "Şirketin bu yıl (2026) için beklentisi, yaklaşık; gerçekleşmiş satış değil"},
+    {"label": "Nvidia'nın Çin yapay zekâ çipi pazarındaki payı", "value": 8, "unit": "%", "context": "Analist tahmini; Huawei'nin payının yarıya yaklaşması bekleniyor"},
+    {"label": "Huawei yıllık araştırma harcaması", "value": 27, "unit": "milyar $", "context": "Yaklaşık; satışların yüzde 20'sinden fazlası"},
+    {"label": "Araştırmada çalışan", "value": 114000, "unit": "kişi", "context": "Şirket çalışanlarının yarısından fazlası"},
+    {"label": "Kuruluş sermayesi", "value": 5600, "unit": "$", "context": "1987, yaklaşık"},
+    {"label": "Müşteri kredisi hattı (2009)", "value": 30, "unit": "milyar $", "context": "China Development Bank; 2004'te 10 milyar $ idi"},
+    {"label": "Erişilen toplam devlet desteği", "value": 75, "unit": "milyar $", "context": "Çoğu kredi ve vergi indirimi; 'olabilir' diye aktarılıyor, Huawei etkisini reddediyor"},
+    {"label": "Huawei geliri (2021)", "value": 99, "unit": "milyar $", "context": "Kara liste sonrası yaklaşık yüzde 30 düşüş"},
+    {"label": "Yerli çip payı (2020)", "value": 16, "unit": "%", "context": "2015'te konan hedef yüzde 40 idi"},
+    {"label": "Üçüncü ulusal çip fonu", "value": 47.5, "unit": "milyar $", "context": "2024; ilk iki fonun toplamı 50 milyar $'a yakın"},
+    {"label": "EUV çalışmasındaki araştırmacı", "value": 3000, "unit": "kişi", "context": "3.000'den fazla"},
+    {"label": "TSMC ile üretim farkı", "value": 5, "unit": "yıl", "context": "Anlatıcının yaklaşık değerlendirmesi"},
+    {"label": "Yeni telefon çipinin Apple'a göre açığı", "value": 30, "unit": "%", "context": "Bağımsız incelemelere göre yaklaşık; ölçüt söylenmiyor"},
+    {"label": "Huawei geliri (2026 ilk yarı)", "value": 66, "unit": "milyar $", "context": "Yaklaşık; yüzde 9,6 artış"},
+    {"label": "Huawei net kârı (2026 ilk yarı)", "value": 3.4, "unit": "milyar $", "context": "Yaklaşık; yüzde 36 düşüş"},
+    {"label": "Araştırmanın gelirdeki payı (2026 ilk yarı)", "value": 25.9, "unit": "%", "context": "Kâr düşüşünün başlıca nedeni olarak gösteriliyor"},
+    {"label": "Çin'in çip ithalatı (2025)", "value": 425, "unit": "milyar $", "context": "Yaklaşık; petrole harcanandan fazla olduğu söyleniyor"},
+    {"label": "ABD'nin yapay zekâ işlem gücündeki payı", "value": 72, "unit": "%", "context": "Yaklaşık; Çin'in payı yüzde 10'un altında"},
+    {"label": "En iyi Çin modellerinin ABD'ye göre açığı", "value": 2.7, "unit": "%", "context": "Hangi sınava göre ölçüldüğü söylenmiyor"}
+  ],
+  "chart": {
+    "type": "hbar",
+    "title": "Çip bağımsızlığının ölçeği: ithalat faturası ve karşısındaki para",
+    "unit": "milyar $",
+    "source_note": "Videoda belirtilen yaklaşık rakamlar; bağımsız doğrulanmadı. İthalat, araştırma ve satış yıllık; fonlar birkaç yıla yayılan toplam tutardır. Huawei araştırması yalnızca çipe ait değildir, çip satışı ise 2026 beklentisidir.",
+    "data": [
+      {"label": "Çin'in çip ithalatı (2025)", "value": 425},
+      {"label": "İlk iki ulusal çip fonu (toplam)", "value": 50},
+      {"label": "Üçüncü ulusal çip fonu (2024)", "value": 47.5},
+      {"label": "Huawei araştırma harcaması (yıllık)", "value": 27},
+      {"label": "Huawei yapay zekâ çipi satışı (2026)", "value": 12}
+    ]
+  },
+  "diagram": {
+    "type": "flow",
+    "title": "Ambargo nasıl yerli çip zincirine dönüştü",
+    "steps": [
+      {"label": "Kara liste", "detail": "ABD 2019'da Huawei'yi ve 68 bağlı şirketini ticaret kara listesine alıyor."},
+      {"label": "Üretici kesiliyor", "detail": "TSMC 2020'de Huawei'ye çip üretmeyi bırakacağını açıklıyor."},
+      {"label": "Devletle ortaklık", "detail": "Pekin'in fonu var ama parayı kullanacak şirket eksik; Huawei bu boşluğu dolduruyor."},
+      {"label": "Üretim ve makine", "detail": "SMIC çipi üretiyor, SiCarrier yabancı makinelerin yerini alacak makineleri geliştiriyor."},
+      {"label": "EUV duvarı", "detail": "En ileri çipler için gereken makine satılmıyor, yerli prototip ise henüz çip basmıyor."},
+      {"label": "Etrafından dolaşma", "detail": "Huawei devreleri küçültmek yerine katmanları üst üste diziyor."},
+      {"label": "Kârdan ödenen bedel", "detail": "Araştırma harcaması artıyor, net kâr düşüyor; karşılığı ancak çipler rakiplere yetişirse alınacak."}
+    ]
+  },
+  "business_ideas": [
+    {
+      "name": "Makine üreticileri için kilit usta ve mühendis bilgisi envanteri",
+      "insight": "Çin, satın alamadığı makineyi onu yapmayı bilen eski ASML mühendislerini toplayarak geliştirmeye çalıştı; değerli olan yalnızca çizim değil, kişilerdeki bilgiydi.",
+      "problem": "Orta ölçekli makine üreticisinde ayar, tolerans ve montaj bilgisinin bir bölümü birkaç kişinin kafasında duruyor; o kişi emekli olduğunda ya da rakibe geçtiğinde üretim aksıyor ve neyin gizli olduğu bile yazılı olmuyor.",
+      "solution": "Her kritik üretim adımını 'kaç kişi yapabiliyor' diye puanlayan, tek kişiye bağlı adımları video ve ölçü kaydıyla belgeleyen, ticari sır niteliğindeki dosyaların erişimini düzenleyen ve yedek kişiyi gerçek işte sınayan hizmet.",
+      "target": "50-500 çalışanlı makine, kalıp ve savunma yan sanayi üreticileri",
+      "revenue_model": "Atölye başına sabit kurulum ücreti ve yılda iki yenileme denetimi için abonelik",
+      "first_step": "Bir sanayi bölgesinde 10 üreticiyle görüş; son üç yılda ayrılan kilit çalışanın kaç gün üretim kaybettirdiğini sor. Bir atölyede en kritik 20 adımı ücretli deneme olarak puanla.",
+      "capital": "Düşük",
+      "difficulty": 3,
+      "turkey_angle": "Aile şirketi yapısındaki makine ve kalıp üreticileriyle Türkiye'de doğrudan yürütülebilir; ticari sır ve rekabet yasağı metinleri için iş hukuku avukatı gerekir.",
+      "risks": "Usta, bilgisini paylaşınca yerinin zayıflayacağını düşünüp direnebilir; çalışan kaydı kişisel veri kurallarına uymalı; rekabet yasağı çalışanın iş değiştirme hakkını ölçüsüz kısıtlayamaz.",
+      "originality": 3,
+      "problem_solving": 4,
+      "score_note": "Bilgi yönetimi danışmanlığı yaygın; farkı, bağımlılığı üretim adımı düzeyinde ölçmesi ve yedeği işte sınaması. Kayıp gerçek ama sıklığı görüşmelerle doğrulanmalı.",
+      "similar": []
+    },
+    {
+      "name": "Yapay zekâ işlem gücü alımında çip menşei ve kural riski dosyası",
+      "insight": "Malezya, ulusal yapay zekâ programı için Huawei çiplerini değerlendirirken Washington bunun ABD ihracat kurallarını ihlal edebileceği uyarısını yaptı.",
+      "problem": "Sunucu kiralayan ya da satın alan şirket, işinin hangi çipte ve hangi ülkede çalıştığını çoğu zaman bilmiyor; ABD'li müşterisi ya da bankası sorduğunda belge gösteremiyor.",
+      "solution": "Sağlayıcıdan çip modeli, ülke ve alt yüklenici beyanını toplayan, kural değiştikçe etkilenen sözleşmeleri işaretleyen ve sağlayıcı değiştirme hakkını düzenleyen sözleşme maddeleri sunan dosya hizmeti.",
+      "target": "ABD ve Avrupa'ya yazılım satan şirketler, bölgesel veri merkezleri ve sunucu kiralama aracıları",
+      "revenue_model": "Sağlayıcı başına inceleme ücreti ve kural değişikliği takibi için yıllık abonelik",
+      "first_step": "Beş sunucu kiralama sağlayıcısından çip modeli ve konum beyanı iste, cevap oranını ölç; ihracat kontrolü avukatıyla iki sayfalık örnek dosya hazırlayıp 10 yazılım şirketine fiyatıyla göster.",
+      "capital": "Düşük",
+      "difficulty": 4,
+      "turkey_angle": "Hem ABD hem Çin donanımına erişebilen Türk veri merkezleri ve yazılım ihracatçılarıyla başlanabilir; hukuki görüş ABD ihracat kontrolü uzmanından alınmalı.",
+      "risks": "Kurallar hızlı değişir ve yanlış yönlendirme ağır sonuç doğurur; sağlayıcı bilgi vermeyebilir; hizmet kuralları aşmak için değil, uymak için tasarlanmalı.",
+      "originality": 3,
+      "problem_solving": 3,
+      "score_note": "İhracat kontrolü taraması var ve defterde yakın bir fikir bulunuyor; farkı, ürün satışı yerine kiralanan işlem gücüne bakması. Küçük alıcının bunun için ödeyeceği belirsiz.",
+      "similar": [{"id": "pnnztfVJnms", "name": "İhracat kontrolü ve yeniden ihracat uyum asistanı"}]
+    },
+    {
+      "name": "Yapay zekâ yazılımları için çip değiştirme provası",
+      "insight": "Huawei tek üreticiye bağlı olduğu için bir kararla çipsiz kaldı; aynı bağımlılık bugün tek marka çipe göre yazılmış yapay zekâ yazılımlarında da var.",
+      "problem": "Kendi modelini çalıştıran şirket, çip bulunamadığında ya da kirası arttığında başka marka çipe geçmenin kaç gün süreceğini, hızın ve cevap kalitesinin ne kadar değişeceğini bilmiyor.",
+      "solution": "Müşterinin gerçek iş yükünü iki ya da üç farklı marka çipte çalıştıran; hız, doğruluk, birim maliyet ve çalışmayan yazılım parçalarını raporlayan, geçiş adımlarını hazır tutan yıllık prova hizmeti.",
+      "target": "Görüntü işleme, çağrı merkezi ve belge okuma modellerini kendi sunucusunda çalıştıran yazılım şirketleri",
+      "revenue_model": "Prova başına sabit ücret; geçiş yapılırsa uygulama ücreti",
+      "first_step": "Açık bir modeli iki farklı marka çipte kirayla çalıştırıp hız, hata ve maliyet tablosu çıkar; tabloyu kendi sunucusunu işleten 10 şirkete göstererek üç ücretli deneme sat.",
+      "capital": "Düşük",
+      "difficulty": 4,
+      "turkey_angle": "Türkiye'den uzaktan yürütülebilir; donanım almadan saatlik kiralık sunucuyla başlanabilir. Kısıtlı çipler kapsam dışında tutulmalı.",
+      "risks": "Hazır yazılım katmanları geçişi zaten kolaylaştırabilir; hazır model hizmeti kullanan şirketin buna ihtiyacı yok; sonuçlar yeni sürümlerle hızla eskir.",
+      "originality": 4,
+      "problem_solving": 3,
+      "score_note": "Çip hız karşılaştırmaları bol, müşterinin kendi iş yüküyle düzenli geçiş provası az görülüyor; alıcı kitlesi dar ve aciliyeti kanıtlanmadı.",
+      "similar": []
+    }
+  ],
+  "skeptic_notes": [
+    "Başlık Çin'in kendi Nvidia'sını kurduğunu söylüyor, videonun içeriği bunu desteklemiyor: EUV makinesi henüz çip basmadı ve TSMC ile yaklaşık beş yıl fark olduğu kabul ediliyor.",
+    "2023'teki Mate 60 Pro çipi planın işlediğinin kanıtı olarak sunuluyor; oysa video SMIC fabrikalarının kısıtlama öncesi alınmış Batı makineleriyle çalıştığını da söylüyor. Bu çip yerli makine bağımsızlığını kanıtlamaz.",
+    "Gizli laboratuvar, takma adla çalışan eski ASML mühendisleri ve 3.000 araştırmacı iddiaları için videoda kaynak verilmiyor; bağımsız olarak doğrulanmalı.",
+    "Altyazıda EUV çalışmasını Huawei ile birlikte yürüten şirket CXMT olarak geçiyor; altyazı hatası olabileceği için şirket adı doğrulanmalı.",
+    "SiCarrier altyazıda 'Ccarrier' diye yazılmış. Huawei bu şirketle bağı olduğunu reddediyor; anlatıcı bağı ima ediyor ama belge göstermiyor.",
+    "Huawei'nin pazarın yarısını alacağı ve Nvidia'nın yüzde 8'e ineceği bir analist tahmini; kurum adı verilmiyor. 12 milyar $'lık çip satışı da şirket beklentisi.",
+    "75 milyar $'lık devlet desteği alınmış nakit değil, erişilmiş olabilecek kredi ve vergi indirimlerinin toplamı; Huawei bunun belirleyici olduğunu kabul etmiyor.",
+    "425 milyar $'lık ithalatın tamamının Çin'de kalacağı varsayımı abartılı: toplam her tür çipi kapsıyor, Huawei ise bunların yalnızca bir bölümüne rakip.",
+    "Modeller arasındaki yüzde 2,7'lik farkın ve Apple çipine göre yüzde 30'luk açığın hangi ölçüte dayandığı söylenmiyor.",
+    "Nvidia yöneticisi Jensen Huang'a atfedilen, ihracat kısıtlamasının Çin'e yaradığı yönündeki söz kaynaksız ve bağlamsız aktarılıyor; özgün konuşma bulunmadan kullanılmamalı.",
+    "2021'deki rekor kâr, Honor satışı ve gider kesintilerinden geldi; olağan faaliyetin güçlendiğini göstermez.",
+    "Video ortasında kanalın kendi ücretsiz bülteninin tanıtımı var."
+  ]
+}
