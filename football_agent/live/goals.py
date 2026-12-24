@@ -178,22 +178,25 @@ def forecast(x: LiveInput, model: Optional[dict[str, Any]] = None, horizon: floa
 
 
 # ------------------------------------------------------------------ who coaches take off
-def sub_features(c: int, line: str, yellow: bool, entered: bool, lead: int, used: int) -> list[float]:
-    """Feature row shared by the fit and the live use. ``c`` = bin (10 = half-time ... 18 = 85')."""
+def sub_features(c: int, line: str, yellow: bool, entered: bool, lead: int, used: int,
+                 past: tuple[int, int] = (0, 0)) -> list[float]:
+    """Feature row shared by the fit and the live use. ``c`` = bin (10 = half-time ... 18 = 85').
+    ``past`` = (recent starts, how often he was taken off in them)."""
     d = max(-1, min(1, lead))
     c = max(10, min(18, c))
     row = [1.0 if c == i else 0.0 for i in range(10, 19)] + [float(line == "D"), float(line == "M")]
     row += [float(yellow), float(entered), used / 5]
     row += [float(d == v and line == ln) for v in (-1, 1) for ln in "DMF"]
+    row.append((past[1] + 1) / (past[0] + 2) - 0.5 if past[0] else 0.0)
     return row
 
 
 def sub_probability(minute: float, line: str, yellow: bool, entered: bool, lead: int, used: int,
-                    model: Optional[dict[str, Any]] = None) -> Optional[float]:
+                    past: tuple[int, int] = (0, 0), model: Optional[dict[str, Any]] = None) -> Optional[float]:
     """How often coaches took off such a player within 15 minutes (second half only)."""
     model = model or load_model()
     if minute < 45 or line not in ("D", "M", "F"):
         return None
     z = sum(a * b for a, b in zip(model["substitution"]["coef"],
-                                  sub_features(bin_of(2, minute), line, yellow, entered, lead, used)))
+                                  sub_features(bin_of(2, minute), line, yellow, entered, lead, used, past)))
     return round(1 / (1 + math.exp(-z)), 4)

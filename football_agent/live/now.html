@@ -9,7 +9,7 @@
    PICTURE stacked result-probability band across 90 minutes, goals cut into it
    COLOUR night teal ground; petrol = home, coral-pink = away, slate = draw
    TYPE Space Grotesk figures, Inter text
-   LAYOUT score bar, band full width, then three answers side by side; phone stacks in the same order */
+   LAYOUT score bar; band and odds left, timed advice right; phone: odds, band, advice */
 :root{color-scheme:dark light;
 --bg:light-dark(#eef4f6,#071a22);--surface:light-dark(#ffffff,#0d2530);--surface-2:light-dark(#e3edf1,#143441);
 --ink:light-dark(#06222e,#e8f3f7);--ink-2:light-dark(#34505c,#b3c9d2);--ink-3:light-dark(#566f7a,#8ba4af);--rule:light-dark(#cfdfe6,#1f3f4c);
@@ -59,11 +59,15 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;pad
 .seg{display:inline-flex;border:1px solid var(--rule);border-radius:9px;overflow:hidden;margin-bottom:12px;max-width:100%}
 .seg button{background:none;border:0;padding:9px 16px;font-size:15px;min-height:42px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
-.off{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:6px 18px;padding:12px 0;border-top:1px solid var(--rule)}
-.off b{font-size:17px}.off small{display:block;font-size:14px;color:var(--ink-3)}
-.off .p{font-size:14px;color:var(--ink-2)}
-.off ul{margin:0;padding:0;list-style:none}.off li{font-size:15px;padding:1px 0}
-.fact{border-top:1px solid var(--rule);padding:10px 0}.fact b{display:block}.fact span{color:var(--ink-2);font-size:15px}
+.stage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.coach{background:var(--surface);border:1px solid var(--rule);border-radius:12px;display:flex;flex-direction:column;max-height:560px}
+.coach header{padding:16px 18px 0}.coach h2{font-size:21px;margin-bottom:10px}.coach .seg{margin-bottom:10px}
+#feed{list-style:none;margin:0;padding:0 18px 12px;overflow:auto;flex:1}
+#feed li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--rule)}
+#feed time{font-family:var(--head);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums}
+#feed b{display:block;font-size:17px;line-height:1.3}#feed p{margin:3px 0 0;font-size:15px;color:var(--ink-2)}
+#feed .real{font-size:14px;font-weight:600;margin-top:5px;color:var(--ink-3)}#feed .real.ok{color:light-dark(#0f7a4d,#45c78f)}
+#feed .none{display:block;color:var(--ink-2)}
 table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:7px 4px;border-top:1px solid var(--rule);text-align:center;font-variant-numeric:tabular-nums}
 thead th{border:0;color:var(--ink-3);font-weight:500;font-size:14px}tbody th{font-weight:400;color:var(--ink-2)}
 td:first-child{text-align:left;font-weight:600}td:last-child{text-align:right;font-weight:600}thead th:first-child{text-align:left}thead th:last-child{text-align:right}
@@ -74,22 +78,22 @@ td:first-child{text-align:left;font-weight:600}td:last-child{text-align:right;fo
 dl{margin:0}dt{font-weight:600;margin-top:12px}dt:first-child{margin-top:0}dd{margin:2px 0 0;color:var(--ink-2);font-size:15px}
 .mut{color:var(--ink-3);font-size:14px}
 footer{padding-block:14px 40px;color:var(--ink-3);font-size:14px}footer a{color:inherit}
-@media(max-width:860px){main,.proof{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){main,.proof,.stage{grid-template-columns:minmax(0,1fr)}.coach{max-height:none}#feed{overflow:visible}}
 @media(max-width:600px){.tm{font-size:16px;gap:7px}.tm i{width:8px}.sc{gap:8px;flex-direction:column;gap:4px}.sc b{font-size:30px}.sc em{font-size:14px;padding:2px 8px}
-.next{grid-template-columns:minmax(0,1fr);gap:8px}.off{grid-template-columns:minmax(0,1fr)}.card{padding:16px}}
+.next{grid-template-columns:minmax(0,1fr);gap:8px}.card{padding:16px}}
 </style>
 <div class="bar g"><div class="w"><h1>Canlı Maç</h1><div id="pick"></div></div></div>
 <header class="top g"><div class="w"><div class="tm"><i style="background:var(--home)"></i><span id="hn"></span></div><div class="sc"><b id="score"></b><em id="clk"></em></div><div class="tm a"><span id="an"></span><i style="background:var(--away)"></i></div></div></header>
-<section class="hero g"><div class="w">
+<section class="hero g"><div class="w stage"><div>
   <div class="odds" id="odds" aria-live="polite"></div>
   <svg id="band" viewBox="0 0 1200 300" role="img" aria-label="Maç boyunca sonuç olasılıkları"></svg>
-  <div class="ctl" id="ctl"></div>
+  <div class="ctl" id="ctl"></div></div>
+  <section class="coach"><header><h2>Öneriler</h2><div class="seg" id="seg"></div></header><ul id="feed" aria-live="polite"></ul></section>
 </div></section>
 <div class="g"><main class="w">
   <section class="card"><h2>Sonraki 10 dakikada gol</h2><div class="next"><div class="big" id="any"></div><div id="nx"></div></div><p class="mut" id="nxnote"></p></section>
   <section class="card"><h2>En olası bitiş skoru</h2><div id="fs"></div></section>
-  <section class="card full"><h2>Oyuncu değişikliği</h2><div class="seg" id="seg"></div><p id="subh"></p><div id="subs"></div></section>
-  <section class="card"><h2>Maç sayıları</h2><div id="tab"></div><div id="facts"></div></section>
+  <section class="card"><h2>Maç sayıları</h2><div id="tab"></div></section>
   <section class="card"><h2>Olaylar</h2><ul class="ev" id="ev"></ul></section>
   <section class="card full" id="proof"></section>
 </main></div>
@@ -119,27 +123,35 @@ function render(){
   }else{$('#any').textContent='–';$('#nx').innerHTML='';$('#nxnote').textContent='';$('#fs').innerHTML='<p>Maç bitti ya da normal süre dışında.</p>'}
   $('#seg').innerHTML=['home','away'].map(s=>`<button data-s="${s}" aria-pressed="${s===side}">${esc(nm(f[s].name))}</button>`).join('');
   $('#seg').querySelectorAll('button').forEach(b=>b.onclick=()=>{side=b.dataset.s;render()});
-  const t=f[side];
-  $('#subh').textContent=f.status==='FT'?'':`${t.subs_used} değişiklik yapıldı, ${t.subs_left} hak kaldı.`+(t.off.length?' Kalın adlar, benzer durumda teknik direktörlerin en sık çıkardığı oyunculardır. Her birinin yanında yedekten o yere en uygun olanlar var.':'');
-  $('#subs').innerHTML=t.off.map(o=>`<div class="off"><div><b>${esc(o.name)}</b><small>${esc([o.position,...o.why].filter(Boolean).join(', '))}</small><div class="p">Böyle bir oyuncu 15 dakika içinde ${pc(o.p)} oranında çıktı</div></div><ul>${o.in.length?o.in.map(c=>`<li><b style="font-size:15px">${esc(c.name)}</b> <small style="display:inline">${esc(c.why.join(', '))}</small></li>`).join(''):'<li>Yedekte bu yere uygun oyuncu yok.</li>'}</ul></div>`).join('')||`<p>${f.status==='1H'?'Öneri ikinci yarıda başlar. İncelenen turnuvalarda ilk yarıdaki 68 değişikliğin 51’i sakatlık nedeniyleydi.':f.status==='FT'?'Maç bitti.':'Değişiklik hakkı kalmadı ya da veri yok.'}</p>`;
+  advice(f);
   const S=[['Şut','shots'],['İsabetli şut','on_target'],['Gol beklentisi (xG)','xg'],['Korner','corners'],['Topla oynama','possession'],['Faul','fouls'],['Sarı kart','yellow'],['Kırmızı kart','red']],v=(x,k)=>x==null?'–':k==='xg'?(+x).toFixed(2).replace('.',','):k==='possession'?'%'+x:x;
   $('#tab').innerHTML=`<table><thead><tr><th>${esc(nm(h.name))}</th><th></th><th>${esc(nm(a.name))}</th></tr></thead><tbody>${S.filter(([,k])=>h.stats[k]!=null||a.stats[k]!=null).map(([l,k])=>`<tr><td>${v(h.stats[k],k)}</td><th>${l}</th><td>${v(a.stats[k],k)}</td></tr>`).join('')}${h.last15&&a.last15?`<tr><td>${h.last15.shots}</td><th>Şut, son 15 dakika</th><td>${a.last15.shots}</td></tr>`:''}</tbody></table>`;
-  $('#facts').innerHTML=t.facts.map(x=>`<div class="fact"><b>${esc(nm(t.name))}: ${esc(x.title)}</b><span>${esc(x.text)}</span></div>`).join('');
   const E={goal:'Gol',yellow:'Sarı kart',red:'Kırmızı kart',sub:'Değişiklik'};
   $('#ev').innerHTML=f.events.slice().reverse().map(e=>`<li><time>${e.minute}′</time><i style="background:var(--${e.team===h.name?'home':'away'})"></i><span>${e.type==='sub'?`${esc(e.on||'?')} girdi, ${esc(e.off||'?')} çıktı`:`<b>${E[e.type]}</b> ${esc(e.player||(e.detail==='Own Goal'?'kendi kalesine':''))}`}</span></li>`).join('')||'<li style="display:block">Henüz olay yok.</li>';
 }
+const lab=a=>a.half==='HT'?'Devre':a.minute+(a.extra?'+'+a.extra:'')+'′';
+const items=()=>F.slice(0,idx+1).flatMap((f,i)=>f.advice[side].map(a=>({...a,i})));
+function advice(f){
+  const t=f[side],me=t.name,L=items();
+  const real=a=>{ if(a.kind!=='sub') return ''; const e=f.events.find(e=>e.type==='sub'&&e.team===me&&e.off===a.out&&(e.half===2||a.half==='1H'));
+    if(e) return `<div class="real ok">Gerçekte ${e.minute}. dakikada çıktı, yerine ${esc(e.on||'?')} girdi.</div>`;
+    return f.status==='FT'?'<div class="real">Gerçekte 90 dakika boyunca oyunda kaldı.</div>':''};
+  const li=a=>`<li><time>${lab(a)}</time><div><b>${esc(a.title)}</b><p>${esc(a.why)}${a.or&&a.or.length?` Diğer seçenek: ${esc(a.or.join(', '))}.`:''}</p>${real(a)}</div></li>`;
+  $('#feed').innerHTML=L.length?L.slice().reverse().map(li).join(''):`<li class="none">İlk öneri 20–25. dakikada gelir. O zamana kadar şut sayısı bir şey söylemek için az.</li>`;
+}
 const bar=(l,v,c,max)=>`<div class="row"><span>${esc(l)}</span><div class="t"><i style="width:${Math.min(100,v/max*100)}%;background:${c}"></i></div><b>${pc(v)}</b></div>`;
 function band(){
-  const narrow=$('#band').clientWidth<600,W=narrow?440:1200,H=narrow?240:300,T=26,B=34,X0=4,span=Math.max(100,...F.map(f=>xOf(f)||0)),x=m=>X0+m/span*(W-2*X0),y=p=>T+p*(H-T-B);
+  const cw=Math.round($('#band').getBoundingClientRect().width)||640,narrow=cw<500,W=cw,H=narrow?230:360,T=26,B=34,X0=4,span=Math.max(100,...F.map(f=>xOf(f)||0)),x=m=>X0+m/span*(W-2*X0),y=p=>T+p*(H-T-B);
   const P=F.map((f,i)=>({i,m:xOf(f),r:f.forecast&&f.forecast.result,f})).filter(p=>p.r&&p.m!=null), past=P.filter(p=>p.i<=idx);
   let s=`<rect x="${X0}" y="${T}" width="${W-2*X0}" height="${H-T-B}" fill="var(--surface-2)" rx="6"/>`;
   const area=(L,lo,hi,c)=>{ if(L.length<2) return ''; const up=L.map(p=>`${x(p.m).toFixed(1)},${y(lo(p.r)).toFixed(1)}`),dn=L.slice().reverse().map(p=>`${x(p.m).toFixed(1)},${y(hi(p.r)).toFixed(1)}`); return `<polygon points="${up.concat(dn).join(' ')}" fill="${c}"/>`};
   s+=area(past,()=>0,r=>r.home,'var(--home)')+area(past,r=>r.home,r=>r.home+r.draw,'var(--draw)')+area(past,r=>r.home+r.draw,()=>1,'var(--away)');
   s+=[[0,"0′"],[15,"15′"],[30,"30′"],[48,"Devre"],[63,"60′"],[78,"75′"],[93,"90′"]].map(([m,l])=>`<text x="${x(m)}" y="${H-10}" text-anchor="${m?'middle':'start'}">${l}</text>`).join('');
   s+=`<line x1="${x(48)}" x2="${x(48)}" y1="${T}" y2="${H-B}" stroke="var(--bg)" stroke-width="2"/>`;
-  for(let i=1;i<F.length&&i<=idx;i++){const p=F[i-1],q=F[i];['home','away'].forEach(k=>{if(q[k].goals>p[k].goals){const m=xOf(q)??xOf(p);if(m==null)return;const X=x(m);
+  for(let i=0;i<F.length&&i<=idx;i++){const p=F[i-1]||{home:{goals:0},away:{goals:0}},q=F[i];if(live&&!i) continue;['home','away'].forEach(k=>{if(q[k].goals>p[k].goals){const m=xOf(q)??xOf(p);if(m==null)return;const X=x(m);
     s+=`<line x1="${X}" x2="${X}" y1="${T-6}" y2="${H-B}" stroke="var(--ink)" stroke-width="2"/><text x="${X}" y="${T-10}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${q.home.goals}–${q.away.goals}</text>`}})}
   const cur=past[past.length-1]; if(cur) s+=`<line x1="${x(cur.m)}" x2="${x(cur.m)}" y1="${T}" y2="${H-B}" stroke="var(--ink)" stroke-width="3"/>`;
+  items().forEach(a=>{const m=xOf(F[a.i]);if(m!=null)s+=`<circle cx="${x(m)}" cy="${H-B}" r="${narrow?5:7}" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/>`});
   $('#band').setAttribute('viewBox',`0 0 ${W} ${H}`);$('#band').innerHTML=s;
   $('#band').onclick=e=>{if(live)return;const b=$('#band').getBoundingClientRect(),m=((e.clientX-b.left)/b.width*W-X0)/(W-2*X0)*span;stop();idx=P.reduce((q,p)=>Math.abs(p.m-m)<Math.abs(q.m-m)?p:q,P[0]).i;render()};
 }
@@ -153,8 +165,9 @@ function proof(){
   $('#proof').innerHTML=`<h2>Bu tahminlere ne kadar güvenilir?</h2><div class="proof"><dl>
   <dt>Maç sonucu: olasılıklar gerçeğe yakın</dt><dd>Model, eğitiminde kullanılmayan ${e.matches} turnuva maçında sınandı. “%70” dediği durumlar gerçekte de yaklaşık %70 oranında gerçekleşti (grafik).</dd>
   <dt>Gol zamanı: neredeyse tahmin edilemiyor</dt><dd>10 dakika içinde gol olup olmayacağını ayırma gücü ${n1(e.auc_goal)}. 0,50 yazı turadır, 1,00 kusursuzdur. Buradaki yüzdeyi uyarı olarak değil, ortalama risk olarak okuyun.</dd>
-  <dt>Değişiklik: alışkanlığı gösterir, doğru hamleyi değil</dt><dd>${e.sub_matches} turnuva maçında, listedeki ilk üç oyuncunun 15 dakika içinde çıkma oranı %${Math.round(e.sub_top3*100)} oldu; rastgele seçimde %${Math.round(e.sub_random*100)}. Model oyuncunun kalitesini bilmez, yıldız oyuncuları da listeler.</dd>
-  <dt>Modelin görmedikleri</dt><dd>Sakatlık, taktik değişikliği, hava ve kadro kalitesi. ${live?'Takım gücü sezon golleriyle hesaba katılır.':'Bu turnuva kayıtlarında takımlar eşit güçte başlar.'}</dd></dl>
+  <dt>Oyuncu değişikliği: gerçek teknik direktörlerle karşılaştırıldı</dt><dd>${e.advice?`${e.advice.matches} maçta ${e.advice.n} kez “çıksın” dedi. Bu oyuncuların %${Math.round(e.advice.hit*100)} kadarı 15 dakika içinde gerçekten çıktı; rastgele seçimde oran %${Math.round(e.advice.random*100)}. `:''}Bu, hamlenin maçı kazandıracağını göstermez.</dd>
+  <dt>Diğer öneriler: sınanmadı</dt><dd>“Baskıyı sürdürün” gibi öneriler şut sayılarına dayanan basit kurallardır.</dd>
+  <dt>Modelin görmedikleri</dt><dd>Sakatlık, taktik değişikliği, hava ve kadro kalitesi. ${live?'Takım gücü sezon golleriyle hesaba katılır.':'Bu turnuva kayıtlarında takımlar eşit güçte başlar. Grafikteki noktalar öneri anlarıdır.'}</dd></dl>
   <div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Tahmin edilen ve gerçekleşen kazanma oranı">${s}</svg><p class="mut">Dikey eksen: gerçekleşen oran. Noktalar kesikli çizgiye ne kadar yakınsa model o kadar isabetli.</p></div></div>`;
 }
 async function follow(){ if(busy) return; busy=true;

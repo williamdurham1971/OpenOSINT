@@ -9,6 +9,7 @@ Integration: in cli.py, ``from .live.cli_hooks import register; register(sub)``.
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from . import statsbomb as sb
@@ -130,6 +131,13 @@ def cmd_goal_fit(args) -> int:
     return 0
 
 
+def cmd_advice_check(args) -> int:
+    from .advice_check import run
+
+    print(json.dumps(run(write=not args.no_write), ensure_ascii=False, indent=1))
+    return 0
+
+
 # World Cup 2022 final, Euro 2024 final, Euro 2024 Austria-Türkiye: none of them was used in the goal fit
 DEMO_MATCHES = [3869685, 3943043, 3941022]
 
@@ -144,6 +152,9 @@ def register(subparsers) -> None:
     s.add_argument("--every", type=int, default=5, help="replay: print every N minutes")
     s.add_argument("--out", default="football_agent/reports/live_match.html")
     s.set_defaults(fn=cmd_live_now)
+    s = subparsers.add_parser("advice-check", help="how often real coaches did what the advice says (115 matches)")
+    s.add_argument("--no-write", action="store_true")
+    s.set_defaults(fn=cmd_advice_check)
     s = subparsers.add_parser("goal-fit", help="refit and test the goal model (run with: uv run --with numpy)")
     s.add_argument("--no-write", action="store_true")
     s.set_defaults(fn=cmd_goal_fit)

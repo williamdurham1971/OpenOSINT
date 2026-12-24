@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from typing import Any, Iterable, Optional
 
+from .advice_check import REPORT as CHECK
 from .goal_fit import REPORT
 from .now_replay import frames, load
 
@@ -17,8 +18,8 @@ def _slim(f: dict[str, Any]) -> dict[str, Any]:
     if f["forecast"]:
         f["forecast"] = {k: v for k, v in f["forecast"].items() if k not in ("variant", "horizon_min")}
     for s in ("home", "away"):
-        f[s] = {**f[s], "off": [{**{k: v for k, v in o.items() if k != "id"},
-                                 "in": [{k: v for k, v in c.items() if k not in ("id", "score")} for c in o["in"]]} for o in f[s]["off"]]}
+        f[s] = {k: v for k, v in f[s].items() if k not in ("off", "facts", "coach", "formation")}
+    f["advice"] = {s: [{k: v for k, v in a.items() if k not in ("out_id", "at", "key")} for a in f["advice"][s]] for s in ("home", "away")}
     return f
 
 
@@ -32,7 +33,17 @@ def evidence() -> Optional[dict[str, Any]]:
             "auc_team": m["auc_next_team"], "ht_hit": m["result_hit_at_ht"], "goal_rate": t["goal_next_rate"],
             "cal": m["calibration_home_win"], "gain_result": m["gain_result"], "sub_auc": s["auc"],
             "sub_top3": s["top3_hit_rate"], "sub_random": s["random_player_rate"], "sub_matches": sum(s["tournaments"].values()),
-            "added": r["stoppage"]["expected"][1]}
+            "added": r["stoppage"]["expected"][1], "advice": _advice_evidence()}
+
+
+def _advice_evidence() -> Optional[dict[str, Any]]:
+    if not CHECK.exists():
+        return None
+    sets = json.loads(CHECK.read_text(encoding="utf-8"))["sets"].values()
+    n = sum(s["sub_advice"] for s in sets)
+    mean = lambda k: round(sum(s[k] * s["sub_advice"] for s in sets) / n, 3)  # noqa: E731
+    return {"matches": sum(s["matches"] for s in sets), "n": n, "hit": mean("taken_off_within_15"),
+            "random": mean("random_player_within_15"), "later": mean("taken_off_before_90")}
 
 
 def page(data: dict[str, Any]) -> str:

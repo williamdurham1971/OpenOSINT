@@ -13,6 +13,7 @@ from typing import Any, Callable, Optional
 from ..providers.api_football import APIError, APIFootballClient
 from ..providers.base import ProviderError
 from ..quality._names import ClubResolver
+from .advise import Advisor
 from .goals import strength
 from .now import MatchNow, add_dossier, parse_fixture, remember, report
 
@@ -70,7 +71,7 @@ class LiveWatch:
 
     def poll(self, fixture: int) -> dict[str, Any]:
         """Newest report. Asks the API at most once a minute per match, however often it is called."""
-        st = self._state.setdefault(fixture, {"at": 0.0, "history": [], "track": [], "strengths": None, "note": None, "report": None})
+        st = self._state.setdefault(fixture, {"at": 0.0, "history": [], "track": [], "coach": Advisor(), "strengths": None, "note": None, "report": None})
         if st["report"] and (self._clock() - st["at"] < MIN_POLL_S or st["report"]["status"] in OVER):
             return self._view(st)
         items = self._get("fixtures", {"id": fixture}) or []
@@ -85,6 +86,7 @@ class LiveWatch:
         if m.period:
             remember(m, st["history"])
         rep = report(m, strengths=st["strengths"], history=st["history"])
+        rep["advice"] = st["coach"].step(m, rep)
         st.update(at=self._clock(), report=rep, match=m)
         if rep["forecast"]:
             st["track"].append(rep)

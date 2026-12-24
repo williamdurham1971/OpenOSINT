@@ -309,11 +309,26 @@ SUB_POINTS = tuple(range(10, 19))  # half-time, 50', ... 85'
 SUB_WINDOW = 3  # bins: 15 minutes
 
 
+def past_starts(matches) -> list[dict[int, tuple[int, int]]]:
+    """For each match: starter -> (earlier starts in this competition, taken off in how many; injuries aside)."""
+    seen: dict[int, list[int]] = {}
+    out = []
+    for m in matches:
+        out.append({pid: tuple(seen.get(pid, (0, 0))) for _, pid, _ in m["xi"]})
+        off = {r[4] for r in m["rows"] if r[3] == "sub" and r[7] != "Injury"}
+        for _, pid, _ in m["xi"]:
+            h = seen.setdefault(pid, [0, 0])
+            h[0] += 1
+            h[1] += pid in off
+    return out
+
+
 def sub_rows(matches):
     """One row per outfield player on the pitch at each point; y = taken off (not injured) in 15 minutes."""
     import numpy as np
 
     X, y, grp = [], [], []
+    history = past_starts(matches)
     for mi, m in enumerate(matches):
         rows = [(bin_of(r[0], r[1]), r) for r in m["rows"]]
         for side in (0, 1):
@@ -341,7 +356,7 @@ def sub_rows(matches):
                 for pid, ln in on.items():
                     if ln not in "DMF" or nxt.get(pid) == "Injury":
                         continue
-                    X.append(sub_features(c, ln, pid in yellow, pid in entered, d, used))
+                    X.append(sub_features(c, ln, pid in yellow, pid in entered, d, used, history[mi].get(pid, (0, 0))))
                     y.append(pid in nxt)
                     grp.append((mi, side, c))
     return np.array(X, float), np.array(y, float), grp

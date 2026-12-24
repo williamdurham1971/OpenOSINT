@@ -37,6 +37,7 @@ class PlayerNow:
     shots: Optional[int] = None
     fouls: Optional[int] = None
     role: Optional[str] = None
+    past: tuple[int, int] = (0, 0)  # recent starts, taken off in how many of them
 
 
 @dataclass
@@ -134,15 +135,15 @@ def parse_fixture(item: dict[str, Any]) -> MatchNow:
         if t is None:
             continue
         el, ex = (e.get("time") or {}).get("elapsed") or 0, (e.get("time") or {}).get("extra") or 0
-        minute = el + ex
+        minute, half = el + ex, 1 if el < 45 or (el == 45 and ex) else 2
         a, b = (e.get("player") or {}), (e.get("assist") or {})
         kind, detail = str(e.get("type") or "").lower(), str(e.get("detail") or "")
         if kind == "subst":
             pa, pb = t.players.get(a.get("id")), t.players.get(b.get("id"))
             # which of the two fields holds the player coming on is not documented clearly: use the pitch
             off, on = (pa, pb) if pa is None or pa.on else (pb, pa)
-            _substitute(t, off, on, 1 if el <= 45 and ex else (1 if el < 45 else 2), minute)
-            m.events.append({"minute": minute, "type": "sub", "team": t.name, "off": off and off.name, "on": on and on.name})
+            _substitute(t, off, on, half, minute)
+            m.events.append({"minute": minute, "half": half, "type": "sub", "team": t.name, "off": off and off.name, "on": on and on.name})
         elif kind == "card":
             p = t.players.get(a.get("id"))
             is_red = "red" in detail.lower() or "second yellow" in detail.lower()
@@ -150,9 +151,9 @@ def parse_fixture(item: dict[str, Any]) -> MatchNow:
                 p.yellow, p.red = p.yellow or not is_red, p.red or is_red
                 p.on = p.on and not is_red
             t.red += is_red
-            m.events.append({"minute": minute, "type": "red" if is_red else "yellow", "team": t.name, "player": a.get("name")})
+            m.events.append({"minute": minute, "half": half, "type": "red" if is_red else "yellow", "team": t.name, "player": a.get("name")})
         elif kind == "goal" and "missed" not in detail.lower():
-            m.events.append({"minute": minute, "type": "goal", "team": t.name, "player": a.get("name"), "detail": detail})
+            m.events.append({"minute": minute, "half": half, "type": "goal", "team": t.name, "player": a.get("name"), "detail": detail})
     for t in sides:  # a sending-off without an event row still counts
         t.red = max(t.red, int(t.stats.get("red") or 0))
     return m
@@ -212,7 +213,7 @@ def off_candidates(m: MatchNow, t: TeamNow, opp: TeamNow, limit: int = 3) -> lis
         return []
     out = []
     for p in t.on_pitch():
-        pr = sub_probability(m.clock, p.line or "", p.yellow, not p.starter, t.goals - opp.goals, len(t.sub_minutes))
+        pr = sub_probability(m.clock, p.line or "", p.yellow, not p.starter, t.goals - opp.goals, len(t.sub_minutes), p.past)
         if pr is None:
             continue
         why = [LINE_TR[p.line]]
@@ -222,17 +223,20 @@ def off_candidates(m: MatchNow, t: TeamNow, opp: TeamNow, limit: int = 3) -> lis
             why.append(f"canlı not {p.rating:.1f}")
         if p.fouls and p.fouls >= 2:
             why.append(f"{p.fouls} faul")
-        out.append({"id": p.id, "name": p.name, "line": p.line, "position": p.position, "p": pr, "why": why})
+        out.append({"id": p.id, "name": p.name, "line": p.line, "position": p.position, "p": pr, "why": why,
+                    "yellow": p.yellow, "fouls": p.fouls, "past": list(p.past)})
     return sorted(out, key=lambda r: (-r["p"], r["name"]))[:limit]
 
 
-def on_candidates(t: TeamNow, off: dict[str, Any], chase: bool, limit: int = 3) -> list[dict[str, Any]]:
-    """Bench players who fit the outgoing player's place; one line further forward when chasing."""
-    want = {off["line"], {"D": "M", "M": "F"}.get(off["line"]) if chase else None} - {None}
+def on_candidates(t: TeamNow, off: dict[str, Any], shift: int = 0, limit: int = 3) -> list[dict[str, Any]]:
+    """Bench players who fit the outgoing player's place. ``shift`` = +1 also looks one line further
+    forward (chasing the game), -1 one line further back (protecting a lead)."""
+    i = "DMF".index(off["line"]) + shift
+    want = {off["line"], "DMF"[i] if 0 <= i <= 2 else off["line"]}
     out = []
     for p in t.bench():
-        if p.line not in want:
-            continue
+        if p.line not in want or (shift < 0 and p.line != off["line"] and p.position == "AM"):
+            continue  # an attacking midfielder does not protect a lead
         score, why = 0.0, []
         if off.get("position") and p.position:
             if p.position == off["position"]:
@@ -240,10 +244,10 @@ def on_candidates(t: TeamNow, off: dict[str, Any], chase: bool, limit: int = 3) 
             elif p.position in POSITION_NEIGHBOURS.get(off["position"], set()):
                 score, why = 2.0, [f"yakın mevki ({p.position})"]
         if not why:
-            score, why = 1.0, [f"aynı hat ({LINE_TR[p.line]})"] if p.line == off["line"] else [f"bir hat ileri ({LINE_TR[p.line]})"]
-        if chase and p.line != off["line"]:
-            score += 0.5
-            why.append("skor için risk")
+            score, why = 1.0, [f"aynı hat ({LINE_TR[p.line]})"] if p.line == off["line"] else [
+                f"bir hat {'ileri' if shift > 0 else 'geri'} ({LINE_TR[p.line]})"]
+        if shift and p.line != off["line"]:
+            score += 1.5
         if p.role == "starter":
             score += 0.5
             why.append("dosyada ilk 11 oyuncusu")
@@ -282,13 +286,13 @@ def report(m: MatchNow, *, strengths: Optional[dict[str, tuple[float, float]]] =
     sides = {}
     for key, t, opp in (("home", m.home, m.away), ("away", m.away, m.home)):
         d = t.goals - opp.goals
-        chase = d < 0 and m.period == 2 and m.clock >= 60
+        shift = 0 if m.period != 2 else 1 if d < 0 and m.clock >= 60 else -1 if d > 0 and m.clock >= 75 else 0
         windows = _windows(t.sub_minutes)
         off = off_candidates(m, t, opp)
         left = max(0, MAX_SUBS - len(t.sub_minutes)) if windows < MAX_WINDOWS else 0
         taken: set[Any] = set()
         for o in off:
-            o["in"] = [c for c in on_candidates(t, o, chase) if c["id"] not in taken]
+            o["in"] = [c for c in on_candidates(t, o, shift) if c["id"] not in taken]
             taken.update(c["id"] for c in o["in"][:1])
         sides[key] = {
             "name": t.name, "goals": t.goals, "coach": t.coach, "formation": t.formation, "red": t.red,
@@ -299,7 +303,7 @@ def report(m: MatchNow, *, strengths: Optional[dict[str, tuple[float, float]]] =
     return {
         "fixture": m.fixture, "league": m.league, "kickoff": m.kickoff, "status": m.status,
         "minute": m.minute, "extra": m.extra, "home": sides["home"], "away": sides["away"], "forecast": fc,
-        "strength_known": bool(strengths), "events": m.events[-12:],
+        "strength_known": bool(strengths), "events": list(m.events),
         "why_no_forecast": None if fc else "Model yalnızca normal süre için kuruldu (1. ve 2. yarı).",
     }
 

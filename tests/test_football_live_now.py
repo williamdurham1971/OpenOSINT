@@ -11,6 +11,7 @@ from pathlib import Path
 import pytest
 
 from football_agent.live import now_replay
+from football_agent.live.advise import Advisor
 from football_agent.live.goals import (
     LiveInput,
     TeamLive,
@@ -85,6 +86,8 @@ def test_sub_probability():
     assert f > d > 0
     assert sub_probability(65, "M", True, **kw) > sub_probability(65, "M", False, **kw)
     assert sub_probability(65, "F", False, True, 0, 1) < f  # a substitute is rarely taken off again
+    never, always = (sub_probability(65, "F", False, past=h, **kw) for h in ((5, 0), (5, 5)))
+    assert never < f < always  # a player who always stays on is not a candidate just for his position
 
 
 # ------------------------------------------------------------------ synthetic API-Football payload
@@ -249,6 +252,41 @@ def test_replay_of_a_real_first_half():
     assert (fr[-1]["home"]["goals"], fr[-1]["away"]["goals"]) == (2, 0)
     assert fr[-1]["away"]["subs_used"] == 2 and fr[-1]["away"]["windows_used"] == 1  # 40' and 41'
     assert fr[-1]["forecast"]["result"]["home"] > 0.9 > fr[0]["forecast"]["result"]["home"]
+
+
+def test_advice_from_the_first_half():
+    fr = list(now_replay.frames(_match()))
+    items = {s: [a for f in fr for a in f["advice"][s]] for s in ("home", "away")}
+    assert items["home"][0]["title"] == "Baskıyı sürdürün" and items["away"][0]["title"].startswith("Topu daha çok tutun")
+    assert all(a["kind"] == "idea" for v in items.values() for a in v)  # no substitutions before half-time
+
+
+def _second_half(goals, minutes=range(46, 91), **kw):
+    coach, out = Advisor(), {"home": [], "away": []}
+    for mn in minutes:
+        m = parse_fixture(_payload(elapsed=mn, goals=goals, **kw))
+        for p in m.home.players.values():
+            p.past = (4, 4) if p.line == "F" and p.starter else (4, 0)
+        new = coach.step(m, report(m))
+        for s in out:
+            out[s] += new[s]
+    return out
+
+
+def test_substitution_advice_is_timed_and_not_repeated():
+    subs = [a for a in _second_half((1, 0))["home"] if a["kind"] == "sub"]
+    assert subs and len({a["out"] for a in subs}) == len(subs) <= 5
+    assert all(b["at"] - a["at"] >= 8 for a, b in zip(subs, subs[1:]))
+    assert "Öndesiniz" in subs[0]["why"] and "Önceki 4 maçının 4 tanesinde" in subs[0]["why"]
+    late = [a for a in _second_half((0, 2))["home"] if a["kind"] == "sub"]
+    assert "2 gol geridesiniz" in late[0]["why"]
+
+
+def test_red_card_advice_once():
+    ev = _ev("Card", "Red Card", 101, elapsed=50)
+    got = _second_half((0, 0), events=[ev])
+    assert [a["key"] for a in got["home"] if a["kind"] == "idea"].count("red") == 1
+    assert any(a.get("key") == "opp_red" for a in got["away"])
 
 
 def test_replay_never_uses_later_events():

@@ -7,6 +7,8 @@ from collections import Counter
 from typing import Any, Iterator, Optional
 
 from . import statsbomb as sb
+from .advise import Advisor
+from .goal_data import _path, season
 from .now import LINE_OF, MatchNow, PlayerNow, TeamNow, _substitute, remember, report
 
 _COUNT = ("shots", "on_target", "corners", "fouls", "yellow", "red")
@@ -29,12 +31,25 @@ def usual_positions(meta: dict[str, Any], exclude: int) -> dict[int, str]:
 
 def load(match_id: int, offline: bool = False) -> dict[str, Any]:
     match = sb.load_match(match_id, offline=offline, meta=sb.find_match_meta(match_id, offline=offline))
-    return {**match, "usual": usual_positions(match["meta"], match_id)}
+    return {**match, "usual": usual_positions(match["meta"], match_id), "past": earlier_starts(match["meta"], match_id)}
+
+
+def earlier_starts(meta: dict[str, Any], match_id: int) -> dict[int, tuple[int, int]]:
+    """player id -> (starts before this match in the competition, taken off in how many)."""
+    ids = (meta["competition"]["competition_id"], meta["season"]["season_id"])
+    if not _path(*ids).exists():  # needs the compact season; without it the history is simply unknown
+        return {}
+    from .goal_fit import past_starts
+
+    ms = season(*ids)
+    i = next(i for i, m in enumerate(ms) if m["id"] == match_id)
+    return past_starts(ms)[i]
 
 
 def start(match: dict[str, Any]) -> MatchNow:
     raw, meta, usual = match["raw"], match["meta"], match.get("usual") or {}
     names = sb.player_names(match["lineups"])
+    past = match.get("past") or {}
     sides = []
     for s in ("home", "away"):
         tname = meta[f"{s}_team"][f"{s}_team_name"]
@@ -44,7 +59,8 @@ def start(match: dict[str, Any]) -> MatchNow:
             if e["type"]["name"] == "Starting XI" and e["team"]["name"] == tname:
                 for r in e["tactics"]["lineup"]:
                     pid, pos = r["player"]["id"], sb.POSITION_MAP.get(r["position"]["name"])
-                    t.players[pid] = PlayerNow(pid, names.get(pid, r["player"]["name"]), LINE_OF.get(pos), pos, True, True, 0.0, shots=0, fouls=0)
+                    t.players[pid] = PlayerNow(pid, names.get(pid, r["player"]["name"]), LINE_OF.get(pos), pos, True, True, 0.0, shots=0, fouls=0,
+                                                past=past.get(pid, (0, 0)))
         for team in match["lineups"]:
             if team["team_name"] == tname:
                 for p in team["lineup"]:
@@ -98,12 +114,17 @@ def apply(m: MatchNow, e: dict[str, Any]) -> None:
         _substitute(t, p, on, e["period"], mn)
         ev = {"type": "sub", "off": p and p.name, "on": on and on.name}
     if ev:
-        m.events.append({"minute": mn, "team": t.name, **ev})
+        m.events.append({"minute": mn, "half": e["period"], "team": t.name, **ev})
 
 
 def frames(match: dict[str, Any]) -> Iterator[dict[str, Any]]:
     """The live report once per minute of regulation time, each built only from what had happened."""
-    m, history = start(match), []
+    m, history, coach = start(match), [], Advisor()
+
+    def now() -> dict[str, Any]:
+        r = report(m, history=history)
+        return {**r, "advice": coach.step(m, r)}
+
     evs = [e for e in sorted(match["raw"], key=lambda r: r["index"]) if e["period"] <= 2]
     last = {p: max((e["minute"] for e in evs if e["period"] == p), default=0) for p in (1, 2)}
     i = 0
@@ -112,7 +133,7 @@ def frames(match: dict[str, Any]) -> Iterator[dict[str, Any]]:
             return
         if per == 2:
             m.status, m.minute, m.extra = "HT", 45, None
-            yield report(m, history=history)
+            yield now()
             m.status = "2H"
         full = 45 * per
         for minute in range(begin + 1, last[per] + 2):
@@ -121,6 +142,6 @@ def frames(match: dict[str, Any]) -> Iterator[dict[str, Any]]:
                 i += 1
             m.minute, m.extra = min(minute, full), (minute - full if minute > full else None)
             remember(m, history)
-            yield report(m, history=history)
+            yield now()
     m.status, m.minute, m.extra = "FT", 90, None
-    yield report(m, history=history)
+    yield now()
