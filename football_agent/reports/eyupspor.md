@@ -94,10 +94,10 @@ Budget: €0.5m · wage ceiling €n/am net
 - **Hamza Alaa** — 70.4/100 (good match, confidence medium)
   - Hamza Alaa → Eyüpspor at GK: good match (70.4/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
-- **Stanley Nwabali** — 68.6/100 (good match, confidence medium)
-  - Stanley Nwabali → Eyüpspor at GK: good match (68.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 - **Amas Obasogie** — 68.2/100 (good match, confidence medium)
   - Amas Obasogie → Eyüpspor at GK: good match (68.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Kwadwo Bonsu** — 68.2/100 (good match, confidence medium)
+  - Kwadwo Bonsu → Eyüpspor at GK: good match (68.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ## Sources
 

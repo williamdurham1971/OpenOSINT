@@ -16,34 +16,33 @@
   "UKR1"
  ],
  "records": 1004,
- "changed": 737,
+ "changed": 775,
  "match": {
-  "name+dob": 718,
+  "name+dob": 753,
   "dob mismatch": 7,
-  "not in dataset": 192,
-  "partial name+dob": 23,
-  "no dob, club differs": 35,
+  "not in dataset": 188,
+  "partial name+dob": 27,
   "name+club": 28,
-  "name+club but age differs": 1
+  "no dob, club differs": 1
  },
  "verdicts": {
-  "no complete league line": 524,
-  "fill": 136,
-  "unmatched": 235,
+  "no complete league line": 560,
+  "fill": 137,
+  "unmatched": 196,
   "same": 13,
-  "replace": 75,
+  "replace": 77,
   "conflict": 21
  },
  "filled_fields": {
-  "height_cm": 504,
-  "market_value_eur_m": 487,
-  "preferred_foot": 448,
-  "starts": 201,
+  "height_cm": 538,
+  "market_value_eur_m": 512,
+  "preferred_foot": 478,
+  "starts": 204,
+  "minutes": 159,
   "contract_until": 158,
-  "minutes": 156,
-  "apps": 151,
-  "assists": 110,
-  "goals": 78,
+  "apps": 154,
+  "assists": 112,
+  "goals": 79,
   "date_of_birth": 28
  },
  "rows": [
@@ -136,7 +135,8 @@
   {
    "id": "abdourahmane_mbodj",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2008-04-22; https://en.wikipedia.org/wiki/Abdourahmane_Mbodj, https://www.sofascore.com/football/player/abdourahmane-mbodj/2111550"
   },
   {
    "id": "abdulelah_al_amri",
@@ -345,8 +345,21 @@
   },
   {
    "id": "afonso_moreira",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 37,
+    "starts": null,
+    "minutes": null,
+    "goals": 8,
+    "assists": 11
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2005-03-19; https://en.wikipedia.org/wiki/Afonso_Moreira"
   },
   {
    "id": "ahmed_al_ganehi",
@@ -434,8 +447,21 @@
   },
   {
    "id": "akor_adams",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 33,
+    "starts": null,
+    "minutes": null,
+    "goals": 10,
+    "assists": 4
+   },
+   "dataset": null,
+   "filled": [
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2000-01-29; https://www.laliga.com/en-CA/player/akor-adams"
   },
   {
    "id": "akos_kinyik",
@@ -480,8 +506,30 @@
   },
   {
    "id": "al_musrati",
-   "status": "unmatched",
-   "match": "not in dataset"
+   "status": "fill",
+   "match": "partial name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": {
+    "apps": 18,
+    "starts": 8,
+    "minutes": 841,
+    "goals": 0,
+    "assists": 1
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "goals",
+    "minutes",
+    "starts"
+   ],
+   "dob_review": "added 1996-04-06; https://www.asmonaco.com/en/moatasem-al-musrati-to-as-monaco/, https://africa.espn.com/football/player/bio/_/id/257368/al-musrati"
   },
   {
    "id": "alaaeddine_ajaraie",
@@ -509,7 +557,8 @@
   {
    "id": "alassane_gueye",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "no birth date found for the Teungueth/Ouakam winger. PlaymakerStats lists a namesake forward at an Armenian club (2007-03-18), not confirmed to be the same person"
   },
   {
    "id": "aldo_corzo",
@@ -950,8 +999,21 @@
   },
   {
    "id": "alvaro_montoro",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 257,
+    "goals": 1,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
+   ],
+   "dob_review": "added 2007-04-17; https://en.wikipedia.org/wiki/%C3%81lvaro_Montoro"
   },
   {
    "id": "alvyn_sanches",
@@ -1242,8 +1304,20 @@
   },
   {
    "id": "andreas_skov_olsen_basaksehir",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm"
+   ],
+   "dob_review": "added 1999-12-29; https://www.uefa.com/european-qualifiers/teams/players/250097638--andreas-skov-olsen"
   },
   {
    "id": "andrei_borza",
@@ -1863,7 +1937,8 @@
   {
    "id": "augustine_okrah",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "DISPUTED: 1993-09-14 (Wikipedia, Sofascore), 1993-09-18 (Goal, National Football Teams), 1993-09-22 (FotMob, Flashscore). All give the same age, 32 on as_of, so age is set and the date stays null"
   },
   {
    "id": "ayase_ueda",
@@ -1925,8 +2000,21 @@
   },
   {
    "id": "ayoub_mouloua",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2002-09-30; https://www.foot-direct.com/joueur/ayoub-mouloua"
   },
   {
    "id": "ayyoub_bouaddi",
@@ -2162,8 +2250,21 @@
   },
   {
    "id": "benedetti",
-   "status": "unmatched",
-   "match": "not in dataset"
+   "status": "no complete league line",
+   "match": "partial name+dob",
+   "ours": {
+    "apps": 6,
+    "starts": 4,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
+   ],
+   "dob_review": "added 2006-06-07; https://www.palmeiras.com.br/jogador/?jogador=268218, https://www.tuttosport.com/giocatore/calcio/benedetti/617107"
   },
   {
    "id": "beni_mukendi",
@@ -2298,8 +2399,21 @@
   },
   {
    "id": "bo_hegland",
-   "status": "unmatched",
-   "match": "not in dataset"
+   "status": "no complete league line",
+   "match": "partial name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 1693,
+    "goals": 7,
+    "assists": 13
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2004-06-18; https://africa.espn.com/football/player/bio/_/id/397300/bo-hegland, https://www.fotmob.com/players/1280260"
   },
   {
    "id": "bojan_miovski",
@@ -2783,8 +2897,18 @@
   },
   {
    "id": "cenk_ozkacar",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [],
+   "dob_review": "added 2000-10-06; https://www.valenciacf.com/en-cenk-ozkacar-2023-2023"
   },
   {
    "id": "cesar_huerta",
@@ -2915,8 +3039,22 @@
   },
   {
    "id": "chidozie_awaziem",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 1997-01-01; https://www.11v11.com/players/chidozie-awaziem-256631/"
   },
   {
    "id": "chiquinho_olympiacos",
@@ -3441,7 +3579,8 @@
   {
    "id": "danlad_ibrahim",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2002-12-02; https://en.wikipedia.org/wiki/Ibrahim_Danlad, https://english.ahram.org.eg/PlayerWorldCup/all/4991.aspx"
   },
   {
    "id": "dario_melnjak",
@@ -3634,8 +3773,22 @@
   },
   {
    "id": "demir_ege_tiknaz",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 14,
+    "starts": null,
+    "minutes": null,
+    "goals": 0,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2004-08-17; https://www.uefa.com/uefaconferenceleague/clubs/players/250163081--demir-ege-tiknaz"
   },
   {
    "id": "denis_dragus",
@@ -3736,8 +3889,22 @@
   },
   {
    "id": "diant_ramaj",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2001-09-19; https://www.bundesliga.com/en/bundesliga/news/who-is-diant-ramaj-borussia-dortmund-ajax-frankfurt-goalkeeper-heidenheim-30796"
   },
   {
    "id": "diego_arriaga",
@@ -4384,7 +4551,8 @@
   {
    "id": "emmanuel_amankwah",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2003-05-29; https://ie.soccerway.com/player/amankwah-emmanuel/Wd6Ki8Kd, https://www.footballcritic.com/emmanuel-amankwah/player-positions/7809813"
   },
   {
    "id": "emmanuel_mbemba",
@@ -4394,7 +4562,8 @@
   {
    "id": "emmanuel_sanja",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2008-01-13; https://www.flashscore.com.tr/oyuncu/sanja-emmanuel/UmbGmaEi/, https://www.fotmob.com/players/1819484"
   },
   {
    "id": "emmanuel_umeh",
@@ -4445,7 +4614,8 @@
   {
    "id": "emrick_fotsing",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2007-09-27; https://www.whitecapsfc.com/news/vwfc-acquire-emrick-fotsing, https://en.wikipedia.org/wiki/Emrick_Fotsing"
   },
   {
    "id": "enrique_aguilar",
@@ -4467,7 +4637,8 @@
   {
    "id": "enrique_lubwama",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "no birth date published by NEC FC, the league or databases; Global Sports Archive only shows age 19 (single source), so age stays null"
   },
   {
    "id": "enzo_millot",
@@ -5270,7 +5441,8 @@
   {
    "id": "frankarlos_benitez",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2004-05-03; https://en.wikipedia.org/wiki/Frankarlos_Ben%C3%ADtez, https://canchallena.lanacion.com.ar/jugador/frankarlos-benitez-4cxkrb4wr366sqlbvipo4xgk4/"
   },
   {
    "id": "franko_kovacevic",
@@ -5636,8 +5808,22 @@
   },
   {
    "id": "gift_orban",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 7,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2002-07-17; https://africa.espn.com/soccer/player/bio/_/id/356402/gift-orban"
   },
   {
    "id": "gilberto_flores",
@@ -5809,7 +5995,8 @@
   {
    "id": "godwin_obaje",
    "status": "unmatched",
-   "match": "no dob, club differs"
+   "match": "no dob, club differs",
+   "dob_review": "DISPUTED: 1996-03-12 (Wikipedia, SportsDunia), 1996-12-03 (Transfermarkt), 1997-03-12 (FotMob), 1997-05-12 (Sofascore), 1997-02-08 (PlaymakerStats); not even the year is certain, so date and age stay null"
   },
   {
    "id": "gonzalo_escudero",
@@ -6388,8 +6575,21 @@
   },
   {
    "id": "ibrahima_balde",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 29,
+    "starts": null,
+    "minutes": null,
+    "goals": 12,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2003-01-17; https://www.fff.fr/equipe-nationale/joueur/7345-balde-ibrahima/fiche.html"
   },
   {
    "id": "ignacio_galvan",
@@ -6487,8 +6687,31 @@
   },
   {
    "id": "iker_munoz",
-   "status": "unmatched",
-   "match": "name+club but age differs"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": 11,
+    "starts": null,
+    "minutes": 535,
+    "goals": 0,
+    "assists": 0
+   },
+   "dataset": {
+    "apps": 19,
+    "starts": 8,
+    "minutes": 949,
+    "goals": 0,
+    "assists": 0
+   },
+   "filled": [
+    "apps",
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2002-09-05; https://www.laliga.com/jugador/iker-munoz"
   },
   {
    "id": "iliman_ndiaye",
@@ -6540,8 +6763,21 @@
   },
   {
    "id": "imad_faraj",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 1999-02-11; https://www.soccerway.com/players/-/459963/"
   },
   {
    "id": "iqraam_rayners",
@@ -6887,7 +7123,8 @@
   {
    "id": "james_pakorn_falconer",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2005-08-19; https://www.fotmob.com/players/1836508/james-falconer, https://www.footballdatabase.eu/en/club/team/8591-muang_thong_united/2025-2026"
   },
   {
    "id": "james_ward_prowse",
@@ -7204,8 +7441,21 @@
   },
   {
    "id": "jesus_castillo_esperance",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2001-06-11; https://www.footmercato.net/joueur/jesus-abdallah-castillo-molina/"
   },
   {
    "id": "jesus_orozco",
@@ -7649,8 +7899,22 @@
   },
   {
    "id": "jordan_barrera",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 21,
+    "starts": null,
+    "minutes": 1149,
+    "goals": 3,
+    "assists": 3
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2006-04-11; https://en.wikipedia.org/wiki/Jordan_Barrera"
   },
   {
    "id": "jordan_larsson",
@@ -7804,7 +8068,8 @@
   {
    "id": "joseph_arumala",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2004-08-11; https://www.fotmob.com/players/1813737, https://us.soccerway.com/player/arumala-joseph/tUnfPaXO/"
   },
   {
    "id": "josh_coburn",
@@ -7882,12 +8147,26 @@
   {
    "id": "josue_caicedo",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2007-09-24; https://www.fcbarcelona.com/en/football/barca-b/players/4545799/caicedo"
   },
   {
    "id": "juan_cruz_meza",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
+   ],
+   "dob_review": "added 2008-03-14; https://canchallena.lanacion.com.ar/jugador/juan-meza-22a3thxdgda3dcwwxgbmmcv10/"
   },
   {
    "id": "juan_david_mosquera",
@@ -8042,8 +8321,21 @@
   },
   {
    "id": "justin_janssen",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 17,
+    "starts": null,
+    "minutes": 612,
+    "goals": 2,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2006-07-25; https://en.wikipedia.org/wiki/Justin_Janssen"
   },
   {
    "id": "justin_kluivert",
@@ -8117,8 +8409,22 @@
   },
   {
    "id": "kader_meite",
-   "status": "unmatched",
-   "match": "not in dataset"
+   "status": "no complete league line",
+   "match": "partial name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2007-10-11; https://www.fff.fr/equipe-nationale/joueur/10828-meite-mohamed-kader/fiche.html, https://en.wikipedia.org/wiki/Mohamed_Kader_Me%C3%AFt%C3%A9"
   },
   {
    "id": "kaina_tanimura",
@@ -8441,8 +8747,22 @@
   },
   {
    "id": "kelechi_iheanacho",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 6,
+    "starts": 6,
+    "minutes": null,
+    "goals": 8,
+    "assists": 2
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 1996-10-03; https://www.afrik-foot.com/en-ng/kelechi-iheanacho-record-club-stat-man-cit"
   },
   {
    "id": "kelly_madada",
@@ -8913,8 +9233,22 @@
   },
   {
    "id": "kristoffer_nordfeldt",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 1989-06-23; https://fotbolldirekt.se/spelare/kristoffer-nordfeldt/"
   },
   {
    "id": "kwadwo_bonsu",
@@ -8924,7 +9258,8 @@
   {
    "id": "kwasi_poku",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2003-02-06; https://www.whitecapsfc.com/news/vwfc-acquire-kwasi-poku, https://us.soccerway.com/player/poku-kwasi/jouXnq9F/"
   },
   {
    "id": "kwasi_sibo",
@@ -9260,18 +9595,58 @@
   },
   {
    "id": "leon_bailey",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 1997-08-09; https://www.11v11.com/players/0-262618/"
   },
   {
    "id": "leon_grgic",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 16,
+    "starts": 10,
+    "minutes": null,
+    "goals": 3,
+    "assists": 1
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2006-01-22; https://www.fussballtransfers.com/spieler/leon-grgic/"
   },
   {
    "id": "leonard_ngenge",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 4,
+    "starts": null,
+    "minutes": null,
+    "goals": 0,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "preferred_foot"
+   ],
+   "dob_review": "added 2007-09-12; https://en.wikipedia.org/wiki/Leonard_Ngenge"
   },
   {
    "id": "leonardo_balerdi",
@@ -9964,8 +10339,21 @@
   },
   {
    "id": "mads_sondergaard",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 13,
+    "starts": null,
+    "minutes": null,
+    "goals": 5,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2002-12-26; https://en.wikipedia.org/wiki/Mads_S%C3%B8ndergaard"
   },
   {
    "id": "maduka_okoye",
@@ -11337,7 +11725,8 @@
   {
    "id": "mohamed_el_amine_ramdaoui",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2005-07-23; https://www.fotmob.com/players/1601685, https://ie.soccerway.com/player/ramdaoui-mohamed-el-amine/v3RnY6GL/transfers"
   },
   {
    "id": "mohamed_el_shenawy",
@@ -11438,8 +11827,21 @@
   },
   {
    "id": "mohanad_lasheen",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 1996-05-29; https://en.wikipedia.org/wiki/Mohanad_Lasheen"
   },
   {
    "id": "moise_kean",
@@ -11540,7 +11942,8 @@
   {
    "id": "mukhammad_khakimov",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2009-10-04; https://us.soccerway.com/player/khakimov-mukhammad/pIZdxNc5/, https://africa.espn.com/football/player/bio/_/id/404418/mukhammad-khakimov"
   },
   {
    "id": "murillo",
@@ -11609,7 +12012,8 @@
   {
    "id": "myles_morgan",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2005-06-20; https://www.revolutionsoccer.net/news/revolution-ii-sign-forward-myles-morgan, https://en.wikipedia.org/wiki/Myles_Morgan"
   },
   {
    "id": "naby_keita",
@@ -11706,8 +12110,21 @@
   },
   {
    "id": "nathan_patterson",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
+   ],
+   "dob_review": "added 2001-10-16; https://www.scottishfa.co.uk/en/teams/mens-team/nathan-patterson"
   },
   {
    "id": "nathan_wood",
@@ -12234,7 +12651,8 @@
   {
    "id": "noah_mccann",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2005-09-01; https://no.soccerway.com/player/mccann-noah/lQflysc6, https://www.espn.com/soccer/player/_/id/408757/noah-mccann"
   },
   {
    "id": "noah_nartey",
@@ -12435,8 +12853,21 @@
   },
   {
    "id": "oscar_perea",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
+   ],
+   "dob_review": "added 2005-09-27; https://africa.espn.com/football/player/bio/_/id/336456/oscar-perea"
   },
   {
    "id": "oskar_spiten_nysaeter",
@@ -12656,12 +13087,27 @@
   {
    "id": "panagiotis_andreou",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2006-04-29; https://www.uefa.com/uefachampionsleague/clubs/players/250169971--panagiotis-andreou/, https://africa.espn.com/football/player/bio/_/id/366462/panagiotis-andreou"
   },
   {
    "id": "pape_demba_diop",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 10,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2003-09-04; https://en.wikipedia.org/wiki/Pape_Demba_Diop"
   },
   {
    "id": "pape_matar_sarr",
@@ -13200,8 +13646,22 @@
   },
   {
    "id": "quinn_macnicol",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 23,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2008-01-10; https://en.wikipedia.org/wiki/Quinn_MacNicol"
   },
   {
    "id": "quinn_sullivan",
@@ -13313,8 +13773,21 @@
   },
   {
    "id": "rafiu_durosinmi",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 4,
+    "starts": null,
+    "minutes": null,
+    "goals": 4,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2003-01-01; https://en.wikipedia.org/wiki/Rafiu_Durosinmi"
   },
   {
    "id": "rahim_ali",
@@ -14264,13 +14737,28 @@
   },
   {
    "id": "santiago_lencina",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": 7,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2005-09-04; https://www.corrieredellosport.it/giocatore/calcio/santiago-lencina/576382"
   },
   {
    "id": "santiago_paz",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2004-03-22; https://us.soccerway.com/player/paz-santiago/thgsG57j/, https://www.espn.co.uk/football/player/bio/_/id/233906/santiago-paz"
   },
   {
    "id": "santiago_ramos_mingo",
@@ -14737,8 +15225,21 @@
   },
   {
    "id": "stanley_nwabali",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 1996-06-10; https://en.wikipedia.org/wiki/Stanley_Nwabali"
   },
   {
    "id": "stefan_baiaram",
@@ -15031,7 +15532,8 @@
   {
    "id": "tayo_singerr",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2007-09-22; https://en.wikipedia.org/wiki/Tayo_Singerr, https://africa.espn.com/football/player/bio/_/id/398645/olutayo-singerr"
   },
   {
    "id": "telasco_segovia",
@@ -15163,8 +15665,32 @@
   },
   {
    "id": "tim_iroegbunam",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 938,
+    "goals": 0,
+    "assists": 2
+   },
+   "dataset": {
+    "apps": 29,
+    "starts": 17,
+    "minutes": 1486,
+    "goals": 0,
+    "assists": 3
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2003-06-30; https://www.fichajes.com/jugador/tim-iroegbunam/"
   },
   {
    "id": "timothe_cognat",
@@ -15415,8 +15941,22 @@
   },
   {
    "id": "tylon_smith",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2005-05-09; https://en.wikipedia.org/wiki/Tylon_Smith"
   },
   {
    "id": "tyrhys_dolan",
@@ -15798,7 +16338,8 @@
   {
    "id": "vinni_triboulet",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 1999-06-18; https://en.wikipedia.org/wiki/Vinni_Triboulet, https://africa.espn.com/football/player/bio/_/id/283696/vinni-triboulet"
   },
   {
    "id": "vitaliy_mykolenko",
@@ -16419,8 +16960,21 @@
   },
   {
    "id": "youssef_belammari",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 630,
+    "goals": 0,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
+   ],
+   "dob_review": "added 1998-09-20; https://en.wikipedia.org/wiki/Youssef_Belammari"
   },
   {
    "id": "youssef_ezzejjari",
@@ -16526,7 +17080,8 @@
   {
    "id": "zakari_musah",
    "status": "unmatched",
-   "match": "not in dataset"
+   "match": "not in dataset",
+   "dob_review": "added 2000-02-01; https://www.livesoccertv.com/es/player/m-zakari/1018470/, https://uk.soccerway.com/player/zakari-musah/v7qri93k"
   },
   {
    "id": "zan_vipotnik",
@@ -16547,8 +17102,22 @@
   },
   {
    "id": "zavier_gozo",
-   "status": "unmatched",
-   "match": "no dob, club differs"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": 22,
+    "minutes": null,
+    "goals": 6,
+    "assists": 5
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
+   ],
+   "dob_review": "added 2007-03-22; https://www.11v11.com/players/zavier-gozo-280912/"
   },
   {
    "id": "zayed_sultan",

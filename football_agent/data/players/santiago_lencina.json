@@ -1,8 +1,8 @@
 {
   "player_id": "santiago_lencina",
   "name": "Santiago Lencina",
-  "age": 20,
-  "date_of_birth": null,
+  "age": 21,
+  "date_of_birth": "2005-09-04",
   "nationality": [
     "ARG"
   ],
@@ -11,12 +11,12 @@
     "CM",
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 173,
   "current_club": "CA River Plate",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": 6,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -73,11 +73,14 @@
   "sources": [
     "https://www.infobae.com/deportes/2025/11/13/santiago-lencina-renovo-contrato-con-river-plate-la-impactante-clausula-de-rescision/",
     "https://en.wikipedia.org/wiki/Santiago_Lencina",
-    "https://lapaginamillonaria.com/river-plate/de-cuanto-es-la-clausula-de-salida-de-santiago-lencina-en-river-y-hasta-cuando-tiene-contrato"
+    "https://lapaginamillonaria.com/river-plate/de-cuanto-es-la-clausula-de-salida-de-santiago-lencina-en-river-y-hasta-cuando-tiene-contrato",
+    "https://www.corrieredellosport.it/giocatore/calcio/santiago-lencina/576382",
+    "https://www.transfermarkt.co.uk/santiago-lencina/profil/spieler/1289929",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Renewed Nov 2025 to Dec 2028 (Infobae); clause described as 'impactante' but the figure was not in the snippet -> null. 2025 Clausura: 7 starts (Wikipedia); goals/assists null. DOB not retrieved. Fee is researcher's estimate."
+    "notes": "Renewed Nov 2025 to Dec 2028 (Infobae); clause described as 'impactante' but the figure was not in the snippet -> null. 2025 Clausura: 7 starts (Wikipedia); goals/assists null. DOB not retrieved. Fee is researcher's estimate. ADDED 2026-12-24: date_of_birth 2005-09-04 (Transfermarkt and an independent source agree); age 20 -> 21 as of 2026-09-08. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-22)."
   }
 }

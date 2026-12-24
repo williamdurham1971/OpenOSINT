@@ -2,12 +2,14 @@
   "player_id": "rafiu_durosinmi",
   "name": "Rafiu Durosinmi",
   "age": 23,
-  "date_of_birth": null,
-  "nationality": ["NGA"],
+  "date_of_birth": "2003-01-01",
+  "nationality": [
+    "NGA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 192,
   "current_club": "KRC Genk",
   "current_club_league": "Belgian Pro League",
   "contract_until": null,
@@ -67,11 +69,13 @@
     "https://www.fotmob.com/players/1305763/assist-rafiu-durosinmi",
     "https://soccernet.ng/2026/07/rafiu-durosinmi-nigeria-sign-genk.html",
     "https://soccernet.ng/2026/08/rafiu-durosinmi-sends-super-eagles-genk.html",
-    "https://www.talktalknigeria.com/home/2026/7/23/rafiu-durosinmi-completes-move-to-belgian-giants-krc-genk"
+    "https://www.talktalknigeria.com/home/2026/7/23/rafiu-durosinmi-completes-move-to-belgian-giants-krc-genk",
+    "https://www.transfermarkt.co.uk/rafiu-durosinmi/profil/spieler/935760",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Transferred from Italian Serie B/A side Pisa to KRC Genk (Belgian Pro League) in July 2026 for a reported EUR 10.5m club-record fee, EUR 3.5m above his reported market value of EUR 5.1m (per fotmob-cited valuation). Scored 4 goals in his first 4 Genk appearances (early 2026/27 season), including on his debut against Zulte Waregem. Capped 3 times for Nigeria (Unity Cup 2026, friendly vs Poland) with 0 international goals. DOB, height, foot, contract length and wages could not be verified from search snippets -> null. Not currently at any of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Transferred from Italian Serie B/A side Pisa to KRC Genk (Belgian Pro League) in July 2026 for a reported EUR 10.5m club-record fee, EUR 3.5m above his reported market value of EUR 5.1m (per fotmob-cited valuation). Scored 4 goals in his first 4 Genk appearances (early 2026/27 season), including on his debut against Zulte Waregem. Capped 3 times for Nigeria (Unity Cup 2026, friendly vs Poland) with 0 international goals. DOB, height, foot, contract length and wages could not be verified from search snippets -> null. Not currently at any of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 2003-01-01 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

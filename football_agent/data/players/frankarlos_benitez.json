@@ -2,8 +2,10 @@
   "player_id": "frankarlos_benitez",
   "name": "Frankarlos Benítez",
   "age": 22,
-  "date_of_birth": null,
-  "nationality": ["VEN"],
+  "date_of_birth": "2004-05-03",
+  "nationality": [
+    "VEN"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Subject of a dedicated scouting-report feature (World Football Index, May 2026) highlighting him as a breakout South American goalkeeping prospect.",
@@ -63,11 +67,13 @@
     "notes": "No public statements on transfer preference found."
   },
   "sources": [
-    "https://worldfootballindex.com/2026/05/frankarlos-benitez-a-scouting-report-of-venezuelas-rising-goalkeeper/"
+    "https://worldfootballindex.com/2026/05/frankarlos-benitez-a-scouting-report-of-venezuelas-rising-goalkeeper/",
+    "https://en.wikipedia.org/wiki/Frankarlos_Ben%C3%ADtez",
+    "https://canchallena.lanacion.com.ar/jugador/frankarlos-benitez-4cxkrb4wr366sqlbvipo4xgk4/"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "All information (age ~22, Venezuelan, Caracas FC goalkeeper since 2023 debut, 10+12 apps across 2025 Apertura/Clausura, first-choice in 2026) comes from a single dedicated scouting-report source (World Football Index) with no independent corroboration found in this search pass (no Wikipedia or major stats-site profile located). Exact date of birth not found and left null; age is the source's stated figure. No market value, contract, or transfer-preference data found. Confidence kept low pending a second independent source."
+    "notes": "All information (age ~22, Venezuelan, Caracas FC goalkeeper since 2023 debut, 10+12 apps across 2025 Apertura/Clausura, first-choice in 2026) comes from a single dedicated scouting-report source (World Football Index) with no independent corroboration found in this search pass (no Wikipedia or major stats-site profile located). Exact date of birth not found and left null; age is the source's stated figure. No market value, contract, or transfer-preference data found. Confidence kept low pending a second independent source. ADDED 2026-12-24: date_of_birth 2004-05-03 (two web sources agree)."
   }
 }

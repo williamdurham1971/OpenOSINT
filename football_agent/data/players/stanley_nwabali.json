@@ -1,17 +1,19 @@
 {
   "player_id": "stanley_nwabali",
   "name": "Stanley Nwabali",
-  "age": 29,
-  "date_of_birth": null,
-  "nationality": ["NGA"],
+  "age": 30,
+  "date_of_birth": "1996-06-10",
+  "nationality": [
+    "NGA"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": null,
   "current_club": null,
   "current_club_league": null,
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": 0,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +69,14 @@
     "https://www.goal.com/en-za/lists/former-nigeria-goalkeeper-confirms-kaizer-chiefs-transfer-interest-in-stanley-nwabali-you-ll-be-shocked-at-how-much-he-will-earn/bltdc38cdeeaf3833d7",
     "https://africasoccer.com/nigerian-goalkeeper-stanley-nwabali-attracts-attention-from-africa-and-middle-east/",
     "https://soccernet.ng/2026/03/stanley-nwabali-premiership-super-eagles.html",
-    "https://www.legit.ng/sports/football/1706565-big-boost-stanley-nwabali-giant-clubs-show-interest-super-eagles-goalkeeper/"
+    "https://www.legit.ng/sports/football/1706565-big-boost-stanley-nwabali-giant-clubs-show-interest-super-eagles-goalkeeper/",
+    "https://en.wikipedia.org/wiki/Stanley_Nwabali",
+    "https://www.transfermarkt.co.uk/stanley-nwabali/profil/spieler/677856",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added specifically to address the GK under-representation in the pool. Free agent since a mutual contract termination with Chippa United (South African Premiership) in February 2026; has not played competitively since the 2025 AFCON as of the sources reviewed. current_club/current_club_league left null since he is unattached. Multiple credible outlets report interest from Simba SC, Kaizer Chiefs, Raja CA and an unnamed Saudi club; earlier softer links to Al Ettifaq and QPR did not progress. DOB, height, foot, wages and prior-club statline not found in snippets -> null. estimated_fee_eur_m set to 0 reflecting free-agent status."
+    "notes": "Added specifically to address the GK under-representation in the pool. Free agent since a mutual contract termination with Chippa United (South African Premiership) in February 2026; has not played competitively since the 2025 AFCON as of the sources reviewed. current_club/current_club_league left null since he is unattached. Multiple credible outlets report interest from Simba SC, Kaizer Chiefs, Raja CA and an unnamed Saudi club; earlier softer links to Al Ettifaq and QPR did not progress. DOB, height, foot, wages and prior-club statline not found in snippets -> null. estimated_fee_eur_m set to 0 reflecting free-agent status. ADDED 2026-12-24: date_of_birth 1996-06-10 (Transfermarkt and an independent source agree); age 29 -> 30 as of 2026-09-11. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-04-09)."
   }
 }

@@ -1,9 +1,11 @@
 {
   "player_id": "vinni_triboulet",
   "name": "Vinni Triboulet",
-  "age": 26,
-  "date_of_birth": null,
-  "nationality": ["CMR"],
+  "age": 27,
+  "date_of_birth": "1999-06-18",
+  "nationality": [
+    "CMR"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -51,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +66,13 @@
   },
   "sources": [
     "https://www.aiscore.com/team-meizhou-hakka-football-club/zrkn6im8ldhnqle/squad",
-    "https://www.sportsdunia.com/football-teams/meizhou-hakka-players"
+    "https://www.sportsdunia.com/football-teams/meizhou-hakka-players",
+    "https://en.wikipedia.org/wiki/Vinni_Triboulet",
+    "https://africa.espn.com/football/player/bio/_/id/283696/vinni-triboulet"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Meizhou Hakka was relegated from the Chinese Super League to China League One for 2026 (and docked 3 points), per Wikipedia's 2026 China League One page -- current_club_league is set accordingly rather than mislabeling him as CSL. Vinni Triboulet listed as a 26-year-old Cameroonian striker (#10) with a squad-listing market value of EUR 0.7m; detailed 2025/26 stats, exact date of birth, height and contract terms could not be confirmed from available snippets -> null. Note: the club's most high-profile recent name, 17-year-old Wei Xiangxin, was NOT added here because he had already transferred to AJ Auxerre (Ligue 1, effective 1 July 2026) and is therefore no longer a Meizhou Hakka player."
+    "notes": "Meizhou Hakka was relegated from the Chinese Super League to China League One for 2026 (and docked 3 points), per Wikipedia's 2026 China League One page -- current_club_league is set accordingly rather than mislabeling him as CSL. Vinni Triboulet listed as a 26-year-old Cameroonian striker (#10) with a squad-listing market value of EUR 0.7m; detailed 2025/26 stats, exact date of birth, height and contract terms could not be confirmed from available snippets -> null. Note: the club's most high-profile recent name, 17-year-old Wei Xiangxin, was NOT added here because he had already transferred to AJ Auxerre (Ligue 1, effective 1 July 2026) and is therefore no longer a Meizhou Hakka player. ADDED 2026-12-24: date_of_birth 1999-06-18 (two web sources agree); age 26 -> 27 as of 2026-09-27."
   }
 }

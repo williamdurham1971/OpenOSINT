@@ -2,7 +2,7 @@
   "player_id": "afonso_moreira",
   "name": "Afonso Moreira",
   "age": 21,
-  "date_of_birth": null,
+  "date_of_birth": "2005-03-19",
   "nationality": [
     "POR"
   ],
@@ -10,8 +10,8 @@
   "secondary_positions": [
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "Bayer 04 Leverkusen",
   "current_club_league": "Bundesliga",
   "contract_until": 2031,
@@ -75,11 +75,13 @@
     "https://www.finanzwire.com/article/olympique-lyonnais-groupe-epa-olg-afonso-moreira-transfers-to-bayer-leverkusen-ZufqOwsF2V7",
     "https://www.getfootballnewsfrance.com/2026/lyon-try-to-convince-afonso-moreira-to-make-e32m-switch-to-bayer-leverkusen/",
     "https://lusoamericano.com/jovem-afonso-moreira-assina-pelo-bayer-leverkusen-ate-2031/",
-    "https://en.wikipedia.org/wiki/Afonso_Moreira"
+    "https://en.wikipedia.org/wiki/Afonso_Moreira",
+    "https://www.transfermarkt.co.uk/afonso-moreira/profil/spieler/952282",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "IMPORTANT CORRECTION to the target brief: NOT at Lyon. Lyon (OL Groupe regulatory statement, 18 Jun 2026) sold him to Bayer Leverkusen for up to EUR 33.6m incl. EUR 4.1m bonuses and a 10% sell-on; contract to June 2031. 2025/26: 8 G, 11 A in 37 apps ALL competitions (GFFN/AP snippets) - league-only split, minutes and starts not retrieved -> null. market_value_eur_m 20.0 = Transfermarkt figure quoted at the time of the June 2026 move (pre-transfer). estimated_fee_eur_m 45 = researcher's estimate (Leverkusen will not sell a 2031-contracted 21-year-old below a clear profit on EUR 33.6m). DOB not retrieved (age 21 per reports) -> null. Foot/height/wage null."
+    "notes": "IMPORTANT CORRECTION to the target brief: NOT at Lyon. Lyon (OL Groupe regulatory statement, 18 Jun 2026) sold him to Bayer Leverkusen for up to EUR 33.6m incl. EUR 4.1m bonuses and a 10% sell-on; contract to June 2031. 2025/26: 8 G, 11 A in 37 apps ALL competitions (GFFN/AP snippets) - league-only split, minutes and starts not retrieved -> null. market_value_eur_m 20.0 = Transfermarkt figure quoted at the time of the June 2026 move (pre-transfer). estimated_fee_eur_m 45 = researcher's estimate (Leverkusen will not sell a 2031-contracted 21-year-old below a clear profit on EUR 33.6m). DOB not retrieved (age 21 per reports) -> null. Foot/height/wage null. ADDED 2026-12-24: date_of_birth 2005-03-19 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

@@ -1,11 +1,15 @@
 {
   "player_id": "myles_morgan",
   "name": "Myles Morgan",
-  "age": 19,
-  "date_of_birth": null,
-  "nationality": ["CAN"],
+  "age": 21,
+  "date_of_birth": "2005-06-20",
+  "nationality": [
+    "CAN"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Valour FC",
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +69,13 @@
     "notes": null
   },
   "sources": [
-    "https://www.canpl.ca/article/valour-fc-sign-canadian-u-21-forward-myles-morgan"
+    "https://www.canpl.ca/article/valour-fc-sign-canadian-u-21-forward-myles-morgan",
+    "https://www.revolutionsoccer.net/news/revolution-ii-sign-forward-myles-morgan",
+    "https://en.wikipedia.org/wiki/Myles_Morgan"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Club move (WFC2 to Valour FC), contract terms, and U-20 hat-trick debut from a single CanPL.ca article snippet; DOB, CPL first-team stats and market value not corroborated elsewhere within the search budget -> null. Age (19-21 band) approximate based on the 'U-21' signing description."
+    "notes": "Club move (WFC2 to Valour FC), contract terms, and U-20 hat-trick debut from a single CanPL.ca article snippet; DOB, CPL first-team stats and market value not corroborated elsewhere within the search budget -> null. Age (19-21 band) approximate based on the 'U-21' signing description. ADDED 2026-12-24: date_of_birth 2005-06-20 (two web sources agree); age 19 -> 21 as of 2026-09-27. Soccerway and LiveSoccerTV show 2005-05-20; the club announcement date is used."
   }
 }

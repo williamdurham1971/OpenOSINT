@@ -2,16 +2,20 @@
   "player_id": "leon_bailey",
   "name": "Leon Bailey",
   "age": 29,
-  "date_of_birth": null,
-  "nationality": ["JAM"],
+  "date_of_birth": "1997-08-09",
+  "nationality": [
+    "JAM"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 178,
   "current_club": "Olympiacos",
   "current_club_league": "Super League Greece",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 14.0,
   "estimated_fee_eur_m": 5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["signed for Aston Villa from Bayer Leverkusen in 2021 for ~GBP 25m", "163 apps, 23 goals, 25 assists across five years at Villa", "left after falling out of favour under Unai Emery", "signed permanently for Olympiacos 2 Sept 2026 (EUR 5m incl. bonuses), 3-year deal to June 2029 plus club option year", "Jamaica international"],
+    "tags": [
+      "signed for Aston Villa from Bayer Leverkusen in 2021 for ~GBP 25m",
+      "163 apps, 23 goals, 25 assists across five years at Villa",
+      "left after falling out of favour under Unai Emery",
+      "signed permanently for Olympiacos 2 Sept 2026 (EUR 5m incl. bonuses), 3-year deal to June 2029 plus club option year",
+      "Jamaica international"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +73,14 @@
     "https://ca.sports.yahoo.com/news/villa-confirm-leon-bailey-departure-174500245.html",
     "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/bailey-leaves-aston-villa-on-permanent-deal-but-not-to-join-aek-athens_604377.html",
     "https://www.jamaicaobserver.com/2026/09/02/leon-bailey-move-olympiacos-reports/",
-    "https://en.wikipedia.org/wiki/Leon_Bailey"
+    "https://en.wikipedia.org/wiki/Leon_Bailey",
+    "https://www.11v11.com/players/0-262618/",
+    "https://www.transfermarkt.co.uk/leon-bailey/profil/spieler/387626",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "high",
-    "notes": "Transfer terms (EUR 5m incl. bonuses, 3-year deal to June 2029 + option year, signed 2 Sept 2026), Villa career totals (163 apps/23 goals/25 assists) and the Emery fallout context are corroborated across Yahoo Sports, Jamaica Observer, ReadAstonVilla and SportsMole. As a brand-new arrival (signed 9 days before as_of date), no Olympiacos-side 2026/27 appearance data exists yet -> current-club stats fields null, with Villa's 2025/26 line also left null since Bailey barely featured there before his exit (not independently re-verified this session). DOB, market value, wage not found -> null."
+    "notes": "Transfer terms (EUR 5m incl. bonuses, 3-year deal to June 2029 + option year, signed 2 Sept 2026), Villa career totals (163 apps/23 goals/25 assists) and the Emery fallout context are corroborated across Yahoo Sports, Jamaica Observer, ReadAstonVilla and SportsMole. As a brand-new arrival (signed 9 days before as_of date), no Olympiacos-side 2026/27 appearance data exists yet -> current-club stats fields null, with Villa's 2025/26 line also left null since Bailey barely featured there before his exit (not independently re-verified this session). DOB, market value, wage not found -> null. ADDED 2026-12-24: date_of_birth 1997-08-09 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

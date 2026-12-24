@@ -3,7 +3,9 @@
   "name": "Alassane Gueye",
   "age": 19,
   "date_of_birth": null,
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -63,11 +65,12 @@
   },
   "sources": [
     "https://africasoccer.com/senegal-winger-alassane-gueye-joins-teungueth-fc-from-ouakam/",
-    "https://www.besoccer.com/player/alassane-gueye-3544322"
+    "https://www.besoccer.com/player/alassane-gueye-3544322",
+    "https://www.playmakerstats.com/player/alassane-gueye/3522460/titles"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Purely a domestic Senegalese Ligue 1 scouting lead (moved within the league, US Ouakam -> Teungueth FC, free transfer, 9 Sept 2026); no reported European interest found. DOB, height, wages, market value not found -> null; estimated_fee_eur_m set to 0 reflecting the confirmed free transfer."
+    "notes": "Purely a domestic Senegalese Ligue 1 scouting lead (moved within the league, US Ouakam -> Teungueth FC, free transfer, 9 Sept 2026); no reported European interest found. DOB, height, wages, market value not found -> null; estimated_fee_eur_m set to 0 reflecting the confirmed free transfer. DOB REVIEW 2026-12-24: no birth date found for the Teungueth/Ouakam winger. PlaymakerStats lists a namesake forward at an Armenian club (2007-03-18), not confirmed to be the same person."
   }
 }

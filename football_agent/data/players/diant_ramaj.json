@@ -1,17 +1,20 @@
 {
   "player_id": "diant_ramaj",
   "name": "Diant Ramaj",
-  "age": 23,
-  "date_of_birth": null,
-  "nationality": ["GER", "KVX"],
+  "age": 24,
+  "date_of_birth": "2001-09-19",
+  "nationality": [
+    "GER",
+    "KVX"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 189,
   "current_club": "FC Copenhagen (on loan from Borussia Dortmund)",
   "current_club_league": "Danish Superliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +38,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["former Ajax no.1 who fell out of favour and requested to leave", "transferred Ajax to Borussia Dortmund", "now out on loan at FC Copenhagen for 2026/27", "32 Eredivisie appearances during Ajax spell"],
+    "tags": [
+      "former Ajax no.1 who fell out of favour and requested to leave",
+      "transferred Ajax to Borussia Dortmund",
+      "now out on loan at FC Copenhagen for 2026/27",
+      "32 Eredivisie appearances during Ajax spell"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +70,14 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Diant_Ramaj",
     "https://english.ajax.nl/articles/ajax-and-borussia-dortmund-reach-agreement-on-diant-ramaj",
-    "https://www.fotmob.com/players/1042347/diant-ramaj"
+    "https://www.fotmob.com/players/1042347/diant-ramaj",
+    "https://www.bundesliga.com/en/bundesliga/news/who-is-diant-ramaj-borussia-dortmund-ajax-frankfurt-goalkeeper-heidenheim-30796",
+    "https://www.transfermarkt.co.uk/diant-ramaj/profil/spieler/448705",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Added to address GK under-representation. Squad-registration nuance: Ramaj is contracted to Borussia Dortmund (a 36-club UCL 2026/27 pilot club) but is NOT a Dortmund first-teamer -- he is out on a season-long loan to FC Copenhagen (Danish Superliga) for 2026/27, which is the profile this file targets (current_club_league set to Danish Superliga accordingly). Exact loan terms, 2025/26 Ajax/Dortmund statline, DOB, height and foot not confirmed in available snippets -> left null. Flag for re-verification once 2026/27 Copenhagen appearance data is available."
+    "notes": "Added to address GK under-representation. Squad-registration nuance: Ramaj is contracted to Borussia Dortmund (a 36-club UCL 2026/27 pilot club) but is NOT a Dortmund first-teamer -- he is out on a season-long loan to FC Copenhagen (Danish Superliga) for 2026/27, which is the profile this file targets (current_club_league set to Danish Superliga accordingly). Exact loan terms, 2025/26 Ajax/Dortmund statline, DOB, height and foot not confirmed in available snippets -> left null. Flag for re-verification once 2026/27 Copenhagen appearance data is available. ADDED 2026-12-24: date_of_birth 2001-09-19 (Transfermarkt and an independent source agree); age 23 -> 24 as of 2026-09-11. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

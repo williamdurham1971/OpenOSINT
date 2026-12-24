@@ -2,16 +2,18 @@
   "player_id": "chidozie_awaziem",
   "name": "Chidozie Awaziem",
   "age": 29,
-  "date_of_birth": null,
-  "nationality": ["NGA"],
+  "date_of_birth": "1997-01-01",
+  "nationality": [
+    "NGA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 189,
   "current_club": "Konyaspor",
   "current_club_league": "Süper Lig",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 1,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -66,11 +68,14 @@
     "https://en.wikipedia.org/wiki/Chidozie_Awaziem",
     "https://www.espn.com/soccer/player/_/id/233720/chidozie-awaziem",
     "https://nigeriasoccernet.com/konyaspor-complete-signing-of-super-eagles-defender-awaziem",
-    "https://dailysports.net/news/chidozie-awaziem-officially-joins-konyaspor-on-two-year-contract/"
+    "https://dailysports.net/news/chidozie-awaziem-officially-joins-konyaspor-on-two-year-contract/",
+    "https://www.11v11.com/players/chidozie-awaziem-256631/",
+    "https://www.transfermarkt.co.uk/chidozie-awaziem/profil/spieler/358143",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Moved from FC Nantes (Ligue 1, relegated) to Konyaspor (Süper Lig) for a reported EUR 1m fee on a two-year contract (to 2028), completed 29 July 2026. A wide-ranging career (Porto academy, Rizespor, Leganes, Boavista, Alanyaspor, Hajduk Split, FC Cincinnati, Colorado Rapids) confirms he is an established, well-travelled pro rather than a young prospect. Current-season (2025/26 at Nantes prior to the move) statline not found in snippets -> null. DOB, height, wages, market value not found -> null. Neither Nantes nor Konyaspor is one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Moved from FC Nantes (Ligue 1, relegated) to Konyaspor (Süper Lig) for a reported EUR 1m fee on a two-year contract (to 2028), completed 29 July 2026. A wide-ranging career (Porto academy, Rizespor, Leganes, Boavista, Alanyaspor, Hajduk Split, FC Cincinnati, Colorado Rapids) confirms he is an established, well-travelled pro rather than a young prospect. Current-season (2025/26 at Nantes prior to the move) statline not found in snippets -> null. DOB, height, wages, market value not found -> null. Neither Nantes nor Konyaspor is one of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 1997-01-01 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

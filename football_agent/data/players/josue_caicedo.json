@@ -1,11 +1,15 @@
 {
   "player_id": "josue_caicedo",
   "name": "Josué Caicedo",
-  "age": 18,
-  "date_of_birth": null,
-  "nationality": ["ECU"],
+  "age": 19,
+  "date_of_birth": "2007-09-24",
+  "nationality": [
+    "ECU"
+  ],
   "position": "LB",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": "left",
   "height_cm": 183,
   "current_club": "FC Barcelona Atlètic",
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +74,12 @@
     "https://www.eluniverso.com/deportes/futbol/josue-caicedo-de-liga-de-quito-al-fc-barcelona-el-ecuatoriano-se-convierte-oficialmente-en-jugador-del-barca-atletic-nota/",
     "https://www.fichajes.net/noticias/oficial-barca-ficha-nueva-joya-ecuatoriana-20260713.html",
     "https://en.wikipedia.org/wiki/Josu%C3%A9_Caicedo",
-    "https://www.extra.ec/noticia/deportes/josue-caicedo-cualidades-sedujeron-fc-barcelona-b-lateral-perfil-ofensivo-158208.html"
+    "https://www.extra.ec/noticia/deportes/josue-caicedo-cualidades-sedujeron-fc-barcelona-b-lateral-perfil-ofensivo-158208.html",
+    "https://www.fcbarcelona.com/en/football/barca-b/players/4545799/caicedo"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via multiple Ecuadorian outlets (Teleamazonas, El Universo, El Comercio, Extra, Primicias) plus Wikipedia and Fichajes.net. Full name Josué Javier Caicedo Porozo, 18 years old, 183cm, left-footed left-back with an attacking/wide profile. Officially loaned from LDU Quito to FC Barcelona Atlètic (Barça's reserve/farm team, playing in the Spanish third tier) for 2026/27, announced 13 Jul 2026, with a Barcelona purchase option at the end of the loan; Fichajes.net cites a EUR 2.5m figure (entered as estimated_fee_eur_m, representing the loan/option valuation). NOTE: FC Barcelona Atlètic is Barcelona's reserve team, not the senior UCL-squad first team, so this does not fall under the 'current UCL club first-teamer' exclusion -- flagged here for the requester's awareness given Barcelona's senior side is one of the 36 pilot clubs. Exact DOB, prior LigaPro Ecuador stats, and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via multiple Ecuadorian outlets (Teleamazonas, El Universo, El Comercio, Extra, Primicias) plus Wikipedia and Fichajes.net. Full name Josué Javier Caicedo Porozo, 18 years old, 183cm, left-footed left-back with an attacking/wide profile. Officially loaned from LDU Quito to FC Barcelona Atlètic (Barça's reserve/farm team, playing in the Spanish third tier) for 2026/27, announced 13 Jul 2026, with a Barcelona purchase option at the end of the loan; Fichajes.net cites a EUR 2.5m figure (entered as estimated_fee_eur_m, representing the loan/option valuation). NOTE: FC Barcelona Atlètic is Barcelona's reserve team, not the senior UCL-squad first team, so this does not fall under the 'current UCL club first-teamer' exclusion -- flagged here for the requester's awareness given Barcelona's senior side is one of the 36 pilot clubs. Exact DOB, prior LigaPro Ecuador stats, and market value not found in search snippets -> null. ADDED 2026-12-24: date_of_birth 2007-09-24 (official club profile); age 18 -> 19 as of 2026-09-27."
   }
 }

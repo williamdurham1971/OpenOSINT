@@ -1,17 +1,19 @@
 {
   "player_id": "youssef_belammari",
   "name": "Youssef Belammari",
-  "age": 27,
-  "date_of_birth": null,
-  "nationality": ["MAR"],
+  "age": 28,
+  "date_of_birth": "1998-09-20",
+  "nationality": [
+    "MAR"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "Raja Casablanca",
   "current_club_league": "Botola Pro",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Raja Casablanca left-back", "2 yellow cards in the sampled 2025/26 stretch"],
+    "tags": [
+      "Raja Casablanca left-back",
+      "2 yellow cards in the sampled 2025/26 stretch"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +53,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -58,11 +66,14 @@
     "notes": null
   },
   "sources": [
-    "https://www.fotmob.com/vi/players/909908/youssef-belammari"
+    "https://www.fotmob.com/vi/players/909908/youssef-belammari",
+    "https://en.wikipedia.org/wiki/Youssef_Belammari",
+    "https://www.transfermarkt.co.uk/youssef-belammari/profil/spieler/518804",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Added to address LB under-representation via Botola Pro (Morocco), a new league for this pool. Sourced to a single fotmob snippet (2025/26: 630 minutes, 0 goals, 2 yellow cards); DOB, height, national-team status, contract, wages, market value not found -> null. Confidence kept low pending a fuller cross-check (e.g. Wikipedia/club site). Raja Casablanca is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address LB under-representation via Botola Pro (Morocco), a new league for this pool. Sourced to a single fotmob snippet (2025/26: 630 minutes, 0 goals, 2 yellow cards); DOB, height, national-team status, contract, wages, market value not found -> null. Confidence kept low pending a fuller cross-check (e.g. Wikipedia/club site). Raja Casablanca is not one of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 1998-09-20 (Transfermarkt and an independent source agree); age 27 -> 28 as of 2026-09-27. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

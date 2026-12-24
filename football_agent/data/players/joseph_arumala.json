@@ -1,8 +1,8 @@
 {
   "player_id": "joseph_arumala",
   "name": "Joseph Arumala",
-  "age": null,
-  "date_of_birth": null,
+  "age": 22,
+  "date_of_birth": "2004-08-11",
   "nationality": [
     "NGA"
   ],
@@ -68,11 +68,13 @@
   "sources": [
     "https://www.premiumtimesng.com/sports/football/872044-npfl-top-scorers-2026-joseph-arumala-leads-tight-golden-boot-race.html",
     "https://www.footballinnigeria.com.ng/nigerians-abroad/ikorodu-citys-arumala-completes-al-ittihad-switch/",
-    "https://www.pulsesports.ng/story/npfl-nigerian-winger-arumala-called-vinicius-twin-after-destroying-ahmed-musas-pillars-2026041312152869996"
+    "https://www.pulsesports.ng/story/npfl-nigerian-winger-arumala-called-vinicius-twin-after-destroying-ahmed-musas-pillars-2026041312152869996",
+    "https://www.fotmob.com/players/1813737",
+    "https://us.soccerway.com/player/arumala-joseph/tUnfPaXO/"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age/DOB not found in available sources -> null. Stats line is his final NPFL season at Ikorodu City (Nigeria, calendar-year-ish league) prior to his permanent transfer to Egyptian Premier League club Al Ittihad, confirmed 19 Aug 2026; no Al Ittihad appearance data yet. estimated_fee_eur_m is a rough researcher estimate."
+    "notes": "Age/DOB not found in available sources -> null. Stats line is his final NPFL season at Ikorodu City (Nigeria, calendar-year-ish league) prior to his permanent transfer to Egyptian Premier League club Al Ittihad, confirmed 19 Aug 2026; no Al Ittihad appearance data yet. estimated_fee_eur_m is a rough researcher estimate. ADDED 2026-12-24: date_of_birth 2004-08-11 (two web sources agree); age None -> 22 as of 2026-09-09."
   }
 }

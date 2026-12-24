@@ -1,9 +1,11 @@
 {
   "player_id": "santiago_paz",
   "name": "Santiago Paz",
-  "age": 21,
-  "date_of_birth": null,
-  "nationality": ["BOL"],
+  "age": 22,
+  "date_of_birth": "2004-03-22",
+  "nationality": [
+    "BOL"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": "Publicly documented as the younger brother of Bolivian President Rodrigo Paz Pereira; widely reported across Bolivian media (El Deber, El País, ATB, eju.tv, Late!) when he signed for Always Ready in Jan 2026. Publicly supported his brother's presidential campaign, which is part of why the signing drew national media attention.",
     "public_statements": [],
     "commercial_profile": "High public/media visibility in Bolivia due to his family connection to the sitting president, independent of his footballing merits -- a notable factor for any club considering signing him, given press attention any move would draw.",
@@ -67,11 +71,13 @@
     "https://eldeber.com.bo/deportes/santiago-paz-hermano-presidente-rodrigo-paz-nuevo-arquero-always-ready_1767305415",
     "https://elpais.bo/deportes/20260102_always-ready-suma-al-arquero-santiago-paz-hermano-del-presidente-de-bolivia.html",
     "https://www.atb.com.bo/2026/01/01/always-suma-al-arquero-santiago-paz-hermano-del-presidente-de-bolivia/",
-    "https://eju.tv/2026/01/always-ready-suma-al-arquero-santiago-paz-hermano-del-presidente-de-bolivia/"
+    "https://eju.tv/2026/01/always-ready-suma-al-arquero-santiago-paz-hermano-del-presidente-de-bolivia/",
+    "https://us.soccerway.com/player/paz-santiago/thgsG57j/",
+    "https://www.espn.co.uk/football/player/bio/_/id/233906/santiago-paz"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- exceptionally well-corroborated across at least seven independent Bolivian news outlets (El Deber, El País, ATB, eju.tv, Late!, Tarija200, Neureal) plus El Diario (Ecuador), all reporting the same facts: 21-year-old goalkeeper, brother of Bolivian President Rodrigo Paz Pereira, began at Bolívar's academy age 14, 3 apps at GV San José in 2025, signed by Always Ready for 2026 as backup goalkeeper behind Alaín Baroja. Off-pitch political-family content is public record central to why this transfer was newsworthy at all, not speculative. DOB, height, preferred foot, current 2026 minutes/apps at Always Ready, contract and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- exceptionally well-corroborated across at least seven independent Bolivian news outlets (El Deber, El País, ATB, eju.tv, Late!, Tarija200, Neureal) plus El Diario (Ecuador), all reporting the same facts: 21-year-old goalkeeper, brother of Bolivian President Rodrigo Paz Pereira, began at Bolívar's academy age 14, 3 apps at GV San José in 2025, signed by Always Ready for 2026 as backup goalkeeper behind Alaín Baroja. Off-pitch political-family content is public record central to why this transfer was newsworthy at all, not speculative. DOB, height, preferred foot, current 2026 minutes/apps at Always Ready, contract and market value not found in search snippets -> null. ADDED 2026-12-24: date_of_birth 2004-03-22 (two web sources agree); age 21 -> 22 as of 2026-09-27."
   }
 }

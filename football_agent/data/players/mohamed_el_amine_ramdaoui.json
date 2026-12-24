@@ -2,8 +2,10 @@
   "player_id": "mohamed_el_amine_ramdaoui",
   "name": "Mohamed El Amine Ramdaoui",
   "age": 21,
-  "date_of_birth": null,
-  "nationality": ["ALG"],
+  "date_of_birth": "2005-07-23",
+  "nationality": [
+    "ALG"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -35,14 +37,28 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["tall centre-forward (190cm)", "moved from Paradou AC to USM Alger, arriving later than planned", "started all 3 matches and scored twice on immediate impact", "featured in AfricaSoccer's #TalentsAlgeriens series"],
+    "tags": [
+      "tall centre-forward (190cm)",
+      "moved from Paradou AC to USM Alger, arriving later than planned",
+      "started all 3 matches and scored twice on immediate impact",
+      "featured in AfricaSoccer's #TalentsAlgeriens series"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +67,15 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://africasoccer.com/talentsalgeriens-mohamed-el-amine-ramdaoui-making-an-early-impact-at-usm-alger/", "https://www.statshub.com/player/mohamed-el-amine-ramdaoui/178978"],
+  "sources": [
+    "https://africasoccer.com/talentsalgeriens-mohamed-el-amine-ramdaoui-making-an-early-impact-at-usm-alger/",
+    "https://www.statshub.com/player/mohamed-el-amine-ramdaoui/178978",
+    "https://www.fotmob.com/players/1601685",
+    "https://ie.soccerway.com/player/ramdaoui-mohamed-el-amine/v3RnY6GL/transfers"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age reported inconsistently across sources (20 vs 21); entered 21 per the more recent AfricaSoccer profile. Exact DOB, minutes, contract and market value not found via search -> null. Early-season stat line (3 apps/3 starts, 2 goals) is from a short post-transfer sample, not a full season."
+    "notes": "Age reported inconsistently across sources (20 vs 21); entered 21 per the more recent AfricaSoccer profile. Exact DOB, minutes, contract and market value not found via search -> null. Early-season stat line (3 apps/3 starts, 2 goals) is from a short post-transfer sample, not a full season. ADDED 2026-12-24: date_of_birth 2005-07-23 (two web sources agree)."
   }
 }

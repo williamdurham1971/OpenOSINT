@@ -1,17 +1,19 @@
 {
   "player_id": "nathan_patterson",
   "name": "Nathan Patterson",
-  "age": null,
-  "date_of_birth": null,
-  "nationality": ["SCO"],
+  "age": 24,
+  "date_of_birth": "2001-10-16",
+  "nationality": [
+    "SCO"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "Torino FC",
   "current_club_league": "Serie A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Scotland international right-back, 29 caps", "moved from Everton (Premier League) to Torino on a three-year deal in 2026", "first Serie A move of his career"],
+    "tags": [
+      "Scotland international right-back, 29 caps",
+      "moved from Everton (Premier League) to Torino on a three-year deal in 2026",
+      "first Serie A move of his career"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -58,11 +66,14 @@
     "notes": null
   },
   "sources": [
-    "https://www.scotsman.com/sport/football/scottish-premiership/latest-premiership-news/rangers-submit-bid-for-ex-serie-a-man-celtic-dealt-blow-former-hibs-starlet-returns-scottish-transfer-news-8666813"
+    "https://www.scotsman.com/sport/football/scottish-premiership/latest-premiership-news/rangers-submit-bid-for-ex-serie-a-man-celtic-dealt-blow-former-hibs-starlet-returns-scottish-transfer-news-8666813",
+    "https://www.scottishfa.co.uk/en/teams/mens-team/nathan-patterson",
+    "https://www.transfermarkt.co.uk/nathan-patterson/profil/spieler/424015",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Added to address RB under-representation via Serie A (a new-to-this-player league entry point). Transfer from Everton to Torino on a three-year deal, and 29 Scotland caps, per a Scotsman transfer-news roundup -- single-article sourcing, so confidence is low pending a fuller Wikipedia/club-page cross-check. Age, DOB, height, statline, contract length, wages, market value not found -> null. Torino and Everton are not among the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address RB under-representation via Serie A (a new-to-this-player league entry point). Transfer from Everton to Torino on a three-year deal, and 29 Scotland caps, per a Scotsman transfer-news roundup -- single-article sourcing, so confidence is low pending a fuller Wikipedia/club-page cross-check. Age, DOB, height, statline, contract length, wages, market value not found -> null. Torino and Everton are not among the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 2001-10-16 (Transfermarkt and an independent source agree); age None -> 24 as of 2026-09-27. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

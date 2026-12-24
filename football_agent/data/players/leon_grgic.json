@@ -2,19 +2,19 @@
   "player_id": "leon_grgic",
   "name": "Leon Grgic",
   "age": 20,
-  "date_of_birth": null,
+  "date_of_birth": "2006-01-22",
   "nationality": [
     "CRO",
     "AUT"
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 189,
   "current_club": "SK Sturm Graz",
   "current_club_league": "Austrian Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -70,11 +70,14 @@
   },
   "sources": [
     "https://espndeportes.espn.com/futbol/jugador/_/id/359714/leon-grgic",
-    "https://us.soccerway.com/team/sturm-graz/zsktjfsD/transfers/"
+    "https://us.soccerway.com/team/sturm-graz/zsktjfsD/transfers/",
+    "https://www.fussballtransfers.com/spieler/leon-grgic/",
+    "https://www.transfermarkt.co.uk/leon-grgic/profil/spieler/822601",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 Austrian Bundesliga: 3 goals, 1 assist, 10 starts + 6 sub apps (ESPN snippet). Contract, DOB, market value not retrieved. Nationality listed CRO/AUT per snippet ('Croatian attacker') and Austrian upbringing - verify. Not re-verified at Sturm after summer 2026. Fee is researcher's estimate."
+    "notes": "2025/26 Austrian Bundesliga: 3 goals, 1 assist, 10 starts + 6 sub apps (ESPN snippet). Contract, DOB, market value not retrieved. Nationality listed CRO/AUT per snippet ('Croatian attacker') and Austrian upbringing - verify. Not re-verified at Sturm after summer 2026. Fee is researcher's estimate. ADDED 2026-12-24: date_of_birth 2006-01-22 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

@@ -2,12 +2,14 @@
   "player_id": "ayoub_mouloua",
   "name": "Ayoub Mouloua",
   "age": 23,
-  "date_of_birth": null,
-  "nationality": ["MAR"],
+  "date_of_birth": "2002-09-30",
+  "nationality": [
+    "MAR"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "FUS Rabat",
   "current_club_league": "Botola Pro",
   "contract_until": null,
@@ -51,7 +53,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +67,14 @@
   },
   "sources": [
     "https://www.fotmob.com/teams/102036/overview/fus-rabat",
-    "https://www.fotmob.com/players/1680176"
+    "https://www.fotmob.com/players/1680176",
+    "https://www.foot-direct.com/joueur/ayoub-mouloua",
+    "https://www.transfermarkt.co.uk/ayoub-mouloua/profil/spieler/844300",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Identified via Fotmob's FUS Rabat squad overview as a 23-year-old Moroccan striker on the current roster. Detailed season stats (apps/goals/assists), exact date of birth, height, preferred foot, contract length and market value could not be retrieved from available WebSearch snippets and are left null rather than guessed. Included to add FUS Rabat depth (previously the club had only one pool entry, Hamza Hannouri); confidence is low given the thinness of verifiable public data found for this specific player."
+    "notes": "Identified via Fotmob's FUS Rabat squad overview as a 23-year-old Moroccan striker on the current roster. Detailed season stats (apps/goals/assists), exact date of birth, height, preferred foot, contract length and market value could not be retrieved from available WebSearch snippets and are left null rather than guessed. Included to add FUS Rabat depth (previously the club had only one pool entry, Hamza Hannouri); confidence is low given the thinness of verifiable public data found for this specific player. ADDED 2026-12-24: date_of_birth 2002-09-30 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

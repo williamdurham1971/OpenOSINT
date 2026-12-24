@@ -3,9 +3,13 @@
   "name": "Enrique Lubwama",
   "age": null,
   "date_of_birth": null,
-  "nationality": ["UGA"],
+  "nationality": [
+    "UGA"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "NEC FC",
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["lg", "en"],
+    "languages": [
+      "lg",
+      "en"
+    ],
     "family_situation": "Son of former Vipers SC captain Robert Kimuli (public record via Ugandan football press).",
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://kawowo.com/2026/08/02/nec-complete-signing-of-youngster-enrique-lubwama/",
     "https://panafricafootball.com/article/watambala-crowned-mvp-as-uganda-premier-league-homours-2025-26-seasons-top-perfomers",
     "https://swiftsportsug.com/2026/08/seven-youngsters-to-watch-out-for-in-the-uganda-premier-league-season-2026-27/",
-    "https://www.facebook.com/100063897230715/posts/enrique-lubwama-the-young-and-dynamic-midfielder-is-making-waves-for-updf-fc-a-d/1478093600997200/"
+    "https://www.facebook.com/100063897230715/posts/enrique-lubwama-the-young-and-dynamic-midfielder-is-making-waves-for-updf-fc-a-d/1478093600997200/",
+    "https://globalsportsarchive.com/team/soccer/updf-fc/16916/",
+    "https://necfcuganda.com/player/enrique-lubwama/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Ugandan Premier League 2025/26 Young Player of the Season while at UPDF FC; moved to NEC FC on a reported four-year contract (to 2030) in August 2026 per Kawowo Sports. Exact date of birth / age could not be verified in any indexed source and is left null rather than estimated. Playing style descriptors ('diminutive', 'creative', 'composed') are from Ugandan press (Facebook club-affiliated post), treated as soft/style signal only. Stats, market value and wages not publicly available -> null. Included to deepen the under-represented Ugandan Premier League."
+    "notes": "Ugandan Premier League 2025/26 Young Player of the Season while at UPDF FC; moved to NEC FC on a reported four-year contract (to 2030) in August 2026 per Kawowo Sports. Exact date of birth / age could not be verified in any indexed source and is left null rather than estimated. Playing style descriptors ('diminutive', 'creative', 'composed') are from Ugandan press (Facebook club-affiliated post), treated as soft/style signal only. Stats, market value and wages not publicly available -> null. Included to deepen the under-represented Ugandan Premier League. DOB REVIEW 2026-12-24: no birth date published by NEC FC, the league or databases; Global Sports Archive only shows age 19 (single source), so age stays null."
   }
 }

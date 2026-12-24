@@ -2,16 +2,20 @@
   "player_id": "kelechi_iheanacho",
   "name": "Kelechi Iheanacho",
   "age": 29,
-  "date_of_birth": null,
-  "nationality": ["NGA"],
+  "date_of_birth": "1996-10-03",
+  "nationality": [
+    "NGA"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 185,
   "current_club": "Bursaspor",
   "current_club_league": "TFF 1. Lig",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": 0,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -66,11 +70,14 @@
     "https://en.wikipedia.org/wiki/Kelechi_Iheanacho",
     "https://guardian.ng/sport/football/kelechi-iheanacho-joins-bursaspor/",
     "https://www.vanguardngr.com/2026/07/kelechi-iheanacho-joins-turkey-side-bursaspor/",
-    "https://soccernet.ng/2026/09/kelechi-iheanacho-super-eagles-bursaspor.html"
+    "https://soccernet.ng/2026/09/kelechi-iheanacho-super-eagles-bursaspor.html",
+    "https://www.afrik-foot.com/en-ng/kelechi-iheanacho-record-club-stat-man-cit",
+    "https://www.transfermarkt.co.uk/kelechi-iheanacho/profil/spieler/295330",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Well-known ex-Manchester City/Leicester/Celtic forward; moved to Bursaspor (Turkish second tier, TFF 1. Lig, after their promotion from the third tier) on a free transfer in July 2026 having rejected a new Celtic deal. Included despite being older/more established than the pilot's typical 18-27 target band because it is a notable, well-documented real move and diversifies the pool beyond younger prospects. Hot start: goals in all 6 opening league games, 8 goals/2 assists total per soccernet.ng (Sept 2026). Exact age/DOB, height, wages, contract length not found in snippets (age approximate at 29 based on well-known public career timeline) -> left age as a well-established public fact but DOB null since not explicitly re-confirmed in these sources. estimated_fee_eur_m set to 0 to reflect the free transfer; not currently at any of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Well-known ex-Manchester City/Leicester/Celtic forward; moved to Bursaspor (Turkish second tier, TFF 1. Lig, after their promotion from the third tier) on a free transfer in July 2026 having rejected a new Celtic deal. Included despite being older/more established than the pilot's typical 18-27 target band because it is a notable, well-documented real move and diversifies the pool beyond younger prospects. Hot start: goals in all 6 opening league games, 8 goals/2 assists total per soccernet.ng (Sept 2026). Exact age/DOB, height, wages, contract length not found in snippets (age approximate at 29 based on well-known public career timeline) -> left age as a well-established public fact but DOB null since not explicitly re-confirmed in these sources. estimated_fee_eur_m set to 0 to reflect the free transfer; not currently at any of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 1996-10-03 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

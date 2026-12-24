@@ -1,8 +1,8 @@
 {
   "player_id": "demir_ege_tiknaz",
   "name": "Demir Ege Tıknaz",
-  "age": 21,
-  "date_of_birth": null,
+  "age": 22,
+  "date_of_birth": "2004-08-17",
   "nationality": [
     "TUR"
   ],
@@ -10,12 +10,12 @@
   "secondary_positions": [
     "CM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 193,
   "current_club": "SC Braga",
   "current_club_league": "Liga Portugal",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -79,11 +79,14 @@
   "sources": [
     "https://www.footballtransfers.com/en/players/demir-ege-tknaz",
     "https://www.transferfeed.com/players/ege-tknaz/327799",
-    "https://ca.soccerway.com/player/tiknaz-demir-ege/p0StIVQQ"
+    "https://ca.soccerway.com/player/tiknaz-demir-ege/p0StIVQQ",
+    "https://www.uefa.com/uefaconferenceleague/clubs/players/250163081--demir-ege-tiknaz",
+    "https://www.transfermarkt.co.uk/demir-ege-tiknaz/profil/spieler/875337",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Moved Beşiktaş -> Braga in 2026 for a reported EUR 7m (FootballTransfers); contract to 30 Jun 2028. 2025/26: 10 apps Beşiktaş + 4 apps Braga, 0 goals/assists (snippet) - implies a January 2026 move; exact date unverified. Knee injury 25 Sep - 7 Nov 2025 (43 days, Soccerway). FootballTransfers xTV EUR 5.7m is not Transfermarkt -> market_value null. Fee is researcher's estimate. DOB not retrieved."
+    "notes": "Moved Beşiktaş -> Braga in 2026 for a reported EUR 7m (FootballTransfers); contract to 30 Jun 2028. 2025/26: 10 apps Beşiktaş + 4 apps Braga, 0 goals/assists (snippet) - implies a January 2026 move; exact date unverified. Knee injury 25 Sep - 7 Nov 2025 (43 days, Soccerway). FootballTransfers xTV EUR 5.7m is not Transfermarkt -> market_value null. Fee is researcher's estimate. DOB not retrieved. ADDED 2026-12-24: date_of_birth 2004-08-17 (Transfermarkt and an independent source agree); age 21 -> 22 as of 2026-09-08. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

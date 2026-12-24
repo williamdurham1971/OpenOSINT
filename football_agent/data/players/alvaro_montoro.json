@@ -2,7 +2,7 @@
   "player_id": "alvaro_montoro",
   "name": "Álvaro Montoro",
   "age": 19,
-  "date_of_birth": null,
+  "date_of_birth": "2007-04-17",
   "nationality": [
     "ARG"
   ],
@@ -12,11 +12,11 @@
     "RW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 170,
   "current_club": "Botafogo FR",
   "current_club_league": "Brasileirão Série A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,14 @@
   "sources": [
     "https://www.fogaonet.com/noticias-do-botafogo/botafogo-nao-cogita-vender-alvaro-montoro-e-jordan-barrera-na-proxima-janela-dupla-e-tida-como-fundamental-para-2026/",
     "https://www.terra.com.br/esportes/futebol/montoro-e-barrera-mostram-o-futuro-que-o-botafogo-precisa-para-2026,9519cd199e43831defa4528037accbc3klrvr0z8.html",
-    "https://www.fotmob.com/ko/players/1607035"
+    "https://www.fotmob.com/ko/players/1607035",
+    "https://en.wikipedia.org/wiki/%C3%81lvaro_Montoro",
+    "https://www.transfermarkt.co.uk/alvaro-montoro/profil/spieler/1228194",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Only 2026 Carioca (Taça Guanabara) figures found: 1 goal, 257 min, 2 yellows (FotMob). Contract length not retrieved. Age per snippet (18 in late 2025). Not re-verified after the 2026 mid-year window. Fee is researcher's estimate."
+    "notes": "Only 2026 Carioca (Taça Guanabara) figures found: 1 goal, 257 min, 2 yellows (FotMob). Contract length not retrieved. Age per snippet (18 in late 2025). Not re-verified after the 2026 mid-year window. Fee is researcher's estimate. ADDED 2026-12-24: date_of_birth 2007-04-17 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

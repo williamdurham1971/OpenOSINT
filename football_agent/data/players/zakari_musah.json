@@ -1,9 +1,11 @@
 {
   "player_id": "zakari_musah",
   "name": "Zakari Musah",
-  "age": null,
-  "date_of_birth": null,
-  "nationality": ["GHA"],
+  "age": 26,
+  "date_of_birth": "2000-02-01",
+  "nationality": [
+    "GHA"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -66,11 +68,13 @@
     "https://www.ghanafa.org/zakari-musah-of-fc-samartex-adjudged-october-goalkeeper-of-the-month",
     "https://www.ghanafa.org/zakari-musah-named-january-goalkeeper-of-the-month",
     "https://sportsworldghana.com/zakari-musah-shines-as-ghana-premier-leagues-top-shot-stopper/",
-    "https://sportsworldghana.com/zakari-musah-keeps-five-consecutive-clean-sheets/"
+    "https://sportsworldghana.com/zakari-musah-keeps-five-consecutive-clean-sheets/",
+    "https://www.livesoccertv.com/es/player/m-zakari/1018470/",
+    "https://uk.soccerway.com/player/zakari-musah/v7qri93k"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added specifically to address the GK under-representation in the pool (Ghana Premier League cross-check). Statistically the standout keeper of the 2025/26 GPL season: led the league with 17 clean sheets for a mid-table club (FC Samartex), won Goalkeeper of the Month twice (Oct 2025, Jan 2026). Total apps, minutes, and goals-conceded figures not found in snippets -> null (goals/assists set to 0 as standard for a keeper with no attacking output reported). DOB, age, height, wages, market value, and any reported European/bigger-club interest not found -> null. Strong domestic scouting lead given the clean-sheet record for a non-title-winning side."
+    "notes": "Added specifically to address the GK under-representation in the pool (Ghana Premier League cross-check). Statistically the standout keeper of the 2025/26 GPL season: led the league with 17 clean sheets for a mid-table club (FC Samartex), won Goalkeeper of the Month twice (Oct 2025, Jan 2026). Total apps, minutes, and goals-conceded figures not found in snippets -> null (goals/assists set to 0 as standard for a keeper with no attacking output reported). DOB, age, height, wages, market value, and any reported European/bigger-club interest not found -> null. Strong domestic scouting lead given the clean-sheet record for a non-title-winning side. ADDED 2026-12-24: date_of_birth 2000-02-01 (two web sources agree); age None -> 26 as of 2026-09-11."
   }
 }

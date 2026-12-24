@@ -2,11 +2,13 @@
   "player_id": "leonard_ngenge",
   "name": "Leonard Ngenge",
   "age": 18,
-  "date_of_birth": null,
-  "nationality": ["NGA"],
+  "date_of_birth": "2007-09-12",
+  "nationality": [
+    "NGA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": null,
   "current_club": "Leeds United",
   "current_club_league": "Premier League",
@@ -66,11 +68,14 @@
     "https://sports.yahoo.com/articles/leeds-sign-nigeria-international-ngenge-141516504.html",
     "https://www.premiumtimesng.com/news/more-news/850922-from-ikenne-to-england-nigerias-teenage-centre-back-leonard-ngenge-seals-big-move.html",
     "https://www.leedsunited.com/en/news/leonard-ngenge-joins-leeds-united",
-    "https://cn.soccerway.com/player/ngenge-leonard/YicZGX6i"
+    "https://cn.soccerway.com/player/ngenge-leonard/YicZGX6i",
+    "https://en.wikipedia.org/wiki/Leonard_Ngenge",
+    "https://www.transfermarkt.co.uk/leonard-ngenge/profil/spieler/1314039",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Signed by Leeds United from Remo Stars (NPFL) for the club's academy setup, on a deal running to the end of the 2026/27 season; only 7 total appearances across competitions before the move convinced Leeds. 2025/26 NPFL at Remo Stars: 4 apps, 0 goals (per Soccerway); 2024/25 at previous club Ikorodu City: 25 apps, 1 goal. 2 senior Nigeria caps (debut vs Senegal). Included as a raw academy prospect rather than a first-team target -- flagged given his very limited senior minutes. DOB, height, foot, wages, transfer fee not found -> null. Leeds United is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Signed by Leeds United from Remo Stars (NPFL) for the club's academy setup, on a deal running to the end of the 2026/27 season; only 7 total appearances across competitions before the move convinced Leeds. 2025/26 NPFL at Remo Stars: 4 apps, 0 goals (per Soccerway); 2024/25 at previous club Ikorodu City: 25 apps, 1 goal. 2 senior Nigeria caps (debut vs Senegal). Included as a raw academy prospect rather than a first-team target -- flagged given his very limited senior minutes. DOB, height, foot, wages, transfer fee not found -> null. Leeds United is not one of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 2007-09-12 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

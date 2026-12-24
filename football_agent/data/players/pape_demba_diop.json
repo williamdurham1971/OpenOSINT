@@ -1,17 +1,19 @@
 {
   "player_id": "pape_demba_diop",
   "name": "Pape Demba Diop",
-  "age": null,
-  "date_of_birth": null,
-  "nationality": ["SEN"],
+  "age": 23,
+  "date_of_birth": "2003-09-04",
+  "nationality": [
+    "SEN"
+  ],
   "position": "DM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "RC Strasbourg",
   "current_club_league": "Ligue 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 9.0,
   "estimated_fee_eur_m": 7.5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -64,11 +66,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Pape_Demba_Diop",
     "https://www.fotmob.com/players/1417802",
-    "https://www.transferfeed.com/players/pape-demba-diop/350808"
+    "https://www.transferfeed.com/players/pape-demba-diop/350808",
+    "https://www.transfermarkt.co.uk/pape-demba-diop/profil/spieler/949113",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "A sportblot.com 'scout watchlist' piece described a Senegalese defensive midfielder from the same academy lineage as Sadio Mane with an expected January 2026 move to a top-five European league; cross-checking via Wikipedia/fotmob/TransferFeed confirms Pape Demba Diop as a Senegalese DM who signed for Strasbourg (Ligue 1) for ~EUR 7.5m in June 2025 and had a loan spell at 1. FC Nurnberg (recalled 6 Jan 2026, 10 apps) -- these are treated as independently confirmed facts; the specific 'same academy as Mane' claim could not be independently verified beyond the single secondary source, so it is omitted from style_profile. Age, DOB, height, foot, current-season goals/assists, wages and contract length not found in snippets -> null. RC Strasbourg is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "A sportblot.com 'scout watchlist' piece described a Senegalese defensive midfielder from the same academy lineage as Sadio Mane with an expected January 2026 move to a top-five European league; cross-checking via Wikipedia/fotmob/TransferFeed confirms Pape Demba Diop as a Senegalese DM who signed for Strasbourg (Ligue 1) for ~EUR 7.5m in June 2025 and had a loan spell at 1. FC Nurnberg (recalled 6 Jan 2026, 10 apps) -- these are treated as independently confirmed facts; the specific 'same academy as Mane' claim could not be independently verified beyond the single secondary source, so it is omitted from style_profile. Age, DOB, height, foot, current-season goals/assists, wages and contract length not found in snippets -> null. RC Strasbourg is not one of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 2003-09-04 (Transfermarkt and an independent source agree); age None -> 23 as of 2026-09-11. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

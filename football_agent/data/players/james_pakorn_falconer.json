@@ -2,8 +2,11 @@
   "player_id": "james_pakorn_falconer",
   "name": "James Pakorn Falconer",
   "age": 21,
-  "date_of_birth": null,
-  "nationality": ["THA", "ENG"],
+  "date_of_birth": "2005-08-19",
+  "nationality": [
+    "THA",
+    "ENG"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -53,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["th", "en"],
+    "languages": [
+      "th",
+      "en"
+    ],
     "family_situation": "Publicly described (club and beIN Sports profile pages) as of Thai-English heritage.",
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   },
   "sources": [
     "https://mtutd.com/team/james-bakron-falcon/",
-    "https://www.beinsports.com/en-asia/football/player/james-pakorn-falconer"
+    "https://www.beinsports.com/en-asia/football/player/james-pakorn-falconer",
+    "https://www.fotmob.com/players/1836508/james-falconer",
+    "https://www.footballdatabase.eu/en/club/team/8591-muang_thong_united/2025-2026"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Sources conflict slightly on age (20 vs 21 across snippets) and one club-site URL spells his name 'James Bakron Falcon' vs 'James Pakorn Falconer' used elsewhere -- likely a transliteration/typo inconsistency on the club site rather than a different person, given identical club/role. Age recorded as 21 (2026-27 season listing, the more specific of the two). Exact date of birth not found -> null. Product of Muangthong United's academy, joined the club at age 13 after starting at PTT Rayong FC; made his senior/professional debut in Thai League 3 with Assumption United before establishing himself at Muangthong United as a centre-back. No verifiable 2025/26 statistics, contract length, market value or foot data found -> null."
+    "notes": "Sources conflict slightly on age (20 vs 21 across snippets) and one club-site URL spells his name 'James Bakron Falcon' vs 'James Pakorn Falconer' used elsewhere -- likely a transliteration/typo inconsistency on the club site rather than a different person, given identical club/role. Age recorded as 21 (2026-27 season listing, the more specific of the two). Exact date of birth not found -> null. Product of Muangthong United's academy, joined the club at age 13 after starting at PTT Rayong FC; made his senior/professional debut in Thai League 3 with Assumption United before establishing himself at Muangthong United as a centre-back. No verifiable 2025/26 statistics, contract length, market value or foot data found -> null. ADDED 2026-12-24: date_of_birth 2005-08-19 (two web sources agree)."
   }
 }

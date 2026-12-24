@@ -2,7 +2,7 @@
   "player_id": "mohanad_lasheen",
   "name": "Mohanad Lasheen",
   "age": 30,
-  "date_of_birth": null,
+  "date_of_birth": "1996-05-29",
   "nationality": [
     "EGY"
   ],
@@ -10,8 +10,8 @@
   "secondary_positions": [
     "DM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Pyramids FC",
   "current_club_league": "Egyptian Premier League",
   "contract_until": null,
@@ -63,11 +63,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/906944/mohanad-lasheen",
-    "https://en.wikipedia.org/wiki/Mohanad_Lasheen"
+    "https://en.wikipedia.org/wiki/Mohanad_Lasheen",
+    "https://www.transfermarkt.co.uk/mohanad-lasheen/profil/spieler/479682",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age reported as 30 (soccerway); exact DOB not confirmed -> null. Market value range EUR1.5-2.4m across sources, EUR1.6m used. 2025/26 league stats (apps/goals) not sourced from a single reliable snippet -> null. Won CAF Super Cup 2025/26, Egypt Cup 2025/26 and 2023/24, CAF Champions League 2024/25 with Pyramids."
+    "notes": "Age reported as 30 (soccerway); exact DOB not confirmed -> null. Market value range EUR1.5-2.4m across sources, EUR1.6m used. 2025/26 league stats (apps/goals) not sourced from a single reliable snippet -> null. Won CAF Super Cup 2025/26, Egypt Cup 2025/26 and 2023/24, CAF Champions League 2024/25 with Pyramids. ADDED 2026-12-24: date_of_birth 1996-05-29 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

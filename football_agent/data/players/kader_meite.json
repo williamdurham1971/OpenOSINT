@@ -1,19 +1,19 @@
 {
   "player_id": "kader_meite",
   "name": "Mohamed Kader Meïté",
-  "age": 19,
-  "date_of_birth": null,
+  "age": 18,
+  "date_of_birth": "2007-10-11",
   "nationality": [
     "FRA"
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 193,
   "current_club": "Al Hilal",
   "current_club_league": "Saudi Pro League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 18.0,
   "estimated_fee_eur_m": 35,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -66,11 +66,14 @@
     "https://en.wikipedia.org/wiki/Mohamed_Kader_Me%C3%AFt%C3%A9",
     "https://www.footmercato.net/a4305019863824528237-rennes-kader-meite-file-a-al-hilal",
     "https://www.footballtransfers.com/en/players/mohamed-kader-meite",
-    "https://theboyhotspur.com/rennes-striker-mohamed-kader-meite-is-on-tottenhams-transfer/"
+    "https://theboyhotspur.com/rennes-striker-mohamed-kader-meite-is-on-tottenhams-transfer/",
+    "https://www.fff.fr/equipe-nationale/joueur/10828-meite-mohamed-kader/fiche.html",
+    "https://www.transfermarkt.co.uk/kader-meite/profil/spieler/1141560",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "low",
-    "notes": "IMPORTANT CORRECTION to the target brief: Meïté is NOT at Rennes. He signed a 3.5-year contract with Al Hilal on 1 Feb 2026 for EUR 30m (+ up to EUR 3m bonuses) (Wikipedia / Foot Mercato snippets) -> contract_until 2029 (mid-2029). Whether he stayed at Al Hilal through the summer 2026 window was not separately verified. Age 19 approximate (reported as 18 in Feb 2026); DOB not retrieved -> null. No 2025/26 stats retrieved -> null. estimated_fee_eur_m 35 = researcher's estimate (Saudi clubs rarely sell young signings at a loss); availability unknown. Style tags are generic inferences from press coverage of a young Rennes No.9, not a scouting report. Kept in the pool only as a long-shot 2027 target; may be worth dropping."
+    "notes": "IMPORTANT CORRECTION to the target brief: Meïté is NOT at Rennes. He signed a 3.5-year contract with Al Hilal on 1 Feb 2026 for EUR 30m (+ up to EUR 3m bonuses) (Wikipedia / Foot Mercato snippets) -> contract_until 2029 (mid-2029). Whether he stayed at Al Hilal through the summer 2026 window was not separately verified. Age 19 approximate (reported as 18 in Feb 2026); DOB not retrieved -> null. No 2025/26 stats retrieved -> null. estimated_fee_eur_m 35 = researcher's estimate (Saudi clubs rarely sell young signings at a loss); availability unknown. Style tags are generic inferences from press coverage of a young Rennes No.9, not a scouting report. Kept in the pool only as a long-shot 2027 target; may be worth dropping. ADDED 2026-12-24: date_of_birth 2007-10-11 (two web sources agree); age 19 -> 18 as of 2026-09-02. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

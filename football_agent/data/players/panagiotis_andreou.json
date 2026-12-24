@@ -1,9 +1,11 @@
 {
   "player_id": "panagiotis_andreou",
   "name": "Panagiotis Andreou",
-  "age": 19,
-  "date_of_birth": null,
-  "nationality": ["CYP"],
+  "age": 20,
+  "date_of_birth": "2006-04-29",
+  "nationality": [
+    "CYP"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -40,7 +42,9 @@
       "part of Omonia's 2025/26 Cypriot First Division title-winning squad"
     ],
     "best_system": [],
-    "weak_in": ["output -- 0 goals, 0 assists so far in his minutes"]
+    "weak_in": [
+      "output -- 0 goals, 0 assists so far in his minutes"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -51,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["el"],
+    "languages": [
+      "el"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +67,13 @@
     "notes": null
   },
   "sources": [
-    "https://www.fotmob.com/uk/players/1477702/panagiotis-andreou"
+    "https://www.fotmob.com/uk/players/1477702/panagiotis-andreou",
+    "https://www.uefa.com/uefachampionsleague/clubs/players/250169971--panagiotis-andreou/",
+    "https://africa.espn.com/football/player/bio/_/id/366462/panagiotis-andreou"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age (19) and 2025/26 stats (0 goals, 0 assists, 717 minutes, 2 yellows) from a single FotMob-derived snippet via WebSearch, not cross-verified against a second source -- confidence capped at low. Exact DOB, height, preferred foot, contract, market value, fee and wage not found -> null. Part of Omonia's title-winning 2025/26 squad per earlier club-level research."
+    "notes": "Age (19) and 2025/26 stats (0 goals, 0 assists, 717 minutes, 2 yellows) from a single FotMob-derived snippet via WebSearch, not cross-verified against a second source -- confidence capped at low. Exact DOB, height, preferred foot, contract, market value, fee and wage not found -> null. Part of Omonia's title-winning 2025/26 squad per earlier club-level research. ADDED 2026-12-24: date_of_birth 2006-04-29 (two web sources agree); age 19 -> 20 as of 2026-09-27."
   }
 }

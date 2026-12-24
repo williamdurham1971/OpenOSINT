@@ -2,7 +2,7 @@
   "player_id": "benedetti",
   "name": "Benedetti",
   "age": 20,
-  "date_of_birth": null,
+  "date_of_birth": "2006-06-07",
   "nationality": [
     "BRA"
   ],
@@ -11,11 +11,11 @@
     "LB"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 197,
   "current_club": "SE Palmeiras",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 60,
@@ -72,11 +72,15 @@
   "sources": [
     "https://www.lance.com.br/palmeiras/garotos-da-base-se-destacam-e-salvam-palmeiras-no-campeonato-paulista.html",
     "https://www.vamofutebol.com/palmeiras-se-blinda-da-europa-com-joias-da-base-mas-sem-cenario-de-vitor-reis/",
-    "https://pt.soccerway.com/jogador/benedetti/4nlTsBT8"
+    "https://pt.soccerway.com/jogador/benedetti/4nlTsBT8",
+    "https://www.palmeiras.com.br/jogador/?jogador=268218",
+    "https://www.tuttosport.com/giocatore/calcio/benedetti/617107",
+    "https://www.transfermarkt.co.uk/luis-benedetti/profil/spieler/1253807",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract to end-2029, EUR 60m clause, 70% owned by Palmeiras (Vamo Futebol). 2025 early-season: 6 matches, 4 starts, 89% pass accuracy, 64% aerial duels (Lance, Paulista 2025 - partial). DOB and full name not retrieved; preferred foot from general knowledge. Fee is researcher's estimate."
+    "notes": "Contract to end-2029, EUR 60m clause, 70% owned by Palmeiras (Vamo Futebol). 2025 early-season: 6 matches, 4 starts, 89% pass accuracy, 64% aerial duels (Lance, Paulista 2025 - partial). DOB and full name not retrieved; preferred foot from general knowledge. Fee is researcher's estimate. ADDED 2026-12-24: date_of_birth 2006-06-07 (two web sources agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

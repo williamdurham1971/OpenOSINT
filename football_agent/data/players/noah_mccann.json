@@ -1,9 +1,11 @@
 {
   "player_id": "noah_mccann",
   "name": "Noah McCann",
-  "age": 20,
-  "date_of_birth": null,
-  "nationality": ["SCO"],
+  "age": 21,
+  "date_of_birth": "2005-09-01",
+  "nationality": [
+    "SCO"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "left",
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left-footed ball-playing centre-back", "over a decade in Queens Park Rangers academy before signing pro in 2025", "Scotland U20 international", "joined Central Coast Mariners as a free agent for 2026/27"],
+    "tags": [
+      "left-footed ball-playing centre-back",
+      "over a decade in Queens Park Rangers academy before signing pro in 2025",
+      "Scotland U20 international",
+      "joined Central Coast Mariners as a free agent for 2026/27"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -47,10 +54,16 @@
     "notes": "Publicly reported to have overcome a serious injury before signing his first professional contract with QPR in 2025."
   },
   "injury_history": [
-    {"type": "unspecified (publicly described as serious)", "season": "pre-2025 (QPR academy)", "days_out": null}
+    {
+      "type": "unspecified (publicly described as serious)",
+      "season": "pre-2025 (QPR academy)",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +74,13 @@
   },
   "sources": [
     "https://ccmariners.com.au/news/mariners-sign-promising-young-defender-noah-mccann/",
-    "https://aleagues.com.au/news/aleague-men-transfer-news-central-coast-mariners-sign-noah-mccann/"
+    "https://aleagues.com.au/news/aleague-men-transfer-news-central-coast-mariners-sign-noah-mccann/",
+    "https://no.soccerway.com/player/mccann-noah/lQflysc6",
+    "https://www.espn.com/soccer/player/_/id/408757/noah-mccann"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "No A-League stats yet - just signed as a free agent for the 2026/27 season with no senior A-League appearances found. Last verified football activity is a 2025/26 loan spell at sixth-tier English side Tonbridge Angels (15 apps, second half of season). DOB, height, market value, wage not found -> null. Age (20) taken from club/aleagues.com.au report description as of signing."
+    "notes": "No A-League stats yet - just signed as a free agent for the 2026/27 season with no senior A-League appearances found. Last verified football activity is a 2025/26 loan spell at sixth-tier English side Tonbridge Angels (15 apps, second half of season). DOB, height, market value, wage not found -> null. Age (20) taken from club/aleagues.com.au report description as of signing. ADDED 2026-12-24: date_of_birth 2005-09-01 (two web sources agree); age 20 -> 21 as of 2026-09-11."
   }
 }

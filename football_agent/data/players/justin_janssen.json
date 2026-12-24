@@ -1,13 +1,15 @@
 {
   "player_id": "justin_janssen",
   "name": "Justin Janssen",
-  "age": 19,
-  "date_of_birth": null,
-  "nationality": ["DEN"],
+  "age": 20,
+  "date_of_birth": "2006-07-25",
+  "nationality": [
+    "DEN"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 181,
   "current_club": "FC Midtjylland",
   "current_club_league": "Danish Superliga",
   "contract_until": null,
@@ -35,7 +37,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["young central midfielder breaking into Midtjylland's first team", "low market value / early-career prospect"],
+    "tags": [
+      "young central midfielder breaking into Midtjylland's first team",
+      "low market value / early-career prospect"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da"],
+    "languages": [
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +63,14 @@
   },
   "sources": [
     "https://thegafferslounge.com/2025/10/24/danish-superliga-talents-to-sign-on-fm26/",
-    "https://www.fotmob.com/players/1666791/justin-janssen"
+    "https://www.fotmob.com/players/1666791/justin-janssen",
+    "https://en.wikipedia.org/wiki/Justin_Janssen",
+    "https://www.transfermarkt.co.uk/justin-janssen/profil/spieler/1146228",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Source is an FM26 Danish Superliga talent-spotting roundup rather than a direct profile/Transfermarkt page; date of birth and contract length not found -> null. 17 apps/612 min/2 goals 2025/26 as reported. Early-career prospect with modest current market value (EUR 952.6k per source)."
+    "notes": "Source is an FM26 Danish Superliga talent-spotting roundup rather than a direct profile/Transfermarkt page; date of birth and contract length not found -> null. 17 apps/612 min/2 goals 2025/26 as reported. Early-career prospect with modest current market value (EUR 952.6k per source). ADDED 2026-12-24: date_of_birth 2006-07-25 (Transfermarkt and an independent source agree); age 19 -> 20 as of 2026-09-09. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

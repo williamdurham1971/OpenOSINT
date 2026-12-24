@@ -1,13 +1,15 @@
 {
   "player_id": "mads_sondergaard",
   "name": "Mads Søndergaard",
-  "age": 22,
-  "date_of_birth": null,
-  "nationality": ["DEN"],
+  "age": 23,
+  "date_of_birth": "2002-12-26",
+  "nationality": [
+    "DEN"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 186,
   "current_club": "FC Midtjylland",
   "current_club_league": "Danish Superliga",
   "contract_until": 2027,
@@ -35,7 +37,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["central midfielder with a strong goals-per-game rate in a limited sample", "Midtjylland academy/squad player"],
+    "tags": [
+      "central midfielder with a strong goals-per-game rate in a limited sample",
+      "Midtjylland academy/squad player"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da"],
+    "languages": [
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +63,14 @@
   },
   "sources": [
     "https://thegafferslounge.com/2025/10/24/danish-superliga-talents-to-sign-on-fm26/",
-    "https://www.fotmob.com/teams/8113/stats/fc-midtjylland,teams,players,teams/players"
+    "https://www.fotmob.com/teams/8113/stats/fc-midtjylland,teams,players,teams/players",
+    "https://en.wikipedia.org/wiki/Mads_S%C3%B8ndergaard",
+    "https://www.transfermarkt.co.uk/mads-sondergaard/profil/spieler/531927",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Identified via an FM26 Danish Superliga talent roundup rather than a direct player-profile page; date of birth not found -> null (age 22 as stated in the source). 5 goals in 13 matches is a strong rate but from a small sample; not independently cross-checked on Transfermarkt. Market value EUR 1.1m per the same aggregator."
+    "notes": "Identified via an FM26 Danish Superliga talent roundup rather than a direct player-profile page; date of birth not found -> null (age 22 as stated in the source). 5 goals in 13 matches is a strong rate but from a small sample; not independently cross-checked on Transfermarkt. Market value EUR 1.1m per the same aggregator. ADDED 2026-12-24: date_of_birth 2002-12-26 (Transfermarkt and an independent source agree); age 22 -> 23 as of 2026-09-09. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

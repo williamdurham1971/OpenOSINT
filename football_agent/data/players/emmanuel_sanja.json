@@ -2,8 +2,10 @@
   "player_id": "emmanuel_sanja",
   "name": "Emmanuel Sanja",
   "age": 18,
-  "date_of_birth": null,
-  "nationality": ["GHA"],
+  "date_of_birth": "2008-01-13",
+  "nationality": [
+    "GHA"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -69,11 +71,13 @@
     "https://ghanasoccernet.com/asante-kotoko-target-vision-fc-defender-emmanuel-sanja",
     "https://ghanasoccernet.com/defender-emmanuel-sanja-relishing-chance-to-play-for-family-club-asante-kotoko",
     "https://sportsworldghana.com/asante-kotoko-complete-signing-of-emmanuel-sanja-from-vision-fc/",
-    "https://www.ghanamma.com/2026/08/26/official-asante-kotoko-announce-sanja-signing-ahead-of-2026-27-campaign/"
+    "https://www.ghanamma.com/2026/08/26/official-asante-kotoko-announce-sanja-signing-ahead-of-2026-27-campaign/",
+    "https://www.flashscore.com.tr/oyuncu/sanja-emmanuel/UmbGmaEi/",
+    "https://www.fotmob.com/players/1819484"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Young (18yo) Ghanaian right-back, standout 2025/26 season at Vision FC (25 apps, 3 goals, 2 assists, 5 MVP awards) leading to a three-year move to Asante Kotoko in Aug 2026 and a Black Meteors (U23) call-up. DOB, height, wages, market value, and any European interest not found in snippets -> null. Domestic Ghanaian scouting lead."
+    "notes": "Young (18yo) Ghanaian right-back, standout 2025/26 season at Vision FC (25 apps, 3 goals, 2 assists, 5 MVP awards) leading to a three-year move to Asante Kotoko in Aug 2026 and a Black Meteors (U23) call-up. DOB, height, wages, market value, and any European interest not found in snippets -> null. Domestic Ghanaian scouting lead. ADDED 2026-12-24: date_of_birth 2008-01-13 (two web sources agree)."
   }
 }

@@ -2,7 +2,7 @@
   "player_id": "oscar_perea",
   "name": "Óscar Perea",
   "age": 20,
-  "date_of_birth": null,
+  "date_of_birth": "2005-09-27",
   "nationality": [
     "COL"
   ],
@@ -11,11 +11,11 @@
     "ST"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 174,
   "current_club": "Club América",
   "current_club_league": "Liga MX",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": 9,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -65,11 +65,14 @@
     "notes": null
   },
   "sources": [
-    "https://onefootball.com/en/news/official-oscar-perea-joins-club-america-43197506"
+    "https://onefootball.com/en/news/official-oscar-perea-joins-club-america-43197506",
+    "https://africa.espn.com/football/player/bio/_/id/336456/oscar-perea",
+    "https://www.transfermarkt.co.uk/oscar-perea/profil/spieler/1015624",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Colombian forward newly arrived at Club América for Apertura 2026; date of birth, detailed 2025/26 stats and market value not found in available sources -> null. estimated_fee_eur_m is a rough researcher estimate."
+    "notes": "Colombian forward newly arrived at Club América for Apertura 2026; date of birth, detailed 2025/26 stats and market value not found in available sources -> null. estimated_fee_eur_m is a rough researcher estimate. ADDED 2026-12-24: date_of_birth 2005-09-27 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

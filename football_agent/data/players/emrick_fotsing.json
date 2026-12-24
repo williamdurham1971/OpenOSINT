@@ -1,9 +1,11 @@
 {
   "player_id": "emrick_fotsing",
   "name": "Emrick Fotsing",
-  "age": 18,
-  "date_of_birth": null,
-  "nationality": ["CAN"],
+  "age": 19,
+  "date_of_birth": "2007-09-27",
+  "nationality": [
+    "CAN"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -53,10 +55,17 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "hip", "season": "2026", "days_out": null}
+    {
+      "type": "hip",
+      "season": "2026",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["fr", "en"],
+    "languages": [
+      "fr",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -74,6 +83,6 @@
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age (18), transfer structure, and CPL stats (39 apps, 4 goals) from TSN/Whitecaps/CPL snippets via WebSearch. Exact DOB, height precision, minutes, market value not found and set to null/approximate; height 180cm reported as '5-foot-11' converted. Fee undisclosed publicly. current_club reflects the unusual dual status (Whitecaps-owned, loaned to Vancouver FC pending 2027 MLS move) as reported Aug 2026."
+    "notes": "Age (18), transfer structure, and CPL stats (39 apps, 4 goals) from TSN/Whitecaps/CPL snippets via WebSearch. Exact DOB, height precision, minutes, market value not found and set to null/approximate; height 180cm reported as '5-foot-11' converted. Fee undisclosed publicly. current_club reflects the unusual dual status (Whitecaps-owned, loaned to Vancouver FC pending 2027 MLS move) as reported Aug 2026. ADDED 2026-12-24: date_of_birth 2007-09-27 (two web sources agree); age 18 -> 19 as of 2026-09-27."
   }
 }

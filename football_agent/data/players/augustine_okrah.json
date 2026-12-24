@@ -1,9 +1,11 @@
 {
   "player_id": "augustine_okrah",
   "name": "Augustine Okrah",
-  "age": null,
+  "age": 32,
   "date_of_birth": null,
-  "nationality": ["GHA"],
+  "nationality": [
+    "GHA"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -64,11 +66,14 @@
   "sources": [
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ghana_Premier_League",
     "https://www.footballtransfers.com/en/leagues-cups/national/gh/ghana-premier-league/statistics/players/top-scorers/2025-2026",
-    "https://www.ghanafa.org/premier-league-leaders"
+    "https://www.ghanafa.org/premier-league-leaders",
+    "https://en.wikipedia.org/wiki/Augustine_Okrah",
+    "https://www.national-football-teams.com/player/76024/Augustine_Okrah.html",
+    "https://www.fotmob.com/players/566680/augustine-okrah"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Confirmed as the outright 2025/26 Ghana Premier League top scorer (17 goals) for Bechem United via multiple aggregator sources (Wikipedia season page, footballtransfers.com, Ghana FA). No age/DOB, height, foot, wages, market value or reported European interest found in search snippets -> null. Domestic scouting lead rather than a confirmed active transfer target."
+    "notes": "Confirmed as the outright 2025/26 Ghana Premier League top scorer (17 goals) for Bechem United via multiple aggregator sources (Wikipedia season page, footballtransfers.com, Ghana FA). No age/DOB, height, foot, wages, market value or reported European interest found in search snippets -> null. Domestic scouting lead rather than a confirmed active transfer target. DOB REVIEW 2026-12-24: DISPUTED: 1993-09-14 (Wikipedia, Sofascore), 1993-09-18 (Goal, National Football Teams), 1993-09-22 (FotMob, Flashscore). All give the same age, 32 on as_of, so age is set and the date stays null."
   }
 }

@@ -2,16 +2,20 @@
   "player_id": "zavier_gozo",
   "name": "Zavier Gozo",
   "age": 19,
-  "date_of_birth": null,
-  "nationality": ["USA"],
+  "date_of_birth": "2007-03-22",
+  "nationality": [
+    "USA"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Crystal Palace",
   "current_club_league": "Premier League",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 6.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["winger", "Real Salt Lake homegrown product, Utah native", "first Utah native to join a Premier League club", "2026 MLS All-Star", "club-record USD 15m sale from RSL to Crystal Palace, five-year deal"],
+    "tags": [
+      "winger",
+      "Real Salt Lake homegrown product, Utah native",
+      "first Utah native to join a Premier League club",
+      "2026 MLS All-Star",
+      "club-record USD 15m sale from RSL to Crystal Palace, five-year deal"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +72,14 @@
   "sources": [
     "https://www.deseret.com/sports/2026/08/18/real-salt-lake-zavier-gozo-transfers-to-crystal-palace/",
     "https://www.espn.com/soccer/story/_/id/49575385/crystal-palace-deal-usmnt-prospect-zavier-gozo-real-salt-lake-source",
-    "https://www.rsl.com/news/real-salt-lake-transfers-homegrown-winger-zavier-gozo-to-crystal-palace-of-english-premier-league"
+    "https://www.rsl.com/news/real-salt-lake-transfers-homegrown-winger-zavier-gozo-to-crystal-palace-of-english-premier-league",
+    "https://www.11v11.com/players/zavier-gozo-280912/",
+    "https://www.transfermarkt.co.uk/zavier-gozo/profil/spieler/1007383",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Described as a '19-year-old Utah native' at the time of the transfer (announced 18 Aug 2026, club-record ~USD 15m fee, five-year Crystal Palace deal) per Deseret News/ESPN/RSL.com; exact date of birth not found in accessible snippets, left null. 2025/26 MLS form with Real Salt Lake before the move: 22 starts, 6 goals, 5 assists per MLSSoccer.com/Deseret; apps total and minutes not confirmed, left null. Premier League appearances for Crystal Palace not yet available at as_of date given the recency of the move."
+    "notes": "Described as a '19-year-old Utah native' at the time of the transfer (announced 18 Aug 2026, club-record ~USD 15m fee, five-year Crystal Palace deal) per Deseret News/ESPN/RSL.com; exact date of birth not found in accessible snippets, left null. 2025/26 MLS form with Real Salt Lake before the move: 22 starts, 6 goals, 5 assists per MLSSoccer.com/Deseret; apps total and minutes not confirmed, left null. Premier League appearances for Crystal Palace not yet available at as_of date given the recency of the move. ADDED 2026-12-24: date_of_birth 2007-03-22 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

@@ -3,7 +3,9 @@
   "name": "Godwin Obaje",
   "age": null,
   "date_of_birth": null,
-  "nationality": ["NGA"],
+  "nationality": [
+    "NGA"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -71,11 +73,14 @@
     "https://leadership.ng/rangers-striker-obaje-leads-npfl-golden-boot-race/",
     "https://www.footballinnigeria.com.ng/npfl/obaje-rangers-title-means-more-than-boot/",
     "https://www.talktalknigeria.com/home/2026/5/11/godwin-obaje-returns-to-npfl-top-scorers-race-as-rangers-star-closes-in-on-historic-100th-goal",
-    "https://www.fotmob.com/en-GB/players/688686/godwin-obaje"
+    "https://www.fotmob.com/en-GB/players/688686/godwin-obaje",
+    "https://en.wikipedia.org/wiki/Godwin_Obaje",
+    "https://www.fotmob.com/players/688686/godwin-obaje",
+    "https://www.sofascore.com/football/player/obaje-godwin/823579"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Veteran NPFL striker (won NPFL Hot-Shot in 2015/16, so career spans a decade+) and long-serving Rangers captain -> age is almost certainly late 20s/30s, but exact DOB and age were not found in snippets, so left null rather than guessed. 2025/26 NPFL: 13 goals, runner-up in Golden Boot race to Joseph Arumala (14 goals) of Ikorodu City. Rangers won the 2025/26 NPFL title (9th overall). Contract status, market value, wages and playing statistics beyond goals (apps/minutes/assists) not found in search snippets -> null. agent_status/availability set generically for an NPFL domestic player without reported European interest in the snippets reviewed; treat as a domestic-league scouting lead rather than a confirmed active target."
+    "notes": "Veteran NPFL striker (won NPFL Hot-Shot in 2015/16, so career spans a decade+) and long-serving Rangers captain -> age is almost certainly late 20s/30s, but exact DOB and age were not found in snippets, so left null rather than guessed. 2025/26 NPFL: 13 goals, runner-up in Golden Boot race to Joseph Arumala (14 goals) of Ikorodu City. Rangers won the 2025/26 NPFL title (9th overall). Contract status, market value, wages and playing statistics beyond goals (apps/minutes/assists) not found in search snippets -> null. agent_status/availability set generically for an NPFL domestic player without reported European interest in the snippets reviewed; treat as a domestic-league scouting lead rather than a confirmed active target. DOB REVIEW 2026-12-24: DISPUTED: 1996-03-12 (Wikipedia, SportsDunia), 1996-12-03 (Transfermarkt), 1997-03-12 (FotMob), 1997-05-12 (Sofascore), 1997-02-08 (PlaymakerStats); not even the year is certain, so date and age stay null."
   }
 }

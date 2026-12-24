@@ -1,17 +1,19 @@
 {
   "player_id": "tylon_smith",
   "name": "Tylon Smith",
-  "age": 20,
-  "date_of_birth": null,
-  "nationality": ["RSA"],
+  "age": 21,
+  "date_of_birth": "2005-05-09",
+  "nationality": [
+    "RSA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Queens Park Rangers",
   "current_club_league": "EFL Championship",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
   "sources": [
     "https://www.skysports.com/football/news/11095/13471774/tylon-smith-the-qpr-defender-shortlisted-for-african-youth-player-of-the-year",
     "https://www.stellenboschfc.com/media/view/2025/11/17/stellies-graduate-tylon-smith-nominated-for-caf-award/",
-    "https://en.wikipedia.org/wiki/Tylon_Smith"
+    "https://en.wikipedia.org/wiki/Tylon_Smith",
+    "https://www.transfermarkt.co.uk/tylon-smith/profil/spieler/1245612",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Career path (Stellenbosch FC academy graduate, Player of the Tournament as South Africa won the 2025 CAF U-20 AFCON, permanent move to QPR completed 23 July 2025, 2025 CAF Young Player of the Year finalist) confirmed via Sky Sports and Stellenbosch FC's own site. Exact DOB not found in a verifiable snippet -> null; age (20) is an approximation based on U-20 international status in 2025. Height, contract, market value, wage not found -> null. 2025/26 individual Championship stats not found -> null."
+    "notes": "Career path (Stellenbosch FC academy graduate, Player of the Tournament as South Africa won the 2025 CAF U-20 AFCON, permanent move to QPR completed 23 July 2025, 2025 CAF Young Player of the Year finalist) confirmed via Sky Sports and Stellenbosch FC's own site. Exact DOB not found in a verifiable snippet -> null; age (20) is an approximation based on U-20 international status in 2025. Height, contract, market value, wage not found -> null. 2025/26 individual Championship stats not found -> null. ADDED 2026-12-24: date_of_birth 2005-05-09 (Transfermarkt and an independent source agree); age 20 -> 21 as of 2026-09-27. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

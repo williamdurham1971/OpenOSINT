@@ -2,8 +2,10 @@
   "player_id": "mukhammad_khakimov",
   "name": "Muhammad Hakimov",
   "age": 16,
-  "date_of_birth": null,
-  "nationality": ["UZB"],
+  "date_of_birth": "2009-10-04",
+  "nationality": [
+    "UZB"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   },
   "sources": [
     "https://zamin.uz/en/sport/222331-national-team-call-up-fabio-cannavaro-breaks-old-stereotypes-in-uzbek-football.html",
-    "https://www.espn.com/soccer/player/_/id/404418/mukhammad-khakimov"
+    "https://www.espn.com/soccer/player/_/id/404418/mukhammad-khakimov",
+    "https://us.soccerway.com/player/khakimov-mukhammad/pIZdxNc5/",
+    "https://africa.espn.com/football/player/bio/_/id/404418/mukhammad-khakimov"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "16-year-old central defender for Bunyodkor, promoted from the academy to the first team only a few months before being called up to Uzbekistan's senior national team by head coach Fabio Cannavaro, per a Zamin.uz article dated 24 Sep 2026. Has played 7 matches in the Uzbekistan Super League to date. Set what the article describes as a record for the shortest gap between a professional debut and a senior national-team call-up in Uzbek football. ESPN lists him as 'Mukhammad Khakimov' (transliteration variant of 'Muhammad Hakimov') -- both spellings refer to the same Bunyodkor defender per matching club/position. Exact date of birth, height, foot, contract length and market value not found in snippets -> null. Age (16) is as explicitly stated in the source article as of Sept 2026."
+    "notes": "16-year-old central defender for Bunyodkor, promoted from the academy to the first team only a few months before being called up to Uzbekistan's senior national team by head coach Fabio Cannavaro, per a Zamin.uz article dated 24 Sep 2026. Has played 7 matches in the Uzbekistan Super League to date. Set what the article describes as a record for the shortest gap between a professional debut and a senior national-team call-up in Uzbek football. ESPN lists him as 'Mukhammad Khakimov' (transliteration variant of 'Muhammad Hakimov') -- both spellings refer to the same Bunyodkor defender per matching club/position. Exact date of birth, height, foot, contract length and market value not found in snippets -> null. Age (16) is as explicitly stated in the source article as of Sept 2026. ADDED 2026-12-24: date_of_birth 2009-10-04 (two web sources agree)."
   }
 }

@@ -2,7 +2,7 @@
   "player_id": "jordan_barrera",
   "name": "Jordan Barrera",
   "age": 20,
-  "date_of_birth": null,
+  "date_of_birth": "2006-04-11",
   "nationality": [
     "COL"
   ],
@@ -11,12 +11,12 @@
     "LW",
     "CM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Botafogo FR",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -72,11 +72,14 @@
   "sources": [
     "https://www.fogaonet.com/noticias-do-botafogo/botafogo-nao-cogita-vender-alvaro-montoro-e-jordan-barrera-na-proxima-janela-dupla-e-tida-como-fundamental-para-2026/",
     "https://fogonarede.com.br/noticias-do-botafogo/jornalista-elege-jordan-barrera-e-alvaro-montoro-como-esperanca-de-2026-do-botafogo/",
-    "https://www.fotmob.com/el/players/1477851"
+    "https://www.fotmob.com/el/players/1477851",
+    "https://en.wikipedia.org/wiki/Jordan_Barrera",
+    "https://www.transfermarkt.co.uk/jordan-barrera/profil/spieler/1087334",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract to end-2029 (FogãoNET). Cumulative Botafogo record 21 apps / 1,149 min / 3 goals / 3 assists (as of late 2025) entered as best-available 2025 figure; not a single-competition stat. Age per snippet (19 in late 2025); DOB not retrieved. 2026 status (still at Botafogo) inferred from club's stated intent, not re-verified after Sep 2026 window. Fee is researcher's estimate."
+    "notes": "Contract to end-2029 (FogãoNET). Cumulative Botafogo record 21 apps / 1,149 min / 3 goals / 3 assists (as of late 2025) entered as best-available 2025 figure; not a single-competition stat. Age per snippet (19 in late 2025); DOB not retrieved. 2026 status (still at Botafogo) inferred from club's stated intent, not re-verified after Sep 2026 window. Fee is researcher's estimate. ADDED 2026-12-24: date_of_birth 2006-04-11 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

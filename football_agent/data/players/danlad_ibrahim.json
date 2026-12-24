@@ -2,8 +2,10 @@
   "player_id": "danlad_ibrahim",
   "name": "Ibrahim Danlad",
   "age": 23,
-  "date_of_birth": null,
-  "nationality": ["GHA"],
+  "date_of_birth": "2002-12-02",
+  "nationality": [
+    "GHA"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -64,11 +66,13 @@
   "sources": [
     "https://www.ghanaweb.com/GhanaHomePage/SportsArchive/Danlad-Ibrahim-returns-to-Asante-Kotoko-on-two-year-deal-2048473",
     "https://ghanasoccernet.com/kotoko-hearts-of-oak-battle-for-danlad-ibrahim-as-ethiopian-clubs-circle",
-    "https://ghanasoccernet.com/ibrahim-danlad-returns-to-asante-kotoko-after-two-years-in-ethiopia"
+    "https://ghanasoccernet.com/ibrahim-danlad-returns-to-asante-kotoko-after-two-years-in-ethiopia",
+    "https://en.wikipedia.org/wiki/Ibrahim_Danlad",
+    "https://english.ahram.org.eg/PlayerWorldCup/all/4991.aspx"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added specifically to address the GK under-representation in the pool. Ghana international (2022 World Cup squad member); returned from Ethiopia Coffee (Ethiopian Premier League) to Asante Kotoko on a two-year deal ahead of 2026/27 after a competitive chase involving Hearts of Oak and Ethiopian clubs. Statline at Ethiopia Coffee not found in snippets -> null. DOB, height, wages, market value not found -> null."
+    "notes": "Added specifically to address the GK under-representation in the pool. Ghana international (2022 World Cup squad member); returned from Ethiopia Coffee (Ethiopian Premier League) to Asante Kotoko on a two-year deal ahead of 2026/27 after a competitive chase involving Hearts of Oak and Ethiopian clubs. Statline at Ethiopia Coffee not found in snippets -> null. DOB, height, wages, market value not found -> null. ADDED 2026-12-24: date_of_birth 2002-12-02 (two web sources agree)."
   }
 }

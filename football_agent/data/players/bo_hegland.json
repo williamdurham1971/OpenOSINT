@@ -2,12 +2,16 @@
   "player_id": "bo_hegland",
   "name": "Bo Åsulv Hegland",
   "age": 22,
-  "date_of_birth": null,
-  "nationality": ["NOR"],
+  "date_of_birth": "2004-06-18",
+  "nationality": [
+    "NOR"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Djurgårdens IF",
   "current_club_league": "Allsvenskan",
   "contract_until": 2029,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["no"],
+    "languages": [
+      "no"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,15 @@
     "https://www.fotmob.com/players/1280260/bo-asulv-hegland",
     "https://www.footballtransfers.com/en/players/bo-asulv-hegland/transfer-history",
     "https://www.soccerzz.com/player/bo-asulv-hegland/981284",
-    "https://www.flashscore.com/player/hegland-bo-asluv/t89jeOGq/"
+    "https://www.flashscore.com/player/hegland-bo-asluv/t89jeOGq/",
+    "https://africa.espn.com/football/player/bio/_/id/397300/bo-hegland",
+    "https://www.fotmob.com/players/1280260",
+    "https://www.transfermarkt.co.uk/bo-hegland/profil/spieler/912072",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age (22) and nationality (Norway) confirmed via fotmob; exact date of birth not found in snippets -> null. Transfer history (Moss to Djurgarden, EUR 850k, 8 July 2025) and prior Frigg spell confirmed via footballtransfers.com. 2026 Allsvenskan production (7 goals, 13 assists, 1693 minutes - a notably high assist tally) from fotmob; apps/starts not broken out -> null. Market value EUR 0.783m per fotmob vs an ETV range of EUR 0.8-1.2m noted on the same page - the goals/assists output looks materially ahead of that valuation, worth flagging as a possible undervalued target if the stat line holds up on further verification. Contract through Dec 2029 per fotmob."
+    "notes": "Age (22) and nationality (Norway) confirmed via fotmob; exact date of birth not found in snippets -> null. Transfer history (Moss to Djurgarden, EUR 850k, 8 July 2025) and prior Frigg spell confirmed via footballtransfers.com. 2026 Allsvenskan production (7 goals, 13 assists, 1693 minutes - a notably high assist tally) from fotmob; apps/starts not broken out -> null. Market value EUR 0.783m per fotmob vs an ETV range of EUR 0.8-1.2m noted on the same page - the goals/assists output looks materially ahead of that valuation, worth flagging as a possible undervalued target if the stat line holds up on further verification. Contract through Dec 2029 per fotmob. ADDED 2026-12-24: date_of_birth 2004-06-18 (two web sources agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled preferred_foot, height_cm."
   }
 }

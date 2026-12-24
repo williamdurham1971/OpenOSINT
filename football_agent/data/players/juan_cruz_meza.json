@@ -1,8 +1,8 @@
 {
   "player_id": "juan_cruz_meza",
   "name": "Juan Cruz Meza",
-  "age": 19,
-  "date_of_birth": null,
+  "age": 18,
+  "date_of_birth": "2008-03-14",
   "nationality": [
     "ARG"
   ],
@@ -11,11 +11,11 @@
     "CM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "CA River Plate",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": 10,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 30,
@@ -72,11 +72,14 @@
   "sources": [
     "https://lapaginamillonaria.com/mercado-de-pases/borussia-dortmund-sigue-de-cerca-a-juan-cruz-meza-y-en-river-estan-atentos-hasta-cuando-tiene-contrato-y-su-clausula-de-salida",
     "https://www.fotmob.com/players/1783664/juan-meza",
-    "https://es.soccerway.com/jugador/meza-juan/t2KppJtP"
+    "https://es.soccerway.com/jugador/meza-juan/t2KppJtP",
+    "https://canchallena.lanacion.com.ar/jugador/juan-meza-22a3thxdgda3dcwwxgbmmcv10/",
+    "https://www.transfermarkt.co.uk/juan-cruz-meza/profil/spieler/1231221",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "First pro contract to 31 Dec 2026 with EUR 30m clause (rising to 35m in last 10 days of Argentine window) per La Página Millonaria; a renewal may have been agreed since - unverified. Played Copa Sudamericana and Liga Profesional minutes in 2026; totals null. DOB, age (approx 19) not confirmed. Fee is researcher's estimate given expiring contract."
+    "notes": "First pro contract to 31 Dec 2026 with EUR 30m clause (rising to 35m in last 10 days of Argentine window) per La Página Millonaria; a renewal may have been agreed since - unverified. Played Copa Sudamericana and Liga Profesional minutes in 2026; totals null. DOB, age (approx 19) not confirmed. Fee is researcher's estimate given expiring contract. ADDED 2026-12-24: date_of_birth 2008-03-14 (Transfermarkt and an independent source agree); age 19 -> 18 as of 2026-09-08. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-22)."
   }
 }
