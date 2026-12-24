@@ -65,7 +65,88 @@ def cmd_live_eval(args) -> int:
     return 0
 
 
+def _line(r) -> str:
+    h, a, fc = r["home"], r["away"], r["forecast"]
+    clock = f"{r['minute']:.0f}" + (f"+{r['extra']:.0f}" if r["extra"] else "") + "'"
+    head = f"{clock:>6} {r['status']:3} {h['name']} {h['goals']}-{a['goals']} {a['name']}"
+    if not fc:
+        return head + f"  ({r['why_no_forecast']})"
+    p, n = fc["result"], fc["goal_next"]
+    out = [head + f"  | 1 %{p['home'] * 100:.0f}  X %{p['draw'] * 100:.0f}  2 %{p['away'] * 100:.0f}"
+           f"  | 10 dk içinde gol %{n['any'] * 100:.0f} (ev %{n['home'] * 100:.0f}, dep %{n['away'] * 100:.0f})"]
+    for t in (h, a):
+        out += [f"         {t['name']}: {x['title']}. {x['text']}" for x in t["facts"]]
+        for o in t["off"][:2]:
+            on = ", ".join(c["name"] for c in o["in"][:2]) or "uygun yedek yok"
+            out.append(f"         {t['name']}: {o['name']} ({', '.join(o['why'])}; benzer durumda çıkma oranı %{o['p'] * 100:.0f}) → {on}")
+    return "\n".join(out)
+
+
+def cmd_live_now(args) -> int:
+    from ..providers.base import ProviderError
+    from .watch import LiveWatch
+
+    if args.action == "panel":
+        from .now_panel import build_replay
+
+        out = build_replay(args.match or DEMO_MATCHES, Path(args.out))
+        print(f"wrote {out} ({out.stat().st_size // 1024} KB)\n{sb.ATTRIBUTION}")
+        return 0
+    if args.action == "replay":
+        from .now_replay import frames, load
+
+        for i, r in enumerate(frames(load((args.match or DEMO_MATCHES)[0]))):
+            if i % args.every == 0 or r["status"] in ("HT", "FT"):
+                print(_line(r))
+        print(sb.ATTRIBUTION)
+        return 0
+    try:
+        from ..loader import load_clubs
+
+        w = LiveWatch(budget=args.budget, clubs=load_clubs())
+        if args.action == "list":
+            for f in w.fixtures():
+                print(f"{f['fixture']:>9}  {f['minute'] or 0:>3}'  {f['home']} {f['score'][0]}-{f['score'][1]} {f['away']}  ({f['country']}, {f['league']})")
+        elif args.fixture is None:
+            print("--fixture is required (see: live-now list)")
+            return 2
+        else:
+            print("stopped:", w.run(args.fixture, lambda r: print(_line(r), flush=True)))
+        print(f"requests used: {w.spent}, left today: {w.client.daily_remaining}")
+    except ProviderError as exc:
+        print(f"stopped, not retrying: {exc}")
+        return 1
+    return 0
+
+
+def cmd_goal_fit(args) -> int:
+    from .goal_fit import run
+
+    r = run(write=not args.no_write)
+    for k in ("leave_one_league_out", "tournaments_2018_2024"):
+        print(k, r[k]["matches"], "matches")
+        for v, m in r[k]["models"].items():
+            print(f"  {v:6} next goal {m['next_any']} (AUC {m['auc_next_any']})  team {m['next_team']}  result {m['result']}")
+    return 0
+
+
+# World Cup 2022 final, Euro 2024 final, Euro 2024 Austria-Türkiye: none of them was used in the goal fit
+DEMO_MATCHES = [3869685, 3943043, 3941022]
+
+
 def register(subparsers) -> None:
+    s = subparsers.add_parser("live-now", help="live goal forecast and substitution candidates")
+    s.add_argument("action", choices=["list", "watch", "replay", "panel"],
+                   help="list/watch: API-Football (needs a key); replay/panel: recorded StatsBomb matches")
+    s.add_argument("--fixture", type=int, help="API-Football fixture id (watch)")
+    s.add_argument("--budget", type=int, default=80, help="most requests this run may use")
+    s.add_argument("--match", type=int, action="append", help="StatsBomb match id (replay, panel; repeatable)")
+    s.add_argument("--every", type=int, default=5, help="replay: print every N minutes")
+    s.add_argument("--out", default="football_agent/reports/live_match.html")
+    s.set_defaults(fn=cmd_live_now)
+    s = subparsers.add_parser("goal-fit", help="refit and test the goal model (run with: uv run --with numpy)")
+    s.add_argument("--no-write", action="store_true")
+    s.set_defaults(fn=cmd_goal_fit)
     s = subparsers.add_parser("live-real", help="replay a real StatsBomb open-data match through the coach panel")
     s.add_argument("action", choices=["list", "play"])
     s.add_argument("match_id", nargs="?", type=int)

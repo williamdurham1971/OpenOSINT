@@ -3,6 +3,9 @@
 * GET  /live/matches                       → available club pairs (from the dossier set)
 * GET  /live/{home}/{away}/timeline        → full precomputed timeline (simulated feed)
 * GET  /live/{home}/{away}/stream          → Server-Sent Events, one frame per simulated minute
+* GET  /live/now                          → real matches in play (API-Football)
+* GET  /live/now/{fixture}                → forecast, facts and substitution candidates for one match
+* GET  /live/panel?fixture=ID             → the "Canlı Maç" page following that match
 * POST /live/{home}/{away}/events          → push real events (adapter for a licensed feed);
                                              returns current insights + bench recommendations
 """
@@ -14,8 +17,10 @@ import json
 from typing import Any, Optional
 
 from fastapi import APIRouter, HTTPException
+from fastapi.responses import HTMLResponse
 from sse_starlette.sse import EventSourceResponse
 
+from ..providers.base import ProviderError, ProviderNotConfigured
 from .analyzer import analyze
 from .bench import recommend_substitutions
 from .models import Event, MatchState
@@ -29,6 +34,50 @@ def _engine():
     from ..api import engine
 
     return engine()
+
+
+_WATCH: dict[str, Any] = {}
+
+
+def _watch():
+    """One shared watcher, so several open pages never cost more than one request a minute."""
+    from .watch import LiveWatch
+
+    if "w" not in _WATCH:
+        try:
+            _WATCH["w"] = LiveWatch(clubs=_engine().clubs)
+        except ProviderNotConfigured as exc:
+            raise HTTPException(503, str(exc)) from None
+    if _WATCH.get("stopped"):
+        raise HTTPException(503, f"stopped after an API error: {_WATCH['stopped']}")
+    return _WATCH["w"]
+
+
+def _ask(fn, *args):
+    try:
+        return fn(*args)
+    except ProviderError as exc:  # do not keep calling an API that has refused us
+        _WATCH["stopped"] = str(exc)
+        raise HTTPException(502, str(exc)) from None
+
+
+@router.get("/now")
+def now_list() -> list[dict[str, Any]]:
+    return _ask(_watch().fixtures)
+
+
+@router.get("/now/{fixture}")
+def now_one(fixture: int) -> dict[str, Any]:
+    w = _watch()
+    rep = _ask(w.poll, fixture)
+    return {"now": rep, "frames": w.track(fixture)}
+
+
+@router.get("/panel", response_class=HTMLResponse)
+def panel(fixture: int) -> str:
+    from .now_panel import page
+
+    return page({"mode": "live", "fixture": fixture})
 
 
 def _clubs(home: str, away: str):

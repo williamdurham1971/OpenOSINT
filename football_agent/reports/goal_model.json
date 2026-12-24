@@ -1,0 +1,1135 @@
+{
+ "fitted_on": "2026-12-24",
+ "source": "StatsBomb Open Data (https://github.com/statsbomb/open-data)",
+ "licence": "Research only. The StatsBomb Public Data User Agreement, clause 1.2.2, forbids commercial use of the data and of any analysis derived from it. Refit on licensed data before any commercial use.",
+ "training": {
+  "Premier League": 380,
+  "La Liga": 380,
+  "Serie A": 380,
+  "Ligue 1": 377
+ },
+ "tournaments": {
+  "World Cup 2018": 64,
+  "Euro 2020": 51,
+  "World Cup 2022": 64,
+  "AFCON 2023": 52,
+  "Euro 2024": 51,
+  "Copa America 2024": 32
+ },
+ "largest_gap_live_vs_tested": 5e-05,
+ "leave_one_league_out": {
+  "matches": 1517,
+  "goal_next_rate": 0.2338,
+  "models": {
+   "clock": {
+    "next_any": 0.54023,
+    "next_team": 0.36912,
+    "result": 0.77737,
+    "auc_next_any": 0.5526,
+    "auc_next_team": 0.5672,
+    "result_hit_at_ht": 0.5966,
+    "calibration_next_any": [
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 1897,
+      "predicted": 0.128,
+      "observed": 0.141
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 3414,
+      "predicted": 0.174,
+      "observed": 0.183
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 16307,
+      "predicted": 0.23,
+      "observed": 0.236
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 8722,
+      "predicted": 0.265,
+      "observed": 0.269
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 4249,
+      "predicted": 0.034,
+      "observed": 0.023
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 2959,
+      "predicted": 0.155,
+      "observed": 0.135
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 1603,
+      "predicted": 0.255,
+      "observed": 0.227
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 3636,
+      "predicted": 0.364,
+      "observed": 0.35
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 8889,
+      "predicted": 0.439,
+      "observed": 0.427
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 4099,
+      "predicted": 0.746,
+      "observed": 0.735
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 1066,
+      "predicted": 0.834,
+      "observed": 0.838
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 3839,
+      "predicted": 0.963,
+      "observed": 0.957
+     }
+    ]
+   },
+   "base": {
+    "next_any": 0.53891,
+    "next_team": 0.36383,
+    "result": 0.75086,
+    "auc_next_any": 0.564,
+    "auc_next_team": 0.6069,
+    "result_hit_at_ht": 0.6229,
+    "vs": "clock",
+    "gain_next_any": [
+     0.00132,
+     -6e-05,
+     0.00275
+    ],
+    "gain_next_team": [
+     0.00529,
+     0.00405,
+     0.00664
+    ],
+    "gain_result": [
+     0.02652,
+     0.01836,
+     0.03466
+    ],
+    "calibration_next_any": [
+     {
+      "from": 0,
+      "to": 0.1,
+      "n": 177,
+      "predicted": 0.093,
+      "observed": 0.119
+     },
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 2084,
+      "predicted": 0.128,
+      "observed": 0.142
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 6082,
+      "predicted": 0.18,
+      "observed": 0.201
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 12879,
+      "predicted": 0.225,
+      "observed": 0.233
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 7318,
+      "predicted": 0.27,
+      "observed": 0.271
+     },
+     {
+      "from": 0.3,
+      "to": 0.35,
+      "n": 1504,
+      "predicted": 0.317,
+      "observed": 0.299
+     },
+     {
+      "from": 0.35,
+      "to": 0.4,
+      "n": 214,
+      "predicted": 0.368,
+      "observed": 0.379
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 67,
+      "predicted": 0.432,
+      "observed": 0.478
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 5097,
+      "predicted": 0.034,
+      "observed": 0.034
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 2748,
+      "predicted": 0.148,
+      "observed": 0.138
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 3166,
+      "predicted": 0.255,
+      "observed": 0.259
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 4830,
+      "predicted": 0.35,
+      "observed": 0.363
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 3571,
+      "predicted": 0.444,
+      "observed": 0.442
+     },
+     {
+      "from": 0.5,
+      "to": 0.6,
+      "n": 1555,
+      "predicted": 0.544,
+      "observed": 0.561
+     },
+     {
+      "from": 0.6,
+      "to": 0.7,
+      "n": 1290,
+      "predicted": 0.654,
+      "observed": 0.694
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 2213,
+      "predicted": 0.752,
+      "observed": 0.718
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 2056,
+      "predicted": 0.846,
+      "observed": 0.86
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 3814,
+      "predicted": 0.97,
+      "observed": 0.963
+     }
+    ]
+   },
+   "shots": {
+    "next_any": 0.53853,
+    "next_team": 0.36335,
+    "result": 0.7487,
+    "auc_next_any": 0.5651,
+    "auc_next_team": 0.6103,
+    "result_hit_at_ht": 0.6289,
+    "vs": "base",
+    "gain_next_any": [
+     0.00038,
+     0.0,
+     0.00078
+    ],
+    "gain_next_team": [
+     0.00049,
+     0.00014,
+     0.00086
+    ],
+    "gain_result": [
+     0.00216,
+     -3e-05,
+     0.00437
+    ],
+    "calibration_next_any": [
+     {
+      "from": 0,
+      "to": 0.1,
+      "n": 181,
+      "predicted": 0.092,
+      "observed": 0.11
+     },
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 2088,
+      "predicted": 0.128,
+      "observed": 0.136
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 6234,
+      "predicted": 0.18,
+      "observed": 0.201
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 12500,
+      "predicted": 0.225,
+      "observed": 0.234
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 7331,
+      "predicted": 0.27,
+      "observed": 0.266
+     },
+     {
+      "from": 0.3,
+      "to": 0.35,
+      "n": 1605,
+      "predicted": 0.318,
+      "observed": 0.303
+     },
+     {
+      "from": 0.35,
+      "to": 0.4,
+      "n": 295,
+      "predicted": 0.367,
+      "observed": 0.383
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 83,
+      "predicted": 0.435,
+      "observed": 0.446
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 5113,
+      "predicted": 0.034,
+      "observed": 0.035
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 2768,
+      "predicted": 0.148,
+      "observed": 0.128
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 3242,
+      "predicted": 0.254,
+      "observed": 0.254
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 4695,
+      "predicted": 0.351,
+      "observed": 0.368
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 3509,
+      "predicted": 0.445,
+      "observed": 0.448
+     },
+     {
+      "from": 0.5,
+      "to": 0.6,
+      "n": 1632,
+      "predicted": 0.544,
+      "observed": 0.566
+     },
+     {
+      "from": 0.6,
+      "to": 0.7,
+      "n": 1302,
+      "predicted": 0.652,
+      "observed": 0.677
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 2119,
+      "predicted": 0.752,
+      "observed": 0.727
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 2094,
+      "predicted": 0.848,
+      "observed": 0.852
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 3866,
+      "predicted": 0.97,
+      "observed": 0.962
+     }
+    ]
+   },
+   "xg": {
+    "next_any": 0.53866,
+    "next_team": 0.36333,
+    "result": 0.75035,
+    "auc_next_any": 0.5655,
+    "auc_next_team": 0.6105,
+    "result_hit_at_ht": 0.6295,
+    "vs": "base",
+    "gain_next_any": [
+     0.00025,
+     -3e-05,
+     0.00054
+    ],
+    "gain_next_team": [
+     0.0005,
+     0.00021,
+     0.00079
+    ],
+    "gain_result": [
+     0.0005,
+     -0.0012,
+     0.00219
+    ],
+    "calibration_next_any": [
+     {
+      "from": 0,
+      "to": 0.1,
+      "n": 174,
+      "predicted": 0.092,
+      "observed": 0.126
+     },
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 2107,
+      "predicted": 0.128,
+      "observed": 0.14
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 6201,
+      "predicted": 0.18,
+      "observed": 0.2
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 12644,
+      "predicted": 0.225,
+      "observed": 0.235
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 7229,
+      "predicted": 0.27,
+      "observed": 0.264
+     },
+     {
+      "from": 0.3,
+      "to": 0.35,
+      "n": 1576,
+      "predicted": 0.318,
+      "observed": 0.31
+     },
+     {
+      "from": 0.35,
+      "to": 0.4,
+      "n": 299,
+      "predicted": 0.368,
+      "observed": 0.355
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 90,
+      "predicted": 0.435,
+      "observed": 0.478
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 5204,
+      "predicted": 0.033,
+      "observed": 0.034
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 2722,
+      "predicted": 0.148,
+      "observed": 0.131
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 3166,
+      "predicted": 0.255,
+      "observed": 0.264
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 4751,
+      "predicted": 0.35,
+      "observed": 0.369
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 3590,
+      "predicted": 0.444,
+      "observed": 0.444
+     },
+     {
+      "from": 0.5,
+      "to": 0.6,
+      "n": 1527,
+      "predicted": 0.544,
+      "observed": 0.559
+     },
+     {
+      "from": 0.6,
+      "to": 0.7,
+      "n": 1207,
+      "predicted": 0.654,
+      "observed": 0.68
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 2080,
+      "predicted": 0.754,
+      "observed": 0.721
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 2183,
+      "predicted": 0.847,
+      "observed": 0.848
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 3910,
+      "predicted": 0.971,
+      "observed": 0.96
+     }
+    ]
+   }
+  }
+ },
+ "tournaments_2018_2024": {
+  "matches": 314,
+  "goal_next_rate": 0.2194,
+  "models": {
+   "clock": {
+    "next_any": 0.52442,
+    "next_team": 0.35363,
+    "result": 0.83342,
+    "auc_next_any": 0.5505,
+    "auc_next_team": 0.5465,
+    "result_hit_at_ht": 0.5637,
+    "calibration_next_any": [
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 116,
+      "predicted": 0.149,
+      "observed": 0.216
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 3024,
+      "predicted": 0.188,
+      "observed": 0.185
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 2826,
+      "predicted": 0.223,
+      "observed": 0.246
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 314,
+      "predicted": 0.26,
+      "observed": 0.312
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 1092,
+      "predicted": 0.041,
+      "observed": 0.03
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 579,
+      "predicted": 0.144,
+      "observed": 0.149
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 627,
+      "predicted": 0.26,
+      "observed": 0.223
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 2356,
+      "predicted": 0.339,
+      "observed": 0.354
+     },
+     {
+      "from": 0.6,
+      "to": 0.7,
+      "n": 523,
+      "predicted": 0.673,
+      "observed": 0.644
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 353,
+      "predicted": 0.743,
+      "observed": 0.779
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 230,
+      "predicted": 0.846,
+      "observed": 0.835
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 520,
+      "predicted": 0.968,
+      "observed": 0.965
+     }
+    ]
+   },
+   "base": {
+    "next_any": 0.52366,
+    "next_team": 0.35267,
+    "result": 0.82846,
+    "auc_next_any": 0.5579,
+    "auc_next_team": 0.5596,
+    "result_hit_at_ht": 0.5669,
+    "vs": "clock",
+    "gain_next_any": [
+     0.00076,
+     -0.00028,
+     0.00182
+    ],
+    "gain_next_team": [
+     0.00096,
+     0.00019,
+     0.00183
+    ],
+    "gain_result": [
+     0.00496,
+     -0.00129,
+     0.0117
+    ],
+    "calibration_next_any": [
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 88,
+      "predicted": 0.141,
+      "observed": 0.182
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 2723,
+      "predicted": 0.186,
+      "observed": 0.187
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 3155,
+      "predicted": 0.224,
+      "observed": 0.24
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 303,
+      "predicted": 0.266,
+      "observed": 0.31
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 1097,
+      "predicted": 0.039,
+      "observed": 0.031
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 606,
+      "predicted": 0.136,
+      "observed": 0.142
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 889,
+      "predicted": 0.259,
+      "observed": 0.262
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 2040,
+      "predicted": 0.332,
+      "observed": 0.359
+     },
+     {
+      "from": 0.6,
+      "to": 0.7,
+      "n": 586,
+      "predicted": 0.664,
+      "observed": 0.655
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 325,
+      "predicted": 0.751,
+      "observed": 0.797
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 198,
+      "predicted": 0.857,
+      "observed": 0.859
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 511,
+      "predicted": 0.97,
+      "observed": 0.965
+     }
+    ]
+   },
+   "shots": {
+    "next_any": 0.52359,
+    "next_team": 0.35118,
+    "result": 0.818,
+    "auc_next_any": 0.5575,
+    "auc_next_team": 0.5775,
+    "result_hit_at_ht": 0.5669,
+    "vs": "base",
+    "gain_next_any": [
+     7e-05,
+     -0.00083,
+     0.00099
+    ],
+    "gain_next_team": [
+     0.00148,
+     0.0005,
+     0.00253
+    ],
+    "gain_result": [
+     0.01047,
+     0.00452,
+     0.01666
+    ],
+    "calibration_next_any": [
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 127,
+      "predicted": 0.14,
+      "observed": 0.205
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 2548,
+      "predicted": 0.185,
+      "observed": 0.183
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 3110,
+      "predicted": 0.222,
+      "observed": 0.24
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 485,
+      "predicted": 0.263,
+      "observed": 0.282
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 1141,
+      "predicted": 0.039,
+      "observed": 0.03
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 615,
+      "predicted": 0.143,
+      "observed": 0.135
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 991,
+      "predicted": 0.26,
+      "observed": 0.236
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 1838,
+      "predicted": 0.34,
+      "observed": 0.388
+     },
+     {
+      "from": 0.4,
+      "to": 0.5,
+      "n": 62,
+      "predicted": 0.421,
+      "observed": 0.371
+     },
+     {
+      "from": 0.6,
+      "to": 0.7,
+      "n": 451,
+      "predicted": 0.656,
+      "observed": 0.627
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 415,
+      "predicted": 0.745,
+      "observed": 0.776
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 209,
+      "predicted": 0.852,
+      "observed": 0.866
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 526,
+      "predicted": 0.97,
+      "observed": 0.96
+     }
+    ]
+   },
+   "xg": {
+    "next_any": 0.52336,
+    "next_team": 0.35148,
+    "result": 0.82383,
+    "auc_next_any": 0.5583,
+    "auc_next_team": 0.5748,
+    "result_hit_at_ht": 0.5669,
+    "vs": "base",
+    "gain_next_any": [
+     0.0003,
+     -0.00022,
+     0.00082
+    ],
+    "gain_next_team": [
+     0.00119,
+     0.00039,
+     0.00201
+    ],
+    "gain_result": [
+     0.00463,
+     0.0003,
+     0.00909
+    ],
+    "calibration_next_any": [
+     {
+      "from": 0.1,
+      "to": 0.15,
+      "n": 113,
+      "predicted": 0.141,
+      "observed": 0.212
+     },
+     {
+      "from": 0.15,
+      "to": 0.2,
+      "n": 2734,
+      "predicted": 0.185,
+      "observed": 0.184
+     },
+     {
+      "from": 0.2,
+      "to": 0.25,
+      "n": 2953,
+      "predicted": 0.223,
+      "observed": 0.242
+     },
+     {
+      "from": 0.25,
+      "to": 0.3,
+      "n": 472,
+      "predicted": 0.263,
+      "observed": 0.28
+     }
+    ],
+    "calibration_home_win": [
+     {
+      "from": 0.0,
+      "to": 0.1,
+      "n": 1169,
+      "predicted": 0.04,
+      "observed": 0.036
+     },
+     {
+      "from": 0.1,
+      "to": 0.2,
+      "n": 586,
+      "predicted": 0.143,
+      "observed": 0.137
+     },
+     {
+      "from": 0.2,
+      "to": 0.3,
+      "n": 983,
+      "predicted": 0.261,
+      "observed": 0.252
+     },
+     {
+      "from": 0.3,
+      "to": 0.4,
+      "n": 1894,
+      "predicted": 0.336,
+      "observed": 0.378
+     },
+     {
+      "from": 0.6,
+      "to": 0.7,
+      "n": 459,
+      "predicted": 0.663,
+      "observed": 0.638
+     },
+     {
+      "from": 0.7,
+      "to": 0.8,
+      "n": 421,
+      "predicted": 0.742,
+      "observed": 0.774
+     },
+     {
+      "from": 0.8,
+      "to": 0.9,
+      "n": 207,
+      "predicted": 0.853,
+      "observed": 0.845
+     },
+     {
+      "from": 0.9,
+      "to": 1.001,
+      "n": 532,
+      "predicted": 0.97,
+      "observed": 0.962
+     }
+    ]
+   }
+  }
+ },
+ "tournaments_without_stoppage_correction": {
+  "clock": {
+   "next_any": 0.52713,
+   "next_team": 0.35496,
+   "result": 0.83484
+  },
+  "base": {
+   "next_any": 0.52634,
+   "next_team": 0.35399,
+   "result": 0.83088
+  },
+  "shots": {
+   "next_any": 0.52632,
+   "next_team": 0.35254,
+   "result": 0.82062
+  },
+  "xg": {
+   "next_any": 0.52607,
+   "next_team": 0.35282,
+   "result": 0.82653
+  }
+ },
+ "stoppage": {
+  "trained": [
+   1.332,
+   3.825
+  ],
+  "expected": [
+   2.983,
+   5.864
+  ],
+  "note": "minutes per half; expected = average of the six tournaments 2018-2024"
+ },
+ "substitution": {
+  "tournaments": {
+   "Euro 2020": 51,
+   "World Cup 2022": 64,
+   "AFCON 2023": 52,
+   "Euro 2024": 51,
+   "Copa America 2024": 32
+  },
+  "player_moments": 44546,
+  "base_rate": 0.1233,
+  "auc": 0.797,
+  "auc_time_and_line_only": 0.7025,
+  "top3_hit_rate": 0.2441,
+  "random_player_rate": 0.1234,
+  "calibration": [
+   {
+    "from": 0,
+    "to": 0.05,
+    "n": 15956,
+    "predicted": 0.019,
+    "observed": 0.021
+   },
+   {
+    "from": 0.05,
+    "to": 0.1,
+    "n": 9492,
+    "predicted": 0.073,
+    "observed": 0.071
+   },
+   {
+    "from": 0.1,
+    "to": 0.15,
+    "n": 4689,
+    "predicted": 0.124,
+    "observed": 0.119
+   },
+   {
+    "from": 0.15,
+    "to": 0.2,
+    "n": 3937,
+    "predicted": 0.173,
+    "observed": 0.159
+   },
+   {
+    "from": 0.2,
+    "to": 0.25,
+    "n": 2944,
+    "predicted": 0.224,
+    "observed": 0.231
+   },
+   {
+    "from": 0.25,
+    "to": 0.3,
+    "n": 2734,
+    "predicted": 0.273,
+    "observed": 0.275
+   },
+   {
+    "from": 0.3,
+    "to": 0.4,
+    "n": 3311,
+    "predicted": 0.35,
+    "observed": 0.355
+   },
+   {
+    "from": 0.4,
+    "to": 0.6,
+    "n": 1440,
+    "predicted": 0.46,
+    "observed": 0.467
+   }
+  ]
+ }
+}

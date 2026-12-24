@@ -175,6 +175,18 @@ Aşağıdaki modüller `python -m football_agent <komut>` ve FastAPI (`python -m
   diğerleri ayırt edilemiyor. Event verisinde sprint/fiziksel veri yok (yorgunluk vekil ölçü). Kayıttan oynatmada
   yedek pozisyonları geleceği sızdırır. Örnek panel maçı (WC 2022 finali) değerlendirme setinin içindedir.
 
+### Canlı maç: gol tahmini ve değişiklik adayları (`live/goals.py`, `live/now.py`, `live/watch.py`)
+- `live-now panel --out canli.html` (kayıttan üç gerçek maç), `live-now replay --match ID`, `live-now list`,
+  `live-now watch --fixture ID --budget 80` (API-Football anahtarı ister); sunucuda `/live/panel?fixture=ID`.
+- Model: dakika, skor, ev sahibi, takım gücü, kırmızı kart ve şutlara bağlı gol hızı. 4 ligin 2015/16 sezonuyla
+  (1.517 maç) eğitildi, 314 turnuva maçında (2018–2024) sınandı (`reports/goal_model.json`, `goal-fit`).
+- **Sonuç:** kazanma olasılıkları gerçekleşen oranlara yakın. "10 dakikada gol" ayırma gücü (AUC) 0,56: gol anı
+  neredeyse tahmin edilemiyor. Şut verisi sonuç tahminini küçük ama ölçülebilir biçimde iyileştiriyor.
+- **Değişiklik adayları** teknik direktörlerin alışkanlığını gösterir (AUC 0,80; ilk üç aday 15 dk içinde %24 çıktı,
+  rastgele %12), hamlenin işe yarayacağını değil. Oyuncu kalitesi hesaba katılmaz.
+- Takip dakikada en fazla bir istek atar, bütçeyi aşmaz ve ilk API hatasında durur.
+- **Yalnızca araştırma:** StatsBomb sözleşmesi (madde 1.2.2) bu veriden türetilen analizin ticari kullanımını yasaklar.
+
 ## Hızlı başlangıç
 
 ```bash
