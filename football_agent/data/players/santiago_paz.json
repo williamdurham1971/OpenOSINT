@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Club Always Ready",
-  "current_club_league": "División Profesional Boliviana",
+  "current_club": null,
+  "current_club_league": null,
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": null,
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "División Profesional Boliviana (GV San José, 2025)",
     "apps": 3,
@@ -41,7 +41,7 @@
       "goalkeeper, full name Santiago Paz Encinas",
       "began in Club Bolívar's youth divisions at age 14",
       "professional debut 17 Dec (2025) in a 6-0 win over Blooming, with GV San José (3 official appearances in 2025)",
-      "signed by Always Ready for the 2026 season as backup to experienced Venezuelan no. 1 Alaín Baroja"
+      "Always Ready announced him for 2026, but the deal fell through in January 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -73,11 +73,16 @@
     "https://www.atb.com.bo/2026/01/01/always-suma-al-arquero-santiago-paz-hermano-del-presidente-de-bolivia/",
     "https://eju.tv/2026/01/always-ready-suma-al-arquero-santiago-paz-hermano-del-presidente-de-bolivia/",
     "https://us.soccerway.com/player/paz-santiago/thgsG57j/",
-    "https://www.espn.co.uk/football/player/bio/_/id/233906/santiago-paz"
+    "https://www.espn.co.uk/football/player/bio/_/id/233906/santiago-paz",
+    "https://larazon.bo/marcas/2026/01/15/el-arquero-paz-con-futuro-incierto-descarto-a-always-y-gv-san-jose/",
+    "https://futbol.unitel.bo/futbol/tras-haber-sido-anunciado-en-always-hermano-del-presidente-paz-renueva-con-gv-san-jose-CE18942404",
+    "https://www.worldfootball.net/person/pe1424123/santiago-paz/",
+    "https://us.soccerway.com/player/paz-santiago/thgsG57j/transfers",
+    "https://www.bolivia.com/futbol/liga-boliviana/santiago-paz-hermano-del-presidente-renovo-con-gv-san-jose-558838"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- exceptionally well-corroborated across at least seven independent Bolivian news outlets (El Deber, El País, ATB, eju.tv, Late!, Tarija200, Neureal) plus El Diario (Ecuador), all reporting the same facts: 21-year-old goalkeeper, brother of Bolivian President Rodrigo Paz Pereira, began at Bolívar's academy age 14, 3 apps at GV San José in 2025, signed by Always Ready for 2026 as backup goalkeeper behind Alaín Baroja. Off-pitch political-family content is public record central to why this transfer was newsworthy at all, not speculative. DOB, height, preferred foot, current 2026 minutes/apps at Always Ready, contract and market value not found in search snippets -> null. ADDED 2026-12-24: date_of_birth 2004-03-22 (two web sources agree); age 21 -> 22 as of 2026-09-27."
+    "notes": "Real, currently active player -- exceptionally well-corroborated across at least seven independent Bolivian news outlets (El Deber, El País, ATB, eju.tv, Late!, Tarija200, Neureal) plus El Diario (Ecuador), all reporting the same facts: 21-year-old goalkeeper, brother of Bolivian President Rodrigo Paz Pereira, began at Bolívar's academy age 14, 3 apps at GV San José in 2025, signed by Always Ready for 2026 as backup goalkeeper behind Alaín Baroja. Off-pitch political-family content is public record central to why this transfer was newsworthy at all, not speculative. DOB, height, preferred foot, current 2026 minutes/apps at Always Ready, contract and market value not found in search snippets -> null. ADDED 2026-12-24: date_of_birth 2004-03-22 (two web sources agree); age 21 -> 22 as of 2026-09-27. CLUB CHECK 2026-12-24: current_club 'Club Always Ready' -> None; current_club_league 'División Profesional Boliviana' -> None; availability 'open to move' -> None. La Razón (2026-01-15) reports he plays for neither Always Ready nor GV San José; other reports say a San José renewal, worldfootball.net lists ABB from August 2026. Club unresolved, so null."
   }
 }

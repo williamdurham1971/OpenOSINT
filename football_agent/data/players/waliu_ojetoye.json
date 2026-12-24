@@ -12,15 +12,15 @@
   ],
   "preferred_foot": "right",
   "height_cm": 18,
-  "current_club": "FC Sellier & Bellot Vlašim",
-  "current_club_league": "Czech First League",
+  "current_club": "MFK Vítkovice",
+  "current_club_league": null,
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Nigeria Premier Football League",
     "apps": 47,
@@ -43,7 +43,7 @@
       "right-back/midfielder",
       "captained Ikorodu City in the NPFL during 2024/25",
       "loan spell at Hapoel Jerusalem (Israeli Premier League) from July 2025",
-      "first permanent European transfer: Czech side Sellier & Bellot Vlasim, March 2026"
+      "Czech side Sellier & Bellot Vlasim from March 2026, then MFK Vítkovice from July 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -72,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Waliu_Ojetoye",
     "https://www.sports247.ng/former-ikorodu-city-captain-waliu-ojetoye-begins-czech-adventure-with-fc-sellier-bellot-vlasim/",
     "https://www.transfermarkt.co.uk/waliu-ojetoye/profil/spieler/1287392",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://africasoccer.com/?p=571860",
+    "https://www.flashscore.nl/speler/ojetoye-waliu/OMwi4fNo/transfers/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 29 April 2004 per Wikipedia. Captained Ikorodu City (NPFL) 2024/25 season; combined 2024/25-2025/26 totals there were 47 apps, 0 goals (cumulative, not a single-season split, entered under stats_2025_26 as best available aggregate). Loaned to Hapoel Jerusalem (Israeli Premier League) from July 2025 with an option to buy; completed his first permanent European transfer to Czech side FC Sellier & Bellot Vlasim in March 2026. current_club set to Vlasim per the confirmed permanent move; Czech-league-specific stats not found in accessible snippets. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "DOB 29 April 2004 per Wikipedia. Captained Ikorodu City (NPFL) 2024/25 season; combined 2024/25-2025/26 totals there were 47 apps, 0 goals (cumulative, not a single-season split, entered under stats_2025_26 as best available aggregate). Loaned to Hapoel Jerusalem (Israeli Premier League) from July 2025 with an option to buy; completed his first permanent European transfer to Czech side FC Sellier & Bellot Vlasim in March 2026. current_club set to Vlasim per the confirmed permanent move; Czech-league-specific stats not found in accessible snippets. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: current_club 'FC Sellier & Bellot Vlašim' -> 'MFK Vítkovice'; current_club_league 'Czech First League' -> None; availability 'open to move' -> None. Move reported 2026-07-25 (transfer). Vítkovice's division was not confirmed, so the league is null."
   }
 }

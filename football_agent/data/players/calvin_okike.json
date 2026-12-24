@@ -3,13 +3,17 @@
   "name": "Calvin Okike",
   "age": 18,
   "date_of_birth": "2007-10-10",
-  "nationality": ["NGA"],
+  "nationality": [
+    "NGA"
+  ],
   "position": "CB",
-  "secondary_positions": ["LB"],
+  "secondary_positions": [
+    "LB"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Hull City",
-  "current_club_league": "EFL Championship",
+  "current_club": "Greenock Morton (on loan from Hull City)",
+  "current_club_league": "Scottish Championship",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
@@ -39,7 +43,7 @@
       "versatile academy defender, can play left-back or centre-back",
       "Hull City academy player of the year for 2025/26",
       "gained senior experience via a loan spell at Hartlepool United (National League) in 2025/26",
-      "primarily featured for Hull City U21s in the Professional Development League"
+      "featured for Hull City U21s before joining Greenock Morton on loan for 2026/27"
     ],
     "best_system": [],
     "weak_in": []
@@ -65,11 +69,14 @@
   "sources": [
     "https://www.soccerway.com/player/okike-calvin/W4Iead86/",
     "https://www.espn.com/soccer/player/_/id/414335/calvin-okike",
-    "https://www.besoccer.com/player/calvin-okike-3500129"
+    "https://www.besoccer.com/player/calvin-okike-3500129",
+    "https://gmfc.net/welcome-to-morton-calvin-okike/",
+    "https://www.inverclydenow.com/morton-add-young-defender-to-squad/",
+    "https://www.flashscore.co.uk/player/okike-calvin/W4Iead86/"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Academy-level Nigerian prospect at Hull City (Championship), named the club's academy player of the year for 2025/26; senior experience limited to a loan spell at Hartlepool United (National League, England's 5th tier); exact appearance/statline figures for that loan not found in snippets -> null. Included as a long-term development watchlist entry rather than a near-term transfer target given his very early career stage. Height, foot (secondary position LB inferred from reporting that he 'can operate at left-back or centre-back'), wages, market value not found -> null. Hull City is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Academy-level Nigerian prospect at Hull City (Championship), named the club's academy player of the year for 2025/26; senior experience limited to a loan spell at Hartlepool United (National League, England's 5th tier); exact appearance/statline figures for that loan not found in snippets -> null. Included as a long-term development watchlist entry rather than a near-term transfer target given his very early career stage. Height, foot (secondary position LB inferred from reporting that he 'can operate at left-back or centre-back'), wages, market value not found -> null. Hull City is not one of the 36 UCL 2026/27 pilot clubs. CLUB CHECK 2026-12-24: current_club 'Hull City' -> 'Greenock Morton (on loan from Hull City)'; current_club_league 'EFL Championship' -> 'Scottish Championship'. Move reported 2026-09-03 (loan)."
   }
 }

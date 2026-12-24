@@ -12,15 +12,15 @@
   ],
   "preferred_foot": "right",
   "height_cm": 172,
-  "current_club": "Universidad de Chile",
-  "current_club_league": "Chilean Primera División",
-  "contract_until": null,
+  "current_club": "AIK",
+  "current_club_league": "Allsvenskan",
+  "contract_until": 2030,
   "market_value_eur_m": 2.5,
-  "estimated_fee_eur_m": 6,
+  "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Chilean Primera División",
     "apps": null,
@@ -42,7 +42,8 @@
     "tags": [
       "attacking midfielder/second striker",
       "full Chile youth pathway (U17-U23 and senior caps)",
-      "previously productive creative player (8 goal contributions in an earlier campaign per separate season snippet)"
+      "previously productive creative player (8 goal contributions in an earlier campaign per separate season snippet)",
+      "joined AIK (Sweden) from Universidad de Chile in August 2026 for a reported EUR 2.1m"
     ],
     "best_system": [],
     "weak_in": [
@@ -69,11 +70,14 @@
   "sources": [
     "https://www.fotmob.com/players/1278686/lucas-assadi",
     "https://www.transfermarkt.co.uk/lucas-assadi/profil/spieler/718213",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.emol.com/noticias/Deportes/2026/08/27/1209743/assadi-aik-despedida-u.html",
+    "https://redgol.cl/udechile/bienvenido-lucas-aik-de-suecia-presente-da-forma-oficial-a-assadi-como-refuerzo",
+    "https://www.emol.com/noticias/Deportes/2026/12/03/1218948/lucas-assadi-suecia.html"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very low sourced minutes (89) for the most recent season snippet found conflicts with his reputation as a key creative player (an earlier, undated snippet had him with 8 goal contributions) - reason for the discrepancy (injury, rotation, data lag) could not be verified, so both figures are reported transparently rather than reconciled. Contract and market value not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-08)."
+    "notes": "Very low sourced minutes (89) for the most recent season snippet found conflicts with his reputation as a key creative player (an earlier, undated snippet had him with 8 goal contributions) - reason for the discrepancy (injury, rotation, data lag) could not be verified, so both figures are reported transparently rather than reconciled. Contract and market value not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-08). CLUB CHECK 2026-12-24: current_club 'Universidad de Chile' -> 'AIK'; current_club_league 'Chilean Primera División' -> 'Allsvenskan'; contract_until None -> 2030; availability 'open to move' -> None; estimated_fee_eur_m 6 -> None. Move reported 2026-08-27 (transfer)."
   }
 }

@@ -3,14 +3,16 @@
   "name": "Oliver Jordan Hagen",
   "age": 20,
   "date_of_birth": "2006-06-09",
-  "nationality": ["NOR"],
+  "nationality": [
+    "NOR"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": 180,
   "current_club": "Hammarby IF",
   "current_club_league": "Allsvenskan",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -42,7 +44,9 @@
       "left-footed forward, yet to score for Hammarby (13 apps, 0 goals since arrival)"
     ],
     "best_system": [],
-    "weak_in": ["no goals yet in new club since March 2026 move - early adaptation phase"]
+    "weak_in": [
+      "no goals yet in new club since March 2026 move - early adaptation phase"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -51,9 +55,17 @@
     "discipline": null,
     "notes": "No public disciplinary or coach-quote record found."
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "rehab setback, out for the rest of the 2026 season (type not stated)",
+      "season": "2026",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
-    "languages": ["no"],
+    "languages": [
+      "no"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +78,14 @@
     "https://en.wikipedia.org/wiki/Oliver_Jordan_Hagen",
     "https://www.sofascore.com/football/player/oliver-jordan-hagen/1467868",
     "https://www.fotmob.com/players/1578134",
-    "https://tribuna.com/en/persons/oliver-jordan-hagen/"
+    "https://tribuna.com/en/persons/oliver-jordan-hagen/",
+    "https://hurbra.se/oliver-jordan-hagen-skada-4-november-2026/",
+    "https://fotbolldirekt.se/?p=426262",
+    "https://www.transferfeed.com/transfers/oliver-jordan-hagen-hammarby-rosenborg/63782538"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, preferred foot, Odd career record (37 apps/6 goals) and transfer terms (EUR 700k, 13 March 2026) confirmed via Wikipedia/fotmob. Hammarby stats since move (13 apps, 0 goals) from Wikipedia/fotmob; minutes/assists not found -> null. Contract length at Hammarby and wage not found -> null."
+    "notes": "DOB, height, preferred foot, Odd career record (37 apps/6 goals) and transfer terms (EUR 700k, 13 March 2026) confirmed via Wikipedia/fotmob. Hammarby stats since move (13 apps, 0 goals) from Wikipedia/fotmob; minutes/assists not found -> null. Contract length at Hammarby and wage not found -> null. CLUB CHECK 2026-12-24: contract_until None -> 2030; injury_history +1."
   }
 }

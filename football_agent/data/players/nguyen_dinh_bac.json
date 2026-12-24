@@ -14,7 +14,7 @@
   "height_cm": 179,
   "current_club": "Cong An Ha Noi",
   "current_club_league": "V.League 1",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -71,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_%C4%90%C3%ACnh_B%E1%BA%AFc",
     "https://www.fotmob.com/players/1545980/bac-dinh-nguyen",
     "https://www.transfermarkt.co.uk/dinh-bac-nguyen/profil/spieler/1032711",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://vtcnews.vn/clb-cong-an-ha-noi-thang-kich-tinh-da-nang-3-2-quang-hai-do-sieu-pham-ar1058908.html",
+    "https://vov.vn/the-thao/chuyen-nhuong-v-league-clb-cahn-lien-tiep-thong-bao-tin-vui-post1317125.vov"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born in Nghe An 19 Aug 2004, released by Song Lam Nghe An's youth academy in 2018 for being undersized (reported at 1.50m at the time), now a winger/forward for Cong An Ha Noi and the Vietnam senior national team per Wikipedia/Fotmob snippets. Current height (post-growth) not found in snippets -> null. No 2025/26 statistics, contract, or market value data surfaced -> null. Included for V.League 1 (Cong An Ha Noi) coverage and a strong, independently verifiable personal story. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "Born in Nghe An 19 Aug 2004, released by Song Lam Nghe An's youth academy in 2018 for being undersized (reported at 1.50m at the time), now a winger/forward for Cong An Ha Noi and the Vietnam senior national team per Wikipedia/Fotmob snippets. Current height (post-growth) not found in snippets -> null. No 2025/26 statistics, contract, or market value data surfaced -> null. Included for V.League 1 (Cong An Ha Noi) coverage and a strong, independently verifiable personal story. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: contract_until None -> 2029."
   }
 }

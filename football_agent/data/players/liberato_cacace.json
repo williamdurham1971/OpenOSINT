@@ -12,7 +12,7 @@
   "height_cm": 182,
   "current_club": "Wrexham",
   "current_club_league": "EFL Championship",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -74,11 +74,12 @@
     "https://www.wrexhamafc.co.uk/teams/first-team/liberatocacace",
     "https://www.stuff.co.nz/sport/football/nz-teams/131568309/all-whites-leftback-liberato-cacace-returns-to-wellington-a-serie-a-star",
     "https://www.transfermarkt.co.uk/liberato-cacace/profil/spieler/469211",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.fotmob.com/players/919671"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Liberato Gianpaolo Cacace, born 27 Sep 2000 in Wellington, New Zealand. Rose through Island Bay United and Wellington Phoenix reserves to a first-team debut in Feb 2018, then signed a three-year deal with Belgian club Sint-Truidense V.V. for a reported EUR 1m+ fee. A Stuff.co.nz headline describes him returning to Wellington 'a Serie A star', indicating an intervening move to Italian football (Serie A) not fully detailed in the snippets -> not itemized as a specific club/date. Now at Wrexham (EFL Championship, Wales/England) per the club's own site. Captained the All Whites to the 2024 OFC Nations Cup title and was nominated for the FIFA Best Men's 11. No 2025/26 statistics, contract length, market value or height found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
+    "notes": "Full name Liberato Gianpaolo Cacace, born 27 Sep 2000 in Wellington, New Zealand. Rose through Island Bay United and Wellington Phoenix reserves to a first-team debut in Feb 2018, then signed a three-year deal with Belgian club Sint-Truidense V.V. for a reported EUR 1m+ fee. A Stuff.co.nz headline describes him returning to Wellington 'a Serie A star', indicating an intervening move to Italian football (Serie A) not fully detailed in the snippets -> not itemized as a specific club/date. Now at Wrexham (EFL Championship, Wales/England) per the club's own site. Captained the All Whites to the 2024 OFC Nations Cup title and was nominated for the FIFA Best Men's 11. No 2025/26 statistics, contract length, market value or height found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-28). CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

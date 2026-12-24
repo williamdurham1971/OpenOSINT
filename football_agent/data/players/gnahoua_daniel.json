@@ -3,7 +3,9 @@
   "name": "Daniel Gnahoua",
   "age": 20,
   "date_of_birth": "2005-12-20",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -35,14 +37,27 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Ivorian forward", "Académie Amadou-Diallo (AFAD) product", "prolific in 2024/25 Ivorian Ligue 1 (10 goals in 9 apps for AFAD)", "joined ES Sétif for remainder of 2025/26 season"],
+    "tags": [
+      "Ivorian forward",
+      "Académie Amadou-Diallo (AFAD) product",
+      "prolific in 2024/25 Ivorian Ligue 1 (10 goals in 9 apps for AFAD)",
+      "joined ES Sétif for remainder of 2025/26 season"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -54,11 +69,16 @@
   "sources": [
     "https://africasoccer.com/ivorian-young-striker-gnahoua-daniel-joins-algerian-outfit-es-setif/",
     "https://dailysports.net/news/ivorian-gnahoua-daniel-joins-es-setif-in-algeria/",
-    "https://elwatan.dz/es-setif-lattaquant-ivoirien-daniel-gnahoua-chez-lentente/"
+    "https://elwatan.dz/es-setif-lattaquant-ivoirien-daniel-gnahoua-chez-lentente/",
+    "https://www.competition.dz/actualites/ligue-1/ess-un-grand-degraissage-de-leffectif-en-preparation.html",
+    "https://cresus365.com/equipes/es-setif/",
+    "https://www.ysscores.com/en/player/7685050322/Daniel-Gnahoua",
+    "https://essetif.com/squad/",
+    "https://www.footmercato.net/club/es-setif/effectif/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "2024/25 stats (10 goals in 9 apps) are from his prior club AFAD in the Ivorian Ligue 1, not from ES Sétif; his ES Sétif senior-team stats were not found via search -> null. Contract, value and physical attributes not found."
+    "notes": "2024/25 stats (10 goals in 9 apps) are from his prior club AFAD in the Ivorian Ligue 1, not from ES Sétif; his ES Sétif senior-team stats were not found via search -> null. Contract, value and physical attributes not found. CLUB CHECK 2026-12-24: UNRESOLVED: reported to be released by ES Sétif in summer 2026, termination not confirmed."
   }
 }

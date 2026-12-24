@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 185,
-  "current_club": "Club Africain",
-  "current_club_league": "Ligue Professionnelle 1",
+  "current_club": "Al Ahly Benghazi",
+  "current_club_league": "Libyan Premier League",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "not for sale",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Ligue Professionnelle 1",
     "apps": null,
@@ -41,7 +41,7 @@
       "Tunisia international striker",
       "top goalscorer in the entire 2025/26 Tunisian Ligue Professionnelle 1 (15 goals)",
       "scored a hat-trick against rivals Étoile du Sahel",
-      "Club Africain reportedly rejected a large transfer offer for him"
+      "left Club Africain for Al Ahly Benghazi in July 2026 through a USD 600,000 release clause"
     ],
     "best_system": [],
     "weak_in": []
@@ -72,11 +72,15 @@
     "https://foot-africa.com/en/news/club-africain-rejects-a-huge-offer-for-firas-chaouat-909261/",
     "https://www.panafricafootball.com/post/chaouat-club-africain-etoile/",
     "https://www.transfermarkt.co.uk/firas-chaouat/profil/spieler/402087",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.lapresse.tn/2026/07/18/ca-mercato-firas-chaouat-vers-ahly-benghazi/",
+    "https://www.eremnews.com/sports/qqd57vy",
+    "https://www.ysscores.com/en/news/14106578/firas-chaouat-faces-sharp-criticism-in-libya-will-he-return-to-club-africain",
+    "https://www.flashscore.com/player/chaouat-firas/dW88oMM0/transfers/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 29, above pilot's usual 18-27 band; included as the verified 2025/26 Tunisian Ligue 1 top scorer (15 goals through 25 rounds) and subject of a reported rejected transfer offer, hence 'not for sale'. Exact apps/minutes, contract and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "Age 29, above pilot's usual 18-27 band; included as the verified 2025/26 Tunisian Ligue 1 top scorer (15 goals through 25 rounds) and subject of a reported rejected transfer offer, hence 'not for sale'. Exact apps/minutes, contract and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: current_club 'Club Africain' -> 'Al Ahly Benghazi'; current_club_league 'Ligue Professionnelle 1' -> 'Libyan Premier League'; availability 'not for sale' -> None. Move reported 2026-07 (transfer)."
   }
 }

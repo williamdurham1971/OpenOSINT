@@ -3,20 +3,22 @@
   "name": "Azizbek Tulkinbekov",
   "age": 19,
   "date_of_birth": "2007-01-18",
-  "nationality": ["UZB"],
+  "nationality": [
+    "UZB"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Bunyodkor",
   "current_club_league": "Uzbekistan Super League",
-  "contract_until": null,
+  "contract_until": 2026,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Uzbekistan Super League",
     "apps": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,14 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Azizbek_Tulkinbekov",
     "https://www.soccerway.com/player/tolqinbekov-azizbek/QwEH6O5a/",
-    "https://footballtalentscout.net/azizbek-tulkinbekov/"
+    "https://footballtalentscout.net/azizbek-tulkinbekov/",
+    "https://starting11.com/bunyodkor",
+    "https://starting11.com/fixtures/bunyodkor-vs-xorazm",
+    "https://ca.soccerway.com/player/tolqinbekov-azizbek/QwEH6O5a"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Basic biographical facts (DOB 18 Jan 2007, club Bunyodkor, position CB, youth international caps, youngest-debutant record) are corroborated across Wikipedia and Soccerway snippets. No verifiable 2025/26 season statistics (apps/goals/assists/minutes) surfaced in WebSearch snippets, so all stats fields are null rather than estimated. Contract length, market value and foot preference not found -> null. Included as a genuine Uzbekistan Super League (Bunyodkor) young defender prospect per assignment scope."
+    "notes": "Basic biographical facts (DOB 18 Jan 2007, club Bunyodkor, position CB, youth international caps, youngest-debutant record) are corroborated across Wikipedia and Soccerway snippets. No verifiable 2025/26 season statistics (apps/goals/assists/minutes) surfaced in WebSearch snippets, so all stats fields are null rather than estimated. Contract length, market value and foot preference not found -> null. Included as a genuine Uzbekistan Super League (Bunyodkor) young defender prospect per assignment scope. CLUB CHECK 2026-12-24: contract_until None -> 2026; availability 'open to move' -> 'contract running down'. Contract end from Soccerway, which also gives his birth date as 2007-02-10; ours not changed on one source."
   }
 }

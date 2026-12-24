@@ -3,20 +3,24 @@
   "name": "Hassan Beja",
   "age": 21,
   "date_of_birth": "2005-08-26",
-  "nationality": ["KEN"],
+  "nationality": [
+    "KEN"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "AFC Leopards",
-  "current_club_league": "Kenyan Premier League",
+  "current_club": "Red Castle FC (Abu Dhabi)",
+  "current_club_league": "UAE Third Division",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Kenyan Premier League",
     "apps": null,
@@ -39,7 +43,8 @@
       "speedy forward, started at grassroots Makio Youth FC in Kilifi",
       "Kenya U20 international, teammate of Kelly Madada in the 'Rising Stars' squad",
       "joined AFC Leopards from Nzoia Sugar in Aug 2023",
-      "publicly reported (Pulse Sports Kenya, Sept 2025) as attracting interest from clubs abroad, alongside Kelly Madada"
+      "publicly reported (Pulse Sports Kenya, Sept 2025) as attracting interest from clubs abroad, alongside Kelly Madada",
+      "left AFC Leopards in 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "sw"],
+    "languages": [
+      "en",
+      "sw"
+    ],
     "family_situation": "Born in Majengo Kanamai, Kilifi County, Kenya.",
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +73,14 @@
   "sources": [
     "https://www.pulsesports.co.ke/football/story/afc-leopards-face-potential-double-blow-as-kelly-madada-hassan-beja-attract-interest-from-abroad-2025090804064953117",
     "https://afcleopards.co.ke/player/hassan-beja/",
-    "https://www.besoccer.com/player/hassan-beja-3221774"
+    "https://www.besoccer.com/player/hassan-beja-3221774",
+    "https://www.tv47.digital/kenyan-footballer-hassan-beja-begins-a-new-chapter-in-uae-football-164263/",
+    "https://k24.digital/sports/kpl/kpl-transfers-gor-mahia-afc-leopards-and-shabana-unveil-major-squad-changes-for-2026-27-season",
+    "https://www.radio47.fm/sports/hassan-beja-aanza-ukurasa-mpya-ya-soka-nchini-uae-40119/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, hometown (Kilifi), and career path (Makio Youth FC -> Nzoia Sugar -> AFC Leopards, Aug 2023) from BeSoccer/AFC Leopards' own site. Reported foreign transfer interest from Pulse Sports Kenya (Sept 2025), alongside teammate Kelly Madada. 2025/26 individual stats not found in a verifiable snippet -> null. Height, contract, market value, wage not found -> null."
+    "notes": "DOB, hometown (Kilifi), and career path (Makio Youth FC -> Nzoia Sugar -> AFC Leopards, Aug 2023) from BeSoccer/AFC Leopards' own site. Reported foreign transfer interest from Pulse Sports Kenya (Sept 2025), alongside teammate Kelly Madada. 2025/26 individual stats not found in a verifiable snippet -> null. Height, contract, market value, wage not found -> null. CLUB CHECK 2026-12-24: current_club 'AFC Leopards' -> 'Red Castle FC (Abu Dhabi)'; current_club_league 'Kenyan Premier League' -> 'UAE Third Division'; availability 'open to move' -> None. LOW CONFIDENCE: two independent sources confirm that he left AFC Leopards, but the new club rests on one report (TV47/Radio47, 2026-09-28)."
   }
 }

@@ -112,36 +112,36 @@
   "metrics": {
     "spearman_total_vs_minutes_share": {
       "n": 154,
-      "spearman": 0.172,
+      "spearman": 0.153,
       "ci95": [
-        0.021,
-        0.315
+        0.001,
+        0.297
       ]
     },
     "spearman_total_vs_apps_share_exploratory": {
       "n": 160,
-      "spearman": -0.0,
+      "spearman": -0.008,
       "ci95": [
-        -0.153,
-        0.15
+        -0.159,
+        0.147
       ]
     },
     "auc_season1_success": {
       "n": 117,
       "positives": 63,
-      "auc": 0.619,
+      "auc": 0.607,
       "ci95": [
-        0.523,
-        0.722
+        0.508,
+        0.713
       ]
     },
     "auc_early_exit_inverse": {
       "n": 131,
       "positives": 39,
-      "auc": 0.366,
+      "auc": 0.377,
       "ci95": [
-        0.267,
-        0.473
+        0.277,
+        0.484
       ],
       "note": "AUC of total for predicting early exit; <0.5 means higher scores exit less."
     },
@@ -149,25 +149,25 @@
       {
         "bucket": 1,
         "of": 5,
-        "score_min": 54.0,
-        "score_max": 63.9,
+        "score_min": 55.5,
+        "score_max": 65.0,
         "n": 23,
-        "successes": 9,
-        "success_rate": 0.391
+        "successes": 8,
+        "success_rate": 0.348
       },
       {
         "bucket": 2,
         "of": 5,
-        "score_min": 64.5,
-        "score_max": 67.3,
+        "score_min": 65.2,
+        "score_max": 68.2,
         "n": 23,
-        "successes": 11,
-        "success_rate": 0.478
+        "successes": 13,
+        "success_rate": 0.565
       },
       {
         "bucket": 3,
         "of": 5,
-        "score_min": 67.7,
+        "score_min": 68.8,
         "score_max": 72.1,
         "n": 24,
         "successes": 12,
@@ -176,8 +176,8 @@
       {
         "bucket": 4,
         "of": 5,
-        "score_min": 72.4,
-        "score_max": 74.7,
+        "score_min": 72.5,
+        "score_max": 74.8,
         "n": 23,
         "successes": 14,
         "success_rate": 0.609
@@ -185,36 +185,36 @@
       {
         "bucket": 5,
         "of": 5,
-        "score_min": 74.8,
+        "score_min": 75.1,
         "score_max": 80.8,
         "n": 24,
-        "successes": 17,
-        "success_rate": 0.708
+        "successes": 16,
+        "success_rate": 0.667
       }
     ],
     "sensitivity": {
       "auc_season1_success_minutes_known_only": {
         "n": 117,
         "positives": 63,
-        "auc": 0.619,
+        "auc": 0.607,
         "ci95": [
-          0.523,
-          0.722
+          0.508,
+          0.713
         ]
       },
       "naive_baseline_prior_minutes": {
         "n": 83,
         "auc_prior_minutes": 0.628,
-        "auc_engine_same_rows": 0.621,
+        "auc_engine_same_rows": 0.602,
         "engine_minus_baseline_ci95": [
-          -0.101,
-          0.087
+          -0.121,
+          0.066
         ],
         "note": "Baseline = last season's league minutes alone. The engine adds value only if it clearly beats this number."
       },
       "auc_early_exit_total_without_financial": {
         "n": 131,
-        "auc": 0.401,
+        "auc": 0.415,
         "note": "Removes the fee-disclosure-driven financial term; if the early-exit AUC moves toward 0.5 the 'signal' is a fee-disclosure confound."
       }
     }
@@ -320,16 +320,16 @@
     },
     "cultural_fit": {
       "weight": 0.07,
-      "neutral_default_count": 2,
-      "distinct_values": 39,
-      "mean_coverage": 0.563,
+      "neutral_default_count": 1,
+      "distinct_values": 53,
+      "mean_coverage": 0.662,
       "spearman_vs_minutes_share": {
         "n": 154,
-        "value": -0.141
+        "value": -0.192
       },
       "auc_season1_success": {
         "n": 117,
-        "value": 0.477
+        "value": 0.466
       }
     }
   },
@@ -343,18 +343,18 @@
       "mental_chemistry"
     ],
     "coefficients_standardised": {
-      "need_fit": -0.048,
-      "statistical_fit": 0.433,
-      "financial": -0.073,
-      "age_contract": 0.135,
-      "cultural_fit": -0.176
+      "need_fit": -0.05,
+      "statistical_fit": 0.427,
+      "financial": -0.062,
+      "age_contract": 0.158,
+      "cultural_fit": -0.271
     },
     "data_preferred_weights": {
       "need_fit": 0.0,
-      "statistical_fit": 0.504,
+      "statistical_fit": 0.461,
       "tactical_fit": 0.0,
       "financial": 0.0,
-      "age_contract": 0.496,
+      "age_contract": 0.539,
       "injury_risk": 0.0,
       "mental_chemistry": 0.0,
       "cultural_fit": 0.0
@@ -369,8 +369,8 @@
       "mental_chemistry": 0.1,
       "cultural_fit": 0.07
     },
-    "loo_auc_reweighted": 0.516,
-    "auc_current_engine_same_rows": 0.619,
+    "loo_auc_reweighted": 0.54,
+    "auc_current_engine_same_rows": 0.607,
     "loo_note": "Feature standardisation is computed on all rows before LOO (a minor leak that slightly flatters the LOO AUC)."
   },
   "rows": [
@@ -473,7 +473,7 @@
     {
       "transfer_id": "2021_arnaut_danjuma_villarreal_cf",
       "to_league": "La Liga",
-      "total": 64.5,
+      "total": 65.2,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -482,7 +482,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 59.4
+        "cultural_fit": 69.97
       },
       "coverage": {
         "need_fit": 0.9,
@@ -985,7 +985,7 @@
     {
       "transfer_id": "2021_kim_min_jae_fenerbahce",
       "to_league": "Süper Lig",
-      "total": 65.5,
+      "total": 65.2,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -994,7 +994,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 74.57
+        "cultural_fit": 69.65
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1004,7 +1004,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.6
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.7819,
@@ -1113,7 +1113,7 @@
     {
       "transfer_id": "2021_manuel_ugarte_sporting_cp",
       "to_league": "Primeira Liga",
-      "total": 70.4,
+      "total": 73.2,
       "dims": {
         "need_fit": 100.0,
         "statistical_fit": 58.66,
@@ -1122,7 +1122,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1132,7 +1132,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.3601,
@@ -1337,7 +1337,7 @@
     {
       "transfer_id": "2021_patson_daka_leicester_city",
       "to_league": "Premier League",
-      "total": 65.1,
+      "total": 64.3,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -1346,7 +1346,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 79.9
+        "cultural_fit": 68.12
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1369,7 +1369,7 @@
     {
       "transfer_id": "2021_pepe_fc_porto",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 65.8,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -1378,7 +1378,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 79.07
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1388,7 +1388,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.4395,
@@ -1497,7 +1497,7 @@
     {
       "transfer_id": "2021_roman_yaremchuk_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 64.0,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -1506,7 +1506,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 52.55
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1516,7 +1516,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.3497,
@@ -1561,7 +1561,7 @@
     {
       "transfer_id": "2021_soualiho_meite_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 65.7,
+      "total": 66.9,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 59.67,
@@ -1570,7 +1570,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 67.03
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1580,7 +1580,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.2892,
@@ -1593,7 +1593,7 @@
     {
       "transfer_id": "2021_steven_berghuis_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 73.8,
+      "total": 76.6,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 100.0,
@@ -1602,7 +1602,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1612,7 +1612,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.7807,
@@ -1721,7 +1721,7 @@
     {
       "transfer_id": "2022_alexander_bah_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 69.4,
+      "total": 70.2,
       "dims": {
         "need_fit": 100.0,
         "statistical_fit": 50.0,
@@ -1730,7 +1730,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 60.66
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1740,7 +1740,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.6157,
@@ -1881,7 +1881,7 @@
     {
       "transfer_id": "2022_brenden_aaronson_leeds_united",
       "to_league": "Premier League",
-      "total": 65.9,
+      "total": 65.5,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -1890,7 +1890,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 90.07
+        "cultural_fit": 85.07
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1913,7 +1913,7 @@
     {
       "transfer_id": "2022_brian_brobbey_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 54.0,
+      "total": 56.8,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 4.96,
@@ -1922,7 +1922,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1932,7 +1932,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.5386,
@@ -1945,7 +1945,7 @@
     {
       "transfer_id": "2022_calvin_bassey_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 68.7,
+      "total": 69.3,
       "dims": {
         "need_fit": 100.0,
         "statistical_fit": 50.0,
@@ -1954,7 +1954,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 59.39
       },
       "coverage": {
         "need_fit": 0.9,
@@ -1964,7 +1964,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.5879,
@@ -2041,7 +2041,7 @@
     {
       "transfer_id": "2022_danilo_feyenoord",
       "to_league": "Eredivisie",
-      "total": 67.1,
+      "total": 69.9,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 55.44,
@@ -2050,7 +2050,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -2060,7 +2060,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.4353,
@@ -2105,7 +2105,7 @@
     {
       "transfer_id": "2022_david_carmo_fc_porto",
       "to_league": "Primeira Liga",
-      "total": 61.5,
+      "total": 64.3,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 38.29,
@@ -2114,7 +2114,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -2124,7 +2124,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.2072,
@@ -2137,7 +2137,7 @@
     {
       "transfer_id": "2022_david_neres_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 65.8,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -2146,7 +2146,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 79.07
       },
       "coverage": {
         "need_fit": 0.9,
@@ -2156,7 +2156,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": null,
@@ -2201,7 +2201,7 @@
     {
       "transfer_id": "2022_enzo_fernandez_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 63.4,
+      "total": 65.0,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -2210,7 +2210,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 55.0
+        "cultural_fit": 77.63
       },
       "coverage": {
         "need_fit": 0.9,
@@ -2220,7 +2220,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.0
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.4539,
@@ -2425,7 +2425,7 @@
     {
       "transfer_id": "2022_guus_til_psv_eindhoven",
       "to_league": "Eredivisie",
-      "total": 63.8,
+      "total": 66.6,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -2434,7 +2434,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -2444,7 +2444,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.5752,
@@ -2457,7 +2457,7 @@
     {
       "transfer_id": "2022_hidemasa_morita_sporting_cp",
       "to_league": "Primeira Liga",
-      "total": 65.4,
+      "total": 68.2,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 57.92,
@@ -2466,7 +2466,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -2476,7 +2476,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.6399,
@@ -2658,7 +2658,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 53.84
+        "cultural_fit": 53.08
       },
       "coverage": {
         "need_fit": 0.9,
@@ -2668,7 +2668,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.6
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.4284,
@@ -3033,7 +3033,7 @@
     {
       "transfer_id": "2022_owen_wijndal_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 73.0,
+      "total": 75.8,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 99.78,
@@ -3042,7 +3042,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3052,7 +3052,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.4389,
@@ -3129,7 +3129,7 @@
     {
       "transfer_id": "2022_rasmus_kristensen_leeds_united",
       "to_league": "Premier League",
-      "total": 66.2,
+      "total": 65.4,
       "dims": {
         "need_fit": 100.0,
         "statistical_fit": 50.0,
@@ -3138,7 +3138,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 79.9
+        "cultural_fit": 68.12
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3321,7 +3321,7 @@
     {
       "transfer_id": "2022_santiago_gimenez_feyenoord",
       "to_league": "Eredivisie",
-      "total": 63.0,
+      "total": 60.5,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -3330,7 +3330,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 14.07
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3340,7 +3340,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.6294,
@@ -3417,7 +3417,7 @@
     {
       "transfer_id": "2022_steven_bergwijn_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 66.0,
+      "total": 68.8,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 61.0,
@@ -3426,7 +3426,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3436,7 +3436,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.7686,
@@ -3705,7 +3705,7 @@
     {
       "transfer_id": "2023_anatoliy_trubin_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 72.4,
+      "total": 69.9,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 96.67,
@@ -3714,7 +3714,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 14.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3724,7 +3724,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.8235,
@@ -3801,7 +3801,7 @@
     {
       "transfer_id": "2023_artem_dovbyk_girona_fc",
       "to_league": "La Liga",
-      "total": 74.5,
+      "total": 73.6,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 100.0,
@@ -3810,7 +3810,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 59.4
+        "cultural_fit": 46.69
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3833,7 +3833,7 @@
     {
       "transfer_id": "2023_arthur_cabral_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 65.8,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -3842,7 +3842,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 79.07
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3852,7 +3852,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.4343,
@@ -3961,7 +3961,7 @@
     {
       "transfer_id": "2023_carlos_forbs_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 63.0,
+      "total": 63.7,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -3970,7 +3970,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 59.39
       },
       "coverage": {
         "need_fit": 0.9,
@@ -3980,7 +3980,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": null,
@@ -4057,7 +4057,7 @@
     {
       "transfer_id": "2023_chuba_akpom_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 63.8,
+      "total": 64.5,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -4066,7 +4066,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 59.39
       },
       "coverage": {
         "need_fit": 0.9,
@@ -4076,7 +4076,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.3405,
@@ -4473,7 +4473,7 @@
     {
       "transfer_id": "2023_jerdy_schouten_psv_eindhoven",
       "to_league": "Eredivisie",
-      "total": 73.1,
+      "total": 75.9,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 96.59,
@@ -4482,7 +4482,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -4492,7 +4492,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.7931,
@@ -4953,7 +4953,7 @@
     {
       "transfer_id": "2023_morten_hjulmand_sporting_cp",
       "to_league": "Primeira Liga",
-      "total": 73.8,
+      "total": 73.6,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 100.0,
@@ -4962,7 +4962,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 47.02
       },
       "coverage": {
         "need_fit": 0.9,
@@ -4972,7 +4972,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.719,
@@ -5049,7 +5049,7 @@
     {
       "transfer_id": "2023_noa_lang_psv_eindhoven",
       "to_league": "Eredivisie",
-      "total": 63.8,
+      "total": 66.6,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -5058,7 +5058,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 90.0
       },
       "coverage": {
         "need_fit": 0.9,
@@ -5068,7 +5068,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.1922,
@@ -5081,7 +5081,7 @@
     {
       "transfer_id": "2023_noah_okafor_ac_milan",
       "to_league": "Serie A",
-      "total": 66.5,
+      "total": 65.5,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -5090,7 +5090,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 89.02
+        "cultural_fit": 74.46
       },
       "coverage": {
         "need_fit": 0.9,
@@ -5145,7 +5145,7 @@
     {
       "transfer_id": "2023_orkun_kokcu_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 73.0,
+      "total": 75.4,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 100.0,
@@ -5154,7 +5154,7 @@
         "age_contract": 60.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 83.07
       },
       "coverage": {
         "need_fit": 0.9,
@@ -5164,7 +5164,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.583,
@@ -5497,7 +5497,7 @@
     {
       "transfer_id": "2023_viktor_gyokeres_sporting_cp",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 61.9,
       "dims": {
         "need_fit": 72.0,
         "statistical_fit": 50.0,
@@ -5506,7 +5506,7 @@
         "age_contract": 75.0,
         "injury_risk": 80.0,
         "mental_chemistry": 55.0,
-        "cultural_fit": 50.0
+        "cultural_fit": 22.35
       },
       "coverage": {
         "need_fit": 0.9,
@@ -5516,7 +5516,7 @@
         "age_contract": 0.5,
         "injury_risk": 0.5,
         "mental_chemistry": 0.0,
-        "cultural_fit": 0.15
+        "cultural_fit": 0.75
       },
       "lookahead_violation": false,
       "minutes_share": 0.9526,

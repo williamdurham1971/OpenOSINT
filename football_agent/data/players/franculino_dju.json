@@ -12,7 +12,7 @@
   "height_cm": null,
   "current_club": "Trabzonspor",
   "current_club_league": "Süper Lig",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 20,
   "wage_eur_m_net": null,
@@ -75,11 +75,12 @@
     "https://en.wikipedia.org/wiki/Franculino_Dj%C3%BA",
     "https://bordomavi.net/en/franculino-dju-trabzonspor/",
     "https://africasoccer.com/franculino-newcastle-eye-midtjylland-and-guinea-bissau-forward-in-e22m-move/",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Danish_Superliga"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Danish_Superliga",
+    "https://www.fanatik.com.tr/en/trabzonspor-has-announced-franculino-on-kap-his-salary-and-transfer-fee-have-been-revealed-2636537"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Signed for Trabzonspor 2 Sep 2026; Midtjylland received a EUR 17m release fee in 8 instalments (Wikipedia/bordomavi). New contract length not retrieved. 2025/26 Superliga: 17 goals (league top scorer, Wikipedia); apps/assists null. Midtjylland rejected c. EUR 30m Saudi bid Aug 2025. Fee estimate for an onward sale is researcher's. DOB from general knowledge - verify."
+    "notes": "Signed for Trabzonspor 2 Sep 2026; Midtjylland received a EUR 17m release fee in 8 instalments (Wikipedia/bordomavi). New contract length not retrieved. 2025/26 Superliga: 17 goals (league top scorer, Wikipedia); apps/assists null. Midtjylland rejected c. EUR 30m Saudi bid Aug 2025. Fee estimate for an onward sale is researcher's. DOB from general knowledge - verify. CLUB CHECK 2026-12-24: contract_until None -> 2030."
   }
 }

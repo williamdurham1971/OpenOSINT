@@ -3,20 +3,22 @@
   "name": "Yadaly Diaby",
   "age": 26,
   "date_of_birth": "2000-08-09",
-  "nationality": ["GUI"],
+  "nationality": [
+    "GUI"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Grenoble Foot 38",
-  "current_club_league": "Ligue 2",
-  "contract_until": null,
+  "current_club": "Vancouver Whitecaps FC",
+  "current_club_league": "MLS",
+  "contract_until": 2030,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Ligue 2",
     "apps": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["striker", "Grenoble Foot 38's leading scorer in 2025/26 Ligue 2", "holds Guinean nationality with a Reunion Island connection"],
+    "tags": [
+      "striker",
+      "Grenoble Foot 38's leading scorer in 2025/26 Ligue 2, sold to Vancouver Whitecaps on 1 September 2026",
+      "holds Guinean nationality with a Reunion Island connection"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +67,14 @@
   },
   "sources": [
     "https://www.worldfootball.net/player_summary/yadaly-diaby/fra-ligue-2-2025-2026/grenoble-foot-38/3/",
-    "https://www.soccerzz.com/player/yadaly-diaby/854988"
+    "https://www.soccerzz.com/player/yadaly-diaby/854988",
+    "https://www.whitecapsfc.com/news/vwfc-acquire-yadaly-diaby",
+    "https://www.mlssoccer.com/news/vancouver-whitecaps-acquire-guinean-forward-yadaly-diaby",
+    "https://www.whitecapsfc.com/news/diaby-guinea-november-2026"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "7 goals, 1 assist, 1696 minutes for the 2025/26 Ligue 2 season per worldfootball.net player summary. Apps/starts not separately given -> null. Contract, market value, fee, wage unknown -> null."
+    "notes": "7 goals, 1 assist, 1696 minutes for the 2025/26 Ligue 2 season per worldfootball.net player summary. Apps/starts not separately given -> null. Contract, market value, fee, wage unknown -> null. CLUB CHECK 2026-12-24: current_club 'Grenoble Foot 38' -> 'Vancouver Whitecaps FC'; current_club_league 'Ligue 2' -> 'MLS'; contract_until None -> 2030; availability 'open to move' -> None. Move reported 2026-09-01 (transfer)."
   }
 }

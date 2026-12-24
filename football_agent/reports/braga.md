@@ -69,8 +69,8 @@ Profile: creative No.10
 Why: Zalazar sold summer 2026; Moutinho ageing  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Florin Tănase** — 78.1/100 (strong match, confidence medium)
-  - Florin Tănase → Braga at AM: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Florin Tănase** — 77.8/100 (good match, confidence medium)
+  - Florin Tănase → Braga at AM: good match (77.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Christoph Baumgartner** — 75.7/100 (good match, confidence medium)
   - Christoph Baumgartner → Braga at AM: good match (75.7/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (45).
   - ⚠ Current club publicly not selling.

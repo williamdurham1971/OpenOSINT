@@ -3,14 +3,18 @@
   "name": "Sai Erjini'ao",
   "age": 31,
   "date_of_birth": "1995-03-15",
-  "nationality": ["CHN"],
+  "nationality": [
+    "CHN"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Beijing Guoan",
   "current_club_league": "Chinese Super League",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Brazilian-born, naturalized Chinese international (full birth name Sergio Antonio Soler de Oliveira Junior)", "obtained Chinese nationality March 2025", "called up for China's 2026 World Cup qualifiers", "team's chief creator 2026 (6 assists, rating 7.72)"],
+    "tags": [
+      "Brazilian-born, naturalized Chinese international (full birth name Sergio Antonio Soler de Oliveira Junior)",
+      "obtained Chinese nationality March 2025",
+      "called up for China's 2026 World Cup qualifiers",
+      "team's chief creator 2026 (6 assists, rating 7.72)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt", "zh"],
+    "languages": [
+      "pt",
+      "zh"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +72,13 @@
   "sources": [
     "https://www.fotmob.com/players/535906/serginho",
     "http://www.china.org.cn/world/Off_the_Wire/2025-03/16/content_117768885.htm",
-    "https://english.news.cn/20250316/2022db8263c94195940df9f8b13c02d0/c.html"
+    "https://english.news.cn/20250316/2022db8263c94195940df9f8b13c02d0/c.html",
+    "https://m.gmw.cn/2026-07/18/content_1304534310.htm",
+    "https://jp.soccerway.com/player/serginho/p6EEXObR/transfers"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and naturalization background from Xinhua/China.org.cn state-media snippets, which are official-source but should be read as a naturalization announcement rather than independent journalism. 2026 CSL creative output (6 assists, team-leading; 7.72 average rating) from a Beijing Guoan season-summary snippet via WebSearch. Market value, wage, contract length not found -> null."
+    "notes": "DOB and naturalization background from Xinhua/China.org.cn state-media snippets, which are official-source but should be read as a naturalization announcement rather than independent journalism. 2026 CSL creative output (6 assists, team-leading; 7.72 average rating) from a Beijing Guoan season-summary snippet via WebSearch. Market value, wage, contract length not found -> null. CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

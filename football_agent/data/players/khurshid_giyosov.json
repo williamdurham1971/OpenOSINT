@@ -3,12 +3,16 @@
   "name": "Khurshid Giyosov",
   "age": 31,
   "date_of_birth": "1995-04-13",
-  "nationality": ["UZB"],
+  "nationality": [
+    "UZB"
+  ],
   "position": "CB",
-  "secondary_positions": ["DM"],
+  "secondary_positions": [
+    "DM"
+  ],
   "preferred_foot": "right",
   "height_cm": 178,
-  "current_club": "AGMK",
+  "current_club": "Neftchi Fergana",
   "current_club_league": "Uzbekistan Super League",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -16,7 +20,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Uzbekistan Super League",
     "apps": null,
@@ -39,7 +43,7 @@
       "central defender",
       "Uzbekistan U19/U20/U23 international, capped by the senior national team",
       "career included a spell at FC Anyang (South Korea, K League 2)",
-      "returned to Uzbekistan via Bunyodkor and FK Obod Toshkent before AGMK"
+      "returned to Uzbekistan via Bunyodkor, FK Obod Toshkent and AGMK before joining Neftchi Fergana in January 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,14 @@
   },
   "sources": [
     "https://www.espn.com/soccer/player/_/id/219555/khurshid-giyosov",
-    "https://www.fotmob.com/players/643631/khurshid-giyosov"
+    "https://www.fotmob.com/players/643631/khurshid-giyosov",
+    "https://zamin.uz/en/sport/178915-neftchi-bolster-midfield-with-experienced-khurshid-giyosov.html",
+    "https://daryo.uz/2026/12/08/elit-ochl-neftchi-songgi-daqiqadagi-gol-evaziga-maglubiyatdan-qutulib-qoldi/",
+    "https://uk.soccerway.com/player/giyosov-khurshid/Iy0UVg4T"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 13 Apr 1995 in Tashkent, 178cm, right-footed defender for AGMK. Uzbekistan youth international (U19/U20/U23) with senior national-team caps per ESPN/Fotmob snippets. Career also included AGMK, Bunyodkor Tashkent, FC Anyang (South Korea, K League) and FK Obod Toshkent. No 2025/26 statistics, contract length or market value found -> null. Older than the assignment's preferred 18-27 age band (30) but included as a verifiable current AGMK player (one of the four named target clubs) with an international/foreign-league career."
+    "notes": "Born 13 Apr 1995 in Tashkent, 178cm, right-footed defender for AGMK. Uzbekistan youth international (U19/U20/U23) with senior national-team caps per ESPN/Fotmob snippets. Career also included AGMK, Bunyodkor Tashkent, FC Anyang (South Korea, K League) and FK Obod Toshkent. No 2025/26 statistics, contract length or market value found -> null. Older than the assignment's preferred 18-27 age band (30) but included as a verifiable current AGMK player (one of the four named target clubs) with an international/foreign-league career. CLUB CHECK 2026-12-24: current_club 'AGMK' -> 'Neftchi Fergana'; availability 'open to move' -> None. Move reported 2026-01 (free)."
   }
 }

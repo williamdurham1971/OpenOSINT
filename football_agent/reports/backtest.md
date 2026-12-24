@@ -4,10 +4,10 @@
 
 - 162 gerçek, kaynaklı tarihi transfer kaydı motorla puanlandı (162 puanlandı). Motor ağırlıkları DEĞİŞTİRİLMEDİ.
 - İlk sezon lig dakikası 154 kayıtta var; 'ilk sezon başarısı' etiketi 117 kayıtta belirlenebildi.
-- Motor toplam puanı ile dakika payı arasındaki Spearman korelasyonu: 0.172 (N=154, %95 GA [0.021, 0.315]).
-- 'İlk sezon başarısı' için AUC: 0.619 (N=117, %95 GA [0.523, 0.722]). 0.5 = yazı-tura.
+- Motor toplam puanı ile dakika payı arasındaki Spearman korelasyonu: 0.153 (N=154, %95 GA [0.001, 0.297]).
+- 'İlk sezon başarısı' için AUC: 0.607 (N=117, %95 GA [0.508, 0.713]). 0.5 = yazı-tura.
 - Güven aralığının altı 0.5'in üstünde: zayıf bir sinyal var, güçlü öngörü değil. Örneklem ücrete göre seçilmiş büyük transferlerdir; genellenemez.
-- Basit kıyas: yalnızca geçen sezonun lig dakikasıyla tahmin AUC 0.628, motor aynı kayıtlarda 0.621 (N=83, fark %95 GA [-0.101, 0.087]). Motor bu kıyası açıkça geçmedikçe karmaşıklığının değer kattığı söylenemez.
+- Basit kıyas: yalnızca geçen sezonun lig dakikasıyla tahmin AUC 0.628, motor aynı kayıtlarda 0.602 (N=83, fark %95 GA [-0.121, 0.066]). Motor bu kıyası açıkça geçmedikçe karmaşıklığının değer kattığı söylenemez.
 - Tarihsel kayıtlarda olmayan girdiler yüzünden bazı boyutlar sabit/nötr kaldı: tactical_fit, injury_risk, mental_chemistry. Mental profil hiçbir kayıtta yok.
 - Veriden öğrenilen 'tercih edilen ağırlıklar' sadece bilgi amaçlıdır; küçük N nedeniyle aşırı uyum (overfitting) riski yüksektir, uygulanmamalıdır.
 
@@ -44,26 +44,26 @@
 
 | metric | N | value | 95% CI |
 |---|---|---|---|
-| Spearman(total, minutes share) | 154 | 0.172 | [0.021, 0.315] |
-| Spearman(total, apps share) [exploratory] | 160 | -0.0 | [-0.153, 0.15] |
-| AUC season1_success | 117 | 0.619 | [0.523, 0.722] |
-| AUC early_exit | 131 | 0.366 | [0.267, 0.473] |
+| Spearman(total, minutes share) | 154 | 0.153 | [0.001, 0.297] |
+| Spearman(total, apps share) [exploratory] | 160 | -0.008 | [-0.159, 0.147] |
+| AUC season1_success | 117 | 0.607 | [0.508, 0.713] |
+| AUC early_exit | 131 | 0.377 | [0.277, 0.484] |
 
 ### Sensitivity (adversarial review)
 
-- Naive baseline (last season's league minutes only): AUC 0.628 vs engine 0.621 on the same 83 rows; difference 95% CI [-0.101, 0.087].
-- AUC season1_success on minutes-known rows only (loan-outs with unknown minutes excluded): 0.619 (N=117, positives=63, 95% CI [0.523, 0.722]). If this differs from the headline AUC, the headline depends on label construction.
-- AUC early_exit with the financial term removed: 0.401 (N=131). The headline early-exit AUC is driven largely by the fee-disclosed flag and cultural_fit, so it should not be read as the engine predicting retention.
+- Naive baseline (last season's league minutes only): AUC 0.628 vs engine 0.602 on the same 83 rows; difference 95% CI [-0.121, 0.066].
+- AUC season1_success on minutes-known rows only (loan-outs with unknown minutes excluded): 0.607 (N=117, positives=63, 95% CI [0.508, 0.713]). If this differs from the headline AUC, the headline depends on label construction.
+- AUC early_exit with the financial term removed: 0.415 (N=131). The headline early-exit AUC is driven largely by the fee-disclosed flag and cultural_fit, so it should not be read as the engine predicting retention.
 
 ### Success rate by engine-score bucket (labelled rows only)
 
 | bucket | score range | N | successes | rate |
 |---|---|---|---|---|
-| 1/5 | 54.0-63.9 | 23 | 9 | 0.391 |
-| 2/5 | 64.5-67.3 | 23 | 11 | 0.478 |
-| 3/5 | 67.7-72.1 | 24 | 12 | 0.5 |
-| 4/5 | 72.4-74.7 | 23 | 14 | 0.609 |
-| 5/5 | 74.8-80.8 | 24 | 17 | 0.708 |
+| 1/5 | 55.5-65.0 | 23 | 8 | 0.348 |
+| 2/5 | 65.2-68.2 | 23 | 13 | 0.565 |
+| 3/5 | 68.8-72.1 | 24 | 12 | 0.5 |
+| 4/5 | 72.5-74.8 | 23 | 14 | 0.609 |
+| 5/5 | 75.1-80.8 | 24 | 16 | 0.667 |
 
 ### Per dimension
 
@@ -76,7 +76,7 @@
 | age_contract | 0.05 | 41/162 | 3 | 0.373 | 0.018 (154) | 0.537 (117) |
 | injury_risk | 0.08 | 0/162 | 1 | 0.693 | n/a (154) | 0.5 (117) |
 | mental_chemistry | 0.1 | 162/162 | 1 | 0.0 | n/a (154) | 0.5 (117) |
-| cultural_fit | 0.07 | 2/162 | 39 | 0.563 | -0.141 (154) | 0.477 (117) |
+| cultural_fit | 0.07 | 1/162 | 53 | 0.662 | -0.192 (154) | 0.466 (117) |
 
 ### Data-preferred weights (NOT applied)
 
@@ -87,16 +87,16 @@ L2-regularised (lambda=1) logistic regression on standardised dimension scores, 
 | dimension | current | data-preferred |
 |---|---|---|
 | need_fit | 0.2 | 0.0 |
-| statistical_fit | 0.2 | 0.504 |
+| statistical_fit | 0.2 | 0.461 |
 | tactical_fit | 0.15 | 0.0 |
 | financial | 0.15 | 0.0 |
-| age_contract | 0.05 | 0.496 |
+| age_contract | 0.05 | 0.539 |
 | injury_risk | 0.08 | 0.0 |
 | mental_chemistry | 0.1 | 0.0 |
 | cultural_fit | 0.07 | 0.0 |
 
 - dropped constant dimensions: tactical_fit, injury_risk, mental_chemistry
-- LOO AUC (reweighted): 0.516 vs current engine AUC on same rows: 0.619 (N=117)
+- LOO AUC (reweighted): 0.54 vs current engine AUC on same rows: 0.607 (N=117)
 - Feature standardisation is computed on all rows before LOO (a minor leak that slightly flatters the LOO AUC).
 
 ## Engine inputs missing historically and how each dimension degrades

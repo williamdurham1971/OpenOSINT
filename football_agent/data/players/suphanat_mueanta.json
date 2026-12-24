@@ -15,7 +15,7 @@
   "height_cm": 173,
   "current_club": "RB Omiya Ardija",
   "current_club_league": "J2 League (Japan)",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -75,11 +75,14 @@
     "https://www.fotmob.com/players/924207/suphanat-mueanta",
     "https://www.footballtransfers.com/en/players/suphanat-mueanta",
     "https://www.transfermarkt.co.uk/suphanat-mueanta/profil/spieler/568362",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://en.thairath.co.th/sport/thaifootball/2942070",
+    "https://en.thairath.co.th/sport/eurofootball/2954540",
+    "https://www.jleague.jp/club/omiya/player/detail/1618534/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 2 Aug 2002 in Sisaket, Thailand. Career at Buriram United 2018-2026: 132 apps, 38 goals; loan at OH Leuven (Belgium) 2023-2024: 16 apps, 1 goal. Transferred from Buriram United to RB Omiya Ardija (Japan, J2 League) on 27 June 2026, squad number 21; 2026/27 J2 League form per Fotmob snippet: 1 goal, 1 assist, 163 minutes (apps/starts not broken out -> null). Holds Thai League 1 youngest-player and youngest-goalscorer records (debut goal at 15) and the AFC Champions League youngest-goalscorer record (age 16). Won 15 titles with Buriram United including multiple Thai FA Cups, the ASEAN Club Championship, League Cups and Thai League titles. Current club is technically outside the Thai League 1 focus (moved to Japan mid-2026) but included as the most prominent recent Buriram United academy/first-team product and a clear example of a Thai League export. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15)."
+    "notes": "Born 2 Aug 2002 in Sisaket, Thailand. Career at Buriram United 2018-2026: 132 apps, 38 goals; loan at OH Leuven (Belgium) 2023-2024: 16 apps, 1 goal. Transferred from Buriram United to RB Omiya Ardija (Japan, J2 League) on 27 June 2026, squad number 21; 2026/27 J2 League form per Fotmob snippet: 1 goal, 1 assist, 163 minutes (apps/starts not broken out -> null). Holds Thai League 1 youngest-player and youngest-goalscorer records (debut goal at 15) and the AFC Champions League youngest-goalscorer record (age 16). Won 15 titles with Buriram United including multiple Thai FA Cups, the ASEAN Club Championship, League Cups and Thai League titles. Current club is technically outside the Thai League 1 focus (moved to Japan mid-2026) but included as the most prominent recent Buriram United academy/first-team product and a clear example of a Thai League export. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15). CLUB CHECK 2026-12-24: contract_until None -> 2030."
   }
 }

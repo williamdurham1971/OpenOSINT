@@ -10,8 +10,8 @@
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Portsmouth",
-  "current_club_league": "EFL Championship",
+  "current_club": "AFC Totton (on loan from Portsmouth)",
+  "current_club_league": "National League South",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
@@ -69,11 +69,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Tayo_Singerr",
-    "https://africa.espn.com/football/player/bio/_/id/398645/olutayo-singerr"
+    "https://africa.espn.com/football/player/bio/_/id/398645/olutayo-singerr",
+    "https://afctotton.com/news/welcome-tayo-singerr-stags",
+    "https://us.soccerway.com/player/singerr-olutayo/OzuTXOdL/transfers/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "All details (senior debut with a goal vs Reading 12 Aug 2025, Academy Player of the Season 2025/26, Championship debut as a sub vs Bristol City 1 Jan 2026) from a single Wikipedia snippet -- DOB/age not found there -> null. Not cross-verified against a second independent source. Height, contract, market value, wage not found -> null. Extremely early-career prospect; included as a name-to-watch given the specificity and freshness of the sourced facts. Availability set to 'not for sale' as a conservative default for an academy-age player with no reported transfer signal. ADDED 2026-12-24: date_of_birth 2007-09-22 (two web sources agree); age None -> 19 as of 2026-09-27."
+    "notes": "All details (senior debut with a goal vs Reading 12 Aug 2025, Academy Player of the Season 2025/26, Championship debut as a sub vs Bristol City 1 Jan 2026) from a single Wikipedia snippet -- DOB/age not found there -> null. Not cross-verified against a second independent source. Height, contract, market value, wage not found -> null. Extremely early-career prospect; included as a name-to-watch given the specificity and freshness of the sourced facts. Availability set to 'not for sale' as a conservative default for an academy-age player with no reported transfer signal. ADDED 2026-12-24: date_of_birth 2007-09-22 (two web sources agree); age None -> 19 as of 2026-09-27. CLUB CHECK 2026-12-24: current_club 'Portsmouth' -> 'AFC Totton (on loan from Portsmouth)'; current_club_league 'EFL Championship' -> 'National League South'. Move reported 2026-09-08 (loan). Loan to 31 May 2027."
   }
 }

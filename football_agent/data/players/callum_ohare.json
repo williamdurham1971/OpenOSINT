@@ -3,20 +3,24 @@
   "name": "Callum O'Hare",
   "age": 28,
   "date_of_birth": "1998-05-01",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Sheffield United",
+  "current_club": "Wrexham",
   "current_club_league": "EFL Championship",
-  "contract_until": 2028,
+  "contract_until": 2029,
   "market_value_eur_m": null,
-  "estimated_fee_eur_m": 10,
+  "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "for sale",
+  "availability": null,
   "stats_2025_26": {
     "competition": "EFL Championship",
     "apps": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["creative attacking midfielder", "strong 2025/26 goal contribution (13)", "high minutes load"],
+    "tags": [
+      "creative attacking midfielder",
+      "strong 2025/26 goal contribution (13)",
+      "high minutes load",
+      "joined Wrexham from Sheffield United on 1 September 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +68,14 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Callum_O%27Hare",
     "https://www.soccerbase.com/players/player.sd?player_id=101597&season_id=158",
-    "https://footballleagueworld.co.uk/sheffield-united-eyeing-barnsley-star-reyes-cleary-ahead-of-callum-ohare-transfer-exit/"
+    "https://footballleagueworld.co.uk/sheffield-united-eyeing-barnsley-star-reyes-cleary-ahead-of-callum-ohare-transfer-exit/",
+    "https://nation.cymru/sport/wrexham-sign-sheffield-united-midfielder-callum-ohare/",
+    "https://www.si.com/soccer/promotion-premier-league-wrexham-deadline-day-signing",
+    "https://roundtable.io/sports/soccer/efl/wrexham/news/wrexham-complete-signing-of-callum-o-hare-from-sheffield-united"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age (27) above the 19-26 priority band but strong current output. One outlet headline referenced a prospective 'Callum O'Hare transfer exit' for a reported GBP 7m, suggesting a sale may already be in process - not confirmed, so availability kept as 'for sale' and estimated_fee_eur_m is the researcher's estimate informed by that reported figure. Market value not directly sourced from Transfermarkt."
+    "notes": "Age (27) above the 19-26 priority band but strong current output. One outlet headline referenced a prospective 'Callum O'Hare transfer exit' for a reported GBP 7m, suggesting a sale may already be in process - not confirmed, so availability kept as 'for sale' and estimated_fee_eur_m is the researcher's estimate informed by that reported figure. Market value not directly sourced from Transfermarkt. CLUB CHECK 2026-12-24: current_club 'Sheffield United' -> 'Wrexham'; contract_until 2028 -> 2029; availability 'for sale' -> None; estimated_fee_eur_m 10 -> None. Move reported 2026-09-01 (transfer)."
   }
 }

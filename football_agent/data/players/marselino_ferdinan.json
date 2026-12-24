@@ -13,15 +13,15 @@
   ],
   "preferred_foot": "right",
   "height_cm": 178,
-  "current_club": "AS Trenčín",
-  "current_club_league": "Niké Liga (Slovak First Football League)",
-  "contract_until": null,
+  "current_club": "Persija Jakarta",
+  "current_club_league": "Super League (Indonesia)",
+  "contract_until": 2028,
   "market_value_eur_m": 0.1,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "loan possible",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Niké Liga (loan, AS Trencin)",
     "apps": 3,
@@ -43,7 +43,7 @@
     "tags": [
       "attacking midfielder/winger",
       "helped Indonesia U-22 win the 2023 SEA Games (first title in 32 years)",
-      "career path: Persebaya Surabaya -> Deinze (Belgium) -> Oxford United -> loan at AS Trencin (Slovakia)",
+      "career path: Persebaya Surabaya -> Deinze (Belgium) -> Oxford United -> loan at AS Trencin (Slovakia) -> Persija Jakarta (September 2026)",
       "Indonesia senior international"
     ],
     "best_system": [],
@@ -56,7 +56,13 @@
     "discipline": null,
     "notes": null
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "knee injury (back in training late November 2026, no Persija debut by 2026-12-22)",
+      "season": "2026/27",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
     "languages": [
       "id"
@@ -74,11 +80,15 @@
     "https://www.espn.com/soccer/player/_/id/334257/marselino-ferdinan",
     "https://www.oufc.co.uk/news/marselino-ferdinan-signs-oxford-united",
     "https://www.transfermarkt.co.uk/marselino-ferdinan/profil/spieler/875219",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.antaranews.com/berita/5754692/persija-resmi-daratkan-marselino-ferdinan",
+    "https://news.republika.co.id/berita/tlteqb348/marselino-ferdinan-resmi-berlabuh-ke-persija",
+    "https://bola.com/indonesia/read/8298257/oxford-united-lepas-marselino-ferdinan-ke-persija-tanpa-transfer-klub-mendukung-selama-pemulihan-cedera",
+    "https://www.merahputih.com/post/read/marselino-ferdinan-berpeluang-debut-persija-vs-persijap"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 9 Sept 2004, born Surabaya, height 1.78m, per Wikipedia/ESPN. Career: Persebaya Surabaya (2021-23, 30 apps/7 goals) -> Deinze, Belgium (2023-24, 7 apps/1 goal) -> Oxford United (2024-, parent club) -> currently out on loan at AS Trencin in Slovakia's Nike Liga (2025/26: 3 apps, 63 min, 0G/0A). current_club set to Trencin reflecting his active loan; parent club Oxford United noted in style_profile. Helped Indonesia U-22 win the 2023 SEA Games. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-18)."
+    "notes": "DOB 9 Sept 2004, born Surabaya, height 1.78m, per Wikipedia/ESPN. Career: Persebaya Surabaya (2021-23, 30 apps/7 goals) -> Deinze, Belgium (2023-24, 7 apps/1 goal) -> Oxford United (2024-, parent club) -> currently out on loan at AS Trencin in Slovakia's Nike Liga (2025/26: 3 apps, 63 min, 0G/0A). current_club set to Trencin reflecting his active loan; parent club Oxford United noted in style_profile. Helped Indonesia U-22 win the 2023 SEA Games. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-18). CLUB CHECK 2026-12-24: current_club 'AS Trenčín' -> 'Persija Jakarta'; current_club_league 'Niké Liga (Slovak First Football League)' -> 'Super League (Indonesia)'; contract_until None -> 2028; availability 'loan possible' -> None. Move reported 2026-09-23 (free). Two-season contract, so 2028; one outlet says 2029."
   }
 }

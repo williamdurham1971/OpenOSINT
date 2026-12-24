@@ -90,8 +90,8 @@ Profile: young creator to succeed Thauvin (33)
 Why: Thauvin/Hazard both 33; Thomasson gone  
 Budget: €12m · wage ceiling €1.8m net
 
-- **Florin Tănase** — 77.3/100 (good match, confidence medium)
-  - Florin Tănase → Lens at AM: good match (77.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Florin Tănase** — 77.1/100 (good match, confidence medium)
+  - Florin Tănase → Lens at AM: good match (77.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Kristian Hlynsson** — 75.9/100 (good match, confidence medium)
   - Kristian Hlynsson → Lens at AM: good match (75.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Mathis Suray** — 75.9/100 (good match, confidence medium)

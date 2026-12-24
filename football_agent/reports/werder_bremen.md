@@ -78,8 +78,8 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Mohamed Bayo** — 81.3/100 (strong match, confidence medium)
   - Mohamed Bayo → Werder Bremen at ST: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Michele Šego** — 78.5/100 (strong match, confidence medium)
-  - Michele Šego → Werder Bremen at ST: strong match (78.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Michele Šego** — 78.4/100 (strong match, confidence medium)
+  - Michele Šego → Werder Bremen at ST: strong match (78.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Adrian Benedyczak** — 78.3/100 (strong match, confidence medium)
   - Adrian Benedyczak → Werder Bremen at ST: strong match (78.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
@@ -116,8 +116,8 @@ Budget: €4m · wage ceiling €n/am net
   - László Bénes → Werder Bremen at CM: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Serginho** — 75.7/100 (good match, confidence medium)
   - Serginho → Werder Bremen at CM: good match (75.7/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (34).
-- **Denis Genreau** — 74.2/100 (good match, confidence medium)
-  - Denis Genreau → Werder Bremen at CM: good match (74.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Denis Genreau** — 74.1/100 (good match, confidence medium)
+  - Denis Genreau → Werder Bremen at CM: good match (74.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ## Sources
 

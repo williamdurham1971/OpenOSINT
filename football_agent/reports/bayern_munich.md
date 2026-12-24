@@ -118,10 +118,10 @@ Budget: €30m · wage ceiling €5m net
 
 - **Arnau Martínez** — 72.7/100 (good match, confidence medium)
   - Arnau Martínez → Bayern at RB: good match (72.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-- **Ronan Kpakio** — 72.5/100 (good match, confidence medium)
-  - Ronan Kpakio → Bayern at RB: good match (72.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Mattia Zanotti** — 72.4/100 (good match, confidence medium)
   - Mattia Zanotti → Bayern at RB: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Ronan Kpakio** — 72.4/100 (good match, confidence medium)
+  - Ronan Kpakio → Bayern at RB: good match (72.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

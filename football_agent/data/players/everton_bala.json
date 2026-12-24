@@ -3,14 +3,16 @@
   "name": "Everton Bala",
   "age": 27,
   "date_of_birth": "1999-01-03",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "PFC Levski Sofia",
   "current_club_league": "Bulgarian First League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,14 @@
     "https://en.bulgarian-football.com/players/francisco-everton-mota-de-castro",
     "https://fbref.com/en/players/30230d02/Everton-Bala",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_First_Professional_Football_League_(Bulgaria)",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_PFC_Levski_Sofia_season"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_PFC_Levski_Sofia_season",
+    "https://topsport.bg/cup/levski-ludogorets-v-mach-za-kupata-na-balgariya.html",
+    "https://temasport.com/2levski-lokomotiv-sf-2-0/",
+    "https://us.soccerway.com/player/everton-bala/E1ihaeaE/transfers/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Brazilian left winger (full name Francisco Everton Mota de Castro) for PFC Levski Sofia, joint-top scorer of the 2025/26 Bulgarian First League with 18 goals as Levski won their first title since 2009. Apps/minutes/assists, market value, contract and wages not publicly available -> null."
+    "notes": "Brazilian left winger (full name Francisco Everton Mota de Castro) for PFC Levski Sofia, joint-top scorer of the 2025/26 Bulgarian First League with 18 goals as Levski won their first title since 2009. Apps/minutes/assists, market value, contract and wages not publicly available -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

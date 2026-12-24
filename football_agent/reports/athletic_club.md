@@ -90,8 +90,8 @@ Budget: €10m · wage ceiling €n/am net
   - Mohamed Bayo → Athletic at ST: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 83.3/100 (strong match, confidence medium)
   - Nicolás López → Athletic at ST: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Michele Šego** — 83.0/100 (strong match, confidence medium)
-  - Michele Šego → Athletic at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Michele Šego** — 82.7/100 (strong match, confidence medium)
+  - Michele Šego → Athletic at ST: strong match (82.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### LB — medium priority
 Profile: Basque-eligible left-back 21-27  
@@ -100,10 +100,11 @@ Budget: €5m · wage ceiling €n/am net
 
 - **Jose Gaya** — 74.6/100 (good match, confidence medium)
   - Jose Gaya → Athletic at LB: good match (74.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Šimun Hrgović** — 72.6/100 (good match, confidence medium)
-  - Šimun Hrgović → Athletic at LB: good match (72.6/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Liberato Cacace** — 72.3/100 (good match, confidence medium)
   - Liberato Cacace → Athletic at LB: good match (72.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Mustafa Eskihellaç** — 72.3/100 (good match, confidence medium)
+  - Mustafa Eskihellaç → Athletic at LB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### CB — low priority
 Profile: Basque-eligible young centre-back  

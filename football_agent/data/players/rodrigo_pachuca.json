@@ -3,12 +3,14 @@
   "name": "Rodrigo Pachuca",
   "age": 21,
   "date_of_birth": "2005-07-24",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": 185,
-  "current_club": "Club Puebla",
+  "current_club": "Club Tijuana (on loan from Club Puebla)",
   "current_club_league": "Liga MX",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -16,7 +18,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Liga MX",
     "apps": 20,
@@ -40,7 +42,8 @@
       "professional debut 24 Aug 2024 (1-0 win over Club America)",
       "regular starter-level minutes: 26 apps (2024-25), 20 apps (2025-26 through Apr 2026)",
       "Mexico U-20 international, called up for the 2025 FIFA U-20 World Cup in Chile",
-      "centre-back"
+      "centre-back",
+      "one-year loan to Tijuana for 2027 with a purchase option"
     ],
     "best_system": [],
     "weak_in": []
@@ -54,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Rodrigo_Pachuca",
     "https://www.sofascore.com/football/player/rodrigo-pachuca/1507307",
-    "https://fbref.com/en/players/5fb82f8f/Rodrigo-Pachuca"
+    "https://fbref.com/en/players/5fb82f8f/Rodrigo-Pachuca",
+    "https://www.elimparcial.com/deporte/2026/12/10/xolos-y-puebla-intercambian-defensas-rumbo-al-clausura-2027/",
+    "https://carlosmartinhuerta.com.mx/rodrigo-pachuca-y-alonso-ramirez-son-bajas-del-club-puebla-de-cara-al-clausura-2027"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, career/debut history, season-by-season apps (26 in 2024-25, 20 in 2025-26 through Apr 2026), and U-20 World Cup call-up from Wikipedia/Sofascore/FBref snippets. Market value, minutes and advanced stats not found -> null."
+    "notes": "DOB, height, career/debut history, season-by-season apps (26 in 2024-25, 20 in 2025-26 through Apr 2026), and U-20 World Cup call-up from Wikipedia/Sofascore/FBref snippets. Market value, minutes and advanced stats not found -> null. CLUB CHECK 2026-12-24: current_club 'Club Puebla' -> 'Club Tijuana (on loan from Club Puebla)'; availability 'open to move' -> 'loan possible'. Move reported 2026-12 (loan)."
   }
 }

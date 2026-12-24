@@ -94,8 +94,8 @@ Budget: €15m · wage ceiling €n/am net
 - **Igor Matanović** — 75.2/100 (good match, confidence medium)
   - Igor Matanović → Frankfurt at ST: good match (75.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Michele Šego** — 73.9/100 (good match, confidence medium)
-  - Michele Šego → Frankfurt at ST: good match (73.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Michele Šego** — 73.8/100 (good match, confidence medium)
+  - Michele Šego → Frankfurt at ST: good match (73.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### CM — medium priority
 Profile: box-to-box midfielder, 21-26  
@@ -114,8 +114,8 @@ Profile: right-back 22-27
 Why: Kristensen sold to Midtjylland; Collins (22) covering.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 67.8/100 (good match, confidence medium)
-  - Kevin Amaro → Frankfurt at RB: good match (67.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
+- **Kevin Amaro** — 69.1/100 (good match, confidence medium)
+  - Kevin Amaro → Frankfurt at RB: good match (69.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
 - **Mattia Zanotti** — 66.0/100 (good match, confidence medium)
   - Mattia Zanotti → Frankfurt at RB: good match (66.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Rodrigo Pinheiro** — 65.3/100 (possible, confidence medium)

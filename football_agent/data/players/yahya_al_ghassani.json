@@ -3,12 +3,16 @@
   "name": "Yahya Al Ghassani",
   "age": 28,
   "date_of_birth": "1998-04-18",
-  "nationality": ["UAE"],
+  "nationality": [
+    "UAE"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW"],
+  "secondary_positions": [
+    "RW"
+  ],
   "preferred_foot": "both",
   "height_cm": 178,
-  "current_club": "Shabab Al Ahli",
+  "current_club": "Sharjah FC (on loan from Shabab Al Ahli)",
   "current_club_league": "UAE Pro League",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -16,7 +20,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "UAE Pro League",
     "apps": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "en"],
+    "languages": [
+      "ar",
+      "en"
+    ],
     "family_situation": "From Sharjah, UAE.",
     "public_statements": [
       "Publicly stated (The National, May 2026) that a move to Europe remains a driving personal ambition, with past reported interest from Paris FC and Angers."
@@ -62,8 +69,16 @@
     "happiness_status": "wants_move",
     "happiness_notes": "Told The National in May 2026 that playing in Europe 'remains a driving ambition,' citing past interest from Ligue 1/Ligue 2 sides Paris FC and Angers.",
     "preferred_clubs": [
-      {"club": "Paris FC", "note": "reported past interest from the French club per his own comments", "source": "https://www.thenationalnews.com/sport/football/2026/05/06/yahya-al-ghassani-on-his-european-dream-and-uaes-one-per-cent-chance-of-going-to-2026-world-cup/"},
-      {"club": "Angers", "note": "reported past interest from the French club per his own comments", "source": "https://www.thenationalnews.com/sport/football/2026/05/06/yahya-al-ghassani-on-his-european-dream-and-uaes-one-per-cent-chance-of-going-to-2026-world-cup/"}
+      {
+        "club": "Paris FC",
+        "note": "reported past interest from the French club per his own comments",
+        "source": "https://www.thenationalnews.com/sport/football/2026/05/06/yahya-al-ghassani-on-his-european-dream-and-uaes-one-per-cent-chance-of-going-to-2026-world-cup/"
+      },
+      {
+        "club": "Angers",
+        "note": "reported past interest from the French club per his own comments",
+        "source": "https://www.thenationalnews.com/sport/football/2026/05/06/yahya-al-ghassani-on-his-european-dream-and-uaes-one-per-cent-chance-of-going-to-2026-world-cup/"
+      }
     ],
     "notes": null
   },
@@ -71,11 +86,14 @@
     "https://www.thenationalnews.com/sport/football/2026/05/06/yahya-al-ghassani-on-his-european-dream-and-uaes-one-per-cent-chance-of-going-to-2026-world-cup/",
     "https://www.fotmob.com/players/959373/yahya-al-ghassani",
     "https://www.redbull.com/int-en/athlete/yahya-al-ghassani",
-    "https://www.arabnews.com/node/2304986/football"
+    "https://www.arabnews.com/node/2304986/football",
+    "https://www.emaratalyoum.com/sports/local/2026-10-03-1.2088842",
+    "https://en.wikipedia.org/wiki/Yahya_Al-Ghassani",
+    "https://starting11.com/player/yahya-al-ghassani"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, career path (Al Ahli youth -> Al Wahda 2018 -> Shabab Al Ahli 2021), honours, and the explicit 'European dream' quote are from The National (May 2026), Fotmob and Red Bull athlete profile. 2025/26 stat line (463 minutes, 2 goals, 4 assists) is a partial-season Fotmob snapshot, not final. 2022/23 title-season tally (7 goals, 4 assists) is from Arab News/Red Bull and kept separate from the 2025/26 line. Contract length, market value and wage not found -> null."
+    "notes": "DOB, career path (Al Ahli youth -> Al Wahda 2018 -> Shabab Al Ahli 2021), honours, and the explicit 'European dream' quote are from The National (May 2026), Fotmob and Red Bull athlete profile. 2025/26 stat line (463 minutes, 2 goals, 4 assists) is a partial-season Fotmob snapshot, not final. 2022/23 title-season tally (7 goals, 4 assists) is from Arab News/Red Bull and kept separate from the 2025/26 line. Contract length, market value and wage not found -> null. CLUB CHECK 2026-12-24: current_club 'Shabab Al Ahli' -> 'Sharjah FC (on loan from Shabab Al Ahli)'; availability 'open to move' -> 'loan possible'. Move reported 2026-09 (loan). One source calls the move permanent; two list a loan."
   }
 }

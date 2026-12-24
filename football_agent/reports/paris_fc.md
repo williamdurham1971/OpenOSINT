@@ -91,8 +91,8 @@ Budget: €12m · wage ceiling €n/am net
 
 - **Yahia Fofana** — 78.7/100 (strong match, confidence medium)
   - Yahia Fofana → Paris FC at GK: strong match (78.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **El Mehdi Al Harrar** — 78.3/100 (strong match, confidence medium)
-  - El Mehdi Al Harrar → Paris FC at GK: strong match (78.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **El Mehdi Al Harrar** — 78.0/100 (strong match, confidence medium)
+  - El Mehdi Al Harrar → Paris FC at GK: strong match (78.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Maduka Okoye** — 76.8/100 (good match, confidence medium)
   - Maduka Okoye → Paris FC at GK: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
@@ -105,8 +105,8 @@ Budget: €12m · wage ceiling €n/am net
   - Rodrigo Pinheiro → Paris FC at RB: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Arnau Martínez** — 78.3/100 (strong match, confidence medium)
   - Arnau Martínez → Paris FC at RB: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Kevin Amaro** — 76.8/100 (good match, confidence medium)
-  - Kevin Amaro → Paris FC at RB: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Kevin Amaro** — 76.9/100 (good match, confidence medium)
+  - Kevin Amaro → Paris FC at RB: good match (76.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### DM — low priority
 Profile: ball-winning holding midfielder, 21-26  

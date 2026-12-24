@@ -3,20 +3,22 @@
   "name": "Richard Borja",
   "age": 22,
   "date_of_birth": "2004-04-28",
-  "nationality": ["ECU"],
+  "nationality": [
+    "ECU"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Barcelona SC",
   "current_club_league": "Ecuadorian Serie A",
-  "contract_until": null,
+  "contract_until": 2026,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "LigaPro (Ecuador)",
     "apps": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,14 @@
   "sources": [
     "https://www.playmakerstats.com/player/richard-borja/1238421?epoca_id=0",
     "https://www.soccerway.com/player/borja-richard/4U67cLcf/",
-    "https://www.footballtransfers.com/en/players/richard-alberto-borja-suarez"
+    "https://www.footballtransfers.com/en/players/richard-alberto-borja-suarez",
+    "https://espndeportes.espn.com/futbol/jugador/_/id/283990/richard-borja",
+    "https://www.flashscore.es/jugador/borja-richard/4U67cLcf/",
+    "https://es.soccerway.com/jugador/borja-richard/4U67cLcf"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "22-year-old Ecuadorian forward at Barcelona Sporting Club (Guayaquil), part of a squad noted for depth in attack. Very limited recorded 2026 first-team minutes (19 minutes, 0 goals/assists per Fotmob-derived aggregator), so his current standing as a first-team regular is uncertain -- flagged low confidence pending fuller-season data. Apps/starts totals, market value, contract and wages not publicly available -> null. Included to deepen the under-represented Ecuadorian Serie A / LigaPro."
+    "notes": "22-year-old Ecuadorian forward at Barcelona Sporting Club (Guayaquil), part of a squad noted for depth in attack. Very limited recorded 2026 first-team minutes (19 minutes, 0 goals/assists per Fotmob-derived aggregator), so his current standing as a first-team regular is uncertain -- flagged low confidence pending fuller-season data. Apps/starts totals, market value, contract and wages not publicly available -> null. Included to deepen the under-represented Ecuadorian Serie A / LigaPro. CLUB CHECK 2026-12-24: contract_until None -> 2026; availability 'open to move' -> 'contract running down'. Contract end from two databases. Club only weakly confirmed after June 2026."
   }
 }

@@ -103,8 +103,8 @@ Budget: €5m · wage ceiling €n/am net
 
 - **Serginho** — 77.4/100 (good match, confidence medium)
   - Serginho → Köln at CM: good match (77.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (34).
-- **Denis Genreau** — 76.8/100 (good match, confidence medium)
-  - Denis Genreau → Köln at CM: good match (76.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Denis Genreau** — 76.7/100 (good match, confidence medium)
+  - Denis Genreau → Köln at CM: good match (76.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **László Bénes** — 75.7/100 (good match, confidence medium)
   - László Bénes → Köln at CM: good match (75.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 

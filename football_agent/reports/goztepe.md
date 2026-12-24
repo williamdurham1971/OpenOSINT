@@ -94,16 +94,16 @@ Budget: €3m · wage ceiling €n/am net
   - Serginho → Göztepe at CM: strong match (80.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **László Bénes** — 78.4/100 (strong match, confidence medium)
   - László Bénes → Göztepe at CM: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Denis Genreau** — 74.5/100 (good match, confidence medium)
-  - Denis Genreau → Göztepe at CM: good match (74.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Denis Genreau** — 74.4/100 (good match, confidence medium)
+  - Denis Genreau → Göztepe at CM: good match (74.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: back-up keeper  
 Why: Gugeshashvili reported heading for exit (Sep 2026).  
 Budget: €0.5m · wage ceiling €n/am net
 
-- **Amas Obasogie** — 64.3/100 (possible, confidence medium)
-  - Amas Obasogie → Göztepe at GK: possible (64.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Amas Obasogie** — 66.6/100 (good match, confidence medium)
+  - Amas Obasogie → Göztepe at GK: good match (66.6/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (48).
 - **Kauê** — 63.8/100 (possible, confidence medium)
   - Kauê → Göztepe at GK: possible (63.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Hamza Alaa** — 63.5/100 (possible, confidence medium)

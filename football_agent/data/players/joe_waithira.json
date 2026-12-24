@@ -3,20 +3,22 @@
   "name": "Joe Waithira",
   "age": 29,
   "date_of_birth": "1996-11-06",
-  "nationality": ["KEN"],
+  "nationality": [
+    "KEN"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": null,
-  "current_club": "Murang'a Seal FC",
-  "current_club_league": "Kenyan Premier League",
-  "contract_until": null,
+  "current_club": "Jamus SC",
+  "current_club_league": "South Sudan Premier League",
+  "contract_until": 2028,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Kenyan Premier League",
     "apps": null,
@@ -38,8 +40,8 @@
     "tags": [
       "left-footed finisher",
       "2025/26 Kenyan Premier League Golden Boot winner (19 goals)",
-      "team captain",
-      "joined mid-season Jan 2024, over 70 appearances since"
+      "former Murang'a Seal captain",
+      "over 70 appearances for Murang'a Seal from January 2024, joined Jamus SC in June 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sw", "en"],
+    "languages": [
+      "sw",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [
       "Told Daily Nation (2026) he is 'targeting over 20 goals' as he builds on his Golden Boot form."
@@ -69,11 +74,13 @@
     "https://nation.africa/kenya/sports/football/joseph-waithira-my-left-foot-paid-off-big-time-5505570",
     "https://thekenyatimes.com/latest-kenya-times-news/joe-waithiras-journey-from-kiharu-to-kenya-premier-league-star/",
     "https://k24.digital/sports/muranga-seal-prolific-striker-waithira-keen-to-extend-goal-tally-in-posta-rangers-clash",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kenyan_Premier_League"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kenyan_Premier_League",
+    "https://mozzartsport.co.ke/football/news/fkf-premier-league-top-scorer-joins-south-sudanese-side/66157",
+    "https://k24.digital/sports/kpl/fkf-pl-top-scorer-joe-waithira-joins-south-sudan-outfit-jamus-sc"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Also referred to as 'Joseph Waithira'/'Joe Waithira' interchangeably across Kenyan press; treated as same player. Confirmed 2025/26 Kenyan Premier League Golden Boot winner with 19 goals for Murang'a Seal FC, captain, left-footed striker. DOB (6 Nov 1996) from search snippet, not independently cross-verified on a second primary source; age therefore medium confidence. Apps/minutes/assists, market value, contract and wages not publicly available -> null. Older than the pilot's typical 18-27 target age but included for a well-documented, verifiable domestic-league story (Golden Boot, captaincy) in an under-represented league (Kenyan Premier League)."
+    "notes": "Also referred to as 'Joseph Waithira'/'Joe Waithira' interchangeably across Kenyan press; treated as same player. Confirmed 2025/26 Kenyan Premier League Golden Boot winner with 19 goals for Murang'a Seal FC, captain, left-footed striker. DOB (6 Nov 1996) from search snippet, not independently cross-verified on a second primary source; age therefore medium confidence. Apps/minutes/assists, market value, contract and wages not publicly available -> null. Older than the pilot's typical 18-27 target age but included for a well-documented, verifiable domestic-league story (Golden Boot, captaincy) in an under-represented league (Kenyan Premier League). CLUB CHECK 2026-12-24: current_club \"Murang'a Seal FC\" -> 'Jamus SC'; current_club_league 'Kenyan Premier League' -> 'South Sudan Premier League'; contract_until None -> 2028; availability 'open to move' -> None. Move reported 2026-06-09 (transfer). Two-year deal, so 2028."
   }
 }

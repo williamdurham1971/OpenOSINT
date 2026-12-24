@@ -85,8 +85,8 @@ Budget: €10m · wage ceiling €1.5m net
   - Liam Scales → PSV at LB: good match (77.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jose Gaya** — 77.4/100 (good match, confidence medium)
   - Jose Gaya → PSV at LB: good match (77.4/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-- **Andrei Borza** — 74.7/100 (good match, confidence medium)
-  - Andrei Borza → PSV at LB: good match (74.7/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (33).
+- **Andrei Borza** — 74.9/100 (good match, confidence medium)
+  - Andrei Borza → PSV at LB: good match (74.9/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (35).
 
 ### CB — medium priority
 Profile: dominant, quick centre-back for a high line, 22-27  

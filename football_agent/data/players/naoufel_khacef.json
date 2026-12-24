@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": 179,
-  "current_club": "CR Belouizdad",
-  "current_club_league": "Algerian Ligue 1",
-  "contract_until": 2026,
+  "current_club": "Al-Ahly Benghazi",
+  "current_club_league": "Libyan Premier League",
+  "contract_until": 2028,
   "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Algerian Ligue 1",
     "apps": null,
@@ -40,7 +40,7 @@
     "tags": [
       "left-back",
       "Algeria U23 international pedigree",
-      "long-tenured CR Belouizdad squad member, contract to June 2026"
+      "long-tenured at CR Belouizdad until Al-Ahly Benghazi activated his release clause in October 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -70,11 +70,15 @@
     "https://en.wikipedia.org/wiki/Naoufel_Khacef",
     "https://www.espn.com/soccer/player/_/id/285543/naoufel-khacef",
     "https://www.transfermarkt.co.uk/naoufel-khacef/profil/spieler/462738",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://africasoccer.com/khacef-cr-belouizdad-al-ahly-benghazi-transfer/",
+    "https://www.eremnews.com/sports/j2yl6mg",
+    "https://www.ysscores.com/en/news/14062819/noufel-khasaf-leaves-cr-belouizdad-to-join-ahli-benghazi",
+    "https://www.eremnews.com/sports/3yju111"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 28, at upper edge of pilot's target band; included as a long-serving CR Belouizdad left-back with a contract confirmed through June 2026. 2025/26 season stats and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled market_value_eur_m (value dated 2026-06-11)."
+    "notes": "Age 28, at upper edge of pilot's target band; included as a long-serving CR Belouizdad left-back with a contract confirmed through June 2026. 2025/26 season stats and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled market_value_eur_m (value dated 2026-06-11). CLUB CHECK 2026-12-24: current_club 'CR Belouizdad' -> 'Al-Ahly Benghazi'; current_club_league 'Algerian Ligue 1' -> 'Libyan Premier League'; contract_until 2026 -> 2028; availability 'open to move' -> None. Move reported 2026-10-06 (transfer). Reports link him with a winter return to Algeria (USM Alger, CR Belouizdad); nothing completed in the sources found."
   }
 }

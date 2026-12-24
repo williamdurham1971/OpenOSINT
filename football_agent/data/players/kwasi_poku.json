@@ -15,7 +15,7 @@
   "height_cm": null,
   "current_club": "Vancouver Whitecaps FC",
   "current_club_league": "MLS",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -85,11 +85,12 @@
     "https://canadiansoccerdaily.com/2026/07/30/vancouver-whitecaps-sign-canada-international-forward-former-cpl-standout-kwasi-poku/",
     "https://canadiansoccerdaily.com/2026/03/04/belgian-club-docked-points-over-unpaid-kwasi-poku-transfer-fee-owed-to-forge-fc/",
     "https://www.whitecapsfc.com/news/vwfc-acquire-kwasi-poku",
-    "https://us.soccerway.com/player/poku-kwasi/jouXnq9F/"
+    "https://us.soccerway.com/player/poku-kwasi/jouXnq9F/",
+    "https://www.tsn.ca/soccer/article/whitecaps-sign-former-cpl-star-poku-through-2028/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age estimated as 23 (21 at Aug 2024 transfer, +2 years to Sep 2026); exact DOB not found -> null. Career path (Forge FC -> RWD Molenbeek -> Vancouver Whitecaps, signed 30 Jul 2026) confirmed across CanPL.ca/Wikipedia/Canadian Soccer Daily. Belgian-league stats and current MLS stats not found via WebSearch -> null. Interesting case of a CPL export returning to MLS rather than staying in Europe, useful data point on North American player pathways. ADDED 2026-12-24: date_of_birth 2003-02-06 (two web sources agree)."
+    "notes": "Age estimated as 23 (21 at Aug 2024 transfer, +2 years to Sep 2026); exact DOB not found -> null. Career path (Forge FC -> RWD Molenbeek -> Vancouver Whitecaps, signed 30 Jul 2026) confirmed across CanPL.ca/Wikipedia/Canadian Soccer Daily. Belgian-league stats and current MLS stats not found via WebSearch -> null. Interesting case of a CPL export returning to MLS rather than staying in Europe, useful data point on North American player pathways. ADDED 2026-12-24: date_of_birth 2003-02-06 (two web sources agree). CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

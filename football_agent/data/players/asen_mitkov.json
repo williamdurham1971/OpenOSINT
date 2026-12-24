@@ -3,14 +3,16 @@
   "name": "Asen Mitkov",
   "age": 21,
   "date_of_birth": "2005-02-17",
-  "nationality": ["BUL"],
+  "nationality": [
+    "BUL"
+  ],
   "position": "DM",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Levski Sofia",
   "current_club_league": "Bulgarian First League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["bg"],
+    "languages": [
+      "bg"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,14 @@
   "sources": [
     "https://www.sofascore.com/football/player/asen-ivanov-mitkov/1122620",
     "https://www.uefa.com/under21/teams/players/250168446--asen-mitkov/statistics/",
-    "https://en.wikipedia.org/wiki/Asen_Mitkov"
+    "https://en.wikipedia.org/wiki/Asen_Mitkov",
+    "https://topsport.bg/parva-liga/levski-lokomotiv-sofiya-startovi-sastavi.html",
+    "https://topsport.bg/cup/levski-ludogorets-v-mach-za-kupata-na-balgariya.html",
+    "https://bg.soccerway.com/player/mitkov-asen/v9IoY8In"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, academy history (joined 2019, pro contract Feb 2021) and Bulgaria U21 involvement from Wikipedia/UEFA-derived snippets via WebSearch. 2025/26 First League stats (0 goals, 2 assists, 643 minutes, 3 yellows) from FotMob/Sofascore-derived snippet; apps not given -> null. Confirmed part of Levski's 2025/26 title-winning squad (per earlier league-season search). Height, preferred foot, contract, market value, fee and wage not found -> null."
+    "notes": "DOB, nationality, academy history (joined 2019, pro contract Feb 2021) and Bulgaria U21 involvement from Wikipedia/UEFA-derived snippets via WebSearch. 2025/26 First League stats (0 goals, 2 assists, 643 minutes, 3 yellows) from FotMob/Sofascore-derived snippet; apps not given -> null. Confirmed part of Levski's 2025/26 title-winning squad (per earlier league-season search). Height, preferred foot, contract, market value, fee and wage not found -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

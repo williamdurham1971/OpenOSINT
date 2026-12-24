@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import json
 import shutil
 from datetime import date
@@ -190,3 +191,54 @@ def test_api_router(registry):
     assert cl.post("/quality/conflicts/zzz/resolve", json={"by": "a", "reason": "b"}).status_code == 404
     assert cl.post("/quality/conflicts/troy_parrott__real_betis/resolve",
                    json={"by": "a", "reason": "b", "status": "bogus"}).status_code == 422
+
+
+# ------------------------------------------------------------------ own club / retired / league country
+def _engine_with(**player_over):
+    from football_agent.loader import load_clubs, load_players
+    from football_agent.matching.engine import MatchEngine
+
+    clubs = load_clubs()
+    p = dataclasses.replace(next(iter(load_players().values())), **player_over)
+    return MatchEngine(clubs, {p.player_id: p}), p
+
+
+@pytest.mark.parametrize("text,ids", [
+    ("Leeds United", ["leeds_united"]),
+    ("SL Benfica", ["benfica"]),
+    ("SC Braga", ["braga"]),
+    ("Athletic Club (Bilbao)", ["athletic_club"]),
+    ("Juventus (on loan from Tottenham Hotspur)", ["juventus", "tottenham_hotspur"]),
+    ("Real Sociedad (loan from Chelsea)", ["real_sociedad", "chelsea"]),
+    ("Juventus FC (on loan at Atlético Madrid, 2026/27)", ["juventus", "atletico_madrid"]),
+    ("Sporting CP B (on loan from CD Leganés)", ["sporting_cp"]),
+    ("Barcelona SC", []), ("Liverpool FC (Montevideo)", []), ("Inter Miami CF", []),
+    ("Racing Club", []), (None, []),
+])
+def test_player_is_never_recommended_to_a_club_that_holds_him(text, ids):
+    eng, p = _engine_with(current_club=text)
+    assert eng.own_club_ids(p) == ids
+    ranked = {r.club_id for r in eng.rank_clubs_for_player(p.player_id, limit=500)}
+    assert ranked == set(eng.clubs) - set(ids)
+    for cid in ids:
+        assert eng.rank_players_for_club(cid) == []
+
+
+def test_retired_player_is_not_recommended():
+    eng, p = _engine_with(availability="retired", current_club=None)
+    assert eng.rank_clubs_for_player(p.player_id) == []
+    assert eng.rank_players_for_club("arsenal") == []
+    assert "Player has retired." in eng.score(p, eng.clubs["arsenal"]).red_flags
+
+
+@pytest.mark.parametrize("league,country", [
+    ("Premier League", "ENG"), ("Egyptian Premier League", "EGY"), ("Kenyan Premier League", "KEN"),
+    ("Ukrainian Premier League", "UKR"), ("Ligue 1", "FRA"), ("Ligue 1 (Ivory Coast)", "CIV"),
+    ("Algerian Ligue 1", "ALG"), ("Serie A", "ITA"), ("Ecuadorian Serie A", "ECU"),
+    ("Brasileirão Série A", "BRA"), ("Belgian Pro League", "BEL"), ("UAE Pro League", "UAE"),
+    ("Scottish Championship", "SCO"), ("Austrian Bundesliga", "AUT"), (None, None),
+])
+def test_league_country_reads_the_qualifier_first(league, country):
+    from football_agent.culture import league_country
+
+    assert league_country(league) == country

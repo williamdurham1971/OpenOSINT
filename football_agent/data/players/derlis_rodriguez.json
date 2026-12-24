@@ -3,12 +3,14 @@
   "name": "Derlis Rodríguez",
   "age": 29,
   "date_of_birth": "1997-09-18",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": 175,
-  "current_club": "Club Guaraní",
+  "current_club": "Cerro Porteño",
   "current_club_league": "División Profesional Paraguay (Copa de Primera)",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -16,7 +18,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": null,
-  "availability": "loan possible",
+  "availability": null,
   "stats_2025_26": {
     "competition": "División Profesional Paraguay",
     "apps": 35,
@@ -37,7 +39,7 @@
   "style_profile": {
     "tags": [
       "central midfielder, born in Capiatá, Paraguay",
-      "moved to Club Guaraní on a season-long loan from Cerro Porteño (2026), having made 35 appearances there",
+      "on loan at Club Guaraní from Cerro Porteño until 30 June 2026, now back at Cerro Porteño",
       "prior career spells at Tacuary, Deportivo Santaní and Libertad",
       "Paraguay U-23 international"
     ],
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,15 @@
     "https://d10.ultimahora.com/derlis-rodriguez-es-nuevo-jugador-de-guarani",
     "https://www.espn.com.ar/futbol/jugador/_/id/268138/derlis-rodriguez",
     "https://www.fichajes.com/jugador/derlis-osmar-rodriguez-maciel/",
-    "https://www.livefutbol.com/person/pe431753/"
+    "https://www.livefutbol.com/person/pe431753/",
+    "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/07/21/cerro-porteno-confirma-el-regreso-de-derlis-rodriguez/",
+    "https://www.abc.com.py/deportes/futbol/superclasico/2026/08/23/olimpia-vs-cerro-porteno-el-clasico-del-futbol-paraguayo-en-vivo/?outputType=amp",
+    "https://es.soccerway.com/jugador/rodriguez-derlis/KIqygdBH/traspasos",
+    "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/08/07/cinco-nuevos-en-la-lista-de-buena-fe-de-cerro-porteno-para-la-libertadores/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via D10/Ultima Hora (Paraguay), ESPN Argentina, Fichajes and Livefutbol. Full name Derlis Osmar Rodríguez Maciel, born 18 Sep 1997 in Capiatá, 175cm/76kg, midfielder. Moved to Club Guaraní on a one-season loan from Cerro Porteño in 2026 after 35 appearances there. Outside the 18-27 target age band by one year but is a real, verifiable, currently-active domestic Paraguayan Primera player -- included to help cover the previously-uncovered Paraguay/Guaraní slot. 2025/26 goals, assists, minutes, height/weight cross-checked only loosely across sources, preferred foot, contract and market value not found in snippets -> null."
+    "notes": "Real, currently active player -- confirmed via D10/Ultima Hora (Paraguay), ESPN Argentina, Fichajes and Livefutbol. Full name Derlis Osmar Rodríguez Maciel, born 18 Sep 1997 in Capiatá, 175cm/76kg, midfielder. Moved to Club Guaraní on a one-season loan from Cerro Porteño in 2026 after 35 appearances there. Outside the 18-27 target age band by one year but is a real, verifiable, currently-active domestic Paraguayan Primera player -- included to help cover the previously-uncovered Paraguay/Guaraní slot. 2025/26 goals, assists, minutes, height/weight cross-checked only loosely across sources, preferred foot, contract and market value not found in snippets -> null. CLUB CHECK 2026-12-24: current_club 'Club Guaraní' -> 'Cerro Porteño'; availability 'loan possible' -> None. Move reported 2026-07 (loan ended)."
   }
 }

@@ -102,10 +102,10 @@ Profile: creative No. 10 / second striker, 22-27, Spanish-speaking
 Why: Griezmann (free) and Almada (EUR 10m) both left; Lee Kang-in is the only new creator  
 Budget: €30m · wage ceiling €5m net
 
-- **Toni Fruk** — 78.4/100 (strong match, confidence medium)
-  - Toni Fruk → Atlético at AM: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Ștefan Baiaram** — 77.2/100 (good match, confidence medium)
-  - Ștefan Baiaram → Atlético at AM: good match (77.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Toni Fruk** — 78.1/100 (strong match, confidence medium)
+  - Toni Fruk → Atlético at AM: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Ștefan Baiaram** — 77.0/100 (good match, confidence medium)
+  - Ștefan Baiaram → Atlético at AM: good match (77.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Christoph Baumgartner** — 76.6/100 (good match, confidence medium)
   - Christoph Baumgartner → Atlético at AM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
@@ -129,10 +129,10 @@ Budget: €15m · wage ceiling €2m net
 
 - **Yahia Fofana** — 71.4/100 (good match, confidence medium)
   - Yahia Fofana → Atlético at GK: good match (71.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-- **El Mehdi Al Harrar** — 69.4/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Atlético at GK: good match (69.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 - **Maduka Okoye** — 69.1/100 (good match, confidence medium)
   - Maduka Okoye → Atlético at GK: good match (69.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
+- **El Mehdi Al Harrar** — 68.9/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Atlético at GK: good match (68.9/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 
 ## Sources
 

@@ -74,8 +74,8 @@ Budget: €2m · wage ceiling €n/am net
 
 - **Bo Åsulv Hegland** — 74.0/100 (good match, confidence medium)
   - Bo Åsulv Hegland → Kasımpaşa at AM: good match (74.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
-- **Florin Tănase** — 72.5/100 (good match, confidence medium)
-  - Florin Tănase → Kasımpaşa at AM: good match (72.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Florin Tănase** — 72.2/100 (good match, confidence medium)
+  - Florin Tănase → Kasımpaşa at AM: good match (72.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Serginho** — 72.1/100 (good match, confidence medium)
   - Serginho → Kasımpaşa at AM: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
@@ -89,8 +89,8 @@ Budget: €2m · wage ceiling €n/am net
 - **Craig Halkett** — 73.7/100 (good match, confidence medium)
   - Craig Halkett → Kasımpaşa at CB: good match (73.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Thabo Moloisane** — 73.1/100 (good match, confidence medium)
-  - Thabo Moloisane → Kasımpaşa at CB: good match (73.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Thabo Moloisane** — 72.5/100 (good match, confidence medium)
+  - Thabo Moloisane → Kasımpaşa at CB: good match (72.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ## Sources
 

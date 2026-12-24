@@ -81,12 +81,12 @@ Profile: athletic right wing-back, 21-26
 Why: Norton-Cuffy sold to Hull on deadline day; Ellertsson (a midfielder) used at right wing-back.  
 Budget: €5m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 78.3/100 (strong match, confidence medium)
-  - Kevin Amaro → Genoa at RB: strong match (78.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (52).
-- **Ronan Kpakio** — 71.0/100 (good match, confidence medium)
-  - Ronan Kpakio → Genoa at RB: good match (71.0/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Tristan Brown** — 70.9/100 (good match, confidence medium)
-  - Tristan Brown → Genoa at RB: good match (70.9/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
+- **Kevin Amaro** — 79.0/100 (strong match, confidence medium)
+  - Kevin Amaro → Genoa at RB: strong match (79.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Ronan Kpakio** — 70.9/100 (good match, confidence medium)
+  - Ronan Kpakio → Genoa at RB: good match (70.9/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
+- **Juan David Mosquera** — 70.8/100 (good match, confidence medium)
+  - Juan David Mosquera → Genoa at RB: good match (70.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### LB — medium priority
 Profile: left wing-back with crossing, 22-28  
@@ -111,9 +111,8 @@ Budget: €6m · wage ceiling €n/am net
   - Nicolás López → Genoa at ST: good match (70.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mohamed Bayo** — 69.2/100 (good match, confidence medium)
   - Mohamed Bayo → Genoa at ST: good match (69.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Ante Budimir** — 68.2/100 (good match, confidence medium)
-  - Ante Budimir → Genoa at ST: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
+- **Zsombor Gruber** — 68.7/100 (good match, confidence medium)
+  - Zsombor Gruber → Genoa at ST: good match (68.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

@@ -14,13 +14,13 @@
   "height_cm": 177,
   "current_club": "Zamalek SC",
   "current_club_league": "Egyptian Premier League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "not for sale",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Egyptian Premier League",
     "apps": null,
@@ -72,11 +72,13 @@
     "https://futscore.com/en/world-cup-2026/player/ahmed-fatouh-34195918",
     "https://www.goal.com/en/lists/egypt-squad-world-cup-2026/blt1c1cfbba8006a3ef",
     "https://www.transfermarkt.co.uk/ahmed-fatouh/profil/spieler/465966",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://m.akhbarelyom.com/news/NewDetails/4889962/1/انطلاق-مباراة-الزمالك-والأهلي-في-القمة-1",
+    "https://m.akhbarelyom.com/news/NewDetails/4870315/1/موقف-أحمد-فتوح-من-تجديد-عقده-مع-الزمالك"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Added to address LB under-representation via a second Egyptian Premier League club (Zamalek, distinct from Al Ahly). DOB per Wikipedia. 2025/26 statline, height, wages, market value, contract length not found in available snippets -> null. Zamalek is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-20)."
+    "notes": "Added to address LB under-representation via a second Egyptian Premier League club (Zamalek, distinct from Al Ahly). DOB per Wikipedia. 2025/26 statline, height, wages, market value, contract length not found in available snippets -> null. Zamalek is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-20). CLUB CHECK 2026-12-24: contract_until None -> 2027; availability 'not for sale' -> 'contract running down'. Reported free to sign elsewhere from January 2027."
   }
 }

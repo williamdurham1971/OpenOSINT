@@ -77,10 +77,10 @@ Profile: left-footed goal-scoring wide forward, 21-26
 Why: Mason Greenwood (main attacking output) sold to Fenerbahce for ~EUR 39m; Weah is a RB/RW hybrid rather than a like-for-like scorer  
 Budget: €20m · wage ceiling €n/am net
 
-- **Alexandru Dobre** — 81.9/100 (strong match, confidence medium)
-  - Alexandru Dobre → Marseille at RW: strong match (81.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Andrei Cordea** — 80.4/100 (strong match, confidence medium)
-  - Andrei Cordea → Marseille at RW: strong match (80.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Alexandru Dobre** — 81.7/100 (strong match, confidence medium)
+  - Alexandru Dobre → Marseille at RW: strong match (81.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Andrei Cordea** — 80.2/100 (strong match, confidence medium)
+  - Andrei Cordea → Marseille at RW: strong match (80.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Romain Del Castillo** — 80.0/100 (strong match, confidence medium)
   - Romain Del Castillo → Marseille at RW: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
@@ -104,11 +104,10 @@ Budget: €8m · wage ceiling €n/am net
 
 - **Yahia Fofana** — 77.1/100 (good match, confidence medium)
   - Yahia Fofana → Marseille at GK: good match (77.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **El Mehdi Al Harrar** — 74.0/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Marseille at GK: good match (74.0/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Yehvann Diouf** — 70.6/100 (good match, confidence medium)
-  - Yehvann Diouf → Marseille at GK: good match (70.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
+- **El Mehdi Al Harrar** — 73.7/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Marseille at GK: good match (73.7/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Amas Obasogie** — 70.7/100 (good match, confidence medium)
+  - Amas Obasogie → Marseille at GK: good match (70.7/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (49).
 
 ### CM — medium priority
 Profile: box-to-box CM, 22-27  
@@ -117,8 +116,8 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Serginho** — 78.3/100 (strong match, confidence medium)
   - Serginho → Marseille at CM: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Denis Genreau** — 76.3/100 (good match, confidence medium)
-  - Denis Genreau → Marseille at CM: good match (76.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Denis Genreau** — 76.1/100 (good match, confidence medium)
+  - Denis Genreau → Marseille at CM: good match (76.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Timothé Cognat** — 75.0/100 (good match, confidence medium)
   - Timothé Cognat → Marseille at CM: good match (75.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 

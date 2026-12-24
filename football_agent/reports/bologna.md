@@ -105,13 +105,12 @@ Profile: successor to Skorupski, 22-28
 Why: Skorupski is 35; no sourced successor.  
 Budget: €5m · wage ceiling €n/am net
 
-- **El Mehdi Al Harrar** — 72.0/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Bologna at GK: good match (72.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
+- **El Mehdi Al Harrar** — 71.8/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Bologna at GK: good match (71.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 - **Alex Paulsen** — 65.5/100 (possible, confidence medium)
   - Alex Paulsen → Bologna at GK: possible (65.5/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
-- **Hamza Alaa** — 64.6/100 (possible, confidence medium)
-  - Hamza Alaa → Bologna at GK: possible (64.6/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
-  - ⚠ Current club publicly not selling.
+- **Yahia Fofana** — 63.6/100 (possible, confidence medium)
+  - Yahia Fofana → Bologna at GK: possible (63.6/100). Driven by statistical fit and positional need; weakest area is positional need (50).
 
 ## Sources
 

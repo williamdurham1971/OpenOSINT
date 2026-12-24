@@ -3,13 +3,15 @@
   "name": "Anas Soufeir",
   "age": 25,
   "date_of_birth": "2001-04-21",
-  "nationality": ["MAR"],
+  "nationality": [
+    "MAR"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": null,
   "current_club": "Olympique de Safi",
-  "current_club_league": "Botola Pro",
+  "current_club_league": "Botola Pro D2",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
@@ -52,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +69,15 @@
   "sources": [
     "https://www.footmercato.net/joueur/anas-soufeir/",
     "https://fr.allafrica.com/stories/202604240542.html",
-    "https://www.fotmob.com/th/players/1688334/anas-soufeir"
+    "https://www.fotmob.com/th/players/1688334/anas-soufeir",
+    "https://www.fotmob.com/players/1688334",
+    "https://africa.espn.com/football/player/_/id/415011/anas-soufeir",
+    "https://www.moroccoworldnews.com/2026/07/326941/olympique-safi-relegated-as-botola-pro-title-race-goes-to-final-day/",
+    "https://es.besoccer.com/equipo/olympic-safi"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 21 April 2001; Moroccan right-back, right-footed, at Olympique de Safi. Two slightly conflicting stat snippets found: a player-page listing of 0 goals/167 minutes for 2025/26, versus a club-level summary crediting him as the team's 'chief creator' with 1 assist -- both are reported as-is rather than reconciled into a single invented number (goals=0 from the more specific source; assists left null given the ambiguity). A French-language allAfrica.com match report confirms a 90th-minute goal he scored against Renaissance Zemamra in April 2026. Height, contract length and market value not found -> null."
+    "notes": "Born 21 April 2001; Moroccan right-back, right-footed, at Olympique de Safi. Two slightly conflicting stat snippets found: a player-page listing of 0 goals/167 minutes for 2025/26, versus a club-level summary crediting him as the team's 'chief creator' with 1 assist -- both are reported as-is rather than reconciled into a single invented number (goals=0 from the more specific source; assists left null given the ambiguity). A French-language allAfrica.com match report confirms a 90th-minute goal he scored against Renaissance Zemamra in April 2026. Height, contract length and market value not found -> null. CLUB CHECK 2026-12-24: current_club_league 'Botola Pro' -> 'Botola Pro D2'. Safi were relegated on 2 July 2026. Club only weakly confirmed."
   }
 }

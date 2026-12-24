@@ -81,23 +81,23 @@ Budget: €8m · wage ceiling €n/am net
 
 - **Mohamed Bayo** — 85.2/100 (strong match, confidence medium)
   - Mohamed Bayo → Valencia at ST: strong match (85.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Leandro Godoy** — 81.9/100 (strong match, confidence medium)
-  - Leandro Godoy → Valencia at ST: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Michele Šego** — 81.5/100 (strong match, confidence medium)
-  - Michele Šego → Valencia at ST: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Leandro Godoy** — 81.5/100 (strong match, confidence medium)
+  - Leandro Godoy → Valencia at ST: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Michele Šego** — 81.2/100 (strong match, confidence medium)
+  - Michele Šego → Valencia at ST: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### DM — medium priority
 Profile: ball-winning midfielder  
 Why: Dieng injured and Guido Rodriguez (32) suspended at MD15; Santamaria sold.  
 Budget: €5m · wage ceiling €n/am net
 
-- **Dálcio** — 77.3/100 (good match, confidence medium)
-  - Dálcio → Valencia at DM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Dálcio** — 77.1/100 (good match, confidence medium)
+  - Dálcio → Valencia at DM: good match (77.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 - **Sean Zawadzki** — 74.9/100 (good match, confidence medium)
   - Sean Zawadzki → Valencia at DM: good match (74.9/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (54).
-- **Florin Tănase** — 73.7/100 (good match, confidence medium)
-  - Florin Tănase → Valencia at DM: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Florin Tănase** — 73.5/100 (good match, confidence medium)
+  - Florin Tănase → Valencia at DM: good match (73.5/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### LB — medium priority
 Profile: left-back to share load with Gaya  

@@ -72,8 +72,8 @@ Budget: €20m · wage ceiling €n/am net
 
 - **Kristian Hlynsson** — 82.7/100 (strong match, confidence medium)
   - Kristian Hlynsson → Monaco at AM: strong match (82.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Toni Fruk** — 82.0/100 (strong match, confidence medium)
-  - Toni Fruk → Monaco at AM: strong match (82.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Toni Fruk** — 81.7/100 (strong match, confidence medium)
+  - Toni Fruk → Monaco at AM: strong match (81.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Ibrahim Maza** — 81.4/100 (strong match, confidence medium)
   - Ibrahim Maza → Monaco at AM: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
@@ -83,11 +83,11 @@ Profile: left wing-back for a back-three system, 21-26
 Why: Caio Henrique left; Nazinho/Mawissa rotating at LWB per Dec 2026 lineups  
 Budget: €10m · wage ceiling €n/am net
 
-- **Andrei Borza** — 73.2/100 (good match, confidence medium)
-  - Andrei Borza → Monaco at LB: good match (73.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Aaron Zehnter** — 73.0/100 (good match, confidence medium)
   - Aaron Zehnter → Monaco at LB: good match (73.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
+- **Andrei Borza** — 73.0/100 (good match, confidence medium)
+  - Andrei Borza → Monaco at LB: good match (73.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Umut Erdem** — 72.5/100 (good match, confidence medium)
   - Umut Erdem → Monaco at LB: good match (72.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 

@@ -3,14 +3,16 @@
   "name": "Suhail Al-Noubi",
   "age": 30,
   "date_of_birth": "1996-01-09",
-  "nationality": ["UAE"],
+  "nationality": [
+    "UAE"
+  ],
   "position": "RW",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Baniyas",
   "current_club_league": "UAE Pro League",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Suhail_Al-Noubi",
-    "https://www.national-football-teams.com/player/73872/Suhail_Ahmed_Al_Noobi.html"
+    "https://www.national-football-teams.com/player/73872/Suhail_Ahmed_Al_Noobi.html",
+    "https://www.flashscore.com/player/al-noobi-suhail/67RLNUjl/",
+    "https://www.flashscore.co.kr/player/al-noobi-suhail/67RLNUjl/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name Suhail Ahmed Al-Noubi Saeed, born 9 Jan 1996 in Abu Dhabi, winger for Baniyas. Capped once for the UAE national team in a 2019 friendly vs Saudi Arabia. A separate general Baniyas-squad search snippet rated a 'Suhail Ahmed Al Noobi' as the club's standout performer this season (rating 6.96), matched here by the distinctive name. Older than the assignment's 18-27 target band (30) but included to broaden UAE Pro League club coverage to Baniyas, not otherwise represented in the pool. No 2025/26 detailed statistics, contract length or market value found -> null."
+    "notes": "Full name Suhail Ahmed Al-Noubi Saeed, born 9 Jan 1996 in Abu Dhabi, winger for Baniyas. Capped once for the UAE national team in a 2019 friendly vs Saudi Arabia. A separate general Baniyas-squad search snippet rated a 'Suhail Ahmed Al Noobi' as the club's standout performer this season (rating 6.96), matched here by the distinctive name. Older than the assignment's 18-27 target band (30) but included to broaden UAE Pro League club coverage to Baniyas, not otherwise represented in the pool. No 2025/26 detailed statistics, contract length or market value found -> null. CLUB CHECK 2026-12-24: contract_until None -> 2029."
   }
 }

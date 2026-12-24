@@ -12,9 +12,9 @@
   ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Fortaleza EC",
-  "current_club_league": "Brasileirão Série A",
-  "contract_until": null,
+  "current_club": "ASA de Arapiraca (on loan from Fortaleza EC)",
+  "current_club_league": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -41,7 +41,7 @@
   "style_profile": {
     "tags": [
       "young Brazilian centre-back",
-      "squad member at Fortaleza EC, shirt no. 43 per ESPN listing"
+      "on loan at Joinville in the second half of 2026, then at ASA until March 2027, when his Fortaleza contract ends"
     ],
     "best_system": [],
     "weak_in": []
@@ -70,11 +70,15 @@
     "https://www.espn.com/soccer/player/_/id/339867/guilherme",
     "https://www.sofascore.com/football/player/guilherme/2499179",
     "https://fbref.com/en/players/58649f05/Guilherme",
-    "https://www.fotmob.com/players/1797927/guilherme"
+    "https://www.fotmob.com/players/1797927/guilherme",
+    "https://fortaleza1918.com.br/guilherme-moura-emprestimo-ao-asa-al/",
+    "https://nn1.com.br/2026/12/1/fortaleza-acerta-emprestimo-do-lateral-guilherme-moura-ao-asa",
+    "https://www.tribunadosertao.com.br/esportes/2026/12/04/1037085-asa-acerta-emprestimo-de-lateral-esquerdo-do-fortaleza",
+    "https://fortaleza1918.com.br/fortaleza-assina-contrato-profissional-com-o-zagueiro-guilherme-moura-da-equipe-sub-17/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 15 June 2005 per ESPN/Sofascore profile listed under Fortaleza EC, shirt number 43. Detailed 2025/26 statistics (apps/minutes/goals), height, preferred foot, contract length and market value could not be confirmed from available WebSearch snippets and are left null rather than guessed. Included to add centre-back depth for Fortaleza, which was previously covered in the pool by only one attacking player (Léo Cearà); confidence is low given how thin the verifiable public data is for this squad member. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2005-06-15 confirmed by ESPN and FotMob."
+    "notes": "Born 15 June 2005 per ESPN/Sofascore profile listed under Fortaleza EC, shirt number 43. Detailed 2025/26 statistics (apps/minutes/goals), height, preferred foot, contract length and market value could not be confirmed from available WebSearch snippets and are left null rather than guessed. Included to add centre-back depth for Fortaleza, which was previously covered in the pool by only one attacking player (Léo Cearà); confidence is low given how thin the verifiable public data is for this squad member. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2005-06-15 confirmed by ESPN and FotMob. CLUB CHECK 2026-12-24: current_club 'Fortaleza EC' -> 'ASA de Arapiraca (on loan from Fortaleza EC)'; current_club_league 'Brasileirão Série A' -> None; contract_until None -> 2027. Move reported 2026-12 (loan). ASA's 2027 division was not found, so the league is null. Recent reports call him a left-back."
   }
 }

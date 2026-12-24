@@ -3,7 +3,9 @@
   "name": "Jhonder Cádiz",
   "age": 31,
   "date_of_birth": "1995-07-29",
-  "nationality": ["VEN"],
+  "nationality": [
+    "VEN"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,15 @@
     "https://www.fotmob.com/players/523414/jhonder-cadiz",
     "https://www.espn.com/soccer/player/_/id/173239/jhonder-cadiz",
     "https://onefootball.com/en/news/jhonder-cadiz-joins-wuhan-three-towns-after-pachuca-spell-42434758",
-    "https://en.wikipedia.org/wiki/Jhonder_C%C3%A1diz"
+    "https://en.wikipedia.org/wiki/Jhonder_C%C3%A1diz",
+    "https://www.canal26.com/agencias/2026/02/18/el-wuhan-three-towns-de-la-csl-china-ficha-al-venezolano-jhonder-cadiz-para-su-delantera/",
+    "https://news.qq.com/rain/a/20260524A08W3H00",
+    "https://www.fichajes.com/jugador/jhonder-cadiz/",
+    "https://www.news.cn/sports/20261026/11a6986c4b08496db5fee9ccf75c8349/c.html"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 29 July 1995; Venezuelan forward, 190cm, right-footed, joined Wuhan Three Towns from Pachuca. Previously played in Liga Portugal for Famalicao and Moreirense (both assignment-relevant clubs) and briefly for Benfica -- a real, well-documented journeyman career, not fabricated. 2025/26 CSL: 11 goals, 4 assists, 1184 minutes, 21 apps, top scorer at the club, 0.69 goals/90 (6th-best rate league-wide per Fotmob-derived snippet); one other source cited a higher 14-goals-in-21-games figure which could not be reconciled, so the more specific player-page number (11G/4A/1184min) was used. Above the assignment's 18-27 target age band (31) but included as a genuinely strong, well-sourced current CSL top scorer for a club (Wuhan Three Towns) previously absent from the pool."
+    "notes": "Born 29 July 1995; Venezuelan forward, 190cm, right-footed, joined Wuhan Three Towns from Pachuca. Previously played in Liga Portugal for Famalicao and Moreirense (both assignment-relevant clubs) and briefly for Benfica -- a real, well-documented journeyman career, not fabricated. 2025/26 CSL: 11 goals, 4 assists, 1184 minutes, 21 apps, top scorer at the club, 0.69 goals/90 (6th-best rate league-wide per Fotmob-derived snippet); one other source cited a higher 14-goals-in-21-games figure which could not be reconciled, so the more specific player-page number (11G/4A/1184min) was used. Above the assignment's 18-27 target age band (31) but included as a genuinely strong, well-sourced current CSL top scorer for a club (Wuhan Three Towns) previously absent from the pool. CLUB CHECK 2026-12-24: Wuhan Three Towns were relegated from the Chinese Super League in October 2026, so the league changes for 2027. Club only weakly confirmed."
   }
 }

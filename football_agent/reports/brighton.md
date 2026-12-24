@@ -90,12 +90,12 @@ Profile: right-back depth
 Why: Veltman departed; Kadioglu's fitness in doubt in Nov 2026 with Costinha the alternative.  
 Budget: €15m · wage ceiling €n/am net
 
+- **Kevin Amaro** — 72.1/100 (good match, confidence medium)
+  - Kevin Amaro → Brighton at RB: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
 - **Arnau Martínez** — 71.2/100 (good match, confidence medium)
   - Arnau Martínez → Brighton at RB: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 - **Fikayo Tomori** — 71.1/100 (good match, confidence medium)
   - Fikayo Tomori → Brighton at RB: good match (71.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-- **Kevin Amaro** — 71.1/100 (good match, confidence medium)
-  - Kevin Amaro → Brighton at RB: good match (71.1/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (26).
 
 ## Sources
 

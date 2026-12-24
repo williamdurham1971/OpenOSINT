@@ -107,10 +107,10 @@ Profile: deep-lying playmaker, 22-27
 Why: Enzo Fernandez sold to Manchester City; Henderson is a short-term veteran solution.  
 Budget: €50m · wage ceiling €n/am net
 
-- **Denis Genreau** — 79.1/100 (strong match, confidence medium)
-  - Denis Genreau → Chelsea at CM: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Kacper Kozłowski** — 78.8/100 (strong match, confidence medium)
   - Kacper Kozłowski → Chelsea at CM: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
+- **Denis Genreau** — 78.7/100 (strong match, confidence medium)
+  - Denis Genreau → Chelsea at CM: strong match (78.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Mathias De Amorim** — 78.3/100 (strong match, confidence medium)
   - Mathias De Amorim → Chelsea at CM: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (51).
 

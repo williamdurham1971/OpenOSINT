@@ -3,7 +3,9 @@
   "name": "Josh Coburn",
   "age": 23,
   "date_of_birth": "2002-12-06",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -51,9 +53,17 @@
     "discipline": null,
     "notes": null
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "muscle injury (from 2026-09-03, return not confirmed)",
+      "season": "2026/27",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +75,13 @@
   "sources": [
     "https://footballleagueworld.co.uk/millwall-fc-josh-coburn-issue-uncovered-after-record-breaking-middlesbrough-transfer-agreement/",
     "https://www.footballtransfers.com/en/players/josh-coburn",
-    "https://www.millwallfc.co.uk/teams/first-team/joshcoburn"
+    "https://www.millwallfc.co.uk/teams/first-team/joshcoburn",
+    "https://www.fotmob.com/players/1113907",
+    "https://us.soccerway.com/player/coburn-joshua/Kx8khPfb/injury-history"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, and club-record permanent transfer fee (~EUR 6.4m from Middlesbrough, June 2025, after an initial loan) from footballleagueworld.co.uk/footballtransfers.com. EFL Championship Player of the Month for March 2026 also reported. 2024/25 loan-spell tally (21 apps, 5 goals) is kept separate from 2025/26, which is not individually confirmed in a verifiable snippet -> null. Availability set to 'not for sale' given the club-record fee just paid for him. Contract length, market value, wage not found -> null."
+    "notes": "DOB, height, and club-record permanent transfer fee (~EUR 6.4m from Middlesbrough, June 2025, after an initial loan) from footballleagueworld.co.uk/footballtransfers.com. EFL Championship Player of the Month for March 2026 also reported. 2024/25 loan-spell tally (21 apps, 5 goals) is kept separate from 2025/26, which is not individually confirmed in a verifiable snippet -> null. Availability set to 'not for sale' given the club-record fee just paid for him. Contract length, market value, wage not found -> null. CLUB CHECK 2026-12-24: injury_history +1."
   }
 }

@@ -3,13 +3,15 @@
   "name": "Anwar Abdelsalam",
   "age": 20,
   "date_of_birth": "2006-05-01",
-  "nationality": ["EGY"],
+  "nationality": [
+    "EGY"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Ismaily SC",
-  "current_club_league": "Egyptian Premier League",
+  "current_club_league": "Egyptian Second Division A",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
@@ -51,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +66,14 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1797612/anwar-abdelsalam",
-    "https://egyptian-gazette.com/sports/action-heats-up-in-egyptian-league-round-11/"
+    "https://egyptian-gazette.com/sports/action-heats-up-in-egyptian-league-round-11/",
+    "https://almaghrebsport.com/team/ismaily-8299/",
+    "https://m.akhbarelyom.com/news/NewDetails/4882606/1/الإسماعيلي-يحقق-فوزه-الأول-في-دوري-المحت",
+    "https://www.emaratalyoum.com/sports/arab-and-international/2026-05-13-1.2045463"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 1 May 2006; 19/20-year-old Egyptian striker at Ismaily SC. 2025/26 Egyptian Premier League: 1 goal (a stoppage-time strike v Haras El-Hodood per Egyptian Gazette match report), 0 assists, 681 minutes, 6.2 average rating -- fringe squad member with limited minutes. Note: one search snippet indicated Ismaily was relegated to the Egyptian Second Division at some point, which could not be fully reconciled with other sources still listing them in the Premier League for 2025/26 -- flagged here rather than silently resolved. Youth international caps, height, foot and contract data not found -> null."
+    "notes": "Born 1 May 2006; 19/20-year-old Egyptian striker at Ismaily SC. 2025/26 Egyptian Premier League: 1 goal (a stoppage-time strike v Haras El-Hodood per Egyptian Gazette match report), 0 assists, 681 minutes, 6.2 average rating -- fringe squad member with limited minutes. Note: one search snippet indicated Ismaily was relegated to the Egyptian Second Division at some point, which could not be fully reconciled with other sources still listing them in the Premier League for 2025/26 -- flagged here rather than silently resolved. Youth international caps, height, foot and contract data not found -> null. CLUB CHECK 2026-12-24: current_club_league 'Egyptian Premier League' -> 'Egyptian Second Division A'. Ismaily were relegated in May 2026. Club only weakly confirmed."
   }
 }

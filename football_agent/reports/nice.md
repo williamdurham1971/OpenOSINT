@@ -82,8 +82,8 @@ Budget: €5m · wage ceiling €n/am net
 
 - **Sean Zawadzki** — 82.1/100 (strong match, confidence medium)
   - Sean Zawadzki → Nice at DM: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
-- **Dálcio** — 81.5/100 (strong match, confidence medium)
-  - Dálcio → Nice at DM: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Dálcio** — 81.3/100 (strong match, confidence medium)
+  - Dálcio → Nice at DM: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 - **Jack Milne** — 79.4/100 (strong match, confidence medium)
   - Jack Milne → Nice at DM: strong match (79.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
@@ -93,13 +93,13 @@ Profile: right wing-back
 Why: Antoine Mendy ACL  
 Budget: €4m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 71.7/100 (good match, confidence medium)
-  - Kevin Amaro → Nice at RB: good match (71.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Kevin Amaro** — 71.8/100 (good match, confidence medium)
+  - Kevin Amaro → Nice at RB: good match (71.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Pierre Kalulu** — 70.3/100 (good match, confidence medium)
   - Pierre Kalulu → Nice at RB: good match (70.3/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
   - ⚠ Current club publicly not selling.
-- **Ronan Kpakio** — 70.0/100 (good match, confidence medium)
-  - Ronan Kpakio → Nice at RB: good match (70.0/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Ronan Kpakio** — 70.3/100 (good match, confidence medium)
+  - Ronan Kpakio → Nice at RB: good match (70.3/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

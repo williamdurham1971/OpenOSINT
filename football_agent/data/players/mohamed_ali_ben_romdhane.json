@@ -12,15 +12,15 @@
   ],
   "preferred_foot": "right",
   "height_cm": 185,
-  "current_club": "Al Ahly",
-  "current_club_league": "Egyptian Premier League",
+  "current_club": "Al Shamal SC",
+  "current_club_league": "Qatar Stars League",
   "contract_until": null,
   "market_value_eur_m": 1.2,
-  "estimated_fee_eur_m": 6,
+  "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Egyptian Premier League",
     "apps": null,
@@ -42,7 +42,8 @@
     "tags": [
       "advanced playmaker",
       "58 caps / 7 goals for Tunisia",
-      "previously at Esperance Tunis and Ferencvaros"
+      "previously at Esperance Tunis and Ferencvaros",
+      "joined Al Shamal (Qatar) from Al Ahly in August 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -66,11 +67,14 @@
     "https://www.fotmob.com/players/1000876/mohamed-ali-ben-romdhane",
     "https://en.wikipedia.org/wiki/Mohamed_Ali_Ben_Romdhane",
     "https://www.transfermarkt.co.uk/mohamed-ali-ben-romdhane/profil/spieler/577881",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://qna.org.qa/en/News-Area/News/2026-8/9/al-shamal-lands-tunisia-international-mohamed-romdhane-from-egypts-al-ahly",
+    "https://thepeninsulaqatar.com/article/10/08/2026/al-shamal-bolster-squad-ahead-of-new-season",
+    "https://english.ahram.org.eg/News/574199.aspx"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 6 Sep 1999. Career path: Esperance de Tunis (2017-2023) -> Ferencvaros (2023-2025) -> Al Ahly (2025-present). Tunisia international with 58 caps, 7 goals. Market value EUR1.0-1.5m range, EUR1.2m used. 2025/26 individual stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "DOB 6 Sep 1999. Career path: Esperance de Tunis (2017-2023) -> Ferencvaros (2023-2025) -> Al Ahly (2025-present). Tunisia international with 58 caps, 7 goals. Market value EUR1.0-1.5m range, EUR1.2m used. 2025/26 individual stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: current_club 'Al Ahly' -> 'Al Shamal SC'; current_club_league 'Egyptian Premier League' -> 'Qatar Stars League'; availability 'open to move' -> None; estimated_fee_eur_m 6 -> None. Move reported 2026-08-09 (transfer)."
   }
 }

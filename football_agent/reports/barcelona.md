@@ -135,12 +135,12 @@ Profile: young backup, 22-26
 Why: Szczesny is 36 and ter Stegen loaned to Ajax; Livakovic signed as cover  
 Budget: €8m · wage ceiling €1.5m net
 
-- **El Mehdi Al Harrar** — 73.9/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Barcelona at GK: good match (73.9/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
+- **El Mehdi Al Harrar** — 73.4/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Barcelona at GK: good match (73.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 - **Yahia Fofana** — 70.7/100 (good match, confidence medium)
   - Yahia Fofana → Barcelona at GK: good match (70.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-- **Hamza Alaa** — 67.5/100 (good match, confidence medium)
-  - Hamza Alaa → Barcelona at GK: good match (67.5/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
+- **Hamza Alaa** — 67.2/100 (good match, confidence medium)
+  - Hamza Alaa → Barcelona at GK: good match (67.2/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
 
 ## Sources

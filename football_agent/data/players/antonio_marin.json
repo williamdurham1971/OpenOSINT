@@ -71,11 +71,14 @@
     "https://www.nogomania.com/article/Antonio-Marin-signs-with-Olimpija-Ljubljana-until-December-2026",
     "https://www.espn.com.au/football/player/_/id/139156/antonio-marin",
     "https://www.premierleague.com/en/players/241006/antonio-marin/overview",
-    "https://en.wikipedia.org/wiki/Antonio_Marin_(footballer,_born_2001)"
+    "https://en.wikipedia.org/wiki/Antonio_Marin_(footballer,_born_2001)",
+    "https://ekipa.svet24.si/sport/nogomet/prva-liga/nk-olimpija-branko-milovanovic-vidovsek-kojic-trencovski-marin-ristic-1948733",
+    "https://www.fotmob.com/ko/players/845992",
+    "https://planetnogomet.si/novice/milovanovic-pogodba-marin-1226/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, contract expiry (31 Dec 2026, per Nogomania signing announcement) and Dinamo Zagreb background from Nogomania/ESPN snippets via WebSearch. 2025/26 PrvaLiga goal tally (5, later cross-referenced against a league table showing him with 9 goals for the full season in an earlier search -- the higher full-season figure is plausible as the campaign progressed, but the lower snapshot was retained here as the directly-sourced figure at time of search) -- flagged rather than silently reconciled. Assists, apps, minutes, height, preferred foot, market value, fee and wage not found -> null. Contract expiring end of 2026 makes him a near-term free agent. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2001-01-09 confirmed by UEFA and Wikipedia."
+    "notes": "DOB, nationality, contract expiry (31 Dec 2026, per Nogomania signing announcement) and Dinamo Zagreb background from Nogomania/ESPN snippets via WebSearch. 2025/26 PrvaLiga goal tally (5, later cross-referenced against a league table showing him with 9 goals for the full season in an earlier search -- the higher full-season figure is plausible as the campaign progressed, but the lower snapshot was retained here as the directly-sourced figure at time of search) -- flagged rather than silently reconciled. Assists, apps, minutes, height, preferred foot, market value, fee and wage not found -> null. Contract expiring end of 2026 makes him a near-term free agent. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2001-01-09 confirmed by UEFA and Wikipedia. CLUB CHECK 2026-12-24: Contract ends 31 December 2026. The sporting director says terms are agreed, but no signing was reported by 2026-12-24."
   }
 }

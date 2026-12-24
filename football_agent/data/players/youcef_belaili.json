@@ -14,7 +14,7 @@
   "height_cm": 179,
   "current_club": "Espérance de Tunis",
   "current_club_league": "Ligue Professionnelle 1",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -74,11 +74,14 @@
     "https://www.fotmob.com/players/535523/mohamed-youcef-belaili",
     "https://www.espn.com/soccer/player/_/id/264770/Youcef-Bela%C3%AFli",
     "https://www.transfermarkt.co.uk/youcef-belaili/profil/spieler/175014",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.lapresse.tn/2026/12/09/youcef-belaili-se-rapproche-dun-retour-en-selection-algerienne/",
+    "https://foot-africa.com/actualites/en-attendant-lannonce-officielle-belaili-prolonge-son-contrat-avec-les-de-tunis-1309723/",
+    "https://africatopsports.com/clubs-du-monde/joueurs/youcef-belaili-535523/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 34, well above the pilot's usual 18-27 band; included for his very strong, highly-verified public profile (AFCON/Arab Cup winner, Espérance captain, 2024/25 season top scorer with 20 goals across competitions per a Wikipedia season page). Set availability to 'not for sale' reflecting his captain/talisman status, an inference rather than a direct sourced quote -> flagged. 2025/26-specific stats, contract and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "Age 34, well above the pilot's usual 18-27 band; included for his very strong, highly-verified public profile (AFCON/Arab Cup winner, Espérance captain, 2024/25 season top scorer with 20 goals across competitions per a Wikipedia season page). Set availability to 'not for sale' reflecting his captain/talisman status, an inference rather than a direct sourced quote -> flagged. 2025/26-specific stats, contract and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

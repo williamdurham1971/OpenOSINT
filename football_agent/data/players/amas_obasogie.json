@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 183,
-  "current_club": "Singida Black Stars",
-  "current_club_league": "Tanzanian Premier League",
-  "contract_until": null,
+  "current_club": "Bendel Insurance FC",
+  "current_club_league": "Nigeria Premier Football League",
+  "contract_until": 2027,
   "market_value_eur_m": 0.25,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Tanzanian Premier League",
     "apps": null,
@@ -39,7 +39,7 @@
   "style_profile": {
     "tags": [
       "goalkeeper, born in Benin City, Nigeria, 183cm",
-      "career path: Bendel Insurance (NPFL) -> Fasil Kenema SC (Ethiopian Premier League, 2024) -> Singida Black Stars (Tanzanian Premier League, 2025)",
+      "career path: Bendel Insurance (NPFL) -> Fasil Kenema SC (Ethiopian Premier League, 2024) -> Singida Black Stars (Tanzanian Premier League, 2025) -> Bendel Insurance (August 2026)",
       "33 apps, 72.0% save percentage, 9 clean sheets for Bendel Insurance in 2023/24",
       "capped once for Nigeria; included in the Super Eagles' bronze-medal-winning squad at the 2025 Africa Cup of Nations",
       "career total (all clubs): 85 apps, 16 clean sheets"
@@ -71,11 +71,14 @@
     "https://www.statscrew.com/worldfootball/stats/p-obasoama001",
     "https://fbref.com/en/players/09cd26e1/Amas-Obasogie",
     "https://www.transfermarkt.co.uk/amas-obasogie/profil/spieler/682609",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.premiumtimesng.com/sports/football/905228-transfers-super-eagles-amas-obasogie-returns-to-bendel-insurance.html",
+    "https://en.africatopsports.com/bendel-insurance-reunite-with-former-captain-amas-obasogie-on-one-year-deal/",
+    "https://dailysports.net/news/npfl-super-eagles-goalkeeper-amas-obasogie-returns-to-bendel-insurance-on-one-year-deal/"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added specifically to address the GK under-representation in the pool. A well-travelled Nigerian goalkeeper (NPFL -> Ethiopia -> Tanzania) who was part of Nigeria's 2025 AFCON bronze-medal squad despite only 1 senior cap. 2025/26-specific Singida Black Stars statline not found in snippets -> null (career totals of 85 apps/16 clean sheets and the well-documented 2023/24 Bendel Insurance season -- 33 apps, 72.0% save pct, 9 clean sheets -- are used instead in style_profile). Wages, market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2025-12-17)."
+    "notes": "Added specifically to address the GK under-representation in the pool. A well-travelled Nigerian goalkeeper (NPFL -> Ethiopia -> Tanzania) who was part of Nigeria's 2025 AFCON bronze-medal squad despite only 1 senior cap. 2025/26-specific Singida Black Stars statline not found in snippets -> null (career totals of 85 apps/16 clean sheets and the well-documented 2023/24 Bendel Insurance season -- 33 apps, 72.0% save pct, 9 clean sheets -- are used instead in style_profile). Wages, market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2025-12-17). CLUB CHECK 2026-12-24: current_club 'Singida Black Stars' -> 'Bendel Insurance FC'; current_club_league 'Tanzanian Premier League' -> 'Nigeria Premier Football League'; contract_until None -> 2027; availability 'open to move' -> 'contract running down'. Move reported 2026-08. One-year deal for the 2026/27 season, so contract_until is 2027."
   }
 }

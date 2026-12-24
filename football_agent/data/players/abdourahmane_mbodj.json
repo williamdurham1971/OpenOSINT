@@ -11,8 +11,8 @@
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "FC Metz",
-  "current_club_league": "Ligue 1",
-  "contract_until": null,
+  "current_club_league": "Ligue 2",
+  "contract_until": 2031,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -69,11 +69,14 @@
     "https://africasoccer.com/fc-metz-sign-senegal-striker-abdourahmane-mbodji-from-generation-foot/",
     "https://www.panafricafootball.com/post/abdourahmane-mbodj/",
     "https://dailysports.net/news/abdourahmane-mbodj-finishes-as-top-scorer-in-the-senegalese-ligue-1/",
-    "https://www.sofascore.com/football/player/abdourahmane-mbodj/2111550"
+    "https://www.sofascore.com/football/player/abdourahmane-mbodj/2111550",
+    "https://foot-africa.com/actualites/fc-metz-abdourahmane-mbodji-marque-pour-sa-premiere-en-ligue-2-1358846/",
+    "https://dailysports.net/fr/news/lattaquant-senegalais-abdourahmane-mbodj-rejoint-le-fc-metz/",
+    "https://www.fotmob.com/fr/players/1917167"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Top scorer of Senegal's domestic Ligue 1 in 2025/26 (13 goals for Generation Foot, the well-known Diambars/Metz-linked academy club) at age 18, and reported to have been chased by several European clubs before completing a move to FC Metz on 11 Aug 2026. Exact DOB, height, foot, contract terms, wages and market value not found in search snippets -> null. FC Metz is not one of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 2008-04-22 (two web sources agree). The Ligue 1 player sheet shows 2008-04-21; ESPN, FotMob, Sofascore and Wikipedia agree on 2008-04-22."
+    "notes": "Top scorer of Senegal's domestic Ligue 1 in 2025/26 (13 goals for Generation Foot, the well-known Diambars/Metz-linked academy club) at age 18, and reported to have been chased by several European clubs before completing a move to FC Metz on 11 Aug 2026. Exact DOB, height, foot, contract terms, wages and market value not found in search snippets -> null. FC Metz is not one of the 36 UCL 2026/27 pilot clubs. ADDED 2026-12-24: date_of_birth 2008-04-22 (two web sources agree). The Ligue 1 player sheet shows 2008-04-21; ESPN, FotMob, Sofascore and Wikipedia agree on 2008-04-22. CLUB CHECK 2026-12-24: contract_until None -> 2031; current_club_league 'Ligue 1' -> 'Ligue 2'."
   }
 }

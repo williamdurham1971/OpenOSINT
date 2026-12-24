@@ -3,20 +3,24 @@
   "name": "Alpha Thierry Ssali",
   "age": 22,
   "date_of_birth": "2003-12-29",
-  "nationality": ["UGA"],
+  "nationality": [
+    "UGA"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "KCCA FC",
+  "current_club": "Express FC",
   "current_club_league": "Ugandan Premier League",
-  "contract_until": 2027,
+  "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Ugandan Premier League",
     "apps": null,
@@ -39,7 +43,7 @@
       "versatile winger, both flanks",
       "Uganda U20 international, 2 AFCON U20 finals (2021, 2023)",
       "Proline Soccer Academy product, captained the U17 side",
-      "signed by KCCA FC from NEC FC on a 2-year deal to 2027 -- grandson of KCCA founding member Jaberi Bidandi Ssali"
+      "left KCCA FC by mutual termination in August 2026 -- grandson of KCCA founding member Jaberi Bidandi Ssali"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "lg"],
+    "languages": [
+      "en",
+      "lg"
+    ],
     "family_situation": "Son of Ugandan musician Moses Ssali ('Bebe Cool'); grandson of Jaberi Bidandi Ssali, a founding member of KCCA FC in 1963. Named in homage to Thierry Henry.",
     "public_statements": [],
     "commercial_profile": "High public profile in Uganda due to his father's fame as a musician; his move to KCCA FC was widely covered as a 'sentimental transfer' given his family's ties to the club's founding.",
@@ -65,11 +72,14 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Alpha_Thiery_Ssali",
     "https://www.kccafc.co.ug/ssali-alpha-thierry-joins-kcca-fc-carrying-forward-a-storied-legacy/",
-    "https://www.newvision.co.ug/category/sports/alpha-thierry-ssali-joins-kcca-fc-in-sentimen-NV_217941"
+    "https://www.newvision.co.ug/category/sports/alpha-thierry-ssali-joins-kcca-fc-in-sentimen-NV_217941",
+    "https://panafricafootball.com/article/alpha-ssali-express-kcca",
+    "https://en.africatopsports.com/uganda-premier-league-alpha-ssali-returns-to-express-fc/",
+    "https://sportslightuganda.com/alpha-thiery-ssali-returns-to-express/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, family background (son of musician Bebe Cool, grandson of KCCA founding member Jaberi Bidandi Ssali), academy path (Proline Soccer Academy) and Uganda U20 AFCON appearances (2021, 2023) from Wikipedia/KCCA FC's own site/New Vision. 2-year contract with KCCA FC (through 2027) confirmed. 2025/26 individual stats not found in a verifiable snippet -> null. Height, market value, wage not found -> null."
+    "notes": "DOB, family background (son of musician Bebe Cool, grandson of KCCA founding member Jaberi Bidandi Ssali), academy path (Proline Soccer Academy) and Uganda U20 AFCON appearances (2021, 2023) from Wikipedia/KCCA FC's own site/New Vision. 2-year contract with KCCA FC (through 2027) confirmed. 2025/26 individual stats not found in a verifiable snippet -> null. Height, market value, wage not found -> null. CLUB CHECK 2026-12-24: current_club 'KCCA FC' -> 'Express FC'; contract_until 2027 -> None; availability 'open to move' -> None. Move reported 2026-08 (free)."
   }
 }

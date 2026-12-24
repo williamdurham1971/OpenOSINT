@@ -3,20 +3,22 @@
   "name": "Qi Bingyu",
   "age": 21,
   "date_of_birth": "2005-03-06",
-  "nationality": ["CHN"],
+  "nationality": [
+    "CHN"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "Qingdao West Coast",
   "current_club_league": "Chinese Super League",
-  "contract_until": 2025,
+  "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "contract running down",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Chinese Super League",
     "apps": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["zh"],
+    "languages": [
+      "zh"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,14 @@
   },
   "sources": [
     "https://www.espn.com/soccer/player/_/id/407947/bingyu-qi",
-    "https://www.fotmob.com/th/players/1838896/bingyu-qi"
+    "https://www.fotmob.com/th/players/1838896/bingyu-qi",
+    "https://m.dongqiudi.com/article/5696992.html",
+    "https://www.qiumiwu.com/team/qingdaoxihaian/roster",
+    "https://www.espn.com/soccer/team/squad/_/id/22198/qingdao-west-coast"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 6 March 2005; Chinese goalkeeper, right-footed, 185cm/63kg, wears no. 57 for Qingdao West Coast. ESPN listing showed a contract until December 2025, which is likely stale/expired data given as_of date -- flagged rather than silently corrected; availability set to 'contract running down' to reflect that uncertainty. Currently a backup/bench option per recent match records, no confirmed 2025/26 statistics found -> apps/minutes/goals left null. Included as a distinct club (Qingdao West Coast, different entity from Qingdao Hainiu) previously absent from the pool."
+    "notes": "Born 6 March 2005; Chinese goalkeeper, right-footed, 185cm/63kg, wears no. 57 for Qingdao West Coast. ESPN listing showed a contract until December 2025, which is likely stale/expired data given as_of date -- flagged rather than silently corrected; availability set to 'contract running down' to reflect that uncertainty. Currently a backup/bench option per recent match records, no confirmed 2025/26 statistics found -> apps/minutes/goals left null. Included as a distinct club (Qingdao West Coast, different entity from Qingdao Hainiu) previously absent from the pool. CLUB CHECK 2026-12-24: contract_until 2025 -> None; availability 'contract running down' -> None. He was registered for 2026, so the 2025 end date was outdated; no new date found. Club only weakly confirmed."
   }
 }

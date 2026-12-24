@@ -14,7 +14,7 @@
   "height_cm": 175,
   "current_club": "Al-Rayyan",
   "current_club_league": "Qatar Stars League",
-  "contract_until": null,
+  "contract_until": 2031,
   "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -73,11 +73,12 @@
     "https://www.espn.com/soccer/player/_/id/336120/ahmed-al-ganehi",
     "https://www.footballtransfers.com/en/players/ahmed-alganehi-1",
     "https://www.transfermarkt.co.uk/ahmed-al-ganehi/profil/spieler/670659",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.raya.com/2026/07/02/رسميا-الجانحي-رياني-حتى-2031"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Ahmed Mohammed Al-Ganehi, born 22 Sep 2000 in Doha. Product of the Aspire Academy; made his professional debut for Al-Gharafa on 23 Feb 2019 vs Al-Duhail, and over 2019-2026 made 123 appearances and scored 21 goals for the club before a recent transfer to Al-Rayyan (both Qatar Stars League clubs). 13 caps, 1 goal for the Qatar senior national team since 2023 (also capped at U19/U23); part of Qatar's 2023 AFC Asian Cup-winning squad. No 2025/26 (post-transfer) statistics, contract length, market value or physical data found -> null. Included to broaden Qatar Stars League coverage (Al-Gharafa/Al-Rayyan transfer) alongside existing pool entries at Al Sadd and Al Duhail. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-14)."
+    "notes": "Full name Ahmed Mohammed Al-Ganehi, born 22 Sep 2000 in Doha. Product of the Aspire Academy; made his professional debut for Al-Gharafa on 23 Feb 2019 vs Al-Duhail, and over 2019-2026 made 123 appearances and scored 21 goals for the club before a recent transfer to Al-Rayyan (both Qatar Stars League clubs). 13 caps, 1 goal for the Qatar senior national team since 2023 (also capped at U19/U23); part of Qatar's 2023 AFC Asian Cup-winning squad. No 2025/26 (post-transfer) statistics, contract length, market value or physical data found -> null. Included to broaden Qatar Stars League coverage (Al-Gharafa/Al-Rayyan transfer) alongside existing pool entries at Al Sadd and Al Duhail. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-14). CLUB CHECK 2026-12-24: contract_until None -> 2031."
   }
 }

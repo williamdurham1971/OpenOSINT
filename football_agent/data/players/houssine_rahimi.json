@@ -12,7 +12,7 @@
   "height_cm": null,
   "current_club": "Al Ain FC",
   "current_club_league": "UAE Pro League",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
@@ -63,11 +63,14 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Houssine_Rahimi",
-    "https://www.fotmob.com/players/1295519/houssine-rahimi"
+    "https://www.fotmob.com/players/1295519/houssine-rahimi",
+    "https://www.fotmob.com/players/1295519",
+    "https://www.emaratalyoum.com/sports/local/2025-08-15-1.1965518",
+    "https://www.fotmob.com/matches/al-ittihad-vs-al-ain/2tbn9c6"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 4 Feb 2002. Played for Raja CA 2021-2025 before joining Al Ain in 2025. Morocco U23 international. Shortlisted for the UAE Pro League's 2025/26 Golden Boy (Best U23) award alongside Abdulkarim Trawri and Abdoulaye Toure. Individual 2025/26 stats not sourced -> null. Market value not retrieved -> null."
+    "notes": "DOB 4 Feb 2002. Played for Raja CA 2021-2025 before joining Al Ain in 2025. Morocco U23 international. Shortlisted for the UAE Pro League's 2025/26 Golden Boy (Best U23) award alongside Abdulkarim Trawri and Abdoulaye Toure. Individual 2025/26 stats not sourced -> null. Market value not retrieved -> null. CLUB CHECK 2026-12-24: contract_until None -> 2029."
   }
 }

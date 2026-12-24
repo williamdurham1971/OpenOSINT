@@ -3,20 +3,24 @@
   "name": "Gustavo Vallecilla",
   "age": 27,
   "date_of_birth": "1999-05-28",
-  "nationality": ["ECU"],
+  "nationality": [
+    "ECU"
+  ],
   "position": "CB",
-  "secondary_positions": ["LB"],
+  "secondary_positions": [
+    "LB"
+  ],
   "preferred_foot": null,
   "height_cm": 187,
   "current_club": "Barcelona Sporting Club",
   "current_club_league": "LigaPro Ecuador",
-  "contract_until": null,
+  "contract_until": 2026,
   "market_value_eur_m": 0.95,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "LigaPro Ecuador",
     "apps": null,
@@ -42,7 +46,9 @@
       "153 career apps, 4 goals, 2 assists as of search date"
     ],
     "best_system": [],
-    "weak_in": ["disciplinary discipline - suspended 3 matches after a second yellow card and reportedly insulting the referee"]
+    "weak_in": [
+      "disciplinary discipline - suspended 3 matches after a second yellow card and reportedly insulting the referee"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -52,11 +58,21 @@
     "notes": "Reported (extra.ec) to have been suspended for 3 matches in the Ecuadorian championship after a second-yellow-card sending-off that included reportedly insulting the referee - the only public disciplinary record found; rated low on that single incident."
   },
   "injury_history": [
-    {"type": "muscular injury", "season": "2021", "days_out": null},
-    {"type": "muscular injury", "season": "2023", "days_out": null}
+    {
+      "type": "muscular injury",
+      "season": "2021",
+      "days_out": null
+    },
+    {
+      "type": "muscular injury",
+      "season": "2023",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -69,11 +85,14 @@
     "https://www.extra.ec/noticia/deportes/gustavo-vallecilla-sufre-dura-sancion-que-sacude-barcelona-sc-137581.html",
     "https://bolavip.com/futbol-ecuador/otro-titular-de-barcelona-recibe-ofertas-del-exterior",
     "https://www.espn.com/soccer/player/stats/_/id/252686/gustavo-vallecilla",
-    "https://www.ceroacero.es/jugador/gustavo-vallecilla/630842"
+    "https://www.ceroacero.es/jugador/gustavo-vallecilla/630842",
+    "https://www.infobae.com/peru/deportes/2026/12/23/el-defensa-ecuatoriano-que-universitario-de-deportes-tiene-en-la-mira-para-la-liga-1-y-la-copa-libertadores-2027/",
+    "https://www.elfutbolero.com.ec/liga-pro-a/barcelona-sc/universitario-tendria-en-carpeta-a-vallecilla-que-termina-contrato-con-barcelona-sc-20261223.html",
+    "https://kchcomunicacion.com/2026/01/08/gustavo-vallecilla-renovo-con-barcelona-sc-por-una-temporada-mas/"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Mexico/US club interest is reported only via an aggregated bolavip.com search-summary without naming the specific interested clubs, so treated as a soft, low-confidence signal ('open to move'). 2025/26-season-specific apps/goals were not isolated from career totals in the available snippets -> stats_2025_26 fields left null rather than reusing career totals (153 apps/4 goals/2 assists across his whole career, not one season). Contract_until, wage, and estimated fee not found -> null; market value of EUR 0.95m taken from a single aggregator snapshot and may be stale."
+    "notes": "Mexico/US club interest is reported only via an aggregated bolavip.com search-summary without naming the specific interested clubs, so treated as a soft, low-confidence signal ('open to move'). 2025/26-season-specific apps/goals were not isolated from career totals in the available snippets -> stats_2025_26 fields left null rather than reusing career totals (153 apps/4 goals/2 assists across his whole career, not one season). Contract_until, wage, and estimated fee not found -> null; market value of EUR 0.95m taken from a single aggregator snapshot and may be stale. CLUB CHECK 2026-12-24: contract_until None -> 2026; availability 'open to move' -> 'contract running down'. Contract ends 31 December 2026 without a renewal; Universitario (Peru) reported to be interested."
   }
 }

@@ -105,8 +105,8 @@ Profile: direct ball-carrier, 21-26
 Why: Ndiaye and McNeil sold; Grealish status unclear; George is 20 and developing.  
 Budget: €25m · wage ceiling €n/am net
 
-- **Oswin Appollis** — 80.0/100 (strong match, confidence medium)
-  - Oswin Appollis → Everton at LW: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 79.4/100 (strong match, confidence medium)
+  - Oswin Appollis → Everton at LW: strong match (79.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Lameck Banda** — 77.5/100 (good match, confidence medium)
   - Lameck Banda → Everton at LW: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Ernest Muçi** — 73.9/100 (good match, confidence medium)

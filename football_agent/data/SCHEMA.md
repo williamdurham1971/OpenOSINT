@@ -78,7 +78,7 @@ numbers.
   "current_club": "...", "current_club_league": "Eredivisie", "contract_until": 2027,
   "market_value_eur_m": 25, "estimated_fee_eur_m": 30, "wage_eur_m_net": 1.5,
   "release_clause_eur_m": null, "agent_status": "free|represented|represented_by_us",
-  "availability": "for sale|open to move|contract running down|not for sale|loan possible",
+  "availability": "for sale|open to move|contract running down|not for sale|loan possible|retired",
   "stats_2025_26": {"competition": "Eredivisie", "apps": 31, "starts": 29, "minutes": 2550,
                     "goals": 18, "assists": 6, "xg": null, "xa": null,
                     "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,

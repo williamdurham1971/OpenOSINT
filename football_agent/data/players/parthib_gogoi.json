@@ -3,14 +3,16 @@
   "name": "Parthib Gogoi",
   "age": 23,
   "date_of_birth": "2003-01-30",
-  "nationality": ["IND"],
+  "nationality": [
+    "IND"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "NorthEast United FC",
   "current_club_league": "Indian Super League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Indian striker from Assam, dubbed a 'wonderkid' by the club media", "NorthEast United's all-time leading goalscorer across all competitions (16 goals, 10 in ISL, as of Oct 2024)", "called up to the India U23 squad for AFC U23 Asian Cup Qualifiers"],
+    "tags": [
+      "Indian striker from Assam, dubbed a 'wonderkid' by the club media",
+      "NorthEast United's all-time leading goalscorer across all competitions (16 goals, 10 in ISL, as of Oct 2024)",
+      "called up to the India U23 squad for AFC U23 Asian Cup Qualifiers"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "as"],
+    "languages": [
+      "en",
+      "as"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/players/1238984/parthib-gogoi",
     "https://www.indiansuperleague.com/interviews/in-the-stands-ft-parthib-gogoi-northeast-united-fcs-wonderkid-reflects-on-his-football-journey",
-    "https://assamtribune.com/sports/assams-parthib-gogoi-gets-india-u-23-nod-for-asian-cup-qualifiers-1589879"
+    "https://assamtribune.com/sports/assams-parthib-gogoi-gets-india-u-23-nod-for-asian-cup-qualifiers-1589879",
+    "https://khelnow.com/football/northeast-united-fc-complete-squad-for-isl-2026-27-season",
+    "https://sportskeeda.com/indian-football/news-parthib-gogoi-signs-new-northeast-united-fc-contract-2027"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "All-time club goalscoring record (16 goals) is as of October 2024 per assamtribune/ISL feature, not a 2025/26-specific figure. 2025/26 in-season stats (2 goals, 2 assists, 789 minutes) per FotMob snippet. Apps/starts not found -> null. Contract, market value, wage unknown -> null."
+    "notes": "All-time club goalscoring record (16 goals) is as of October 2024 per assamtribune/ISL feature, not a 2025/26-specific figure. 2025/26 in-season stats (2 goals, 2 assists, 789 minutes) per FotMob snippet. Apps/starts not found -> null. Contract, market value, wage unknown -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

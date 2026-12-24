@@ -3,14 +3,16 @@
   "name": "Dylan Gorosito",
   "age": 20,
   "date_of_birth": "2006-02-03",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 173,
   "current_club": "Boca Juniors",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": 2028,
+  "contract_until": 2030,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Boca Juniors academy graduate, breaking into the first team", "Argentina U20 and U17 international", "signed first professional contract with Boca through Dec 2028"],
+    "tags": [
+      "Boca Juniors academy graduate, breaking into the first team",
+      "Argentina U20 and U17 international",
+      "renewed with Boca Juniors in 2026, contract to December 2030"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,14 @@
   "sources": [
     "https://www.fotmob.com/players/1661230/dylan-gorosito",
     "https://www.espn.com/soccer/player/_/id/371485/dylan-gorosito",
-    "https://en.wikipedia.org/wiki/Dylan_Gorosito"
+    "https://en.wikipedia.org/wiki/Dylan_Gorosito",
+    "https://elintransigente.com/2026/07/boca-renovo-gorosito-2030-debut-sudamericana/",
+    "https://elgrafico.com.ar/articulo/1038/100971/boca-anuncio-la-renovacion-de-una-de-sus-maximas-promesas",
+    "https://elintransigente.com/2026/08/boca-dylan-gorosito-ajax-2/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address RB under-representation via a new league entry point (Liga Profesional Argentina) with a genuine young-prospect story: 20-year-old Boca Juniors academy right-back with 6 Primera Division appearances in 2026 and a contract through Dec 2028. Height (173cm) and DOB per fotmob. Wages, market value not found -> null. Boca Juniors is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address RB under-representation via a new league entry point (Liga Profesional Argentina) with a genuine young-prospect story: 20-year-old Boca Juniors academy right-back with 6 Primera Division appearances in 2026 and a contract through Dec 2028. Height (173cm) and DOB per fotmob. Wages, market value not found -> null. Boca Juniors is not one of the 36 UCL 2026/27 pilot clubs. CLUB CHECK 2026-12-24: contract_until 2028 -> 2030. One August 2026 article still says December 2028."
   }
 }

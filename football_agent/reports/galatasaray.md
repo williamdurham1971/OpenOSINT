@@ -103,16 +103,16 @@ Budget: €12m · wage ceiling €3m net
   - Sean Zawadzki → Galatasaray at CB: good match (77.9/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
 - **Jack Milne** — 75.3/100 (good match, confidence medium)
   - Jack Milne → Galatasaray at CB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Thabo Moloisane** — 74.7/100 (good match, confidence medium)
-  - Thabo Moloisane → Galatasaray at CB: good match (74.7/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Ronaldo Dejesús** — 74.2/100 (good match, confidence medium)
+  - Ronaldo Dejesús → Galatasaray at CB: good match (74.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### GK — low priority
 Profile: experienced No.2 comfortable with build-up  
 Why: Backup options behind Uğurcan Çakır are domestic and inexperienced  
 Budget: €3m · wage ceiling €1m net
 
-- **El Mehdi Al Harrar** — 70.0/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Galatasaray at GK: good match (70.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **El Mehdi Al Harrar** — 69.5/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Galatasaray at GK: good match (69.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Kauê** — 65.2/100 (possible, confidence medium)
   - Kauê → Galatasaray at GK: possible (65.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 - **Hamad Al-Meqbaali** — 64.6/100 (possible, confidence medium)

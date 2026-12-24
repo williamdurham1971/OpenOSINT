@@ -12,7 +12,7 @@
   "height_cm": 175,
   "current_club": "Al Nasr SC (Dubai)",
   "current_club_league": "UAE Pro League",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 0.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -67,11 +67,12 @@
   "sources": [
     "https://www.fotmob.com/players/1138102/zayed-sultan",
     "https://www.transfermarkt.co.uk/zayed-sultan/profil/spieler/857342",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.fotmob.com/teams/102123/squad/al-nasr-sc"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, nationality and 2025/26 stat line (1,474 minutes, 0 goals, 1 assist, 3 yellow cards) from a single Fotmob snippet -- not cross-verified against a second independent source, so confidence is low. Height, contract, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
+    "notes": "DOB, nationality and 2025/26 stat line (1,474 minutes, 0 goals, 1 assist, 3 yellow cards) from a single Fotmob snippet -- not cross-verified against a second independent source, so confidence is low. Height, contract, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26). CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

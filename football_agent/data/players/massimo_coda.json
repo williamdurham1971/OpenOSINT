@@ -3,14 +3,16 @@
   "name": "Massimo Coda",
   "age": 37,
   "date_of_birth": "1988-11-10",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 184,
-  "current_club": "UC Sampdoria",
-  "current_club_league": "Serie B",
-  "contract_until": null,
+  "current_club": "Catania FC",
+  "current_club_league": "Serie C (Italy)",
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -41,7 +43,9 @@
       "Sampdoria's top scorer of the 2025/26 season (9 goals, 3 assists)"
     ],
     "best_system": [],
-    "weak_in": ["age 37, declining physical output expected"]
+    "weak_in": [
+      "age 37, declining physical output expected"
+    ]
   },
   "mental_profile": {
     "leadership": 4,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +69,15 @@
   },
   "sources": [
     "https://www.fotmob.com/players/150389/massimo-coda",
-    "https://www.espn.com/soccer/player/_/id/120643/massimo-coda"
+    "https://www.espn.com/soccer/player/_/id/120643/massimo-coda",
+    "https://www.lasicilia.it/news/sport/3068055/l-attaccante-coda-al-catania-adesso-e-ufficiale.html",
+    "https://www.tuttomercatoweb.com/serie-c/catania-colpo-attacco-servito-massimo-coda-2266168",
+    "https://www.tuttomercatoweb.com/serie-b/coda-saluta-sampdoria-sono-utile-squadra-vuole-vincere-2242799",
+    "https://www.tuttomercatoweb.com/serie-c/serie-c-catania-dilaga-gol-giugliano-doppietta-coda-2287112"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, and Serie B all-time scoring record (143 goals, 337 apps) from Fotmob/ESPN/WhoScored. 2025/26 stat line (9 goals, 3 assists) from Fotmob. Age (37) puts him well outside the 18-27 target band; included as a well-documented veteran/leadership profile rather than a growth transfer target, per instructions that a strong real story can outweigh age fit. Contract length, market value, wage not found -> null."
+    "notes": "DOB, height, and Serie B all-time scoring record (143 goals, 337 apps) from Fotmob/ESPN/WhoScored. 2025/26 stat line (9 goals, 3 assists) from Fotmob. Age (37) puts him well outside the 18-27 target band; included as a well-documented veteran/leadership profile rather than a growth transfer target, per instructions that a strong real story can outweigh age fit. Contract length, market value, wage not found -> null. CLUB CHECK 2026-12-24: current_club 'UC Sampdoria' -> 'Catania FC'; current_club_league 'Serie B' -> 'Serie C (Italy)'; contract_until None -> 2027. Move reported 2026-08 (free). Option for 2027/28."
   }
 }

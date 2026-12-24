@@ -12,15 +12,15 @@
   ],
   "preferred_foot": "right",
   "height_cm": 176,
-  "current_club": "Danubio FC",
-  "current_club_league": "Primera División Uruguaya",
-  "contract_until": null,
+  "current_club": "Athletico Paranaense (U20 squad)",
+  "current_club_league": "Brasileirão Série A",
+  "contract_until": 2030,
   "market_value_eur_m": 0.35,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": null,
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Liga AUF Uruguaya Apertura 2026",
     "apps": null,
@@ -41,9 +41,9 @@
   "style_profile": {
     "tags": [
       "forward/attacking midfielder, born in Salto, Uruguay, nicknamed 'El Tiburón' (the Shark)",
-      "regular young attacking option at Danubio in the 2026 Apertura (759 minutes, 1 goal, 1 assist)",
+      "played 759 minutes (1 goal, 1 assist) for Danubio in the 2026 Apertura before joining Athletico Paranaense in August 2026",
       "scored 4 goals in 7 matches for Uruguay U-17 at the 2025 South American U-17 Championship",
-      "called up as Danubio's representative to a Uruguay U-20 squad"
+      "called up to a Uruguay U-20 squad while at Danubio"
     ],
     "best_system": [],
     "weak_in": []
@@ -74,11 +74,14 @@
     "https://www.365scores.com/es/football/player/nicolas-azambuja-192911",
     "https://es.soccerway.com/jugador/azambuja-nicolas/6cqhoPb6",
     "https://www.transfermarkt.co.uk/nicolas-azambuja/profil/spieler/1339511",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.athletico.com.br/noticia/athletico-paranaense-acerta-a-contratacao-do-atacante-uruguaio-nicolas-azambuja-para-a-categoria-sub-20/",
+    "https://www.gazetaesportiva.com/times/athletico-paranaense/athletico-pr-contrata-nicolas-azambuja-sub-20/",
+    "https://www.umdoisesportes.com.br/athletico/promessa-athletico-convocacao-selecao-sub-20-uruguai/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Spanish Wikipedia, ESPN Argentina and 365Scores/Soccerway. Born 28 Mar 2008 in Salto, Uruguay; nicknamed 'El Tiburón'. 2026 Apertura stats (759 minutes, 1 goal, 1 assist) and 2025 U-17 South American Championship record (4 goals in 7 matches) from Wikipedia/365Scores snippets. Height, preferred foot, apps/starts breakdown, contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
+    "notes": "Real, currently active player -- confirmed via Spanish Wikipedia, ESPN Argentina and 365Scores/Soccerway. Born 28 Mar 2008 in Salto, Uruguay; nicknamed 'El Tiburón'. 2026 Apertura stats (759 minutes, 1 goal, 1 assist) and 2025 U-17 South American Championship record (4 goals in 7 matches) from Wikipedia/365Scores snippets. Height, preferred foot, apps/starts breakdown, contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01). CLUB CHECK 2026-12-24: current_club 'Danubio FC' -> 'Athletico Paranaense (U20 squad)'; current_club_league 'Primera División Uruguaya' -> 'Brasileirão Série A'; contract_until None -> 2030; availability 'open to move' -> None. Move reported 2026-08-19 (transfer)."
   }
 }

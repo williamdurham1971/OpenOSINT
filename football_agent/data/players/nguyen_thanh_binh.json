@@ -54,7 +54,13 @@
     "discipline": null,
     "notes": null
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "long-term injury, not registered for the first phase of 2026/27 (type not stated)",
+      "season": "2026/27",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
     "languages": [
       "vi"
@@ -72,11 +78,14 @@
     "https://www.fotmob.com/players/1258998/thanh-binh-nguyen",
     "https://africa.espn.com/football/player/_/id/320110/nguyen-binh-thanh",
     "https://www.transfermarkt.co.uk/thanh-binh-nguyen/profil/spieler/855713",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://vtcnews.vn/the-cong-viettel-thieu-quan-bui-tien-dung-chua-het-dau-van-duoc-dien-ten-ar1055391.html",
+    "https://thethao247.vn/461-hlv-popov-bao-tin-soc-the-cong-viettel-mat-gan-nua-doi-hinh-o-cup-chau-a-c1-d436299.html",
+    "https://soha.vn/the-cong-viettel-thieu-quan-bui-tien-dung-chua-het-dau-van-duoc-dien-ten-198261204145330055.htm"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 2 Nov 2000 in Vu Thu, Thai Binh, Vietnam, 1.83m. Product of the Viettel youth academy; helped Viettel's U-21 side win the national U-21 championship in 2020 and also won the V.League 2 title with Binh Dinh the same year (loan or dual-registration detail not specified in snippet). Capped for Vietnam at senior, U23 and U16 level. No 2025/26 statistics, contract length or market value found -> null. Note: this is a distinct Nguyen Thanh Binh from at least one other Vietnamese footballer of the same name born 1987, per disambiguated Wikipedia titles found in search -- flagged to avoid conflation. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
+    "notes": "Born 2 Nov 2000 in Vu Thu, Thai Binh, Vietnam, 1.83m. Product of the Viettel youth academy; helped Viettel's U-21 side win the national U-21 championship in 2020 and also won the V.League 2 title with Binh Dinh the same year (loan or dual-registration detail not specified in snippet). Capped for Vietnam at senior, U23 and U16 level. No 2025/26 statistics, contract length or market value found -> null. Note: this is a distinct Nguyen Thanh Binh from at least one other Vietnamese footballer of the same name born 1987, per disambiguated Wikipedia titles found in search -- flagged to avoid conflation. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot. CLUB CHECK 2026-12-24: injury_history +1."
   }
 }

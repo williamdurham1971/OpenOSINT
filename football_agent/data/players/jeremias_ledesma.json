@@ -3,20 +3,22 @@
   "name": "Jeremías Ledesma",
   "age": 33,
   "date_of_birth": "1993-02-13",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 186,
   "current_club": "Rosario Central",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": 2026,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": null,
-  "availability": "contract running down",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Liga Profesional Argentina (Torneo Apertura 2026)",
     "apps": null,
@@ -40,7 +42,7 @@
       "career: Argentine academy football -> Cádiz CF in Spain (2021-2024) -> River Plate -> transferred to Rosario Central on 13 Jan 2026",
       "wears shirt no. 23",
       "won the 2018 Copa Argentina earlier in his career",
-      "contract at Rosario Central runs only to 31 Dec 2026, making him an out-of-contract signing target from Jan 2027"
+      "Rosario Central bought him from River Plate in November 2026 and signed him for three seasons"
     ],
     "best_system": [],
     "weak_in": []
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +72,15 @@
     "https://es.wikipedia.org/wiki/Jerem%C3%ADas_Ledesma",
     "https://rosariocentral.com/jugadores/jeremias-ledesma/",
     "https://www.fichajes.com/jugador/jeremias-ledesma/",
-    "https://www.zerozero.com.ar/jugador/jeremias-ledesma/375371"
+    "https://www.zerozero.com.ar/jugador/jeremias-ledesma/375371",
+    "https://lapaginamillonaria.com/mercado-de-pases/salio-a-prestamo-de-river-y-no-vuelve-rosario-central-compro-el-pase-de-jeremias-ledesma",
+    "https://www.lacapital.com.ar/ovacion/de-vuelta-casa-central-refuerza-el-arco-jeremias-ledesma-n10239095.html",
+    "https://elintransigente.com/2026/11/14/rosario-central-compro-pase-jeremias-ledesma-le-pagara-usd-2-millones-river/",
+    "https://soydelmillo.com/mercado-de-pases/2026/11/14/river-llego-acuerdo-rosario-central-confirmo-compro-pase/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via ESPN Argentina, Spanish Wikipedia, Rosario Central's own player page, Fichajes.com and zerozero.es. Born 13 Feb 1993 in Pergamino; 186cm, 70kg, right-footed. Prior spell at Cádiz CF in Spain's La Liga (2021-2024) gives him verified European league experience. Transferred from River Plate to Rosario Central on 13 Jan 2026; contract listed through only 31 Dec 2026, so flagged availability = 'contract running down' -- a real near-term free-agent/negotiation opportunity rather than a young prospect. Age (33) is well outside the 18-27 target band; included as depth given his contract-expiry signal and verified European experience. Current-season match stats, market value and wage not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via ESPN Argentina, Spanish Wikipedia, Rosario Central's own player page, Fichajes.com and zerozero.es. Born 13 Feb 1993 in Pergamino; 186cm, 70kg, right-footed. Prior spell at Cádiz CF in Spain's La Liga (2021-2024) gives him verified European league experience. Transferred from River Plate to Rosario Central on 13 Jan 2026; contract listed through only 31 Dec 2026, so flagged availability = 'contract running down' -- a real near-term free-agent/negotiation opportunity rather than a young prospect. Age (33) is well outside the 18-27 target band; included as depth given his contract-expiry signal and verified European experience. Current-season match stats, market value and wage not found in search snippets -> null. CLUB CHECK 2026-12-24: contract_until 2026 -> 2029; availability 'contract running down' -> None. Reports differ on the share bought (60% or 100%)."
   }
 }

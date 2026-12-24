@@ -76,21 +76,21 @@ Profile: wing-back 21-26 for a back three
 Why: Widmer (33) and da Costa (33) ageing; Veratschnig departed.  
 Budget: €5m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 73.2/100 (good match, confidence medium)
-  - Kevin Amaro → Mainz at RB: good match (73.2/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (40).
-- **Zayed Sultan** — 70.1/100 (good match, confidence medium)
-  - Zayed Sultan → Mainz at RB: good match (70.1/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Kevin Amaro** — 74.5/100 (good match, confidence medium)
+  - Kevin Amaro → Mainz at RB: good match (74.5/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Pierre Kalulu** — 68.8/100 (good match, confidence high)
   - Pierre Kalulu → Mainz at RB: good match (68.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
+- **Ronan Kpakio** — 68.8/100 (good match, confidence medium)
+  - Ronan Kpakio → Mainz at RB: good match (68.8/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
 
 ### AM — medium priority
 Profile: creative 10 to succeed Lee Jae-sung (34)  
 Why: Key playmaker ageing.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Florin Tănase** — 75.8/100 (good match, confidence medium)
-  - Florin Tănase → Mainz at AM: good match (75.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (39).
+- **Florin Tănase** — 76.0/100 (good match, confidence medium)
+  - Florin Tănase → Mainz at AM: good match (76.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (41).
 - **Danel Sinani** — 75.0/100 (good match, confidence medium)
   - Danel Sinani → Mainz at AM: good match (75.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Mathis Suray** — 73.3/100 (good match, confidence medium)
@@ -101,12 +101,14 @@ Profile: long-term No.1 successor
 Why: Zentner 32, Schwolow 34; Batz left.  
 Budget: €3m · wage ceiling €n/am net
 
-- **El Mehdi Al Harrar** — 65.7/100 (possible, confidence medium)
-  - El Mehdi Al Harrar → Mainz at GK: possible (65.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Amas Obasogie** — 62.7/100 (possible, confidence medium)
-  - Amas Obasogie → Mainz at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Hamad Al-Meqbaali** — 62.7/100 (possible, confidence medium)
-  - Hamad Al-Meqbaali → Mainz at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **El Mehdi Al Harrar** — 65.8/100 (possible, confidence medium)
+  - El Mehdi Al Harrar → Mainz at GK: possible (65.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Patrick Pentz** — 62.3/100 (possible, confidence medium)
+  - Patrick Pentz → Mainz at GK: possible (62.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
+- **Noah Atubolu** — 61.4/100 (possible, confidence medium)
+  - Noah Atubolu → Mainz at GK: possible (61.4/100). Driven by statistical fit and positional need; weakest area is financial feasibility (10).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

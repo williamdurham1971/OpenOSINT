@@ -3,20 +3,24 @@
   "name": "Tommaso Berti",
   "age": 22,
   "date_of_birth": "2004-03-07",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Cesena",
+  "current_club": "US Cremonese",
   "current_club_league": "Serie B",
-  "contract_until": 2026,
+  "contract_until": null,
   "market_value_eur_m": 4.3,
-  "estimated_fee_eur_m": 6,
+  "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "contract running down",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Serie B",
     "apps": 32,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["box-to-box/creative central midfielder", "Cesena's leading chance creator (7 assists 2025/26)", "high FotMob rating leader for Cesena", "short contract remaining"],
+    "tags": [
+      "box-to-box/creative central midfielder",
+      "Cesena's leading chance creator in 2025/26 (7 assists)",
+      "high FotMob rating at Cesena in 2025/26",
+      "permanent move to Cremonese in June 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,18 +57,23 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
     "notes": null
   },
   "sources": [
-    "https://dk.soccerway.com/spiller/berti-tommaso/hjLa97a7"
+    "https://dk.soccerway.com/spiller/berti-tommaso/hjLa97a7",
+    "https://www.tuttomercatoweb.com/serie-b/cremonese-colpo-berti-centrocampo-arriva-definitivo-cesena-2247815",
+    "https://www.tuttomercatoweb.com/serie-b/cesena-addio-berti-proprieta-restera-famiglia-2247826",
+    "https://www.tuttomercatoweb.com/serie-a/cremonese-berti-2-0-como-siamo-squadra-compagni-fortissimi-2299920"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract expiring June 2026 makes him a genuinely low-cost, high-availability target (potentially free or cut-price) if Cesena do not renew - reasonable priority given age (22) and 2025/26 output. Market value and stats from a Soccerway snippet, not confirmed directly on Transfermarkt."
+    "notes": "Contract expiring June 2026 makes him a genuinely low-cost, high-availability target (potentially free or cut-price) if Cesena do not renew - reasonable priority given age (22) and 2025/26 output. Market value and stats from a Soccerway snippet, not confirmed directly on Transfermarkt. CLUB CHECK 2026-12-24: current_club 'Cesena' -> 'US Cremonese'; contract_until 2026 -> None; availability 'contract running down' -> None; estimated_fee_eur_m 6 -> None. Move reported 2026-06-26 (transfer)."
   }
 }

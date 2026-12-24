@@ -12,13 +12,13 @@
   "height_cm": null,
   "current_club": "Zamalek SC",
   "current_club_league": "Egyptian Premier League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 0.6,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Egyptian Premier League",
     "apps": null,
@@ -62,11 +62,14 @@
   "sources": [
     "https://www.fotmob.com/players/1458006/mansy-nasser",
     "https://en.wikipedia.org/wiki/Nasser_Mansi",
-    "https://www.footballtransfers.com/en/players/naser-el-mansi"
+    "https://www.footballtransfers.com/en/players/naser-el-mansi",
+    "https://www.youm7.com/story/2026/10/16/%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86%D8%B3%D9%89-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%86%D8%AF%D9%89/7582404",
+    "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B5%D9%8A%D8%B1-%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86%D8%B3%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%88%D9%85%D9%88%D9%82%D9%81-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF/7665756",
+    "https://www.koraaa90.com/2026/12/nasser-mansi-zamalek.html"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 16 Nov 1997 per Soccerway/FotMob (name also rendered 'Nasser Mansi'). Career total at Zamalek: 32 goals in 96 apps since 2023; 2025/26 season goals reported as 6 in one snippet (competition/apps not fully sourced -> null minutes/apps). Market value ~EUR0.45-0.78m across sources, EUR0.6m used as midpoint. Contract length not verified."
+    "notes": "DOB 16 Nov 1997 per Soccerway/FotMob (name also rendered 'Nasser Mansi'). Career total at Zamalek: 32 goals in 96 apps since 2023; 2025/26 season goals reported as 6 in one snippet (competition/apps not fully sourced -> null minutes/apps). Market value ~EUR0.45-0.78m across sources, EUR0.6m used as midpoint. Contract length not verified. CLUB CHECK 2026-12-24: contract_until None -> 2027; availability 'open to move' -> 'contract running down'. Reported on 2026-12-23 to be in his last season with no formal renewal talks."
   }
 }

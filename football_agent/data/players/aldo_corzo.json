@@ -3,20 +3,22 @@
   "name": "Aldo Corzo",
   "age": 37,
   "date_of_birth": "1989-05-20",
-  "nationality": ["PER"],
+  "nationality": [
+    "PER"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Universitario de Deportes",
-  "current_club_league": "Liga 1 Peru",
+  "current_club": null,
+  "current_club_league": null,
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "not for sale",
+  "availability": "retired",
   "stats_2025_26": {
     "competition": "Liga 1 Peru",
     "apps": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["long-serving Universitario captain-tier right-back", "53 caps for Peru (2009-2025)", "prior career at Alianza Lima, Universidad San Martin, Deportivo Municipal before joining Universitario in 2017"],
+    "tags": [
+      "long-serving Universitario right-back, retired after the Liga 1 final on 13 December 2026",
+      "53 caps for Peru (2009-2025)",
+      "prior career at Alianza Lima, Universidad San Martin, Deportivo Municipal before joining Universitario in 2017"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +67,15 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Aldo_Corzo",
-    "https://www.fotmob.com/en-GB/players/118213/aldo-corzo"
+    "https://www.fotmob.com/en-GB/players/118213/aldo-corzo",
+    "https://www.espn.com.pe/futbol/peru/nota/_/id/17605118/aldo-corzo-anuncio-retiro-del-futbol-universitario",
+    "https://libero.pe/futbol-peruano/universitario/2026/12/05/universitario-se-despidio-de-aldo-corzo-previo-final-de-liga-1-gracias-tanto-capitan-352940",
+    "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-que-pasara-con-el-futuro-de-los-tricampeones-y-de-que-trata-el-comite-deportivo-para-planear-el-2027-noticia",
+    "https://www.emol.com/noticias/Deportes/2026/12/13/1219877/alianza-lima-campeon-futbol-peruano.html"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address RB under-representation via Liga 1 Peru. Age (37) is above the requested 18-28 band but included for a strong veteran-leadership story (53 Peru caps over 16 years). DOB per Wikipedia. Height, 2025/26 statline, contract, wages, market value not found -> null. Universitario is not one of the 36 UCL 2026/27 pilot clubs. The leadership=4 rating is an inference from tenure/caps rather than a directly sourced quote -- flagged accordingly."
+    "notes": "Added to address RB under-representation via Liga 1 Peru. Age (37) is above the requested 18-28 band but included for a strong veteran-leadership story (53 Peru caps over 16 years). DOB per Wikipedia. Height, 2025/26 statline, contract, wages, market value not found -> null. Universitario is not one of the 36 UCL 2026/27 pilot clubs. The leadership=4 rating is an inference from tenure/caps rather than a directly sourced quote -- flagged accordingly. CLUB CHECK 2026-12-24: current_club 'Universitario de Deportes' -> None; current_club_league 'Liga 1 Peru' -> None; availability 'not for sale' -> 'retired'. Move reported 2026-12-13 (retired)."
   }
 }

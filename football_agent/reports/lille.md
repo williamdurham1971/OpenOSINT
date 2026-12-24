@@ -99,12 +99,12 @@ Profile: 1v1 dribbler, 20-24
 Why: Fernández-Pardo sold to Newcastle on deadline day; Sahraoui and the loanee Bakwa remain  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Lorenzo Biliboc** — 74.5/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Lille at LW: good match (74.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Lorenzo Biliboc** — 74.3/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Lille at LW: good match (74.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Noah Saviolo** — 74.3/100 (good match, confidence medium)
   - Noah Saviolo → Lille at LW: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Oswin Appollis** — 74.1/100 (good match, confidence medium)
-  - Oswin Appollis → Lille at LW: good match (74.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Oswin Appollis** — 73.8/100 (good match, confidence medium)
+  - Oswin Appollis → Lille at LW: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### RB — medium priority
 Profile: experienced right-back, 24-29  

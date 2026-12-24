@@ -98,8 +98,8 @@ Profile: cover full-back
 Why: Hickey (thigh) out, Kayode the only fit specialist.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 68.2/100 (good match, confidence medium)
-  - Kevin Amaro → Brentford at RB: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (26).
+- **Kevin Amaro** — 69.2/100 (good match, confidence medium)
+  - Kevin Amaro → Brentford at RB: good match (69.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
   - ⚠ Would block a young starter (Michael Kayode, 22) — check pathway politics.
 - **Ronan Kpakio** — 68.0/100 (good match, confidence medium)
   - Ronan Kpakio → Brentford at RB: good match (68.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).

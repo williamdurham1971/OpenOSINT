@@ -78,11 +78,12 @@
     "https://www.tsn.ca/soccer/mls/article/whitecaps-acquired-18-year-old-canadian-midfielder-fotsing-from-cpls-vancouver-fc/",
     "https://www.whitecapsfc.com/news/vwfc-acquire-emrick-fotsing",
     "https://www.cplsoccer.com/news/scouting-report-why-did-the-whitecaps-sign-emrick-fotsing-from-vancouver-fc",
-    "https://en.wikipedia.org/wiki/Emrick_Fotsing"
+    "https://en.wikipedia.org/wiki/Emrick_Fotsing",
+    "https://www.cplsoccer.com/news/irving-s-pk-stop-preserves-vancouver-draw-vs-forge-fc-highlights"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age (18), transfer structure, and CPL stats (39 apps, 4 goals) from TSN/Whitecaps/CPL snippets via WebSearch. Exact DOB, height precision, minutes, market value not found and set to null/approximate; height 180cm reported as '5-foot-11' converted. Fee undisclosed publicly. current_club reflects the unusual dual status (Whitecaps-owned, loaned to Vancouver FC pending 2027 MLS move) as reported Aug 2026. ADDED 2026-12-24: date_of_birth 2007-09-27 (two web sources agree); age 18 -> 19 as of 2026-09-27."
+    "notes": "Age (18), transfer structure, and CPL stats (39 apps, 4 goals) from TSN/Whitecaps/CPL snippets via WebSearch. Exact DOB, height precision, minutes, market value not found and set to null/approximate; height 180cm reported as '5-foot-11' converted. Fee undisclosed publicly. current_club reflects the unusual dual status (Whitecaps-owned, loaned to Vancouver FC pending 2027 MLS move) as reported Aug 2026. ADDED 2026-12-24: date_of_birth 2007-09-27 (two web sources agree); age 18 -> 19 as of 2026-09-27. CLUB CHECK 2026-12-24: The loan covers the 2026 CPL season only; he joins the Whitecaps for the 2027 MLS sprint season, so the club text needs a change then."
   }
 }

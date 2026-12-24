@@ -3,14 +3,16 @@
   "name": "Oussama Benbot",
   "age": 31,
   "date_of_birth": "1994-10-11",
-  "nationality": ["ALG"],
+  "nationality": [
+    "ALG"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "USM Alger",
   "current_club_league": "Algerian Ligue 1",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,14 +37,27 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Algeria international goalkeeper", "named in Algeria's 26-man 2026 FIFA World Cup squad (31 May 2026)", "handed first competitive Algeria start in the decisive group-stage match vs Austria"],
+    "tags": [
+      "Algeria international goalkeeper",
+      "named in Algeria's 26-man 2026 FIFA World Cup squad (31 May 2026)",
+      "handed first competitive Algeria start in the decisive group-stage match vs Austria"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +66,15 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://en.wikipedia.org/wiki/Oussama_Benbot", "https://football.fandom.com/wiki/Oussama_Benbot"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oussama_Benbot",
+    "https://football.fandom.com/wiki/Oussama_Benbot",
+    "https://africasoccer.com/usm-alger-fight-back-to-draw-2-2-with-cs-sfaxien-in-caf-confederation-cup/",
+    "https://uk.soccerway.com/player/benbot-oussama/zJEmW7NM"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 31, above the pilot's usual 18-27 band; included for a strong verified real-world story (2026 World Cup squad inclusion and Algeria debut start vs Austria). Club-season stats, contract and market value not found via search -> null."
+    "notes": "Age 31, above the pilot's usual 18-27 band; included for a strong verified real-world story (2026 World Cup squad inclusion and Algeria debut start vs Austria). Club-season stats, contract and market value not found via search -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

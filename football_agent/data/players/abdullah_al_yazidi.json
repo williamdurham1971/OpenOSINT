@@ -3,14 +3,16 @@
   "name": "Abdullah Al-Yazidi",
   "age": 24,
   "date_of_birth": "2002-03-28",
-  "nationality": ["QAT"],
+  "nationality": [
+    "QAT"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Al Sadd",
   "current_club_league": "Qatar Stars League",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,7 +37,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["young Al Sadd right-back, wears no.13", "Qatar international, 5 caps"],
+    "tags": [
+      "young Al Sadd right-back, wears no.13",
+      "Qatar international, 5 caps"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +66,12 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Abdullah_Al-Yazidi",
-    "https://www.national-football-teams.com/player/95009/Abdulla_Al_Yazidi.html"
+    "https://www.national-football-teams.com/player/95009/Abdulla_Al_Yazidi.html",
+    "https://www.soccerway.com/player/al-yazidi-abdullah/8tKsOmob"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address RB under-representation via the Qatar Stars League. Age within the requested 18-28 band. DOB and cap count (5 Qatar caps) per Wikipedia. Height, 2025/26 statline, contract, wages, market value not found -> null. Al Sadd is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address RB under-representation via the Qatar Stars League. Age within the requested 18-28 band. DOB and cap count (5 Qatar caps) per Wikipedia. Height, 2025/26 statline, contract, wages, market value not found -> null. Al Sadd is not one of the 36 UCL 2026/27 pilot clubs. CLUB CHECK 2026-12-24: contract_until None -> 2030."
   }
 }

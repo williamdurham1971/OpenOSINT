@@ -101,10 +101,10 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Lameck Banda** — 75.2/100 (good match, confidence medium)
   - Lameck Banda → Gladbach at LW: good match (75.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Lorenzo Biliboc** — 72.0/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Gladbach at LW: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Michele Šego** — 70.9/100 (good match, confidence medium)
-  - Michele Šego → Gladbach at LW: good match (70.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Lorenzo Biliboc** — 71.7/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Gladbach at LW: good match (71.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Michele Šego** — 70.8/100 (good match, confidence medium)
+  - Michele Šego → Gladbach at LW: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

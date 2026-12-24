@@ -3,20 +3,24 @@
   "name": "Bassirou Compaoré",
   "age": 28,
   "date_of_birth": "1998-04-23",
-  "nationality": ["BFA"],
+  "nationality": [
+    "BFA"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "FK Struga",
-  "current_club_league": "Macedonian First Football League",
+  "current_club": "Al-Faisaly SC (Amman)",
+  "current_club_league": "Jordanian Pro League",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Macedonian First Football League",
     "apps": null,
@@ -38,7 +42,8 @@
     "tags": [
       "born in Ouagadougou, Burkina Faso",
       "2025/26 Macedonian First Football League top scorer (17 goals) for FK Struga",
-      "forward/attacking midfielder"
+      "forward/attacking midfielder",
+      "joined Al-Faisaly (Jordan) as a free agent in August 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -52,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +71,15 @@
   "sources": [
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Macedonian_First_Football_League",
     "https://www.worldfootball.net/player_summary/bassirou-compaore/",
-    "https://www.footballcritic.com/bassirou-compaore/profile/183743"
+    "https://www.footballcritic.com/bassirou-compaore/profile/183743",
+    "https://www.jordanpulse.com/article/16568",
+    "https://fasozine.com/al-faisaly-officialise-larrivee-de-bassirou-compaore/",
+    "https://226foot.com/bassirou-compaore-sengage-avec-al-faisaly-sc/",
+    "https://panafricafootball.com/article/bassirou-compaore-al-faisaly"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "28-year-old Burkinabe forward, top scorer of the 2025/26 Macedonian First Football League with 17 goals; club at time of scoring record cited as FK Struga (some snippets link him historically with Vardar, the eventual champions, but the specific top-scorer record ties him to Struga). Apps/minutes/assists, market value, contract and wages not publicly available -> null."
+    "notes": "28-year-old Burkinabe forward, top scorer of the 2025/26 Macedonian First Football League with 17 goals; club at time of scoring record cited as FK Struga (some snippets link him historically with Vardar, the eventual champions, but the specific top-scorer record ties him to Struga). Apps/minutes/assists, market value, contract and wages not publicly available -> null. CLUB CHECK 2026-12-24: current_club 'FK Struga' -> 'Al-Faisaly SC (Amman)'; current_club_league 'Macedonian First Football League' -> 'Jordanian Pro League'; availability 'open to move' -> None. Move reported 2026-08-04 (free)."
   }
 }

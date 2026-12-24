@@ -205,6 +205,7 @@ def export_data(include_demo: bool = False) -> dict:
             "pos": p.position,
             "sec": p.secondary_positions,
             "club": p.current_club,
+            "own": e.own_club_ids(p),
             "league": p.current_club_league,
             "contract": p.contract_until,
             "fee": p.estimated_fee_eur_m,

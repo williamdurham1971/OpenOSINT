@@ -214,7 +214,7 @@ kulüp sitelerini engelliyor (WebFetch 403). Buna rağmen:
 * UCL kulüplerinden **36/36** eşleştirmeye uygun (kadro ≥ 15, ihtiyaçlar tanımlı). 30 kulüp `medium` (hoca + 2025/26
   tablosu + kura rakipleri + kadro kaynaklı), 6 kulüp `low` (Stuttgart, Sabah, Slovan, Club Brugge, Real Madrid,
   Viking): eksik alanlar her dosyanın `data_quality.notes` alanında yazılı.
-* **1004 gerçek oyuncu** hedef havuzunda (`data/players/`) — 1000 oyuncu hedefine ulaşıldı. 36 kulübün dışındaki
+* **1003 gerçek oyuncu** hedef havuzunda (`data/players/`) — 1000 oyuncu hedefine ulaşıldı. 36 kulübün dışındaki
   Premier League, Serie A, La Liga, Bundesliga, Ligue 1, Süper Lig, Eredivisie, Liga Portugal, Belçika, İskoçya,
   Yunanistan, Danimarka, İsviçre, Hırvatistan, Sırbistan, Macaristan, Kuzey Makedonya, Bulgaristan, Polonya, Çekya,
   Slovenya, Romanya, Suudi Arabistan, Katar, BAE, Japonya, Kore, Çin, Özbekistan, Vietnam, Tayland, Yeni Zelanda,

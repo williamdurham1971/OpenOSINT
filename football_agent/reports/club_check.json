@@ -1,0 +1,3027 @@
+{
+ "checked_on": "2026-12-24",
+ "method": "Web search per player; every wrong/unclear verdict was reviewed a second time before writing. ok_weak = nothing dated after mid-2026 found.",
+ "counts": {
+  "ok": 221,
+  "wrong": 57,
+  "ok_weak": 19,
+  "unclear": 7
+ },
+ "players": {
+  "abdoulaye_toure": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "FotMob lists 2026/27 Pro League minutes for Al Nasr (Dubai); he extended his contract, reported to run until 2030.",
+   "sources": [
+    "https://www.fotmob.com/players/1441638",
+    "https://africasoccer.com/i-want-to-leave-my-mark-ivorian-winger-abdoulaye-toure-commits-future-to-al-nasr/"
+   ]
+  },
+  "abdourahmane_mbodj": {
+   "verdict": "ok",
+   "club_now": "FC Metz",
+   "contract_until": 2031,
+   "note": "FC Metz announced him on 11 August 2026 on a contract to 2031, and he scored on debut against Saint-Étienne on 19 September 2026. League needs updating: Metz play in Ligue 2 in 2026-27, not Ligue 1.",
+   "sources": [
+    "https://foot-africa.com/actualites/fc-metz-abdourahmane-mbodji-marque-pour-sa-premiere-en-ligue-2-1358846/",
+    "https://dailysports.net/fr/news/lattaquant-senegalais-abdourahmane-mbodj-rejoint-le-fc-metz/",
+    "https://www.fotmob.com/fr/players/1917167"
+   ]
+  },
+  "abdulkarim_trawri": {
+   "verdict": "ok",
+   "note": "Listed as Abdoul Karim Traore; FotMob shows him with Al Ain with the next match on 2026-12-24, and he is in the Al Ain line-up of 2026-11-02. Al Ain announced a renewal; end date conflicts (Soccerway 2028, FootballTransfers 2030). Sources describe him as a central midfielder, not a right winger.",
+   "sources": [
+    "https://www.fotmob.com/players/1575574",
+    "https://www.fotmob.com/matches/al-ittihad-vs-al-ain/2tbn9c6",
+    "https://alainclub.ae/fc/?p=8497"
+   ]
+  },
+  "abdullah_al_yazidi": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Soccerway shows 2026/27 appearances for Al-Sadd and a contract to 30.06.2030.",
+   "sources": [
+    "https://www.soccerway.com/player/al-yazidi-abdullah/8tKsOmob"
+   ]
+  },
+  "aboubakar_karamoko": {
+   "verdict": "ok",
+   "club_now": "FC San Pedro",
+   "note": "ESPN's San Pedro 2026-27 squad lists Aboubakar Karamoko (27), separately from team-mate Mouhamadou Karamoko; ESPN and Sofascore class him as a defender, Wikipedia as a winger.",
+   "sources": [
+    "https://www.espn.com/soccer/team/squad/_/id/20216/san-pedro",
+    "https://en.wikipedia.org/wiki/Aboubakar_Karamoko"
+   ]
+  },
+  "achref_jabri": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "A squad profile dated 14 Dec 2026 lists him at Esperance (no. 19); this rests on stats sites only, no dated news naming him was found. No 2026 move found.",
+   "sources": [
+    "https://africatopsports.com/clubs-du-monde/joueurs/achref-jabri-1680387/",
+    "https://fr.soccerway.com/joueur/jabri-achref/lpLSVqwI/transferts"
+   ]
+  },
+  "adam_ennaffati": {
+   "verdict": "ok",
+   "note": "Started for Raja in the CAF Confederation Cup group opener against ASKO on 28 November 2026.",
+   "sources": [
+    "https://africatopsports.com/football/coupe-caf-la-composition-officielle-du-raja-contre-lasko/",
+    "https://foot-africa.com/actualites/officiel-adam-ennaffati-prolonge-son-bail-avecle-raja-athletic-club-778793/"
+   ]
+  },
+  "adin_molnar": {
+   "verdict": "wrong",
+   "club_now": "Raków Częstochowa",
+   "move_date": "2026-07-08",
+   "move_type": "transfer",
+   "note": "Moved from MTK to Rakow on 8 July 2026 for a reported EUR 750,000; Wikipedia lists three Ekstraklasa appearances in 2026-27. No club announcement was seen in the results. Some sites give his birth date as 18 June 2004 instead of 16 Aug 2004.",
+   "sources": [
+    "https://www.soccerway.com/player/molnar-adin/hv7A1NgB/transfers/",
+    "https://en.wikipedia.org/wiki/%C3%81din_Moln%C3%A1r",
+    "https://blog.etoto.pl/rakow-czestochowa-blisko-sciagniecia-wegierskiego-skrzydlowego/",
+    "https://www.tuttosport.com/giocatore/calcio/adin-molnar/610067"
+   ]
+  },
+  "ahmed_al_ganehi": {
+   "verdict": "ok",
+   "contract_until": 2031,
+   "note": "Al-Rayyan officially announced his signing from Al-Gharafa on 2 July 2026, contract until 2031.",
+   "sources": [
+    "https://www.raya.com/2026/07/02/رسميا-الجانحي-رياني-حتى-2031"
+   ]
+  },
+  "ahmed_fatouh": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Started for Zamalek against Al Ahly on 11 Oct 2026. An August 2026 report says his contract ends at the end of this season and he can sign elsewhere from January; no renewal was found.",
+   "sources": [
+    "https://m.akhbarelyom.com/news/NewDetails/4889962/1/انطلاق-مباراة-الزمالك-والأهلي-في-القمة-1",
+    "https://m.akhbarelyom.com/news/NewDetails/4870315/1/موقف-أحمد-فتوح-من-تجديد-عقده-مع-الزمالك"
+   ]
+  },
+  "ahmed_khaldi": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Started for USM Alger in the CAF Confederation Cup in December 2026 (2-2 v CS Sfaxien, and v Black Bulls). Soccerway/Flashscore list his contract to 30.06.2027.",
+   "sources": [
+    "https://africasoccer.com/usm-alger-fight-back-to-draw-2-2-with-cs-sfaxien-in-caf-confederation-cup/",
+    "https://foot-africa.com/en/news/black-bulls-vs-usm-alger-live-official-lineups-1441709/",
+    "https://www.flashscore.com/player/khaldi-ahmed/8YbtbIYt/transfers"
+   ]
+  },
+  "akos_kinyik": {
+   "verdict": "ok",
+   "note": "In the Paks line-up against Vasas on 25 Oct 2026 and on the club's current player page.",
+   "sources": [
+    "https://www.nemzetisport.hu/merkozes/20261025-vasas-fc-paksi-fc/felallas",
+    "https://paksifc.hu/jatekosok.php"
+   ]
+  },
+  "akram_afif": {
+   "verdict": "ok",
+   "note": "Player page dated 14 Dec 2026 lists him at Al-Sadd; FotMob shows 2026/27 league goals for the club.",
+   "sources": [
+    "https://africatopsports.com/clubs-du-monde/joueurs/akram-afif-613792/",
+    "https://www.fotmob.com/players/613792/android-app:/com.mobilefootie.wc2010/http"
+   ]
+  },
+  "alaaeddine_ajaraie": {
+   "verdict": "ok",
+   "note": "Back at NorthEast United after his January-June 2026 loan at Persija Jakarta; listed in the Khel Now 2026-27 squad and foreign contingent.",
+   "sources": [
+    "https://khelnow.com/football/northeast-united-fc-complete-squad-for-isl-2026-27-season",
+    "https://khelnow.com/football/indian-football-isl-26-27-northeast-united-foreign-contingent"
+   ]
+  },
+  "alassane_gueye": {
+   "verdict": "ok",
+   "club_now": "Teungueth FC",
+   "note": "Joined Teungueth FC from US Ouakam in September 2026 and scored for them against Ouakam in a match reported on 5 Nov 2026.",
+   "sources": [
+    "https://wiwsport.com/2026/09/10/alassane-gueye-quitte-lus-ouakam-et-rejoint-teungueth-fc/",
+    "https://dsports.sn/ligue-1-1re-j-en-retard-tfc-vainqueur-duso-alassane-gueye-ecoeure-ses-ex-coequipiers/"
+   ]
+  },
+  "aldo_corzo": {
+   "verdict": "wrong",
+   "move_date": "2026-12-13",
+   "move_type": "retired",
+   "note": "Announced on 5 December 2026 that he would retire after the Liga 1 final against Alianza Lima; Universitario lost that final on penalties on 13 December 2026, his last match. A role in the club management is reported to be under negotiation.",
+   "sources": [
+    "https://www.espn.com.pe/futbol/peru/nota/_/id/17605118/aldo-corzo-anuncio-retiro-del-futbol-universitario",
+    "https://libero.pe/futbol-peruano/universitario/2026/12/05/universitario-se-despidio-de-aldo-corzo-previo-final-de-liga-1-gracias-tanto-capitan-352940",
+    "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-que-pasara-con-el-futuro-de-los-tricampeones-y-de-que-trata-el-comite-deportivo-para-planear-el-2027-noticia",
+    "https://www.emol.com/noticias/Deportes/2026/12/13/1219877/alianza-lima-campeon-futbol-peruano.html"
+   ]
+  },
+  "alex_yang": {
+   "verdict": "ok",
+   "club_now": "Shanghai Port",
+   "note": "杨希, permanent transfer from Qingdao West Coast to Shanghai Port in February 2026. December 2026 reporting still has him at Port, with 29 league games in 2026 and named best newcomer. Sources describe him as a right-back/full-back, while our record says CB.",
+   "sources": [
+    "https://sports.sina.cn/china/2026-12-14/detail-inkeannr4667927.d.html?vt=4",
+    "https://sports.sina.cn/2026-02-05/detail-inhktfxr9164581.d.html?vt=4"
+   ]
+  },
+  "alexander_alvarado": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Scored the winner for LDU Quito against Barcelona SC on 11 October 2026. A later Primicias report says he has one more year on his contract (to December 2027) but left his 2027 continuity open.",
+   "sources": [
+    "https://www.primicias.ec/deportes/ligapro/liga-de-quito/alexander-alvarado-gol-cabala-pelo-platinado-barcelona-sporting-club-134690/",
+    "https://www.primicias.ec/deportes/ligapro/liga-de-quito/alexander-alvarado-duda-continuidad-ldu-139391/"
+   ]
+  },
+  "alexander_dominguez": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "Still LDU Quito's player in mid-December 2026, but his contract ends 31 Dec 2026 and El Comercio (15 Dec 2026) reports he would not renew; no next club known. Only 7 matches in 2026 behind Gonzalo Valle.",
+   "sources": [
+    "https://www.elcomercio.com/deportes/futbol/alexander-dominguez-liga-quito-contrato-diciembre/",
+    "https://bolavip.com/futbol-ecuador/bombazo-alexander-dominguez-dejaria-liga-de-quito-por-otro-club"
+   ]
+  },
+  "ali_alipour": {
+   "verdict": "ok",
+   "note": "Iranian reports from early December 2026 show him as an active Persepolis player (5 goals, 3 assists this season); a viral illness and then fitness kept him out of some recent line-ups.",
+   "sources": [
+    "https://mehrnews.com/x3dMVm",
+    "https://aftabnews.ir/fa/news/1080824/وضعیت-علیپور-برای-بازی-با-سپاهان-مشخص-شد"
+   ]
+  },
+  "almoez_ali": {
+   "verdict": "ok",
+   "note": "Scored for Al-Duhail in the 2026-27 league, including v Lusail (24 Oct) and Al Ahli (28 Nov 2026).",
+   "sources": [
+    "https://qatarstarleague.com/news/2026-27-week-7/al-duhail-v-lusail/",
+    "https://m.dongqiudi.com/en/news/281710"
+   ]
+  },
+  "alpha_thierry_ssali": {
+   "verdict": "wrong",
+   "club_now": "Express FC",
+   "move_date": "2026-08",
+   "move_type": "free",
+   "note": "Left KCCA FC by mutual termination and returned to Express FC for a second spell in August 2026, reported by several outlets. The contract length at Express was not stated.",
+   "sources": [
+    "https://panafricafootball.com/article/alpha-ssali-express-kcca",
+    "https://en.africatopsports.com/uganda-premier-league-alpha-ssali-returns-to-express-fc/",
+    "https://sportslightuganda.com/alpha-thiery-ssali-returns-to-express/",
+    "https://en.wikipedia.org/wiki/Alpha_Thiery_Ssali"
+   ]
+  },
+  "alynho_haidara": {
+   "verdict": "ok",
+   "club_now": "1. FSV Mainz 05",
+   "note": "Joined Mainz 05 for 2026/27 from the Jacqueville partner academy; 2026/27 listings show him playing for Mainz 05 II, with no first-team appearance found.",
+   "sources": [
+    "https://ligainsider.de/alynho-haidara_38916/mainz-setzt-auf-sturmjuwel-haidara-414437/",
+    "https://us.soccerway.com/player/haidara-alynho/6ylPU8z1/",
+    "https://en.wikipedia.org/wiki/Alynho_Ha%C3%AFdara"
+   ]
+  },
+  "amas_obasogie": {
+   "verdict": "wrong",
+   "club_now": "Bendel Insurance FC",
+   "move_date": "2026-08",
+   "note": "Left Singida Black Stars and rejoined Bendel Insurance (Benin City) on a one-year deal for the 2026/27 NPFL season, reported in late August 2026. The sources do not say whether a fee was paid.",
+   "sources": [
+    "https://www.premiumtimesng.com/sports/football/905228-transfers-super-eagles-amas-obasogie-returns-to-bendel-insurance.html",
+    "https://en.africatopsports.com/bendel-insurance-reunite-with-former-captain-amas-obasogie-on-one-year-deal/",
+    "https://dailysports.net/news/npfl-super-eagles-goalkeeper-amas-obasogie-returns-to-bendel-insurance-on-one-year-deal/"
+   ]
+  },
+  "anan_yodsangwal": {
+   "verdict": "ok",
+   "club_now": "Buriram United",
+   "note": "Presented by Buriram United in July 2026 after leaving Lamphun Warriors. FotMob shows Buriram matches up to November 2026.",
+   "sources": [
+    "https://en.thairath.co.th/sport/thaifootball/2944362",
+    "https://www.fotmob.com/players/1423617"
+   ]
+  },
+  "anas_soufeir": {
+   "verdict": "ok_weak",
+   "club_now": "Olympique de Safi",
+   "note": "Stat pages up to May/June 2026 show him at Olympic Safi and no departure was found, but there is no dated 2026-27 listing. League needs updating: Safi were relegated on 2 July 2026 and play 2026-27 in Botola Pro D2.",
+   "sources": [
+    "https://www.fotmob.com/players/1688334",
+    "https://africa.espn.com/football/player/_/id/415011/anas-soufeir",
+    "https://www.moroccoworldnews.com/2026/07/326941/olympique-safi-relegated-as-botola-pro-title-race-goes-to-final-day/",
+    "https://es.besoccer.com/equipo/olympic-safi"
+   ]
+  },
+  "andre_brooks": {
+   "verdict": "ok",
+   "club_now": "Norwich City",
+   "note": "Norwich City player page says he joined from Sheffield United in summer 2026 (June 2026). His Norwich contract length was not found; the 30 June 2027 date on FotMob may date from before the move.",
+   "sources": [
+    "https://www.canaries.co.uk/player/104",
+    "https://en.wikipedia.org/wiki/Andre_Brooks"
+   ]
+  },
+  "angel_rodado": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "FotMob shows 2026/27 Ekstraklasa minutes and goals for Wisła Kraków into October 2026; contract extended to June 2030.",
+   "sources": [
+    "https://www.fotmob.com/ja/players/792640",
+    "https://www.radiokrakow.pl/aktualnosci/sport/ta-wiadomosc-ucieszy-kibicow-wisly/"
+   ]
+  },
+  "antoine_larose": {
+   "verdict": "ok",
+   "club_now": "FC Annecy",
+   "contract_until": 2027,
+   "note": "FotMob shows 391 minutes and 1 goal for Annecy in Ligue 2 2026/27. FotMob and AiScore give his contract to 2027-06-30; Soccerway still shows 2026.",
+   "sources": [
+    "https://www.fotmob.com/fr/players/820104",
+    "https://www.aiscore.com/fr/player-/69759i8llwtok23"
+   ]
+  },
+  "antonio_marin": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "FotMob shows 2026/27 league goals for Olimpija. His contract is listed as ending 31 Dec 2026; the club director told Ekipa he has until the new year to sign a new one. No signing found, so re-check in January 2027.",
+   "sources": [
+    "https://ekipa.svet24.si/sport/nogomet/prva-liga/nk-olimpija-branko-milovanovic-vidovsek-kojic-trencovski-marin-ristic-1948733",
+    "https://www.fotmob.com/ko/players/845992"
+   ]
+  },
+  "anwar_abdelsalam": {
+   "verdict": "ok_weak",
+   "club_now": "Ismaily SC",
+   "note": "Undated profile pages still list him at Ismaily and no move was found, but nothing dated after spring 2026 shows him there. Ismaily were relegated in May 2026 and play in the second tier in 2026/27, so the league in our record is out of date.",
+   "sources": [
+    "https://www.fotmob.com/players/1797612/anwar-abdelsalam",
+    "https://almaghrebsport.com/team/ismaily-8299/",
+    "https://m.akhbarelyom.com/news/NewDetails/4882606/1/الإسماعيلي-يحقق-فوزه-الأول-في-دوري-المحت",
+    "https://www.emaratalyoum.com/sports/arab-and-international/2026-05-13-1.2045463"
+   ]
+  },
+  "armand_dagrou": {
+   "verdict": "ok",
+   "club_now": "ASEC Mimosas",
+   "note": "ESPN's ASEC Mimosas 2026-27 squad lists Djedje Dagrou (no. 7, forward, 26). One stats profile gave a contract end of 29 June 2026 and no renewal report was found.",
+   "sources": [
+    "https://www.espn.com/soccer/team/squad/_/id/19217/asec-mimosas"
+   ]
+  },
+  "asen_mitkov": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "In Levski's matchday squad v Lokomotiv Sofia (22 Nov 2026) and played v Ludogorets in the cup (15 Dec 2026). Soccerway lists his contract to 30.06.2027.",
+   "sources": [
+    "https://topsport.bg/parva-liga/levski-lokomotiv-sofiya-startovi-sastavi.html",
+    "https://topsport.bg/cup/levski-ludogorets-v-mach-za-kupata-na-balgariya.html",
+    "https://bg.soccerway.com/player/mitkov-asen/v9IoY8In"
+   ]
+  },
+  "aubrey_modiba": {
+   "verdict": "ok",
+   "club_now": "Mamelodi Sundowns",
+   "note": "Named in the Sundowns 26-man squad for the FIFA Intercontinental Cup in December 2026.",
+   "sources": [
+    "https://africasoccer.com/sundowns-name-26-man-squad-for-fifa-intercontinental-cup-campaign/"
+   ]
+  },
+  "augustine_okrah": {
+   "verdict": "ok",
+   "club_now": "Bechem United",
+   "note": "The Ghana FA lists him as Bechem United captain for 2026/27; led the league assist chart after matchday 6 (October 2026).",
+   "sources": [
+    "https://www.ghanafa.org/captains-of-the-18-premier-league-clubs-in-the-2026-27-ghana-premier-league",
+    "https://www.nigfooty.com/2026/10/augustine-okrah-leads-ghana-premier.html"
+   ]
+  },
+  "ayoub_mouloua": {
+   "verdict": "wrong",
+   "club_now": "Aberdeen FC",
+   "move_date": "2026-07",
+   "move_type": "transfer",
+   "contract_until": 2029,
+   "note": "Aberdeen FC officially announced his signing from FUS Rabat for an undisclosed fee in July 2026, on a three-year contract with an option for a fourth.",
+   "sources": [
+    "https://www.afc.co.uk/en/news/moroccan-striker-ayoub-mouloua-joins-dons",
+    "https://africatopsports.com/football-europe/ayoub-mouloua-lattaquant-marocain-signe-en-ecosse/",
+    "https://us.soccerway.com/player/mouloua-ayoub/xYiWX8F0/"
+   ]
+  },
+  "azer_omeragikj": {
+   "verdict": "ok",
+   "club_now": "FK Vardar",
+   "contract_until": 2027,
+   "note": "Vardar captain; scored in the 4-0 win over Skopje on 12 December 2026. Flashscore lists his contract to 30 June 2027.",
+   "sources": [
+    "https://makfudbal.mk/vardar-ja-zaokruzhi-esenskata-polusezona-so-ubedliv-triumf-nad-skopje",
+    "https://www.gol.mk/fudbal/nov-gol-na-omeragikj-ovoj-pat-vo-derbito-so-arachinovci",
+    "https://www.flashscore.com/player/omeragikj-azer/hr4UqWBt/"
+   ]
+  },
+  "azizbek_tulkinbekov": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "In the confirmed Bunyodkor XI of 2026-11-05 v Xorazm (spelled Tulkunbekov). Soccerway gives a contract end of 31 December 2026 and a birth date of 2007-02-10, not 2007-01-18 as in our record.",
+   "sources": [
+    "https://starting11.com/bunyodkor",
+    "https://starting11.com/fixtures/bunyodkor-vs-xorazm",
+    "https://ca.soccerway.com/player/tolqinbekov-azizbek/QwEH6O5a"
+   ]
+  },
+  "baba_adamu": {
+   "verdict": "ok_weak",
+   "contract_until": 2027,
+   "note": "Signed for Hearts of Oak in July 2025 on a deal to 2027; the club website (undated page) lists Adamu Baba as a centre-back. No 2026/27 match or squad mention was found, and nothing suggests a move.",
+   "sources": [
+    "https://www.heartsofoaksc.com/teams/men",
+    "https://ghanasportspage.com/2025/07/18/my-father-is-a-staunch-phobian-i-will-succeed-here-baba-adamu-joins-hearts-of-oak-until-2027/"
+   ]
+  },
+  "babacar_leye": {
+   "verdict": "ok",
+   "club_now": "Pau FC",
+   "contract_until": 2029,
+   "note": "Joined Pau FC permanently from Villefranche in early July 2026 (reported 2026-07-07). AiScore gives his contract to 2029-06-30.",
+   "sources": [
+    "https://africasoccer.com/?p=559658",
+    "https://www.flashscore.fr/actualites/football-ligue-2-babacar-leye-le-nouveau-buteur-deja-tres-decisif-du-pau-fc/WGpLb8Sg/",
+    "https://www.aiscore.com/player-/527r3ivg3n8i67e"
+   ]
+  },
+  "baran_ali_gezek": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Alanyaspor signed him from Kayserispor on a four-year contract on 8 August 2026.",
+   "sources": [
+    "https://www.aspor.com.tr/alanyaspor/2026/08/08/corendon-alanyasporda-2-transfer-birden",
+    "https://beinsports.com.tr/haber/corendon-alanyaspor-iki-futbolcuyu-kadrosuna-katti",
+    "https://www.flashscore.nl/speler/gezek-baran-ali/C43FM8OE/transfers/"
+   ]
+  },
+  "bassirou_compaore": {
+   "verdict": "wrong",
+   "club_now": "Al-Faisaly SC (Amman)",
+   "move_date": "2026-08-04",
+   "move_type": "free",
+   "note": "Left Struga as a free agent and signed for Al-Faisaly SC of Jordan; the club announced it on 4 August 2026.",
+   "sources": [
+    "https://www.jordanpulse.com/article/16568",
+    "https://fasozine.com/al-faisaly-officialise-larrivee-de-bassirou-compaore/",
+    "https://226foot.com/bassirou-compaore-sengage-avec-al-faisaly-sc/",
+    "https://panafricafootball.com/article/bassirou-compaore-al-faisaly"
+   ]
+  },
+  "bence_vekony": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "In Puskas Akademia's 2026/27 squad listing, with league appearances this season; contract to summer 2027.",
+   "sources": [
+    "https://www.goal.com/hu/csapat/puskas-akademia-fc/keret/7gmb3yf0l30i996xp4cqt5u9p",
+    "https://fbref.com/en/squads/6cf72eb0/",
+    "https://en.wikipedia.org/wiki/Bence_V%C3%A9kony"
+   ]
+  },
+  "bendeguz_farkas": {
+   "verdict": "ok",
+   "note": "Back at Puskas Akademia after his Nyiregyhaza loan ended on 30 June 2026; in the 2026/27 squad listing with league appearances this season.",
+   "sources": [
+    "https://www.goal.com/hu/csapat/puskas-akademia-fc/keret/7gmb3yf0l30i996xp4cqt5u9p",
+    "https://fbref.com/en/players/6acde4cb/",
+    "https://www.magyarfutball.hu/hu/csapat/6302/szemelyek"
+   ]
+  },
+  "berkay_aslan": {
+   "verdict": "wrong",
+   "club_now": "Bodrum FK",
+   "parent_club": "İstanbul Başakşehir",
+   "move_date": "2026-08",
+   "move_type": "loan",
+   "contract_until": 2028,
+   "note": "On loan from Başakşehir at Bodrum FK since August 2026, until 30 June 2027 (Yeni Asır carried the club announcement; Flashscore dates it 15 August). He scored his first professional league goal for Bodrum at Sarıyer in October 2026. Başakşehir contract runs to June 2028. Turkish press calls him a winger.",
+   "sources": [
+    "https://www.yeniasir.com.tr/spor/bodrum/2026/08/01/bodrum-fkda-imzalar-suruyor",
+    "https://www.yeniasir.com.tr/spor/bodrum/2026/10/16/bodrum-fkda-berkaydan-siftah",
+    "https://www.flashscore.com.tr/oyuncu/aslan-berkay/ELTRFtA0/transferler/",
+    "https://tr.soccerway.com/oyuncu/aslan-berkay/ELTRFtA0"
+   ]
+  },
+  "berkay_yilmaz": {
+   "verdict": "ok",
+   "club_now": "SC Freiburg",
+   "note": "Returned to Freiburg in summer 2026 after two seasons on loan at 1. FC Nuernberg and extended his contract (length not found). Club article of 23 July 2026 and 2026/27 listings show him in the Freiburg squad with few minutes.",
+   "sources": [
+    "https://www.scfreiburg.com/en/latest/first-team/news/2026-27/yilmaz-ready-to-mark-his-mark/",
+    "https://www.scfreiburg.com/en/latest/news/first-team/2025-26/berkay-yilmaz-extends-contract-and-returns-to-sc/",
+    "https://www.ligainsider.de/berkay-yilmaz_37208/y-lmaz-empfiehlt-sich-ueber-seine-flexibilitaet-417931/"
+   ]
+  },
+  "bingyu_qi": {
+   "verdict": "ok_weak",
+   "club_now": "Qingdao West Coast",
+   "note": "Chinese name 戚秉宇 (No. 57). Named in the official Qingdao West Coast 2026 squad list (March 2026) and on ESPN's 2026 squad page with no appearances. The Qiumiwu roster page also lists him and carries a 2026-11-09 update stamp, but no dated match listing after July was found. The 2025 contract end in our record looks outdated, since he was registered for 2026.",
+   "sources": [
+    "https://m.dongqiudi.com/article/5696992.html",
+    "https://www.qiumiwu.com/team/qingdaoxihaian/roster",
+    "https://www.espn.com/soccer/team/squad/_/id/22198/qingdao-west-coast"
+   ]
+  },
+  "brando_moruzzi": {
+   "verdict": "wrong",
+   "club_now": "US Avellino",
+   "parent_club": "Juventus",
+   "move_date": "2026-07-10",
+   "move_type": "loan",
+   "note": "A Juventus player who was only on loan at Empoli in 2025/26. Juventus announced a new loan to Avellino for 2026/27 in July 2026 (Tuttosport, 2026-07-10), and he has been playing there under Nesta.",
+   "sources": [
+    "https://www.juventus.com/it/news/articoli/next-gen-moruzzi-in-prestito-all-avellino",
+    "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/07/10-149797962/faticanti-moruzzi_doppia_cessione_juve_all_avellino_i_dettagli_dell_operazione",
+    "https://www.tuttomercatoweb.com/serie-b/avellino-moruzzi-come-giovani-bisogno-fiducia-mister-2281648"
+   ]
+  },
+  "brandon_bokangu": {
+   "verdict": "ok",
+   "club_now": "En Avant Guingamp",
+   "note": "FotMob lists him at Guingamp since September 2026, with 4 Ligue 2 goals in 2026/27 (club top scorer). Previously at Nancy.",
+   "sources": [
+    "https://www.fotmob.com/fr/players/1242562",
+    "https://www.fotmob.com/teams/9747/stats/players"
+   ]
+  },
+  "brian_barboza": {
+   "verdict": "wrong",
+   "club_now": "CA Peñarol",
+   "parent_club": "Deportivo Toluca",
+   "move_date": "2026-08",
+   "move_type": "transfer",
+   "note": "Sold to Toluca (Mexico) in August 2026 for about 4m USD (80% of rights) and staying at Peñarol on loan until June 2027, with a Toluca option to take him in December 2026. No report found on whether Toluca used that option, so re-check in January 2027.",
+   "sources": [
+    "https://www.montevideo.com.uy/Deportes/Penarol-concreto-la-venta-de-Brian-Barboza-a-Toluca-y-ya-termino-de-pagar-a-Leo-Fernandez-uc972710",
+    "https://www.elobservador.com.uy/futbol/el-curioso-caso-brian-barboza-que-penarol-negocio-su-ficha-solo-disputo-dos-medios-tiempos-n6060243",
+    "https://www.tvazteca.com/aztecadeportes/confirmado-toluca-primer-refuerzo-clausura-2027/",
+    "https://www.am.com.mx/superdeportivo/2026/08/16/toluca-acuerda-la-llegada-de-brian-barboza-desde-penarol-1832967.html"
+   ]
+  },
+  "bruno_arady": {
+   "verdict": "wrong",
+   "club_now": "Juventud de Las Piedras",
+   "parent_club": "Nacional",
+   "move_date": "2026-07-14",
+   "move_type": "loan",
+   "contract_until": 2028,
+   "note": "Nacional confirmed on 2026-07-14 his loan to Juventud de Las Piedras until July 2027; Nacional contract until mid-2028 with a USD 10m clause.",
+   "sources": [
+    "https://www.montevideo.com.uy/Deportes/Juvenil-de-Nacional-fue-cedido-a-Juventud-y-sustituira-a-Renzo-Sanchez-que-va-a-Wanderers-uc968272",
+    "https://www.elobservador.com.uy/futbol/los-dos-juveniles-nacional-que-saldran-cedidos-busca-minutos-dos-clubes-la-liga-auf-uruguaya-n6050077"
+   ]
+  },
+  "callum_ohare": {
+   "verdict": "wrong",
+   "club_now": "Wrexham",
+   "move_date": "2026-09-01",
+   "move_type": "transfer",
+   "contract_until": 2029,
+   "note": "Wrexham signed him from Sheffield United on 1 Sep 2026 (deadline day) on a three-year deal (i.e. to 2029) with an option for a fourth year.",
+   "sources": [
+    "https://nation.cymru/sport/wrexham-sign-sheffield-united-midfielder-callum-ohare/",
+    "https://www.si.com/soccer/promotion-premier-league-wrexham-deadline-day-signing",
+    "https://roundtable.io/sports/soccer/efl/wrexham/news/wrexham-complete-signing-of-callum-o-hare-from-sheffield-united"
+   ]
+  },
+  "calvin_okike": {
+   "verdict": "wrong",
+   "club_now": "Greenock Morton",
+   "parent_club": "Hull City",
+   "move_date": "2026-09-03",
+   "move_type": "loan",
+   "note": "Greenock Morton officially announced him on loan from Hull City; dated 3 Sep 2026, to the end of the season (30 June 2027 per Flashscore). Hull City are in the Premier League in 2026/27.",
+   "sources": [
+    "https://gmfc.net/welcome-to-morton-calvin-okike/",
+    "https://www.inverclydenow.com/morton-add-young-defender-to-squad/",
+    "https://www.flashscore.co.uk/player/okike-calvin/W4Iead86/"
+   ]
+  },
+  "cameron_carter_vickers": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "In Celtic's confirmed line-up v Falkirk on 2026-08-29 after an Achilles rupture that cost him most of 2025/26; Soccerway lists a further absence from late September to late October 2026. His contract runs until 2029, which does not fit our 'contract running down' status.",
+   "sources": [
+    "https://www.oddschecker.com/insight/football/20260829-celtic-vs-falkirk-confirmed-lineups",
+    "https://www.skysports.com/football/news/12040/13056951/cameron-carter-vickers-celtic-defender-signs-new-five-and-a-half-year-deal",
+    "https://ca.soccerway.com/player/carter-vickers-cameron/fTcS9Owq/injury-history"
+   ]
+  },
+  "cedric_don": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "In Maccabi Haifa's matchday squad v Maccabi Tel Aviv (21 Dec 2026). Livesport lists his contract to 30.06.2030. Sources give his nationality as Ivorian (our nat field is empty).",
+   "sources": [
+    "https://m.dongqiudi.com/en/lineups/54482036",
+    "https://www.livesport.com/en/player/cedric/dKwrobge/",
+    "https://africasoccer.com/?p=444071"
+   ]
+  },
+  "cenk_ozkacar": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Trabzonspor signed him permanently from Valencia in July 2026 on a three-season deal with a fourth-year option.",
+   "sources": [
+    "https://www.rotowire.com/soccer/headlines/cenk-ozkacar-news-signs-with-trabzonspor-523723",
+    "https://www.futbolfantasy.com/laliga/noticias/147529-el-trabzonspor-hace-oficial-el-fichaje-de-cenk-ozkacar",
+    "https://kap.org.tr/tr/api/BildirimPdf/1634746"
+   ]
+  },
+  "charles_folly_ayayi": {
+   "verdict": "ok",
+   "club_now": "ASEC Mimosas",
+   "note": "ESPN's ASEC Mimosas 2026-27 squad lists goalkeeper Charles Folly (35).",
+   "sources": [
+    "https://www.espn.com/soccer/team/squad/_/id/19217/asec-mimosas",
+    "https://en.wikipedia.org/wiki/Charles_Folly_Ayayi"
+   ]
+  },
+  "charlie_hughes": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "Hull City player in the 2026-27 Premier League, but a long-term injury: summer 2026 double hernia/groin surgery, a setback in recovery, and in October 2026 coach Jakirovic gave up to seven more weeks out. No later update found.",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/hull-city/injury-news/injuries-and-suspensions/issues-continue-for-the-tigers-hull-injury-suspension-list-vs-coventry_603746.html",
+    "https://fc.gradientsports.com/rankings/player/37392977/news",
+    "https://www.wearehullcity.co.uk/news/2024/august/16/the-story-so-far--charlie-hughes"
+   ]
+  },
+  "clatous_chama": {
+   "verdict": "ok",
+   "note": "Played 90 minutes for Simba at RSB Berkane in the CAF Champions League on 19 Dec 2026. No current contract end date was found.",
+   "sources": [
+    "https://www.vavel.com/en/football/2026/12/19/1284490-rsb-berkane-vs-simba-live-latest-score-goals-and-caf-champions-league-updates.html"
+   ]
+  },
+  "cong_yang": {
+   "verdict": "ok",
+   "club_now": "Qingdao Hainiu",
+   "note": "Chinese name 杨聪 (surname Yang, No. 22, born 2005-02-22). Came on as a substitute for Qingdao Hainiu on 2026-08-23 and 2026-09-05. The club finished last and was relegated from the CSL in 2026. No source found for a contract end date.",
+   "sources": [
+    "https://sports.163.com/caipiao/match/5476561",
+    "https://sports.163.com/caipiao/match/5487452",
+    "http://match.sports.sina.com.cn/football/player.php?id=7740924",
+    "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+   ]
+  },
+  "cyprian_kachwele": {
+   "verdict": "ok",
+   "club_now": "Kryvbas Kryvyi Rih",
+   "note": "Kryvbas announced his signing (number 11); Wikipedia dates it to September 2026, after his Halifax loan and Vancouver Whitecaps contract were ended early.",
+   "sources": [
+    "https://en.fckryvbas.com/post/kiprian-kachvele-futbolist-fk-krivbas",
+    "https://en.wikipedia.org/wiki/Cyprian_Kachwele"
+   ]
+  },
+  "damien_durand": {
+   "verdict": "ok",
+   "club_now": "Red Star FC",
+   "contract_until": 2029,
+   "note": "FotMob shows 551 minutes and 4 goals for Red Star in Ligue 2 2026/27. He extended his contract in April 2026, and Soccerway gives an end date of 2029-06-30.",
+   "sources": [
+    "https://www.fotmob.com/pt-PT/players/1179026",
+    "https://www.maxifoot.fr/red-star/triple-et-prolongation-pour-durand-foot-453787.htm",
+    "https://us.soccerway.com/player/durand-damien/tYd2ZZ4l/"
+   ]
+  },
+  "daniel_arcila": {
+   "verdict": "ok",
+   "note": "Scored for Leon in the Leagues Cup (August 2026) and against Monterrey in matchday 5 of the Apertura 2026.",
+   "sources": [
+    "https://www.clarosports.com/us/daniel-arcila-leon-goles/",
+    "https://espndeportes.espn.com/futbol/jugador/_/id/317509/daniel-arcila"
+   ]
+  },
+  "daniel_birligea": {
+   "verdict": "wrong",
+   "club_now": "Frosinone Calcio",
+   "parent_club": "FCSB",
+   "move_date": "2026-08-27",
+   "move_type": "loan",
+   "note": "On loan at Frosinone (Serie A) from FCSB for 2026/27; purchase becomes compulsory (EUR 3.5m) if Frosinone stay up. Frosinone said he will not leave in the January window.",
+   "sources": [
+    "https://www.sport.ro/fotbal-extern/daniel-birligea-prezentat-la-frosinone-italienii-anunta-transferul-de-la-steaua-bucuresti.html",
+    "https://spotmedia.ro/stiri/sport/fcsb-anunta-plecarea-lui-daniel-birligea-cifrele-afacerii",
+    "https://www.sport.ro/stranieri/daniel-birligea-ramane-la-frosinone-anuntul-facut-de-italieni-este-clar.html",
+    "https://informat.ro/en/sport/daniel-birligea-loaned-to-frosinone-from-fcsb-136635"
+   ]
+  },
+  "danlad_ibrahim": {
+   "verdict": "ok",
+   "club_now": "Asante Kotoko",
+   "note": "Asante Kotoko re-signed him ahead of the 2026/27 season (Flashscore date 24 Aug 2026).",
+   "sources": [
+    "https://www.adomonline.com/asante-kotoko-resign-goalkeeper-ibrahim-danlad-ahead-of-2026-27-ghpl-season/",
+    "https://www.modernghana.com/sports/1516586/danlad-ibrahim-returns-to-asante-kotoko-ahead-of.html"
+   ]
+  },
+  "david_babunski": {
+   "verdict": "ok",
+   "club_now": "FK Vardar",
+   "note": "Quoted as a Vardar player before the Shkendija derby (24 October 2026); UEFA lists him in the Vardar 2026/27 squad.",
+   "sources": [
+    "https://ekipa.mk/babunski-derbi-natprevarite-gi-reshavaat-nijansi-se-nadevam-deka-vardar-na-krajot-ke-slavi-vo-gostivar/",
+    "https://www.uefa.com/uefachampionsleague/clubs/players/250022918--david-babunski/"
+   ]
+  },
+  "derlis_rodriguez": {
+   "verdict": "wrong",
+   "club_now": "Cerro Porteño",
+   "move_date": "2026-07",
+   "move_type": "loan ended",
+   "note": "His loan at Guarani from Cerro Porteno ran until 2026-06-30; ABC Color reported on 2026-07-21 that Cerro confirmed his return, and he came on for Cerro in the clasico of 2026-08-23. He was left off Cerro's Libertadores list in August.",
+   "sources": [
+    "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/07/21/cerro-porteno-confirma-el-regreso-de-derlis-rodriguez/",
+    "https://www.abc.com.py/deportes/futbol/superclasico/2026/08/23/olimpia-vs-cerro-porteno-el-clasico-del-futbol-paraguayo-en-vivo/?outputType=amp",
+    "https://es.soccerway.com/jugador/rodriguez-derlis/KIqygdBH/traspasos",
+    "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/08/07/cinco-nuevos-en-la-lista-de-buena-fe-de-cerro-porteno-para-la-libertadores/"
+   ]
+  },
+  "dino_kojic": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Scored Olimpija's winning penalty at Aluminij in round 12 of 2026/27. Sportklub reports the club may sell for financial reasons; the director said he is not leaving. Soccerway lists his contract to 31 May 2029.",
+   "sources": [
+    "https://nkolimpija.si/kojic-junak-tekme/",
+    "https://ekipa.svet24.si/sport/nogomet/prva-liga/nk-olimpija-branko-milovanovic-vidovsek-kojic-trencovski-marin-ristic-1948733",
+    "https://sportklub.si/nogomet/dragulj-olimpije-na-radarju-evropskega-velikana/",
+    "https://hr.soccerway.com/igrac/kojic-dino/r3CnZ99A"
+   ]
+  },
+  "djibril_gueye": {
+   "verdict": "wrong",
+   "club_now": "Sporting CP B",
+   "parent_club": "CD Leganés",
+   "move_date": "2026-09-01",
+   "move_type": "loan",
+   "note": "He is at Sporting only on a one-season loan from CD Leganés (to 30 June 2027), announced by Leganés; our record shows Sporting CP B as his club without the loan. Press reports mention a 4m EUR purchase option, not confirmed in the club note.",
+   "sources": [
+    "https://fundacion.cdleganes.com/en/17878292591207340",
+    "https://us.soccerway.com/player/gueye-djibril/W6cbQJPG/transfers/",
+    "https://en.wikipedia.org/wiki/Djibril_Gueye"
+   ]
+  },
+  "djordje_ivanovic": {
+   "verdict": "ok_weak",
+   "contract_until": 2027,
+   "note": "A Politis article on AEK Larnaca v APOEL (matchday 14) lists him as injured; it looks like December 2026 but shows no date in the results. Contract ends 31 May 2027, so within 6 months.",
+   "sources": [
+    "https://gipedo.politis.com.cy/aek/1083042/h-endekada-toy-seghies-ghia-tin-ektoksefsi",
+    "https://ie.soccerway.com/player/ivanovic-djordje/SfLswD28/transfers"
+   ]
+  },
+  "doan_van_hau": {
+   "verdict": "ok",
+   "club_now": "Cong An Ha Noi",
+   "contract_until": 2029,
+   "note": "Plays for CAHN in V.League 2026/27 (quoted after the round 11 win over HAGL); contract extended to 2029.",
+   "sources": [
+    "https://anninhthudo.vn/doan-van-hau-noi-gi-sau-tran-thang-cua-clb-cong-an-ha-noi-post679207.antd",
+    "https://cafef.vn/muc-luong-cua-doan-van-hau-188260912092800132.chn"
+   ]
+  },
+  "dor_peretz": {
+   "verdict": "ok_weak",
+   "contract_until": 2029,
+   "note": "Maccabi Tel Aviv announced a new three-year deal (option for two more seasons) in June 2026, to the end of 2028/29. No clearly dated source from July 2026 or later was found, and nothing contradicts it.",
+   "sources": [
+    "https://www.maccabi-tlv.co.il/en/2026/06/dor-peretz-signs-3-year-deal/",
+    "https://www.transferfeed.com/transfers/dor-peretz-maccabi-tel-aviv/42343227"
+   ]
+  },
+  "doryan_rodriguez": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "Scored for Puntarenas against Alajuelense on 15 Aug 2026 and led the team's Apertura scoring with 6 goals. The loan ends on 31 Dec 2026 and no news on 2027 was found. Soccerway names San Jose FC as the lending club, while Costa Rican press says Alajuelense.",
+   "sources": [
+    "https://www.nacion.com/puro-deporte/alajuelense-vs-puntarenas-canal-para-ver-un/MHLNP5JYQNAQ7CTMURPWDD4USY/story/",
+    "https://crhoy.com/deportes/alajuelense-manda-a-prestamo-a-jugador-que-levanto-la-estrella-31/",
+    "https://us.soccerway.com/player/rodriguez-doryan/QVBhRPNM/transfers"
+   ]
+  },
+  "dylan_gorosito": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Renewed with Boca to December 2030 in mid-2026 and played in the Copa Sudamericana in July; in August 2026 Boca were reported to have ruled out a sale to Ajax. One August article still says December 2028.",
+   "sources": [
+    "https://elintransigente.com/2026/07/boca-renovo-gorosito-2030-debut-sudamericana/",
+    "https://elgrafico.com.ar/articulo/1038/100971/boca-anuncio-la-renovacion-de-una-de-sus-maximas-promesas",
+    "https://elintransigente.com/2026/08/boca-dylan-gorosito-ajax-2/"
+   ]
+  },
+  "el_mehdi_al_harrar": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Started in goal for Raja against ASKO in the CAF Confederation Cup group opener on 28 November 2026. Contract to 30 June 2027, just over six months left.",
+   "sources": [
+    "https://africatopsports.com/football/coupe-caf-la-composition-officielle-du-raja-contre-lasko/",
+    "https://fr.soccerway.com/joueur/harrar-mehdi/hYuTvQIs/transferts"
+   ]
+  },
+  "eliel_peretz": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Started for Hapoel Be'er Sheva v Juventus in the Europa League on 10 Dec 2026. Soccerway lists his contract to 30 June 2027.",
+   "sources": [
+    "https://www.whoscored.com/news/BfUlFLw9oUGkpKR8f7Mp8w/show/cng112-20261210-hapoel-beer-sheva-vs-juventus-confirmed-lineup-1796920989",
+    "https://www.soccerway.com/player/peretz-eliel/jcWz0dVQ/transfers"
+   ]
+  },
+  "emmanuel_amankwah": {
+   "verdict": "ok",
+   "club_now": "Accra Hearts of Oak",
+   "note": "Named in the Hearts of Oak 22-man squad for the Democracy Cup (Aug 2026) and in a 8 Nov 2026 preview line-up against Heart of Lions.",
+   "sources": [
+    "https://www.ghanamma.com/2026/08/27/democracy-cup-hearts-of-oak-coach-kapor-names-a-22-man-squad-for-kotoko-clash/",
+    "https://www.ghanamma.com/2026/11/08/2026-27-ghana-premier-league-hearts-of-oak-vs-heart-of-lions-preview-team-news-lineups-channels-kickoff-prediction/"
+   ]
+  },
+  "emmanuel_mbemba": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Signed for Paris FC from PSG in July 2026, contract to June 2030; Ligue 1 appearances in 2026-27.",
+   "sources": [
+    "https://www.maxifoot.fr/info-460138_260716/football.php",
+    "https://www.rotowire.com/soccer/headlines/emmanuel-mbemba-news-signs-with-paris-fc-523470"
+   ]
+  },
+  "emmanuel_sanja": {
+   "verdict": "ok",
+   "club_now": "Asante Kotoko",
+   "note": "Kotoko announced his signing from Vision FC ahead of the 2026/27 season; stats sites show 2026/27 appearances.",
+   "sources": [
+    "https://scasantekotoko.com/news/kotoko-complete-signing-of-sanja-from-vision-fc",
+    "https://www.adomonline.com/asante-kotoko-sign-defender-emmanuel-sanja-from-vision-fc/"
+   ]
+  },
+  "emrick_fotsing": {
+   "verdict": "ok",
+   "club_now": "Vancouver FC",
+   "parent_club": "Vancouver Whitecaps FC",
+   "contract_until": 2030,
+   "note": "Whitecaps signed him on 26 Aug 2026 (contract through 2029-30, option 2030-31) and loaned him back to Vancouver FC for the rest of the 2026 CPL season; he joins the Whitecaps for the 2027 MLS Sprint Season, so the loan part of our record is about to lapse.",
+   "sources": [
+    "https://www.whitecapsfc.com/news/vwfc-acquire-emrick-fotsing",
+    "https://www.cplsoccer.com/news/irving-s-pk-stop-preserves-vancouver-draw-vs-forge-fc-highlights"
+   ]
+  },
+  "enrique_lubwama": {
+   "verdict": "ok",
+   "club_now": "NEC FC",
+   "note": "NEC FC signed him from UPDF FC on a four-year contract, reported by Kawowo on 2026-08-02. This matches the 2030 end date in our record.",
+   "sources": [
+    "https://kawowo.com/2026/08/02/nec-complete-signing-of-youngster-enrique-lubwama/",
+    "https://necfcuganda.com/player/enrique-lubwama/"
+   ]
+  },
+  "erick_marcus": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "TransferFeed page updated Dec 2026 still has him at Ludogorets, reportedly for sale at 7-8m EUR with Bournemouth and Nottingham Forest interest. Soccerway lists the contract to 30.06.2028.",
+   "sources": [
+    "https://www.transferfeed.com/es/jugadores/erick-marcus/389067",
+    "https://uk.soccerway.com/player/erick-marcus/OW6e2QbF/transfers"
+   ]
+  },
+  "ervin_vaca": {
+   "verdict": "ok_weak",
+   "note": "ESPN, FBref (22 league matches in 2026) and Wikipedia list him at Bolívar, but the pages are undated. Two databases gave a contract end of 30 June 2026, and eju.tv reported a large squad clear-out at Bolívar in December 2026; whether he is affected could not be checked.",
+   "sources": [
+    "https://www.espn.com/soccer/player/_/id/330666/ervin-vaca",
+    "https://fbref.com/en/players/b85390ea/scout/12702/Ervin-Vaca-Scouting-Report",
+    "https://en.wikipedia.org/wiki/Ervin_Vaca",
+    "https://eju.tv/2026/12/bolivar-encara-un-exodo-de-jugadores/"
+   ]
+  },
+  "eryc_castillo": {
+   "verdict": "ok",
+   "club_now": "Alianza Lima",
+   "contract_until": 2029,
+   "note": "Alianza Lima made his renewal official on 20 December 2026; contract now to December 2029. Sources describe him as Ecuadorian, while our record lists nationality PER.",
+   "sources": [
+    "https://libero.pe/futbol-peruano/alianza-lima/2026/12/20/alianza-lima-hizo-oficial-renovacion-de-eryc-castillo-potente-mensaje-algunos-se-ilusionan-1678680",
+    "https://www.vistazo.com/deportes/2026-12-21-eryc-castillo-renovo-alianza-lima-OE11377229"
+   ]
+  },
+  "ethan_clavreul": {
+   "verdict": "ok",
+   "club_now": "Stade Lavallois",
+   "contract_until": 2029,
+   "note": "Listed as a Laval player in 2026/27 Ligue 2 profiles, with no transfer found. Ouest-France reported in August 2025 that his first professional contract runs to 2029.",
+   "sources": [
+    "https://www.leballonrond.fr/joueur/ethan-clavreul/1249195",
+    "https://pensebet.com/joueurs/foot/ethan-clavreul/",
+    "https://www.ouest-france.fr/sport/football/stade-lavallois/stade-lavallois-ce-contrat-pro-depuis-cet-ete-cetait-mon-objectif-ethan-clavreul-la-eu-d605b682-7d08-11f0-9fd5-0266873c7a0d"
+   ]
+  },
+  "etiosa_ighodaro": {
+   "verdict": "ok",
+   "club_now": "Kaizer Chiefs",
+   "contract_until": 2027,
+   "note": "Still at Chiefs but out of the matchday squad for eight weeks per a 24 November 2026 report, which says a January loan could be considered. A November report says he is in the final season of his contract; he signed a two-year deal in August 2025 with an option year.",
+   "sources": [
+    "https://africasoccer.com/ighodaros-kaizer-chiefs-future-in-doubt-as-striker-falls-out-of-squad/",
+    "https://africasoccer.com/ighodaro-faces-uncertain-kaizer-chiefs-future-after-year-without-a-goal/",
+    "https://www.kaizerchiefs.com/news/ighodaro-joins-kaizer-chiefs"
+   ]
+  },
+  "evans_osei_wusu": {
+   "verdict": "unclear",
+   "note": "His Karela United deal (Aug 2025) was for one year, and one outlet reported Hearts of Oak close to signing him for 2026/27 subject to a medical; no completed signing was found. An undated Sofascore squad page still lists him at Karela.",
+   "sources": [
+    "https://en.africatopsports.com/gpl-hearts-of-oak-close-in-on-evans-osei-wusu-signing-ahead-of-2026-27-season/",
+    "https://kickgh.com/gpl/winger-evans-osei-wusu-officially-joins-karela-united",
+    "https://www.sofascore.com/team/football/karela-united/274973"
+   ]
+  },
+  "everton_bala": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Scored for Levski v Lokomotiv Sofia (22 Nov 2026) and v Ludogorets in the cup (15 Dec 2026). Soccerway lists his contract to 30.06.2027.",
+   "sources": [
+    "https://topsport.bg/cup/levski-ludogorets-v-mach-za-kupata-na-balgariya.html",
+    "https://temasport.com/2levski-lokomotiv-sf-2-0/",
+    "https://us.soccerway.com/player/everton-bala/E1ihaeaE/transfers/"
+   ]
+  },
+  "ezoo_el_maremi": {
+   "verdict": "wrong",
+   "club_now": "Al Ahly Tripoli",
+   "move_date": "2025-08",
+   "move_type": "transfer",
+   "note": "Plays for Al Ahly Tripoli, not Al-Ittihad: Al Ahly beat Al-Ittihad to his signing from Al-Hilal Benghazi in summer 2025, and he was still scoring for them in autumn 2026. Almost certainly a duplicate of record ezzeddine_al_mariami (same birth date, position, nationality and name variants), so consider merging.",
+   "sources": [
+    "https://www.eanlibya.com/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%8A%D8%AD%D8%B3%D9%85-%D8%B5%D9%81%D9%82%D8%A9-%D8%B9%D8%B2%D9%88-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D9%85%D9%8A-%D9%88%D9%8A/",
+    "https://www.shorouknews.com/news/view.aspx?cdate=02072026&id=6967f2aa-bff8-4584-ab72-5fb722474987",
+    "https://www.sinai.news/sports/worldsport/%D8%A3%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%8A%D9%83%D8%AA%D8%B3%D8%AD-%D8%A7%D9%84%D8%B4%D9%85%D9%88%D8%B9-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D8%AA/",
+    "https://en.wikipedia.org/wiki/Ezoo_El_Maremi"
+   ]
+  },
+  "ezzeddine_al_mariami": {
+   "verdict": "ok",
+   "club_now": "Al Ahly Tripoli",
+   "note": "At Al Ahly Tripoli since summer 2025. Al-Shorouk (2026-07-02) reported Egyptian clubs negotiating with Al Ahly Tripoli for him, and he scored for them in a 3-0 league win around late October/early November 2026. Almost certainly the same person as record ezoo_el_maremi (same birth date, position, nationality and name variants).",
+   "sources": [
+    "https://www.shorouknews.com/news/view.aspx?cdate=02072026&id=6967f2aa-bff8-4584-ab72-5fb722474987",
+    "https://www.sinai.news/sports/worldsport/%D8%A3%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%8A%D9%83%D8%AA%D8%B3%D8%AD-%D8%A7%D9%84%D8%B4%D9%85%D9%88%D8%B9-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D8%AA/"
+   ]
+  },
+  "facundo_castro": {
+   "verdict": "ok",
+   "note": "Returned to Defensor Sporting in January 2026; FotMob lists him as an unused substitute for them on 6 Sep 2026. No contract end date was found.",
+   "sources": [
+    "https://www.fotmob.com/ko/players/543427",
+    "https://www.montevideo.com.uy/Deportes/Defensor-Sporting-incorporo-a-Valentin-Rodriguez-Facundo-Castro-y-dos-extranjeros-uc948620"
+   ]
+  },
+  "farid_el_melali": {
+   "verdict": "ok",
+   "note": "Listed (no. 10) in CR Belouizdad's official line-up for the 2026-27 CAF Confederation Cup group match against Maniema Union. Joined from Angers in Aug 2025.",
+   "sources": [
+    "https://africatopsports.com/caf/coupe-caf-les-compositions-officielles-de-cr-belouizdad-maniema-union/"
+   ]
+  },
+  "feisal_salum": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Azam said in August 2026 that he stays, and a 10 Sep 2026 report says his one-year contract ends in June 2027.",
+   "sources": [
+    "https://sokalabongo.com/2026/09/10/fei-toto-agoma-kuzungumzia-yanga-na-simba-aweka-wazi-mkataba-wake-azam-fc/",
+    "https://www.thecitizen.co.tz/tanzania/sports/football/azam-fc-block-yanga-and-simba-s-pursuit-of-fei-toto-s-services-5555222"
+   ]
+  },
+  "felipe_morais": {
+   "verdict": "ok",
+   "club_now": "Cruzeiro EC",
+   "contract_until": 2029,
+   "note": "Cruzeiro rejected a Shakhtar Donetsk bid (reported August 2026) and his 2026 CBF Serie A page lists a match on 2 Dec 2026; contract runs to 2029.",
+   "sources": [
+    "https://www.transferfeed.com/transfers/felipe-de-morais-barbosa-penna-dos-santos-cruzeiro-shakhtar-donetsk/50654246",
+    "https://www.lance.com.br/cruzeiro/cruzeiro-recusa-investida-europeia-por-felipe-morais.html",
+    "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-a/2026/714637"
+   ]
+  },
+  "felipe_tempone": {
+   "verdict": "ok",
+   "note": "Scored for Independiente in the Clausura win over Deportivo Riestra that took them to the playoffs (reported November 2026).",
+   "sources": [
+    "https://diariojornada.com.ar/426589/deportes/agonica_victoria_de_independiente_y_clasifico_a_playoffs",
+    "https://diariojornada.com.ar/425044/deportes/polemico_final_en_la_igualdad_entre_talleres_e_independiente"
+   ]
+  },
+  "filip_nguyen": {
+   "verdict": "ok",
+   "club_now": "Cong An Ha Noi",
+   "contract_until": 2029,
+   "note": "CAHN renewed his contract for three more years to 2029 (Tuoi Tre, 1 July 2026; also VOV). Our record still has 2026.",
+   "sources": [
+    "https://vov.vn/the-thao/chuyen-nhuong-v-league-20262027-cahn-gia-han-hop-dong-voi-nguyen-filip-post1311498.vov",
+    "https://tuoitre.vn/nguyen-filip.html"
+   ]
+  },
+  "firas_chaouat": {
+   "verdict": "wrong",
+   "club_now": "Al Ahly Benghazi",
+   "move_date": "2026-07",
+   "move_type": "transfer",
+   "note": "Left Club Africain for Al Ahly Benghazi in July 2026 through his 600,000 dollar release clause. A later YSScores report says he is criticised in Libya after a slow start, with speculation about a winter return to Club Africain.",
+   "sources": [
+    "https://www.lapresse.tn/2026/07/18/ca-mercato-firas-chaouat-vers-ahly-benghazi/",
+    "https://www.eremnews.com/sports/qqd57vy",
+    "https://www.ysscores.com/en/news/14106578/firas-chaouat-faces-sharp-criticism-in-libya-will-he-return-to-club-africain",
+    "https://www.flashscore.com/player/chaouat-firas/dW88oMM0/transfers/"
+   ]
+  },
+  "flavio_silva": {
+   "verdict": "ok",
+   "club_now": "Kaizer Chiefs",
+   "contract_until": 2027,
+   "note": "Still in the Chiefs squad: a 5 December 2026 report has him back in training while carrying an arm injury after missing the Chippa United game; injuries have limited his 2026/27 minutes. Profiles list his contract to 30 June 2027.",
+   "sources": [
+    "https://www.afrik-foot.com/en-za/kaizer-chiefs-news-today-5-12-26",
+    "https://www.citizen.co.za/sport/soccer/local-soccer/chiefs-coach-da-cruz-issues-injury-update-ahead-of-siwelele-clash/",
+    "https://www.footballdatabase.eu/en/player/details/254532-flavio-silva",
+    "https://www.flashscore.nl/speler/silva-flavio/b3sjRGgl/transfers/"
+   ]
+  },
+  "franculino_dju": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Trabzonspor signed him from FC Midtjylland on 2 September 2026 (KAP filing, 17m euro, 4+1 years).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franculino_Dj%C3%BA",
+    "https://www.fanatik.com.tr/en/trabzonspor-has-announced-franculino-on-kap-his-salary-and-transfer-fee-have-been-revealed-2636537"
+   ]
+  },
+  "frankarlos_benitez": {
+   "verdict": "ok",
+   "club_now": "Caracas FC",
+   "note": "Called up by Venezuela for the November 2026 friendlies as the Caracas FC goalkeeper.",
+   "sources": [
+    "https://asofutbolcaracas.com/la-vinotinto-absoluta-tiene-su-convocatoria-para-ultimos-amistosos-del-2026/",
+    "https://elsumario.com/la-vinotinto-cerrara-el-2026-con-una-lista-de-28-jugadores/"
+   ]
+  },
+  "gabor_jurek": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "His loan from Diosgyor became a permanent move to MTK on 1 July 2026 (reported EUR 300,000); listed as MTK's top league scorer with 7 goals in autumn 2026.",
+   "sources": [
+    "https://www.livesport.com/en/player/jurek-gabor/Kpk3tHiO/",
+    "https://www.fotmob.com/nb/teams/7778/overview",
+    "https://www.flashscore.com/player/jurek-gabor/Kpk3tHiO/"
+   ]
+  },
+  "gabriel_sibaja": {
+   "verdict": "ok_weak",
+   "note": "Joined Herediano from Saprissa's academy and played 650 minutes in the Clausura 2026; no clearly dated Apertura 2026 source was found and nothing points to a move.",
+   "sources": [
+    "https://www.nacion.com/puro-deporte/de-la-cancha-al-aula-asi-vivieron-el-semestre-dos/FWETA3O45RCLXGDP7MMYP5B4ZM/story/",
+    "https://espndeportes.espn.com/futbol/costa-rica/nota/_/id/15918698/herediano-gabriel-sibaja-saprissa-sucesor-elias-aguilar-recambio-mediocampo"
+   ]
+  },
+  "gaston_olveira": {
+   "verdict": "ok_weak",
+   "note": "Olimpia's goalkeeper in the first half of 2026 (18 league appearances per ESPN) and no move was found, but no reliably dated source from July 2026 or later was found.",
+   "sources": [
+    "https://espndeportes.espn.com/futbol/jugador/_/id/190375/gaston-olveira",
+    "https://www.lanacion.com.py/futboledicion-impresa/2026/03/06/olveira-ya-es-un-paraguayo-mas/"
+   ]
+  },
+  "gianluca_mancini": {
+   "verdict": "ok",
+   "note": "At Roma, but out since December 2026 with a grade II lesion of the left ankle's lateral ligament complex; return estimated around late January 2027.",
+   "sources": [
+    "https://www.eurosport.it/calcio/serie-a/2026-2027/roma-stop-lungo-per-mancini-lesione-di-secondo-grado-alla-caviglia-il-suo-2026-e-finito.-cosa-e-successo_sto23363679/story.shtml",
+    "https://sportnews.snai.it/calcio/roma-quando-tornano-wesley-e-mancini-le-date-del-rientro"
+   ]
+  },
+  "giorgos_naoum": {
+   "verdict": "ok_weak",
+   "note": "Squawka has a 2026-27 stats page for him at AEK Larnaca, but Soccerway gave his contract end as 31 May 2026 and no renewal or dated 2026/27 match report was found.",
+   "sources": [
+    "https://www.squawka.com/en/?p=1491037",
+    "https://us.soccerway.com/player/naoum-giorgos/WCJKRmhk/transfers"
+   ]
+  },
+  "gnahoua_daniel": {
+   "verdict": "unclear",
+   "note": "Probably released in summer 2026, not confirmed. A search summary of several competition.dz articles says he was released with formal termination pending (it did not say which article, so the cited one may not be the exact page); Cresus365 shows a free departure in 07/2026, YSScores shows him without a club, and essetif.com's 2026/27 squad omits him. Against that, Footmercato still lists him in the 2026/27 squad and he signed a reported three-year deal in January 2026. No club announcement or new club found.",
+   "sources": [
+    "https://www.competition.dz/actualites/ligue-1/ess-un-grand-degraissage-de-leffectif-en-preparation.html",
+    "https://cresus365.com/equipes/es-setif/",
+    "https://www.ysscores.com/en/player/7685050322/Daniel-Gnahoua",
+    "https://essetif.com/squad/",
+    "https://www.footmercato.net/club/es-setif/effectif/"
+   ]
+  },
+  "godwin_obaje": {
+   "verdict": "ok",
+   "note": "Scored his 100th NPFL goal for Rangers against Warri Wolves on 30 Sept 2026.",
+   "sources": [
+    "https://blueprint.ng/npfl-obaje-joins-exclusive-century-club/",
+    "https://blueprint.ng/?p=850479"
+   ]
+  },
+  "guilherme_fortaleza": {
+   "verdict": "wrong",
+   "club_now": "ASA (Arapiraca)",
+   "parent_club": "Fortaleza EC",
+   "move_date": "2026-12",
+   "move_type": "loan",
+   "contract_until": 2027,
+   "note": "This is Guilherme Moura da Fonseca (born 15 June 2005, a left-back in recent reports). Fortaleza officially announced his loan to ASA (Arapiraca, Alagoas) until March 2027, when his Fortaleza contract also ends; he was on loan at Joinville earlier in the second half of 2026. Fortaleza play in Serie B in 2026, not Serie A.",
+   "sources": [
+    "https://fortaleza1918.com.br/guilherme-moura-emprestimo-ao-asa-al/",
+    "https://nn1.com.br/2026/12/1/fortaleza-acerta-emprestimo-do-lateral-guilherme-moura-ao-asa",
+    "https://www.tribunadosertao.com.br/esportes/2026/12/04/1037085-asa-acerta-emprestimo-de-lateral-esquerdo-do-fortaleza",
+    "https://fortaleza1918.com.br/fortaleza-assina-contrato-profissional-com-o-zagueiro-guilherme-moura-da-equipe-sub-17/"
+   ]
+  },
+  "guilherme_madruga": {
+   "verdict": "ok",
+   "club_now": "Shandong Taishan",
+   "contract_until": 2026,
+   "note": "Still played for Shandong Taishan on 2026-11-08 (scored in the 3-2 season-ending win over Chengdu). Mid-2026 exit/loan rumours did not materialise; Soccerway lists the contract as ending 2026-12-31, i.e. within days, and no renewal was found.",
+   "sources": [
+    "https://c.m.163.com/news/a/L4ASRT9005299JMD.html",
+    "https://us.soccerway.com/player/guilherme-madruga/nPXXf8Ye/transfers"
+   ]
+  },
+  "gustavo_vallecilla": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "Still Barcelona SC's player on 23 Dec 2026, but his contract ends on 31 Dec 2026 without a renewal and Universitario (Peru) are reported to be interested.",
+   "sources": [
+    "https://www.infobae.com/peru/deportes/2026/12/23/el-defensa-ecuatoriano-que-universitario-de-deportes-tiene-en-la-mira-para-la-liga-1-y-la-copa-libertadores-2027/",
+    "https://www.elfutbolero.com.ec/liga-pro-a/barcelona-sc/universitario-tendria-en-carpeta-a-vallecilla-que-termina-contrato-con-barcelona-sc-20261223.html",
+    "https://kchcomunicacion.com/2026/01/08/gustavo-vallecilla-renovo-con-barcelona-sc-por-una-temporada-mas/"
+   ]
+  },
+  "hamad_al_meqbaali": {
+   "verdict": "ok",
+   "note": "Spoke as Shabab Al Ahli goalkeeper after the 3-1 league defeat by Al Jazira, reported on 2026-09-07.",
+   "sources": [
+    "https://www.emaratalyoum.com/sports/local/2026-09-07-1.2080391"
+   ]
+  },
+  "hamza_alaa": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "A loan to Al Qanah was close in July 2026, but Al Ahly decided on 3 Aug 2026 to keep him. No later source on him was found; contract to summer 2029.",
+   "sources": [
+    "https://www.youm7.com/story/2026/8/3/الأهلى-يتراجع-عن-رحيل-حمزة-علاء-بعد-إعارة-سيحا-للمصرى/7500941",
+    "https://www.elbalad.news/7058170",
+    "https://www.alahlyegypt.com/en/news/article/al-ahly-sign-goalkeeper-hamza-alaa-on-three-and-a-half-year-deal"
+   ]
+  },
+  "hamza_hannouri": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "Africa Top Sports lists him in the Wydad squad with FotMob data as of 14 December 2026; Soccerway gives a contract to 30 June 2028.",
+   "sources": [
+    "https://africatopsports.com/clubs-du-monde/joueurs/hamza-hannouri-940141/",
+    "https://fr.soccerway.com/joueur/hanouri-hamza/Msve3iTc/transferts"
+   ]
+  },
+  "hasan_deshishku": {
+   "verdict": "ok",
+   "note": "UEFA lists him with Austria Wien (no. 74) for the Conference League qualifier against Liepaja on 30 July 2026; FotMob places him in the reserve team, Austria Wien II. Only Sportsdunia gives a contract to 2029.",
+   "sources": [
+    "https://www.uefa.com/uefaconferenceleague/clubs/players/250203681--hasan-deshihsku/",
+    "https://www.fotmob.com/players/1788353",
+    "https://www.sportsdunia.com/football-transfers/hasan-deshishku-transfers"
+   ]
+  },
+  "hassan_beja": {
+   "verdict": "wrong",
+   "club_now": "Red Castle FC (Abu Dhabi)",
+   "note": "K24 lists him among the players leaving AFC Leopards for 2026/27, and TV47 reported on 2026-09-28 that he joined Red Castle FC of Abu Dhabi. The departure has two independent sources; the new club rests on the TV47/Radio47 report alone, and the exact move date is not given.",
+   "sources": [
+    "https://www.tv47.digital/kenyan-footballer-hassan-beja-begins-a-new-chapter-in-uae-football-164263/",
+    "https://k24.digital/sports/kpl/kpl-transfers-gor-mahia-afc-leopards-and-shabana-unveil-major-squad-changes-for-2026-27-season",
+    "https://www.radio47.fm/sports/hassan-beja-aanza-ukurasa-mpya-ya-soka-nchini-uae-40119/"
+   ]
+  },
+  "holmbert_fridjonsson": {
+   "verdict": "ok",
+   "club_now": "Gwangju FC",
+   "note": "Returned from injury and scored for Gwangju in a 4-2 win over Bucheon on 2026-11-22, and was still in the squad for the 2026-12-12 relegation play-off, which kept Gwangju in K League 1. He extended for the 2026 season in December 2025; no later contract news found.",
+   "sources": [
+    "https://www.fotbolti.net/news/22-11-2026/holmbert-skoradi-i-endurkomunni",
+    "https://m.news.nate.com/view/20261212n05779",
+    "https://www.kukinews.com/article/view/kuk202512170085"
+   ]
+  },
+  "houssine_rahimi": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "FotMob shows 3 goals in 6 matches of the 2026/27 Pro League for Al Ain; contract reported until 2029.",
+   "sources": [
+    "https://www.fotmob.com/players/1295519",
+    "https://www.emaratalyoum.com/sports/local/2025-08-15-1.1965518",
+    "https://www.fotmob.com/matches/al-ittihad-vs-al-ain/2tbn9c6"
+   ]
+  },
+  "hugo_sochurek": {
+   "verdict": "ok",
+   "club_now": "AC Sparta Praha",
+   "note": "UEFA's player page lists his 2026/27 club as Sparta Praha (no. 38); Sparta announced a new long-term contract, end year not found.",
+   "sources": [
+    "https://www.uefa.com/uefachampionsleague/clubs/players/250195750--hugo-sochurek/",
+    "https://sparta.cz/en/novinky/44910-new-contract-for-sochurek"
+   ]
+  },
+  "ian_garguez": {
+   "verdict": "ok_weak",
+   "contract_until": 2028,
+   "note": "Played for Palestino through May 2026 and no move was found, but no source dated July 2026 or later was found either. Redgol reports an extension until the end of 2028; Soccerway shows 2027.",
+   "sources": [
+    "https://redgol.cl/mercado-de-fichajes/palestino-sorprende-y-asegura-a-una-de-sus-figuras-hasta-2028",
+    "https://www.prensafutbol.cl/palestino-goleo-a-la-serena-en-liga-de-primera/",
+    "https://www.fotmob.com/players/1636881"
+   ]
+  },
+  "ibrahim_dosso": {
+   "verdict": "ok",
+   "club_now": "ASEC Mimosas",
+   "note": "Listed in ESPN's ASEC 2026-27 squad, but Aston Villa have an agreement to sign him when he turns 18 on 1 Jan 2027, so this record will change within days. He was on trial at FC Annecy in November 2026.",
+   "sources": [
+    "https://www.espn.com/soccer/team/squad/_/id/19217/asec-mimosas",
+    "https://x.com/J_Tanswell/status/1982734551291248650",
+    "https://africasoccer.com/african-football-transfer-round-up-ibrahim-dosso-on-trial-at-annecy-as-interest-grows-in-amuzu/",
+    "https://www.readastonvilla.com/2026/06/17/aston-villa-sign-ibrahim-dosso-asec-mimosas-transfer-2026"
+   ]
+  },
+  "iker_fimbres": {
+   "verdict": "ok",
+   "note": "Still at Monterrey in mid-December 2026 but hardly used under Almeyda (about 188 minutes, no starts). Cruz Azul and Pumas are reported to want him for the Clausura 2027 and Monterrey is said to accept only a sale; no deal reported.",
+   "sources": [
+    "https://www.elfutbolero.com.mx/ligamx/pumas-va-por-iker-fimbres-el-canterano-que-almeyda-nunca-hizo-titular-20261212.html",
+    "https://www.radioformula.com.mx/deportes/intercambio-a-la-vista-el-plan-de-cruz-azul-para-llevarse-a-iker-fimbres-20261215-0090.html"
+   ]
+  },
+  "imad_bouchagoura": {
+   "verdict": "ok",
+   "note": "Listed as an attacker (no. 24) in the 2026/27 ES Sétif squad on essetif.com.",
+   "sources": [
+    "https://essetif.com/squad/",
+    "https://cresus365.com/equipes/es-setif/"
+   ]
+  },
+  "iqraam_rayners": {
+   "verdict": "ok",
+   "club_now": "Mamelodi Sundowns",
+   "note": "Scored a hat-trick for Sundowns in the 5-1 win over Kruger United reported on 28 November 2026; also in the December Intercontinental Cup squad.",
+   "sources": [
+    "https://www.timeslive.co.za/sport/2026-11-28-sundowns-trash-kruger-united-to-regain-top-spot-in-the-premiership/",
+    "https://ewn.co.za/2026/09/03/rayners-and-van-wyk-fire-sundowns-level-with-pirates"
+   ]
+  },
+  "isaiah_johnston": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Halifax exercised his 2027 club option; the club's end-of-season 2026 roster update lists him among players with guaranteed 2027 contracts.",
+   "sources": [
+    "https://www.cplsoccer.com/hfxwanderersfc/news/halifax-wanderers-end-of-season-roster-update-x9310",
+    "https://www.hfxfootballpost.ca/wanderers-trigger-club-option-for-star-isaiah-johnston/"
+   ]
+  },
+  "isak_vanlalruatfela": {
+   "verdict": "wrong",
+   "club_now": "FC Goa",
+   "note": "Moved from Odisha FC to FC Goa in summer 2026 after his Odisha deal ran out on 31 May 2026; listed in the FC Goa 2026-27 squad and wears No. 19 for Goa on ESPN. Exact signing date not found.",
+   "sources": [
+    "https://khelnow.com/football/indian-football-isl-2026-27-fc-goa-squad",
+    "https://www.espn.com/football/player/_/id/282487",
+    "https://en.wikipedia.org/wiki/Isak_Vanlalruatfela",
+    "https://www.soccerway.com/player/vanlalruatfela-isak/fZlMFSTg/"
+   ]
+  },
+  "islom_kenjabaev": {
+   "verdict": "wrong",
+   "club_now": "Qizilqum Zarafshon",
+   "move_date": "2025-07-14",
+   "move_type": "free",
+   "note": "Nasaf ended his contract by mutual agreement and Soccerway lists a free move to Qizilqum on 2025-07-14. He was in the Qizilqum line-up on 2026-09-21 and in the match report of 2026-11-20 at AGMK. AiScore (updated May 2026) still shows Nasaf, which looks stale.",
+   "sources": [
+    "https://zamin.uz/en/sport/151300-nasaf-bids-farewell-to-islam-kenjaboev-midfielder-on-the-threshold-of-new-challenges.html",
+    "https://za.soccerway.com/player/kenjabaev-islom/CQDyTfha/transfers",
+    "https://zamin.uz/en/sport/227646-last-minute-drama-in-olmaliq-qizilqum-returns-from-agmk-stadium-with-a-crucial-victory.html",
+    "https://starting11.com/qizilqum"
+   ]
+  },
+  "issam_naim": {
+   "verdict": "ok",
+   "note": "Listed among ES Sétif's defenders in 2026/27 squad pages (no. 3).",
+   "sources": [
+    "https://www.footmercato.net/club/es-setif/effectif/",
+    "https://cresus365.com/equipes/es-setif/",
+    "https://africasoccer.com/?p=612251"
+   ]
+  },
+  "istvan_atrok": {
+   "verdict": "wrong",
+   "club_now": "SV Zulte Waregem",
+   "move_date": "2026-07-23",
+   "move_type": "transfer",
+   "contract_until": 2029,
+   "note": "Listed in Belgium as Zalan Atrok (Istvan Zalan Atrok, born Dec 2005). Joined Zulte Waregem from MTK around 23 July 2026, reported fee about EUR 1.0m; scored twice in a 3-0 league win on 22 Aug 2026.",
+   "sources": [
+    "https://www.dhnet.be/dernieres-depeches/2026/07/23/jupiler-pro-league-linternational-espoir-hongrois-zalan-atrok-rejoint-zulte-waregem-TNLEBZ5MFZBV3A7XAPJ5F6FSDE/",
+    "https://www.fichajes.com/equipo/sv-zulte-waregem/altas-bajas/",
+    "https://www.maxifoot.fr/joueur/zalan-atrok-260275.htm"
+   ]
+  },
+  "jackson_ragen": {
+   "verdict": "ok",
+   "club_now": "Seattle Sounders FC",
+   "contract_until": 2027,
+   "note": "Listed as under contract for 2027 in the Sounders end-of-2026 roster announcement; deal through 2027 with club option for 2028.",
+   "sources": [
+    "https://www.soundersfc.com/news/sounders-fc-announces-roster-decisions-to-conclude-2026-season",
+    "https://www.soundersfc.com/news/sounders-fc-signs-defender-jackson-ragen-to-new-contract"
+   ]
+  },
+  "jakhongir_urozov": {
+   "verdict": "ok",
+   "club_now": "Rubin Kazan",
+   "move_date": "2026-12",
+   "move_type": "transfer",
+   "contract_until": 2030,
+   "note": "Still at Rubin Kazan, but no longer on loan: in mid-December 2026 Rubin exercised the 700,000 euro option and signed him permanently from Dinamo Samarqand, contract to December 2030. The club text in our record (\"on loan from Dinamo Samarqand\") and the 2028 contract date need updating.",
+   "sources": [
+    "https://uz.kursiv.media/en/2026-12-16/jakhongir-urozov-rubin-kazan-transfer/",
+    "https://www.forbes.ru/sport/574668-rubin-vykupil-prava-na-ucastnika-cm-2026-po-futbolu-v-sostave-sbornoj-uzbekistana",
+    "https://anhor.uz/ru/news/rubin-kupit-urozova-dinamo"
+   ]
+  },
+  "james_etoo": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Wikipedia's table shows 27 appearances for CSKA Sofia in 2026-27. TransferFeed reports an extension to June 2029 with an option year; Soccerway still shows 2027.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Eto%27o",
+    "https://www.transferfeed.com/transfers/james-armel-etoo-eyenga-cska-sofia/12362933"
+   ]
+  },
+  "james_pakorn_falconer": {
+   "verdict": "ok",
+   "club_now": "Muangthong United",
+   "note": "Still at Muangthong United: No. 19 for 2026/27 and in the starting XI for the 0-0 at Uttaradit. The club now plays in Thai League 2, so the league in our record is out of date.",
+   "sources": [
+    "https://www.siamsport.co.th/football-thailand/thaileague-2/108869/",
+    "https://www.siamsport.co.th/football-thailand/thaileague-2/109448/"
+   ]
+  },
+  "jandry_gomez": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Still a Barcelona SC player: planned sales to Ukraine and to Venezia collapsed (reports of September and 10 October 2026). He has not played for months, and the club president said he would be sold in December, so a move in the January 2027 window is likely. Contract to 2027.",
+   "sources": [
+    "https://bolavip.com/futbol-ecuador/sorpresa-jandry-gomez-reaparece-y-entrena-con-este-equipo-de-ligapro",
+    "https://www.elfutbolero.com.ec/liga-pro-a/barcelona-sc/barcelona-sc-dejo-escapar-casi-usd-15-millones-por-cuatro-ventas-que-no-se-concretaron-20261010.html"
+   ]
+  },
+  "janos_hahn": {
+   "verdict": "ok",
+   "note": "Started for Paks against Vasas on 25 Oct 2026 and is on the club's current player page.",
+   "sources": [
+    "https://www.nemzetisport.hu/merkozes/20261025-vasas-fc-paksi-fc/felallas",
+    "https://paksifc.hu/jatekosok.php"
+   ]
+  },
+  "jeremia_recoba": {
+   "verdict": "ok",
+   "club_now": "UD Las Palmas",
+   "contract_until": 2028,
+   "note": "Returned to league action for Las Palmas on 2026-11-15 at Granada, 401 days after his October 2025 ACL tear. Futbol Fantasy gives his contract to 2028-06-30.",
+   "sources": [
+    "https://www.udlaspalmas.net/2026/11/17/jeremia-recoba-cierra-un-circulo-casi-perfecto-401-dias-despues/",
+    "https://www.futbolfantasy.com/jugadores/jeremia-recoba"
+   ]
+  },
+  "jeremias_ledesma": {
+   "verdict": "ok",
+   "note": "Joined Rosario Central on loan from River Plate in January 2026; the club later completed the purchase and a report says he signed for three more years, so the 2026 contract end in our record looks out of date.",
+   "sources": [
+    "https://lapaginamillonaria.com/mercado-de-pases/salio-a-prestamo-de-river-y-no-vuelve-rosario-central-compro-el-pase-de-jeremias-ledesma",
+    "https://www.lacapital.com.ar/ovacion/de-vuelta-casa-central-refuerza-el-arco-jeremias-ledesma-n10239095.html"
+   ]
+  },
+  "jeremy_rodriguez": {
+   "verdict": "ok",
+   "club_now": "CD Olimpia",
+   "note": "Scored for Olimpia in the Apertura 2026 (August 2026 reports); La Prensa confirms the birth date 19 August 2009.",
+   "sources": [
+    "https://www.laprensa.hn/deportes/jeremy-rodriguez-delantero-olimpia-juvenil-goles-liga-nacional-entrevista-perfil-OD31679272",
+    "https://www.laprensa.hn/deportes/jeremy-jugador-olimpia-gol-reaccion-juticalpa-torneo-apertura-FC31664023"
+   ]
+  },
+  "jeriel_de_santis": {
+   "verdict": "ok",
+   "note": "Loan at FBC Melgar (Peru) was cut short mid-2026; he has played and scored for Caracas FC in the Clausura 2026 (August-October 2026).",
+   "sources": [
+    "https://www.balonazos.com/resultados-jornada-1-torneo-clausura-2026-de-la-liga-futve/",
+    "https://www.balonazos.com/caracas-fc-aplasto-4-1-a-zamora-fc-y-mantiene-viva-la-ilusion-de-clasificar-al-g8-del-clausura/",
+    "https://ovacion.pe/noticias/fbc-melgar/santis-no-continuara-fbc-melgar"
+   ]
+  },
+  "jesus_castillo_esperance": {
+   "verdict": "ok",
+   "note": "Joined Esperance from Universitario in August 2026 on a reported three-year deal; scored his first goal for the club in early December 2026.",
+   "sources": [
+    "https://www.futbolperuano.com/peruanos-en-el-exterior/noticias/jesus-castillo-es-anunciado-como-nuevo-jugador-del-esperance-sportive-de-tunez-595336",
+    "https://www.futbolperuano.com/peruanos-en-el-exterior/noticias/jesus-castillo-fue-titular-en-triunfo-de-esperance-tunis-por-champions-league-africa-614643",
+    "https://trome.com/noticias/esperance-sportive-de-tunez/"
+   ]
+  },
+  "jhonder_cadiz": {
+   "verdict": "ok_weak",
+   "club_now": "Wuhan Three Towns",
+   "note": "Joined Wuhan Three Towns from Pachuca in February 2026 and scored twice against Shandong Taishan on 2026-05-24. Undated stat pages still list him there, and no departure was found. The club was relegated from the CSL in October 2026.",
+   "sources": [
+    "https://www.canal26.com/agencias/2026/02/18/el-wuhan-three-towns-de-la-csl-china-ficha-al-venezolano-jhonder-cadiz-para-su-delantera/",
+    "https://news.qq.com/rain/a/20260524A08W3H00",
+    "https://www.fichajes.com/jugador/jhonder-cadiz/",
+    "https://www.news.cn/sports/20261026/11a6986c4b08496db5fee9ccf75c8349/c.html"
+   ]
+  },
+  "joe_waithira": {
+   "verdict": "wrong",
+   "club_now": "Jamus SC",
+   "move_date": "2026-06-09",
+   "move_type": "transfer",
+   "note": "Jamus SC (South Sudan) announced his signing from Murang'a Seal on a two-year deal in June 2026 (Mozzart Sport: 9 June; K24: 12 June).",
+   "sources": [
+    "https://mozzartsport.co.ke/football/news/fkf-premier-league-top-scorer-joins-south-sudanese-side/66157",
+    "https://k24.digital/sports/kpl/fkf-pl-top-scorer-joe-waithira-joins-south-sudan-outfit-jamus-sc"
+   ]
+  },
+  "jonathan_khemdee": {
+   "verdict": "unclear",
+   "contract_until": 2027,
+   "note": "Confirmed as a Ratchaburi player in late September 2026, when he tore his ACL and meniscus (out 8-10 months). One Ballthai report, apparently from mid-December 2026, says Ratchaburi will let him join a partner club in Japan (Shimizu S-Pulse). No second source, date or terms were found. Sofascore and Soccerway give his Ratchaburi contract to 2027-06-30.",
+   "sources": [
+    "https://www.matichon.co.th/sport/footballlocal/news_5901044",
+    "https://www.siamsport.co.th/football-thailand/thai-national/109751/",
+    "https://www.ballthai.com/%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B8%8B%E0%B8%B5-%E0%B8%A2%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%87-%E0%B9%82%E0%B8%88%E0%B8%99%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%82%E0%B9%87%E0%B8%A1%E0%B8%94%E0%B8%B5-%E0%B9%84%E0%B8%9B%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8D%E0%B8%B5%E0%B9%88%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%99/",
+    "https://www.sofascore.com/football/player/jonathan-khemdee/1107516"
+   ]
+  },
+  "jonathan_nunez_motagua": {
+   "verdict": "ok",
+   "club_now": "FC Motagua",
+   "move_date": "2026-12",
+   "move_type": "loan ended",
+   "note": "Spent 2026 on loan at Lobos UPNFM; the loan has ended and Deportes TVC (16 December 2026) reports him back at Motagua for the Clausura 2027. A 9 December report said another loan was possible if he does not win a place.",
+   "sources": [
+    "https://www.deportestvc.com/liga-nacional/motagua-confirma-primera-alta-jonthan-nunez-para-proximo-torneo-liga-nacional-2026-12-16",
+    "https://www.deportestvc.com/liga-nacional/motagua-confirma-su-nuevo-refuerzo-para-el-proximo-torneo-previo-a-las-semifinales-2026-12-09",
+    "https://tiempo.hn/cronometro/2026/01/05/motagua-cede-a-jonathan-nunez-a-lobos-upnfm-y-a-yoel-castillo-al-platense/"
+   ]
+  },
+  "joseph_arumala": {
+   "verdict": "ok",
+   "note": "Joined Al Ittihad Alexandria from Ikorodu City in August 2026 and has played league minutes for them in 2026/27.",
+   "sources": [
+    "https://soccernet.ng/2026/08/super-eagles-egyptian-ittihad-alexandria.html",
+    "https://www.fotmob.com/players/1813737"
+   ]
+  },
+  "josh_coburn": {
+   "verdict": "ok",
+   "club_now": "Millwall",
+   "contract_until": 2027,
+   "note": "FotMob and Soccerway list him at Millwall with a muscle injury from 3 Sep 2026 (expected back early October 2026; return not confirmed). Soccerway gives the contract end as 30 June 2027.",
+   "sources": [
+    "https://www.fotmob.com/players/1113907",
+    "https://us.soccerway.com/player/coburn-joshua/Kx8khPfb/injury-history"
+   ]
+  },
+  "joshua_griffiths": {
+   "verdict": "wrong",
+   "club_now": "Stoke City",
+   "move_date": "2026-06-25",
+   "move_type": "transfer",
+   "contract_until": 2028,
+   "note": "West Brom officially confirmed he joined Stoke City for an undisclosed fee (Wikipedia dates it 25 June 2026); reports give a two-year contract (i.e. to 2028). He is not in West Brom's official 2026/27 squad numbers.",
+   "sources": [
+    "https://www.wba.co.uk/news/josh-griffiths-departs-stoke-city",
+    "https://uk.sports.yahoo.com/news/stoke-city-clinch-transfer-west-171804643.html",
+    "https://www.wba.co.uk/news/albion-mens-first-team-squad-numbers-confirmed-202627-campaign",
+    "https://en.wikipedia.org/wiki/Josh_Griffiths_(footballer)"
+   ]
+  },
+  "joshua_mcpake": {
+   "verdict": "ok",
+   "note": "Scored for Hearts in the 3-1 win over Celtic on 2026-11-29; joined in summer 2026 on a three-year deal. TransferFeed carries an unsourced rumour of English interest for January.",
+   "sources": [
+    "https://www.irishtimes.com/sport/soccer/2026/11/29/josh-mcpakes-stunner-helps-hearts-grab-slice-of-revenge-on-damaging-weekend-for-celtic/",
+    "https://www.heartsfc.co.uk/blogs/news/josh-mcpake-to-join-hearts-next-season"
+   ]
+  },
+  "josue_caicedo": {
+   "verdict": "wrong",
+   "club_now": "FC Barcelona Atlètic",
+   "parent_club": "LDU Quito",
+   "move_date": "2026-07-13",
+   "move_type": "loan",
+   "note": "Club is right but the record misses the loan: FC Barcelona announced in July 2026 that he joins Barça Atlètic on a one-season loan from LDU Quito with an option to buy (about 2.5m euro according to Extra). Barça Atlètic play in Segunda Federación.",
+   "sources": [
+    "https://www.fcbarcelona.es/es/futbol/barca-b/noticias/4533375/caicedo-azulgrana-por-una-temporada",
+    "https://www.primicias.ec/deportes/futbol/josue-caicedo-barcelona-liga-quito-ldu-prestamo-127812/",
+    "https://www.elcomercio.com/deportes/futbol/josue-caicedo-dirigido-campeon-mundo/"
+   ]
+  },
+  "juan_francisco_rossel": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Renewed with Universidad Catolica in June 2026 until December 2027. Later articles (undated in the results, but about the end of the 2026 season) have him returning from injury there, and Redgol says the club is considering loaning him out for 2027.",
+   "sources": [
+    "https://www.encancha.cl/futbol-chileno/u-catolica/2026/06/17/firmo-hasta-2027-el-atacante-cruzado-que-sello-su-renovacion-en-universidad-catolica/",
+    "https://www.alairelibre.cl/futbol/luz-verde-en-catolica-garnero-recupera-a-una-joya-para-el-final-de-temporada/",
+    "https://redgol.cl/ucatolica/universidad-catolica-medita-dura-decision-respecto-al-futuro-de-rossel"
+   ]
+  },
+  "karim_hafez": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Started for Pyramids against National Bank on 14 Dec 2026. Flashscore gives a contract end of 30 June 2027.",
+   "sources": [
+    "https://www.youm7.com/7655505",
+    "https://www.flashscore.com/player/karim-hafez/tpYqCdRB/"
+   ]
+  },
+  "kelly_madada": {
+   "verdict": "ok",
+   "note": "Came on for AFC Leopards on 2026-11-02 and started the 1-0 win at Migori Youth reported on 2026-11-21, after an injury lay-off in August 2026.",
+   "sources": [
+    "https://www.the-star.co.ke/sports/football/2026-11-21-leopards-leave-it-late-to-go-top-of-sportpesa-league-standings",
+    "https://www.the-star.co.ke/sports/football/2026-11-02-leopards-unleash-claws-to-humble-homeboyz-in-wanguru-1"
+   ]
+  },
+  "kenneth_vargas": {
+   "verdict": "wrong",
+   "club_now": "Kalamata FC",
+   "parent_club": "Heart of Midlothian",
+   "move_date": "2026-06-11",
+   "move_type": "loan",
+   "note": "Left Alajuelense, where he was on loan from Hearts, and was presented by Kalamata on 11 June 2026. On loan from Hearts to June 2027 per Soccerway (Transferfeed: one year plus one), with a reported purchase option of about EUR 800,000.",
+   "sources": [
+    "https://crhoy.com/deportes/kenneth-vargas-ya-tiene-nuevo-equipo/",
+    "https://www.soccerway.com/player/vargas-kenneth/W0I7QAkh/transfers/",
+    "https://www.transferfeed.com/transfers/kenneth-vargas-hearts-kalamata/58000711",
+    "https://www.lateja.cr/deportes/luego-de-su-turbulento-paso-por-alajuelense-a/PDX4JB2ULFDUXLJUT2PNSFWILA/story/"
+   ]
+  },
+  "kevin_amaro": {
+   "verdict": "wrong",
+   "club_now": "KRC Genk",
+   "move_date": "2026-08-18",
+   "move_type": "transfer",
+   "contract_until": 2031,
+   "note": "KRC Genk announced him from Liverpool Montevideo on 18 Aug 2026 on a five-season contract to summer 2031; FotMob shows 2026/27 Belgian Pro League minutes.",
+   "sources": [
+    "https://www.voetbalkrant.com/nieuws/2026-08-18/done-deal-krc-genk-haalt-uit-en-stelt-volgende-aanwinst-voor",
+    "https://www.fotmob.com/players/1437365",
+    "https://www.flashscore.nl/speler/amaro-kevin/YoruaNiF/"
+   ]
+  },
+  "khaled_ali": {
+   "verdict": "ok",
+   "note": "Qatar Stars League 2026-27 club page lists him for Al-Rayyan (as Khaled Ali Binsabaa) with 0 starts and 6 substitute appearances.",
+   "sources": [
+    "https://qatarstarleague.com/clubs/al-rayyan/",
+    "https://www.fotmob.com/players/1349689"
+   ]
+  },
+  "khanyisa_mayo": {
+   "verdict": "ok",
+   "club_now": "Kaizer Chiefs",
+   "note": "Loan from CR Belouizdad was made permanent; the club announced it on 23 July 2026.",
+   "sources": [
+    "https://kaizerchiefs.com/news/chiefs-secure-mayo-permanent-deal",
+    "https://foot-africa.com/en/news/kaizer-chiefs-trigger-khanyisa-mayo-buy-option-1264612/"
+   ]
+  },
+  "khojiakbar_alijonov": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "The reported January 2026 move to Persepolis did not happen; Pakhtakor extended his contract in February 2026 until the end of 2027. ESPN lists him with Pakhtakor in the 2026-27 AFC Champions League Elite.",
+   "sources": [
+    "https://global.espn.com/football/player/_/id/274005/khojiakbar-alijonov",
+    "https://zamin.uz/en/sport/187012-pakhtakor-signs-contract-with-hojiakbar-alijanov-until-2027.html",
+    "https://en.wikipedia.org/wiki/Khojiakbar_Alijonov"
+   ]
+  },
+  "khuat_van_khang": {
+   "verdict": "ok",
+   "club_now": "The Cong-Viettel",
+   "note": "In the The Cong-Viettel starting line-up at Ninh Binh on 22 December 2026 (V.League round 13).",
+   "sources": [
+    "https://baolaocai.vn/truc-tiep-ninh-binh-0-0-the-cong-viettel-da-co-doi-hinh-ra-san-post918142.html",
+    "https://tienphong.vn/truc-tiep-the-cong-viettel-0-0-ha-tinh-hiep-1-van-viet-cuu-thua-post1883482.tpo"
+   ]
+  },
+  "khulumani_ndamane": {
+   "verdict": "ok",
+   "club_now": "Mamelodi Sundowns",
+   "note": "Joined from TS Galaxy in January 2026; named in the Sundowns squad for the FIFA Intercontinental Cup in December 2026.",
+   "sources": [
+    "https://africasoccer.com/sundowns-name-26-man-squad-for-fifa-intercontinental-cup-campaign/",
+    "https://www.citizen.co.za/sport/soccer/local-soccer/ndamane-completes-long-awaited-move-to-sundowns"
+   ]
+  },
+  "khurshid_giyosov": {
+   "verdict": "wrong",
+   "club_now": "Neftchi Fergana",
+   "move_date": "2026-01",
+   "move_type": "free",
+   "note": "Neftchi Fergana announced his signing from AGMK (OKMK) in January 2026; he scored for Neftchi in the AFC Champions League Elite draw with Istiklol reported on 2026-12-08.",
+   "sources": [
+    "https://zamin.uz/en/sport/178915-neftchi-bolster-midfield-with-experienced-khurshid-giyosov.html",
+    "https://daryo.uz/2026/12/08/elit-ochl-neftchi-songgi-daqiqadagi-gol-evaziga-maglubiyatdan-qutulib-qoldi/",
+    "https://uk.soccerway.com/player/giyosov-khurshid/Iy0UVg4T"
+   ]
+  },
+  "khusain_norchaev": {
+   "verdict": "ok",
+   "note": "Scored in Navbahor's win in Urgench reported for 2026-10-26 and in the derby win over Andijon.",
+   "sources": [
+    "https://zamin.uz/en/sport/225582-navbahor-secures-3-points-in-urgench-solidifying-its-place-in-the-top-three.html",
+    "https://zamin.uz/en/sport/226022-norchayevs-lone-goal-secures-crucial-victory-for-navbahor-in-fergana-valley-derby.html"
+   ]
+  },
+  "korou_singh": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Listed among the forwards in the Khel Now complete Kerala Blasters squad for ISL 2026-27; contract runs to 2029.",
+   "sources": [
+    "https://khelnow.com/football/indian-football-isl-2026-27-kerala-blasters-complete-squad",
+    "https://thenewsmill.com/2024/12/korou-singh-signs-contract-extension-with-kerala-blasters-fc-until-2029/"
+   ]
+  },
+  "kouceila_boualia": {
+   "verdict": "wrong",
+   "club_now": "CR Belouizdad",
+   "move_date": "2026-08",
+   "move_type": "free",
+   "note": "Left Esperance and signed a three-year deal with CR Belouizdad (report dated 16 Aug 2026); a later CRB-JS Kabylie match report has him at CRB. Radio Algerie reported a mutual termination at Esperance, while Wikipedia cites a fee of about 500,000 dollars.",
+   "sources": [
+    "https://www.ysscores.com/en/news/14020629/belouizdad-youth-signs-kessila-bouali-on-three-year-deal",
+    "https://news.radioalgerie.dz/fr/node/91820",
+    "https://en.wikipedia.org/wiki/Kouceila_Boualia",
+    "https://foot-africa.com/actualites/ligue-1-mobilis-le-cr-belouizdad-et-la-js-kabylie-se-neutralisent-1-1-1457030/"
+   ]
+  },
+  "kwadwo_bonsu": {
+   "verdict": "ok_weak",
+   "contract_until": 2028,
+   "note": "Joined Bibiani Gold Stars on 4 July 2025 with a contract to 30 June 2028; Sofascore still lists him among the club goalkeepers, but no 2026/27 appearance or news was found.",
+   "sources": [
+    "https://www.sofascore.com/team/football/bibiani-gold-stars-fc/396192",
+    "https://us.soccerway.com/player/bonsu-kwadwo/KYpIqfrc/transfers"
+   ]
+  },
+  "kwasi_poku": {
+   "verdict": "ok",
+   "club_now": "Vancouver Whitecaps FC",
+   "contract_until": 2028,
+   "note": "Whitecaps acquired him from RWDM Brussels on 30 July 2026; contract through 2027-28 with a club option for 2028-29.",
+   "sources": [
+    "https://www.whitecapsfc.com/news/vwfc-acquire-kwasi-poku",
+    "https://www.tsn.ca/soccer/article/whitecaps-sign-former-cpl-star-poku-through-2028/"
+   ]
+  },
+  "lallianzuala_chhangte": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Mohun Bagan SG announced him on a three-year deal (Khel Now, 1 August 2026); listed in their 2026-27 squad.",
+   "sources": [
+    "https://khelnow.com/football/indian-football-isl-26-27-mohun-bagan-sg-sign-lallianzuala-chhangte",
+    "https://khelnow.com/football/indian-football-isl-2026-27-mohun-bagan-squad"
+   ]
+  },
+  "lazar_randjelovic": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Vojvodina announced in September 2026 that he extended his contract to May 2029.",
+   "sources": [
+    "https://www.novosti.rs/sport/fudbal/1637890/vojvodina-cuva-najbolje-potpisao-lazar-randjelovic",
+    "https://www.novosti.rs/sport/fudbal/1636584/kod-nas-nema-licnog-ucinka-vec-samo-tim-pobeda-lazar-randjelovic-fudbaler-novosadske-vojvodine-sjajno-otvorio-sezonu"
+   ]
+  },
+  "leandro_godoy": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "Scored for CSKA Sofia v KuPS on 10 Dec 2026 per the club's 2026/27 season page. Flashscore lists his contract to 2028.",
+   "sources": [
+    "https://bg.wikipedia.org/wiki/%D0%9F%D0%A4%D0%9A_%D0%A6%D0%A1%D0%9A%D0%90_(%D0%A1%D0%BE%D1%84%D0%B8%D1%8F)_%D0%BF%D1%80%D0%B5%D0%B7_%D1%81%D0%B5%D0%B7%D0%BE%D0%BD_2026/27",
+    "https://www.flashscore.com/player/godoy-santiago/lEnDtCwf/transfers"
+   ]
+  },
+  "leonard_ngenge": {
+   "verdict": "ok_weak",
+   "contract_until": 2027,
+   "note": "Leeds signed him for the academy/U21s in January 2026 on a deal to the end of 2026-27, so about six months are left. No loan or departure found, but no source clearly dated after June 2026 either.",
+   "sources": [
+    "https://www.leedsunited.com/en/news/leonard-ngenge-joins-leeds-united",
+    "https://www.leedsunited.com/en/news/late-goal-denies-u21s-victory-against-brentford"
+   ]
+  },
+  "leopold_querfeld": {
+   "verdict": "ok",
+   "club_now": "1. FC Union Berlin",
+   "note": "LigaInsider (25 October 2026) and Berliner Kurier cover him as a Union player in 2026/27, described as third choice under coach Lustrinelli. LigaInsider reported one year left on his contract and a release clause; no renewal or winter move found.",
+   "sources": [
+    "https://www.ligainsider.de/leopold-querfeld_27234/querfeld-betreibt-eigenwerbung-fuer-weitere-einsaetze-419700/",
+    "https://www.berliner-kurier.de/article/union-berlin-leopold-querfeld-marktwert-bank-lustrinelli-10506646",
+    "https://ligainsider.de/leopold-querfeld_27234/zwei-klauseln-so-teuer-ist-querfeld-414410/"
+   ]
+  },
+  "li_moyu": {
+   "verdict": "ok",
+   "club_now": "Chengdu Rongcheng",
+   "note": "Chinese name 李漠雨 (No. 48, born 2005-04-08). Unused substitute for Chengdu Rongcheng against Tianjin on 2026-10-10. The club's 2026 squad list has him as a forward, while our record says CM.",
+   "sources": [
+    "https://news.qq.com/rain/a/20261010A0CBY200",
+    "https://news.qq.com/rain/a/20260304A0592J00"
+   ]
+  },
+  "li_xinxiang": {
+   "verdict": "ok",
+   "club_now": "Shanghai Port",
+   "note": "李新翔 played for Shanghai Port against Shandong Taishan on 2026-08-01 (goal disallowed) and in the 0-0 with Beijing Guoan in early September 2026. Only a January 2026 Mönchengladbach rumour was found, with no move.",
+   "sources": [
+    "https://www.sina.cn/news/article/nikvnzu8724941.html",
+    "https://sports.163.com/keywords/6/4/674e65b07fd4/1.html"
+   ]
+  },
+  "liberato_cacace": {
+   "verdict": "ok",
+   "club_now": "Wrexham",
+   "contract_until": 2028,
+   "note": "FotMob lists him at Wrexham with the next match on 26 Dec 2026 against Stoke City; a profile in the results gives his contract as running until 2028.",
+   "sources": [
+    "https://www.fotmob.com/players/919671"
+   ]
+  },
+  "loic_kwemi": {
+   "verdict": "ok",
+   "note": "Golden Boot winner; Canadian Soccer Daily (21 Dec 2026) reports he re-signed with FC Supra on a new two-year contract.",
+   "sources": [
+    "https://canadiansoccerdaily.com/2026/12/21/fc-supra-leaving-stade-boreale-for-concordia-university-in-2027-re-sign-golden-boot-winner-loic-kwemi",
+    "https://www.cplsoccer.com/news/fc-supra-announce-end-of-year-roster-updates"
+   ]
+  },
+  "louis_page": {
+   "verdict": "ok",
+   "club_now": "Leicester City",
+   "contract_until": 2029,
+   "note": "Still at Leicester: a 15 Dec 2026 article quotes manager Russell Martin urging him to stay after Manchester United failed to agree a fee in the summer window; January interest reported. Leicester play in League One in 2026/27, so our league value (Championship) is outdated; one report says his contract runs to 2029.",
+   "sources": [
+    "https://thepeoplesperson.com/2026/12/15/leicester-city-boss-russell-martin-urges-louis-page-to-stay-325093/",
+    "https://www.si.com/soccer/man-utd-wait-teenage-star-louis-page",
+    "https://www.vavel.com/en/data/leicester-city/results/"
+   ]
+  },
+  "loyce_mbaba": {
+   "verdict": "ok",
+   "club_now": "Vipers SC",
+   "note": "Signed a two-year contract with Vipers SC ahead of the 2026/27 season. Flashscore also lists him at Vipers.",
+   "sources": [
+    "https://en.africatopsports.com/loyce-mbaba-vipers-sc-sign-prized-gabon-goalkeeper/",
+    "https://www.flashscore.com.ng/player/mbaba-loyce/jmtD6yhM/"
+   ]
+  },
+  "lucas_assadi": {
+   "verdict": "wrong",
+   "club_now": "AIK",
+   "move_date": "2026-08-27",
+   "move_type": "transfer",
+   "contract_until": 2030,
+   "note": "AIK (Sweden) officially confirmed his signing from Universidad de Chile on 2026-08-27 for a reported EUR 2.1m, contract until 2030; Emol still reports him at AIK on 2026-12-03.",
+   "sources": [
+    "https://www.emol.com/noticias/Deportes/2026/08/27/1209743/assadi-aik-despedida-u.html",
+    "https://redgol.cl/udechile/bienvenido-lucas-aik-de-suecia-presente-da-forma-oficial-a-assadi-como-refuerzo",
+    "https://www.emol.com/noticias/Deportes/2026/12/03/1218948/lucas-assadi-suecia.html"
+   ]
+  },
+  "lucas_barrera": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Still at Universidad de Chile; contract extended in September 2026 (Redgol says until 2030, another outlet's URL says 2029). Medial collateral knee ligament injury in September 2026, back before the clasico of 2026-11-01.",
+   "sources": [
+    "https://redgol.cl/udechile/universidad-de-chile-trabaja-en-lograr-una-renovacion-clave-para-el-2027",
+    "https://redgol.cl/udechile/lucas-barrera-clasico-universitario-declaraciones-u-de-chile-catolica-everton",
+    "https://www.alairelibre.cl/futbol/universidad-de-chile-lucas-barrera-lesion-rodilla-renovacion-contrato-2029/"
+   ]
+  },
+  "lucas_sanseviero": {
+   "verdict": "wrong",
+   "club_now": "Instituto AC Córdoba",
+   "parent_club": "Real Valladolid",
+   "move_date": "2026-08-01",
+   "move_type": "loan",
+   "note": "He plays for Instituto, but only on loan: Real Valladolid (contract renewed to 2029 on 9 June 2026) lent him out on 1 Aug 2026, until December 2027 with a purchase option according to Montevideo Portal. Our record does not show the loan or the owner.",
+   "sources": [
+    "https://www.montevideo.com.uy/Deportes/Mercado-de-pases-los-nuevos-destinos-de-Sanseviero-Rodrigo-Fernandez-y-Matias-Rocha-uc970342",
+    "https://en.wikipedia.org/wiki/Lucas_Sanseviero",
+    "https://starting11.com/player/sanseviero"
+   ]
+  },
+  "mahir_emreli": {
+   "verdict": "wrong",
+   "club_now": "Raków Częstochowa",
+   "parent_club": "1. FC Kaiserslautern",
+   "move_date": "2026-07-18",
+   "move_type": "loan",
+   "note": "He plays for Raków, but only on loan: 1. FC Kaiserslautern lent him out for the 2026/27 season on 18 July 2026, with a purchase option. The June 2027 date in our record matches the end of the loan; sources differ on whether his Kaiserslautern deal ends in 2027 or 2028.",
+   "sources": [
+    "https://www.wochenblatt-reporter.de/kaiserslautern/c-sport/fck-verleiht-offensivmann-mahir-emreli-ins-ausland_a829313",
+    "https://www.flashscore.pl/wiadomosci/oficjalnie-rakow-sprowadza-pierwszego-azera-kibice-powinni-pamietac-mahira-emreliego/fsdNvbW9/",
+    "https://report.az/2929705"
+   ]
+  },
+  "mahmoud_bentayg": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "Started for Zamalek against Al Ahly on 11 Oct 2026, was injured in that match and was close to rejoining training in November. Contract to 30 June 2028.",
+   "sources": [
+    "https://m.akhbarelyom.com/news/NewDetails/4889962/1/انطلاق-مباراة-الزمالك-والأهلي-في-القمة-1",
+    "https://elbalad.news/7179829"
+   ]
+  },
+  "marcel_hernandez": {
+   "verdict": "wrong",
+   "club_now": "Inter Santa Tecla",
+   "move_type": "free",
+   "note": "Herediano announced the end of his spell after the Clausura 2026 (exact date not shown); he signed for Inter Santa Tecla in El Salvador and has scored there in the Apertura 2026.",
+   "sources": [
+    "https://diario.elmundo.sv/deportes/internacional-santa-tecla-anuncia-el-fichaje-del-cubano-marcel-hernandez",
+    "https://www.larepublica.net/noticia/bombazo-marcel-hernandez-sale-del-herediano",
+    "https://www.eldiariodehoy.com/deportes/marcel-hernandez-inter-tecla/90359/2026/",
+    "https://www.nacion.com/puro-deporte/futbol/se-confirma-el-fichaje-de-marcel-hernandez-en-el/F7JPDBDTUNBCVPRJSKE3MWN34I/story/"
+   ]
+  },
+  "marcel_ratnik": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Named in the line-up page of Al Ain v Esteghlal on 2026-11-23; contract until 30 June 2029.",
+   "sources": [
+    "https://sportscafe.in/football/live/international/afc-champions-league/ain-vs-est-6723965/lineups",
+    "https://www.footballtransfers.com/en/players/marcel-ratnik"
+   ]
+  },
+  "marselino_ferdinan": {
+   "verdict": "wrong",
+   "club_now": "Persija Jakarta",
+   "move_date": "2026-09-23",
+   "move_type": "free",
+   "note": "Persija Jakarta announced him on 23 Sep 2026 on a two-season contract after Oxford United let him go without a fee; the Trenčín loan is over. He arrived with a knee injury, rejoined training in late November and had not made his debut by 22 Dec 2026. One outlet says three seasons, to 2029.",
+   "sources": [
+    "https://www.antaranews.com/berita/5754692/persija-resmi-daratkan-marselino-ferdinan",
+    "https://news.republika.co.id/berita/tlteqb348/marselino-ferdinan-resmi-berlabuh-ke-persija",
+    "https://bola.com/indonesia/read/8298257/oxford-united-lepas-marselino-ferdinan-ke-persija-tanpa-transfer-klub-mendukung-selama-pemulihan-cedera",
+    "https://www.merahputih.com/post/read/marselino-ferdinan-berpeluang-debut-persija-vs-persijap"
+   ]
+  },
+  "massimo_coda": {
+   "verdict": "wrong",
+   "club_now": "Catania FC",
+   "move_date": "2026-08",
+   "move_type": "free",
+   "contract_until": 2027,
+   "note": "Left Sampdoria when his contract expired in June 2026 and joined Catania (Serie C) in August 2026. Contract to 2027-06-30 with an option for 2027/28. He scored twice in the 6-0 against Giugliano in October 2026.",
+   "sources": [
+    "https://www.lasicilia.it/news/sport/3068055/l-attaccante-coda-al-catania-adesso-e-ufficiale.html",
+    "https://www.tuttomercatoweb.com/serie-c/catania-colpo-attacco-servito-massimo-coda-2266168",
+    "https://www.tuttomercatoweb.com/serie-b/coda-saluta-sampdoria-sono-utile-squadra-vuole-vincere-2242799",
+    "https://www.tuttomercatoweb.com/serie-c/serie-c-catania-dilaga-gol-giugliano-doppietta-coda-2287112"
+   ]
+  },
+  "matias_acevedo": {
+   "verdict": "wrong",
+   "club_now": "Inter Miami CF II",
+   "parent_club": "Racing Club",
+   "move_date": "2026-05-20",
+   "move_type": "loan",
+   "contract_until": 2029,
+   "note": "He is at Inter Miami II only on loan from Racing Club (joined 20 May 2026), which our record does not say. The loan runs to 31 Dec 2026 with a purchase option; no report on the option was found. His Racing contract runs to December 2029.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mat%C3%ADas_Acevedo",
+    "https://www.c5n.com/deportes/la-nueva-joya-argentina-que-se-va-jugar-al-inter-miami-messi-n233641",
+    "https://worldsoccertalk.com/news/report-inter-miami-set-to-boost-lionel-messis-squad-with-18-year-old-argentine-through-2026-mls-season",
+    "https://us.soccerway.com/player/acevedo-matias/AB5Vk7TI/"
+   ]
+  },
+  "matias_palacios": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Scored Al Ain's equaliser against Esteghlal in the AFC Champions League Elite on 2026-11-23. The club announced a renewal until 2029.",
+   "sources": [
+    "https://www.alkhaleej.ae/2026-11-23/رياضة/رياضة-الإمارات/العين-يفقد-أول-نقطتين-في-نخبة-آسيا",
+    "https://www.espn.com/soccer/match/_/gameId/401912629",
+    "https://alainclub.ae/fc/?p=6490"
+   ]
+  },
+  "matias_zegarra": {
+   "verdict": "ok",
+   "club_now": "FBC Melgar",
+   "note": "El Pueblo (6 November 2026) lists him among the Melgar players staying, with a contract to 2029; Libero in May 2026 said to the end of 2030.",
+   "sources": [
+    "https://diarioelpueblo.com.pe/2026/11/06/melgar-rondelli-con-contrato-hasta-el-2028-pero-varios-jugadores-se-iran/",
+    "https://libero.pe/futbol-peruano/seleccion-peruana/2026/05/14/universitario-alianza-lima-disputan-fichaje-de-promesa-de-seleccion-peruana-muy-interesados-881370"
+   ]
+  },
+  "mats_rots": {
+   "verdict": "ok",
+   "club_now": "TSG Hoffenheim",
+   "contract_until": 2031,
+   "note": "Signed from Twente in June 2026, reported contract to 2031. A profile updated 18 December 2026 lists him at Hoffenheim with 11 Bundesliga appearances and a red-card suspension.",
+   "sources": [
+    "https://www.buli-tipphilfe.de/spieler/mats-rots",
+    "https://www.thestar.com.my/news/world/2026/06/10/hoffenheim-signs-dutch-defender-rots",
+    "https://bulinews.com/hoffenheim-set-sign-dutch-left-back"
+   ]
+  },
+  "matthew_evans": {
+   "verdict": "ok",
+   "club_now": "FC Wacker Innsbruck",
+   "parent_club": "LAFC",
+   "contract_until": 2027,
+   "note": "LAFC announced his loan to FC Wacker Innsbruck in July 2026; LAFC contract through 2027 with options to 2029. Sources describe him as a Guatemala international.",
+   "sources": [
+    "https://www.lafc.com/news/lafc-loans-midfielder-matt-evans-to-fc-wacker-innsbruck",
+    "https://www.mlssoccer.com/news/lafc-sign-homegrown-midfielder-matt-evans"
+   ]
+  },
+  "maximiliano_silvera": {
+   "verdict": "ok",
+   "note": "Scored for Nacional at Tigre in the Copa Sudamericana on 28 July 2026, and Uruguayan reports on the 2027 squad still count him as a Nacional player, with an Arab club interested. Sources differ on his contract: December 2027, or three seasons from January 2026.",
+   "sources": [
+    "https://www.ambito.com/deportes/tigre-perdio-pero-se-clasifico-los-octavos-final-la-copa-sudamericana-n6304660/amp",
+    "https://www.carasycaretas.com.uy/deportes/nacional-busca-su-boleto-la-libertadores-mientras-empieza-delinear-el-2027-n101375",
+    "https://decano.com/tiempo-de-definiciones/"
+   ]
+  },
+  "merouane_zerrouki": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "In the 2026/27 ES Sétif squad (no. 20) after summer links with Ghazl El Mahalla and JS Kabylie. Competition.dz reports his place is in doubt ahead of the January 2027 window. Soccerway pages disagree on contract end (2026 or 2027); he signed for two seasons in Aug 2025.",
+   "sources": [
+    "https://essetif.com/squad/",
+    "https://www.competition.dz/actualites/ligue-1/ess-le-mercato-pour-sortir-de-la-crise.html",
+    "https://sport24dz.com/merouane-zerrouki-quitte-le-crb-et-rejoint-less/"
+   ]
+  },
+  "michael_estrada": {
+   "verdict": "ok",
+   "note": "Playing for LDU Quito in the September 2026 title hexagonal; LDU rejected a Vélez Sarsfield bid in August 2026. Contract end is reported inconsistently (end of 2026, June 2027 or December 2027), and Estrada left his 2027 future open.",
+   "sources": [
+    "https://www.primicias.ec/deportes/ligapro/liga-de-quito/analisis-tactico-liga-universidad-catolica-hexagonal-liga-pro-133051/",
+    "https://www.primicias.ec/deportes/ligapro/liga-de-quito/rechaza-oferta-michael-estrada-velez-sarsfield-fichajes-130800/",
+    "https://www.primicias.ec/deportes/ligapro/liga-de-quito/michael-estrada-llamado-seleccion-futuro-ldu-135176/"
+   ]
+  },
+  "miguel_terceros": {
+   "verdict": "ok",
+   "club_now": "Santos FC",
+   "contract_until": 2029,
+   "note": "Santos renewed his contract to 31 May 2029 in 2026. A December 2026 report says he has lost his place and may leave, possibly on loan, with nothing agreed.",
+   "sources": [
+    "https://eju.tv/2026/12/quienes-son-los-cuatros-clubes-del-brasileirao-que-quieren-a-miguelito/",
+    "https://www.lance.com.br/santos/santos-anuncia-renovacao-de-miguelito-ate-maio-de-2029.html"
+   ]
+  },
+  "miguel_villarroel": {
+   "verdict": "ok",
+   "club_now": "Club Blooming",
+   "note": "Joined Blooming on a free from Guabira in January 2026; FotMob shows 2026 league matches for Blooming up to 17 September and a next match on 11 October 2026. No later move found.",
+   "sources": [
+    "https://www.fotmob.com/players/1358034/miguel-villarroel",
+    "https://www.fotmob.com/es-419/players/1358034",
+    "https://tribuna.com/en/persons/miguel-angel-villarroel-tardio/"
+   ]
+  },
+  "milton_karisa": {
+   "verdict": "ok",
+   "club_now": "Vipers SC",
+   "note": "Vipers' own site names him as captain in the squad for the second leg against FC Nouadhibou (CAF Champions League 2026/27, first leg 2026-09-05). He is also in AiScore's 2026-27 Vipers squad.",
+   "sources": [
+    "https://viperssc.co.ug/?p=121946",
+    "https://www.aiscore.com/team-vipers-sc/jr7owil3jjc3q0e/squad"
+   ]
+  },
+  "mohamed_ali_ben_romdhane": {
+   "verdict": "wrong",
+   "club_now": "Al Shamal SC",
+   "move_date": "2026-08-09",
+   "move_type": "transfer",
+   "note": "Left Al Ahly for Al Shamal (Qatar) in August 2026; Al Ahly said goodbye on 6 Aug and Al Shamal announced him on 9 Aug. Fee reported at about $1.7m; a pre-signing report spoke of a three-year deal, end date not confirmed.",
+   "sources": [
+    "https://qna.org.qa/en/News-Area/News/2026-8/9/al-shamal-lands-tunisia-international-mohamed-romdhane-from-egypts-al-ahly",
+    "https://thepeninsulaqatar.com/article/10/08/2026/al-shamal-bolster-squad-ahead-of-new-season",
+    "https://english.ahram.org.eg/News/574199.aspx"
+   ]
+  },
+  "mohamed_ben_ali": {
+   "verdict": "ok",
+   "note": "Esperance announced his renewal on 20 June 2026 (length not disclosed); a squad profile dated 14 Dec 2026 lists him at Esperance.",
+   "sources": [
+    "https://fr.allafrica.com/stories/202606200125.html",
+    "https://africatopsports.com/clubs-du-monde/joueurs/mohamed-ben-ali-612306/"
+   ]
+  },
+  "mohamed_chibi": {
+   "verdict": "ok",
+   "note": "Started for Pyramids against National Bank on 14 Dec 2026.",
+   "sources": [
+    "https://www.youm7.com/7655505"
+   ]
+  },
+  "mohamed_el_amine_ramdaoui": {
+   "verdict": "ok",
+   "note": "Record move from Paradou AC to USM Alger reported 10 Aug 2026; scored for USM Alger v CS Sfaxien in the CAF Confederation Cup (20 Dec 2026).",
+   "sources": [
+    "https://www.awras.com/?p=510064",
+    "https://africasoccer.com/usm-alger-fight-back-to-draw-2-2-with-cs-sfaxien-in-caf-confederation-cup/"
+   ]
+  },
+  "mohamed_el_shenawy": {
+   "verdict": "ok",
+   "note": "On the Al Ahly bench for the Confederation Cup match against Raja Casablanca on 20 Dec 2026.",
+   "sources": [
+    "https://www.youm7.com/7662535"
+   ]
+  },
+  "mohamed_shehata": {
+   "verdict": "ok",
+   "note": "Started for Zamalek against Al Ahly on 11 Oct 2026; a 22 Dec 2026 report of a Saudi offer still calls him a Zamalek player.",
+   "sources": [
+    "https://m.akhbarelyom.com/news/NewDetails/4889962/1/انطلاق-مباراة-الزمالك-والأهلي-في-القمة-1",
+    "https://www.ysscores.com/ar/news/14130498/عرض-سعودي-للتعاقد-مع-محمد-شحاتة-نجم-الزمالك"
+   ]
+  },
+  "mohammad_juma": {
+   "verdict": "ok",
+   "note": "FotMob lists 2026/27 Pro League and League Cup minutes for Shabab Al Ahli, with the next match on 2026-11-15. ESPN gives his birth date as 2006-05-30, not 2006-06-30 as in our record.",
+   "sources": [
+    "https://www.fotmob.com/players/1650394",
+    "https://www.espn.com/soccer/player/_/id/385085/mohammad-juma"
+   ]
+  },
+  "mohammed_al_hammadi_1997": {
+   "verdict": "ok_weak",
+   "note": "Flashscore and Soccerway (DOB 11.05.1997) show a move from Al Bataeh to Dibba Al-Hisn on 2026-01-11; no 2026/27 appearance was found. Dibba Al-Hisn play in the First Division, not the Pro League (report of 2026-09-06). The Mohammed Al Hammadi who joined Al Dhafra from Al Orooba in June 2026 appears to be a namesake (Mohammed Ibrahim, born 1998).",
+   "sources": [
+    "https://www.flashscore.com/player/al-hammadi-mohamed-rashid-rashid-ahmed/S6Cyors9/transfers",
+    "https://www.flashscore.com/player/alhammadi-mohamed/jP6LoyQT/",
+    "https://www.emaratalyoum.com/sports/local/2026-09-06-1.2080316",
+    "https://www.emaratalyoum.com/sports/local/2026-06-27-1.2059531",
+    "https://www.albayan.ae/sports/uae-stadiums/first-division-league/1261028"
+   ]
+  },
+  "mohanad_lasheen": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "On the Pyramids bench against National Bank on 14 Dec 2026. Flashscore gives a contract end of 30 June 2027.",
+   "sources": [
+    "https://www.youm7.com/7655505",
+    "https://www.flashscore.com/player/mohanad-lasheen/U7m2BFH2/transfers"
+   ]
+  },
+  "mostafa_el_aash": {
+   "verdict": "ok",
+   "note": "On loan at Al Masry from January 2026; Al Ahly agreed a permanent sale on 29 July 2026 and Al Masry completed the signing.",
+   "sources": [
+    "https://www.ysscores.com/ar/news/14012005/رسميًا-المصري-البورسعيدي-يتعاقد-مع-مصطفى-العش-لاعب-الأهلي",
+    "https://m.akhbarelyom.com/news/newdetails/4857748/1/الأهلي-يوافق-على-بيع-العش-وشكري-للمصري-م"
+   ]
+  },
+  "mostafa_shobeir": {
+   "verdict": "ok",
+   "note": "Started in goal for Al Ahly in 2026/27, including the derby against Zamalek (11 Oct 2026) and the league match against ZED (28 Aug 2026).",
+   "sources": [
+    "https://www.masrawy.com/sports/sports_news/details/2026/10/11/3061330",
+    "https://m.akhbarelyom.com/news/NewDetails/4870388/1/عموتة-يعلن-تشكيل-الأهلي-أمام-زد"
+   ]
+  },
+  "mouhib_chamakh": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Club Africain's starting goalkeeper in December 2026 line-ups (JS Omrane 12 Dec; probable XI for AS Marsa 23 Dec).",
+   "sources": [
+    "https://www.lapresse.tn/2026/12/12/club-africain-js-omrane-le-onze-de-depart-des-rouge-et-blanc/",
+    "https://lapresse.tn/2026/12/23/as-marsa-club-africain-le-onze-probable-des-rouge-et-blanc",
+    "https://fr.soccerway.com/joueur/abdelmouhib-chamakh/GjajLDW7/transferts"
+   ]
+  },
+  "mounir_chouiar": {
+   "verdict": "ok",
+   "note": "Hespress (11 November 2026) reports he tore a hamstring for RS Berkane against Hassania Agadir in round 7 and would miss about four weeks.",
+   "sources": [
+    "https://www.hespress.com/1837653-1837653.html",
+    "https://africatopsports.com/clubs-du-monde/joueurs/mounir-chouiar-769169/"
+   ]
+  },
+  "moussa_kone_safi": {
+   "verdict": "wrong",
+   "club_now": "Al-Raed",
+   "move_date": "2026-08-29",
+   "move_type": "free",
+   "contract_until": 2027,
+   "note": "Left Olympic Safi (relegated in July 2026) and joined Saudi First Division club Al-Raed on a free transfer on 29 August 2026, contracted to June 2027 according to Africa Soccer; FotMob and 365Scores also list him at Al-Raed. DOB 30 Dec 1996 matches. That contract ends in about six months.",
+   "sources": [
+    "https://africasoccer.com/al-raed-bring-in-senegal-striker-moussa-kone-on-free-transfer/",
+    "https://www.fotmob.com/players/643672/moussa-kone",
+    "https://www.365scores.com/football/player/moussa-kone-41465"
+   ]
+  },
+  "mukhammad_khakimov": {
+   "verdict": "ok",
+   "note": "Zamin.uz (December 2026) calls him a Bunyodkor defender who signed a first-team contract in early July 2026.",
+   "sources": [
+    "https://zamin.uz/en/sport/230260-europes-hope-after-husanov-transfermarkt-recognizes-bunyodkor-defender.html",
+    "https://ca.soccerway.com/player/khakimov-mukhammad/pIZdxNc5/",
+    "https://starting11.com/fixtures/bunyodkor-vs-xorazm"
+   ]
+  },
+  "naoufel_khacef": {
+   "verdict": "wrong",
+   "club_now": "Al-Ahly Benghazi",
+   "move_date": "2026-10-06",
+   "move_type": "transfer",
+   "contract_until": 2028,
+   "note": "Al-Ahly Benghazi announced him in early October 2026 after activating the release clause (reported 900k EUR to 1m USD) in his CR Belouizdad contract. Later reports link him with a winter return to Algeria (USM Alger, CR Belouizdad), not completed in the sources found.",
+   "sources": [
+    "https://africasoccer.com/khacef-cr-belouizdad-al-ahly-benghazi-transfer/",
+    "https://www.eremnews.com/sports/j2yl6mg",
+    "https://www.ysscores.com/en/news/14062819/noufel-khasaf-leaves-cr-belouizdad-to-join-ahli-benghazi",
+    "https://www.eremnews.com/sports/3yju111",
+    "https://en.wikipedia.org/wiki/Naoufel_Khacef"
+   ]
+  },
+  "nasser_maher": {
+   "verdict": "ok",
+   "note": "Started for Pyramids against National Bank on 14 Dec 2026. Joined from Zamalek in January 2026 on a reported four-and-a-half-year contract.",
+   "sources": [
+    "https://www.youm7.com/7655505",
+    "https://www.maspero.eg/sport/2026/01/22/922701/بيراميدز-يعلن-رسميا-التعاقد-مع-ناصر-ماهر",
+    "https://www.soutalomma.com/Article/1207673/ناصر-ماهر-يوقع-لبيراميدز-4-سنوات-ونصف"
+   ]
+  },
+  "nasser_mansy": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Scored for Zamalek in the CAF Champions League on 16 Oct 2026. On 23 Dec 2026 his contract was reported to end at the end of this season, with no formal renewal talks yet.",
+   "sources": [
+    "https://www.youm7.com/story/2026/10/16/%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86%D8%B3%D9%89-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%86%D8%AF%D9%89/7582404",
+    "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B5%D9%8A%D8%B1-%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86%D8%B3%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%88%D9%85%D9%88%D9%82%D9%81-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF/7665756",
+    "https://www.koraaa90.com/2026/12/nasser-mansi-zamalek.html"
+   ]
+  },
+  "nathan_de_cat": {
+   "verdict": "ok",
+   "club_now": "TSG 1899 Hoffenheim",
+   "contract_until": 2031,
+   "note": "Moved from Anderlecht to Hoffenheim in July 2026 for about EUR 20m; contract to 30 June 2031.",
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/news/nathan-de-cat-joins-hoffenheim-anderlecht-38159",
+    "https://www.rsca.be/en/Nathan-De-Cat"
+   ]
+  },
+  "nelson_cabanillas": {
+   "verdict": "ok",
+   "club_now": "FBC Melgar",
+   "contract_until": 2027,
+   "note": "El Pueblo (6 November 2026) lists him among the Melgar players with a secured future for 2027; signed in December 2024, reported to run to 2027.",
+   "sources": [
+    "https://diarioelpueblo.com.pe/2026/11/06/melgar-rondelli-con-contrato-hasta-el-2028-pero-varios-jugadores-se-iran/",
+    "https://depor.com/noticias/nelson-cabanillas/"
+   ]
+  },
+  "nguyen_cong_phuong_viettel": {
+   "verdict": "wrong",
+   "club_now": "Hai Phong FC",
+   "parent_club": "The Cong-Viettel",
+   "move_date": "2026-06-29",
+   "move_type": "loan",
+   "note": "On loan at Hai Phong FC from The Cong-Viettel for 2026/27 (announced 29 June 2026; Soccerway gives the loan end as 30 June 2027). Came on and scored for Hai Phong against CAHN in V.League round 12 in mid-December 2026.",
+   "sources": [
+    "https://danviet.vn/hai-phong-fc-cong-bo-cung-luc-6-tan-binh-d1439060.html",
+    "https://thethao247.vn/191838-hai-phong-cong-bo-loat-tan-binh-cuc-khung-truoc-vleague-2026-27-d426109.html",
+    "https://us.soccerway.com/player/nguyen-cong-phuong/YiqYFwTd/",
+    "https://tienphong.vn/truc-tiep-cong-an-ha-noi-vs-hai-phong-1-1-h2-vao-cong-phuong-ghi-ban-post1903989.tpo"
+   ]
+  },
+  "nguyen_dinh_bac": {
+   "verdict": "ok",
+   "club_now": "Cong An Ha Noi",
+   "contract_until": 2029,
+   "note": "Assisted the winner for CAHN at Da Nang on 21 December 2026 after returning from injury; VOV reports a contract with CAHN to 2029.",
+   "sources": [
+    "https://vtcnews.vn/clb-cong-an-ha-noi-thang-kich-tinh-da-nang-3-2-quang-hai-do-sieu-pham-ar1058908.html",
+    "https://vov.vn/the-thao/chuyen-nhuong-v-league-clb-cahn-lien-tiep-thong-bao-tin-vui-post1317125.vov"
+   ]
+  },
+  "nguyen_hai_long": {
+   "verdict": "ok",
+   "club_now": "Ha Noi FC",
+   "note": "FotMob lists him at Ha Noi FC with 2026/27 V.League minutes and a next match on 6 December 2026; Wikipedia also shows 2026-27 league appearances for Ha Noi. Vietnamese spelling is Nguyễn Hai Long.",
+   "sources": [
+    "https://www.fotmob.com/players/1162356",
+    "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Hai_Long"
+   ]
+  },
+  "nguyen_quang_hai": {
+   "verdict": "ok",
+   "club_now": "Cong An Ha Noi",
+   "note": "Scored and assisted for CAHN in the 3-2 win at Da Nang on 21 December 2026.",
+   "sources": [
+    "https://vov.vn/the-thao/quang-hai-ghi-sieu-pham-cahn-thang-kich-tinh-da-nang-post1360384.vov",
+    "https://vnexpress.net/quang-hai-ghi-ban-dau-tien-o-v-league-mua-nay-5158628.html"
+   ]
+  },
+  "nguyen_thanh_binh": {
+   "verdict": "ok",
+   "club_now": "The Cong-Viettel",
+   "note": "December 2026 coverage of The Cong-Viettel's depleted squad counts him among their centre-backs, but out long-term injured and not registered for the first phase of the 2026/27 V.League.",
+   "sources": [
+    "https://vtcnews.vn/the-cong-viettel-thieu-quan-bui-tien-dung-chua-het-dau-van-duoc-dien-ten-ar1055391.html",
+    "https://thethao247.vn/461-hlv-popov-bao-tin-soc-the-cong-viettel-mat-gan-nua-doi-hinh-o-cup-chau-a-c1-d436299.html",
+    "https://soha.vn/the-cong-viettel-thieu-quan-bui-tien-dung-chua-het-dau-van-duoc-dien-ten-198261204145330055.htm"
+   ]
+  },
+  "nguyen_tien_linh": {
+   "verdict": "ok",
+   "club_now": "Cong An Ho Chi Minh City",
+   "note": "Tuoi Tre (14 December 2026) reports 2 goals in 10 matches for Cong An TP.HCM in V.League 2026/27.",
+   "sources": [
+    "https://tuoitre.vn/tien-linh.html",
+    "https://vov.vn/the-thao/bang-xep-hang-vua-pha-luoi-v-league-tien-linh-ghi-diem-voi-hlv-kim-sang-sik-post1330654.vov"
+   ]
+  },
+  "nicolas_azambuja": {
+   "verdict": "wrong",
+   "club_now": "Athletico Paranaense",
+   "move_date": "2026-08-19",
+   "move_type": "transfer",
+   "contract_until": 2030,
+   "note": "Athletico Paranaense announced his permanent signing from Danubio on 19 Aug 2026 on a four-year contract. He joined their under-20 squad and scored in the Copa Paraná final. A different player, Benjamín Azambuja, is still at Danubio.",
+   "sources": [
+    "https://www.athletico.com.br/noticia/athletico-paranaense-acerta-a-contratacao-do-atacante-uruguaio-nicolas-azambuja-para-a-categoria-sub-20/",
+    "https://www.gazetaesportiva.com/times/athletico-paranaense/athletico-pr-contrata-nicolas-azambuja-sub-20/",
+    "https://www.umdoisesportes.com.br/athletico/promessa-athletico-convocacao-selecao-sub-20-uruguai/"
+   ]
+  },
+  "nicolas_gimenez": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Scored and was sent off for Al Wasl against Al Jazira in the 2026/27 league (report of 2026-11-09). The club announced a contract extension until 2029.",
+   "sources": [
+    "https://www.alkhaleej.ae/2026-11-09/رياضة/رياضة-الإمارات/الجزيرة-يكسر-عقدة-الوصل-برقم-فريد",
+    "https://www.alwaslsc.ae/en-gb/news-details/AlWas-Extends-Star-Nicolas-Gimenez-Contract-Until-2029"
+   ]
+  },
+  "niko_myroniuk": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "Cavalry's end-of-season release (Dec 2026) lists his 2027 club option as still undecided, with a 31 Dec 2026 deadline; without it his contract ends on that date.",
+   "sources": [
+    "https://www.cplsoccer.com/cavalryfc/news/cavalry-fc-announces-end-of-season-roster-updates-x9955",
+    "https://en.wikipedia.org/wiki/Niko_Myroniuk"
+   ]
+  },
+  "noah_mccann": {
+   "verdict": "ok",
+   "club_now": "Central Coast Mariners",
+   "note": "Central Coast Mariners announced him, formerly of QPR, ahead of the 2026/27 A-League season, and ESPN lists him in the 2026-27 squad. No appearances were found.",
+   "sources": [
+    "https://ccmariners.com.au/?p=328178",
+    "https://aleagues.com.au/?p=360808",
+    "https://www.espn.com/soccer/player/_/id/408757/noah-mccann"
+   ]
+  },
+  "oihan_sancet": {
+   "verdict": "ok",
+   "club_now": "Athletic Club",
+   "note": "Assisted for Athletic in the 2-1 win over Betis reported on 21 December 2026; back in the side after a calf injury in October.",
+   "sources": [
+    "https://www.rotowire.com/soccer/headlines/oihan-sancet-news-provides-equalizing-assist-555029",
+    "https://theanalyst.com/players/1246/oihan-sancet"
+   ]
+  },
+  "oliver_jordan_hagen": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Hammarby player, but ruled out for the rest of the 2026 Allsvenskan season after a rehab setback (4 November 2026). Rosenborg interest is only a rumour. Contract to 31 December 2030.",
+   "sources": [
+    "https://hurbra.se/oliver-jordan-hagen-skada-4-november-2026/",
+    "https://fotbolldirekt.se/?p=426262",
+    "https://www.transferfeed.com/transfers/oliver-jordan-hagen-hammarby-rosenborg/63782538"
+   ]
+  },
+  "oswin_appollis": {
+   "verdict": "ok",
+   "club_now": "Orlando Pirates",
+   "note": "Scored the first goal of the 2026/27 Betway Premiership for Orlando Pirates against Milford; a data page shows 11 appearances in 2026/27.",
+   "sources": [
+    "https://www.flashscore.com/news/soccer-betway-premiership-oswin-appollis-writes-name-into-history-books-on-the-opening-day-of-the-betway-premiership/EyOk4h94/",
+    "https://www.vavel.com/en/data/oswin-reagan-appollis/bio/"
+   ]
+  },
+  "oussama_benbot": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Started in goal for USM Alger v CS Sfaxien in the CAF Confederation Cup (20 Dec 2026). Soccerway lists his contract to 30.06.2027.",
+   "sources": [
+    "https://africasoccer.com/usm-alger-fight-back-to-draw-2-2-with-cs-sfaxien-in-caf-confederation-cup/",
+    "https://uk.soccerway.com/player/benbot-oussama/zJEmW7NM"
+   ]
+  },
+  "oussama_lamlioui": {
+   "verdict": "ok",
+   "note": "Scored a hat-trick for RS Berkane in the 4-1 CAF Champions League win over Colombe on 28 November 2026.",
+   "sources": [
+    "https://www.cafonline.com/caf-champions-league/news/lamlioui-hattrick-guides-rs-berkane-to-huge-totalenergies-caf-champions-league-win-over-colombe-sports/",
+    "https://fr.hespress.com/498420-ldc-de-la-caf-portee-par-un-triple-de-lamlioui-la-rsb-surclasse-la-colombe-sportive.html"
+   ]
+  },
+  "panagiotis_andreou": {
+   "verdict": "ok",
+   "note": "Scored his first league goal of the season in Omonia's 4-0 win over Aris on 20 Dec 2026. A Cypriot report says he has renewed his contract (length not shown) and that clubs abroad are watching him.",
+   "sources": [
+    "https://gipedo.politis.com.cy/omonoia/1087160/ekhtise-tis-vaseis-ghia-korifi-me-mia-parastasi-protathlitismou-i-omonoia-o-anevasmenos-montnor-o-kautos-tankovits-kai-o-apolaustikos-andreoy",
+    "https://sportime.sigmalive.com/mpla-mplas/to-1o-gia-ton-magiko-andreoyand/",
+    "https://protathlima.cyprustimes.com/podosfairo-kyprou/a-katigoria/omonoia/i-topothetisi-tis-omonoias-gia-to-mellon-tou-panagioti-andreou/"
+   ]
+  },
+  "parthib_gogoi": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Listed among the forwards in the Khel Now NorthEast United squad for ISL 2026-27. Contract to 31 May 2027, i.e. about five months left.",
+   "sources": [
+    "https://khelnow.com/football/northeast-united-fc-complete-squad-for-isl-2026-27-season",
+    "https://sportskeeda.com/indian-football/news-parthib-gogoi-signs-new-northeast-united-fc-contract-2027"
+   ]
+  },
+  "patrick_maswanganyi": {
+   "verdict": "ok",
+   "note": "Joined Al-Khaldiya from Orlando Pirates in late August 2026; TimesLIVE still places him there on 2026-11-10.",
+   "sources": [
+    "https://www.timeslive.co.za/sport/soccer/2026-11-10-tito-left-pirates-for-bahrain-not-for-money-but-looking-for-peace-from-criticism/",
+    "https://africasoccer.com/former-orlando-pirates-midfielder-patrick-maswanganyi-unveiled-by-al-khaldiya-sc/"
+   ]
+  },
+  "patrick_schulte": {
+   "verdict": "ok",
+   "club_now": "Columbus Crew",
+   "contract_until": 2027,
+   "note": "Listed among goalkeepers under contract for 2027 in the Crew end-of-2026 roster decisions; deal through 2027 with club option for 2028.",
+   "sources": [
+    "https://www.columbuscrew.com/news/columbus-crew-announce-end-of-2026-roster-decisions",
+    "https://www.columbuscrew.com/news/columbus-crew-sign-patrick-schulte-to-multiyear-contract-extension"
+   ]
+  },
+  "piero_cari": {
+   "verdict": "ok",
+   "club_now": "Alianza Lima",
+   "note": "Back in an Alianza Lima matchday squad on 17 October 2026 after few minutes all year; no loan or exit confirmed. Most sources give his contract as December 2027, one Infobae note says 2028.",
+   "sources": [
+    "https://www.infobae.com/peru/deportes/2026/10/17/piero-cari-retorna-a-una-convocatoria-con-alianza-lima-por-medida-de-pablo-guede-a-disposicion-para-duelo-contra-atletico-grau-por-liga-1-2026/",
+    "https://www.futbolperuano.com/liga-1/noticias/alianza-lima-piero-cari-quedaria-sin-espacio-para-lo-que-resta-del-torneo-clausura-2026-607313"
+   ]
+  },
+  "prince_dube": {
+   "verdict": "wrong",
+   "club_now": "Hardrock FC",
+   "move_date": "2026-07",
+   "move_type": "free",
+   "note": "His Young Africans contract expired on 30 June 2026 and Hardrock FC (Kwekwe, Zimbabwe) unveiled him in early July 2026.",
+   "sources": [
+    "https://www.zimlive.com/hardrock-announce-signing-of-warriors-forward-prince-dube/",
+    "https://thecitizen.co.tz/tanzania/sports/football/prince-dube-bids-emotional-farewell-to-yanga-after-joining-hardrock-fc-5516596",
+    "https://www.heraldonline.co.zw/hardrock-get-their-prince/"
+   ]
+  },
+  "rafael_ratao": {
+   "verdict": "ok",
+   "club_now": "Shanghai Shenhua",
+   "note": "Known in China as 拉唐; hat-trick for Shanghai Shenhua in the 7-1 win over Yunnan Yukun (Oct 2026), 20 league goals in 2026. Signed January 2026 from Bahia on a three-season contract.",
+   "sources": [
+    "https://m.gmw.cn/2026-10/11/content_1304574097.htm",
+    "https://finance.sina.cn/2026-10-19/detail-inivswyw0812116.d.html?vt=4",
+    "https://www.lance.com.br/bahia/bahia-confirma-venda-de-atacante-para-o-futebol-chines.html"
+   ]
+  },
+  "rahim_ali": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Listed among the forwards in the Khel Now Odisha FC squad for ISL 2026-27; ESPN shows 2026-27 ISL appearances. Contract to 31 May 2027, about five months left.",
+   "sources": [
+    "https://khelnow.com/football/indian-football-isl-2026-27-odisha-fc-squad",
+    "https://www.espn.com/soccer/player/_/id/266618",
+    "https://nl.soccerway.com/speler/ali-rahim/WlVzCdUF/transfers"
+   ]
+  },
+  "ranel_young": {
+   "verdict": "ok",
+   "club_now": "Bristol City",
+   "contract_until": 2027,
+   "note": "Bristol City match report of 4 Nov 2026 has him scoring for the U21s (Bristol Manor Farm 0-2 Bristol City U21, his first goal of the season). Contract ends summer 2027.",
+   "sources": [
+    "https://www.bcfc.co.uk/match-reports/report-bristol-manor-farm-0-2-bristol-city-u21/",
+    "https://sports.yahoo.com/articles/winger-young-joins-bristol-city-114247116.html"
+   ]
+  },
+  "raul_rangel": {
+   "verdict": "ok",
+   "note": "Chivas' first-choice goalkeeper through the Apertura 2026, with seven clean sheets in the regular season.",
+   "sources": [
+    "https://www.excelsior.com.mx/deportes/chivas-tala-rangel-es-arquero-con-mas-porterias-cero-apertura-2026",
+    "https://www.excelsior.com.mx/deportes/tala-rangel-rompe-silencio-tras-derrota-chivas-final"
+   ]
+  },
+  "rayan_kolli": {
+   "verdict": "ok",
+   "club_now": "Queens Park Rangers",
+   "note": "FotMob lists 2026/27 Championship appearances for QPR (4 matches, 211 minutes) with fixtures dated October-November 2026; no transfer or loan found.",
+   "sources": [
+    "https://www.fotmob.com/players/1526543/rayan-kolli",
+    "https://www.fotmob.com/players/1526543"
+   ]
+  },
+  "rayane_mahrouz": {
+   "verdict": "ok",
+   "note": "Started for USM Alger v CS Sfaxien in the CAF Confederation Cup (20 Dec 2026).",
+   "sources": [
+    "https://africasoccer.com/usm-alger-fight-back-to-draw-2-2-with-cs-sfaxien-in-caf-confederation-cup/"
+   ]
+  },
+  "rayyan_al_ali": {
+   "verdict": "ok",
+   "note": "Listed as a defender (no. 26) in ESPN's 2026-27 Al-Gharafa squad.",
+   "sources": [
+    "https://www.espn.com/soccer/team/squad/_/id/7129/al-gharafa",
+    "https://en.wikipedia.org/wiki/Rayyan_Al-Ali"
+   ]
+  },
+  "relebohile_mofokeng": {
+   "verdict": "ok",
+   "note": "Provided assists for Union Saint-Gilloise at Lyon on 10 Dec and at KV Mechelen on 13 Dec 2026.",
+   "sources": [
+    "https://www.afrik-foot.com/en-za/former-chiefs-pirates-sundowns-stars-abroad-mofokeng-assists"
+   ]
+  },
+  "renzo_machado": {
+   "verdict": "ok_weak",
+   "note": "Scored for Liverpool in the 2026 Apertura, and a Telenoche team page that covers the autumn 2026 Clausura mentions his return for Liverpool, without a visible date. Sources differ on his contract: October 2028 or December 2026.",
+   "sources": [
+    "https://www.telenoche.com.uy/liverpool-a337",
+    "https://www.montevideo.com.uy/Deportes/Apertura-Liverpool-derroto-1-0-a-Boston-River-en-Florida-y-es-uno-de-los-seis-lideres-uc955403",
+    "https://www.sofascore.com/es/football/player/renzo-machado/1467136",
+    "https://worldfootball.net/player_summary/renzo-machado/"
+   ]
+  },
+  "reshat_ramadani": {
+   "verdict": "wrong",
+   "club_now": "Dynamo Kyiv",
+   "move_date": "2026-06-30",
+   "move_type": "loan ended",
+   "contract_until": 2028,
+   "note": "Dynamo Kyiv player whose Shkendija loan ran only to the end of 2025/26 and ended 30 June 2026. Reports of 22 December 2026 say he has been recovering from knee surgery at the Dynamo base, will not join the winter camp and will probably be loaned out again; contract to summer 2028.",
+   "sources": [
+    "https://dynamo.kiev.ua/uk/news/746822-makedonskoho-lehionera-dynamo-chekaie-cherhova-orenda",
+    "https://sport.ua/uk/news/936617-kendzyorek-vkazav-futbolistu-natsionalnoi-zbirnoi-na-dveri-z-dinamo",
+    "https://fcdynamo.com/en/news/orenda-resata-ramadani-u-skendiyi-prodovzena",
+    "https://us.soccerway.com/player/ramadani-reshat/8xWcNhY2/transfers/"
+   ]
+  },
+  "richard_borja": {
+   "verdict": "ok_weak",
+   "contract_until": 2026,
+   "note": "ESPN and Soccerway list him at Barcelona SC for the 2026 LigaPro season, but no source dated after June 2026 was found. Flashscore and Soccerway give his contract end as 31 December 2026, i.e. within days.",
+   "sources": [
+    "https://espndeportes.espn.com/futbol/jugador/_/id/283990/richard-borja",
+    "https://www.flashscore.es/jugador/borja-richard/4U67cLcf/",
+    "https://es.soccerway.com/jugador/borja-richard/4U67cLcf"
+   ]
+  },
+  "richard_chukwu": {
+   "verdict": "ok",
+   "club_now": "Toronto FC",
+   "contract_until": 2030,
+   "note": "Toronto FC signed him to a Homegrown MLS contract on 16 July 2026 through 2029-30 with an option for 2030-31.",
+   "sources": [
+    "https://www.torontofc.ca/news/toronto-fc-sign-academy-product-richard-chukwu-to-mls-contract",
+    "https://www.tfcrepublic.ca/july-16-toronto-fc-richard-chukwu/"
+   ]
+  },
+  "rodrigo_martinez_nacional": {
+   "verdict": "ok_weak",
+   "note": "Nacional academy winger (born 22 Mar 2008) who played for the first team in the first half of 2026; an undated Uruguay U20 list also shows him at Nacional. No move was found, but no source with a visible date after July 2026 either.",
+   "sources": [
+    "https://www.montevideo.com.uy/Deportes/La-seleccion-sub-20-de-Uruguay-suma-a-una-promesa-argentina-de-Independiente-uc984878",
+    "https://www.montevideo.com.uy/Deportes/Libertadores-Nacional-de-la-mano-de-sus-referentes-vencio-3-1-a-Tolima-en-el-GPC-uc959019",
+    "https://us.soccerway.com/player/martinez-kevin/rREHec6E/"
+   ]
+  },
+  "rodrigo_pachuca": {
+   "verdict": "wrong",
+   "club_now": "Club Tijuana",
+   "parent_club": "Club Puebla",
+   "move_date": "2026-12",
+   "move_type": "loan",
+   "note": "Goes to Tijuana for the Clausura 2027 on a one-year loan with a purchase option; Puebla is reported to have officially confirmed his exit. Played 12 matches (398 minutes) for Puebla in the Apertura 2026.",
+   "sources": [
+    "https://www.elimparcial.com/deporte/2026/12/10/xolos-y-puebla-intercambian-defensas-rumbo-al-clausura-2027/",
+    "https://carlosmartinhuerta.com.mx/rodrigo-pachuca-y-alonso-ramirez-son-bajas-del-club-puebla-de-cara-al-clausura-2027"
+   ]
+  },
+  "rodrigo_pollero": {
+   "verdict": "ok",
+   "note": "Scored for Deportivo Táchira in the Clausura final v Carabobo at the end of November 2026.",
+   "sources": [
+    "https://www.elnacional.com/2026/11/tachira-conquista-el-torneo-clausura-al-vencer-a-carabobo-con-goles-de-pollero-y-sosa/",
+    "https://rnv.gob.ve/deportivo-tachira-vence-2-1-a-carabobo-gana-el-clausura/"
+   ]
+  },
+  "roger_guedes": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Reported on 8 July 2026 to have renewed with Al-Rayyan until 2030.",
+   "sources": [
+    "https://tribunadosertao.com.br/vida-esportiva/2026/07/08/936504-antes-da-abertura-da-janela-de-transferencias-roger-guedes-renova-contrato-com-al-rayyan-ate-2030"
+   ]
+  },
+  "sadriddin_khasanov": {
+   "verdict": "unclear",
+   "club_now": "SC Braga (U23)",
+   "move_date": "2026-07",
+   "note": "He is at Braga (U23) since July 2026, so the club is right; the open point is the deal. Several Uzbek outlets report a one-year loan from Bunyodkor with a EUR 250,000 purchase option, while Zamin and Sofascore show a five-year contract to 2031 and Portuguese reports mention no loan.",
+   "sources": [
+    "https://anhor.uz/ru/news/braga",
+    "https://stadion.uz/uz/news/detail/577098",
+    "https://www.abola.pt/noticias/mercado-oficial-sc-braga-apresenta-promessa-do-uzbequistao-2026070911473824894",
+    "https://www.sofascore.com/football/player/sadriddin-khasanov/1977142",
+    "https://zamin.uz/en/sport/215422-watch-sadriddin-hasanov-s-stunning-goal-for-braga-against-porto.html"
+   ]
+  },
+  "sai_erjiniao": {
+   "verdict": "ok",
+   "club_now": "Beijing Guoan",
+   "contract_until": 2028,
+   "note": "Scored for Beijing Guoan on 2026-07-18 against Liaoning Tieren. Soccerway lists his contract to 2028-12-31.",
+   "sources": [
+    "https://m.gmw.cn/2026-07/18/content_1304534310.htm",
+    "https://jp.soccerway.com/player/serginho/p6EEXObR/transfers"
+   ]
+  },
+  "salah_eddine_bouziani": {
+   "verdict": "ok",
+   "note": "Joined USM Alger from Paradou AC on 13 July 2026; featured in an Africa Soccer 2026-27 preview as a USM Alger player.",
+   "sources": [
+    "https://africasoccer.com/?p=563041",
+    "https://africasoccer.com/?p=611302"
+   ]
+  },
+  "salah_mohsen": {
+   "verdict": "ok",
+   "note": "Second in the 2026/27 league scoring chart with 6 goals for Al Masry before round 11 (14 Dec 2026).",
+   "sources": [
+    "https://www.masrawy.com/sports/sports_news/details/2026/12/14/3093752",
+    "https://menafn.com/arabic/1112151600/صلاح-محسن-يطارد-محمود-ممدوح-في-سباق-الحذاء-الذهبي-بالدوري"
+   ]
+  },
+  "sami_keshavarz": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "LEAVING: still under contract only until 31 Dec 2026. Pacific FC declined his 2027 option in its mid-December 2026 end-of-season roster update (listed as a departure on 11 Dec), so he becomes a free agent on 1 January 2027. No new club found.",
+   "sources": [
+    "https://northerntribune.ca/pacific-end-of-season-roster-2026/",
+    "https://www.oursportscentral.com/services/releases/pacific-fc-announces-end-of-season-roster-update/n-6429663",
+    "https://cplcontracts.ca/clubs/pacific",
+    "https://ca.soccerway.com/player/keshavarz-sami/ETXSG9v3"
+   ]
+  },
+  "santiago_paz": {
+   "verdict": "unclear",
+   "note": "Always Ready announced him on 2026-01-01, but La Razón (2026-01-15) reported that the deal fell through and that he would play for neither Always Ready nor GV San José in 2026. Soccerway, Flashscore and ESPN still list him at Always Ready (Soccerway dates the transfer 2026-02-01), while worldfootball.net lists him at ABB from 08/2026 to 12/2026.",
+   "sources": [
+    "https://larazon.bo/marcas/2026/01/15/el-arquero-paz-con-futuro-incierto-descarto-a-always-y-gv-san-jose/",
+    "https://futbol.unitel.bo/futbol/tras-haber-sido-anunciado-en-always-hermano-del-presidente-paz-renueva-con-gv-san-jose-CE18942404",
+    "https://www.worldfootball.net/person/pe1424123/santiago-paz/",
+    "https://us.soccerway.com/player/paz-santiago/thgsG57j/transfers"
+   ]
+  },
+  "sardorbek_bakhromov": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Started for Nasaf in the 2-1 win over Sogdiana on 2026-10-24; contract until 31 December 2027 per Soccerway.",
+   "sources": [
+    "https://daryo.uz/2026/10/24/superliga-nasaf-oz-maydonida-sogdiyonadan-ustun-keldi/",
+    "https://www.soccerway.com/player/bakhromov-sardorbek/hruZmL0f/transfers"
+   ]
+  },
+  "sayan_banerjee": {
+   "verdict": "ok",
+   "note": "Joined from East Bengal in June 2026 and is listed in the Khel Now Mohun Bagan squad for ISL 2026-27.",
+   "sources": [
+    "https://khelnow.com/football/indian-football-isl-2026-27-mohun-bagan-squad",
+    "https://khelnow.com/football/indian-football-sayan-banerjee-east-bengal-to-mohun-bagan-transfer-202606"
+   ]
+  },
+  "sayed_abu_farchi": {
+   "verdict": "ok",
+   "club_now": "Colorado Rapids",
+   "contract_until": 2030,
+   "note": "Colorado Rapids announced his signing from Maccabi Tel Aviv (1 Sep 2026) through 2029-30 with an option for 2030-31.",
+   "sources": [
+    "https://www.coloradorapids.com/news/colorado-rapids-acquire-forward-sayed-abu-farkhi-from-maccabi-tel-aviv",
+    "https://burgundywave.com/2026/09/01/sayed-abu-farkhi-signs-for-colorado-rapids/"
+   ]
+  },
+  "sebastian_acuna": {
+   "verdict": "ok",
+   "note": "Scored for Saprissa on 16 Oct 2026, had a knee sprain in late October and was available again in November 2026. Signed a four-year deal in December 2024.",
+   "sources": [
+    "https://www.nacion.com/puro-deporte/vea-los-goles-de-saprissa-que-le-dan-ventaja-ante/BYBCO2BTD5GKXBLHTGVVVW2MKM/story/",
+    "https://www.teletica.com/deportivo-saprissa/saprissa-recupera-a-figura-para-defender-liderato_421462",
+    "https://www.diarioextra.com/noticia/saprissa-recupera-a-figura-para-la-recta-final-del-torneo/"
+   ]
+  },
+  "shaheen_abdalla": {
+   "verdict": "ok",
+   "note": "Also listed as Shahin Abdulrahman. FotMob shows only 1 match and 11 minutes for Sharjah in the 2026/27 Pro League, with the next match on 2026-11-15.",
+   "sources": [
+    "https://www.fotmob.com/players/576030/shaheen-abdalla",
+    "https://www.flashscore.co.kr/player/shaheen-abdalla-abdelrahman/O0Im5PjC/"
+   ]
+  },
+  "soufiane_rahimi": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "Reported on 2026-09-15 as Al Ain's record scorer in Asia. Muscle injury in late October 2026; an undated Emarat Al Youm report says he was in the last stage of rehabilitation after about 50 days out. Contract until 2028 per Soccerway.",
+   "sources": [
+    "https://www.emaratalyoum.com/sports/local/2026-09-15-1.2083164",
+    "https://www.emaratalyoum.com/sports/local/2026-10-28-1.2096830",
+    "https://www.emaratalyoum.com/sports/local/QZAP5JQ6DRMSXMFYCABHYBMS4M/",
+    "https://uk.soccerway.com/player/rahimi-soufiane/OYfFre1D/transfers"
+   ]
+  },
+  "stanley_nwabali": {
+   "verdict": "wrong",
+   "club_now": "Chippa United",
+   "move_date": "2026-07-12",
+   "move_type": "free",
+   "note": "Our record has no club. Chippa United announced his return on 12 July 2026, and he played in their 2026/27 league opener.",
+   "sources": [
+    "https://www.channelstv.com/2026/07/12/super-eagles-goalkeeper-nwabali-returns-to-chippa-united-five-months-after-exit/",
+    "https://www.timeslive.co.za/sport/soccer/2026-08-11-nwabalis-leadership-key-as-chippa-integrate-eight-new-signings/",
+    "https://www.idiskitimes.co.za/transfer-centre/official-chippa-announce-major-signing/"
+   ]
+  },
+  "stefan_bukinac": {
+   "verdict": "ok",
+   "note": "FotMob lists him at Young Boys with a next match on 20 December 2026 against Servette, and Wikipedia shows 2026-27 league appearances. Contract end conflicts: Wikipedia says a four-and-a-half-year deal from February 2026 (to 2030), Soccerway says June 2027.",
+   "sources": [
+    "https://www.fotmob.com/players/1515182",
+    "https://en.wikipedia.org/wiki/Stefan_Bukinac"
+   ]
+  },
+  "suhail_al_noobi": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Flashscore lists him at Baniyas with 2026/27 league appearances (5 to 9 depending on the snapshot) and a contract until 30 June 2029.",
+   "sources": [
+    "https://www.flashscore.com/player/al-noobi-suhail/67RLNUjl/",
+    "https://www.flashscore.co.kr/player/al-noobi-suhail/67RLNUjl/"
+   ]
+  },
+  "supachai_chaided": {
+   "verdict": "ok",
+   "club_now": "Buriram United",
+   "contract_until": 2027,
+   "note": "FotMob shows 334 minutes and 2 goals for Buriram United in the 2026/27 Thai League, and gives his contract to 2027-06-30 (some older versions show 2026).",
+   "sources": [
+    "https://www.fotmob.com/players/922594"
+   ]
+  },
+  "suphanat_mueanta": {
+   "verdict": "ok",
+   "contract_until": 2030,
+   "note": "Permanent signing from Buriram United announced in late June 2026 with a contract to 2030; assisted for Omiya in the J2 League in August 2026.",
+   "sources": [
+    "https://en.thairath.co.th/sport/thaifootball/2942070",
+    "https://en.thairath.co.th/sport/eurofootball/2954540",
+    "https://www.jleague.jp/club/omiya/player/detail/1618534/"
+   ]
+  },
+  "suresh_singh_wangjam": {
+   "verdict": "ok",
+   "note": "Named in the Khel Now 2026-27 Bengaluru FC squad and in its October 2026 players-to-watch preview.",
+   "sources": [
+    "https://khelnow.com/football/indian-football-isl-bengaluru-fc-squad",
+    "https://khelnow.com/football/indian-football-isl-2026-27-bengaluru-fc-players-to-watch-out-for"
+   ]
+  },
+  "sydney_lokale": {
+   "verdict": "unclear",
+   "note": "Citizen Digital (2025-07-25) names him among the players leaving AFC Leopards, after season-ending knee surgery in April 2025. No second source confirms the exit, no new club was found, and no 2026 source places him at AFC Leopards.",
+   "sources": [
+    "https://citizen.digital/article/miheso-bids-emotional-farewell-as-leopards-begin-squad-overhaul-n366909",
+    "https://www.michezoafrika.com/news/major-overhaul-looms-at-afc-leopards-ahead-of-new-season/30509",
+    "https://peopledaily.digital/sports/leopards-sydney-lokale-out-for-remainder-of-season/amp"
+   ]
+  },
+  "tawfik_bentayeb": {
+   "verdict": "ok",
+   "note": "Anderlecht announced him in August 2026 and he scored for them in September and October 2026. The club says four-year contract; one outlet says it runs until 2031.",
+   "sources": [
+    "https://www.rsca.be/en/tawfik-bentayeb",
+    "https://fr.allafrica.com/stories/202610130657.html",
+    "https://en.le360.ma/sports/tawfik-bentayeb-joins-anderlecht-until-2031_ML6NLGTKVVBMZKCYNMKOYRXWS4/"
+   ]
+  },
+  "tayo_singerr": {
+   "verdict": "wrong",
+   "club_now": "AFC Totton",
+   "parent_club": "Portsmouth",
+   "move_date": "2026-09-08",
+   "move_type": "loan",
+   "note": "AFC Totton officially announced him on a season-long loan from Portsmouth; Soccerway dates it 8 Sep 2026, running to 31 May 2027.",
+   "sources": [
+    "https://afctotton.com/news/welcome-tayo-singerr-stags",
+    "https://us.soccerway.com/player/singerr-olutayo/OzuTXOdL/transfers/"
+   ]
+  },
+  "thabo_moloisane": {
+   "verdict": "ok",
+   "club_now": "Kaizer Chiefs",
+   "note": "Joined Kaizer Chiefs on a free from Stellenbosch, announced 18 June 2026 as first signing for 2026/27; also in the Flashscore list of confirmed 2026/27 moves.",
+   "sources": [
+    "https://kaizerchiefs.com/club/chiefs-welcome-moloisane-naturena",
+    "https://www.flashscore.com/news/soccer-betway-premiership-all-the-confirmed-transfer-moves-in-the-betway-premiership-ahead-of-the-new-2026-27-season/lMnkFyDi/"
+   ]
+  },
+  "thitipat_ekarunpong": {
+   "verdict": "unclear",
+   "note": "Sources conflict on 2026/27. Soccerway and FotMob show the Nakhon Pathom loan ending 2026-06-30 with a return to BG Pathum United, which may be automatic entries. Wikipedia's 2026-27 BG Pathum page (as of 2026-08-08) appears to list him as loaned out, and a Ballthai article on Nakhon Pathom's 2026/27 renewals may include him. Nakhon Pathom plays in Thai League 2, not Thai League 1.",
+   "sources": [
+    "https://www.fotmob.com/players/1544583/thitipat-ekarunpong",
+    "https://us.soccerway.com/player/ekarunpong-thitipat/IHtZJ0yT/transfers",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_BG_Pathum_United_F.C._season",
+    "https://www.ballthai.com/%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%9B%E0%B8%90%E0%B8%A1-%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2-16-%E0%B9%81%E0%B8%82%E0%B9%89%E0%B8%87-%E0%B8%A5%E0%B8%B8%E0%B8%A2-%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81-2-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2026-27/"
+   ]
+  },
+  "tommaso_berti": {
+   "verdict": "wrong",
+   "club_now": "US Cremonese",
+   "move_date": "2026-06-26",
+   "move_type": "transfer",
+   "note": "Joined Cremonese from Cesena on a permanent transfer on 2026-06-26, and Cesena published a farewell. He has since played and scored for Cremonese in 2026/27.",
+   "sources": [
+    "https://www.tuttomercatoweb.com/serie-b/cremonese-colpo-berti-centrocampo-arriva-definitivo-cesena-2247815",
+    "https://www.tuttomercatoweb.com/serie-b/cesena-addio-berti-proprieta-restera-famiglia-2247826",
+    "https://www.tuttomercatoweb.com/serie-a/cremonese-berti-2-0-como-siamo-squadra-compagni-fortissimi-2299920"
+   ]
+  },
+  "tyler_adams": {
+   "verdict": "ok",
+   "note": "FotMob shows him playing for Bournemouth in the 2026-27 Premier League and Europa League in October 2026; ESPN shows a Europa League goal at Sparta Praha on 5 November 2026.",
+   "sources": [
+    "https://www.fotmob.com/ko/players/729769",
+    "https://theanalyst.com/football/player/sc-200785/tyler-adams",
+    "https://global.espn.com/football/player/_/id/222776/tyler-adams"
+   ]
+  },
+  "umidjan_yusup": {
+   "verdict": "ok",
+   "club_now": "Shanghai Port",
+   "note": "吾米提江 is mentioned among Shanghai Port's China internationals in a 2026-12-14 Sina article, which reports no departure. He joined from Wuhan Three Towns in early 2025.",
+   "sources": [
+    "https://sports.sina.cn/china/2026-12-14/detail-inkeannr4667927.d.html?vt=4",
+    "https://jp.soccerway.com/player/umutjan/pUProZbH"
+   ]
+  },
+  "umut_erdem": {
+   "verdict": "ok",
+   "contract_until": 2029,
+   "note": "Rizespor announced his permanent signing from Galatasaray on a three-year contract on 13 August 2026.",
+   "sources": [
+    "https://www.gzt.com/spor/galatasarayin-genc-yildizi-super-lig-ekibine-transfer-oldu-resmi-aciklama-yapildi-super-lig-transfer-haberleri-4251000",
+    "https://www.flashscore.com.tr/oyuncu/erdem-umut/SvAPJoO8/transferler/"
+   ]
+  },
+  "victor_bertomeu": {
+   "verdict": "wrong",
+   "club_now": "Þór Akureyri",
+   "move_date": "2026-07-25",
+   "move_type": "transfer",
+   "note": "Left Kerala Blasters and joined Icelandic top-flight club Þór Akureyri; AiScore dates the move 25 July 2026, and Diari de Tarragona reported his presentation there. He is not in the Kerala Blasters 2026-27 squad reports. DOB 19 Oct 1992 matches.",
+   "sources": [
+    "https://www.diaridetarragona.com/deportes/nastic/267462/ex-nastic-pobla-victor-bertomeu-emprende-nueva-aventura-islandia.html",
+    "https://m.aiscore.com/en/player-/jr7owide2pueq0e",
+    "https://www.livesport.com/player/bertomeu-m/ppjYj2C9/",
+    "https://en.wikipedia.org/wiki/V%C3%ADctor_Bertomeu"
+   ]
+  },
+  "vikram_partap_singh": {
+   "verdict": "ok",
+   "note": "Extended his contract in summer 2026 (new end date not stated in the sources found, so our 2026 end date is outdated) and is a forward in the Mumbai City 2026-27 squad.",
+   "sources": [
+    "https://khelnow.com/football/indian-football-mumbai-city-fc-isl-2026-27-complete-squad",
+    "https://khelnow.com/football/indian-football-isl-2026-27-transfer-completed",
+    "https://khelnow.com/football/indian-football-isl-26-27-mumbai-city-players-to-watch"
+   ]
+  },
+  "vinni_triboulet": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Joined Meizhou Hakka on 4 Feb 2026 on a deal to the end of 2027 and scored against Changchun Yatai on 5 July 2026; nothing later naming him was found. Meizhou were relegated from China League One on 24 Oct 2026.",
+   "sources": [
+    "https://c.m.163.com/news/a/L13SAJRI0549BAP0.html",
+    "https://africasoccer.com/vinni-triboulet-french-centre-forward-linked-with-move-to-chinas-mz-hakka/",
+    "https://sports.sina.cn/2026-11-08/detail-inixzxsq3478212.d.html"
+   ]
+  },
+  "vladimir_nazarov": {
+   "verdict": "ok",
+   "contract_until": 2026,
+   "note": "ESPN lists 6 starts for Pakhtakor in the 2026-27 AFC Champions League Elite, most recently the 3-2 win over Tractor on 7 December. Soccerway gives a contract end of 31 December 2026; no renewal was found.",
+   "sources": [
+    "https://global.espn.com/football/player/_/id/384266/vladimir-nazarov",
+    "https://ca.soccerway.com/player/nazarov-vladimir/b1q8nWcN"
+   ]
+  },
+  "waliu_ojetoye": {
+   "verdict": "wrong",
+   "club_now": "MFK Vítkovice",
+   "move_date": "2026-07-25",
+   "move_type": "transfer",
+   "note": "Moved from Vlasim to MFK Vitkovice on 25 July 2026 (Africasoccer report citing the club, and Flashscore transfer record). An official club page was not seen, and the division Vitkovice play in was not confirmed.",
+   "sources": [
+    "https://africasoccer.com/?p=571860",
+    "https://www.flashscore.nl/speler/ojetoye-waliu/OMwi4fNo/transfers/",
+    "https://en.wikipedia.org/wiki/Waliu_Ojetoye"
+   ]
+  },
+  "wandile_dube": {
+   "verdict": "ok",
+   "club_now": "Mamelodi Sundowns",
+   "note": "Signed from AmaZulu on deadline day in September 2026 (reported initial three-year deal); named in the December 2026 Intercontinental Cup squad.",
+   "sources": [
+    "https://africasoccer.com/mamelodi-sundowns-complete-deadline-day-signing-of-amazulu-defender-wandile-dube/",
+    "https://africasoccer.com/mamelodi-sundowns-name-26-player-squad-for-fifa-intercontinental-cup/"
+   ]
+  },
+  "wang_kang_wuhan": {
+   "verdict": "ok",
+   "club_now": "Wuhan Three Towns",
+   "contract_until": 2028,
+   "note": "王康 (No. 37) started for Wuhan Three Towns on 2026-06-27 and is in a squad overview dated 2026-07-17. Baidu Baike gives his contract to end of 2028 and calls him a full-back, so \"contract running down\" looks wrong. The club was relegated from the CSL in October 2026.",
+   "sources": [
+    "https://zhuanlan.zhihu.com/p/2061343016397414501",
+    "https://www.qiumiwu.com/news/1966988523621",
+    "https://wapbaike.baidu.com/item/%E7%8E%8B%E5%BA%B7/62977448",
+    "https://www.news.cn/sports/20261026/11a6986c4b08496db5fee9ccf75c8349/c.html"
+   ]
+  },
+  "wang_yudong": {
+   "verdict": "ok",
+   "club_now": "Zhejiang FC",
+   "note": "王钰栋 was still a Zhejiang FC player in December 2026 reports. Media link him with FC Midtjylland (Denmark) for the January 2027 window. Neither club has announced anything.",
+   "sources": [
+    "https://sports.sina.cn/2026-12-08/detail-inkcktpu6132339.d.html",
+    "https://sports.sina.cn/2026-12-09/detail-inkcpxzh6830069.d.html"
+   ]
+  },
+  "wilder_viera": {
+   "verdict": "wrong",
+   "club_now": "Instituto (Córdoba)",
+   "move_date": "2026-07",
+   "move_type": "free",
+   "contract_until": 2027,
+   "note": "Left Cerro Porteno in late July 2026 and joined Instituto on a free, contract until the end of 2027. Win Sports says he has not played a minute there and that Junior (Colombia) are interested for 2027.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wilder_Viera",
+    "https://www.livesoccertv.com/player/w-viera/427943/",
+    "https://www.winsports.co/futbol-colombiano/noticias/junior-estaria-interesado-en-un-volante-del-exterior-486857"
+   ]
+  },
+  "willy_onana": {
+   "verdict": "wrong",
+   "move_date": "2026-08",
+   "move_type": "released",
+   "note": "CS Sfaxien and Onana ended his contract by mutual agreement (reported August 2026) after one season, 20 matches and 2 goals; he gave up part of his unpaid wages. Free agent at that point; no later club was found.",
+   "sources": [
+    "https://www.kawarji.com/actu-101944-club-sfaxien-willy-onana-quitte-le-club-a-l-amiable.html",
+    "https://www.mosaiquefm.net/mobile/fr/football/1526910/willy-onana-quitte-le-css",
+    "https://africafoot.com/le-cs-sfaxien-se-separe-de-willy-essomba-onana-apres-une-saison/",
+    "https://237foot.com/le-cs-sfaxien-resilie-le-contrat-de-willy-onana/"
+   ]
+  },
+  "yadaly_diaby": {
+   "verdict": "wrong",
+   "club_now": "Vancouver Whitecaps FC",
+   "move_date": "2026-09-01",
+   "move_type": "transfer",
+   "contract_until": 2030,
+   "note": "Vancouver Whitecaps announced on 2026-09-01 that they had acquired him by transfer from Grenoble. Contract runs through the 2029-30 season, with a club option for 2030-31.",
+   "sources": [
+    "https://www.whitecapsfc.com/news/vwfc-acquire-yadaly-diaby",
+    "https://www.mlssoccer.com/news/vancouver-whitecaps-acquire-guinean-forward-yadaly-diaby",
+    "https://www.whitecapsfc.com/news/diaby-guinea-november-2026"
+   ]
+  },
+  "yahia_mtiri": {
+   "verdict": "ok_weak",
+   "note": "Was on loan at JS Kairouan from 30 Jan to 30 June 2026 and then listed as returned. A stats profile dated 14 Dec 2026 has him in the Club Africain squad, but no dated news or 2026/27 line-up naming him was found.",
+   "sources": [
+    "https://africatopsports.com/clubs-du-monde/joueurs/yahia-mtiri-2472109/",
+    "https://ca.soccerway.com/player/mtiri-yahia/23ubxdO7/transfers"
+   ]
+  },
+  "yahya_al_ghassani": {
+   "verdict": "wrong",
+   "club_now": "Sharjah FC",
+   "parent_club": "Shabab Al Ahli",
+   "move_date": "2026-09",
+   "move_type": "loan",
+   "note": "Joined Sharjah on a one-year loan from Shabab Al Ahli; debut against Dhaid in the Pro Cup reported on 2026-10-03. Wikipedia also lists a loan; starting11.com calls it a permanent deal.",
+   "sources": [
+    "https://www.emaratalyoum.com/sports/local/2026-10-03-1.2088842",
+    "https://en.wikipedia.org/wiki/Yahya_Al-Ghassani",
+    "https://starting11.com/player/yahya-al-ghassani"
+   ]
+  },
+  "yan_junling": {
+   "verdict": "ok",
+   "club_now": "Shanghai Port",
+   "note": "颜骏凌 started in goal for Shanghai Port in round 29 of the 2026 CSL (3-1 v Tianjin, late October 2026). No contract news found.",
+   "sources": [
+    "https://sports.sina.cn/2026-10-30/detail-iniwyncy2352764.d.html?vt=4"
+   ]
+  },
+  "yasser_ibrahim": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "Played for Al Ahly in league round 4 in September 2026, when he tore an ankle ligament; an October 2026 report said he had recovered but was likely to leave in January or at the end of the season. FotMob gives a contract end of 30 June 2027.",
+   "sources": [
+    "https://m.akhbarelyom.com/news/newdetails/4875753/1/إصابة-ياسر-إبراهيم-بالتواء-في-الكاحل",
+    "https://m.akhbarelyom.com/news/newdetails/4897575/1/أضا-يكشف-موقف-نجم-الأهلي-من-التجديد",
+    "https://www.fotmob.com/players/533403"
+   ]
+  },
+  "yassine_meriah": {
+   "verdict": "wrong",
+   "move_date": "2026-09-26",
+   "move_type": "retired",
+   "note": "Signed for Club Africain on 1 July 2026 (two seasons) but announced his retirement on 26 September 2026 because of persistent knee problems.",
+   "sources": [
+    "https://www.lapresse.tn/2026/09/26/football-yassine-meriah-annonce-sa-retraite/",
+    "https://foot-africa.com/actualites/tunisie-yassine-meriah-prend-sa-retraite-a-seulement-33-ans-1367180/",
+    "https://fr.allafrica.com/stories/202609260174.html"
+   ]
+  },
+  "yazan_mohamed": {
+   "verdict": "ok",
+   "note": "Squad page dated 14 Dec 2026 lists him as an Al-Duhail forward (no. 76).",
+   "sources": [
+    "https://africatopsports.com/clubs-du-monde/joueurs/yazan-mohamed-1843623/",
+    "https://us.soccerway.com/player/yazan-mohamed/zgoGIism"
+   ]
+  },
+  "youcef_belaili": {
+   "verdict": "ok",
+   "contract_until": 2027,
+   "note": "After the renewal talks broke down in July 2026 he agreed a new one-season deal in early August; La Presse (9 Dec 2026) calls him an Esperance player. An earlier report of an agreement with MC Alger (23 July 2026) was superseded. Contract reported to run to June 2027.",
+   "sources": [
+    "https://www.lapresse.tn/2026/12/09/youcef-belaili-se-rapproche-dun-retour-en-selection-algerienne/",
+    "https://foot-africa.com/actualites/en-attendant-lannonce-officielle-belaili-prolonge-son-contrat-avec-les-de-tunis-1309723/",
+    "https://africatopsports.com/clubs-du-monde/joueurs/youcef-belaili-535523/"
+   ]
+  },
+  "youssef_becha": {
+   "verdict": "wrong",
+   "club_now": "Espérance de Tunis",
+   "move_date": "2026-07-03",
+   "move_type": "free",
+   "note": "Esperance officially announced his signing on 3 July 2026 on a three-season deal after his CS Sfaxien contract ended.",
+   "sources": [
+    "https://www.lapresse.tn/?p=4344657",
+    "https://www.ysscores.com/en/news/13996221/official-esperance-signs-youssef-bacha-on-three-year-deal",
+    "https://africasoccer.com/youssef-becha-esperance-complete-signing-of-cs-sfaxien-winger-in-ligue-1-move/"
+   ]
+  },
+  "youssef_ezzejjari": {
+   "verdict": "wrong",
+   "club_now": "Al Hamriyah",
+   "move_date": "2026-07-13",
+   "move_type": "free",
+   "note": "Left East Bengal and joined UAE second-tier club Al Hamriyah as a free agent in July 2026 (Soccerway dates it 13 July 2026; Wikipedia lists the club, No. 99). Africa Soccer had reported the link beforehand.",
+   "sources": [
+    "https://us.soccerway.com/player/ezzejjari-youssef/04KeXRnS/transfers/",
+    "https://en.wikipedia.org/wiki/Youssef_Ezzejjari",
+    "https://africasoccer.com/?p=562420"
+   ]
+  },
+  "yuki_ohashi": {
+   "verdict": "ok",
+   "club_now": "Blackburn Rovers",
+   "contract_until": 2027,
+   "note": "Flashscore shows 10 appearances for Blackburn in 2026/27; contract to 30 June 2027 per Soccerway, no move found.",
+   "sources": [
+    "https://www.flashscore.com.ng/player/ohashi-yuki/E7PkSirF/",
+    "https://www.soccerway.com/player/ohashi-yuki/E7PkSirF/transfers"
+   ]
+  },
+  "zakari_musah": {
+   "verdict": "ok",
+   "club_now": "FC Samartex",
+   "note": "A 2026/27 Ghana Premier League match report (Berekum Chelsea 0-0 Samartex, October 2026) credits the Samartex goalkeeper, printed as Musah Zakaria, with an important save.",
+   "sources": [
+    "https://www.myjoyonline.com/gpl-2026-27-berekum-chelsea-held-to-goalless-draw-by-fc-samartex/",
+    "https://ca.soccerway.com/player/zakari-musah/v7qri93k"
+   ]
+  },
+  "zayed_sultan": {
+   "verdict": "ok",
+   "contract_until": 2028,
+   "note": "FotMob lists 5 starts and 422 minutes for Al Nasr (Dubai) in the 2026/27 Pro League, including the match of 2026-08-21; contract July 2025 to June 2028.",
+   "sources": [
+    "https://www.fotmob.com/players/1138102/zayed-sultan",
+    "https://www.fotmob.com/teams/102123/squad/al-nasr-sc"
+   ]
+  },
+  "zhang_yuning": {
+   "verdict": "ok",
+   "club_now": "Beijing Guoan",
+   "contract_until": 2028,
+   "note": "Still at Beijing Guoan (winning goal on 2026-11-08; 15 goals in 2026). December 2026 media reports say he may leave in the winter window (Zhejiang, Shandong Taishan, Shanghai Shenhua mentioned), but nothing is official; contract reported to end of 2028.",
+   "sources": [
+    "https://m.gmw.cn/2026-11/08/content_1304583912.htm",
+    "https://sports.sina.cn/china/2026-12-10/detail-inkcrfup3725674.d.html"
+   ]
+  },
+  "zsombor_gruber": {
+   "verdict": "wrong",
+   "club_now": "RAAL La Louvière",
+   "move_date": "2026-08-14",
+   "move_type": "transfer",
+   "note": "Left Ferencvaros for RAAL La Louviere in mid-August 2026 on a three-year deal with a one-year option; scored his first Belgian league goal at Lommel (DH, 20 Dec 2026).",
+   "sources": [
+    "https://infostart.hu/sport/2026/08/14/tavozik-a-fradi-magyar-valogatott-tamadoja",
+    "https://www.voetbalkrant.com/nieuws/2026-08-14/officieel-la-louviere-stelt-vijftiende-aanwinst-voor",
+    "https://www.dhnet.be/sports/football/division-1a/raal-la-louviere/2026/12/20/enfin-buteur-en-jupiler-pro-league-zsombor-gruber-sest-montre-decisif-pour-la-raal-a-lommel-jetais-un-peu-frustre-jusque-la-VJHHYEIZ6ZAA3DTBJHYJ4O74F4/"
+   ]
+  }
+ }
+}

@@ -3,14 +3,18 @@
   "name": "Eryc Castillo",
   "age": 31,
   "date_of_birth": "1995-02-05",
-  "nationality": ["PER"],
+  "nationality": [
+    "ECU"
+  ],
   "position": "LW",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Alianza Lima",
   "current_club_league": "Liga 1 Peru",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,15 @@
     "https://libero.pe/futbol-peruano/liga-1/2026/08/04/eryc-castillo-como-lider-asi-va-tabla-de-maximos-goleadores-de-liga-1-2026-292384",
     "https://depor.com/futbol-peruano/descentralizado/tabla-goleadores-liga-1-2026-maximos-anotadores-estadisticas-numeros-con-eryc-castillo-facundo-callejo-alejandro-hohberg-fotos-noticia/",
     "https://en.wikipedia.org/wiki/2026_Liga_1_(Peru)",
-    "https://en.wikipedia.org/wiki/2025_Club_Alianza_Lima_season"
+    "https://en.wikipedia.org/wiki/2025_Club_Alianza_Lima_season",
+    "https://libero.pe/futbol-peruano/alianza-lima/2026/12/20/alianza-lima-hizo-oficial-renovacion-de-eryc-castillo-potente-mensaje-algunos-se-ilusionan-1678680",
+    "https://www.vistazo.com/deportes/2026-12-21-eryc-castillo-renovo-alianza-lima-OE11377229",
+    "https://www.infobae.com/america/agencias/2026/12/21/el-ecuatoriano-eryc-castillo-renueva-por-tres-anos-con-alianza-lima-hasta-2029/",
+    "https://www.primicias.ec/deportes/futbol/eryc-castillo-renueva-contrato-alianza-lima-temporada2029-139918/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Peruvian left winger for Alianza Lima, top scorer of the 2026 Liga 1 (Peru) season with 17 goals; sometimes listed 'Erick'/'Eryc' Castillo interchangeably across Peruvian outlets, treated as the same player. Above the pilot's 18-27 target age band but a strong, well-documented current-season story used to deepen an under-represented league. Apps/starts/minutes, market value, contract and wages not publicly available -> null."
+    "notes": "Peruvian left winger for Alianza Lima, top scorer of the 2026 Liga 1 (Peru) season with 17 goals; sometimes listed 'Erick'/'Eryc' Castillo interchangeably across Peruvian outlets, treated as the same player. Above the pilot's 18-27 target age band but a strong, well-documented current-season story used to deepen an under-represented league. Apps/starts/minutes, market value, contract and wages not publicly available -> null. CLUB CHECK 2026-12-24: contract_until None -> 2029; nationality ['PER'] -> ['ECU']. nationality was PER; every source found (EFE, Primicias, El Universo, Infobae) calls him Ecuadorian and none mentions Peruvian citizenship."
   }
 }

@@ -3,9 +3,13 @@
   "name": "Sadriddin Khasanov",
   "age": 18,
   "date_of_birth": "2008-05-21",
-  "nationality": ["UZB"],
+  "nationality": [
+    "UZB"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Braga (U23 squad)",
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,15 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Sadriddin_Khasanov",
     "https://www.espn.com/soccer/player/_/id/403990/sadriddin-khasanov",
-    "https://www.sofascore.com/football/player/sadriddin-khasanov/1977142"
+    "https://www.sofascore.com/football/player/sadriddin-khasanov/1977142",
+    "https://anhor.uz/ru/news/braga",
+    "https://stadion.uz/uz/news/detail/577098",
+    "https://www.abola.pt/noticias/mercado-oficial-sc-braga-apresenta-promessa-do-uzbequistao-2026070911473824894",
+    "https://zamin.uz/en/sport/215422-watch-sadriddin-hasanov-s-stunning-goal-for-braga-against-porto.html"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Made senior debut for Bunyodkor on 6 March 2026 (sub vs Dynamo Samarkand) in the 2026 Uzbekistan Football Championship, playing 6 league matches and 1 Uzbekistan Cup match before signing with Portuguese Primeira Liga club Braga on 9 July 2026, assigned to their U23 squad. DOB given as 21 May 2008 by ESPN/Wikipedia snippets (one worldfootball.net link suggested 2007, but the majority and most specific sources say 2008, so 2008 was used and the discrepancy is flagged here rather than silently resolved). Goals/assists/minutes at Bunyodkor and any Braga U23 stats not found in snippets -> null. Contract length, market value, foot, height unverified -> null. Real, verifiable transfer story (domestic Uzbekistan Super League debutant fast-tracked to a European top-division club's U23 setup) makes this an especially concrete transfer-pipeline example despite thin statistical coverage."
+    "notes": "Made senior debut for Bunyodkor on 6 March 2026 (sub vs Dynamo Samarkand) in the 2026 Uzbekistan Football Championship, playing 6 league matches and 1 Uzbekistan Cup match before signing with Portuguese Primeira Liga club Braga on 9 July 2026, assigned to their U23 squad. DOB given as 21 May 2008 by ESPN/Wikipedia snippets (one worldfootball.net link suggested 2007, but the majority and most specific sources say 2008, so 2008 was used and the discrepancy is flagged here rather than silently resolved). Goals/assists/minutes at Bunyodkor and any Braga U23 stats not found in snippets -> null. Contract length, market value, foot, height unverified -> null. Real, verifiable transfer story (domestic Uzbekistan Super League debutant fast-tracked to a European top-division club's U23 setup) makes this an especially concrete transfer-pipeline example despite thin statistical coverage. CLUB CHECK 2026-12-24: Club confirmed. Uzbek outlets describe a one-year loan from Bunyodkor with a EUR 250,000 option, others a five-year contract to 2031, so the contract stays null."
   }
 }

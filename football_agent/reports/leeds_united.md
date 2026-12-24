@@ -106,8 +106,8 @@ Budget: €25m · wage ceiling €n/am net
   - Diego Luna → Leeds at AM: strong match (79.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Ernest Muçi** — 79.0/100 (strong match, confidence medium)
   - Ernest Muçi → Leeds at AM: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Callum O'Hare** — 78.8/100 (strong match, confidence medium)
-  - Callum O'Hare → Leeds at AM: strong match (78.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Kristian Hlynsson** — 78.8/100 (strong match, confidence medium)
+  - Kristian Hlynsson → Leeds at AM: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ## Sources
 

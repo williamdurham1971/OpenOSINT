@@ -3,20 +3,22 @@
   "name": "Wilder Viera",
   "age": 24,
   "date_of_birth": "2002-03-04",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Cerro Porteño",
-  "current_club_league": "División Profesional Paraguay (Copa de Primera)",
-  "contract_until": 2028,
+  "current_club": "Instituto AC Córdoba",
+  "current_club_league": "Liga Profesional Argentina",
+  "contract_until": 2027,
   "market_value_eur_m": 0.9,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": null,
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "División Profesional Paraguay 2026",
     "apps": null,
@@ -37,9 +39,9 @@
   "style_profile": {
     "tags": [
       "central midfielder, full name Wílder Viera Caballero",
-      "long-tenured Cerro Porteño academy product, renewed contract through 2028",
+      "Cerro Porteño academy product, left on a free transfer in July 2026",
       "capped once for Paraguay in 2026 World Cup qualifying",
-      "fringe first-team minutes in early 2026 (19 minutes off the bench in a 1-1 draw vs Libertad, 24 Jan 2026)"
+      "reported not to have played for Instituto yet; Junior (Colombia) reported to be interested for 2027"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,14 @@
     "https://www.fichajes.com/jugador/wilder-viera-caballero/",
     "https://www.cerro.com.py/jugadores/wilder-viera",
     "https://www.espn.com.ar/futbol/jugador/_/id/297325/wilder-viera",
-    "https://www.ceroacero.es/jugador/wilder-viera/610223"
+    "https://www.ceroacero.es/jugador/wilder-viera/610223",
+    "https://en.wikipedia.org/wiki/Wilder_Viera",
+    "https://www.livesoccertv.com/player/w-viera/427943/",
+    "https://www.winsports.co/futbol-colombiano/noticias/junior-estaria-interesado-en-un-volante-del-exterior-486857"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via D10/Ultima Hora, Fichajes.com, Cerro Porteño's own player page, ESPN Argentina and ceroacero.es. Born 4 Mar 2002 in Ypané, Paraguay; central midfielder; contract through 31 Dec 2028; market value listed as EUR 908k on Fichajes.com (entered rounded to 0.9). One senior Paraguay cap in 2026 World Cup qualifying per Fichajes snippet. 2026 domestic minutes thin (19 minutes in the one match found in snippets) -- flagged as fringe rather than an established starter. Height, preferred foot, full apps/starts breakdown and estimated transfer fee not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via D10/Ultima Hora, Fichajes.com, Cerro Porteño's own player page, ESPN Argentina and ceroacero.es. Born 4 Mar 2002 in Ypané, Paraguay; central midfielder; contract through 31 Dec 2028; market value listed as EUR 908k on Fichajes.com (entered rounded to 0.9). One senior Paraguay cap in 2026 World Cup qualifying per Fichajes snippet. 2026 domestic minutes thin (19 minutes in the one match found in snippets) -- flagged as fringe rather than an established starter. Height, preferred foot, full apps/starts breakdown and estimated transfer fee not found in search snippets -> null. CLUB CHECK 2026-12-24: current_club 'Cerro Porteño' -> 'Instituto AC Córdoba'; current_club_league 'División Profesional Paraguay (Copa de Primera)' -> 'Liga Profesional Argentina'; contract_until 2028 -> 2027; availability 'open to move' -> None. Move reported 2026-07 (free)."
   }
 }

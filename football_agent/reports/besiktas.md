@@ -88,10 +88,10 @@ Budget: €8m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 79.3/100 (strong match, confidence medium)
   - Andrej Ilić → Beşiktaş at ST: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Leandro Godoy** — 79.0/100 (strong match, confidence medium)
-  - Leandro Godoy → Beşiktaş at ST: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Michele Šego** — 77.1/100 (good match, confidence medium)
-  - Michele Šego → Beşiktaş at ST: good match (77.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Leandro Godoy** — 78.9/100 (strong match, confidence medium)
+  - Leandro Godoy → Beşiktaş at ST: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 77.1/100 (good match, confidence medium)
+  - Mohamed Bayo → Beşiktaş at ST: good match (77.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: available, experienced centre-back 24-30  
@@ -102,21 +102,21 @@ Budget: €10m · wage ceiling €n/am net
   - Liam Scales → Beşiktaş at CB: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jack Milne** — 77.8/100 (good match, confidence medium)
   - Jack Milne → Beşiktaş at CB: good match (77.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
-- **Thabo Moloisane** — 76.4/100 (good match, confidence medium)
-  - Thabo Moloisane → Beşiktaş at CB: good match (76.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Sean Zawadzki** — 76.2/100 (good match, confidence medium)
+  - Sean Zawadzki → Beşiktaş at CB: good match (76.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### RB — low priority
 Profile: cover right-back  
 Why: Murillo adductor strain Dec 2026; Taylan Bulut only listed alternative.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 70.1/100 (good match, confidence medium)
-  - Kevin Amaro → Beşiktaş at RB: good match (70.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
-- **Ian Garguez** — 66.3/100 (good match, confidence medium)
-  - Ian Garguez → Beşiktaş at RB: good match (66.3/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
+- **Kevin Amaro** — 69.3/100 (good match, confidence medium)
+  - Kevin Amaro → Beşiktaş at RB: good match (69.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
 - **Ronan Kpakio** — 66.3/100 (good match, confidence medium)
   - Ronan Kpakio → Beşiktaş at RB: good match (66.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Ian Garguez** — 66.0/100 (good match, confidence medium)
+  - Ian Garguez → Beşiktaş at RB: good match (66.0/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

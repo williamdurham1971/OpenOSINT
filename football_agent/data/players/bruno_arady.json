@@ -3,12 +3,14 @@
   "name": "Bruno Arady",
   "age": 19,
   "date_of_birth": "2007-07-01",
-  "nationality": ["URU"],
+  "nationality": [
+    "URU"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": null,
-  "current_club": "Nacional",
+  "current_club": "Juventud de Las Piedras (on loan from Nacional)",
   "current_club_league": "Liga AUF Uruguaya",
   "contract_until": 2028,
   "market_value_eur_m": null,
@@ -16,7 +18,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Liga AUF Uruguaya",
     "apps": 13,
@@ -35,9 +37,16 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["18-year-old Uruguayan striker", "Nacional academy graduate", "Uruguay U18 international", "renewed contract to 2028 in April 2025 - long-term project"],
+    "tags": [
+      "18-year-old Uruguayan striker",
+      "Nacional academy graduate",
+      "Uruguay U18 international",
+      "renewed contract to 2028 in April 2025 - long-term project"
+    ],
     "best_system": [],
-    "weak_in": ["still fringe first-team minutes at this stage (305 minutes 2025)"]
+    "weak_in": [
+      "still fringe first-team minutes at this stage (305 minutes 2025)"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +67,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1717654/bruno-arady",
-    "https://se.soccerway.com/spelare/arady-bruno/fFDvWbwJ"
+    "https://se.soccerway.com/spelare/arady-bruno/fFDvWbwJ",
+    "https://www.montevideo.com.uy/Deportes/Juvenil-de-Nacional-fue-cedido-a-Juventud-y-sustituira-a-Renzo-Sanchez-que-va-a-Wanderers-uc968272",
+    "https://www.elobservador.com.uy/futbol/los-dos-juveniles-nacional-que-saldran-cedidos-busca-minutos-dos-clubes-la-liga-auf-uruguaya-n6050077"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very early-career, speculative export target (18 years old, limited minutes so far). Market value not found. estimated_fee_eur_m is a low, speculative researcher estimate reflecting typical low-cost Uruguayan academy exports rather than any reported figure."
+    "notes": "Very early-career, speculative export target (18 years old, limited minutes so far). Market value not found. estimated_fee_eur_m is a low, speculative researcher estimate reflecting typical low-cost Uruguayan academy exports rather than any reported figure. CLUB CHECK 2026-12-24: current_club 'Nacional' -> 'Juventud de Las Piedras (on loan from Nacional)'; availability 'open to move' -> 'loan possible'. Move reported 2026-07-14 (loan). Loan until July 2027. contract_until is the Nacional contract, reported with a USD 10m clause."
   }
 }

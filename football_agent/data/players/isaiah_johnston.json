@@ -3,14 +3,18 @@
   "name": "Isaiah Johnston",
   "age": 24,
   "date_of_birth": "2001-12-16",
-  "nationality": ["CAN"],
+  "nationality": [
+    "CAN"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Halifax Wanderers FC",
   "current_club_league": "Canadian Premier League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://www.cplsoccer.com/news/isaiah-johnston-named-maple-lodge-farms-player-of-the-week-matchweek-22",
     "https://www.cplsoccer.com/news/who-will-win-the-2026-cpl-golden-boot",
     "https://www.cbc.ca/player/play/video/9.7351598",
-    "https://www.hfxfootballpost.ca/wanderers-4-inter-toronto-fc-1-an-electric-first-half-johnstons-new-cologne-and-weathering-the-storm/"
+    "https://www.hfxfootballpost.ca/wanderers-4-inter-toronto-fc-1-an-electric-first-half-johnstons-new-cologne-and-weathering-the-storm/",
+    "https://www.cplsoccer.com/hfxwanderersfc/news/halifax-wanderers-end-of-season-roster-update-x9310",
+    "https://www.hfxfootballpost.ca/wanderers-trigger-club-option-for-star-isaiah-johnston/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Confirmed via CPL official site and Halifax-focused outlets as a Halifax Wanderers forward in the thick of the 2026 CPL Golden Boot race (11 goals, level with Loic Kwemi at one point in the season). DOB from a Sofascore-derived snippet, not independently cross-checked on a second primary source -> medium confidence on exact age. Apps/minutes/assists, market value, contract, wages not publicly available -> null."
+    "notes": "Confirmed via CPL official site and Halifax-focused outlets as a Halifax Wanderers forward in the thick of the 2026 CPL Golden Boot race (11 goals, level with Loic Kwemi at one point in the season). DOB from a Sofascore-derived snippet, not independently cross-checked on a second primary source -> medium confidence on exact age. Apps/minutes/assists, market value, contract, wages not publicly available -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

@@ -107,13 +107,14 @@ Profile: right-back cover
 Why: Zeki Yavru departed; Joe Mendes the only listed specialist.  
 Budget: €1m · wage ceiling €n/am net
 
-- **Nathaniel Atkinson** — 64.5/100 (possible, confidence medium)
-  - Nathaniel Atkinson → Samsunspor at RB: possible (64.5/100). Driven by financial feasibility and tactical / system fit; weakest area is statistical fit (48).
+- **Nathaniel Atkinson** — 64.4/100 (possible, confidence medium)
+  - Nathaniel Atkinson → Samsunspor at RB: possible (64.4/100). Driven by financial feasibility and tactical / system fit; weakest area is statistical fit (48).
 - **Pierre Kalulu** — 63.9/100 (possible, confidence medium)
   - Pierre Kalulu → Samsunspor at RB: possible (63.9/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (33).
   - ⚠ Current club publicly not selling.
-- **Zayed Sultan** — 63.3/100 (possible, confidence medium)
-  - Zayed Sultan → Samsunspor at RB: possible (63.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Hamad Al-Yami** — 63.6/100 (possible, confidence medium)
+  - Hamad Al-Yami → Samsunspor at RB: possible (63.6/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

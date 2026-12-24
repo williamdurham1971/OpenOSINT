@@ -84,11 +84,10 @@ Budget: €4m · wage ceiling €1m net
 
 - **Jose Gaya** — 77.5/100 (good match, confidence medium)
   - Jose Gaya → AEK at LB: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Alexis Cantero** — 75.3/100 (good match, confidence medium)
+  - Alexis Cantero → AEK at LB: good match (75.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 - **Ignacio Galván** — 74.5/100 (good match, confidence medium)
   - Ignacio Galván → AEK at LB: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Mustafa Eskihellaç** — 73.4/100 (good match, confidence medium)
-  - Mustafa Eskihellaç → AEK at LB: good match (73.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
 
 ### CB — medium priority
 Profile: quick, left-sided, 22-26 with resale value  
@@ -99,16 +98,16 @@ Budget: €5m · wage ceiling €1.2m net
   - Jack Milne → AEK at CB: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (40).
 - **Sean Zawadzki** — 77.8/100 (good match, confidence medium)
   - Sean Zawadzki → AEK at CB: good match (77.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (47).
-- **Thabo Moloisane** — 73.6/100 (good match, confidence medium)
-  - Thabo Moloisane → AEK at CB: good match (73.6/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
+- **Botond Balogh** — 73.2/100 (good match, confidence medium)
+  - Botond Balogh → AEK at CB: good match (73.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### ST — medium priority
 Profile: mobile pressing forward, under 26  
 Why: Jović (28) and Varga (31) are target-man types; no young succession  
 Budget: €6m · wage ceiling €1.5m net
 
-- **Leandro Godoy** — 76.9/100 (good match, confidence medium)
-  - Leandro Godoy → AEK at ST: good match (76.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Leandro Godoy** — 76.7/100 (good match, confidence medium)
+  - Leandro Godoy → AEK at ST: good match (76.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 75.0/100 (good match, confidence medium)
   - Nicolás López → AEK at ST: good match (75.0/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (55).
 - **Sōta Nakamura** — 74.6/100 (good match, confidence medium)

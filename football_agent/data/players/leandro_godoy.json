@@ -3,14 +3,16 @@
   "name": "Leandro Godoy",
   "age": 25,
   "date_of_birth": "2001-02-04",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "CSKA Sofia",
   "current_club_league": "Bulgarian First League",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 2.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/players/1188769/santiago-godoy",
     "https://www.sofascore.com/football/player/santiago-godoy/1065972",
-    "https://www.footballtransfers.com/en/players/santiago-godoy"
+    "https://www.footballtransfers.com/en/players/santiago-godoy",
+    "https://bg.wikipedia.org/wiki/%D0%9F%D0%A4%D0%9A_%D0%A6%D0%A1%D0%9A%D0%90_(%D0%A1%D0%BE%D1%84%D0%B8%D1%8F)_%D0%BF%D1%80%D0%B5%D0%B7_%D1%81%D0%B5%D0%B7%D0%BE%D0%BD_2026/27",
+    "https://www.flashscore.com/player/godoy-santiago/lEnDtCwf/transfers"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, height, preferred foot, transfer history (from Beroe Stara Zagora, EUR 1.8m, 2025) and market value range (EUR 1.8m-2.7m, higher figure recorded) from FotMob/FootballTransfers snippets via WebSearch. 2025/26 stats (12 goals, 1 assist, 1772 minutes, 4 yellows) and early 2026/27 form (3 goals, 202 minutes) from FotMob-derived snippet; apps not given -> null. Contract expiry, fee estimate and wage not found -> null. Full name on some sources given as 'Santiago Godoy' -- recorded common playing name 'Leandro Godoy' as used across most snippets."
+    "notes": "DOB, nationality, height, preferred foot, transfer history (from Beroe Stara Zagora, EUR 1.8m, 2025) and market value range (EUR 1.8m-2.7m, higher figure recorded) from FotMob/FootballTransfers snippets via WebSearch. 2025/26 stats (12 goals, 1 assist, 1772 minutes, 4 yellows) and early 2026/27 form (3 goals, 202 minutes) from FotMob-derived snippet; apps not given -> null. Contract expiry, fee estimate and wage not found -> null. Full name on some sources given as 'Santiago Godoy' -- recorded common playing name 'Leandro Godoy' as used across most snippets. CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

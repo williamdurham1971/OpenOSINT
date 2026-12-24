@@ -12,15 +12,15 @@
   ],
   "preferred_foot": null,
   "height_cm": 180,
-  "current_club": "CA Peñarol",
+  "current_club": "CA Peñarol (on loan from Deportivo Toluca)",
   "current_club_league": "Uruguayan Primera División",
-  "contract_until": 2026,
+  "contract_until": null,
   "market_value_eur_m": 0.125,
-  "estimated_fee_eur_m": 3.7,
+  "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "for sale",
+  "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Uruguayan Primera División / Copa de la Liga AUF",
     "apps": 3,
@@ -42,7 +42,7 @@
     "tags": [
       "full name Brian Javier Barboza Chamorra",
       "debuted for Peñarol's first team on 4 May 2026 under coach Diego Aguirre, against Defensor Sporting",
-      "agreement already in place for Mexican club Toluca to sign him for USD 4m (80% of his economic rights), with the move completing once he stays at Penarol through end of 2026",
+      "sold to Toluca (Mexico) in August 2026 for about USD 4m (80% of his rights), staying at Peñarol on loan",
       "listed by some sources as right-back, by Wikipedia as centre-back - position not fully settled in public reporting"
     ],
     "best_system": [],
@@ -75,11 +75,15 @@
     "https://www.supremacia.uy/jugador/brian-barboza-JUG83",
     "https://www.fichajes.com/jugador/brian-javier-barboza-chamorra/",
     "https://www.transfermarkt.co.uk/brian-barboza/profil/spieler/1339498",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.montevideo.com.uy/Deportes/Penarol-concreto-la-venta-de-Brian-Barboza-a-Toluca-y-ya-termino-de-pagar-a-Leo-Fernandez-uc972710",
+    "https://www.elobservador.com.uy/futbol/el-curioso-caso-brian-barboza-que-penarol-negocio-su-ficha-solo-disputo-dos-medios-tiempos-n6060243",
+    "https://www.tvazteca.com/aztecadeportes/confirmado-toluca-primer-refuerzo-clausura-2027/",
+    "https://www.am.com.mx/superdeportivo/2026/08/16/toluca-acuerda-la-llegada-de-brian-barboza-desde-penarol-1832967.html"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Already agreed to move to Toluca (Liga MX) for USD ~4m per multiple Mexican outlets, effective once he remains at Peñarol until end of 2026 -> included as a real, well-documented transfer story even though his next destination is Liga MX, not Europe; 'estimated_fee_eur_m' is a rough EUR conversion of the reported USD 4m and should be treated as approximate. Position genuinely disputed between sources (RB vs CB) -> both flagged; contract_until set to 2026 reflecting the agreed departure point, not necessarily his original Peñarol contract length. Height, market value, wage not found -> null. CORRECTED 2026-12-24: date_of_birth 2008-05-15 -> 2008-05-14 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-01)."
+    "notes": "Already agreed to move to Toluca (Liga MX) for USD ~4m per multiple Mexican outlets, effective once he remains at Peñarol until end of 2026 -> included as a real, well-documented transfer story even though his next destination is Liga MX, not Europe; 'estimated_fee_eur_m' is a rough EUR conversion of the reported USD 4m and should be treated as approximate. Position genuinely disputed between sources (RB vs CB) -> both flagged; contract_until set to 2026 reflecting the agreed departure point, not necessarily his original Peñarol contract length. Height, market value, wage not found -> null. CORRECTED 2026-12-24: date_of_birth 2008-05-15 -> 2008-05-14 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-01). CLUB CHECK 2026-12-24: current_club 'CA Peñarol' -> 'CA Peñarol (on loan from Deportivo Toluca)'; contract_until 2026 -> None; availability 'for sale' -> 'not for sale'; estimated_fee_eur_m 3.7 -> None. Move reported 2026-08 (transfer). Reports differ on when he joins Toluca: for the Clausura 2027 (January) or in June 2027. Re-check in January 2027."
   }
 }

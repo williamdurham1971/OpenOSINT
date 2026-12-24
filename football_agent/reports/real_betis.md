@@ -102,23 +102,23 @@ Budget: €12m · wage ceiling €2m net
 
 - **Kwasi Sibo** — 77.7/100 (good match, confidence medium)
   - Kwasi Sibo → Real Betis at DM: good match (77.7/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Dálcio** — 76.7/100 (good match, confidence medium)
-  - Dálcio → Real Betis at DM: good match (76.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-  - ⚠ Current club publicly not selling.
 - **Gjivai Zechiël** — 76.7/100 (good match, confidence medium)
   - Gjivai Zechiël → Real Betis at DM: good match (76.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Dálcio** — 76.3/100 (good match, confidence medium)
+  - Dálcio → Real Betis at DM: good match (76.3/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
+  - ⚠ Current club publicly not selling.
 
 ### GK — low priority
 Profile: experienced back-up/challenger, 26-32  
 Why: Adrian retired; Conde is only on loan.  
 Budget: €5m · wage ceiling €1m net
 
-- **El Mehdi Al Harrar** — 73.2/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Real Betis at GK: good match (73.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
-- **Stanley Nwabali** — 65.2/100 (possible, confidence medium)
-  - Stanley Nwabali → Real Betis at GK: possible (65.2/100). Driven by financial feasibility and tactical / system fit; weakest area is age & contract (30).
-- **Hamza Alaa** — 64.0/100 (possible, confidence medium)
-  - Hamza Alaa → Real Betis at GK: possible (64.0/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (39).
+- **El Mehdi Al Harrar** — 72.7/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Real Betis at GK: good match (72.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
+- **Amas Obasogie** — 64.2/100 (possible, confidence medium)
+  - Amas Obasogie → Real Betis at GK: possible (64.2/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
+- **Hamza Alaa** — 63.6/100 (possible, confidence medium)
+  - Hamza Alaa → Real Betis at GK: possible (63.6/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (39).
   - ⚠ Current club publicly not selling.
 
 ## Sources

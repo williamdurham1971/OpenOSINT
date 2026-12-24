@@ -3,14 +3,18 @@
   "name": "Nathan De Cat",
   "age": 18,
   "date_of_birth": "2008-07-19",
-  "nationality": ["BEL"],
+  "nationality": [
+    "BEL"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "right",
   "height_cm": 192,
   "current_club": "TSG 1899 Hoffenheim",
   "current_club_league": "Bundesliga",
-  "contract_until": null,
+  "contract_until": 2031,
   "market_value_eur_m": 25,
   "estimated_fee_eur_m": 17,
   "wage_eur_m_net": null,
@@ -54,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["nl", "fr"],
+    "languages": [
+      "nl",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +74,13 @@
     "https://en.wikipedia.org/wiki/Nathan_De_Cat",
     "https://www.sofascore.com/news/nathan-de-cat-to-hoffenheim-e17m-move-for-anderlechts-17-year-old-midfielder",
     "https://www.anderlecht-online.be/en/article/252331",
-    "https://note.com/miasan25/n/n226672bb4deb?hl=en"
+    "https://note.com/miasan25/n/n226672bb4deb?hl=en",
+    "https://www.bundesliga.com/en/bundesliga/news/nathan-de-cat-joins-hoffenheim-anderlecht-38159",
+    "https://www.rsca.be/en/Nathan-De-Cat"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "18-year-old Belgian defensive midfielder, moved from RSC Anderlecht to TSG 1899 Hoffenheim for a reported EUR 17m fee (up to EUR 20m with bonuses) on 10 July 2026; market value cited at EUR 25m in one snippet. Made his Belgium senior debut vs USA in March 2026. 2026/27 Bundesliga stats not yet available at time of writing -> null; his most recent full statistical season was at Anderlecht (2025/26 Belgian Pro League), for which detailed per-match numbers were not found -> null. Very much in the pilot's 18-27 target age band and playing for a club outside the 36 UCL 2026/27 pilot clubs."
+    "notes": "18-year-old Belgian defensive midfielder, moved from RSC Anderlecht to TSG 1899 Hoffenheim for a reported EUR 17m fee (up to EUR 20m with bonuses) on 10 July 2026; market value cited at EUR 25m in one snippet. Made his Belgium senior debut vs USA in March 2026. 2026/27 Bundesliga stats not yet available at time of writing -> null; his most recent full statistical season was at Anderlecht (2025/26 Belgian Pro League), for which detailed per-match numbers were not found -> null. Very much in the pilot's 18-27 target age band and playing for a club outside the 36 UCL 2026/27 pilot clubs. CLUB CHECK 2026-12-24: contract_until None -> 2031."
   }
 }

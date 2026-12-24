@@ -105,8 +105,8 @@ Budget: €25m · wage ceiling €n/am net
 - **Igor Matanović** — 77.9/100 (good match, confidence medium)
   - Igor Matanović → Leverkusen at ST: good match (77.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Dion Drena Beljo** — 75.3/100 (good match, confidence medium)
-  - Dion Drena Beljo → Leverkusen at ST: good match (75.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Dion Drena Beljo** — 75.0/100 (good match, confidence medium)
+  - Dion Drena Beljo → Leverkusen at ST: good match (75.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: starting-calibre goalkeeper 25-30  

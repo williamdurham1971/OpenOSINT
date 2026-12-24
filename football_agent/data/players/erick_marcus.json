@@ -3,14 +3,16 @@
   "name": "Erick Marcus",
   "age": 22,
   "date_of_birth": "2004-03-01",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "RW",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": 177,
   "current_club": "Ludogorets Razgrad",
   "current_club_league": "Bulgarian First League",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 2.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://www.fotmob.com/players/1459656/erick-marcus",
     "https://www.sofascore.com/football/player/erick-marcus/1403439",
-    "https://www.soccerway.com/player/erick-marcus/OW6e2QbF/"
+    "https://www.soccerway.com/player/erick-marcus/OW6e2QbF/",
+    "https://www.transferfeed.com/es/jugadores/erick-marcus/389067",
+    "https://uk.soccerway.com/player/erick-marcus/OW6e2QbF/transfers"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, height and market value (EUR 2.2m) from FotMob/Sofascore snippets via WebSearch. 2025/26 stats (4 goals, 5 assists, 1712 minutes, 6 yellow cards) from FotMob-derived snippet; apps not given -> null. Contract expiry, preferred foot, fee and wage not found -> null."
+    "notes": "DOB, nationality, height and market value (EUR 2.2m) from FotMob/Sofascore snippets via WebSearch. 2025/26 stats (4 goals, 5 assists, 1712 minutes, 6 yellow cards) from FotMob-derived snippet; apps not given -> null. Contract expiry, preferred foot, fee and wage not found -> null. CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

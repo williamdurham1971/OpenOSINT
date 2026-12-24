@@ -3,20 +3,22 @@
   "name": "Daniel Bîrligea",
   "age": 26,
   "date_of_birth": "2000-04-19",
-  "nationality": ["ROU"],
+  "nationality": [
+    "ROU"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 184,
-  "current_club": "FCSB",
-  "current_club_league": "Romanian Liga I",
+  "current_club": "Frosinone Calcio (on loan from FCSB)",
+  "current_club_league": "Serie A",
   "contract_until": 2029,
   "market_value_eur_m": 4.3,
-  "estimated_fee_eur_m": null,
+  "estimated_fee_eur_m": 3.5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Liga I (Superliga)",
     "apps": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro"],
+    "languages": [
+      "ro"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,15 @@
   "sources": [
     "https://www.footballtransfers.com/en/players/daniel-birligea",
     "https://www.whoscored.com/players/443621/show/daniel-b%C3%AErligea",
-    "https://www.goal.com/en-us/player/d-birligea/aianahl18ooxmlr5ok6v321d6"
+    "https://www.goal.com/en-us/player/d-birligea/aianahl18ooxmlr5ok6v321d6",
+    "https://www.sport.ro/fotbal-extern/daniel-birligea-prezentat-la-frosinone-italienii-anunta-transferul-de-la-steaua-bucuresti.html",
+    "https://spotmedia.ro/stiri/sport/fcsb-anunta-plecarea-lui-daniel-birligea-cifrele-afacerii",
+    "https://www.sport.ro/stranieri/daniel-birligea-ramane-la-frosinone-anuntul-facut-de-italieni-este-clar.html",
+    "https://informat.ro/en/sport/daniel-birligea-loaned-to-frosinone-from-fcsb-136635"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, preferred foot, contract expiry (2029) and market value (EUR 4.3m) from FootballTransfers/WhoScored/Goal.com snippets via WebSearch. 2025/26 Superliga stats (7 goals, 1 assist, 1652 minutes, 1 yellow, 1 red) from FotMob-derived snippet, apps count not given -> null. Romania U21 / senior international status stated in snippet but caps/goals not verified -> not itemized. Estimated fee and wage not found -> null."
+    "notes": "DOB, height, preferred foot, contract expiry (2029) and market value (EUR 4.3m) from FootballTransfers/WhoScored/Goal.com snippets via WebSearch. 2025/26 Superliga stats (7 goals, 1 assist, 1652 minutes, 1 yellow, 1 red) from FotMob-derived snippet, apps count not given -> null. Romania U21 / senior international status stated in snippet but caps/goals not verified -> not itemized. Estimated fee and wage not found -> null. CLUB CHECK 2026-12-24: current_club 'FCSB' -> 'Frosinone Calcio (on loan from FCSB)'; current_club_league 'Romanian Liga I' -> 'Serie A'; availability 'open to move' -> 'not for sale'; estimated_fee_eur_m None -> 3.5. Move reported 2026-08-27 (loan). The EUR 3.5m purchase becomes compulsory if Frosinone stay up; Frosinone said he will not leave in January. contract_until is the FCSB contract."
   }
 }

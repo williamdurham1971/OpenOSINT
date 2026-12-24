@@ -12,7 +12,7 @@
   "height_cm": 188,
   "current_club": "Wydad AC",
   "current_club_league": "Botola Pro",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
@@ -64,11 +64,13 @@
     "https://www.sofascore.com/football/player/hamza-hannouri/933770",
     "https://www.footballtransfers.com/en/players/hamza-hannouri",
     "https://www.transfermarkt.co.uk/hamza-hannouri/profil/spieler/517712",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://africatopsports.com/clubs-du-monde/joueurs/hamza-hannouri-940141/",
+    "https://fr.soccerway.com/joueur/hanouri-hamza/Msve3iTc/transferts"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 22 Jan 1998 per Soccerway. Market value ~EUR0.4-0.6m, EUR0.5m used. Joined Wydad free from FUS Rabat in 2025; leading the club's league scoring in 2025/26 with 4 goals as of search date (not a final-season tally). Contract length unverified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "DOB 22 Jan 1998 per Soccerway. Market value ~EUR0.4-0.6m, EUR0.5m used. Joined Wydad free from FUS Rabat in 2025; leading the club's league scoring in 2025/26 with 4 goals as of search date (not a final-season tally). Contract length unverified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

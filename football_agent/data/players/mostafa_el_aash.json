@@ -3,9 +3,13 @@
   "name": "Mostafa El Aash",
   "age": 25,
   "date_of_birth": "2000-10-11",
-  "nationality": ["EGY"],
+  "nationality": [
+    "EGY"
+  ],
   "position": "CB",
-  "secondary_positions": ["LB"],
+  "secondary_positions": [
+    "LB"
+  ],
   "preferred_foot": null,
   "height_cm": 182,
   "current_club": "Al Masry SC",
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Mostafa_El_Aash",
     "https://www.panafricafootball.com/post/al-masry-sign-al-ahly-defender/",
     "https://www.sofascore.com/football/player/mostafa-el-aash/1173530",
-    "https://www.beinsports.com/en-us/soccer/player/mostafa-mahmoud-al-aash-2000-10-11"
+    "https://www.beinsports.com/en-us/soccer/player/mostafa-mahmoud-al-aash-2000-10-11",
+    "https://www.ysscores.com/ar/news/14012005/رسميًا-المصري-البورسعيدي-يتعاقد-مع-مصطفى-العش-لاعب-الأهلي",
+    "https://m.akhbarelyom.com/news/newdetails/4857748/1/الأهلي-يوافق-على-بيع-العش-وشكري-للمصري-م"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 11 October 2000; 182cm centre-back/left-back with a genuine rags-to-Al-Ahly career arc: Third Division (Shabab Kom Hamada) -> Ghazl El Mahalla (EGP 300,000 transfer) -> ZED FC (Sept 2023) -> Al Ahly SC (Jan 2025) -> Al Masry SC (Jan 2026), confirmed via panafricafootball.com's report of the Al Masry signing. At Al Ahly: 21 apps, 1 assist, 0 goals across all competitions (2025). Note: Al Ahly is not one of the 36 UCL 2026/27 pilot clubs, so this transfer history is not an exclusion concern; he is now at Al Masry, one of this assignment's target clubs. 2025/26 Al Masry-specific stats, contract length and market value could not be confirmed -> null."
+    "notes": "Born 11 October 2000; 182cm centre-back/left-back with a genuine rags-to-Al-Ahly career arc: Third Division (Shabab Kom Hamada) -> Ghazl El Mahalla (EGP 300,000 transfer) -> ZED FC (Sept 2023) -> Al Ahly SC (Jan 2025) -> Al Masry SC (Jan 2026), confirmed via panafricafootball.com's report of the Al Masry signing. At Al Ahly: 21 apps, 1 assist, 0 goals across all competitions (2025). Note: Al Ahly is not one of the 36 UCL 2026/27 pilot clubs, so this transfer history is not an exclusion concern; he is now at Al Masry, one of this assignment's target clubs. 2025/26 Al Masry-specific stats, contract length and market value could not be confirmed -> null. CLUB CHECK 2026-12-24: The January 2026 loan became a permanent move after Al Ahly agreed the sale on 29 July 2026."
   }
 }

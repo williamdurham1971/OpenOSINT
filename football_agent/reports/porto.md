@@ -95,12 +95,12 @@ Profile: mobile pressing forward, 21-25, resale value
 Why: Samu's three-month injury exposed the lack of a second reliable scorer; Andre Silva is 30 and a short-term fix.  
 Budget: €15m · wage ceiling €2m net
 
-- **Leandro Godoy** — 76.5/100 (good match, confidence medium)
-  - Leandro Godoy → Porto at ST: good match (76.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Warren Madrigal** — 76.3/100 (good match, confidence medium)
   - Warren Madrigal → Porto at ST: good match (76.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Juan Santos** — 76.1/100 (good match, confidence medium)
   - Juan Santos → Porto at ST: good match (76.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Leandro Godoy** — 76.1/100 (good match, confidence medium)
+  - Leandro Godoy → Porto at ST: good match (76.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### LB — low priority
 Profile: attacking left-back comfortable in a high line  
@@ -109,8 +109,8 @@ Budget: €8m · wage ceiling €1.5m net
 
 - **Jose Gaya** — 74.5/100 (good match, confidence medium)
   - Jose Gaya → Porto at LB: good match (74.5/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-- **Šimun Hrgović** — 68.5/100 (good match, confidence medium)
-  - Šimun Hrgović → Porto at LB: good match (68.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Šimun Hrgović** — 68.3/100 (good match, confidence medium)
+  - Šimun Hrgović → Porto at LB: good match (68.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Ignacio Galván** — 68.2/100 (good match, confidence medium)
   - Ignacio Galván → Porto at LB: good match (68.2/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (48).
 

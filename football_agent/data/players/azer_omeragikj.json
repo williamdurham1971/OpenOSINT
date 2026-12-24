@@ -3,14 +3,16 @@
   "name": "Azer Omeragikj",
   "age": 24,
   "date_of_birth": "2002-07-14",
-  "nationality": ["MKD"],
+  "nationality": [
+    "MKD"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "FK Vardar",
   "current_club_league": "Macedonian First Football League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,14 +37,27 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Vardar academy graduate", "North Macedonia international centre-forward", "scored in both legs of Vardar's UEFA Champions League qualifying wins over La Fiorita and Lausanne-Sport (July 2025)", "8 league goals in 2025/26 per search snippet"],
+    "tags": [
+      "Vardar academy graduate",
+      "North Macedonia international centre-forward",
+      "scored in both legs of Vardar's UEFA Champions League qualifying wins over La Fiorita and Lausanne-Sport (July 2025)",
+      "8 league goals in 2025/26 per search snippet"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["mk"],
+    "languages": [
+      "mk"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +66,16 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://en.wikipedia.org/wiki/Azer_Omeragi%C4%87", "https://www.fotmob.com/players/1379749/azer-omeragikj"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Azer_Omeragi%C4%87",
+    "https://www.fotmob.com/players/1379749/azer-omeragikj",
+    "https://makfudbal.mk/vardar-ja-zaokruzhi-esenskata-polusezona-so-ubedliv-triumf-nad-skopje",
+    "https://www.gol.mk/fudbal/nov-gol-na-omeragikj-ovoj-pat-vo-derbito-so-arachinovci",
+    "https://www.flashscore.com/player/omeragikj-azer/hr4UqWBt/"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Confirmed North Macedonia international and Champions League qualifying goalscorer (vs La Fiorita and Lausanne-Sport, July 2025) via Wikipedia. 2025/26 league goal tally (8) from an earlier search summary on Vardar's squad; minutes, assists, contract and value not found via search -> null."
+    "notes": "Confirmed North Macedonia international and Champions League qualifying goalscorer (vs La Fiorita and Lausanne-Sport, July 2025) via Wikipedia. 2025/26 league goal tally (8) from an earlier search summary on Vardar's squad; minutes, assists, contract and value not found via search -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

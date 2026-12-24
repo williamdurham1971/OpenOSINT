@@ -3,20 +3,22 @@
   "name": "Moussa Koné",
   "age": 29,
   "date_of_birth": "1996-12-30",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 175,
-  "current_club": "Olympique de Safi",
-  "current_club_league": "Botola Pro",
-  "contract_until": null,
+  "current_club": "Al-Raed",
+  "current_club_league": "Saudi First Division League",
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Botola Pro",
     "apps": null,
@@ -38,7 +40,8 @@
     "tags": [
       "Senegalese striker, born in Dakar",
       "Olympique de Safi's leading league scorer in 2025/26 (5 goals)",
-      "right-footed, 175cm"
+      "right-footed, 175cm",
+      "joined Al-Raed (Saudi second tier) on a free transfer in August 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -52,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/players/643672/moussa-kone",
     "https://www.playmakerstats.com/player/moussa-kone/462102",
-    "https://fbref.com/en/players/3ef68782/Moussa-Kone"
+    "https://fbref.com/en/players/3ef68782/Moussa-Kone",
+    "https://africasoccer.com/al-raed-bring-in-senegal-striker-moussa-kone-on-free-transfer/",
+    "https://www.365scores.com/football/player/moussa-kone-41465"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 30 December 1996 in Dakar, Senegal; right-footed striker, 175cm, currently at Olympique de Safi. 2025/26 Botola Pro: 5 goals, 631 minutes, Safi's top league scorer this season despite the club sitting 16th in the table. Assists, contract length, market value and Senegal senior/youth international caps could not be confirmed from available snippets -> null. At 29 he is older than the assignment's target 18-27 band but included as a well-sourced, genuinely productive current top scorer from an otherwise-uncovered club (Olympique de Safi had zero prior pool entries)."
+    "notes": "Born 30 December 1996 in Dakar, Senegal; right-footed striker, 175cm, currently at Olympique de Safi. 2025/26 Botola Pro: 5 goals, 631 minutes, Safi's top league scorer this season despite the club sitting 16th in the table. Assists, contract length, market value and Senegal senior/youth international caps could not be confirmed from available snippets -> null. At 29 he is older than the assignment's target 18-27 band but included as a well-sourced, genuinely productive current top scorer from an otherwise-uncovered club (Olympique de Safi had zero prior pool entries). CLUB CHECK 2026-12-24: current_club 'Olympique de Safi' -> 'Al-Raed'; current_club_league 'Botola Pro' -> 'Saudi First Division League'; contract_until None -> 2027; availability 'open to move' -> 'contract running down'. Move reported 2026-08-29 (free)."
   }
 }

@@ -12,7 +12,7 @@
   "height_cm": 186,
   "current_club": "Beijing Guoan",
   "current_club_league": "Chinese Super League",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 0.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -72,11 +72,13 @@
     "https://www.espn.com/soccer/player/_/id/233666/zhang-yuning",
     "https://www.skysports.com/football/player/143200/yuning-zhang",
     "https://www.transfermarkt.co.uk/yuning-zhang/profil/spieler/264429",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://m.gmw.cn/2026-11/08/content_1304583912.htm",
+    "https://sports.sina.cn/china/2026-12-10/detail-inkcrfup3725674.d.html"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, club career totals (163 apps/63 goals) and national-team captaincy (49 caps, 10 goals as of the sourced snippet) from Wikipedia/ESPN/Sky Sports. 2026 CSL league goal tally (12, team-leading) from a Beijing Guoan season-summary snippet. Market value, wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-08)."
+    "notes": "DOB, height, club career totals (163 apps/63 goals) and national-team captaincy (49 caps, 10 goals as of the sourced snippet) from Wikipedia/ESPN/Sky Sports. 2026 CSL league goal tally (12, team-leading) from a Beijing Guoan season-summary snippet. Market value, wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-08). CLUB CHECK 2026-12-24: contract_until None -> 2028."
   }
 }

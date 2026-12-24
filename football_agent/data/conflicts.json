@@ -124,6 +124,36 @@
       "resolution": null
     },
     {
+      "id": "asier_hierro__athletic_club",
+      "player_id": "asier_hierro",
+      "club_id": "athletic_club",
+      "player_file_says": "Athletic Bilbao",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/asier_hierro.json current_club='Athletic Bilbao' (as_of 2026-09-27)",
+        "clubs/athletic_club.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-24",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
+      "id": "asier_osambela__osasuna",
+      "player_id": "asier_osambela",
+      "club_id": "osasuna",
+      "player_file_says": "CA Osasuna",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/asier_osambela.json current_club='CA Osasuna' (as_of 2026-09-27)",
+        "clubs/osasuna.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-24",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
       "id": "ayyoub_bouaddi__manchester_city",
       "player_id": "ayyoub_bouaddi",
       "club_id": "manchester_city",
@@ -259,6 +289,21 @@
       "resolution": null
     },
     {
+      "id": "demir_ege_tiknaz__braga",
+      "player_id": "demir_ege_tiknaz",
+      "club_id": "braga",
+      "player_file_says": "SC Braga",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/demir_ege_tiknaz.json current_club='SC Braga' (as_of 2026-09-08)",
+        "clubs/braga.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-24",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
       "id": "dusan_vlahovic__besiktas",
       "player_id": "dusan_vlahovic",
       "club_id": "besiktas",
@@ -315,6 +360,21 @@
         "clubs/besiktas.json as_of 2026-12-07"
       ],
       "opened": "2026-12-07",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
+      "id": "elijah_gift__athletic_club",
+      "player_id": "elijah_gift",
+      "club_id": "athletic_club",
+      "player_file_says": "Athletic Bilbao",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/elijah_gift.json current_club='Athletic Bilbao' (as_of 2026-09-27)",
+        "clubs/athletic_club.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-24",
       "resolved_at": null,
       "resolution": null
     },
@@ -462,6 +522,21 @@
       "resolution": null
     },
     {
+      "id": "gabri_martinez__braga",
+      "player_id": "gabri_martinez",
+      "club_id": "braga",
+      "player_file_says": "SC Braga",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/gabri_martinez.json current_club='SC Braga' (as_of 2026-09-08)",
+        "clubs/braga.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-24",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
       "id": "gabriel_martinelli__arsenal",
       "player_id": "gabriel_martinelli",
       "club_id": "arsenal",
@@ -473,6 +548,21 @@
         "clubs/arsenal.json as_of 2026-09-02"
       ],
       "opened": "2026-12-07",
+      "resolved_at": null,
+      "resolution": null
+    },
+    {
+      "id": "gabriel_silva_braga__braga",
+      "player_id": "gabriel_silva_braga",
+      "club_id": "braga",
+      "player_file_says": "SC Braga",
+      "dossier_says": "not in this club's dossier squad",
+      "status": "open",
+      "evidence": [
+        "players/gabriel_silva_braga.json current_club='SC Braga' (as_of 2026-09-27)",
+        "clubs/braga.json as_of 2026-12-07"
+      ],
+      "opened": "2026-12-24",
       "resolved_at": null,
       "resolution": null
     },

@@ -3,9 +3,13 @@
   "name": "Lucas Barrera",
   "age": 20,
   "date_of_birth": "2006-04-21",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Universidad de Chile",
@@ -53,9 +57,17 @@
     "discipline": null,
     "notes": "Publicly described as someone who once considered quitting football before his move to Universidad de Chile turned his career around (Emol/La Tercera feature, Apr 2026)."
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "medial collateral knee ligament (September 2026, back by late October)",
+      "season": "2026",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -69,11 +81,14 @@
     "https://www.emol.com/noticias/Deportes/2026/04/27/1198354/lucas-barrera-u-uc-gago.html",
     "https://www.latercera.com/el-deportivo/noticia/la-historia-de-lucas-barrera-el-juvenil-argentino-que-cambio-la-uc-por-la-u-y-ahora-deslumbra-a-fernando-gago/",
     "https://www.encancha.cl/futbol-chileno/u-de-chile/2026/4/30/la-u-se-mueve-rapido-blindo-a-su-joya-y-le-hace-contrato-a-largo-plazo-a-lucas-barrera-308101.html",
-    "https://redgol.cl/udechile/lucas-barrera-revela-quien-lo-guia-y-aconseja-en-u-de-chile-espejo-de-carepato"
+    "https://redgol.cl/udechile/lucas-barrera-revela-quien-lo-guia-y-aconseja-en-u-de-chile-espejo-de-carepato",
+    "https://redgol.cl/udechile/universidad-de-chile-trabaja-en-lograr-una-renovacion-clave-para-el-2027",
+    "https://redgol.cl/udechile/lucas-barrera-clasico-universitario-declaraciones-u-de-chile-catolica-everton",
+    "https://www.alairelibre.cl/futbol/universidad-de-chile-lucas-barrera-lesion-rodilla-renovacion-contrato-2029/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- extensively confirmed via Spanish Wikipedia, Emol, La Tercera (feature pieces on his career-turnaround story), En Cancha (contract extension report) and Redgol. Born 21 Apr 2006 in Neuquén, Argentina. Debuted for Universidad de Chile 31 Mar 2026; contract extended to 2030 by 30 Apr 2026 per En Cancha. 2026 stats (3 apps, 3 starts, 321 minutes, 1 assist) per Fotmob/Canchallena snippets as of late April 2026 -- likely higher by Sep 2026 but not found in search snippets, so entered as of the last verified date. Height, preferred foot, market value not found in snippets -> null."
+    "notes": "Real, currently active player -- extensively confirmed via Spanish Wikipedia, Emol, La Tercera (feature pieces on his career-turnaround story), En Cancha (contract extension report) and Redgol. Born 21 Apr 2006 in Neuquén, Argentina. Debuted for Universidad de Chile 31 Mar 2026; contract extended to 2030 by 30 Apr 2026 per En Cancha. 2026 stats (3 apps, 3 starts, 321 minutes, 1 assist) per Fotmob/Canchallena snippets as of late April 2026 -- likely higher by Sep 2026 but not found in search snippets, so entered as of the last verified date. Height, preferred foot, market value not found in snippets -> null. CLUB CHECK 2026-12-24: injury_history +1. One outlet gives the renewed contract as 2029 instead of 2030."
   }
 }

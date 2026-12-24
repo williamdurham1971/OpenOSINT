@@ -3,14 +3,18 @@
   "name": "Louis Page",
   "age": 18,
   "date_of_birth": "2008-07-10",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Leicester City",
-  "current_club_league": "EFL Championship",
-  "contract_until": null,
+  "current_club_league": "EFL League One",
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["academy graduate", "central midfielder", "England youth international (U20)", "in-demand teenager"],
+    "tags": [
+      "academy graduate",
+      "central midfielder",
+      "England youth international (U20)",
+      "in-demand teenager"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -58,11 +69,13 @@
     "https://www.si.com/soccer/man-utd-wait-teenage-star-louis-page",
     "https://www.espn.com/soccer/player/_/id/391457/louis-page",
     "https://en.wikipedia.org/wiki/Louis_Page_(footballer,_born_2008)",
-    "https://se.soccerway.com/spelare/page-louis/4GTMXosB"
+    "https://se.soccerway.com/spelare/page-louis/4GTMXosB",
+    "https://thepeoplesperson.com/2026/12/15/leicester-city-boss-russell-martin-urges-louis-page-to-stay-325093/",
+    "https://www.vavel.com/en/data/leicester-city/results/"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract length and exact fee demand not verified in this search; Leicester reportedly want a seven-figure fee for a permanent sale but no confirmed figure was found, so estimated_fee_eur_m is the researcher's rough estimate for an 18-year-old highly-rated Championship academy midfielder linked with Man Utd/Arsenal/Aston Villa. Height/foot not found. Market value not sourced from Transfermarkt directly."
+    "notes": "Contract length and exact fee demand not verified in this search; Leicester reportedly want a seven-figure fee for a permanent sale but no confirmed figure was found, so estimated_fee_eur_m is the researcher's rough estimate for an 18-year-old highly-rated Championship academy midfielder linked with Man Utd/Arsenal/Aston Villa. Height/foot not found. Market value not sourced from Transfermarkt directly. CLUB CHECK 2026-12-24: contract_until None -> 2029; current_club_league 'EFL Championship' -> 'EFL League One'."
   }
 }

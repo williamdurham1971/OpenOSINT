@@ -9,29 +9,17 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Iterable
 
-from ._names import club_tokens, norm
+from ._names import ClubResolver, norm
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 CONFLICTS_PATH = DATA_DIR / "conflicts.json"
 STATUSES = ("open", "resolved", "loan_ok")
 
 _LOAN_RE = re.compile(r"\bloan", re.IGNORECASE)
-
-
-# Hand-curated spellings seen in the player pool that do not token-match a dossier name.
-CLUB_ALIASES = {
-    "inter milan": "inter",
-    "fc inter": "inter",
-    "paris saint germain": "psg",
-    "atletico madrid": "atletico_madrid",
-    "bayern munich": "bayern_munich",
-    "sporting lisbon": "sporting_cp",
-}
 
 
 class ConflictError(ValueError):
@@ -63,30 +51,6 @@ def save_registry(reg: dict, path: Path | None = None) -> None:
 
 
 # --------------------------------------------------------------------- matching
-@dataclass
-class _ClubIndex:
-    clubs: list[dict]
-
-    def resolve(self, club_name: str | None) -> str | None:
-        """Map a free-text club name to a pilot club_id, or None (non-pilot club).
-
-        Exact token-set match only (after accent folding, dropping generic tokens
-        like FC/SC and any parenthetical). Deliberately strict: 'Inter Miami CF'
-        must not map to Inter, nor 'Barcelona SC' to FC Barcelona."""
-        cleaned = re.sub(r"\((?:on )?loan[^)]*\)", " ", club_name or "", flags=re.I)
-        toks = club_tokens(cleaned)
-        if not toks:
-            return None
-        alias = CLUB_ALIASES.get(norm(cleaned))
-        if alias:
-            return alias
-        for c in self.clubs:
-            for cand in (c.get("name"), c.get("short_name"), c["club_id"].replace("_", " ")):
-                if club_tokens(cand) == toks:
-                    return c["club_id"]
-        return None
-
-
 def _squad_names(club: dict) -> set[str]:
     return {norm(p.get("name")) for p in club.get("squad", []) if p.get("name")}
 
@@ -144,7 +108,7 @@ def detect(players: Iterable[dict] | None = None, clubs: Iterable[dict] | None =
     """Return conflict candidates (not persisted). Deterministic order."""
     players = list(players) if players is not None else _load_dir(DATA_DIR / "players")
     clubs = list(clubs) if clubs is not None else _load_dir(DATA_DIR / "clubs")
-    idx = _ClubIndex(clubs)
+    idx = ClubResolver((c["club_id"], (c.get("name"), c.get("short_name"))) for c in clubs)
     by_id = {c["club_id"]: c for c in clubs}
     squads = {cid: _squad_names(c) for cid, c in by_id.items()}
     found: dict[tuple[str, str], dict] = {}

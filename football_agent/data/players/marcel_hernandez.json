@@ -3,20 +3,22 @@
   "name": "Marcel Hernández",
   "age": 37,
   "date_of_birth": "1989-07-11",
-  "nationality": ["CUB"],
+  "nationality": [
+    "CUB"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "CS Herediano",
-  "current_club_league": "Costa Rica Primera Division (FPD)",
+  "current_club": "Inter Santa Tecla",
+  "current_club_league": "El Salvador Primera División",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Costa Rica Primera Division (FPD)",
     "apps": 20,
@@ -39,7 +41,7 @@
       "Clausura 2026 top scorer (12 goals in 20 matches)",
       "leading foreign goalscorer in Costa Rican football (goleador extranjero)",
       "combined 2025 Apertura + 2026 Clausura: 20 goals in 38 matches",
-      "won his third league title in four tournaments with Herediano in Clausura 2026"
+      "won his third league title in four tournaments with Herediano in Clausura 2026, then left for Inter Santa Tecla (El Salvador)"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,15 @@
     "https://buzonderodrigo.com/marcel-hernandez-lidera-a-goleadores-extranjeros-del-futbol-tico/",
     "https://www.ceroacero.es/jugador/marcel-hernandez/198422",
     "https://www.14ymedio.com/deportes/estadistica-comparten-futbolista-cubano-marcel_1_1127240.html",
-    "https://tribuna.com/en/league/primera-division-costa-rica/stats/2025-2026/players/goals/"
+    "https://tribuna.com/en/league/primera-division-costa-rica/stats/2025-2026/players/goals/",
+    "https://diario.elmundo.sv/deportes/internacional-santa-tecla-anuncia-el-fichaje-del-cubano-marcel-hernandez",
+    "https://www.larepublica.net/noticia/bombazo-marcel-hernandez-sale-del-herediano",
+    "https://www.eldiariodehoy.com/deportes/marcel-hernandez-inter-tecla/90359/2026/",
+    "https://www.nacion.com/puro-deporte/futbol/se-confirma-el-fichaje-de-marcel-hernandez-en-el/F7JPDBDTUNBCVPRJSKE3MWN34I/story/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Cuban forward at CS Herediano, top scorer of the 2026 Clausura (12 goals/20 apps) and combined 20 goals in 38 apps across the 2025 Apertura + 2026 Clausura tournaments; won his third Costa Rican title in four tournaments with Herediano. Well above the pilot's 18-27 target age band but included as a strong, verifiable current story to deepen coverage of the under-represented Costa Rica Primera Division. Starts/minutes, market value, contract and wages not publicly available -> null."
+    "notes": "Cuban forward at CS Herediano, top scorer of the 2026 Clausura (12 goals/20 apps) and combined 20 goals in 38 apps across the 2025 Apertura + 2026 Clausura tournaments; won his third Costa Rican title in four tournaments with Herediano. Well above the pilot's 18-27 target age band but included as a strong, verifiable current story to deepen coverage of the under-represented Costa Rica Primera Division. Starts/minutes, market value, contract and wages not publicly available -> null. CLUB CHECK 2026-12-24: current_club 'CS Herediano' -> 'Inter Santa Tecla'; current_club_league 'Costa Rica Primera Division (FPD)' -> 'El Salvador Primera División'; availability 'open to move' -> None."
   }
 }

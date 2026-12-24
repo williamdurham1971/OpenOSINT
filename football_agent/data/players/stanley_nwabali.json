@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": null,
-  "current_club": null,
-  "current_club_league": null,
+  "current_club": "Chippa United",
+  "current_club_league": "Betway Premiership",
   "contract_until": null,
   "market_value_eur_m": 0.8,
-  "estimated_fee_eur_m": 0,
+  "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "for sale",
+  "availability": null,
   "stats_2025_26": {
     "competition": "South African Premiership (Chippa United, prior to Feb 2026 exit)",
     "apps": null,
@@ -40,9 +40,7 @@
     "tags": [
       "Super Eagles' first-choice goalkeeper",
       "standout performer at the 2025 Africa Cup of Nations for Nigeria",
-      "mutually terminated his contract with Chippa United (South Africa) in February 2026 to seek a bigger challenge",
-      "free agent as of search date, has not played a club match since AFCON 2025",
-      "linked with Simba SC (Tanzania), Kaizer Chiefs (South Africa), Raja CA (Morocco) and an unnamed Saudi Pro League club"
+      "left Chippa United by mutual agreement in February 2026 and returned to the club on 12 July 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -72,11 +70,14 @@
     "https://www.legit.ng/sports/football/1706565-big-boost-stanley-nwabali-giant-clubs-show-interest-super-eagles-goalkeeper/",
     "https://en.wikipedia.org/wiki/Stanley_Nwabali",
     "https://www.transfermarkt.co.uk/stanley-nwabali/profil/spieler/677856",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.channelstv.com/2026/07/12/super-eagles-goalkeeper-nwabali-returns-to-chippa-united-five-months-after-exit/",
+    "https://www.timeslive.co.za/sport/soccer/2026-08-11-nwabalis-leadership-key-as-chippa-integrate-eight-new-signings/",
+    "https://www.idiskitimes.co.za/transfer-centre/official-chippa-announce-major-signing/"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added specifically to address the GK under-representation in the pool. Free agent since a mutual contract termination with Chippa United (South African Premiership) in February 2026; has not played competitively since the 2025 AFCON as of the sources reviewed. current_club/current_club_league left null since he is unattached. Multiple credible outlets report interest from Simba SC, Kaizer Chiefs, Raja CA and an unnamed Saudi club; earlier softer links to Al Ettifaq and QPR did not progress. DOB, height, foot, wages and prior-club statline not found in snippets -> null. estimated_fee_eur_m set to 0 reflecting free-agent status. ADDED 2026-12-24: date_of_birth 1996-06-10 (Transfermarkt and an independent source agree); age 29 -> 30 as of 2026-09-11. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-04-09)."
+    "notes": "Added specifically to address the GK under-representation in the pool. Free agent since a mutual contract termination with Chippa United (South African Premiership) in February 2026; has not played competitively since the 2025 AFCON as of the sources reviewed. current_club/current_club_league left null since he is unattached. Multiple credible outlets report interest from Simba SC, Kaizer Chiefs, Raja CA and an unnamed Saudi club; earlier softer links to Al Ettifaq and QPR did not progress. DOB, height, foot, wages and prior-club statline not found in snippets -> null. estimated_fee_eur_m set to 0 reflecting free-agent status. ADDED 2026-12-24: date_of_birth 1996-06-10 (Transfermarkt and an independent source agree); age 29 -> 30 as of 2026-09-11. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-04-09). CLUB CHECK 2026-12-24: current_club None -> 'Chippa United'; current_club_league None -> 'Betway Premiership'; availability 'for sale' -> None; estimated_fee_eur_m 0 -> None. Move reported 2026-07-12 (free)."
   }
 }

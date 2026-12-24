@@ -15,7 +15,7 @@
   "height_cm": 169,
   "current_club": "Mumbai City FC",
   "current_club_league": "Indian Super League",
-  "contract_until": 2026,
+  "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -83,11 +83,14 @@
     "https://www.mumbaicityfc.com/news/vikram-partap-singh-signs-extension-with-mumbai-city-fc-until-2026",
     "https://www.redbull.com/us-en/athlete/vikram-partap-singh",
     "https://www.transfermarkt.co.uk/vikram-partap-singh/profil/spieler/642350",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://khelnow.com/football/indian-football-mumbai-city-fc-isl-2026-27-complete-squad",
+    "https://khelnow.com/football/indian-football-isl-2026-27-transfer-completed",
+    "https://khelnow.com/football/indian-football-isl-26-27-mumbai-city-players-to-watch"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 16 Jan 2002, Indian forward, 2023-24 ISL Cup winner with Mumbai City [8 goals, Emerging Player of the League], 19 career club goals, 14 India caps/1 goal) confirmed via Wikipedia/ESPN/ISL.com. 2025/26 season snapshot (13 apps, 1 goal) from a Sofascore-derived squad-scoring table - may be a partial-season figure. contract_until (2026) reflects a club-announced extension 'until 2026' which may mean end of the 2026-27 season under Indian football's mid-year season convention; treated at face value. No market value or fee data found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
+    "notes": "Bio (DOB 16 Jan 2002, Indian forward, 2023-24 ISL Cup winner with Mumbai City [8 goals, Emerging Player of the League], 19 career club goals, 14 India caps/1 goal) confirmed via Wikipedia/ESPN/ISL.com. 2025/26 season snapshot (13 apps, 1 goal) from a Sofascore-derived squad-scoring table - may be a partial-season figure. contract_until (2026) reflects a club-announced extension 'until 2026' which may mean end of the 2026-27 season under Indian football's mid-year season convention; treated at face value. No market value or fee data found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm. CLUB CHECK 2026-12-24: contract_until 2026 -> None. He extended in summer 2026, but no source found gives the new end date."
   }
 }

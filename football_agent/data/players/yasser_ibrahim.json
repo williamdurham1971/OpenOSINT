@@ -12,13 +12,13 @@
   "height_cm": 185,
   "current_club": "Al Ahly",
   "current_club_league": "Egyptian Premier League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 0.275,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "not for sale",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Egyptian Premier League",
     "apps": null,
@@ -52,7 +52,13 @@
     "discipline": null,
     "notes": null
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "ankle ligament (September 2026, recovered by October)",
+      "season": "2026/27",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
     "languages": null,
     "family_situation": null,
@@ -64,11 +70,14 @@
     "https://www.fotmob.com/players/533403/yasser-ibrahim",
     "https://en.wikipedia.org/wiki/Yasser_Ibrahim",
     "https://www.transfermarkt.co.uk/yasser-ibrahim/profil/spieler/237425",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://m.akhbarelyom.com/news/newdetails/4875753/1/إصابة-ياسر-إبراهيم-بالتواء-في-الكاحل",
+    "https://m.akhbarelyom.com/news/newdetails/4897575/1/أضا-يكشف-موقف-نجم-الأهلي-من-التجديد",
+    "https://www.fotmob.com/players/533403"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 10 Feb 1993. Signed to Al Ahly in Jan 2019 for a reported EGP13m fee. Older profile included for depth/benchmarking value only, not a priority export target given age. 2025/26 stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
+    "notes": "DOB 10 Feb 1993. Signed to Al Ahly in Jan 2019 for a reported EGP13m fee. Older profile included for depth/benchmarking value only, not a priority export target given age. 2025/26 stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20). CLUB CHECK 2026-12-24: contract_until None -> 2027; availability 'not for sale' -> 'contract running down'; injury_history +1. An October 2026 report says he is likely to leave in January or at the end of the season."
   }
 }

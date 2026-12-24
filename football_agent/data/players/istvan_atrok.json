@@ -3,20 +3,22 @@
   "name": "István Átrok",
   "age": 20,
   "date_of_birth": "2005-12-06",
-  "nationality": ["HUN"],
+  "nationality": [
+    "HUN"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "MTK Budapest",
-  "current_club_league": "NB I",
-  "contract_until": null,
+  "current_club": "SV Zulte Waregem",
+  "current_club_league": "Belgian Pro League",
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "NB I",
     "apps": null,
@@ -35,14 +37,27 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left winger", "Hungarian domestic talent", "productive 2025/26 season (5 goals in ~1071 minutes)"],
+    "tags": [
+      "left winger",
+      "Hungarian domestic talent",
+      "productive 2025/26 season (5 goals in ~1071 minutes)",
+      "joined Zulte Waregem from MTK Budapest in July 2026, listed in Belgium as Zalán Atrok"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["hu"],
+    "languages": [
+      "hu"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +66,16 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://www.fotmob.com/players/1439356/istvan-atrok", "https://fbref.com/en/squads/e44db2c6/2025-2026/"],
+  "sources": [
+    "https://www.fotmob.com/players/1439356/istvan-atrok",
+    "https://fbref.com/en/squads/e44db2c6/2025-2026/",
+    "https://www.dhnet.be/dernieres-depeches/2026/07/23/jupiler-pro-league-linternational-espoir-hongrois-zalan-atrok-rejoint-zulte-waregem-TNLEBZ5MFZBV3A7XAPJ5F6FSDE/",
+    "https://www.fichajes.com/equipo/sv-zulte-waregem/altas-bajas/",
+    "https://www.maxifoot.fr/joueur/zalan-atrok-260275.htm"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Only basic bio and 2025/26 NB I minutes/goals/assists (5g, 1a, 1071 min) verifiable via search snippets. Contract, value, fee, physical attributes and off-pitch data not found -> null."
+    "notes": "Only basic bio and 2025/26 NB I minutes/goals/assists (5g, 1a, 1071 min) verifiable via search snippets. Contract, value, fee, physical attributes and off-pitch data not found -> null. CLUB CHECK 2026-12-24: current_club 'MTK Budapest' -> 'SV Zulte Waregem'; current_club_league 'NB I' -> 'Belgian Pro League'; contract_until None -> 2029; availability 'open to move' -> None. Move reported 2026-07-23 (transfer)."
   }
 }

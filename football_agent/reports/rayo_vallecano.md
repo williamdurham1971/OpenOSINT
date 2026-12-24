@@ -86,8 +86,8 @@ Budget: €5m · wage ceiling €n/am net
   - Sean Zawadzki → Rayo Vallecano at CB: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Jack Milne** — 80.7/100 (strong match, confidence medium)
   - Jack Milne → Rayo Vallecano at CB: strong match (80.7/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (50).
-- **Thabo Moloisane** — 78.8/100 (strong match, confidence medium)
-  - Thabo Moloisane → Rayo Vallecano at CB: strong match (78.8/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Thabo Moloisane** — 78.2/100 (strong match, confidence medium)
+  - Thabo Moloisane → Rayo Vallecano at CB: strong match (78.2/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### LB — medium priority
 Profile: attacking left-back  

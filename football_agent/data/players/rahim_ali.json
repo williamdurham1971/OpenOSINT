@@ -12,7 +12,7 @@
   "height_cm": 179,
   "current_club": "Odisha FC",
   "current_club_league": "Indian Super League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -72,11 +72,14 @@
     "https://khelnow.com/football/indian-football-isl-2025-26-odisha-fc-predicted-xi-202602",
     "https://www.indiasportshub.com/articles/odisha-fc-enter-a-reset-phase-ahead-of-2025-26-as-squad-overhaul-signals-strategic-shift",
     "https://www.transfermarkt.co.uk/rahim-ali/profil/spieler/543344",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://khelnow.com/football/indian-football-isl-2026-27-odisha-fc-squad",
+    "https://www.espn.com/soccer/player/_/id/266618",
+    "https://nl.soccerway.com/speler/ali-rahim/WlVzCdUF/transfers"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 season goal/assist/apps stats were not found in available search snippets -> all null. Role as Odisha's lead striker for 2025/26 following departures of foreign attackers is well sourced from squad-preview articles. Contract, market value, wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
+    "notes": "2025/26 season goal/assist/apps stats were not found in available search snippets -> all null. Role as Odisha's lead striker for 2025/26 following departures of foreign attackers is well sourced from squad-preview articles. Contract, market value, wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

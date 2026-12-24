@@ -3,14 +3,18 @@
   "name": "Felipe Morais",
   "age": 18,
   "date_of_birth": "2008-08-29",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Cruzeiro EC",
   "current_club_league": "Brasileirão Série A",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 14.5,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,14 @@
     "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/clube-europeu-oferece-75-milhoes-por-meia-e-cruzeiro-toma-decisao/",
     "https://www.otempo.com.br/sports/cruzeiro/2026/8/29/cruzeiro-recusa-proposta-de-r-75-milhoes-por-felipe-morais-joia-lapidada-por-artur-jorge",
     "https://moonbh.com.br/esportes/cruzeiro/2026/08/29/cruzeiro-recusa-oferta-shakhtar-donetsk-felipe-morais-87-milhoes/",
-    "https://en.wikipedia.org/wiki/Felipe_Morais"
+    "https://en.wikipedia.org/wiki/Felipe_Morais",
+    "https://www.transferfeed.com/transfers/felipe-de-morais-barbosa-penna-dos-santos-cruzeiro-shakhtar-donetsk/50654246",
+    "https://www.lance.com.br/cruzeiro/cruzeiro-recusa-investida-europeia-por-felipe-morais.html",
+    "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-a/2026/714637"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Shakhtar Donetsk's formal ~EUR 14.5m offer (EUR 12.5m fixed + EUR 2m add-ons, reported late Aug 2026) and Cruzeiro's rejection are corroborated across three independent Brazilian outlets (itatiaia.com.br, otempo.com.br, moonbh.com.br) -> estimated_fee_eur_m set to that reported figure; Cruzeiro's refusal is the basis for 'not for sale'. Senior first-team minutes/stats not yet confirmed in search snippets - only U20/Copinha (3 apps, 1 goal) and Brazil U17 World Cup figures found, so apps/goals reflect youth-level football, not Brasileirão senior football; assists, minutes, starts left null. Height, foot, contract_until, market value and wage not found -> null."
+    "notes": "Shakhtar Donetsk's formal ~EUR 14.5m offer (EUR 12.5m fixed + EUR 2m add-ons, reported late Aug 2026) and Cruzeiro's rejection are corroborated across three independent Brazilian outlets (itatiaia.com.br, otempo.com.br, moonbh.com.br) -> estimated_fee_eur_m set to that reported figure; Cruzeiro's refusal is the basis for 'not for sale'. Senior first-team minutes/stats not yet confirmed in search snippets - only U20/Copinha (3 apps, 1 goal) and Brazil U17 World Cup figures found, so apps/goals reflect youth-level football, not Brasileirão senior football; assists, minutes, starts left null. Height, foot, contract_until, market value and wage not found -> null. CLUB CHECK 2026-12-24: contract_until None -> 2029."
   }
 }

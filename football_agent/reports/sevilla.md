@@ -107,21 +107,21 @@ Budget: €8m · wage ceiling €n/am net
   - Sean Zawadzki → Sevilla at CB: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
 - **Jack Milne** — 76.3/100 (good match, confidence medium)
   - Jack Milne → Sevilla at CB: good match (76.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (50).
-- **Thabo Moloisane** — 76.2/100 (good match, confidence medium)
-  - Thabo Moloisane → Sevilla at CB: good match (76.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Thabo Moloisane** — 75.7/100 (good match, confidence medium)
+  - Thabo Moloisane → Sevilla at CB: good match (75.7/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### RB — medium priority
 Profile: athletic right-back  
 Why: Juanlu sold; Carmona out (medical), leaving Juan Iglesias as the only senior option.  
 Budget: €5m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 79.0/100 (strong match, confidence medium)
-  - Kevin Amaro → Sevilla at RB: strong match (79.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Ian Garguez** — 72.8/100 (good match, confidence medium)
-  - Ian Garguez → Sevilla at RB: good match (72.8/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
+- **Kevin Amaro** — 78.1/100 (strong match, confidence medium)
+  - Kevin Amaro → Sevilla at RB: strong match (78.1/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (50).
+- **Ian Garguez** — 72.4/100 (good match, confidence medium)
+  - Ian Garguez → Sevilla at RB: good match (72.4/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
-- **Brian Barboza** — 72.0/100 (good match, confidence medium)
-  - Brian Barboza → Sevilla at RB: good match (72.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Ronan Kpakio** — 71.7/100 (good match, confidence medium)
+  - Ronan Kpakio → Sevilla at RB: good match (71.7/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (53).
 
 ### ST — low priority
 Profile: proven La Liga goalscorer  
@@ -130,8 +130,8 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Nicolás López** — 73.8/100 (good match, confidence medium)
   - Nicolás López → Sevilla at ST: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Leandro Godoy** — 72.4/100 (good match, confidence medium)
-  - Leandro Godoy → Sevilla at ST: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Leandro Godoy** — 72.0/100 (good match, confidence medium)
+  - Leandro Godoy → Sevilla at ST: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mohamed Bayo** — 71.6/100 (good match, confidence medium)
   - Mohamed Bayo → Sevilla at ST: good match (71.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 

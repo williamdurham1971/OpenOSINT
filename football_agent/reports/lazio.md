@@ -94,20 +94,20 @@ Budget: €n/am · wage ceiling €n/am net
   - ⚠ Current club publicly not selling.
 - **Antonio Palumbo** — 70.8/100 (good match, confidence medium)
   - Antonio Palumbo → Lazio at AM: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Toni Fruk** — 70.8/100 (good match, confidence medium)
-  - Toni Fruk → Lazio at AM: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Toni Fruk** — 70.7/100 (good match, confidence medium)
+  - Toni Fruk → Lazio at AM: good match (70.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ### GK — low priority
 Profile: experienced back-up/competition for Mandas  
 Why: Provedel sold; depth behind Mandas not sourced.  
 Budget: €3m · wage ceiling €n/am net
 
-- **El Mehdi Al Harrar** — 67.3/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Lazio at GK: good match (67.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Hamad Al-Meqbaali** — 64.0/100 (possible, confidence medium)
-  - Hamad Al-Meqbaali → Lazio at GK: possible (64.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Kwadwo Bonsu** — 63.4/100 (possible, confidence medium)
-  - Kwadwo Bonsu → Lazio at GK: possible (63.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **El Mehdi Al Harrar** — 67.0/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Lazio at GK: good match (67.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Hamad Al-Meqbaali** — 63.0/100 (possible, confidence medium)
+  - Hamad Al-Meqbaali → Lazio at GK: possible (63.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Amas Obasogie** — 62.2/100 (possible, confidence medium)
+  - Amas Obasogie → Lazio at GK: possible (62.2/100). Driven by financial feasibility and statistical fit; weakest area is cultural adaptation (40).
 
 ## Sources
 

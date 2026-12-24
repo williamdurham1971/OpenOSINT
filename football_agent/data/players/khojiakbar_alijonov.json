@@ -3,14 +3,16 @@
   "name": "Khojiakbar Alijonov",
   "age": 29,
   "date_of_birth": "1997-04-19",
-  "nationality": ["UZB"],
+  "nationality": [
+    "UZB"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": 180,
   "current_club": "Pakhtakor Tashkent",
   "current_club_league": "Uzbekistan Super League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,14 @@
   "sources": [
     "https://www.wikidata.org/wiki/Q64853255",
     "https://www.fotmob.com/players/1259190/khojiakbar-alijonov",
-    "https://www.thesportsdb.com/player/34231667-khojiakbar-alijonov"
+    "https://www.thesportsdb.com/player/34231667-khojiakbar-alijonov",
+    "https://global.espn.com/football/player/_/id/274005/khojiakbar-alijonov",
+    "https://zamin.uz/en/sport/187012-pakhtakor-signs-contract-with-hojiakbar-alijanov-until-2027.html",
+    "https://en.wikipedia.org/wiki/Khojiakbar_Alijonov"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name Hojiakbar Ulug'bek o'g'li Alijonov (also transliterated Khoziakbar Alidzhanov), born 19 April 1997 in Tashkent, height 1.80m, right-back for Pakhtakor and the Uzbekistan national team since his 2018 debut, 40+ caps across friendlies/AFC Asian Cup/World Cup qualifiers. No verifiable 2025/26 club statistics, contract length or market value found in snippets -> null. Older than the assignment's preferred 18-27 age band (29) but included as a genuine, well-documented Pakhtakor/national-team veteran with an established transfer profile."
+    "notes": "Full name Hojiakbar Ulug'bek o'g'li Alijonov (also transliterated Khoziakbar Alidzhanov), born 19 April 1997 in Tashkent, height 1.80m, right-back for Pakhtakor and the Uzbekistan national team since his 2018 debut, 40+ caps across friendlies/AFC Asian Cup/World Cup qualifiers. No verifiable 2025/26 club statistics, contract length or market value found in snippets -> null. Older than the assignment's preferred 18-27 age band (29) but included as a genuine, well-documented Pakhtakor/national-team veteran with an established transfer profile. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

@@ -94,12 +94,13 @@ Profile: younger right-back
 Why: Nyom and Iglesias left; Femenia is 35 and was injured in Sept; Andres Garcia covering.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 73.8/100 (good match, confidence medium)
-  - Kevin Amaro → Getafe at RB: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Ronan Kpakio** — 69.9/100 (good match, confidence medium)
-  - Ronan Kpakio → Getafe at RB: good match (69.9/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (49).
-- **Nathaniel Atkinson** — 68.8/100 (good match, confidence medium)
-  - Nathaniel Atkinson → Getafe at RB: good match (68.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (48).
+- **Kevin Amaro** — 72.8/100 (good match, confidence medium)
+  - Kevin Amaro → Getafe at RB: good match (72.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Ronan Kpakio** — 70.2/100 (good match, confidence medium)
+  - Ronan Kpakio → Getafe at RB: good match (70.2/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Brian Barboza** — 70.1/100 (good match, confidence medium)
+  - Brian Barboza → Getafe at RB: good match (70.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### LB — low priority
 Profile: left-back succession  
@@ -108,11 +109,10 @@ Budget: €3m · wage ceiling €n/am net
 
 - **Jose Gaya** — 66.9/100 (good match, confidence medium)
   - Jose Gaya → Getafe at LB: good match (66.9/100). Driven by statistical fit and positional need; weakest area is positional need (48).
-- **Mohamed Naoufel Khacef** — 65.3/100 (possible, confidence medium)
-  - Mohamed Naoufel Khacef → Getafe at LB: possible (65.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-- **Ahmed Fatouh** — 64.2/100 (possible, confidence medium)
-  - Ahmed Fatouh → Getafe at LB: possible (64.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-  - ⚠ Current club publicly not selling.
+- **Ahmed Fatouh** — 64.7/100 (possible, confidence medium)
+  - Ahmed Fatouh → Getafe at LB: possible (64.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Ignacio Galván** — 63.8/100 (possible, confidence medium)
+  - Ignacio Galván → Getafe at LB: possible (63.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

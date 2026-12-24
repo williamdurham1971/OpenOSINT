@@ -3,14 +3,18 @@
   "name": "Sardorbek Bakhromov",
   "age": 21,
   "date_of_birth": "2005-02-16",
-  "nationality": ["UZB"],
+  "nationality": [
+    "UZB"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Nasaf Qarshi",
   "current_club_league": "Uzbekistan Super League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.espn.com/soccer/player/_/id/392179/sardorbek-bakhromov",
     "https://targetscouting.com/2025/10/01/sardorbek-bakhromov-nasaf-scout-report/",
-    "https://www.sofascore.com/football/player/sardorbek-bakhromov/1651894"
+    "https://www.sofascore.com/football/player/sardorbek-bakhromov/1651894",
+    "https://daryo.uz/2026/10/24/superliga-nasaf-oz-maydonida-sogdiyonadan-ustun-keldi/",
+    "https://www.soccerway.com/player/bakhromov-sardorbek/hruZmL0f/transfers"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB (16 Feb 2005), club (Nasaf Qarshi) and role description (attacking #8, ball-carrying strength) sourced from a dedicated October 2025 scout report (targetscouting.com) plus ESPN/Sofascore profile pages. WebSearch also surfaced a live-table snippet crediting a 'Sardorbek Bakhromov' rating of 7.66 in current Nasaf league form but without a verifiable apps/goals breakdown, so season stats are left null rather than guessed. No market value, contract or foot data found."
+    "notes": "DOB (16 Feb 2005), club (Nasaf Qarshi) and role description (attacking #8, ball-carrying strength) sourced from a dedicated October 2025 scout report (targetscouting.com) plus ESPN/Sofascore profile pages. WebSearch also surfaced a live-table snippet crediting a 'Sardorbek Bakhromov' rating of 7.66 in current Nasaf league form but without a verifiable apps/goals breakdown, so season stats are left null rather than guessed. No market value, contract or foot data found. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

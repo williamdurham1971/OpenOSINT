@@ -3,13 +3,15 @@
   "name": "Thitipat Ekarunpong",
   "age": 21,
   "date_of_birth": "2005-09-18",
-  "nationality": ["THA"],
+  "nationality": [
+    "THA"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Nakhon Pathom United (on loan from BG Pathum United)",
-  "current_club_league": "Thai League 1",
+  "current_club_league": "Thai League 2",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["th"],
+    "languages": [
+      "th"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,15 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Thitipat_Ekarunpong",
-    "https://us.soccerway.com/player/ekarunpong-thitipat/IHtZJ0yT/"
+    "https://us.soccerway.com/player/ekarunpong-thitipat/IHtZJ0yT/",
+    "https://www.fotmob.com/players/1544583/thitipat-ekarunpong",
+    "https://us.soccerway.com/player/ekarunpong-thitipat/IHtZJ0yT/transfers",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_BG_Pathum_United_F.C._season",
+    "https://www.ballthai.com/%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%9B%E0%B8%90%E0%B8%A1-%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2-16-%E0%B9%81%E0%B8%82%E0%B9%89%E0%B8%87-%E0%B8%A5%E0%B8%B8%E0%B8%A2-%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81-2-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2026-27/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 18 Sep 2005 in Samut Songkhram, Thailand. Promoted to BG Pathum United's senior squad for the 2023-24 Thai League 1 season, debuting 25 Sep 2023 (2-0 loss to Bangkok United). Loaned to Tampines Rovers (Singapore Premier League) in January 2024, and per a soccerway snippet is currently out on loan at Nakhon Pathom United. Parent club (BG Pathum United) is one of the assignment's named target clubs even though he is presently out on loan. No 2025/26 statistics, contract length, market value, height or foot data found in snippets -> null."
+    "notes": "Born 18 Sep 2005 in Samut Songkhram, Thailand. Promoted to BG Pathum United's senior squad for the 2023-24 Thai League 1 season, debuting 25 Sep 2023 (2-0 loss to Bangkok United). Loaned to Tampines Rovers (Singapore Premier League) in January 2024, and per a soccerway snippet is currently out on loan at Nakhon Pathom United. Parent club (BG Pathum United) is one of the assignment's named target clubs even though he is presently out on loan. No 2025/26 statistics, contract length, market value, height or foot data found in snippets -> null. CLUB CHECK 2026-12-24: current_club_league 'Thai League 1' -> 'Thai League 2'. UNRESOLVED: sources disagree on whether the Nakhon Pathom loan ended on 30 June 2026 or continued into 2026/27. Nakhon Pathom play in Thai League 2."
   }
 }

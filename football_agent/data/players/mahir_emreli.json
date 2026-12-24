@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": 187,
-  "current_club": "Raków Częstochowa",
+  "current_club": "Raków Częstochowa (on loan from 1. FC Kaiserslautern)",
   "current_club_league": "Ekstraklasa",
-  "contract_until": 2027,
+  "contract_until": null,
   "market_value_eur_m": 0.6,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Ekstraklasa",
     "apps": null,
@@ -72,11 +72,14 @@
     "https://www.rakow.com/en/w/mahir-emreli-nowym-zawodnikiem-rakowa-",
     "https://www.fotmob.com/players/464251/mahir-emreli",
     "https://www.transfermarkt.co.uk/mahir-emreli/profil/spieler/255957",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.wochenblatt-reporter.de/kaiserslautern/c-sport/fck-verleiht-offensivmann-mahir-emreli-ins-ausland_a829313",
+    "https://www.flashscore.pl/wiadomosci/oficjalnie-rakow-sprowadza-pierwszego-azera-kibice-powinni-pamietac-mahira-emreliego/fsdNvbW9/",
+    "https://report.az/2929705"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "3 goals, 1 assist figure is for the 2026/27 Ekstraklasa season (current, early-season sample) per FotMob snippet, not a completed 2025/26 season -- he joined Rakow on loan from Kaiserslautern in the 2026 window. Loan deal runs to end of 2026/27 with an option to buy; contract_until reflects the loan term. Market value, fee and wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
+    "notes": "3 goals, 1 assist figure is for the 2026/27 Ekstraklasa season (current, early-season sample) per FotMob snippet, not a completed 2025/26 season -- he joined Rakow on loan from Kaiserslautern in the 2026 window. Loan deal runs to end of 2026/27 with an option to buy; contract_until reflects the loan term. Market value, fee and wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01). CLUB CHECK 2026-12-24: current_club 'Raków Częstochowa' -> 'Raków Częstochowa (on loan from 1. FC Kaiserslautern)'; contract_until 2027 -> None; availability 'open to move' -> 'loan possible'. Move reported 2026-07-18 (loan). The 2027 contract date was the end of the loan; sources differ on whether the Kaiserslautern contract ends in 2027 or 2028, so it is null."
   }
 }

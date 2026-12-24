@@ -102,8 +102,8 @@ Budget: €8m · wage ceiling €n/am net
   - Kevin Amaro → Strasbourg at RB: strong match (79.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Rodrigo Pinheiro** — 72.1/100 (good match, confidence medium)
   - Rodrigo Pinheiro → Strasbourg at RB: good match (72.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Ronan Kpakio** — 71.3/100 (good match, confidence medium)
-  - Ronan Kpakio → Strasbourg at RB: good match (71.3/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Ronan Kpakio** — 71.5/100 (good match, confidence medium)
+  - Ronan Kpakio → Strasbourg at RB: good match (71.5/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

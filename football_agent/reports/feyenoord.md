@@ -122,14 +122,14 @@ Profile: direct 1v1 winger, resale value
 Why: Sterling departed; Diarra unproductive in 2025/26; Nelson is on a one-year deal  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Oswin Appollis** — 76.3/100 (good match, confidence medium)
-  - Oswin Appollis → Feyenoord at LW: good match (76.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Would block a young starter (Gaoussou Diarra, 22) — check pathway politics.
-- **Alassane Gueye** — 75.4/100 (good match, confidence medium)
-  - Alassane Gueye → Feyenoord at LW: good match (75.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 76.1/100 (good match, confidence medium)
+  - Oswin Appollis → Feyenoord at LW: good match (76.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Gaoussou Diarra, 22) — check pathway politics.
 - **Ernest Muçi** — 75.3/100 (good match, confidence medium)
   - Ernest Muçi → Feyenoord at LW: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+  - ⚠ Would block a young starter (Gaoussou Diarra, 22) — check pathway politics.
+- **Hugo Álvarez** — 74.5/100 (good match, confidence medium)
+  - Hugo Álvarez → Feyenoord at LW: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Gaoussou Diarra, 22) — check pathway politics.
 
 ## Sources

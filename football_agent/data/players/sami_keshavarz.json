@@ -3,9 +3,13 @@
   "name": "Sami Keshavarz",
   "age": 20,
   "date_of_birth": "2006-08-18",
-  "nationality": ["CAN"],
+  "nationality": [
+    "CAN"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": 170,
   "current_club": "Pacific FC",
@@ -16,7 +20,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Canadian Premier League",
     "apps": 24,
@@ -55,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +74,15 @@
     "https://en.wikipedia.org/wiki/Sami_Keshavarz",
     "https://www.sofascore.com/football/player/sami-keshavarz/1839464",
     "https://pacificfc.canpl.ca/article/pacific-fc-sign-local-midfielder-sami-keshavarz-to-professional-contract",
-    "https://www.cplsoccer.com/news/eight-u-21-canadians-to-watch-during-the-2026-cpl-season"
+    "https://www.cplsoccer.com/news/eight-u-21-canadians-to-watch-during-the-2026-cpl-season",
+    "https://northerntribune.ca/pacific-end-of-season-roster-2026/",
+    "https://www.oursportscentral.com/services/releases/pacific-fc-announces-end-of-season-roster-update/n-6429663",
+    "https://cplcontracts.ca/clubs/pacific",
+    "https://ca.soccerway.com/player/keshavarz-sami/ETXSG9v3"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, and career/contract details from Wikipedia/Sofascore/Pacific FC/CPLsoccer.com snippets. Market value and wages not found -> null. Named among CPL's U-21s to watch for 2026."
+    "notes": "DOB, height, and career/contract details from Wikipedia/Sofascore/Pacific FC/CPLsoccer.com snippets. Market value and wages not found -> null. Named among CPL's U-21s to watch for 2026. CLUB CHECK 2026-12-24: availability 'open to move' -> 'contract running down'. Pacific FC declined his 2027 option in December 2026, so he is a free agent from 2027-01-01."
   }
 }

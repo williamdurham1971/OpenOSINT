@@ -14,7 +14,7 @@
   "height_cm": null,
   "current_club": "Al Ain FC",
   "current_club_league": "UAE Pro League",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
@@ -64,11 +64,14 @@
   },
   "sources": [
     "https://www.fotmob.com/players/964040/matias-palacios",
-    "https://sharjah24.ae/en/Articles/2026/08/04/KMR19"
+    "https://sharjah24.ae/en/Articles/2026/08/04/KMR19",
+    "https://www.alkhaleej.ae/2026-11-23/رياضة/رياضة-الإمارات/العين-يفقد-أول-نقطتين-في-نخبة-آسيا",
+    "https://www.espn.com/soccer/match/_/gameId/401912629",
+    "https://alainclub.ae/fc/?p=6490"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 10 May 2002. 2025/26 UAE Pro League: 7 goals, 5 assists (strong output for a central midfielder). Shortlisted alongside Al Ain teammates Kodjo Laba and Soufiane Rahimi for the league's 2025/26 Golden Ball (Best Player) award. Capped for Argentina U17 (4 goals in 14 matches). Career club total: 18 goals in 124 matches. Market value not retrieved -> null."
+    "notes": "DOB 10 May 2002. 2025/26 UAE Pro League: 7 goals, 5 assists (strong output for a central midfielder). Shortlisted alongside Al Ain teammates Kodjo Laba and Soufiane Rahimi for the league's 2025/26 Golden Ball (Best Player) award. Capped for Argentina U17 (4 goals in 14 matches). Career club total: 18 goals in 124 matches. Market value not retrieved -> null. CLUB CHECK 2026-12-24: contract_until None -> 2029."
   }
 }

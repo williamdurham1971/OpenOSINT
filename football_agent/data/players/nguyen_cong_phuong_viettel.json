@@ -3,12 +3,14 @@
   "name": "Nguyen Cong Phuong (b. 2006)",
   "age": 20,
   "date_of_birth": "2006-06-03",
-  "nationality": ["VIE"],
+  "nationality": [
+    "VIE"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Viettel",
+  "current_club": "Hai Phong FC (on loan from The Cong-Viettel)",
   "current_club_league": "V.League 1",
   "contract_until": null,
   "market_value_eur_m": 0.071,
@@ -16,7 +18,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "V.League 1",
     "apps": 2,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["vi"],
+    "languages": [
+      "vi"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,15 @@
   "sources": [
     "https://www.flashscoreusa.com/player/nguyen-cong-phuong/YiqYFwTd/",
     "https://vn.soccerway.com/cau-thu/nguyen-cong-phuong/YiqYFwTd",
-    "https://www.vietnam.vn/en/nguyen-cong-phuong-nguoi-hung-giup-u23-viet-nam-vo-dich-dong-nam-a-la-ai"
+    "https://www.vietnam.vn/en/nguyen-cong-phuong-nguoi-hung-giup-u23-viet-nam-vo-dich-dong-nam-a-la-ai",
+    "https://danviet.vn/hai-phong-fc-cong-bo-cung-luc-6-tan-binh-d1439060.html",
+    "https://thethao247.vn/191838-hai-phong-cong-bo-loat-tan-binh-cuc-khung-truoc-vleague-2026-27-d426109.html",
+    "https://us.soccerway.com/player/nguyen-cong-phuong/YiqYFwTd/",
+    "https://tienphong.vn/truc-tiep-cong-an-ha-noi-vs-hai-phong-1-1-h2-vao-cong-phuong-ghi-ban-post1903989.tpo"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 3 June 2006, midfielder for Viettel in V.League 1. Career V.League record per Soccerway/Flashscore snippet: 2025/26: 2 apps, 0 goals; 2024/25: 16 apps, 0 goals, 1 card; 2023/24: 5 apps, 0 goals, 1 card; total 23 apps, 0 goals across seasons. Market value listed as EUR 71k in the same snippet. Captain of Vietnam U20 and previously U17 (Best Player + Top Scorer at a national U17 tournament); reported to have scored a golden goal for an Vietnam U23 side against Indonesia U23 in a regional youth tournament (exact competition/date not specified in snippet). This is a distinct individual from the well-known senior international forward of the same name (b.1995) -- flagged explicitly to avoid confusion given the identical name is a known duplication risk in Vietnamese football data. Minutes, assists, contract length, height, foot not found -> null."
+    "notes": "Born 3 June 2006, midfielder for Viettel in V.League 1. Career V.League record per Soccerway/Flashscore snippet: 2025/26: 2 apps, 0 goals; 2024/25: 16 apps, 0 goals, 1 card; 2023/24: 5 apps, 0 goals, 1 card; total 23 apps, 0 goals across seasons. Market value listed as EUR 71k in the same snippet. Captain of Vietnam U20 and previously U17 (Best Player + Top Scorer at a national U17 tournament); reported to have scored a golden goal for an Vietnam U23 side against Indonesia U23 in a regional youth tournament (exact competition/date not specified in snippet). This is a distinct individual from the well-known senior international forward of the same name (b.1995) -- flagged explicitly to avoid confusion given the identical name is a known duplication risk in Vietnamese football data. Minutes, assists, contract length, height, foot not found -> null. CLUB CHECK 2026-12-24: current_club 'Viettel' -> 'Hai Phong FC (on loan from The Cong-Viettel)'; availability 'open to move' -> 'loan possible'. Move reported 2026-06-29 (loan)."
   }
 }

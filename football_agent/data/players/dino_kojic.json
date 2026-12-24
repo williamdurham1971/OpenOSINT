@@ -3,14 +3,18 @@
   "name": "Dino Kojić",
   "age": 21,
   "date_of_birth": "2005-04-04",
-  "nationality": ["SVN"],
+  "nationality": [
+    "SVN"
+  ],
   "position": "CM",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": null,
   "height_cm": 187,
   "current_club": "NK Olimpija Ljubljana",
   "current_club_league": "Slovenian PrvaLiga",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sl"],
+    "languages": [
+      "sl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,15 @@
   "sources": [
     "https://www.sofascore.com/football/player/dino-kojic/1893261",
     "https://www.espn.com/soccer/player/_/id/387650/dino-kojic",
-    "https://www.premierleague.com/players/147309/Dino-Kojic/overview"
+    "https://www.premierleague.com/players/147309/Dino-Kojic/overview",
+    "https://nkolimpija.si/kojic-junak-tekme/",
+    "https://ekipa.svet24.si/sport/nogomet/prva-liga/nk-olimpija-branko-milovanovic-vidovsek-kojic-trencovski-marin-ristic-1948733",
+    "https://sportklub.si/nogomet/dragulj-olimpije-na-radarju-evropskega-velikana/",
+    "https://hr.soccerway.com/igrac/kojic-dino/r3CnZ99A"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, height and continental-competition minutes (1 start, 1 sub appearance in 2025 Champions League qualifying, 0 goals/assists) from Sofascore/ESPN-derived snippets via WebSearch. 2025/26 domestic PrvaLiga stats (apps/goals/assists) not found in available snippets -> left null rather than guess. Preferred foot, contract expiry, market value, fee and wage not found -> null. Included as a young (20yo), tall, physically imposing central-midfield prospect with early continental experience despite thin statistical record."
+    "notes": "DOB, height and continental-competition minutes (1 start, 1 sub appearance in 2025 Champions League qualifying, 0 goals/assists) from Sofascore/ESPN-derived snippets via WebSearch. 2025/26 domestic PrvaLiga stats (apps/goals/assists) not found in available snippets -> left null rather than guess. Preferred foot, contract expiry, market value, fee and wage not found -> null. Included as a young (20yo), tall, physically imposing central-midfield prospect with early continental experience despite thin statistical record. CLUB CHECK 2026-12-24: contract_until None -> 2029."
   }
 }

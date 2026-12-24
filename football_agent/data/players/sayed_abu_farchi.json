@@ -3,14 +3,18 @@
   "name": "Sayed Abu Farchi",
   "age": 20,
   "date_of_birth": "2006-05-11",
-  "nationality": ["ISR"],
+  "nationality": [
+    "ISR"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Colorado Rapids",
   "current_club_league": "MLS",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 6,
   "wage_eur_m_net": null,
@@ -54,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["he", "ar"],
+    "languages": [
+      "he",
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +74,12 @@
     "https://en.wikipedia.org/wiki/Sayed_Abu_Farchi",
     "https://www.coloradorapids.com/news/colorado-rapids-acquire-forward-sayed-abu-farkhi-from-maccabi-tel-aviv",
     "https://sportsrabbi.com/en/sayed-abu-farchi-looks-to-take-next-step-with-maccabi-tel-aviv-as-european-competition-begins/",
-    "https://www.premierleague.com/en/players/601938/sayed-abu-farkhi/overview"
+    "https://www.premierleague.com/en/players/601938/sayed-abu-farkhi/overview",
+    "https://burgundywave.com/2026/09/01/sayed-abu-farkhi-signs-for-colorado-rapids/"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 11 May 2006, born Baqa al-Gharbiyye, Israel, forward, Israel youth international U17-U21) and the September 2026 sale to Colorado Rapids for a reported $6m confirmed via Wikipedia and the Colorado Rapids' own announcement. Note this means his CURRENT club as of as_of date is Colorado Rapids (MLS), not Maccabi Tel Aviv - included as a verified Israeli-development success story per the assignment's Ligat Ha'al depth brief, with current_club updated to reflect the actual September 2026 transfer rather than leaving it stale. 2025/26 stats (5 goals, 3 assists) refer to his final Ligat Ha'al season at Maccabi Tel Aviv. estimated_fee_eur_m is an approximate EUR conversion of the reported $6m fee, not a precisely sourced EUR figure."
+    "notes": "Bio (DOB 11 May 2006, born Baqa al-Gharbiyye, Israel, forward, Israel youth international U17-U21) and the September 2026 sale to Colorado Rapids for a reported $6m confirmed via Wikipedia and the Colorado Rapids' own announcement. Note this means his CURRENT club as of as_of date is Colorado Rapids (MLS), not Maccabi Tel Aviv - included as a verified Israeli-development success story per the assignment's Ligat Ha'al depth brief, with current_club updated to reflect the actual September 2026 transfer rather than leaving it stale. 2025/26 stats (5 goals, 3 assists) refer to his final Ligat Ha'al season at Maccabi Tel Aviv. estimated_fee_eur_m is an approximate EUR conversion of the reported $6m fee, not a precisely sourced EUR figure. CLUB CHECK 2026-12-24: contract_until None -> 2030."
   }
 }

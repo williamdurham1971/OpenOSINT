@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 188,
-  "current_club": "Club Africain",
-  "current_club_league": "Ligue Professionnelle 1",
+  "current_club": null,
+  "current_club_league": null,
   "contract_until": null,
-  "market_value_eur_m": 1.2,
-  "estimated_fee_eur_m": 3,
+  "market_value_eur_m": null,
+  "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "retired",
   "stats_2025_26": {
     "competition": "Ligue Professionnelle 1",
     "apps": null,
@@ -40,7 +40,8 @@
     "tags": [
       "experienced centre-back",
       "95 caps for Tunisia",
-      "previously at Olympiacos and Al Ain"
+      "previously at Olympiacos and Al Ain",
+      "retired on 26 September 2026 because of knee problems"
     ],
     "best_system": [],
     "weak_in": []
@@ -64,11 +65,14 @@
     "https://www.fotmob.com/players/620583/yassine-meriah",
     "https://en.wikipedia.org/wiki/Yassine_Meriah",
     "https://www.transfermarkt.co.uk/yassine-meriah/profil/spieler/306330",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.lapresse.tn/2026/09/26/football-yassine-meriah-annonce-sa-retraite/",
+    "https://foot-africa.com/actualites/tunisie-yassine-meriah-prend-sa-retraite-a-seulement-33-ans-1367180/",
+    "https://fr.allafrica.com/stories/202609260174.html"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 2 July 1993. Moved from Esperance de Tunis (2022-2026) to Club Africain in 2026 -- note this is a change from Esperance, flagged since original search targeted Esperance. 95 caps for Tunisia since 2015. Career: ES Metlaoui, CS Sfaxien, Olympiacos, Al Ain, Esperance, now Club Africain. Market value EUR1.2m (Soccerway). Included for depth/veteran resale value despite age. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "DOB 2 July 1993. Moved from Esperance de Tunis (2022-2026) to Club Africain in 2026 -- note this is a change from Esperance, flagged since original search targeted Esperance. 95 caps for Tunisia since 2015. Career: ES Metlaoui, CS Sfaxien, Olympiacos, Al Ain, Esperance, now Club Africain. Market value EUR1.2m (Soccerway). Included for depth/veteran resale value despite age. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: current_club 'Club Africain' -> None; current_club_league 'Ligue Professionnelle 1' -> None; availability 'open to move' -> 'retired'; estimated_fee_eur_m 3 -> None; market_value_eur_m 1.2 -> None. Move reported 2026-09-26 (retired)."
   }
 }

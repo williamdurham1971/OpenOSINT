@@ -3,12 +3,16 @@
   "name": "Brando Moruzzi",
   "age": 22,
   "date_of_birth": "2004-07-20",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "CB",
-  "secondary_positions": ["LB"],
+  "secondary_positions": [
+    "LB"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Empoli FC",
+  "current_club": "US Avellino (on loan from Juventus)",
   "current_club_league": "Serie B",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -16,7 +20,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Serie B",
     "apps": 24,
@@ -37,7 +41,7 @@
   "style_profile": {
     "tags": [
       "young centre-back / left-back",
-      "regular squad member for Empoli in 2025/26 Serie B (16 starts + 8 sub apps, 2 assists)"
+      "regular squad member on loan at Empoli in 2025/26 Serie B (16 starts + 8 sub apps, 2 assists)"
     ],
     "best_system": [],
     "weak_in": []
@@ -51,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +68,14 @@
   },
   "sources": [
     "https://global.espn.com/football/player/_/id/366967/brando-moruzzi",
-    "https://www.espn.com/soccer/team/squad/_/id/2574/empoli"
+    "https://www.espn.com/soccer/team/squad/_/id/2574/empoli",
+    "https://www.juventus.com/it/news/articoli/next-gen-moruzzi-in-prestito-all-avellino",
+    "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/07/10-149797962/faticanti-moruzzi_doppia_cessione_juve_all_avellino_i_dettagli_dell_operazione",
+    "https://www.tuttomercatoweb.com/serie-b/avellino-moruzzi-come-giovani-bisogno-fiducia-mister-2281648"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB and 2025/26 stat line (16 starts, 8 sub appearances = 24 total, 2 assists) from a single ESPN snippet -- not cross-verified against a second independent source. Height, contract, market value, wage not found -> null. Minutes and goals not specified -> null."
+    "notes": "DOB and 2025/26 stat line (16 starts, 8 sub appearances = 24 total, 2 assists) from a single ESPN snippet -- not cross-verified against a second independent source. Height, contract, market value, wage not found -> null. Minutes and goals not specified -> null. CLUB CHECK 2026-12-24: current_club 'Empoli FC' -> 'US Avellino (on loan from Juventus)'; availability 'open to move' -> 'loan possible'. Move reported 2026-07-10 (loan)."
   }
 }

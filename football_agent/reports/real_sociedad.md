@@ -99,12 +99,12 @@ Profile: direct winger with 1v1 ability
 Why: Barrenetxea and Wesley not available (Wesley left; Barrenetxea out of recent squads); Brais Mendez sold reduces attacking creativity.  
 Budget: €15m · wage ceiling €n/am net
 
-- **Oswin Appollis** — 78.3/100 (strong match, confidence medium)
-  - Oswin Appollis → Real Sociedad at LW: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Oswin Appollis** — 77.7/100 (good match, confidence medium)
+  - Oswin Appollis → Real Sociedad at LW: good match (77.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Hugo Álvarez** — 76.0/100 (good match, confidence medium)
   - Hugo Álvarez → Real Sociedad at LW: good match (76.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Alassane Gueye** — 74.8/100 (good match, confidence medium)
-  - Alassane Gueye → Real Sociedad at LW: good match (74.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Lameck Banda** — 74.6/100 (good match, confidence medium)
+  - Lameck Banda → Real Sociedad at LW: good match (74.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### ST — low priority
 Profile: back-up No.9  

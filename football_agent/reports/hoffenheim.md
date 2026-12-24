@@ -87,10 +87,10 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Lameck Banda** — 77.0/100 (good match, confidence medium)
   - Lameck Banda → Hoffenheim at LW: good match (77.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Lorenzo Biliboc** — 76.5/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Hoffenheim at LW: good match (76.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Oswin Appollis** — 73.8/100 (good match, confidence medium)
-  - Oswin Appollis → Hoffenheim at LW: good match (73.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (10).
+- **Lorenzo Biliboc** — 76.2/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Hoffenheim at LW: good match (76.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 74.4/100 (good match, confidence medium)
+  - Oswin Appollis → Hoffenheim at LW: good match (74.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (18).
 
 ### ST — medium priority
 Profile: Kramaric successor 22-26  
@@ -102,8 +102,8 @@ Budget: €15m · wage ceiling €n/am net
 - **Igor Matanović** — 75.0/100 (good match, confidence medium)
   - Igor Matanović → Hoffenheim at ST: good match (75.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Zsombor Gruber** — 73.3/100 (good match, confidence medium)
-  - Zsombor Gruber → Hoffenheim at ST: good match (73.3/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Michele Šego** — 73.1/100 (good match, confidence medium)
+  - Michele Šego → Hoffenheim at ST: good match (73.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: successor to Baumann (36)  
@@ -115,8 +115,8 @@ Budget: €5m · wage ceiling €n/am net
 - **Duran Ferree** — 63.2/100 (possible, confidence medium)
   - Duran Ferree → Hoffenheim at GK: possible (63.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
-- **Hamad Al-Meqbaali** — 63.2/100 (possible, confidence medium)
-  - Hamad Al-Meqbaali → Hoffenheim at GK: possible (63.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Alex Paulsen** — 63.0/100 (possible, confidence medium)
+  - Alex Paulsen → Hoffenheim at GK: possible (63.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

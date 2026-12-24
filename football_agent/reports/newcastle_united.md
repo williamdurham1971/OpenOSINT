@@ -104,8 +104,8 @@ Profile: direct 1v1 winger
 Why: Gordon sold to Barcelona; Toure described as long-term replacement but young; Elanga injured.  
 Budget: €35m · wage ceiling €n/am net
 
-- **Oswin Appollis** — 78.8/100 (strong match, confidence medium)
-  - Oswin Appollis → Newcastle at LW: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 78.3/100 (strong match, confidence medium)
+  - Oswin Appollis → Newcastle at LW: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Lameck Banda** — 76.4/100 (good match, confidence medium)
   - Lameck Banda → Newcastle at LW: good match (76.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Leandro Trossard** — 74.3/100 (good match, confidence medium)

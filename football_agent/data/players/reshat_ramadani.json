@@ -10,9 +10,9 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 186,
-  "current_club": "KF Shkëndija",
-  "current_club_league": "Macedonian First Football League",
-  "contract_until": null,
+  "current_club": "Dynamo Kyiv",
+  "current_club_league": "Ukrainian Premier League",
+  "contract_until": 2028,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -40,7 +40,7 @@
     "tags": [
       "defensive midfielder",
       "Shkëndija academy graduate",
-      "on loan from FC Dynamo Kyiv",
+      "back at Dynamo Kyiv since his Shkëndija loan ended on 30 June 2026",
       "North Macedonia international pathway (U21/U19 to senior)"
     ],
     "best_system": [],
@@ -53,7 +53,13 @@
     "discipline": null,
     "notes": null
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "knee surgery (recovering, will miss the winter camp, reported 2026-12-22)",
+      "season": "2026/27",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
     "languages": [
       "mk"
@@ -70,11 +76,14 @@
     "https://en.wikipedia.org/wiki/Reshat_Ramadani",
     "https://fcdynamo.com/en/news/orenda-resata-ramadani-u-skendiyi-prodovzena",
     "https://www.transfermarkt.co.uk/reshat-ramadani/profil/spieler/893187",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://dynamo.kiev.ua/uk/news/746822-makedonskoho-lehionera-dynamo-chekaie-cherhova-orenda",
+    "https://sport.ua/uk/news/936617-kendzyorek-vkazav-futbolistu-natsionalnoi-zbirnoi-na-dveri-z-dinamo",
+    "https://us.soccerway.com/player/ramadani-reshat/8xWcNhY2/transfers/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Legal owner is FC Dynamo Kyiv; on loan at Shkëndija with the loan extended through end of 2025/26 season (Dynamo Kyiv official site). Because his registered parent club is Dynamo Kyiv rather than Shkëndija itself, current_club is listed as Shkëndija (where he actually plays) per the loan; availability set to 'loan possible' reflecting his loan status rather than permanent Shkëndija contract terms, which are unknown. 2025/26 season stats not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
+    "notes": "Legal owner is FC Dynamo Kyiv; on loan at Shkëndija with the loan extended through end of 2025/26 season (Dynamo Kyiv official site). Because his registered parent club is Dynamo Kyiv rather than Shkëndija itself, current_club is listed as Shkëndija (where he actually plays) per the loan; availability set to 'loan possible' reflecting his loan status rather than permanent Shkëndija contract terms, which are unknown. 2025/26 season stats not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot. CLUB CHECK 2026-12-24: current_club 'KF Shkëndija' -> 'Dynamo Kyiv'; current_club_league 'Macedonian First Football League' -> 'Ukrainian Premier League'; contract_until None -> 2028. Move reported 2026-06-30 (loan ended)."
   }
 }

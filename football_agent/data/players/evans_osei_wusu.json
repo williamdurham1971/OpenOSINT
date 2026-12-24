@@ -3,7 +3,9 @@
   "name": "Evans Osei Wusu",
   "age": 25,
   "date_of_birth": "2000-11-25",
-  "nationality": ["GHA"],
+  "nationality": [
+    "GHA"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -66,11 +68,14 @@
     "https://www.national-football-teams.com/player/88359/Evans_Osei_Wusu.html",
     "https://www.besoccer.com/player/e-osei-wusu-903598",
     "https://www.ghanaweb.com/GhanaHomePage/SportsArchive/Asante-Kotoko-Hearts-of-Oak-set-sights-on-Evans-Osei-Wusu-1994176",
-    "https://int.soccerway.com/players/evans-osei-wusu/642661/"
+    "https://int.soccerway.com/players/evans-osei-wusu/642661/",
+    "https://en.africatopsports.com/gpl-hearts-of-oak-close-in-on-evans-osei-wusu-signing-ahead-of-2026-27-season/",
+    "https://kickgh.com/gpl/winger-evans-osei-wusu-officially-joins-karela-united",
+    "https://www.sofascore.com/team/football/karela-united/274973"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB (25 Nov 2000) from national-football-teams.com. Prior confirmed statline is from Samartex 2023/24 (11 goals/27 apps per Soccerway); current-season (2025/26 at Karela United) apps/goals/assists not found in search snippets -> null. Reported as a target of both major Kumasi/Accra clubs (Asante Kotoko, Hearts of Oak) domestically per GhanaWeb, not yet a confirmed European move. Height, foot, wages, market value not found -> null."
+    "notes": "DOB (25 Nov 2000) from national-football-teams.com. Prior confirmed statline is from Samartex 2023/24 (11 goals/27 apps per Soccerway); current-season (2025/26 at Karela United) apps/goals/assists not found in search snippets -> null. Reported as a target of both major Kumasi/Accra clubs (Asante Kotoko, Hearts of Oak) domestically per GhanaWeb, not yet a confirmed European move. Height, foot, wages, market value not found -> null. CLUB CHECK 2026-12-24: UNRESOLVED: his one-year Karela United deal has run out and Hearts of Oak were reported close to signing him; no completed move found."
   }
 }

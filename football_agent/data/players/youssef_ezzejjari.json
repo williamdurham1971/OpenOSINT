@@ -3,20 +3,22 @@
   "name": "Youssef Ezzejjari",
   "age": 33,
   "date_of_birth": "1993-05-10",
-  "nationality": ["MAR"],
+  "nationality": [
+    "MAR"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "East Bengal FC",
-  "current_club_league": "Indian Super League",
+  "current_club": "Al Hamriyah",
+  "current_club_league": "UAE First Division League",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "not for sale",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Indian Super League",
     "apps": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["striker", "born in Spain (Catalonia) with Moroccan heritage", "ISL 2025/26 Golden Boot winner (11 goals) as East Bengal ended a 22-year wait for a national league title", "cult hero status at East Bengal after title win"],
+    "tags": [
+      "striker",
+      "born in Spain (Catalonia) with Moroccan heritage",
+      "ISL 2025/26 Golden Boot winner (11 goals) as East Bengal ended a 22-year wait for a national league title",
+      "left East Bengal after the title win and joined Al Hamriyah (UAE second tier) in July 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "ar"],
+    "languages": [
+      "es",
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Youssef_Ezzejjari",
     "https://thebridge.in/football/youssef-ezzejjari-cult-hero-end-east-bengal-22-year-wait-56629",
     "https://www.fotmob.com/players/1297629/youssef-ezzejjari",
-    "https://khelnow.com/football/indian-football-isl-2025-26-golden-boot-202605"
+    "https://khelnow.com/football/indian-football-isl-2025-26-golden-boot-202605",
+    "https://us.soccerway.com/player/ezzejjari-youssef/04KeXRnS/transfers/",
+    "https://africasoccer.com/?p=562420"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 33, above the assignment's preferred 18-27 band, but a genuinely notable, well-documented current ISL Golden Boot winner and title-winning cult hero -- availability set to 'not for sale' given his central role in East Bengal's title win. Apps/minutes/assists not found in snippets -> null. Contract, market value, wage unknown -> null."
+    "notes": "Age 33, above the assignment's preferred 18-27 band, but a genuinely notable, well-documented current ISL Golden Boot winner and title-winning cult hero -- availability set to 'not for sale' given his central role in East Bengal's title win. Apps/minutes/assists not found in snippets -> null. Contract, market value, wage unknown -> null. CLUB CHECK 2026-12-24: current_club 'East Bengal FC' -> 'Al Hamriyah'; current_club_league 'Indian Super League' -> 'UAE First Division League'; availability 'not for sale' -> None. Move reported 2026-07-13 (free)."
   }
 }

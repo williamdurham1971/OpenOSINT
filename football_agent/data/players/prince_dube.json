@@ -3,20 +3,22 @@
   "name": "Prince Dube",
   "age": 29,
   "date_of_birth": "1997-02-17",
-  "nationality": ["ZIM"],
+  "nationality": [
+    "ZIM"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 183,
-  "current_club": "Young Africans SC",
-  "current_club_league": "Tanzanian Premier League",
-  "contract_until": 2026,
+  "current_club": "Hardrock FC",
+  "current_club_league": "Zimbabwe Premier Soccer League",
+  "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Tanzanian Premier League",
     "apps": null,
@@ -39,7 +41,7 @@
       "target man / penalty-box finisher",
       "Zimbabwe international (30 caps, 10 goals)",
       "prolific record at Azam FC (34 goals in 54 apps, 2020-2024)",
-      "led Young Africans league scoring in 2025/26"
+      "led Young Africans league scoring in 2025/26; left when his contract ended in June 2026"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,14 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Prince_Dube",
     "https://www.fotmob.com/players/860302/prince-dube",
-    "https://www.espn.com/soccer/player/_/id/255148/prince-dube"
+    "https://www.espn.com/soccer/player/_/id/255148/prince-dube",
+    "https://www.zimlive.com/hardrock-announce-signing-of-warriors-forward-prince-dube/",
+    "https://thecitizen.co.tz/tanzania/sports/football/prince-dube-bids-emotional-farewell-to-yanga-after-joining-hardrock-fc-5516596",
+    "https://www.heraldonline.co.zw/hardrock-get-their-prince/"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, career history, and Zimbabwe caps sourced to Wikipedia/ESPN/Fotmob snippets. Joined Young Africans SC (Tanzania) July 2024 on a contract through June 2026; contract_until set to 2026 accordingly. 2025/26 season stats (apps/goals) not individually confirmed in a single verifiable snippet beyond a general note he 'leads Young Africans's scoring in league play' (CAF/CECAFA coverage) -- exact numbers left null rather than guessed. Market value, wage, and current release status not found -> null. No sourced happiness/transfer-interest statements found."
+    "notes": "DOB, career history, and Zimbabwe caps sourced to Wikipedia/ESPN/Fotmob snippets. Joined Young Africans SC (Tanzania) July 2024 on a contract through June 2026; contract_until set to 2026 accordingly. 2025/26 season stats (apps/goals) not individually confirmed in a single verifiable snippet beyond a general note he 'leads Young Africans's scoring in league play' (CAF/CECAFA coverage) -- exact numbers left null rather than guessed. Market value, wage, and current release status not found -> null. No sourced happiness/transfer-interest statements found. CLUB CHECK 2026-12-24: current_club 'Young Africans SC' -> 'Hardrock FC'; current_club_league 'Tanzanian Premier League' -> 'Zimbabwe Premier Soccer League'; contract_until 2026 -> None; availability 'open to move' -> None. Move reported 2026-07 (free)."
   }
 }

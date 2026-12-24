@@ -3,14 +3,18 @@
   "name": "Feisal Salum",
   "age": 28,
   "date_of_birth": "1998-01-11",
-  "nationality": ["TAN"],
+  "nationality": [
+    "TAN"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Azam FC",
   "current_club_league": "Tanzanian Premier League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": 0.33,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sw"],
+    "languages": [
+      "sw"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Reported (2026) to be the highest-paid player in the Tanzanian Premier League on roughly $360,000/year at Azam FC after a 2025 contract extension including a $305,000 signing bonus.",
@@ -65,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Feisal_Salum",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tanzanian_Premier_League",
     "https://www.threads.com/@biografrica/post/DbAXktmDFlc/year-old-feisal-salum-is-the-highest-paid-player-in-the-tanzania-premier-league",
-    "https://fbref.com/en/players/939e79e2/Feisal-Salum"
+    "https://fbref.com/en/players/939e79e2/Feisal-Salum",
+    "https://sokalabongo.com/2026/09/10/fei-toto-agoma-kuzungumzia-yanga-na-simba-aweka-wazi-mkataba-wake-azam-fc/",
+    "https://www.thecitizen.co.tz/tanzania/sports/football/azam-fc-block-yanga-and-simba-s-pursuit-of-fei-toto-s-services-5555222"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Top-scorer status (14 goals, 2025/26 Tanzanian Premier League) and reported $360k/year salary at Azam FC corroborated across Wikipedia and a social/media snippet; wage figure converted from USD to EUR approx (0.33m net) and flagged as approximate. Apps/minutes/assists, market value, transfer fee, contract length not publicly available -> null."
+    "notes": "Top-scorer status (14 goals, 2025/26 Tanzanian Premier League) and reported $360k/year salary at Azam FC corroborated across Wikipedia and a social/media snippet; wage figure converted from USD to EUR approx (0.33m net) and flagged as approximate. Apps/minutes/assists, market value, transfer fee, contract length not publicly available -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

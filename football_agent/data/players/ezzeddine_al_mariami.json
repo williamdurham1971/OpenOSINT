@@ -3,7 +3,9 @@
   "name": "Ezzeddine Al Mariami",
   "age": 28,
   "date_of_birth": "1998-08-22",
-  "nationality": ["LBY"],
+  "nationality": [
+    "LBY"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -37,7 +39,10 @@
   "style_profile": {
     "tags": [
       "top scorer, 2025/26 Libyan Premier League (14 goals)",
-      "Libyan striker"
+      "Libyan striker",
+      "Libya international forward",
+      "13 caps, 5 goals for Libya as of search date",
+      "scored in a 2026 FIFA World Cup qualifier loss to Cameroon (March 2025)"
     ],
     "best_system": [],
     "weak_in": []
@@ -51,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +70,15 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ezzeddin_Amer_Faraj_El_Maremi",
     "https://ca.soccerway.com/player/maryami-ezzeddine/ngfQMBJu",
-    "https://ie.soccerway.com/player/el-mariamy-ezzedinne/Czna3W7E"
+    "https://ie.soccerway.com/player/el-mariamy-ezzedinne/Czna3W7E",
+    "https://en.wikipedia.org/wiki/Ezoo_El_Maremi",
+    "https://www.eanlibya.com/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%8A%D8%AD%D8%B3%D9%85-%D8%B5%D9%81%D9%82%D8%A9-%D8%B9%D8%B2%D9%88-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D9%85%D9%8A-%D9%88%D9%8A/",
+    "https://www.shorouknews.com/news/view.aspx?cdate=02072026&id=6967f2aa-bff8-4584-ab72-5fb722474987",
+    "https://www.sinai.news/sports/worldsport/%D8%A3%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%8A%D9%83%D8%AA%D8%B3%D8%AD-%D8%A7%D9%84%D8%B4%D9%85%D9%88%D8%B9-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D8%AA/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Libyan striker reported as the 2025/26 Libyan Premier League's top scorer with 14 goals. Sources spell his name inconsistently (Al Mariami / El Maremi / El Mariamy / Maryami) and disagree on his exact club (Al Ahly Tripoli vs Al Hilal Benghazi in different soccerway entries), so this may reflect two similarly-named players being conflated; current_club (Al Ahly Tripoli) is the best-supported single attribution but should be independently re-verified before any outreach. Apps/minutes/assists, market value, contract and wages not publicly available -> null."
+    "notes": "Libyan striker reported as the 2025/26 Libyan Premier League's top scorer with 14 goals. Sources spell his name inconsistently (Al Mariami / El Maremi / El Mariamy / Maryami) and disagree on his exact club (Al Ahly Tripoli vs Al Hilal Benghazi in different soccerway entries), so this may reflect two similarly-named players being conflated; current_club (Al Ahly Tripoli) is the best-supported single attribution but should be independently re-verified before any outreach. Apps/minutes/assists, market value, contract and wages not publicly available -> null. MERGED 2026-12-24: the record 'ezoo_el_maremi' (Ezoo El Maremi, same birth date, nationality and position; listed at Al-Ittihad Tripoli) described the same player and was removed. Its caps tag and source were kept. Sources from 2025-2026 place him at Al Ahly Tripoli since summer 2025."
   }
 }

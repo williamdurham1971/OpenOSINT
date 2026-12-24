@@ -12,15 +12,15 @@
   ],
   "preferred_foot": "right",
   "height_cm": 178,
-  "current_club": "LD Alajuelense",
-  "current_club_league": "Costa Rica Primera Division (FPD)",
+  "current_club": "Kalamata FC (on loan from Heart of Midlothian)",
+  "current_club_league": "Super League Greece",
   "contract_until": null,
   "market_value_eur_m": 0.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Costa Rica Primera Division (FPD)",
     "apps": 18,
@@ -43,7 +43,7 @@
       "right-footed right winger",
       "career totals: 58 apps, 9 goals, 5 assists at senior level",
       "prior spells at Club Sport Herediano and AD Municipal Grecia FC",
-      "reported earlier interest/trial connection with Hearts (Scotland)",
+      "Hearts (Scotland) player: loan at LD Alajuelense, then Kalamata from June 2026",
       "Costa Rica senior international, has featured in North & Central America World Cup qualifiers"
     ],
     "best_system": [],
@@ -74,11 +74,15 @@
     "https://www.soccerzz.com/player/kenneth-vargas/894542",
     "https://footystats.org/players/costa-rica/kenneth-vargas",
     "https://www.transfermarkt.co.uk/kenneth-vargas/profil/spieler/842479",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://crhoy.com/deportes/kenneth-vargas-ya-tiene-nuevo-equipo/",
+    "https://www.soccerway.com/player/vargas-kenneth/W0I7QAkh/transfers/",
+    "https://www.transferfeed.com/transfers/kenneth-vargas-hearts-kalamata/58000711",
+    "https://www.lateja.cr/deportes/luego-de-su-turbulento-paso-por-alajuelense-a/PDX4JB2ULFDUXLJUT2PNSFWILA/story/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, and stats from Fotmob/Soccerzz/FootyStats snippets. The Hearts (Scotland) reference in his career history is ambiguous in the source (could denote a trial/loan/rumor rather than a permanent transfer) so it is kept as a soft tag, not a hard fact. Market value, wages, and 2025/26 minutes not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
+    "notes": "DOB, height, and stats from Fotmob/Soccerzz/FootyStats snippets. The Hearts (Scotland) reference in his career history is ambiguous in the source (could denote a trial/loan/rumor rather than a permanent transfer) so it is kept as a soft tag, not a hard fact. Market value, wages, and 2025/26 minutes not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-29). CLUB CHECK 2026-12-24: current_club 'LD Alajuelense' -> 'Kalamata FC (on loan from Heart of Midlothian)'; current_club_league 'Costa Rica Primera Division (FPD)' -> 'Super League Greece'; availability 'open to move' -> 'loan possible'. Move reported 2026-06-11 (loan). Loan to June 2027, purchase option reported at about EUR 800,000."
   }
 }

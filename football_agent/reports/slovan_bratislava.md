@@ -76,9 +76,9 @@ Budget: €1.5m · wage ceiling €0.4m net
 - **Jack Milne** — 80.4/100 (strong match, confidence medium)
   - Jack Milne → Slovan Bratislava at CB: strong match (80.4/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (35).
 - **Umidjan Yusup** — 78.0/100 (strong match, confidence medium)
-  - Umidjan Yusup → Slovan Bratislava at CB: strong match (78.0/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (52).
-- **Gilberto Flores** — 76.8/100 (good match, confidence medium)
-  - Gilberto Flores → Slovan Bratislava at CB: good match (76.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+  - Umidjan Yusup → Slovan Bratislava at CB: strong match (78.0/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (51).
+- **Gilberto Flores** — 76.0/100 (good match, confidence medium)
+  - Gilberto Flores → Slovan Bratislava at CB: good match (76.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### RW — medium priority
 Profile: direct winger with goals, ideally loan from a top-5 league  
@@ -87,11 +87,11 @@ Budget: €1m · wage ceiling €0.35m net
 
 - **Stanley Guzorochi Kanu** — 74.8/100 (good match, confidence medium)
   - Stanley Guzorochi Kanu → Slovan Bratislava at RW: good match (74.8/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (51).
-- **Lallianzuala Chhangte** — 74.4/100 (good match, confidence medium)
-  - Lallianzuala Chhangte → Slovan Bratislava at RW: good match (74.4/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Lallianzuala Chhangte** — 74.3/100 (good match, confidence medium)
+  - Lallianzuala Chhangte → Slovan Bratislava at RW: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
-- **Julián Angulo** — 71.6/100 (good match, confidence medium)
-  - Julián Angulo → Slovan Bratislava at RW: good match (71.6/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (32).
+- **Julián Angulo** — 71.8/100 (good match, confidence medium)
+  - Julián Angulo → Slovan Bratislava at RW: good match (71.8/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (34).
 
 ### GK — medium priority
 Profile: experienced No.2 who can start UCL games if needed  
@@ -101,11 +101,10 @@ Budget: €0.5m · wage ceiling €0.2m net
 - **Shūsaku Nishikawa** — 68.0/100 (good match, confidence medium)
   - Shūsaku Nishikawa → Slovan Bratislava at GK: good match (68.0/100). Driven by positional need and financial feasibility; weakest area is age & contract (40).
   - ⚠ Current club publicly not selling.
-- **Amas Obasogie** — 66.9/100 (good match, confidence medium)
-  - Amas Obasogie → Slovan Bratislava at GK: good match (66.9/100). Driven by financial feasibility and positional need; weakest area is cultural adaptation (20).
-- **Hamza Alaa** — 66.4/100 (good match, confidence medium)
-  - Hamza Alaa → Slovan Bratislava at GK: good match (66.4/100). Driven by financial feasibility and positional need; weakest area is cultural adaptation (33).
-  - ⚠ Current club publicly not selling.
+- **Amas Obasogie** — 67.3/100 (good match, confidence medium)
+  - Amas Obasogie → Slovan Bratislava at GK: good match (67.3/100). Driven by financial feasibility and positional need; weakest area is cultural adaptation (14).
+- **Vladimir Nazarov** — 66.9/100 (good match, confidence medium)
+  - Vladimir Nazarov → Slovan Bratislava at GK: good match (66.9/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (41).
 
 ## Sources
 

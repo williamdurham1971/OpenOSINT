@@ -90,20 +90,20 @@ Budget: €15m · wage ceiling €n/am net
   - Juan Santos → Lyon at ST: good match (75.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Andrej Ilić** — 74.4/100 (good match, confidence medium)
   - Andrej Ilić → Lyon at ST: good match (74.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Michele Šego** — 74.4/100 (good match, confidence medium)
-  - Michele Šego → Lyon at ST: good match (74.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Mohamed Bayo** — 74.3/100 (good match, confidence medium)
+  - Mohamed Bayo → Lyon at ST: good match (74.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### LW — low priority
 Profile: 1v1 winger  
 Why: Fofana sold to Sunderland; covered by Nakamura/Boudache but thin with Duranville injured  
 Budget: €10m · wage ceiling €n/am net
 
-- **Alassane Gueye** — 70.8/100 (good match, confidence medium)
-  - Alassane Gueye → Lyon at LW: good match (70.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-- **Lorenzo Biliboc** — 69.8/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Lyon at LW: good match (69.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 - **Lameck Banda** — 69.6/100 (good match, confidence medium)
   - Lameck Banda → Lyon at LW: good match (69.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Lorenzo Biliboc** — 69.6/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Lyon at LW: good match (69.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Oswin Appollis** — 69.0/100 (good match, confidence medium)
+  - Oswin Appollis → Lyon at LW: good match (69.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 
 ## Sources
 

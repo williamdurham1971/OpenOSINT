@@ -117,25 +117,24 @@ Profile: pressing backup No. 9, 20-25
 Why: Dovbyk and Vaz loaned out, Ferguson returned; Castro's only cover is the youth striker Arena  
 Budget: €15m · wage ceiling €2m net
 
-- **Leandro Godoy** — 78.5/100 (strong match, confidence medium)
-  - Leandro Godoy → Roma at ST: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Leandro Godoy** — 78.2/100 (strong match, confidence medium)
+  - Leandro Godoy → Roma at ST: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Zsombor Gruber** — 75.1/100 (good match, confidence medium)
+  - Zsombor Gruber → Roma at ST: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Callum Marshall** — 74.9/100 (good match, confidence medium)
   - Callum Marshall → Roma at ST: good match (74.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Igor Matanović** — 74.8/100 (good match, confidence medium)
-  - Igor Matanović → Roma at ST: good match (74.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
 
 ### GK — low priority
 Profile: experienced backup, 26-32  
 Why: Gollini is the only senior deputy to Svilar  
 Budget: €3m · wage ceiling €1m net
 
-- **El Mehdi Al Harrar** — 67.5/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Roma at GK: good match (67.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
-- **Kwadwo Bonsu** — 63.7/100 (possible, confidence medium)
-  - Kwadwo Bonsu → Roma at GK: possible (63.7/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-- **Amas Obasogie** — 63.1/100 (possible, confidence medium)
-  - Amas Obasogie → Roma at GK: possible (63.1/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
+- **El Mehdi Al Harrar** — 67.3/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Roma at GK: good match (67.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
+- **Harrison Devenish-Meares** — 61.9/100 (possible, confidence medium)
+  - Harrison Devenish-Meares → Roma at GK: possible (61.9/100). Driven by financial feasibility and positional need; weakest area is age & contract (45).
+- **Álex Remiro** — 61.8/100 (possible, confidence medium)
+  - Álex Remiro → Roma at GK: possible (61.8/100). Driven by statistical fit and tactical / system fit; weakest area is financial feasibility (10).
 
 ## Sources
 

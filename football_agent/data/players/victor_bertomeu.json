@@ -3,20 +3,22 @@
   "name": "Víctor Bertomeu",
   "age": 33,
   "date_of_birth": "1992-10-19",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Kerala Blasters FC",
-  "current_club_league": "Indian Super League",
+  "current_club": "Þór Akureyri",
+  "current_club_league": "Besta deild karla (Iceland)",
   "contract_until": null,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Indian Super League",
     "apps": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Spanish central striker, can play across the frontline", "signed by Kerala Blasters in January 2026 after a career built in Spanish lower leagues (Gimnastic de Tarragona, CF Pobla de Mafumet, CF Asco, CF Peralada, AE Prat) and Asian football", "Kerala Blasters' top league scorer in 2025/26 (4 goals)"],
+    "tags": [
+      "Spanish central striker, can play across the frontline",
+      "signed by Kerala Blasters in January 2026 after a career built in Spanish lower leagues (Gimnastic de Tarragona, CF Pobla de Mafumet, CF Asco, CF Peralada, AE Prat) and Asian football",
+      "Kerala Blasters' top league scorer in 2025/26 (4 goals)",
+      "joined Þór Akureyri (Iceland) in July 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +69,15 @@
   "sources": [
     "https://www.onmanorama.com/sports/football/2026/01/29/kerala-blasters-sign-victor-bertomeu.html",
     "https://keralablastersfc.in/victor-bertomeu-completes-his-move-to-the-blasters/",
-    "https://www.espn.com/soccer/player/_/id/343320/victor-bertomeu"
+    "https://www.espn.com/soccer/player/_/id/343320/victor-bertomeu",
+    "https://www.diaridetarragona.com/deportes/nastic/267462/ex-nastic-pobla-victor-bertomeu-emprende-nueva-aventura-islandia.html",
+    "https://m.aiscore.com/en/player-/jr7owide2pueq0e",
+    "https://www.livesport.com/player/bertomeu-m/ppjYj2C9/",
+    "https://en.wikipedia.org/wiki/V%C3%ADctor_Bertomeu"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 33, above the assignment's preferred 18-27 band. Apps/minutes/assists not found -> null. Contract, market value, fee, wage unknown -> null."
+    "notes": "Age 33, above the assignment's preferred 18-27 band. Apps/minutes/assists not found -> null. Contract, market value, fee, wage unknown -> null. CLUB CHECK 2026-12-24: current_club 'Kerala Blasters FC' -> 'Þór Akureyri'; current_club_league 'Indian Super League' -> 'Besta deild karla (Iceland)'; availability 'open to move' -> None. Move reported 2026-07-25 (transfer)."
   }
 }

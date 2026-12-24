@@ -611,6 +611,8 @@ def collect_flags(player: Player, club: Club, pos: str) -> tuple[list[str], list
         red.append("Missed 90+ days last season — medical due diligence required.")
     if (player.mental.get("discipline") or 5) <= 2:
         red.append("Documented discipline record (see mental_profile.notes).")
+    if player.availability == "retired":
+        red.append("Player has retired.")
     if (player.availability or "") == "not for sale":
         red.append("Current club publicly not selling.")
     incumbents = club.players_in(pos)

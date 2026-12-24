@@ -3,14 +3,18 @@
   "name": "Róger Guedes",
   "age": 29,
   "date_of_birth": "1996-10-02",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Al Rayyan SC",
   "current_club_league": "Qatar Stars League",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,12 @@
     "https://thepeninsulaqatar.com/article/15/05/2025/al-gharafa-stun-holders-al-sadd-guedes-fires-al-rayyan-into-semis",
     "https://www.goal.com/en-qa/lists/the-qatar-stars-league-is-back-the-hunt-is-on-for-champions-al-sadd-in-a-historic-season/blt323fe7c9b1728d29",
     "https://www.footballcritic.com/roger-guedes/profile/93207",
-    "https://www.fotmob.com/players/601610"
+    "https://www.fotmob.com/players/601610",
+    "https://tribunadosertao.com.br/vida-esportiva/2026/07/08/936504-antes-da-abertura-da-janela-de-transferencias-roger-guedes-renova-contrato-com-al-rayyan-ate-2030"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "29-year-old Brazilian forward, top scorer of the 2025/26 Qatar Stars League (18 goals, 1 assist) for Al Rayyan (not Al Sadd, despite an initial query assumption). Above the pilot's 18-27 target age band but included as a strong, well-documented current story for the under-represented Qatar Stars League. Apps/minutes, market value, contract and wages not publicly available -> null."
+    "notes": "29-year-old Brazilian forward, top scorer of the 2025/26 Qatar Stars League (18 goals, 1 assist) for Al Rayyan (not Al Sadd, despite an initial query assumption). Above the pilot's 18-27 target age band but included as a strong, well-documented current story for the under-represented Qatar Stars League. Apps/minutes, market value, contract and wages not publicly available -> null. CLUB CHECK 2026-12-24: contract_until None -> 2030."
   }
 }

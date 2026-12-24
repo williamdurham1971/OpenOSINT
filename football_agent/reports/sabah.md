@@ -81,8 +81,8 @@ Budget: €1m · wage ceiling €0.4m net
 
 - **Jack Milne** — 76.5/100 (good match, confidence medium)
   - Jack Milne → Sabah at CB: good match (76.5/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Umidjan Yusup** — 75.2/100 (good match, confidence medium)
-  - Umidjan Yusup → Sabah at CB: good match (75.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Umidjan Yusup** — 75.1/100 (good match, confidence medium)
+  - Umidjan Yusup → Sabah at CB: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Tylon Smith** — 74.5/100 (good match, confidence medium)
   - Tylon Smith → Sabah at CB: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
@@ -94,22 +94,23 @@ Budget: €1m · wage ceiling €0.4m net
 - **Darius Randell** — 73.7/100 (good match, confidence medium)
   - Darius Randell → Sabah at ST: good match (73.7/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
+- **Oliver Jordan Hagen** — 73.5/100 (good match, confidence medium)
+  - Oliver Jordan Hagen → Sabah at ST: good match (73.5/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 - **Simon Becher** — 73.0/100 (good match, confidence medium)
   - Simon Becher → Sabah at ST: good match (73.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Oliver Jordan Hagen** — 72.8/100 (good match, confidence medium)
-  - Oliver Jordan Hagen → Sabah at ST: good match (72.8/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 
 ### GK — low priority
 Profile: experienced European-level No.1 if Pokatilov struggles  
 Why: Pokatilov is the only internationally experienced goalkeeper verified  
 Budget: €0.5m · wage ceiling €0.3m net
 
-- **Amas Obasogie** — 64.0/100 (possible, confidence medium)
-  - Amas Obasogie → Sabah at GK: possible (64.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 - **Kasper Schmeichel** — 63.1/100 (possible, confidence medium)
   - Kasper Schmeichel → Sabah at GK: possible (63.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 - **Kauê** — 62.6/100 (possible, confidence medium)
   - Kauê → Sabah at GK: possible (62.6/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Shūsaku Nishikawa** — 62.1/100 (possible, confidence medium)
+  - Shūsaku Nishikawa → Sabah at GK: possible (62.1/100). Driven by financial feasibility and tactical / system fit; weakest area is age & contract (30).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

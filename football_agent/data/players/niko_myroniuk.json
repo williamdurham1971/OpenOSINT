@@ -3,20 +3,22 @@
   "name": "Niko Myroniuk",
   "age": 21,
   "date_of_birth": "2005-07-21",
-  "nationality": ["CAN"],
+  "nationality": [
+    "CAN"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Cavalry FC",
   "current_club_league": "Canadian Premier League",
-  "contract_until": null,
+  "contract_until": 2026,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Canadian Premier League",
     "apps": 16,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,12 @@
     "https://en.wikipedia.org/wiki/Niko_Myroniuk",
     "https://www.fotmob.com/players/1710547/niko-myroniuk",
     "https://mrucougars.com/news/2024/4/22/general-myroniuk-and-rogozinski-sign-with-cavalry-fc.aspx",
-    "https://www.cplsoccer.com/news/eight-u-21-canadians-to-watch-during-the-2026-cpl-season"
+    "https://www.cplsoccer.com/news/eight-u-21-canadians-to-watch-during-the-2026-cpl-season",
+    "https://www.cplsoccer.com/cavalryfc/news/cavalry-fc-announces-end-of-season-roster-updates-x9955"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, background, and 2025 season stats (16 apps, 2 goals) from Wikipedia/Fotmob/CPL.soccer snippets. 2026 season stats, market value not found -> null. Named among CPL's 'top U-21s to watch for 2026' by CPLsoccer.com."
+    "notes": "DOB, background, and 2025 season stats (16 apps, 2 goals) from Wikipedia/Fotmob/CPL.soccer snippets. 2026 season stats, market value not found -> null. Named among CPL's 'top U-21s to watch for 2026' by CPLsoccer.com. CLUB CHECK 2026-12-24: contract_until None -> 2026; availability 'open to move' -> 'contract running down'. Cavalry FC hold a 2027 option with a 31 December 2026 deadline; no decision found."
   }
 }

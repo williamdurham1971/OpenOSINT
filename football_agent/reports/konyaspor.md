@@ -91,16 +91,16 @@ Budget: €2m · wage ceiling €n/am net
   - ⚠ Current club publicly not selling.
 - **Jack Milne** — 73.7/100 (good match, confidence medium)
   - Jack Milne → Konyaspor at CB: good match (73.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Thabo Moloisane** — 71.6/100 (good match, confidence medium)
-  - Thabo Moloisane → Konyaspor at CB: good match (71.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Thabo Moloisane** — 71.0/100 (good match, confidence medium)
+  - Thabo Moloisane → Konyaspor at CB: good match (71.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### DM — high priority
 Profile: defensive midfielder  
 Why: Bazoer (contract end) and Jevtović (wage dispute) both left; Palut asked for a midfielder.  
 Budget: €2m · wage ceiling €n/am net
 
-- **Dálcio** — 82.5/100 (strong match, confidence medium)
-  - Dálcio → Konyaspor at DM: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Dálcio** — 82.2/100 (strong match, confidence medium)
+  - Dálcio → Konyaspor at DM: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 - **Kwasi Sibo** — 78.1/100 (strong match, confidence medium)
   - Kwasi Sibo → Konyaspor at DM: strong match (78.1/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
@@ -112,12 +112,12 @@ Profile: two wingers requested
 Why: Palut publicly asked for two wingers (July 2026) and reiterated transfer needs in Dec 2026.  
 Budget: €2m · wage ceiling €n/am net
 
-- **Đorđe Ivanović** — 72.5/100 (good match, confidence medium)
-  - Đorđe Ivanović → Konyaspor at LW: good match (72.5/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Alassane Gueye** — 72.0/100 (good match, confidence medium)
-  - Alassane Gueye → Konyaspor at LW: good match (72.0/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Lorenzo Biliboc** — 70.4/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Konyaspor at LW: good match (70.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Đorđe Ivanović** — 72.2/100 (good match, confidence medium)
+  - Đorđe Ivanović → Konyaspor at LW: good match (72.2/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
+- **Lorenzo Biliboc** — 70.1/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Konyaspor at LW: good match (70.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Alassane Gueye** — 69.8/100 (good match, confidence medium)
+  - Alassane Gueye → Konyaspor at LW: good match (69.8/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
 
 ### LB — low priority
 Profile: left-back  
@@ -129,8 +129,8 @@ Budget: €1m · wage ceiling €n/am net
 - **Stefan Petrović** — 62.1/100 (possible, confidence medium)
   - Stefan Petrović → Konyaspor at LB: possible (62.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
   - ⚠ Current club publicly not selling.
-- **David Čolina** — 62.0/100 (possible, confidence medium)
-  - David Čolina → Konyaspor at LB: possible (62.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Umut Erdem** — 61.8/100 (possible, confidence medium)
+  - Umut Erdem → Konyaspor at LB: possible (61.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

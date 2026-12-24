@@ -12,7 +12,7 @@
   "height_cm": null,
   "current_club": "Kaizer Chiefs",
   "current_club_league": "Betway Premiership",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
@@ -62,11 +62,15 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Fl%C3%A1vio_Silva",
-    "https://www.kickoff.com/sa-news/lifestyle/what-we-know-about-kaizer-chiefs-bound-flavio-silva-so-far"
+    "https://www.kickoff.com/sa-news/lifestyle/what-we-know-about-kaizer-chiefs-bound-flavio-silva-so-far",
+    "https://www.afrik-foot.com/en-za/kaizer-chiefs-news-today-5-12-26",
+    "https://www.citizen.co.za/sport/soccer/local-soccer/chiefs-coach-da-cruz-issues-injury-update-ahead-of-siwelele-clash/",
+    "https://www.footballdatabase.eu/en/player/details/254532-flavio-silva",
+    "https://www.flashscore.nl/speler/silva-flavio/b3sjRGgl/transfers/"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 3 April 1996. Guinea-Bissau international (former Portugal youth international, dual nationality). Prolific goalscoring record in Indonesia's top flight (39 goals/78 apps, 2022/23-2024/25) before joining Kaizer Chiefs in 2025, where he has 9 goals in 23 appearances. Included for proven goal output and unusual cross-continental career path relevant to export/resale modelling. Market value not retrieved -> null."
+    "notes": "DOB 3 April 1996. Guinea-Bissau international (former Portugal youth international, dual nationality). Prolific goalscoring record in Indonesia's top flight (39 goals/78 apps, 2022/23-2024/25) before joining Kaizer Chiefs in 2025, where he has 9 goals in 23 appearances. Included for proven goal output and unusual cross-continental career path relevant to export/resale modelling. Market value not retrieved -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

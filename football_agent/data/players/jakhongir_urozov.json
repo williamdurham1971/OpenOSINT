@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": 190,
-  "current_club": "Rubin Kazan (on loan from Dinamo Samarqand)",
+  "current_club": "Rubin Kazan",
   "current_club_league": "Russian Premier League",
-  "contract_until": 2028,
+  "contract_until": 2030,
   "market_value_eur_m": 0.6,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "loan possible",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Russian Premier League (loan)",
     "apps": null,
@@ -40,7 +40,7 @@
     "tags": [
       "left-back",
       "Bunyodkor academy product",
-      "established regular starter at Eyupspor (Turkey) 2023-2025 before Dinamo Samarqand/Rubin Kazan moves",
+      "established regular starter at Eyupspor (Turkey) 2023-2025, then Dinamo Samarqand; bought by Rubin Kazan in December 2026 after a loan",
       "Uzbekistan national team"
     ],
     "best_system": [],
@@ -71,11 +71,14 @@
     "https://en.wikipedia.org/wiki/Jakhongir_Urozov",
     "https://www.espn.com/soccer/player/_/id/362329/jakhongir-urozov",
     "https://www.transfermarkt.co.uk/jakhongir-urozov/profil/spieler/989069",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://uz.kursiv.media/en/2026-12-16/jakhongir-urozov-rubin-kazan-transfer/",
+    "https://www.forbes.ru/sport/574668-rubin-vykupil-prava-na-ucastnika-cm-2026-po-futbolu-v-sostave-sbornoj-uzbekistana",
+    "https://anhor.uz/ru/news/rubin-kupit-urozova-dinamo"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born in Djizak, Uzbekistan, trained at Bunyodkor's academy (first pro contract 13 Feb 2021), moved to Eyupspor (Turkey) in Aug 2023 on a deal to June 2028, scored his first Eyupspor goal 2 Aug 2025 vs Navbahor. Wikipedia snippet also lists him currently as left-back for Rubin Kazan (Russia) on loan from Dinamo Samarqand, suggesting an intervening move from Eyupspor to Dinamo Samarqand (Uzbekistan) that could not be independently dated/verified via WebSearch snippets alone -> transfer chain kept as reported, contract_until (2028) carried over from the Eyupspor deal though his current club per the snippet is Rubin Kazan, which is an inconsistency in the source data itself; flagged here rather than resolved by guessing. No 2025/26 loan-spell statistics found -> null. Included as an Uzbekistan Super League pipeline product (Bunyodkor academy) now testing himself abroad. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-13)."
+    "notes": "Born in Djizak, Uzbekistan, trained at Bunyodkor's academy (first pro contract 13 Feb 2021), moved to Eyupspor (Turkey) in Aug 2023 on a deal to June 2028, scored his first Eyupspor goal 2 Aug 2025 vs Navbahor. Wikipedia snippet also lists him currently as left-back for Rubin Kazan (Russia) on loan from Dinamo Samarqand, suggesting an intervening move from Eyupspor to Dinamo Samarqand (Uzbekistan) that could not be independently dated/verified via WebSearch snippets alone -> transfer chain kept as reported, contract_until (2028) carried over from the Eyupspor deal though his current club per the snippet is Rubin Kazan, which is an inconsistency in the source data itself; flagged here rather than resolved by guessing. No 2025/26 loan-spell statistics found -> null. Included as an Uzbekistan Super League pipeline product (Bunyodkor academy) now testing himself abroad. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-13). CLUB CHECK 2026-12-24: current_club 'Rubin Kazan (on loan from Dinamo Samarqand)' -> 'Rubin Kazan'; contract_until 2028 -> 2030; availability 'loan possible' -> None."
   }
 }

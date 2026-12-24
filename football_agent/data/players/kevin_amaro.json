@@ -12,15 +12,15 @@
   ],
   "preferred_foot": "right",
   "height_cm": 177,
-  "current_club": "Liverpool FC (Montevideo)",
-  "current_club_league": "Primera División Uruguaya",
-  "contract_until": null,
+  "current_club": "KRC Genk",
+  "current_club_league": "Belgian Pro League",
+  "contract_until": 2031,
   "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": null,
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Liga AUF Uruguaya (Apertura 2025)",
     "apps": null,
@@ -44,7 +44,7 @@
       "named in the 2025 Liga AUF Uruguaya Team of the Year",
       "was the only player from the domestic Uruguayan league called up by Marcelo Bielsa for the September 2025 World Cup qualifying window",
       "made his senior Uruguay national team debut on 9 September 2025 vs Chile in Santiago",
-      "reported interest from River Plate (Argentina) per ESPN Argentina profile piece",
+      "joined KRC Genk from Liverpool Montevideo in August 2026",
       "key player as Liverpool FC won the 2025 Torneo Apertura"
     ],
     "best_system": [],
@@ -77,11 +77,14 @@
     "https://es.besoccer.com/jugador/k-amaro-3296887",
     "https://www.ceroacero.es/jugador/kevin-amaro/1000967",
     "https://www.transfermarkt.co.uk/kevin-amaro/profil/spieler/1038224",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.voetbalkrant.com/nieuws/2026-08-18/done-deal-krc-genk-haalt-uit-en-stelt-volgende-aanwinst-voor",
+    "https://www.fotmob.com/players/1437365",
+    "https://www.flashscore.nl/speler/amaro-kevin/YoruaNiF/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via ESPN Argentina (dedicated profile piece), Wikipedia, Total Football Analysis (tactical scout report), BeSoccer and ceroacero.es. Born 3 Mar 2004 in Montevideo. Named in the 2025 Liga AUF Uruguaya Team of the Year and made his senior Uruguay debut on 9 Sep 2025 vs Chile after being the only domestic-league player called up by Bielsa. ESPN headline framed him as a player of interest to River Plate, though no fee/formal bid is reported in snippets. 2025 Apertura stats (2882 minutes, 1 goal, 1 assist) from Wikipedia/ESPN. Sources describe him variously as a right-back and a right winger (used in a wide, attacking right-sided role) -- entered as RW with RB as secondary. Height, preferred foot, current contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
+    "notes": "Real, currently active player -- confirmed via ESPN Argentina (dedicated profile piece), Wikipedia, Total Football Analysis (tactical scout report), BeSoccer and ceroacero.es. Born 3 Mar 2004 in Montevideo. Named in the 2025 Liga AUF Uruguaya Team of the Year and made his senior Uruguay debut on 9 Sep 2025 vs Chile after being the only domestic-league player called up by Bielsa. ESPN headline framed him as a player of interest to River Plate, though no fee/formal bid is reported in snippets. 2025 Apertura stats (2882 minutes, 1 goal, 1 assist) from Wikipedia/ESPN. Sources describe him variously as a right-back and a right winger (used in a wide, attacking right-sided role) -- entered as RW with RB as secondary. Height, preferred foot, current contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01). CLUB CHECK 2026-12-24: current_club 'Liverpool FC (Montevideo)' -> 'KRC Genk'; current_club_league 'Primera División Uruguaya' -> 'Belgian Pro League'; contract_until None -> 2031; availability 'open to move' -> None. Move reported 2026-08-18 (transfer)."
   }
 }

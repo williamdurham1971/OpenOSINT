@@ -3,14 +3,18 @@
   "name": "Matías Acevedo",
   "age": 18,
   "date_of_birth": "2008-02-09",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Inter Miami CF II",
+  "current_club": "Inter Miami CF II (on loan from Racing Club)",
   "current_club_league": "MLS Next Pro",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -40,7 +44,7 @@
       "nicknamed 'La Joya' (The Jewel) for standout performances in Racing's youth and reserve leagues",
       "part of the same Racing Club academy pipeline that produced Lautaro Martínez, Rodrigo De Paul and Carlos Alcaraz",
       "made his Racing Club first-team debut 22 Sep 2024 (sub, 0-2 loss to Talleres de Córdoba)",
-      "joined Inter Miami CF II on loan from Racing Club on 20 May 2026, with a purchase option, through Dec 2026"
+      "on loan at Inter Miami CF II from 20 May to 31 December 2026; the purchase option is reported not to be used, so he returns to Racing Club"
     ],
     "best_system": [],
     "weak_in": []
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +74,16 @@
     "https://www.espn.com/soccer/player/_/id/361557/matias-acevedo",
     "https://www.racingclub.com.ar/futbol/quinta-division/jugador/1271_acevedo/",
     "https://footballtalentscout.net/home/matias-acevedo/",
-    "https://www.fichajes.com/jugador/matias-damian-acevedo/"
+    "https://www.fichajes.com/jugador/matias-damian-acevedo/",
+    "https://www.c5n.com/deportes/la-nueva-joya-argentina-que-se-va-jugar-al-inter-miami-messi-n233641",
+    "https://worldsoccertalk.com/news/report-inter-miami-set-to-boost-lionel-messis-squad-with-18-year-old-argentine-through-2026-mls-season",
+    "https://us.soccerway.com/player/acevedo-matias/AB5Vk7TI/",
+    "https://www.elprimergrande.com/noticias/inter-miami-habria-definido-el-futuro-de-matias-acevedo-joya-de-racing/",
+    "https://ar.headtopics.com/news/inter-miami-no-compra-a-acevedo-y-racing-busca-nuevo-90118555"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Wikipedia, ESPN, Racing Club's own youth-squad page, Football Talent Scout and Fichajes.com. Born 9 Feb 2008 in Lanús; Racing Club academy product since age 4, nicknamed 'La Joya'. Currently on loan (with purchase option) at Inter Miami CF II (MLS Next Pro) through Dec 2026, per multiple sourced snippets -- entered under current_club = Inter Miami CF II accordingly, with his Racing Club ownership/pipeline story documented for the Racing Club research target. Loan-spell stats, height, preferred foot, contract terms and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via Wikipedia, ESPN, Racing Club's own youth-squad page, Football Talent Scout and Fichajes.com. Born 9 Feb 2008 in Lanús; Racing Club academy product since age 4, nicknamed 'La Joya'. Currently on loan (with purchase option) at Inter Miami CF II (MLS Next Pro) through Dec 2026, per multiple sourced snippets -- entered under current_club = Inter Miami CF II accordingly, with his Racing Club ownership/pipeline story documented for the Racing Club research target. Loan-spell stats, height, preferred foot, contract terms and market value not found in search snippets -> null. CLUB CHECK 2026-12-24: current_club 'Inter Miami CF II' -> 'Inter Miami CF II (on loan from Racing Club)'; contract_until None -> 2029. Move reported 2026-05-20 (loan). Argentine reports say Inter Miami will not use the option and he returns to Racing on 31 December 2026, so the club changes within days. contract_until is the Racing contract."
   }
 }

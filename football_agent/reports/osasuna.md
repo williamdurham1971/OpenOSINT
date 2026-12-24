@@ -76,12 +76,12 @@ Profile: younger centre-forward to succeed Budimir, 22-27
 Why: Budimir is 35 and the main goal source; only Raul Garcia as a natural alternative.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Leandro Godoy** — 83.4/100 (strong match, confidence medium)
-  - Leandro Godoy → Osasuna at ST: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Leandro Godoy** — 83.0/100 (strong match, confidence medium)
+  - Leandro Godoy → Osasuna at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Mohamed Bayo** — 82.2/100 (strong match, confidence medium)
   - Mohamed Bayo → Osasuna at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Michele Šego** — 81.5/100 (strong match, confidence medium)
-  - Michele Šego → Osasuna at ST: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Nicolás López** — 81.3/100 (strong match, confidence medium)
+  - Nicolás López → Osasuna at ST: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
 
 ### LW — medium priority
 Profile: direct dribbling winger  
@@ -90,22 +90,23 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Lameck Banda** — 76.4/100 (good match, confidence medium)
   - Lameck Banda → Osasuna at LW: good match (76.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Đorđe Ivanović** — 75.3/100 (good match, confidence medium)
-  - Đorđe Ivanović → Osasuna at LW: good match (75.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Alassane Gueye** — 74.3/100 (good match, confidence medium)
-  - Alassane Gueye → Osasuna at LW: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Đorđe Ivanović** — 75.1/100 (good match, confidence medium)
+  - Đorđe Ivanović → Osasuna at LW: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Lorenzo Biliboc** — 73.7/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Osasuna at LW: good match (73.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### RB — low priority
 Profile: right-back 22-27  
 Why: Rosier 33 is the only established right-back in sourced line-ups.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 70.4/100 (good match, confidence medium)
-  - Kevin Amaro → Osasuna at RB: good match (70.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
+- **Kevin Amaro** — 69.5/100 (good match, confidence medium)
+  - Kevin Amaro → Osasuna at RB: good match (69.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
 - **Alan Núñez** — 65.6/100 (possible, confidence medium)
   - Alan Núñez → Osasuna at RB: possible (65.6/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-- **Gilberto Flores** — 65.0/100 (possible, confidence medium)
-  - Gilberto Flores → Osasuna at RB: possible (65.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (38).
+- **Pierre Kalulu** — 65.0/100 (possible, confidence high)
+  - Pierre Kalulu → Osasuna at RB: possible (65.0/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (35).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

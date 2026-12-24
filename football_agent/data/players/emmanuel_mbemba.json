@@ -3,14 +3,19 @@
   "name": "Emmanuel Mbemba",
   "age": 18,
   "date_of_birth": "2008-03-20",
-  "nationality": ["FRA", "COD"],
+  "nationality": [
+    "FRA",
+    "COD"
+  ],
   "position": "LB",
-  "secondary_positions": ["CB"],
+  "secondary_positions": [
+    "CB"
+  ],
   "preferred_foot": "left",
   "height_cm": 179,
   "current_club": "Paris FC",
   "current_club_league": "Ligue 1",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -54,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +75,13 @@
     "https://africasoccer.com/emmanuel-mbemba-stuttgart-eye-move-for-psgs-franco-congolese-left-back/",
     "https://africasoccer.com/emmanuel-mbemba-monaco-linked-with-move-for-psgs-french-dr-congo-left-back/",
     "https://www.espn.com/soccer/player/_/id/403843/emmanuel-mbemba",
-    "https://www.playmakerstats.com/player/emmanuel-mbemba/1820847"
+    "https://www.playmakerstats.com/player/emmanuel-mbemba/1820847",
+    "https://www.maxifoot.fr/info-460138_260716/football.php",
+    "https://www.rotowire.com/soccer/headlines/emmanuel-mbemba-news-signs-with-paris-fc-523470"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "18-year-old France U17 international left-back/centre-back (dual France-DR Congo nationality), a PSG academy product (PSG is one of the 36 UCL 2026/27 pilot clubs, but Mbemba's reported moves are all AWAY from PSG, so he is fair game per the pilot's transfer-out rule). Multiple africasoccer.com reports from the same period describe him variously as linked with Paris FC, Stuttgart and Monaco; current_club is set to Paris FC per the most specific report but this should be re-verified given the conflicting transfer chatter across sources of the same type. Stats, market value, contract and wages not publicly available -> null."
+    "notes": "18-year-old France U17 international left-back/centre-back (dual France-DR Congo nationality), a PSG academy product (PSG is one of the 36 UCL 2026/27 pilot clubs, but Mbemba's reported moves are all AWAY from PSG, so he is fair game per the pilot's transfer-out rule). Multiple africasoccer.com reports from the same period describe him variously as linked with Paris FC, Stuttgart and Monaco; current_club is set to Paris FC per the most specific report but this should be re-verified given the conflicting transfer chatter across sources of the same type. Stats, market value, contract and wages not publicly available -> null. CLUB CHECK 2026-12-24: contract_until None -> 2030."
   }
 }

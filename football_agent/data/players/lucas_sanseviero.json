@@ -3,14 +3,18 @@
   "name": "Lucas Sanseviero",
   "age": 26,
   "date_of_birth": "2000-08-05",
-  "nationality": ["URU"],
+  "nationality": [
+    "URU"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW"],
+  "secondary_positions": [
+    "RW"
+  ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Instituto AC Córdoba",
+  "current_club": "Instituto AC Córdoba (on loan from Real Valladolid)",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Represented by WIN Football Agency per the agency's own player-profile page.",
@@ -68,11 +74,13 @@
     "https://espndeportes.espn.com/futbol/uruguay/nota/_/id/15809521/danubio-sanseviero-y-la-extrana-denuncia-de-lo-que-paso-en-nacional",
     "https://winfootballagency.com/detalle-futbolista/95/lucas-sanseviero",
     "https://www.ceroacero.es/jugador/lucas-sanseviero/772367",
-    "https://es.besoccer.com/jugador/lucas-sanseviero-906987"
+    "https://es.besoccer.com/jugador/lucas-sanseviero-906987",
+    "https://www.montevideo.com.uy/Deportes/Mercado-de-pases-los-nuevos-destinos-de-Sanseviero-Rodrigo-Fernandez-y-Matias-Rocha-uc970342",
+    "https://starting11.com/player/sanseviero"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Wikipedia, ESPN Uruguay, WIN Football Agency's own client page, ceroacero.es and BeSoccer. Career path (Nacional academy -> Central Español/Uruguay Montevideo loans -> Danubio 2024-2025, 61 apps/6 goals -> Real Valladolid (Spain) 2026 -> current loan at Instituto AC Córdoba, Argentina) drawn from Wikipedia and cross-checked to Soccerway transfer history. Entered under current_club = Instituto (his present club), which also helps cover Argentina's under-documented Instituto; his Danubio tenure documents that target club. The ESPN-reported 'extraña denuncia' involving Nacional is flagged but not detailed since search snippets did not surface the specifics -> left general and unembellished per data-quality rules. Height, preferred foot, current 2026 stats at Instituto, contract and market value not found in snippets -> null."
+    "notes": "Real, currently active player -- confirmed via Wikipedia, ESPN Uruguay, WIN Football Agency's own client page, ceroacero.es and BeSoccer. Career path (Nacional academy -> Central Español/Uruguay Montevideo loans -> Danubio 2024-2025, 61 apps/6 goals -> Real Valladolid (Spain) 2026 -> current loan at Instituto AC Córdoba, Argentina) drawn from Wikipedia and cross-checked to Soccerway transfer history. Entered under current_club = Instituto (his present club), which also helps cover Argentina's under-documented Instituto; his Danubio tenure documents that target club. The ESPN-reported 'extraña denuncia' involving Nacional is flagged but not detailed since search snippets did not surface the specifics -> left general and unembellished per data-quality rules. Height, preferred foot, current 2026 stats at Instituto, contract and market value not found in snippets -> null. CLUB CHECK 2026-12-24: current_club 'Instituto AC Córdoba' -> 'Instituto AC Córdoba (on loan from Real Valladolid)'; contract_until None -> 2029. Move reported 2026-08-01 (loan). Loan to December 2027 with a purchase option (Montevideo Portal); contract_until is the Real Valladolid contract."
   }
 }

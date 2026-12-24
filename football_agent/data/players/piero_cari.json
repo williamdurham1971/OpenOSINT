@@ -14,7 +14,7 @@
   "height_cm": 183,
   "current_club": "Alianza Lima",
   "current_club_league": "Liga 1 Peru",
-  "contract_until": 2028,
+  "contract_until": 2027,
   "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -73,11 +73,13 @@
     "https://www.espn.com/soccer/player/_/id/399649/piero-cari",
     "https://www.transferfeed.com/transfers/mart-piero-cari-velarde-alianza-lima-westerlo/12357981",
     "https://www.transfermarkt.co.uk/piero-cari/profil/spieler/1328288",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.infobae.com/peru/deportes/2026/10/17/piero-cari-retorna-a-una-convocatoria-con-alianza-lima-por-medida-de-pablo-guede-a-disposicion-para-duelo-contra-atletico-grau-por-liga-1-2026/",
+    "https://www.futbolperuano.com/liga-1/noticias/alianza-lima-piero-cari-quedaria-sin-espacio-para-lo-que-resta-del-torneo-clausura-2026-607313"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 21 Aug 2007, Peruvian, AM at Alianza Lima, pro contract signed 7 Jan 2025, senior debut 29 March 2025 vs Tarma) confirmed via Wikipedia/ESPN. Reported interest and a submitted offer from Belgian side Westerlo comes from a TransferFeed snippet describing the deal as pending/undecided as of the search date - availability set to 'for sale' on the strength of that active-offer report, but the outcome is unconfirmed. No statistical, market-value, or fee data found; contract_until (2028) is derived from '3-year contract signed 7 Jan 2025' and is an inference, not directly stated. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05)."
+    "notes": "Bio (DOB 21 Aug 2007, Peruvian, AM at Alianza Lima, pro contract signed 7 Jan 2025, senior debut 29 March 2025 vs Tarma) confirmed via Wikipedia/ESPN. Reported interest and a submitted offer from Belgian side Westerlo comes from a TransferFeed snippet describing the deal as pending/undecided as of the search date - availability set to 'for sale' on the strength of that active-offer report, but the outcome is unconfirmed. No statistical, market-value, or fee data found; contract_until (2028) is derived from '3-year contract signed 7 Jan 2025' and is an inference, not directly stated. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05). CLUB CHECK 2026-12-24: contract_until 2028 -> 2027. Three-year contract signed on 7 January 2025 and most sources say December 2027; one Infobae note says 2028."
   }
 }

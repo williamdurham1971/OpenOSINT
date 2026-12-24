@@ -3,7 +3,9 @@
   "name": "Ibrahim Dosso",
   "age": 17,
   "date_of_birth": "2009-01-01",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -16,7 +18,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "for sale",
+  "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Ligue 1 (Ivory Coast)",
     "apps": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -71,11 +75,15 @@
     "https://sports.yahoo.com/article/aston-villa-secure-agreement-sign-112000978.html",
     "https://onefootball.com/en/news/aston-villa-in-agreement-with-asec-mimosas-to-sign-striker-ibrahim-dosso-41863812",
     "https://makeyourstats.com/football/league/ivory-coast/ligue-1/827/stats/players",
-    "https://www.sofascore.com/football/player/ibrahim-dosso/2002658"
+    "https://www.sofascore.com/football/player/ibrahim-dosso/2002658",
+    "https://www.espn.com/soccer/team/squad/_/id/19217/asec-mimosas",
+    "https://x.com/J_Tanswell/status/1982734551291248650",
+    "https://africasoccer.com/african-football-transfer-round-up-ibrahim-dosso-on-trial-at-annecy-as-interest-grows-in-amuzu/",
+    "https://www.readastonvilla.com/2026/06/17/aston-villa-sign-ibrahim-dosso-asec-mimosas-transfer-2026"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "17-year-old ASEC Mimosas striker (turns 18 on 1 Jan 2027), reported 2025/26 Ligue 1 (Ivory Coast) top scorer with 8 goals. Widely reported (Yahoo Sports, OneFootball) to have an agreement in place for a move to Aston Villa once he turns 18. As of this file's as_of date he is still an ASEC Mimosas player, not yet an Aston Villa first-teamer, so he is not excluded under the pilot's 36-UCL-club first-teamer rule; this should be re-checked as his transfer date approaches. Apps/minutes, market value, fee and wages not publicly available -> null."
+    "notes": "17-year-old ASEC Mimosas striker (turns 18 on 1 Jan 2027), reported 2025/26 Ligue 1 (Ivory Coast) top scorer with 8 goals. Widely reported (Yahoo Sports, OneFootball) to have an agreement in place for a move to Aston Villa once he turns 18. As of this file's as_of date he is still an ASEC Mimosas player, not yet an Aston Villa first-teamer, so he is not excluded under the pilot's 36-UCL-club first-teamer rule; this should be re-checked as his transfer date approaches. Apps/minutes, market value, fee and wages not publicly available -> null. CLUB CHECK 2026-12-24: availability 'for sale' -> 'not for sale'. Aston Villa have an agreement to sign him when he turns 18 on 2027-01-01, so the club changes within days."
   }
 }

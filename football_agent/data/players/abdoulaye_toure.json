@@ -12,7 +12,7 @@
   "height_cm": null,
   "current_club": "Al Nasr SC",
   "current_club_league": "UAE Pro League",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": 0.7,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
@@ -63,11 +63,12 @@
   "sources": [
     "https://www.fotmob.com/players/1441638/abdoulaye-toure",
     "https://sharjah24.ae/en/Articles/2026/08/04/KMR19",
-    "https://www.fotmob.com/players/1441638"
+    "https://www.fotmob.com/players/1441638",
+    "https://africasoccer.com/i-want-to-leave-my-mark-ivorian-winger-abdoulaye-toure-commits-future-to-al-nasr/"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB given as 1 Jan 2004 (likely an administrative placeholder date rather than true DOB -- common for some African-born players in incomplete records; flagged as low-confidence). Ivorian left winger, 168cm, right-footed, market value EUR701.6k. Shortlisted for the UAE Pro League's 2025/26 Golden Boy (Best U23 Player) award. Individual 2025/26 stats not sourced -> null. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2004-01-01 confirmed by FotMob and Soccerway (may still be an administrative date)."
+    "notes": "DOB given as 1 Jan 2004 (likely an administrative placeholder date rather than true DOB -- common for some African-born players in incomplete records; flagged as low-confidence). Ivorian left winger, 168cm, right-footed, market value EUR701.6k. Shortlisted for the UAE Pro League's 2025/26 Golden Boy (Best U23 Player) award. Individual 2025/26 stats not sourced -> null. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2004-01-01 confirmed by FotMob and Soccerway (may still be an administrative date). CLUB CHECK 2026-12-24: contract_until None -> 2030."
   }
 }

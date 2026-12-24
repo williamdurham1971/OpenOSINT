@@ -3,14 +3,18 @@
   "name": "Miguel Terceros",
   "age": 22,
   "date_of_birth": "2004-04-25",
-  "nationality": ["BOL"],
+  "nationality": [
+    "BOL"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "left",
   "height_cm": 177,
   "current_club": "Santos FC",
   "current_club_league": "Brasileirão Série A",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -54,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "pt"],
+    "languages": [
+      "es",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Featured in Bolivian-media 'rising talents' coverage (noticiasbo.com) as one of the country's best-known young players developing abroad.",
@@ -66,11 +73,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Miguel_Terceros",
     "https://www.fotmob.com/players/1312459/miguel-terceros",
-    "https://noticiasbo.com/bolivias-rising-talents-young-players-making-waves-at-home-and-abroad/"
+    "https://noticiasbo.com/bolivias-rising-talents-young-players-making-waves-at-home-and-abroad/",
+    "https://eju.tv/2026/12/quienes-son-los-cuatros-clubes-del-brasileirao-que-quieren-a-miguelito/",
+    "https://www.lance.com.br/santos/santos-anuncia-renovacao-de-miguelito-ate-maio-de-2029.html"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 25 April 2004, left-footed, 177cm, born Santa Cruz de la Sierra, Academía Tahuichi academy, Bolivia senior international, currently at Santos FC (Brazil), won Serie B 2024 with Santos) confirmed via Wikipedia. Detailed 2025/26 statistical output, market value, contract length and transfer-preference statements were not found in available snippets and are left null. Note current club is Brazilian Serie A (Santos), not a Bolivian domestic club - included under the assignment's Bolivia-depth brief as a verified Bolivia-to-South-America-giant pipeline story rather than strict Bolivian-league residency."
+    "notes": "Bio (DOB 25 April 2004, left-footed, 177cm, born Santa Cruz de la Sierra, Academía Tahuichi academy, Bolivia senior international, currently at Santos FC (Brazil), won Serie B 2024 with Santos) confirmed via Wikipedia. Detailed 2025/26 statistical output, market value, contract length and transfer-preference statements were not found in available snippets and are left null. Note current club is Brazilian Serie A (Santos), not a Bolivian domestic club - included under the assignment's Bolivia-depth brief as a verified Bolivia-to-South-America-giant pipeline story rather than strict Bolivian-league residency. CLUB CHECK 2026-12-24: contract_until None -> 2029."
   }
 }

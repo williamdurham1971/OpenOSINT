@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from typing import Iterable, Optional
 
 from ..models import Club, DimensionScore, MatchResult, Player
+from ..quality._names import ClubResolver
 from . import dimensions as dim
 from .weights import DEFAULT_WEIGHTS, Weights
 
@@ -41,6 +42,19 @@ class MatchEngine:
 
     def __post_init__(self) -> None:
         self.weights.validate()
+        self._resolver = ClubResolver((c.club_id, (c.name, c.short_name)) for c in self.clubs.values())
+        self._own: dict[str, list[str]] = {}
+
+    def own_club_ids(self, player: Player) -> list[str]:
+        """Dossier clubs that already hold the player: his club and, on loan, the other side."""
+        name = player.current_club or ""
+        if name not in self._own:
+            self._own[name] = self._resolver.holders(name)
+        return self._own[name]
+
+    def _candidate(self, player: Player, club: Club) -> bool:
+        """Never recommend a club its own player, nor anyone who has retired."""
+        return player.availability != "retired" and club.club_id not in self.own_club_ids(player)
 
     # ------------------------------------------------------------------ core
     def score(self, player: Player, club: Club, position: Optional[str] = None) -> MatchResult:
@@ -117,13 +131,7 @@ class MatchEngine:
         if position:
             position = position.upper()
             pool = [p for p in pool if position in p.all_positions]
-        # never recommend a club its own player
-        pool = [
-            p
-            for p in pool
-            if (p.current_club or "").lower() not in {club.name.lower(), club.short_name.lower()}
-        ]
-        results = [self.score(p, club, position=position) for p in pool]
+        results = [self.score(p, club, position=position) for p in pool if self._candidate(p, club)]
         results = [r for r in results if r.total >= min_total]
         results.sort(key=lambda r: r.total, reverse=True)
         return results[:limit]
@@ -135,7 +143,7 @@ class MatchEngine:
         results = [
             self.score(player, c)
             for c in self.clubs.values()
-            if (player.current_club or "").lower() not in {c.name.lower(), c.short_name.lower()}
+            if self._candidate(player, c)
         ]
         results = [r for r in results if r.total >= min_total]
         results.sort(key=lambda r: r.total, reverse=True)

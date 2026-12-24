@@ -3,20 +3,22 @@
   "name": "Wang Kang",
   "age": 20,
   "date_of_birth": "2006-05-05",
-  "nationality": ["CHN"],
+  "nationality": [
+    "CHN"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Wuhan Three Towns",
   "current_club_league": "Chinese Super League",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "contract running down",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Chinese Super League",
     "apps": null,
@@ -51,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["zh"],
+    "languages": [
+      "zh"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +65,15 @@
     "notes": null
   },
   "sources": [
-    "https://africa.espn.com/football/player/_/id/407943/wang-kang"
+    "https://africa.espn.com/football/player/_/id/407943/wang-kang",
+    "https://zhuanlan.zhihu.com/p/2061343016397414501",
+    "https://www.qiumiwu.com/news/1966988523621",
+    "https://wapbaike.baidu.com/item/%E7%8E%8B%E5%BA%B7/62977448",
+    "https://www.news.cn/sports/20261026/11a6986c4b08496db5fee9ccf75c8349/c.html"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Identified via ESPN squad listing as a 19/20-year-old (born 5 May 2006) Chinese defender at Wuhan Three Towns. No verifiable 2025/26 statistics, height, foot, contract length or market value could be found in available WebSearch snippets -- all left null rather than estimated. Included purely as domestic defensive depth for Wuhan Three Towns, a CSL club previously absent from the pool; confidence is low given the very thin sourcing (single squad-list citation)."
+    "notes": "Identified via ESPN squad listing as a 19/20-year-old (born 5 May 2006) Chinese defender at Wuhan Three Towns. No verifiable 2025/26 statistics, height, foot, contract length or market value could be found in available WebSearch snippets -- all left null rather than estimated. Included purely as domestic defensive depth for Wuhan Three Towns, a CSL club previously absent from the pool; confidence is low given the very thin sourcing (single squad-list citation). CLUB CHECK 2026-12-24: contract_until None -> 2028; availability 'contract running down' -> None. Contract from Baidu Baike. The club was relegated from the Chinese Super League in October 2026, so the league changes for 2027."
   }
 }

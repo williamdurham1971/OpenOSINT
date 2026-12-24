@@ -75,10 +75,10 @@ Budget: €40m · wage ceiling €n/am net
 
 - **Adrián Bernabé** — 83.6/100 (strong match, confidence medium)
   - Adrián Bernabé → Nottingham Forest at CM: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Callum O'Hare** — 83.0/100 (strong match, confidence medium)
-  - Callum O'Hare → Nottingham Forest at CM: strong match (83.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Serginho** — 82.5/100 (strong match, confidence medium)
   - Serginho → Nottingham Forest at CM: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (30).
+- **Kacper Kozłowski** — 81.5/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Nottingham Forest at CM: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (48).
 
 ### ST — medium priority
 Profile: successor to Chris Wood (35), 22-27  

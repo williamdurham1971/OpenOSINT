@@ -76,8 +76,8 @@ Budget: €1.5m · wage ceiling €0.4m net
   - Jack Milne → Viking at CB: strong match (79.1/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Aaron Kiil Olsen** — 77.7/100 (good match, confidence medium)
   - Aaron Kiil Olsen → Viking at CB: good match (77.7/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Gilberto Flores** — 76.8/100 (good match, confidence medium)
-  - Gilberto Flores → Viking at CB: good match (76.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Gilberto Flores** — 76.0/100 (good match, confidence medium)
+  - Gilberto Flores → Viking at CB: good match (76.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### DM — medium priority
 Profile: ball-winning No.6  
@@ -86,11 +86,11 @@ Budget: €1m · wage ceiling €0.3m net
 
 - **Kwasi Sibo** — 72.8/100 (good match, confidence medium)
   - Kwasi Sibo → Viking at DM: good match (72.8/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (52).
-- **Jordi Valadon** — 68.7/100 (good match, confidence medium)
-  - Jordi Valadon → Viking at DM: good match (68.7/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Dálcio** — 68.6/100 (good match, confidence medium)
-  - Dálcio → Viking at DM: good match (68.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (42).
+- **Dálcio** — 68.7/100 (good match, confidence medium)
+  - Dálcio → Viking at DM: good match (68.7/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (44).
   - ⚠ Current club publicly not selling.
+- **Jordi Valadon** — 68.5/100 (good match, confidence medium)
+  - Jordi Valadon → Viking at DM: good match (68.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### ST — medium priority
 Profile: succession for Christiansen (top scorer, sale risk)  
@@ -99,8 +99,8 @@ Budget: €1.5m · wage ceiling €0.35m net
 
 - **Simon Becher** — 74.8/100 (good match, confidence medium)
   - Simon Becher → Viking at ST: good match (74.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Oliver Jordan Hagen** — 71.3/100 (good match, confidence medium)
-  - Oliver Jordan Hagen → Viking at ST: good match (71.3/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
+- **Oliver Jordan Hagen** — 72.0/100 (good match, confidence medium)
+  - Oliver Jordan Hagen → Viking at ST: good match (72.0/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 - **Tiago Coimbra** — 70.7/100 (good match, confidence medium)
   - Tiago Coimbra → Viking at ST: good match (70.7/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.

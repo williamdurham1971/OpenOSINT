@@ -85,16 +85,16 @@ Budget: €5m · wage ceiling €n/am net
   - Mohamed Bayo → Başakşehir at ST: strong match (85.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 83.8/100 (strong match, confidence medium)
   - Nicolás López → Başakşehir at ST: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is age & contract (55).
-- **Michele Šego** — 83.2/100 (strong match, confidence medium)
-  - Michele Šego → Başakşehir at ST: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Umut Bozok** — 83.0/100 (strong match, confidence medium)
+  - Umut Bozok → Başakşehir at ST: strong match (83.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### AM — medium priority
 Profile: creative 10 / chance creator  
 Why: Only one shot on target in the UECL exit; low secondary goal output.  
 Budget: €4m · wage ceiling €n/am net
 
-- **Florin Tănase** — 80.0/100 (strong match, confidence medium)
-  - Florin Tănase → Başakşehir at AM: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Florin Tănase** — 79.7/100 (strong match, confidence medium)
+  - Florin Tănase → Başakşehir at AM: strong match (79.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Danel Sinani** — 75.3/100 (good match, confidence medium)
   - Danel Sinani → Başakşehir at AM: good match (75.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Milutin Vidosavljević** — 75.3/100 (good match, confidence medium)
@@ -105,12 +105,12 @@ Profile: permanent wide forward
 Why: Starter Skov Olsen is on loan; Višća's status disputed in sources.  
 Budget: €4m · wage ceiling €n/am net
 
-- **Alexandru Dobre** — 74.2/100 (good match, confidence medium)
-  - Alexandru Dobre → Başakşehir at RW: good match (74.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Alexandru Dobre** — 73.9/100 (good match, confidence medium)
+  - Alexandru Dobre → Başakşehir at RW: good match (73.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Stanley Guzorochi Kanu** — 71.1/100 (good match, confidence medium)
   - Stanley Guzorochi Kanu → Başakşehir at RW: good match (71.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Andrei Cordea** — 70.5/100 (good match, confidence medium)
-  - Andrei Cordea → Başakşehir at RW: good match (70.5/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (45).
+- **Andrei Cordea** — 70.3/100 (good match, confidence medium)
+  - Andrei Cordea → Başakşehir at RW: good match (70.3/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (45).
 
 ## Sources
 

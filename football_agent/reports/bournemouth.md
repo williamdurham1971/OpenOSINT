@@ -87,8 +87,8 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Kacper Kozłowski** — 77.3/100 (good match, confidence medium)
   - Kacper Kozłowski → Bournemouth at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
-- **Denis Genreau** — 77.0/100 (good match, confidence medium)
-  - Denis Genreau → Bournemouth at CM: good match (77.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Denis Genreau** — 76.6/100 (good match, confidence medium)
+  - Denis Genreau → Bournemouth at CM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Timothé Cognat** — 76.3/100 (good match, confidence medium)
   - Timothé Cognat → Bournemouth at CM: good match (76.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
@@ -97,10 +97,10 @@ Profile: direct winger, 20-25
 Why: Sinisterra sold; Mathys Tel reported as a target (Sports Mole); club linked with a GBP 26m winger (Football Whispers).  
 Budget: €30m · wage ceiling €n/am net
 
-- **Oswin Appollis** — 79.8/100 (strong match, confidence medium)
-  - Oswin Appollis → Bournemouth at LW: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Lorenzo Biliboc** — 76.4/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Bournemouth at LW: good match (76.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 79.3/100 (strong match, confidence medium)
+  - Oswin Appollis → Bournemouth at LW: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Lorenzo Biliboc** — 76.2/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Bournemouth at LW: good match (76.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Lameck Banda** — 75.9/100 (good match, confidence medium)
   - Lameck Banda → Bournemouth at LW: good match (75.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
@@ -113,8 +113,8 @@ Budget: €12m · wage ceiling €n/am net
   - Arnau Martínez → Bournemouth at RB: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mattia Zanotti** — 69.7/100 (good match, confidence medium)
   - Mattia Zanotti → Bournemouth at RB: good match (69.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Ronan Kpakio** — 68.7/100 (good match, confidence medium)
-  - Ronan Kpakio → Bournemouth at RB: good match (68.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Kevin Amaro** — 69.0/100 (good match, confidence medium)
+  - Kevin Amaro → Bournemouth at RB: good match (69.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
 
 ## Sources
 

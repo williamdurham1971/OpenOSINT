@@ -88,8 +88,8 @@ Budget: €8m · wage ceiling €n/am net
   - Kacper Kozłowski → Udinese at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Gjivai Zechiël** — 76.0/100 (good match, confidence medium)
   - Gjivai Zechiël → Udinese at CM: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (50).
-- **Denis Genreau** — 75.5/100 (good match, confidence medium)
-  - Denis Genreau → Udinese at CM: good match (75.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Denis Genreau** — 75.2/100 (good match, confidence medium)
+  - Denis Genreau → Udinese at CM: good match (75.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### CB — low priority
 Profile: young athletic CB, 20-24  

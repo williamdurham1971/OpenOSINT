@@ -116,12 +116,13 @@ Profile: established No.1
 Why: Milinkovic-Savic left; Israel listed absent; current starter 'Perri' identity unverified.  
 Budget: €5m · wage ceiling €n/am net
 
-- **El Mehdi Al Harrar** — 67.3/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Torino at GK: good match (67.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **El Mehdi Al Harrar** — 67.0/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Torino at GK: good match (67.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 - **Yahia Fofana** — 63.3/100 (possible, confidence medium)
   - Yahia Fofana → Torino at GK: possible (63.3/100). Driven by statistical fit and positional need; weakest area is positional need (45).
-- **Hamad Al-Meqbaali** — 63.0/100 (possible, confidence medium)
-  - Hamad Al-Meqbaali → Torino at GK: possible (63.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Duran Ferree** — 62.3/100 (possible, confidence medium)
+  - Duran Ferree → Torino at GK: possible (62.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

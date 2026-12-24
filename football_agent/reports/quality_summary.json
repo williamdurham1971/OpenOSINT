@@ -5,17 +5,17 @@
     "stale_gt": 90
   },
   "players": {
-    "count": 1004,
+    "count": 1003,
     "freshness": {
       "stale": 550,
-      "aging": 454
+      "aging": 453
     },
     "confidence": {
       "medium": 668,
-      "low": 306,
+      "low": 305,
       "high": 30
     },
-    "mean_completeness_pct": 22.7,
+    "mean_completeness_pct": 23.1,
     "median_age_days": 104,
     "no_sources": 0
   },

@@ -93,10 +93,10 @@ Budget: €60m · wage ceiling €7m net
 
 - **Lameck Banda** — 83.8/100 (strong match, confidence medium)
   - Lameck Banda → Arsenal at LW: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Oswin Appollis** — 83.4/100 (strong match, confidence medium)
-  - Oswin Appollis → Arsenal at LW: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Paul Nebel** — 83.4/100 (strong match, confidence medium)
   - Paul Nebel → Arsenal at LW: strong match (83.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 82.8/100 (strong match, confidence medium)
+  - Oswin Appollis → Arsenal at LW: strong match (82.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### RB — medium priority
 Profile: athletic right-back comfortable inverting, 22-27, strong 1v1 defender  

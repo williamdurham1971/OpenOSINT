@@ -12,7 +12,7 @@
   "height_cm": 191,
   "current_club": "Ratchaburi",
   "current_club_league": "Thai League 1",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +53,13 @@
     "discipline": null,
     "notes": "Publicly quoted (Thairath, via ESPN/press coverage) vowing not to let Buriram United clinch the Thai League 1 title while at Ratchaburi, a documented competitive/vocal public statement."
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "ACL and meniscus tear (late September 2026), expected out 8-10 months",
+      "season": "2026/27",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
     "languages": [
       "th",
@@ -74,11 +80,15 @@
     "https://en.thairath.co.th/sport/thaifootball/2924783",
     "https://www.bangkokpost.com/sports/3218865/jonathan-comes-in-for-injured-pansa",
     "https://www.transfermarkt.co.uk/jonathan-khemdee/profil/spieler/656695",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.matichon.co.th/sport/footballlocal/news_5901044",
+    "https://www.siamsport.co.th/football-thailand/thai-national/109751/",
+    "https://www.ballthai.com/%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B8%8B%E0%B8%B5-%E0%B8%A2%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%87-%E0%B9%82%E0%B8%88%E0%B8%99%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%82%E0%B9%87%E0%B8%A1%E0%B8%94%E0%B8%B5-%E0%B9%84%E0%B8%9B%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8D%E0%B8%B5%E0%B9%88%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%99/",
+    "https://www.sofascore.com/football/player/jonathan-khemdee/1107516"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 9 May 2002. Prior career at OB Odense (Denmark) before signing a three-year deal with Ratchaburi (Thai League 1) per ESPN bio snippet. Called up to the Thailand national team. Not currently at one of the assignment's three named Thai target clubs (Buriram/BG Pathum/Muangthong) -- included as a fallback Thai League 1 example given his unusual Denmark-to-Thailand development path and the direct, sourced quote about Buriram United's title race. No 2025/26 statistics, contract length or market value found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15)."
+    "notes": "Born 9 May 2002. Prior career at OB Odense (Denmark) before signing a three-year deal with Ratchaburi (Thai League 1) per ESPN bio snippet. Called up to the Thailand national team. Not currently at one of the assignment's three named Thai target clubs (Buriram/BG Pathum/Muangthong) -- included as a fallback Thai League 1 example given his unusual Denmark-to-Thailand development path and the direct, sourced quote about Buriram United's title race. No 2025/26 statistics, contract length or market value found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15). CLUB CHECK 2026-12-24: contract_until None -> 2027; injury_history +1. UNRESOLVED: one Ballthai report (December 2026) says Ratchaburi will let him join Shimizu S-Pulse; not confirmed elsewhere."
   }
 }

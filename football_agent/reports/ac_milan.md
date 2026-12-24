@@ -79,8 +79,8 @@ Budget: €30m · wage ceiling €n/am net
 
 - **Adrián Bernabé** — 80.6/100 (strong match, confidence medium)
   - Adrián Bernabé → AC Milan at CM: strong match (80.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Denis Genreau** — 77.4/100 (good match, confidence medium)
-  - Denis Genreau → AC Milan at CM: good match (77.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Denis Genreau** — 77.1/100 (good match, confidence medium)
+  - Denis Genreau → AC Milan at CM: good match (77.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Kacper Kozłowski** — 76.8/100 (good match, confidence medium)
   - Kacper Kozłowski → AC Milan at CM: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
@@ -92,8 +92,8 @@ Budget: €n/am · wage ceiling €n/am net
 - **Federico Dimarco** — 73.4/100 (good match, confidence medium)
   - Federico Dimarco → AC Milan at LW: good match (73.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
   - ⚠ Current club publicly not selling.
-- **Oswin Appollis** — 72.4/100 (good match, confidence medium)
-  - Oswin Appollis → AC Milan at LW: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Oswin Appollis** — 72.1/100 (good match, confidence medium)
+  - Oswin Appollis → AC Milan at LW: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Lameck Banda** — 70.9/100 (good match, confidence medium)
   - Lameck Banda → AC Milan at LW: good match (70.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 

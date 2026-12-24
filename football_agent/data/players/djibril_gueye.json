@@ -3,12 +3,14 @@
   "name": "Djibril Gueye",
   "age": 19,
   "date_of_birth": "2006-10-06",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": 195,
-  "current_club": "Sporting CP B",
+  "current_club": "Sporting CP B (on loan from CD Leganés)",
   "current_club_league": "Liga Portugal 2",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -66,11 +68,13 @@
     "https://en.wikipedia.org/wiki/Djibril_Gueye",
     "https://www.fotmob.com/players/1842698/djibril-gueye",
     "https://www.cdleganes.com/djibril-gueye1",
-    "https://www.sofascore.com/football/player/gueye/2310932"
+    "https://www.sofascore.com/football/player/gueye/2310932",
+    "https://fundacion.cdleganes.com/en/17878292591207340",
+    "https://us.soccerway.com/player/gueye-djibril/W6cbQJPG/transfers/"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very early-career prospect (only 83 LaLiga2 minutes with parent club CD Leganes as of the search date, plus one Copa del Rey start) currently out on loan to Sporting CP's reserve team (Sporting CP B, Liga Portugal 2) to accumulate experience -- this is a reserve-team loan, not first-team involvement with Sporting CP's senior side, so does not conflict with the 36-club exclusion (Sporting CP is on that list but only for its senior team). Wages, market value, transfer/loan fee not found -> null. No senior Senegal international caps found in snippets."
+    "notes": "Very early-career prospect (only 83 LaLiga2 minutes with parent club CD Leganes as of the search date, plus one Copa del Rey start) currently out on loan to Sporting CP's reserve team (Sporting CP B, Liga Portugal 2) to accumulate experience -- this is a reserve-team loan, not first-team involvement with Sporting CP's senior side, so does not conflict with the 36-club exclusion (Sporting CP is on that list but only for its senior team). Wages, market value, transfer/loan fee not found -> null. No senior Senegal international caps found in snippets. CLUB CHECK 2026-12-24: current_club 'Sporting CP B' -> 'Sporting CP B (on loan from CD Leganés)'. Move reported 2026-09-01 (loan). Loan to 30 June 2027; a EUR 4m purchase option is reported by the press only."
   }
 }

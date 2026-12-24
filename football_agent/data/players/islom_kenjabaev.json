@@ -3,12 +3,17 @@
   "name": "Islom Kenjabaev",
   "age": 27,
   "date_of_birth": "1999-09-01",
-  "nationality": ["UZB"],
+  "nationality": [
+    "UZB"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM", "RM"],
+  "secondary_positions": [
+    "AM",
+    "RM"
+  ],
   "preferred_foot": null,
   "height_cm": 178,
-  "current_club": "Nasaf Qarshi",
+  "current_club": "Qizilqum Zarafshon",
   "current_club_league": "Uzbekistan Super League",
   "contract_until": null,
   "market_value_eur_m": null,
@@ -16,7 +21,7 @@
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "free",
-  "availability": "open to move",
+  "availability": null,
   "stats_2025_26": {
     "competition": "Uzbekistan Super League",
     "apps": null,
@@ -38,8 +43,8 @@
     "tags": [
       "right winger / attacking midfielder",
       "career included a spell at Jeju SK (South Korea, K League)",
-      "shirt number 20 at Nasaf Qarshi",
-      "also played for Qizilqum Zarafshon and Navbahor Namangan"
+      "left Nasaf Qarshi by mutual agreement in 2025",
+      "also played for Navbahor Namangan"
     ],
     "best_system": [],
     "weak_in": []
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,15 @@
   "sources": [
     "https://africa.espn.com/football/player/bio/_/id/270468/islom-kenjabaev",
     "https://int.soccerway.com/players/islom-kenjabaev/472621/",
-    "https://www.aiscore.com/team-nasaf-qarshi/1edq09ivexf4qxg/squad"
+    "https://www.aiscore.com/team-nasaf-qarshi/1edq09ivexf4qxg/squad",
+    "https://zamin.uz/en/sport/151300-nasaf-bids-farewell-to-islam-kenjaboev-midfielder-on-the-threshold-of-new-challenges.html",
+    "https://za.soccerway.com/player/kenjabaev-islom/CQDyTfha/transfers",
+    "https://zamin.uz/en/sport/227646-last-minute-drama-in-olmaliq-qizilqum-returns-from-agmk-stadium-with-a-crucial-victory.html",
+    "https://starting11.com/qizilqum"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Also transliterated Islom Kenjabayev/Kenjaboyev, born 1 Sep 1999 in Navoiy, Uzbekistan, 1.78m, right winger/attacking-midfielder for Nasaf Qarshi (shirt no. 20 per AiScore squad listing). Career per Soccerway transfer history: Nasaf Qarshi, Qizilqum (Zarafshon), Jeju SK (South Korea), Navbahor Namangan. One source (kicker.de) instead lists him currently at Qizilqum Zarafshon rather than Nasaf, a minor discrepancy across aggregator sites that could not be resolved with certainty from snippets -- current_club recorded as Nasaf Qarshi per the more recent-looking AiScore squad listing. No 2025/26 statistics, contract, or market value found -> null."
+    "notes": "Also transliterated Islom Kenjabayev/Kenjaboyev, born 1 Sep 1999 in Navoiy, Uzbekistan, 1.78m, right winger/attacking-midfielder for Nasaf Qarshi (shirt no. 20 per AiScore squad listing). Career per Soccerway transfer history: Nasaf Qarshi, Qizilqum (Zarafshon), Jeju SK (South Korea), Navbahor Namangan. One source (kicker.de) instead lists him currently at Qizilqum Zarafshon rather than Nasaf, a minor discrepancy across aggregator sites that could not be resolved with certainty from snippets -- current_club recorded as Nasaf Qarshi per the more recent-looking AiScore squad listing. No 2025/26 statistics, contract, or market value found -> null. CLUB CHECK 2026-12-24: current_club 'Nasaf Qarshi' -> 'Qizilqum Zarafshon'; availability 'open to move' -> None. Move reported 2025-07-14 (free)."
   }
 }

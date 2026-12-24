@@ -87,8 +87,8 @@ Budget: €5m · wage ceiling €n/am net
 
 - **Mohamed Bayo** — 80.5/100 (strong match, confidence medium)
   - Mohamed Bayo → Union Berlin at ST: strong match (80.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Michele Šego** — 78.5/100 (strong match, confidence medium)
-  - Michele Šego → Union Berlin at ST: strong match (78.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Michele Šego** — 78.4/100 (strong match, confidence medium)
+  - Michele Šego → Union Berlin at ST: strong match (78.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Mathis Suray** — 77.9/100 (good match, confidence medium)
   - Mathis Suray → Union Berlin at ST: good match (77.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
@@ -99,10 +99,11 @@ Budget: €2m · wage ceiling €n/am net
 
 - **El Mehdi Al Harrar** — 65.0/100 (possible, confidence medium)
   - El Mehdi Al Harrar → Union Berlin at GK: possible (65.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Amas Obasogie** — 62.7/100 (possible, confidence medium)
-  - Amas Obasogie → Union Berlin at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Hamad Al-Meqbaali** — 62.7/100 (possible, confidence medium)
-  - Hamad Al-Meqbaali → Union Berlin at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Noah Atubolu** — 61.4/100 (possible, confidence medium)
+  - Noah Atubolu → Union Berlin at GK: possible (61.4/100). Driven by statistical fit and positional need; weakest area is financial feasibility (10).
+  - ⚠ Current club publicly not selling.
+- **Hamad Al-Meqbaali** — 61.2/100 (possible, confidence medium)
+  - Hamad Al-Meqbaali → Union Berlin at GK: possible (61.2/100). Driven by financial feasibility and statistical fit; weakest area is cultural adaptation (43).
 
 ## Sources
 

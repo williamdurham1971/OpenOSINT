@@ -14,7 +14,7 @@
   "height_cm": null,
   "current_club": "Kaizer Chiefs",
   "current_club_league": "Betway Premiership",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 2,
   "wage_eur_m_net": null,
@@ -63,11 +63,13 @@
   },
   "sources": [
     "https://www.sofascore.com/football/player/etiosa-godspower-ighodaro/1177138",
-    "https://www.kaizerchiefs.com/news/ighodaro-joins-kaizer-chiefs"
+    "https://www.kaizerchiefs.com/news/ighodaro-joins-kaizer-chiefs",
+    "https://africasoccer.com/ighodaros-kaizer-chiefs-future-in-doubt-as-striker-falls-out-of-squad/",
+    "https://africasoccer.com/ighodaro-faces-uncertain-kaizer-chiefs-future-after-year-without-a-goal/"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name Etiosa Godspower Ighodaro, DOB 22 June 2001, 181cm. Signed by Kaizer Chiefs during their 2025/26 squad rebuild (11+ arrivals); reported among new signings contributing goals/assists early in the season. Individual 2025/26 stats not sourced in detail -> null. Market value not retrieved -> null."
+    "notes": "Full name Etiosa Godspower Ighodaro, DOB 22 June 2001, 181cm. Signed by Kaizer Chiefs during their 2025/26 squad rebuild (11+ arrivals); reported among new signings contributing goals/assists early in the season. Individual 2025/26 stats not sourced in detail -> null. Market value not retrieved -> null. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

@@ -3,14 +3,16 @@
   "name": "Nelson Cabanillas",
   "age": 26,
   "date_of_birth": "2000-02-08",
-  "nationality": ["PER"],
+  "nationality": [
+    "PER"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": null,
   "current_club": "FBC Melgar",
   "current_club_league": "Liga 1 Peru",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left-back or left wing-back", "came through Universitario de Deportes' youth ranks", "left Universitario to become FBC Melgar's first signing of a transfer window"],
+    "tags": [
+      "left-back or left wing-back",
+      "came through Universitario de Deportes' youth ranks",
+      "left Universitario to become FBC Melgar's first signing of a transfer window"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Nelson_Cabanillas",
     "https://www.fotmob.com/players/1112905/nelson-cabanillas",
-    "https://www.footboom1.com/en/news/football/2088357-nelson-cabanillas-leaves-universitario-to-join-melgar-de-arequipa"
+    "https://www.footboom1.com/en/news/football/2088357-nelson-cabanillas-leaves-universitario-to-join-melgar-de-arequipa",
+    "https://diarioelpueblo.com.pe/2026/11/06/melgar-rondelli-con-contrato-hasta-el-2028-pero-varios-jugadores-se-iran/",
+    "https://depor.com/noticias/nelson-cabanillas/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address LB under-representation via a second Peruvian club (FBC Melgar, distinct from Universitario/Corzo entries already in this pool). DOB, age, foot per fotmob; club-change story (Universitario academy product moving to become Melgar's marquee signing) per footboom1 snippets. Height, 2025/26 statline, contract, wages, market value not found -> null. FBC Melgar is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address LB under-representation via a second Peruvian club (FBC Melgar, distinct from Universitario/Corzo entries already in this pool). DOB, age, foot per fotmob; club-change story (Universitario academy product moving to become Melgar's marquee signing) per footboom1 snippets. Height, 2025/26 statline, contract, wages, market value not found -> null. FBC Melgar is not one of the 36 UCL 2026/27 pilot clubs. CLUB CHECK 2026-12-24: contract_until None -> 2027."
   }
 }

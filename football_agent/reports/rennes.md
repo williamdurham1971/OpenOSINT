@@ -70,13 +70,13 @@ Profile: experienced starting GK
 Why: Samba out after hip surgery, Belazzoug deputising  
 Budget: €5m · wage ceiling €n/am net
 
-- **El Mehdi Al Harrar** — 73.0/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Rennes at GK: good match (73.0/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Mohamed El Shenawy** — 69.3/100 (good match, confidence medium)
-  - Mohamed El Shenawy → Rennes at GK: good match (69.3/100). Driven by financial feasibility and positional need; weakest area is age & contract (40).
-  - ⚠ Current club publicly not selling.
+- **El Mehdi Al Harrar** — 72.7/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Rennes at GK: good match (72.7/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
 - **Yahia Fofana** — 69.3/100 (good match, confidence medium)
   - Yahia Fofana → Rennes at GK: good match (69.3/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
+- **Mohamed El Shenawy** — 69.1/100 (good match, confidence medium)
+  - Mohamed El Shenawy → Rennes at GK: good match (69.1/100). Driven by financial feasibility and positional need; weakest area is age & contract (40).
+  - ⚠ Current club publicly not selling.
 
 ### CB — medium priority
 Profile: left-footed CB, 21-26  
