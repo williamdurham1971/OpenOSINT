@@ -91,8 +91,8 @@ Budget: €6m · wage ceiling €n/am net
 - **Liberato Cacace** — 72.6/100 (good match, confidence medium)
   - Liberato Cacace → Torino at LB: good match (72.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
   - ⚠ Would block a young starter (Gvidas Gineitis, 22) — check pathway politics.
-- **Liam Scales** — 72.5/100 (good match, confidence medium)
-  - Liam Scales → Torino at LB: good match (72.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Jose Gaya** — 72.4/100 (good match, confidence medium)
+  - Jose Gaya → Torino at LB: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Gvidas Gineitis, 22) — check pathway politics.
 
 ### CB — medium priority

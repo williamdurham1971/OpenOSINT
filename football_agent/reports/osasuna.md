@@ -78,8 +78,8 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Leandro Godoy** — 83.4/100 (strong match, confidence medium)
   - Leandro Godoy → Osasuna at ST: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Mohamed Bayo** — 83.4/100 (strong match, confidence medium)
-  - Mohamed Bayo → Osasuna at ST: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 82.2/100 (strong match, confidence medium)
+  - Mohamed Bayo → Osasuna at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 81.8/100 (strong match, confidence medium)
   - Nicolás López → Osasuna at ST: strong match (81.8/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
 
@@ -102,11 +102,10 @@ Budget: €3m · wage ceiling €n/am net
 
 - **Kevin Amaro** — 70.4/100 (good match, confidence medium)
   - Kevin Amaro → Osasuna at RB: good match (70.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
+- **Alan Núñez** — 65.6/100 (possible, confidence medium)
+  - Alan Núñez → Osasuna at RB: possible (65.6/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 - **Gilberto Flores** — 65.0/100 (possible, confidence medium)
   - Gilberto Flores → Osasuna at RB: possible (65.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (38).
-- **Pierre Kalulu** — 65.0/100 (possible, confidence high)
-  - Pierre Kalulu → Osasuna at RB: possible (65.0/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (35).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

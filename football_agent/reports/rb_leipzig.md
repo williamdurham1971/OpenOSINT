@@ -88,10 +88,10 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **Ernest Poku** — 84.1/100 (strong match, confidence medium)
   - Ernest Poku → RB Leipzig at RW: strong match (84.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Paul Nebel** — 81.0/100 (strong match, confidence medium)
-  - Paul Nebel → RB Leipzig at RW: strong match (81.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Andre Brooks** — 80.9/100 (strong match, confidence medium)
   - Andre Brooks → RB Leipzig at RW: strong match (80.9/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Erick Marcus** — 80.6/100 (strong match, confidence medium)
+  - Erick Marcus → RB Leipzig at RW: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
 
 ### ST — high priority
 Profile: pressing 9 with 15+ goal ceiling  

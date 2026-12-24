@@ -85,8 +85,8 @@ Budget: €5m · wage ceiling €n/am net
   - Mohamed Bayo → Başakşehir at ST: strong match (85.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 84.0/100 (strong match, confidence medium)
   - Nicolás López → Başakşehir at ST: strong match (84.0/100). Driven by positional need and statistical fit; weakest area is age & contract (55).
-- **Umut Bozok** — 83.7/100 (strong match, confidence medium)
-  - Umut Bozok → Başakşehir at ST: strong match (83.7/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Michele Šego** — 83.2/100 (strong match, confidence medium)
+  - Michele Šego → Başakşehir at ST: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### AM — medium priority
 Profile: creative 10 / chance creator  
@@ -95,10 +95,10 @@ Budget: €4m · wage ceiling €n/am net
 
 - **Florin Tănase** — 80.0/100 (strong match, confidence medium)
   - Florin Tănase → Başakşehir at AM: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Emre Kılınç** — 75.6/100 (good match, confidence medium)
-  - Emre Kılınç → Başakşehir at AM: good match (75.6/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
 - **Danel Sinani** — 75.3/100 (good match, confidence medium)
   - Danel Sinani → Başakşehir at AM: good match (75.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Milutin Vidosavljević** — 75.3/100 (good match, confidence medium)
+  - Milutin Vidosavljević → Başakşehir at AM: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### RW — low priority
 Profile: permanent wide forward  

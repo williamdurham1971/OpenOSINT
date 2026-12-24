@@ -81,10 +81,10 @@ Budget: €3m · wage ceiling €0.8m net
 
 - **Simon Becher** — 77.0/100 (good match, confidence medium)
   - Simon Becher → LASK at ST: good match (77.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Zsombor Gruber** — 75.4/100 (good match, confidence medium)
-  - Zsombor Gruber → LASK at ST: good match (75.4/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Sōta Nakamura** — 75.1/100 (good match, confidence medium)
-  - Sōta Nakamura → LASK at ST: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Zsombor Gruber** — 76.6/100 (good match, confidence medium)
+  - Zsombor Gruber → LASK at ST: good match (76.6/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Kian Donkers** — 75.1/100 (good match, confidence medium)
+  - Kian Donkers → LASK at ST: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### CB — high priority
 Profile: right-footed, fast, 21-25, resale profile  

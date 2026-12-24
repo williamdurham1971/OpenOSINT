@@ -82,16 +82,17 @@ Budget: €25m · wage ceiling €n/am net
   - Andre Brooks → Fulham at RW: strong match (85.7/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Diego Luna** — 84.0/100 (strong match, confidence medium)
   - Diego Luna → Fulham at RW: strong match (84.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Oswin Appollis** — 82.8/100 (strong match, confidence medium)
-  - Oswin Appollis → Fulham at RW: strong match (82.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Riyad Mahrez** — 81.6/100 (strong match, confidence medium)
+  - Riyad Mahrez → Fulham at RW: strong match (81.6/100). Driven by positional need and statistical fit; weakest area is age & contract (45).
+  - ⚠ Current club publicly not selling.
 
 ### CB — medium priority
 Profile: left-footed starter, 23-27  
 Why: Diop sold to Ipswich; Andersen (30) has a knee injury.  
 Budget: €20m · wage ceiling €n/am net
 
-- **Liam Scales** — 81.4/100 (strong match, confidence medium)
-  - Liam Scales → Fulham at CB: strong match (81.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Liam Scales** — 79.2/100 (strong match, confidence medium)
+  - Liam Scales → Fulham at CB: strong match (79.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Sean Zawadzki** — 78.5/100 (strong match, confidence medium)
   - Sean Zawadzki → Fulham at CB: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Jack Milne** — 77.8/100 (good match, confidence medium)

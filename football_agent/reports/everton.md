@@ -85,8 +85,8 @@ Budget: €35m · wage ceiling €n/am net
   - ⚠ Current club publicly not selling.
 - **Yanis Begraoui** — 82.9/100 (strong match, confidence medium)
   - Yanis Begraoui → Everton at ST: strong match (82.9/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (51).
-- **Jacob Trenskow** — 82.2/100 (strong match, confidence medium)
-  - Jacob Trenskow → Everton at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (53).
+- **Jacob Trenskow** — 81.0/100 (strong match, confidence medium)
+  - Jacob Trenskow → Everton at ST: strong match (81.0/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (53).
 
 ### CB — medium priority
 Profile: left- or right-sided starter, 22-26, to succeed Tarkowski  
@@ -97,8 +97,8 @@ Budget: €25m · wage ceiling €n/am net
   - Jack Milne → Everton at CB: strong match (81.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
 - **Oumar Solet** — 80.2/100 (strong match, confidence medium)
   - Oumar Solet → Everton at CB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Liam Scales** — 79.5/100 (strong match, confidence medium)
-  - Liam Scales → Everton at CB: strong match (79.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Sean Zawadzki** — 79.3/100 (strong match, confidence medium)
+  - Sean Zawadzki → Everton at CB: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### LW — medium priority
 Profile: direct ball-carrier, 21-26  

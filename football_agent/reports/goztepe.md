@@ -79,8 +79,8 @@ Budget: €3m · wage ceiling €n/am net
 
 - **Nicolás López** — 76.8/100 (good match, confidence medium)
   - Nicolás López → Göztepe at ST: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Umut Bozok** — 75.1/100 (good match, confidence medium)
-  - Umut Bozok → Göztepe at ST: good match (75.1/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
+- **Umut Bozok** — 74.4/100 (good match, confidence medium)
+  - Umut Bozok → Göztepe at ST: good match (74.4/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
 - **Ante Budimir** — 73.7/100 (good match, confidence medium)
   - Ante Budimir → Göztepe at ST: good match (73.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.

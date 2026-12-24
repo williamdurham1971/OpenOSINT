@@ -90,10 +90,10 @@ Budget: €15m · wage ceiling €2.5m net
 
 - **Jack Milne** — 82.7/100 (strong match, confidence medium)
   - Jack Milne → Real Betis at CB: strong match (82.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Fikayo Tomori** — 82.6/100 (strong match, confidence medium)
-  - Fikayo Tomori → Real Betis at CB: strong match (82.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Liam Scales** — 82.2/100 (strong match, confidence medium)
   - Liam Scales → Real Betis at CB: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Sean Zawadzki** — 81.4/100 (strong match, confidence medium)
+  - Sean Zawadzki → Real Betis at CB: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is age & contract (50).
 
 ### DM — medium priority
 Profile: athletic ball-winning No. 6 with UCL experience, 24-28  
@@ -105,16 +105,16 @@ Budget: €12m · wage ceiling €2m net
 - **Dálcio** — 76.7/100 (good match, confidence medium)
   - Dálcio → Real Betis at DM: good match (76.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
   - ⚠ Current club publicly not selling.
-- **Gjivai Zechiël** — 75.5/100 (good match, confidence medium)
-  - Gjivai Zechiël → Real Betis at DM: good match (75.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Gjivai Zechiël** — 76.7/100 (good match, confidence medium)
+  - Gjivai Zechiël → Real Betis at DM: good match (76.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### GK — low priority
 Profile: experienced back-up/challenger, 26-32  
 Why: Adrian retired; Conde is only on loan.  
 Budget: €5m · wage ceiling €1m net
 
-- **El Mehdi Al Harrar** — 71.0/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Real Betis at GK: good match (71.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (39).
+- **El Mehdi Al Harrar** — 73.2/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Real Betis at GK: good match (73.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 - **Stanley Nwabali** — 65.2/100 (possible, confidence medium)
   - Stanley Nwabali → Real Betis at GK: possible (65.2/100). Driven by financial feasibility and tactical / system fit; weakest area is age & contract (30).
 - **Hamza Alaa** — 64.0/100 (possible, confidence medium)

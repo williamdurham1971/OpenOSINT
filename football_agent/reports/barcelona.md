@@ -95,12 +95,12 @@ Budget: €35m · wage ceiling €6m net
 - **Oumar Solet** — 86.2/100 (strong match, confidence medium)
   - Oumar Solet → Barcelona at CB: strong match (86.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
-- **Fikayo Tomori** — 85.6/100 (strong match, confidence medium)
-  - Fikayo Tomori → Barcelona at CB: strong match (85.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
 - **Chris Richards** — 85.5/100 (strong match, confidence medium)
   - Chris Richards → Barcelona at CB: strong match (85.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
+  - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
+- **Fikayo Tomori** — 84.6/100 (strong match, confidence medium)
+  - Fikayo Tomori → Barcelona at CB: strong match (84.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
 
 ### ST — medium priority
@@ -111,11 +111,11 @@ Budget: €45m · wage ceiling €6m net
 - **Joaquín Panichelli** — 79.8/100 (strong match, confidence medium)
   - Joaquín Panichelli → Barcelona at ST: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Georges Mikautadze** — 78.9/100 (strong match, confidence medium)
-  - Georges Mikautadze → Barcelona at ST: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
 - **Yanis Begraoui** — 77.5/100 (good match, confidence medium)
   - Yanis Begraoui → Barcelona at ST: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Igor Matanović** — 77.4/100 (good match, confidence medium)
+  - Igor Matanović → Barcelona at ST: good match (77.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ### DM — medium priority
 Profile: press-resistant No. 6/8, 20-25, able to cover Rodri  

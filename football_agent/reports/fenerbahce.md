@@ -90,10 +90,10 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **David Raum** — 83.2/100 (strong match, confidence medium)
   - David Raum → Fenerbahçe at LB: strong match (83.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (56).
-- **Pep Chavarría** — 83.0/100 (strong match, confidence medium)
-  - Pep Chavarría → Fenerbahçe at LB: strong match (83.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Hugo Bueno** — 82.4/100 (strong match, confidence medium)
   - Hugo Bueno → Fenerbahçe at LB: strong match (82.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Tyrick Mitchell** — 82.2/100 (strong match, confidence medium)
+  - Tyrick Mitchell → Fenerbahçe at LB: strong match (82.2/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (45).
 
 ### ST — medium priority
 Profile: mobile, pressing No.9 with resale value, 22-26  

@@ -92,13 +92,13 @@ Profile: creative No.10/No.8 who can play in a 4-3-3 interior role
 Why: Sudakov's permanent departure to Benfica leaves Pedrinho/Bondarenko as the main creators  
 Budget: €8m · wage ceiling €1.2m net
 
-- **Mathis Suray** — 77.1/100 (good match, confidence medium)
-  - Mathis Suray → Shakhtar at AM: good match (77.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Toni Fruk** — 76.2/100 (good match, confidence medium)
   - Toni Fruk → Shakhtar at AM: good match (76.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Riyad Mahrez** — 76.1/100 (good match, confidence medium)
   - Riyad Mahrez → Shakhtar at AM: good match (76.1/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
   - ⚠ Current club publicly not selling.
+- **Florin Tănase** — 75.8/100 (good match, confidence medium)
+  - Florin Tănase → Shakhtar at AM: good match (75.8/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
 
 ### RB — medium priority
 Profile: athletic right-back able to defend UCL wingers, 22-27  
@@ -109,8 +109,8 @@ Budget: €4m · wage ceiling €0.8m net
   - Kevin Amaro → Shakhtar at RB: good match (72.9/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (14).
 - **Gilberto Flores** — 72.2/100 (good match, confidence medium)
   - Gilberto Flores → Shakhtar at RB: good match (72.2/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-- **Zayed Sultan** — 71.9/100 (good match, confidence medium)
-  - Zayed Sultan → Shakhtar at RB: good match (71.9/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Ronan Kpakio** — 71.4/100 (good match, confidence medium)
+  - Ronan Kpakio → Shakhtar at RB: good match (71.4/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
 
 ### ST — medium priority
 Profile: penalty-box finisher with 12+ goal record  
@@ -121,8 +121,8 @@ Budget: €10m · wage ceiling €1.5m net
   - Andrej Ilić → Shakhtar at ST: good match (76.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Michele Šego** — 76.1/100 (good match, confidence medium)
   - Michele Šego → Shakhtar at ST: good match (76.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Mathis Suray** — 76.0/100 (good match, confidence medium)
-  - Mathis Suray → Shakhtar at ST: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Paul Onuachu** — 75.4/100 (good match, confidence medium)
+  - Paul Onuachu → Shakhtar at ST: good match (75.4/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
 
 ## Sources
 

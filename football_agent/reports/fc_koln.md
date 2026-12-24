@@ -101,12 +101,12 @@ Profile: box-to-box / ball-progressing midfielder, 22-27
 Why: Martel (Mainz) and Huseinbasic (Braga) both left in summer 2026; replacements are Okon-Engstler, 18-year-old Gil Neves and 31-year-old Skhiri. Inference from squad composition, no sourced club statement.  
 Budget: €5m · wage ceiling €n/am net
 
-- **László Bénes** — 78.4/100 (strong match, confidence medium)
-  - László Bénes → Köln at CM: strong match (78.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Serginho** — 77.4/100 (good match, confidence medium)
   - Serginho → Köln at CM: good match (77.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (34).
 - **Denis Genreau** — 76.8/100 (good match, confidence medium)
   - Denis Genreau → Köln at CM: good match (76.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **László Bénes** — 75.7/100 (good match, confidence medium)
+  - László Bénes → Köln at CM: good match (75.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 
 ### CB — medium priority
 Profile: quick, defensively dominant centre-back, 23-28  
@@ -128,12 +128,12 @@ Profile: permanent goalscoring striker, 22-27
 Why: Dallinga is reported as a loan and Bülter is 33; Ache (7 league goals 2025/26) is the only established permanent striker. Inference.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Mohamed Bayo** — 74.4/100 (good match, confidence medium)
-  - Mohamed Bayo → Köln at ST: good match (74.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
 - **Simon Becher** — 72.3/100 (good match, confidence medium)
   - Simon Becher → Köln at ST: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
 - **Michele Šego** — 72.2/100 (good match, confidence medium)
   - Michele Šego → Köln at ST: good match (72.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+- **Mohamed Bayo** — 72.2/100 (good match, confidence medium)
+  - Mohamed Bayo → Köln at ST: good match (72.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (42).
 
 ## Sources
 

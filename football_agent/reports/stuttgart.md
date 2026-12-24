@@ -95,10 +95,10 @@ Profile: fast, ball-playing left-footed CB, 22-27
 Why: Zagadou injury record; only two senior CBs verified  
 Budget: €15m · wage ceiling €3m net
 
-- **Liam Scales** — 79.6/100 (strong match, confidence medium)
-  - Liam Scales → Stuttgart at CB: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jack Milne** — 77.5/100 (good match, confidence medium)
   - Jack Milne → Stuttgart at CB: good match (77.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
+- **Liam Scales** — 77.4/100 (good match, confidence medium)
+  - Liam Scales → Stuttgart at CB: good match (77.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Sean Zawadzki** — 77.1/100 (good match, confidence medium)
   - Sean Zawadzki → Stuttgart at CB: good match (77.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 

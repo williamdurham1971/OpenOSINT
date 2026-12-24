@@ -102,8 +102,8 @@ Budget: €40m · wage ceiling €5m net
   - ⚠ Current club publicly not selling.
 - **Calvin Bassey** — 86.8/100 (strong match, confidence medium)
   - Calvin Bassey → Aston Villa at CB: strong match (86.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Fikayo Tomori** — 85.9/100 (strong match, confidence medium)
-  - Fikayo Tomori → Aston Villa at CB: strong match (85.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Oumar Solet** — 84.8/100 (strong match, confidence medium)
+  - Oumar Solet → Aston Villa at CB: strong match (84.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### DM — medium priority
 Profile: ball-winning No.6 with range of passing, 21-26  

@@ -102,12 +102,12 @@ Profile: creative No 10 / right-sided playmaker, 21-26
 Why: Reporting from the 2025/26 windows named a right winger and a No 10 as Farke's recurring wishes; Wilson (free) partly addressed it. Evidence is from earlier windows, not January 2027.  
 Budget: €25m · wage ceiling €n/am net
 
-- **Callum O'Hare** — 80.0/100 (strong match, confidence medium)
-  - Callum O'Hare → Leeds at AM: strong match (80.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Diego Luna** — 79.3/100 (strong match, confidence medium)
   - Diego Luna → Leeds at AM: strong match (79.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Ernest Muçi** — 79.0/100 (strong match, confidence medium)
   - Ernest Muçi → Leeds at AM: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Callum O'Hare** — 78.8/100 (strong match, confidence medium)
+  - Callum O'Hare → Leeds at AM: strong match (78.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

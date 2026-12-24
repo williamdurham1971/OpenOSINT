@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import json
+from datetime import date
 from pathlib import Path
 
+from ..models import age_on
 from .base import DataProvider
 
 PLAYERS_DIR = Path(__file__).resolve().parent.parent / "data" / "players"
@@ -54,6 +56,9 @@ def propose_update(player_id: str, provider: DataProvider, season: str, *,
         player["sources"] = list(dict.fromkeys([*(player.get("sources") or []), source]))
         if got.get("as_of"):
             player["as_of"] = got["as_of"]
+            age = age_on(player.get("date_of_birth"), date.fromisoformat(got["as_of"][:10]))
+            if age is not None:
+                player["age"] = age  # stored age always refers to as_of
         dq = player.get("data_quality") or {}
         note = (f"REFRESHED {got.get('as_of')} via {diff['provider']} ({season}): "
                 f"{', '.join(c['field'] for c in changes)} from {source}.")

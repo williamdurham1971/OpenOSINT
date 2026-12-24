@@ -111,16 +111,16 @@ Budget: €25m · wage ceiling €4m net
 - **Kamiel Van de Perre** — 80.1/100 (strong match, confidence medium)
   - Kamiel Van de Perre → Dortmund at DM: strong match (80.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Oumar Solet** — 77.6/100 (good match, confidence medium)
-  - Oumar Solet → Dortmund at DM: good match (77.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Gjivai Zechiël** — 78.5/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Dortmund at DM: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
 
 ### GK — low priority
 Profile: young backup/successor to Kobel, 21-25  
 Why: Meyer 35, Ostrzinski 22 and untested, Ramaj on loan  
 Budget: €10m · wage ceiling €1.5m net
 
-- **El Mehdi Al Harrar** — 70.5/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Dortmund at GK: good match (70.5/100). Driven by financial feasibility and statistical fit; weakest area is cultural adaptation (47).
+- **El Mehdi Al Harrar** — 68.3/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Dortmund at GK: good match (68.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (39).
 - **Yahia Fofana** — 68.2/100 (good match, confidence medium)
   - Yahia Fofana → Dortmund at GK: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
 - **Alex Paulsen** — 67.0/100 (good match, confidence medium)

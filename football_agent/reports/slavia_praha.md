@@ -87,8 +87,8 @@ Profile: two-footed creator with UCL-level pace of thought, 21-26
 Why: Pech sold to Young Boys; Provod is the only established creator  
 Budget: €4m · wage ceiling €0.8m net
 
-- **Mathis Suray** — 82.1/100 (strong match, confidence medium)
-  - Mathis Suray → Slavia Praha at AM: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Mathis Suray** — 80.8/100 (strong match, confidence medium)
+  - Mathis Suray → Slavia Praha at AM: strong match (80.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Bo Åsulv Hegland** — 80.1/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → Slavia Praha at AM: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (46).
 - **Milutin Vidosavljević** — 79.3/100 (strong match, confidence medium)

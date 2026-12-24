@@ -116,10 +116,10 @@ Profile: experienced centre-back ready to start
 Why: Sky Sports: early results suggest further investment is needed 'at both ends of the pitch'; 27 conceded in 14; Amenda and Woolfenden injured. TransferFeed lists a rumoured link to Birmingham centre-back Phil Neumann (window unclear, unverified).  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Fikayo Tomori** — 82.4/100 (strong match, confidence medium)
-  - Fikayo Tomori → Coventry at CB: strong match (82.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jack Milne** — 81.3/100 (strong match, confidence medium)
   - Jack Milne → Coventry at CB: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
+- **Fikayo Tomori** — 80.9/100 (strong match, confidence medium)
+  - Fikayo Tomori → Coventry at CB: strong match (80.9/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
 - **Chris Richards** — 80.4/100 (strong match, confidence medium)
   - Chris Richards → Coventry at CB: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.

@@ -14,6 +14,7 @@ from html import escape
 from typing import Any, Optional
 
 from ..loader import PLAYERS_DIR
+from ..models import current_age
 from .store import CrmStore
 
 CSS = """
@@ -100,7 +101,7 @@ def player_dossier_html(player_id: str, store: Optional[CrmStore] = None, top_n:
              f'güven: <span class="badge">{_v(dq.get("confidence"))}</span></p>']
 
     parts.append("<section><h2>Profil</h2>" + _rows([
-        ("Yaş", _v(d.get("age"))), ("Doğum tarihi", _v(d.get("date_of_birth"))),
+        ("Yaş", _v(current_age(d))), ("Doğum tarihi", _v(d.get("date_of_birth"))),
         ("Uyruk", _v(d.get("nationality"))), ("Mevki", _v(d.get("position"))),
         ("Yan mevkiler", _v(d.get("secondary_positions"))), ("Tercih edilen ayak", _v(d.get("preferred_foot"))),
         ("Boy", _v(d.get("height_cm"), " cm")), ("Mevcut kulüp", _v(d.get("current_club"))),
@@ -206,7 +207,7 @@ def shortlist_dossier_html(store: CrmStore, shortlist_id: int, engine: Any = Non
         srcs.extend(raw.get("sources") or [])
         m = eng.score(p, club, position=it.get("position")) if club else None
         rows.append(
-            f"<tr><td>{_v(it.get('rank') or i)}</td><td>{escape(p.name)}</td><td>{_v(raw.get('age'))}</td>"
+            f"<tr><td>{_v(it.get('rank') or i)}</td><td>{escape(p.name)}</td><td>{_v(p.age)}</td>"
             f"<td>{_v(it.get('position') or raw.get('position'))}</td><td>{_v(raw.get('current_club'))}</td>"
             f"<td>{_v(raw.get('market_value_eur_m'), ' M€')}</td>"
             f"<td>{f'{m.total:.1f} ({escape(VERDICT_TR.get(m.verdict, m.verdict))})' if m else UNKNOWN}</td>"

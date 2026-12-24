@@ -91,13 +91,13 @@ Profile: reliable second scorer to share load with Mickels
 Why: Mickels dependency; Mbina unproven at this level  
 Budget: €1m · wage ceiling €0.4m net
 
+- **Darius Randell** — 73.7/100 (good match, confidence medium)
+  - Darius Randell → Sabah at ST: good match (73.7/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+  - ⚠ Current club publicly not selling.
 - **Simon Becher** — 73.0/100 (good match, confidence medium)
   - Simon Becher → Sabah at ST: good match (73.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Oliver Jordan Hagen** — 72.8/100 (good match, confidence medium)
   - Oliver Jordan Hagen → Sabah at ST: good match (72.8/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-- **Darius Randell** — 72.5/100 (good match, confidence medium)
-  - Darius Randell → Sabah at ST: good match (72.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
 
 ### GK — low priority
 Profile: experienced European-level No.1 if Pokatilov struggles  

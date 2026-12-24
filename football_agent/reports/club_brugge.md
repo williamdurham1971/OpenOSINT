@@ -85,10 +85,10 @@ Profile: direct goal-and-assist winger, 20-25, resale value
 Why: Tzolis sold to Arsenal; Diakhon and Forbs are the only senior wide options.  
 Budget: €12m · wage ceiling €1.2m net
 
+- **Lorenzo Biliboc** — 80.7/100 (strong match, confidence medium)
+  - Lorenzo Biliboc → Club Brugge at LW: strong match (80.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Alassane Gueye** — 80.1/100 (strong match, confidence medium)
   - Alassane Gueye → Club Brugge at LW: strong match (80.1/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Lorenzo Biliboc** — 80.1/100 (strong match, confidence medium)
-  - Lorenzo Biliboc → Club Brugge at LW: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Lameck Banda** — 79.5/100 (strong match, confidence medium)
   - Lameck Banda → Club Brugge at LW: strong match (79.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
@@ -97,8 +97,8 @@ Profile: ball-winning No. 6 with UCL-level physicality, 22-26
 Why: Onyedika and Stankovic both departed; Potts is new to the league.  
 Budget: €10m · wage ceiling €1.0m net
 
-- **Gjivai Zechiël** — 80.0/100 (strong match, confidence medium)
-  - Gjivai Zechiël → Club Brugge at DM: strong match (80.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Gjivai Zechiël** — 82.2/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Club Brugge at DM: strong match (82.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jack Milne** — 77.2/100 (good match, confidence medium)
   - Jack Milne → Club Brugge at DM: good match (77.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
 - **Nicolai Remberg** — 76.6/100 (good match, confidence medium)

@@ -92,8 +92,8 @@ Budget: €20m · wage ceiling €n/am net
 - **Kamiel Van de Perre** — 79.2/100 (strong match, confidence medium)
   - Kamiel Van de Perre → Leverkusen at DM: strong match (79.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Oumar Solet** — 77.0/100 (good match, confidence medium)
-  - Oumar Solet → Leverkusen at DM: good match (77.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Gjivai Zechiël** — 78.2/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Leverkusen at DM: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: second striker to share load with Schick, 21-26  

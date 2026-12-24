@@ -96,12 +96,12 @@ Profile: 20-goal Eredivisie-level No. 9 with pressing profile, 22-27
 Why: Ueda (25 league goals) sold to Lille on 1 Sep 2026; Ferri and Tengstedt are the only strikers  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Mathis Suray** — 82.3/100 (strong match, confidence medium)
-  - Mathis Suray → Feyenoord at ST: strong match (82.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Jacob Trenskow** — 81.8/100 (strong match, confidence medium)
   - Jacob Trenskow → Feyenoord at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Bo Åsulv Hegland** — 81.4/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → Feyenoord at ST: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Mathis Suray** — 81.1/100 (strong match, confidence medium)
+  - Mathis Suray → Feyenoord at ST: strong match (81.1/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — high priority
 Profile: left-sided, quick, comfortable defending a high line, 22-27  
@@ -122,8 +122,8 @@ Profile: direct 1v1 winger, resale value
 Why: Sterling departed; Diarra unproductive in 2025/26; Nelson is on a one-year deal  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Oswin Appollis** — 77.5/100 (good match, confidence medium)
-  - Oswin Appollis → Feyenoord at LW: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 76.3/100 (good match, confidence medium)
+  - Oswin Appollis → Feyenoord at LW: good match (76.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Gaoussou Diarra, 22) — check pathway politics.
 - **Alassane Gueye** — 75.4/100 (good match, confidence medium)
   - Alassane Gueye → Feyenoord at LW: good match (75.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).

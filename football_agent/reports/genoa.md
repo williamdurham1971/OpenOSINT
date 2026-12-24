@@ -85,21 +85,22 @@ Budget: €5m · wage ceiling €n/am net
   - Kevin Amaro → Genoa at RB: strong match (78.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (52).
 - **Ronan Kpakio** — 71.0/100 (good match, confidence medium)
   - Ronan Kpakio → Genoa at RB: good match (71.0/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Zayed Sultan** — 70.9/100 (good match, confidence medium)
-  - Zayed Sultan → Genoa at RB: good match (70.9/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Tristan Brown** — 70.9/100 (good match, confidence medium)
+  - Tristan Brown → Genoa at RB: good match (70.9/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 
 ### LB — medium priority
 Profile: left wing-back with crossing, 22-28  
 Why: Aaron Martin sold on deadline day (TMW flagged the risk).  
 Budget: €4m · wage ceiling €n/am net
 
-- **Federico Dimarco** — 72.3/100 (good match, confidence medium)
-  - Federico Dimarco → Genoa at LB: good match (72.3/100). Driven by statistical fit and positional need; weakest area is financial feasibility (10).
-  - ⚠ Current club publicly not selling.
 - **Jose Gaya** — 72.1/100 (good match, confidence medium)
   - Jose Gaya → Genoa at LB: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 - **Ignacio Galván** — 71.1/100 (good match, confidence medium)
   - Ignacio Galván → Genoa at LB: good match (71.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Jayden Oosterwolde** — 70.7/100 (good match, confidence high)
+  - Jayden Oosterwolde → Genoa at LB: good match (70.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
+  - ⚠ Documented discipline record (see mental_profile.notes).
+  - ⚠ Current club publicly not selling.
 
 ### ST — low priority
 Profile: younger goal-scoring forward  

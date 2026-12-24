@@ -76,8 +76,8 @@ Budget: €80m · wage ceiling €10m net
   - Lucien Agoumé → Real Madrid at DM: strong match (85.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Oumar Solet** — 85.0/100 (strong match, confidence medium)
   - Oumar Solet → Real Madrid at DM: strong match (85.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
-- **Adrián Bernabé** — 84.1/100 (strong match, confidence medium)
-  - Adrián Bernabé → Real Madrid at DM: strong match (84.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Gjivai Zechiël** — 84.2/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Real Madrid at DM: strong match (84.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### GK — medium priority
 Profile: long-term No.1 under 27  
@@ -87,11 +87,10 @@ Budget: €40m · wage ceiling €6m net
 - **Noah Atubolu** — 79.1/100 (strong match, confidence medium)
   - Noah Atubolu → Real Madrid at GK: strong match (79.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Yehvann Diouf** — 77.0/100 (good match, confidence medium)
-  - Yehvann Diouf → Real Madrid at GK: good match (77.0/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (50).
-  - ⚠ Current club publicly not selling.
 - **Álex Remiro** — 76.5/100 (good match, confidence medium)
   - Álex Remiro → Real Madrid at GK: good match (76.5/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
+- **Yahia Fofana** — 75.1/100 (good match, confidence medium)
+  - Yahia Fofana → Real Madrid at GK: good match (75.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: right-footed aerial CB 23-27  

@@ -92,8 +92,8 @@ Budget: €n/am · wage ceiling €n/am net
 - **Christoph Baumgartner** — 72.4/100 (good match, confidence medium)
   - Christoph Baumgartner → Lazio at AM: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
-- **Antonio Palumbo** — 71.6/100 (good match, confidence medium)
-  - Antonio Palumbo → Lazio at AM: good match (71.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Antonio Palumbo** — 70.8/100 (good match, confidence medium)
+  - Antonio Palumbo → Lazio at AM: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Toni Fruk** — 70.8/100 (good match, confidence medium)
   - Toni Fruk → Lazio at AM: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 

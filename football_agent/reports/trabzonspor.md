@@ -88,8 +88,8 @@ Profile: younger striker to succeed Onuachu, 21-26
 Why: Heavy reliance on Onuachu (36% of league goals 2025/26) and Felipe Augusto sold to Zenit.  
 Budget: €10m · wage ceiling €n/am net
 
-- **Mohamed Bayo** — 77.3/100 (good match, confidence medium)
-  - Mohamed Bayo → Trabzonspor at ST: good match (77.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 76.1/100 (good match, confidence medium)
+  - Mohamed Bayo → Trabzonspor at ST: good match (76.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Michele Šego** — 74.9/100 (good match, confidence medium)
   - Michele Šego → Trabzonspor at ST: good match (74.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Andrej Ilić** — 74.6/100 (good match, confidence medium)
@@ -112,12 +112,12 @@ Profile: box-to-box 22-27
 Why: Lundstram departed; midfield built around veterans Fabinho and Malinovskyi.  
 Budget: €5m · wage ceiling €n/am net
 
-- **László Bénes** — 71.7/100 (good match, confidence medium)
-  - László Bénes → Trabzonspor at CM: good match (71.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
 - **Serginho** — 71.5/100 (good match, confidence medium)
   - Serginho → Trabzonspor at CM: good match (71.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 - **Denis Genreau** — 69.4/100 (good match, confidence medium)
   - Denis Genreau → Trabzonspor at CM: good match (69.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **László Bénes** — 69.0/100 (good match, confidence medium)
+  - László Bénes → Trabzonspor at CM: good match (69.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
 
 ## Sources
 

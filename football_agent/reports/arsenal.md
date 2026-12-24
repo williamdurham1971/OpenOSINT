@@ -91,13 +91,12 @@ Profile: left-footed or inverted left winger with 10+ goal output, 21-26, PL-ada
 Why: Trossard sold, Martinelli managed 1 PL goal and his deal ends 2027; Eze injured; Tzolis unproven  
 Budget: €60m · wage ceiling €7m net
 
-- **Federico Dimarco** — 85.0/100 (strong match, confidence medium)
-  - Federico Dimarco → Arsenal at LW: strong match (85.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
-- **Oswin Appollis** — 84.6/100 (strong match, confidence medium)
-  - Oswin Appollis → Arsenal at LW: strong match (84.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Lameck Banda** — 83.8/100 (strong match, confidence medium)
   - Lameck Banda → Arsenal at LW: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 83.4/100 (strong match, confidence medium)
+  - Oswin Appollis → Arsenal at LW: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Paul Nebel** — 83.4/100 (strong match, confidence medium)
+  - Paul Nebel → Arsenal at LW: strong match (83.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### RB — medium priority
 Profile: athletic right-back comfortable inverting, 22-27, strong 1v1 defender  
@@ -117,14 +116,14 @@ Profile: mobile second striker / rotation No. 9, 20-25, pressing profile
 Why: Jesus sold to Barcelona; Havertz injury history; Gyokeres has no natural deputy  
 Budget: €40m · wage ceiling €5m net
 
-- **Georges Mikautadze** — 78.3/100 (strong match, confidence medium)
-  - Georges Mikautadze → Arsenal at ST: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
-  - ⚠ Current club publicly not selling.
 - **Igor Matanović** — 77.2/100 (good match, confidence medium)
   - Igor Matanović → Arsenal at ST: good match (77.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
 - **Nicolò Tresoldi** — 76.9/100 (good match, confidence medium)
   - Nicolò Tresoldi → Arsenal at ST: good match (76.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Georges Mikautadze** — 76.1/100 (good match, confidence medium)
+  - Georges Mikautadze → Arsenal at ST: good match (76.1/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
   - ⚠ Current club publicly not selling.
 
 ### GK — low priority
@@ -137,8 +136,8 @@ Budget: €25m · wage ceiling €3m net
   - ⚠ Current club publicly not selling.
 - **Maduka Okoye** — 70.8/100 (good match, confidence medium)
   - Maduka Okoye → Arsenal at GK: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
-- **El Mehdi Al Harrar** — 69.4/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Arsenal at GK: good match (69.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
+- **Yahia Fofana** — 68.5/100 (good match, confidence medium)
+  - Yahia Fofana → Arsenal at GK: good match (68.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
 
 ## Sources
 

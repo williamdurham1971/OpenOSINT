@@ -97,13 +97,13 @@ Profile: pressing No.9 comfortable in possession, 22-27
 Why: Only Douvikas and Kean after Morata/Gabrielloni exits  
 Budget: €25m · wage ceiling €3m net
 
-- **Mohamed Bayo** — 78.9/100 (strong match, confidence medium)
-  - Mohamed Bayo → Como at ST: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Andrej Ilić** — 78.0/100 (strong match, confidence medium)
   - Andrej Ilić → Como at ST: strong match (78.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Kevin Rodríguez** — 77.8/100 (good match, confidence medium)
   - Kevin Rodríguez → Como at ST: good match (77.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
+- **Juan Santos** — 77.0/100 (good match, confidence medium)
+  - Juan Santos → Como at ST: good match (77.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### DM — medium priority
 Profile: ball-winning pivot with elite passing, 21-26  

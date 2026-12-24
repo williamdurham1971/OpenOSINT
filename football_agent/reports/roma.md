@@ -91,12 +91,12 @@ Profile: athletic left wing-back with stamina for a man-marking system, 21-26
 Why: Angeliño departed; Wesley is the only natural wing-back and Hermoso is a converted centre-back  
 Budget: €15m · wage ceiling €2m net
 
-- **Pep Chavarría** — 81.2/100 (strong match, confidence medium)
-  - Pep Chavarría → Roma at LB: strong match (81.2/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
 - **Hugo Bueno** — 80.3/100 (strong match, confidence medium)
   - Hugo Bueno → Roma at LB: strong match (80.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Liam Scales** — 80.3/100 (strong match, confidence medium)
-  - Liam Scales → Roma at LB: strong match (80.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Pep Chavarría** — 80.0/100 (strong match, confidence medium)
+  - Pep Chavarría → Roma at LB: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
+- **Liam Scales** — 79.1/100 (strong match, confidence medium)
+  - Liam Scales → Roma at LB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### AM — medium priority
 Profile: young creative No. 10 / inside forward, 20-24, resale value  
@@ -130,8 +130,8 @@ Profile: experienced backup, 26-32
 Why: Gollini is the only senior deputy to Svilar  
 Budget: €3m · wage ceiling €1m net
 
-- **El Mehdi Al Harrar** — 65.3/100 (possible, confidence medium)
-  - El Mehdi Al Harrar → Roma at GK: possible (65.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (39).
+- **El Mehdi Al Harrar** — 67.5/100 (good match, confidence medium)
+  - El Mehdi Al Harrar → Roma at GK: good match (67.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 - **Kwadwo Bonsu** — 63.7/100 (possible, confidence medium)
   - Kwadwo Bonsu → Roma at GK: possible (63.7/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 - **Amas Obasogie** — 63.1/100 (possible, confidence medium)

@@ -90,8 +90,8 @@ Budget: €20m · wage ceiling €n/am net
   - Oumar Solet → Brentford at CB: strong match (81.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
 - **Jack Milne** — 81.2/100 (strong match, confidence medium)
   - Jack Milne → Brentford at CB: strong match (81.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Liam Scales** — 79.6/100 (strong match, confidence medium)
-  - Liam Scales → Brentford at CB: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Sean Zawadzki** — 79.3/100 (strong match, confidence medium)
+  - Sean Zawadzki → Brentford at CB: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### RB — low priority
 Profile: cover full-back  

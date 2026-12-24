@@ -104,8 +104,8 @@ Budget: €2m · wage ceiling €n/am net
   - ⚠ Current club publicly not selling.
 - **Kwasi Sibo** — 78.1/100 (strong match, confidence medium)
   - Kwasi Sibo → Konyaspor at DM: strong match (78.1/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Grzegorz Tomasiewicz** — 76.6/100 (good match, confidence medium)
-  - Grzegorz Tomasiewicz → Konyaspor at DM: good match (76.6/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Jack Milne** — 76.3/100 (good match, confidence medium)
+  - Jack Milne → Konyaspor at DM: good match (76.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### LW — medium priority
 Profile: two wingers requested  

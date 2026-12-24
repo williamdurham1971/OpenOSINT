@@ -88,8 +88,8 @@ Budget: €80m · wage ceiling €12m net
   - ⚠ Current club publicly not selling.
 - **Juan Santos** — 84.3/100 (strong match, confidence medium)
   - Juan Santos → PSG at ST: strong match (84.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Yanis Begraoui** — 83.2/100 (strong match, confidence medium)
-  - Yanis Begraoui → PSG at ST: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Folarin Balogun** — 82.6/100 (strong match, confidence medium)
+  - Folarin Balogun → PSG at ST: strong match (82.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: left-footed ball-playing CB, 21-25, high resale value  

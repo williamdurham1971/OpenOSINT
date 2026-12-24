@@ -106,8 +106,9 @@ Budget: €30m · wage ceiling €5m net
   - Toni Fruk → Atlético at AM: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Ștefan Baiaram** — 77.2/100 (good match, confidence medium)
   - Ștefan Baiaram → Atlético at AM: good match (77.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Callum O'Hare** — 76.6/100 (good match, confidence medium)
-  - Callum O'Hare → Atlético at AM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Christoph Baumgartner** — 76.6/100 (good match, confidence medium)
+  - Christoph Baumgartner → Atlético at AM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### CB — low priority
 Profile: left-footed centre-back, 22-26  
@@ -118,8 +119,8 @@ Budget: €25m · wage ceiling €3m net
   - Sean Zawadzki → Atlético at CB: good match (74.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
 - **Oumar Solet** — 73.7/100 (good match, confidence medium)
   - Oumar Solet → Atlético at CB: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (41).
-- **Liam Scales** — 72.3/100 (good match, confidence medium)
-  - Liam Scales → Atlético at CB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (47).
+- **Jack Milne** — 71.2/100 (good match, confidence medium)
+  - Jack Milne → Atlético at CB: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (41).
 
 ### GK — low priority
 Profile: long-term successor to Oblak (33), 22-26  
@@ -128,11 +129,10 @@ Budget: €15m · wage ceiling €2m net
 
 - **Yahia Fofana** — 71.4/100 (good match, confidence medium)
   - Yahia Fofana → Atlético at GK: good match (71.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-- **Yehvann Diouf** — 71.0/100 (good match, confidence medium)
-  - Yehvann Diouf → Atlético at GK: good match (71.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-  - ⚠ Current club publicly not selling.
 - **El Mehdi Al Harrar** — 69.4/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Atlético at GK: good match (69.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
+- **Maduka Okoye** — 69.1/100 (good match, confidence medium)
+  - Maduka Okoye → Atlético at GK: good match (69.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
 
 ## Sources
 

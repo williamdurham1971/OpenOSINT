@@ -75,8 +75,8 @@ Budget: €12m · wage ceiling €n/am net
 
 - **Jack Milne** — 83.0/100 (strong match, confidence medium)
   - Jack Milne → Hoffenheim at CB: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Liam Scales** — 81.7/100 (strong match, confidence medium)
-  - Liam Scales → Hoffenheim at CB: strong match (81.7/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Liam Scales** — 80.5/100 (strong match, confidence medium)
+  - Liam Scales → Hoffenheim at CB: strong match (80.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Sean Zawadzki** — 80.1/100 (strong match, confidence medium)
   - Sean Zawadzki → Hoffenheim at CB: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
@@ -87,10 +87,10 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Lameck Banda** — 77.0/100 (good match, confidence medium)
   - Lameck Banda → Hoffenheim at LW: good match (77.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Oswin Appollis** — 75.1/100 (good match, confidence medium)
-  - Oswin Appollis → Hoffenheim at LW: good match (75.1/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (10).
-- **Lorenzo Biliboc** — 74.3/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Hoffenheim at LW: good match (74.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Lorenzo Biliboc** — 76.5/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Hoffenheim at LW: good match (76.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 73.8/100 (good match, confidence medium)
+  - Oswin Appollis → Hoffenheim at LW: good match (73.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (10).
 
 ### ST — medium priority
 Profile: Kramaric successor 22-26  
@@ -102,8 +102,8 @@ Budget: €15m · wage ceiling €n/am net
 - **Igor Matanović** — 75.0/100 (good match, confidence medium)
   - Igor Matanović → Hoffenheim at ST: good match (75.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Michele Šego** — 73.1/100 (good match, confidence medium)
-  - Michele Šego → Hoffenheim at ST: good match (73.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Zsombor Gruber** — 73.3/100 (good match, confidence medium)
+  - Zsombor Gruber → Hoffenheim at ST: good match (73.3/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: successor to Baumann (36)  

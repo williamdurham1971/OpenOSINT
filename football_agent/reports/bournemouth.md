@@ -97,12 +97,12 @@ Profile: direct winger, 20-25
 Why: Sinisterra sold; Mathys Tel reported as a target (Sports Mole); club linked with a GBP 26m winger (Football Whispers).  
 Budget: €30m · wage ceiling €n/am net
 
-- **Oswin Appollis** — 81.1/100 (strong match, confidence medium)
-  - Oswin Appollis → Bournemouth at LW: strong match (81.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 79.8/100 (strong match, confidence medium)
+  - Oswin Appollis → Bournemouth at LW: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Lorenzo Biliboc** — 76.4/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Bournemouth at LW: good match (76.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Lameck Banda** — 75.9/100 (good match, confidence medium)
   - Lameck Banda → Bournemouth at LW: good match (75.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Diego Luna** — 75.2/100 (good match, confidence medium)
-  - Diego Luna → Bournemouth at LW: good match (75.2/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
 
 ### RB — low priority
 Profile: successor to Adam Smith (35)  
@@ -113,9 +113,8 @@ Budget: €12m · wage ceiling €n/am net
   - Arnau Martínez → Bournemouth at RB: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mattia Zanotti** — 69.7/100 (good match, confidence medium)
   - Mattia Zanotti → Bournemouth at RB: good match (69.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Timothy Castagne** — 69.1/100 (good match, confidence medium)
-  - Timothy Castagne → Bournemouth at RB: good match (69.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
+- **Ronan Kpakio** — 68.7/100 (good match, confidence medium)
+  - Ronan Kpakio → Bournemouth at RB: good match (68.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

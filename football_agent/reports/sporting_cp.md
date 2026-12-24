@@ -109,8 +109,9 @@ Budget: €15m · wage ceiling €2m net
   - Jack Milne → Sporting CP at CB: good match (77.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (30).
 - **Sean Zawadzki** — 76.6/100 (good match, confidence medium)
   - Sean Zawadzki → Sporting CP at CB: good match (76.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (42).
-- **Fikayo Tomori** — 76.5/100 (good match, confidence medium)
-  - Fikayo Tomori → Sporting CP at CB: good match (76.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Alexis Duarte** — 74.5/100 (good match, confidence medium)
+  - Alexis Duarte → Sporting CP at CB: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### RW — medium priority
 Profile: creative wide player with assists, 21-25  
@@ -119,10 +120,10 @@ Budget: €15m · wage ceiling €2m net
 
 - **Erick Marcus** — 79.5/100 (strong match, confidence medium)
   - Erick Marcus → Sporting CP at RW: strong match (79.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
-- **Oswin Appollis** — 78.3/100 (strong match, confidence medium)
-  - Oswin Appollis → Sporting CP at RW: strong match (78.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Alexandru Dobre** — 76.8/100 (good match, confidence medium)
-  - Alexandru Dobre → Sporting CP at RW: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 77.0/100 (good match, confidence medium)
+  - Oswin Appollis → Sporting CP at RW: good match (77.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Kenneth Vargas** — 76.6/100 (good match, confidence medium)
+  - Kenneth Vargas → Sporting CP at RW: good match (76.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### ST — low priority
 Profile: back-up No. 9, 20-24, resale value  

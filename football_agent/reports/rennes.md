@@ -85,10 +85,12 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Sean Zawadzki** — 75.2/100 (good match, confidence medium)
   - Sean Zawadzki → Rennes at CB: good match (75.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Liam Scales** — 74.9/100 (good match, confidence medium)
-  - Liam Scales → Rennes at CB: good match (74.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Fikayo Tomori** — 74.7/100 (good match, confidence medium)
-  - Fikayo Tomori → Rennes at CB: good match (74.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Jayden Oosterwolde** — 74.5/100 (good match, confidence medium)
+  - Jayden Oosterwolde → Rennes at CB: good match (74.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
+  - ⚠ Documented discipline record (see mental_profile.notes).
+  - ⚠ Current club publicly not selling.
+- **Jack Milne** — 73.8/100 (good match, confidence medium)
+  - Jack Milne → Rennes at CB: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### CM — low priority
 Profile: controlling midfielder  

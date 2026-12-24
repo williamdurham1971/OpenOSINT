@@ -79,13 +79,12 @@ Profile: box-to-box 8 with pressing capacity, 22-26
 Why: Parejo, Partey and Terrats left, Requena loaned; only Gueye, Comesaña and the youngster Cabanes remain  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Gjivai Zechiël** — 85.0/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Villarreal at CM: strong match (85.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Kacper Kozłowski** — 83.9/100 (strong match, confidence medium)
   - Kacper Kozłowski → Villarreal at CM: strong match (83.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Kamory Doumbia** — 83.3/100 (strong match, confidence medium)
-  - Kamory Doumbia → Villarreal at CM: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
-- **Mathias De Amorim** — 83.3/100 (strong match, confidence medium)
-  - Mathias De Amorim → Villarreal at CM: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Mathias De Amorim** — 83.9/100 (strong match, confidence medium)
+  - Mathias De Amorim → Villarreal at CM: strong match (83.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: quick right-footed CB, 22-26  

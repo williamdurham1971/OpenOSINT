@@ -95,8 +95,8 @@ Profile: attacking full-back comfortable in back four or as wing-back, 22-27
 Why: Miguel Gutiérrez sold to Bayer Leverkusen (EUR 30m); Spinazzola and Olivera remain  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Pep Chavarría** — 79.8/100 (strong match, confidence medium)
-  - Pep Chavarría → Napoli at LB: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Arsène Kouassi** — 80.4/100 (strong match, confidence medium)
+  - Arsène Kouassi → Napoli at LB: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Tyrick Mitchell** — 79.8/100 (strong match, confidence medium)
   - Tyrick Mitchell → Napoli at LB: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Hugo Bueno** — 79.7/100 (strong match, confidence medium)

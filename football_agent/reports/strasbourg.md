@@ -78,8 +78,8 @@ Budget: €10m · wage ceiling €n/am net
   - Jack Milne → Strasbourg at CB: strong match (81.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
 - **Sean Zawadzki** — 80.6/100 (strong match, confidence medium)
   - Sean Zawadzki → Strasbourg at CB: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Liam Scales** — 80.0/100 (strong match, confidence medium)
-  - Liam Scales → Strasbourg at CB: strong match (80.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Botond Balogh** — 80.0/100 (strong match, confidence medium)
+  - Botond Balogh → Strasbourg at CB: strong match (80.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### ST — medium priority
 Profile: penalty-box No.9  

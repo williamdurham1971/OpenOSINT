@@ -81,10 +81,10 @@ Budget: €8m · wage ceiling €n/am net
 
 - **Mohamed Bayo** — 85.2/100 (strong match, confidence medium)
   - Mohamed Bayo → Valencia at ST: strong match (85.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Nicolás López** — 82.9/100 (strong match, confidence medium)
-  - Nicolás López → Valencia at ST: strong match (82.9/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
 - **Leandro Godoy** — 81.9/100 (strong match, confidence medium)
   - Leandro Godoy → Valencia at ST: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Nicolás López** — 81.7/100 (strong match, confidence medium)
+  - Nicolás López → Valencia at ST: strong match (81.7/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
 
 ### DM — medium priority
 Profile: ball-winning midfielder  

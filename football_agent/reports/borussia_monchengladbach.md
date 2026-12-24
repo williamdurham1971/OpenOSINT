@@ -54,7 +54,7 @@ Character: Traditional giant (five-time German champion) with large, demanding f
 | Lukas Ullrich | LB | 22 | GER | n/a | starter | n/a | n/a | n/a |
 | Fabio Chiarodia | CB | 21 | GER | 2028 | n/a | n/a | n/a | n/a |
 | Philipp Sander | DM | 28 | GER | n/a | starter | n/a | n/a | n/a |
-| Wael Mohya | CM | 18 | GER | n/a | starter | n/a | n/a | n/a |
+| Wael Mohya | CM | 17 | GER | n/a | starter | n/a | n/a | n/a |
 | Kevin Stoger | AM | 33 | AUT | n/a | n/a | n/a | n/a | n/a |
 | Florian Neuhaus | CM | 29 | GER | n/a | n/a | n/a | n/a | n/a |
 | Franck Honorat | RW | 30 | FRA | n/a | starter | n/a | n/a | n/a |
@@ -72,15 +72,15 @@ Profile: box-to-box/creative central midfielder 22-27
 Why: Rocco Reitz sold (~EUR 20m); midfield relies on 18-year-old Mohya.  
 Budget: €10m · wage ceiling €n/am net
 
-- **László Bénes** — 83.9/100 (strong match, confidence medium)
-  - László Bénes → Gladbach at CM: strong match (83.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-  - ⚠ Would block a young starter (Wael Mohya, 18) — check pathway politics.
+- **László Bénes** — 82.7/100 (strong match, confidence medium)
+  - László Bénes → Gladbach at CM: strong match (82.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Would block a young starter (Wael Mohya, 17) — check pathway politics.
+- **Kacper Kozłowski** — 81.4/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Gladbach at CM: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Would block a young starter (Wael Mohya, 17) — check pathway politics.
 - **Serginho** — 81.3/100 (strong match, confidence medium)
   - Serginho → Gladbach at CM: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (34).
-  - ⚠ Would block a young starter (Wael Mohya, 18) — check pathway politics.
-- **Kacper Kozłowski** — 80.6/100 (strong match, confidence medium)
-  - Kacper Kozłowski → Gladbach at CM: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Would block a young starter (Wael Mohya, 18) — check pathway politics.
+  - ⚠ Would block a young starter (Wael Mohya, 17) — check pathway politics.
 
 ### ST — high priority
 Profile: mobile goalscorer 22-28  
@@ -101,10 +101,10 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Lameck Banda** — 75.2/100 (good match, confidence medium)
   - Lameck Banda → Gladbach at LW: good match (75.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Lorenzo Biliboc** — 72.0/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Gladbach at LW: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Michele Šego** — 70.9/100 (good match, confidence medium)
   - Michele Šego → Gladbach at LW: good match (70.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Lorenzo Biliboc** — 70.8/100 (good match, confidence medium)
-  - Lorenzo Biliboc → Gladbach at LW: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

@@ -62,7 +62,7 @@ Character: Large, intense fanbase; European pedigree (2022 Europa League winners
 | Oscar Hojlund | CM | 21 | DEN | n/a | rotation | n/a | n/a | n/a |
 | Noel Aseko | CM | n/a | GER | n/a | n/a | n/a | n/a | n/a |
 | Mario Gotze | AM | 34 | GER | 2028 | rotation | n/a | n/a | n/a |
-| Can Uzun | AM | 20 | TUR | n/a | starter | n/a | n/a | n/a |
+| Can Uzun | AM | 21 | TUR | n/a | starter | n/a | n/a | n/a |
 | Fares Chaibi | AM | 24 | ALG | n/a | n/a | n/a | n/a | n/a |
 | Ansgar Knauff | RW | 24 | GER | n/a | n/a | n/a | n/a | n/a |
 | Ritsu Doan | RW | 28 | JPN | n/a | n/a | n/a | n/a | n/a |
@@ -81,8 +81,8 @@ Budget: €15m · wage ceiling €n/am net
   - Jose Gaya → Frankfurt at LB: strong match (80.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
 - **Hugo Bueno** — 78.9/100 (strong match, confidence medium)
   - Hugo Bueno → Frankfurt at LB: strong match (78.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Pep Chavarría** — 78.0/100 (strong match, confidence medium)
-  - Pep Chavarría → Frankfurt at LB: strong match (78.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Pep Chavarría** — 76.8/100 (good match, confidence medium)
+  - Pep Chavarría → Frankfurt at LB: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: second striker to support Burkardt, 22-27  
@@ -91,23 +91,23 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 80.1/100 (strong match, confidence medium)
   - Andrej Ilić → Frankfurt at ST: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Mohamed Bayo** — 75.7/100 (good match, confidence medium)
-  - Mohamed Bayo → Frankfurt at ST: good match (75.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Igor Matanović** — 75.2/100 (good match, confidence medium)
   - Igor Matanović → Frankfurt at ST: good match (75.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
+- **Michele Šego** — 73.9/100 (good match, confidence medium)
+  - Michele Šego → Frankfurt at ST: good match (73.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### CM — medium priority
 Profile: box-to-box midfielder, 21-26  
 Why: Hugo Larsson (Fulham) and Ellyes Skhiri (Koln) departed; Onyedika the only established arrival.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Kacper Kozłowski** — 77.3/100 (good match, confidence medium)
-  - Kacper Kozłowski → Frankfurt at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Serginho** — 76.6/100 (good match, confidence medium)
-  - Serginho → Frankfurt at CM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (34).
-- **László Bénes** — 74.9/100 (good match, confidence medium)
-  - László Bénes → Frankfurt at CM: good match (74.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Kacper Kozłowski** — 78.0/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Frankfurt at CM: strong match (78.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Jakob Breum** — 75.5/100 (good match, confidence medium)
+  - Jakob Breum → Frankfurt at CM: good match (75.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
+- **Timothé Cognat** — 74.7/100 (good match, confidence medium)
+  - Timothé Cognat → Frankfurt at CM: good match (74.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### RB — low priority
 Profile: right-back 22-27  

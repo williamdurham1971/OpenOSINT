@@ -116,8 +116,8 @@ Budget: €8m · wage ceiling €n/am net
 - **Andrej Ilić** — 72.6/100 (good match, confidence medium)
   - Andrej Ilić → Freiburg at ST: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
   - ⚠ Would block a young starter (Igor Matanovic, 23) — check pathway politics.
-- **Mohamed Bayo** — 72.1/100 (good match, confidence medium)
-  - Mohamed Bayo → Freiburg at ST: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+- **Mohamed Bayo** — 69.9/100 (good match, confidence medium)
+  - Mohamed Bayo → Freiburg at ST: good match (69.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (42).
   - ⚠ Would block a young starter (Igor Matanovic, 23) — check pathway politics.
 - **Leandro Godoy** — 68.9/100 (good match, confidence medium)
   - Leandro Godoy → Freiburg at ST: good match (68.9/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (53).

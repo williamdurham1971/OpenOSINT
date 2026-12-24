@@ -73,10 +73,11 @@ Budget: €30m · wage ceiling €4m net
 
 - **Oumar Solet** — 86.1/100 (strong match, confidence medium)
   - Oumar Solet → Inter at CB: strong match (86.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
-- **Fikayo Tomori** — 85.8/100 (strong match, confidence medium)
-  - Fikayo Tomori → Inter at CB: strong match (85.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Chris Richards** — 85.1/100 (strong match, confidence medium)
   - Chris Richards → Inter at CB: strong match (85.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
+  - ⚠ Current club publicly not selling.
+- **Maxime Estève** — 84.6/100 (strong match, confidence medium)
+  - Maxime Estève → Inter at CB: strong match (84.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 
 ### GK — high priority
@@ -114,8 +115,8 @@ Budget: €25m · wage ceiling €3m net
   - Hugo Bueno → Inter at LB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Arsène Kouassi** — 79.6/100 (strong match, confidence medium)
   - Arsène Kouassi → Inter at LB: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Pep Chavarría** — 75.1/100 (good match, confidence medium)
-  - Pep Chavarría → Inter at LB: good match (75.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Pep Chavarría** — 73.9/100 (good match, confidence medium)
+  - Pep Chavarría → Inter at LB: good match (73.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

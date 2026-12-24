@@ -103,8 +103,8 @@ Budget: €12m · wage ceiling €3m net
   - Sean Zawadzki → Galatasaray at CB: good match (77.9/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
 - **Jack Milne** — 75.3/100 (good match, confidence medium)
   - Jack Milne → Galatasaray at CB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Fikayo Tomori** — 75.0/100 (good match, confidence medium)
-  - Fikayo Tomori → Galatasaray at CB: good match (75.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Thabo Moloisane** — 74.7/100 (good match, confidence medium)
+  - Thabo Moloisane → Galatasaray at CB: good match (74.7/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: experienced No.2 comfortable with build-up  

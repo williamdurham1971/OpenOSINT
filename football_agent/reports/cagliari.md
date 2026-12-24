@@ -93,8 +93,8 @@ Budget: €5m · wage ceiling €n/am net
   - Florin Tănase → Cagliari at AM: good match (69.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 - **Bo Åsulv Hegland** — 69.3/100 (good match, confidence medium)
   - Bo Åsulv Hegland → Cagliari at AM: good match (69.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (40).
-- **Mathis Suray** — 68.1/100 (good match, confidence medium)
-  - Mathis Suray → Cagliari at AM: good match (68.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
+- **Diego Luna** — 67.9/100 (good match, confidence medium)
+  - Diego Luna → Cagliari at AM: good match (67.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ## Sources
 

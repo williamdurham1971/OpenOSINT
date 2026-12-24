@@ -66,7 +66,7 @@ Character: Abu Dhabi-backed ownership with vast resources but a decade of legal/
 | Jeremy Doku | LW | 24 | BEL | n/a | starter | n/a | n/a | n/a |
 | Omar Marmoush | LW | 27 | EGY | n/a | rotation | n/a | n/a | n/a |
 | Erling Haaland | ST | 26 | NOR | n/a | starter | n/a | n/a | n/a |
-| Iliman Ndiaye | RW | 25 | SEN | n/a | rotation | n/a | n/a | n/a |
+| Iliman Ndiaye | RW | 26 | SEN | n/a | rotation | n/a | n/a | n/a |
 
 ## Positional needs & recommended targets
 

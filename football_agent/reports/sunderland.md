@@ -89,11 +89,11 @@ Profile: mobile goalscoring forward, 21-26, able to rotate with or play off Brob
 Why: Mayenda sold to Rennes; Brobbey (7 league goals in 2025/26) had a thigh injury in autumn 2026; pre-season reporting listed a striker after Mayenda as a target.  
 Budget: €30m · wage ceiling €n/am net
 
-- **Yanis Begraoui** — 81.9/100 (strong match, confidence medium)
-  - Yanis Begraoui → Sunderland at ST: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Igor Matanović** — 81.2/100 (strong match, confidence medium)
   - Igor Matanović → Sunderland at ST: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
+- **Yanis Begraoui** — 80.7/100 (strong match, confidence medium)
+  - Yanis Begraoui → Sunderland at ST: strong match (80.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Andrej Ilić** — 80.6/100 (strong match, confidence medium)
   - Andrej Ilić → Sunderland at ST: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 

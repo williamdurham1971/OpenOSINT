@@ -81,13 +81,12 @@ Profile: attacking left-back comfortable in a high line, 21-26
 Why: Salah-Eddine returned to Roma; the no. 2 shirt is vacant and Mauro Junior is the only natural LB.  
 Budget: €10m · wage ceiling €1.5m net
 
-- **Liam Scales** — 78.8/100 (strong match, confidence medium)
-  - Liam Scales → PSV at LB: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Liam Scales** — 77.6/100 (good match, confidence medium)
+  - Liam Scales → PSV at LB: good match (77.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jose Gaya** — 77.4/100 (good match, confidence medium)
   - Jose Gaya → PSV at LB: good match (77.4/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-- **Timothy Castagne** — 75.0/100 (good match, confidence medium)
-  - Timothy Castagne → PSV at LB: good match (75.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
+- **Andrei Borza** — 74.7/100 (good match, confidence medium)
+  - Andrei Borza → PSV at LB: good match (74.7/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (33).
 
 ### CB — medium priority
 Profile: dominant, quick centre-back for a high line, 22-27  
@@ -96,10 +95,10 @@ Budget: €15m · wage ceiling €2m net
 
 - **Jack Milne** — 81.2/100 (strong match, confidence medium)
   - Jack Milne → PSV at CB: strong match (81.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Fikayo Tomori** — 78.5/100 (strong match, confidence medium)
-  - Fikayo Tomori → PSV at CB: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Liam Scales** — 78.4/100 (strong match, confidence medium)
-  - Liam Scales → PSV at CB: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Sean Zawadzki** — 77.2/100 (good match, confidence medium)
+  - Sean Zawadzki → PSV at CB: good match (77.2/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
+- **Liam Scales** — 76.2/100 (good match, confidence medium)
+  - Liam Scales → PSV at CB: good match (76.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### AM — medium priority
 Profile: goal-scoring No. 10/No. 8 from midfield, 20-25  
@@ -108,10 +107,10 @@ Budget: €15m · wage ceiling €1.5m net
 
 - **Kristian Hlynsson** — 81.5/100 (strong match, confidence medium)
   - Kristian Hlynsson → PSV at AM: strong match (81.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Mathis Suray** — 78.7/100 (strong match, confidence medium)
-  - Mathis Suray → PSV at AM: strong match (78.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Bo Åsulv Hegland** — 78.5/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → PSV at AM: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Mathis Suray** — 77.5/100 (good match, confidence medium)
+  - Mathis Suray → PSV at AM: good match (77.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

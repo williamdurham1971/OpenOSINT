@@ -76,8 +76,8 @@ Profile: second striker / Fullkrug successor 21-26
 Why: Fullkrug is 33 and the sole prolific scorer; Njinmah reported injured.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Mohamed Bayo** — 82.5/100 (strong match, confidence medium)
-  - Mohamed Bayo → Werder Bremen at ST: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 81.3/100 (strong match, confidence medium)
+  - Mohamed Bayo → Werder Bremen at ST: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Michele Šego** — 78.5/100 (strong match, confidence medium)
   - Michele Šego → Werder Bremen at ST: strong match (78.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Adrian Benedyczak** — 78.3/100 (strong match, confidence medium)

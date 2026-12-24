@@ -80,12 +80,12 @@ Profile: right-sided CB for a back three, 22-27
 Why: Lucumi sold; Darmian (37) playing as starting CB; Happonen injured; Theate only on loan.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Liam Scales** — 79.3/100 (strong match, confidence medium)
-  - Liam Scales → Bologna at CB: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jack Milne** — 79.1/100 (strong match, confidence medium)
   - Jack Milne → Bologna at CB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Sean Zawadzki** — 78.2/100 (strong match, confidence medium)
   - Sean Zawadzki → Bologna at CB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Liam Scales** — 77.1/100 (good match, confidence medium)
+  - Liam Scales → Bologna at CB: good match (77.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### ST — medium priority
 Profile: mobile No.9, 21-26, permanent  
@@ -97,8 +97,8 @@ Budget: €20m · wage ceiling €n/am net
 - **Sebastiano Esposito** — 76.5/100 (good match, confidence medium)
   - Sebastiano Esposito → Bologna at ST: good match (76.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Yanis Begraoui** — 76.2/100 (good match, confidence medium)
-  - Yanis Begraoui → Bologna at ST: good match (76.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Simon Becher** — 76.0/100 (good match, confidence medium)
+  - Simon Becher → Bologna at ST: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### GK — low priority
 Profile: successor to Skorupski, 22-28  

@@ -10,9 +10,11 @@ from __future__ import annotations
 
 import json
 from collections import Counter
+from datetime import date
 from pathlib import Path
 from typing import Any, Optional
 
+from ..models import age_on
 from .transfermarkt_open import (
     COMPLETE_GAMES,
     DATASET_URL,
@@ -91,6 +93,8 @@ def update_player(p: dict[str, Any], prov: TransfermarktOpenProvider,
     top: dict[str, Any] = {}
     if p.get("date_of_birth") is None and dob:
         top["date_of_birth"] = dob
+        if p.get("as_of"):
+            p["age"] = age_on(dob, date.fromisoformat(p["as_of"][:10]))
     if p.get("preferred_foot") is None and row["foot"] in ("left", "right", "both"):
         top["preferred_foot"] = row["foot"]
     if p.get("height_cm") is None and row["height_in_cm"]:

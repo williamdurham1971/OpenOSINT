@@ -80,22 +80,22 @@ Budget: €n/am · wage ceiling €n/am net
 - **Ayase Ueda** — 76.8/100 (good match, confidence medium)
   - Ayase Ueda → AZ at ST: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (50).
   - ⚠ Current club publicly not selling.
-- **Mathis Suray** — 76.7/100 (good match, confidence medium)
-  - Mathis Suray → AZ at ST: good match (76.7/100). Driven by financial feasibility and positional need; weakest area is mentality & chemistry (55).
+- **Jacob Trenskow** — 76.0/100 (good match, confidence medium)
+  - Jacob Trenskow → AZ at ST: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### CB — low priority
 Profile: young CB to replace Dekker  
 Why: Maxim Dekker sold; Penetra reportedly wanted to leave; Hoedt veteran signing  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Fikayo Tomori** — 74.7/100 (good match, confidence medium)
-  - Fikayo Tomori → AZ at CB: good match (74.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Maxime Estève** — 74.3/100 (good match, confidence medium)
   - Maxime Estève → AZ at CB: good match (74.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
 - **Chris Richards** — 74.2/100 (good match, confidence medium)
   - Chris Richards → AZ at CB: good match (74.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
+- **Fikayo Tomori** — 73.2/100 (good match, confidence medium)
+  - Fikayo Tomori → AZ at CB: good match (73.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ## Sources
 

@@ -57,7 +57,7 @@ Character: Two-time European Cup winners with a demanding fanbase at the City Gr
 | Nicolo Savona | RB | 23 | ITA | n/a | n/a | n/a | n/a | n/a |
 | Ryan Yates | DM | 29 | ENG | n/a | n/a | n/a | n/a | n/a |
 | Nicolas Dominguez | CM | 28 | ARG | n/a | n/a | n/a | n/a | n/a |
-| Gustavo Sa | CM | 21 | POR | n/a | n/a | n/a | n/a | n/a |
+| Gustavo Sa | CM | 22 | POR | n/a | n/a | n/a | n/a | n/a |
 | Morgan Gibbs-White | AM | 26 | ENG | n/a | n/a | n/a | n/a | n/a |
 | Callum Hudson-Odoi | LW | 26 | ENG | n/a | n/a | n/a | n/a | n/a |
 | Omari Hutchinson | RW | 23 | ENG | n/a | n/a | n/a | n/a | n/a |
@@ -73,10 +73,10 @@ Profile: press-resistant box-to-box midfielder, 22-27
 Why: Elliot Anderson sold for GBP 116m; Yates injured; Gustavo Sa (21) new to the league.  
 Budget: €40m · wage ceiling €n/am net
 
-- **Callum O'Hare** — 85.2/100 (strong match, confidence medium)
-  - Callum O'Hare → Nottingham Forest at CM: strong match (85.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Adrián Bernabé** — 83.6/100 (strong match, confidence medium)
   - Adrián Bernabé → Nottingham Forest at CM: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Callum O'Hare** — 83.0/100 (strong match, confidence medium)
+  - Callum O'Hare → Nottingham Forest at CM: strong match (83.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Serginho** — 82.5/100 (strong match, confidence medium)
   - Serginho → Nottingham Forest at CM: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (30).
 
@@ -89,8 +89,9 @@ Budget: €25m · wage ceiling €n/am net
   - Andrej Ilić → Nottingham Forest at ST: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Simon Becher** — 76.3/100 (good match, confidence medium)
   - Simon Becher → Nottingham Forest at ST: good match (76.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Mohamed Bayo** — 75.8/100 (good match, confidence medium)
-  - Mohamed Bayo → Nottingham Forest at ST: good match (75.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (42).
+- **Igor Matanović** — 75.4/100 (good match, confidence medium)
+  - Igor Matanović → Nottingham Forest at ST: good match (75.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### GK — low priority
 Profile: long-term No.1, 24-29  

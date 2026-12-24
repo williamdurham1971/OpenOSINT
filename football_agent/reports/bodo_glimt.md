@@ -79,8 +79,8 @@ Budget: €n/am · wage ceiling €n/am net
   - Juan Santos → Bodø/Glimt at ST: strong match (82.0/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (48).
 - **Bo Åsulv Hegland** — 80.5/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → Bodø/Glimt at ST: strong match (80.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Mathis Suray** — 80.3/100 (strong match, confidence medium)
-  - Mathis Suray → Bodø/Glimt at ST: strong match (80.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Jacob Trenskow** — 79.7/100 (strong match, confidence medium)
+  - Jacob Trenskow → Bodø/Glimt at ST: strong match (79.7/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: quick, comfortable in very high line, 21-26  
@@ -92,8 +92,9 @@ Budget: €n/am · wage ceiling €n/am net
   - ⚠ Current club publicly not selling.
 - **Oumar Solet** — 79.1/100 (strong match, confidence medium)
   - Oumar Solet → Bodø/Glimt at CB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
-- **Fikayo Tomori** — 78.2/100 (strong match, confidence medium)
-  - Fikayo Tomori → Bodø/Glimt at CB: strong match (78.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Maxime Estève** — 78.2/100 (strong match, confidence medium)
+  - Maxime Estève → Bodø/Glimt at CB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

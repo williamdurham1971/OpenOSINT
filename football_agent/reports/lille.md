@@ -99,12 +99,12 @@ Profile: 1v1 dribbler, 20-24
 Why: Fernández-Pardo sold to Newcastle on deadline day; Sahraoui and the loanee Bakwa remain  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Oswin Appollis** — 77.5/100 (good match, confidence medium)
-  - Oswin Appollis → Lille at LW: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **El Bilal Touré** — 76.5/100 (good match, confidence medium)
-  - El Bilal Touré → Lille at LW: good match (76.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Lorenzo Biliboc** — 74.5/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Lille at LW: good match (74.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Noah Saviolo** — 74.3/100 (good match, confidence medium)
   - Noah Saviolo → Lille at LW: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 74.1/100 (good match, confidence medium)
+  - Oswin Appollis → Lille at LW: good match (74.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### RB — medium priority
 Profile: experienced right-back, 24-29  
@@ -115,8 +115,8 @@ Budget: €n/am · wage ceiling €n/am net
   - Arnau Martínez → Lille at RB: strong match (79.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Rodrigo Pinheiro** — 79.1/100 (strong match, confidence medium)
   - Rodrigo Pinheiro → Lille at RB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Fikayo Tomori** — 77.4/100 (good match, confidence medium)
-  - Fikayo Tomori → Lille at RB: good match (77.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Mattia Zanotti** — 76.7/100 (good match, confidence medium)
+  - Mattia Zanotti → Lille at RB: good match (76.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### ST — low priority
 Profile: mobile backup 9  

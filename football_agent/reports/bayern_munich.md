@@ -77,14 +77,14 @@ Profile: successor No.9, 21-25, penalty-box finisher able to learn behind Kane
 Why: Kane 33 with no senior back-up striker in the squad  
 Budget: €70m · wage ceiling €10m net
 
-- **Georges Mikautadze** — 85.2/100 (strong match, confidence medium)
-  - Georges Mikautadze → Bayern at ST: strong match (85.2/100). Driven by positional need and statistical fit; weakest area is age & contract (50).
-  - ⚠ Current club publicly not selling.
 - **Nicolò Tresoldi** — 85.0/100 (strong match, confidence medium)
   - Nicolò Tresoldi → Bayern at ST: strong match (85.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Yanis Begraoui** — 84.8/100 (strong match, confidence medium)
-  - Yanis Begraoui → Bayern at ST: strong match (84.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Georges Mikautadze** — 84.6/100 (strong match, confidence medium)
+  - Georges Mikautadze → Bayern at ST: strong match (84.6/100). Driven by positional need and statistical fit; weakest area is age & contract (50).
+  - ⚠ Current club publicly not selling.
+- **Yanis Begraoui** — 83.6/100 (strong match, confidence medium)
+  - Yanis Begraoui → Bayern at ST: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### DM — medium priority
 Profile: physical ball-winning No.6, 22-27  

@@ -107,11 +107,11 @@ Profile: left-sided CB, 21-26
 Why: Ahanor and Djimsiti left; Kristensen is on loan; Hien injured Aug-Oct 2026.  
 Budget: €15m · wage ceiling €n/am net
 
-- **Fikayo Tomori** — 72.7/100 (good match, confidence medium)
-  - Fikayo Tomori → Atalanta at CB: good match (72.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
-  - ⚠ Would block a young starter (Giorgio Scalvini, 22) — check pathway politics.
 - **Jack Milne** — 72.6/100 (good match, confidence medium)
   - Jack Milne → Atalanta at CB: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+  - ⚠ Would block a young starter (Giorgio Scalvini, 22) — check pathway politics.
+- **Fikayo Tomori** — 71.5/100 (good match, confidence medium)
+  - Fikayo Tomori → Atalanta at CB: good match (71.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (27).
   - ⚠ Would block a young starter (Giorgio Scalvini, 22) — check pathway politics.
 - **Sean Zawadzki** — 71.3/100 (good match, confidence medium)
   - Sean Zawadzki → Atalanta at CB: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).

@@ -84,8 +84,8 @@ Profile: box-to-box midfielder with ball-carrying, 21-25 (Udinese resale profile
 Why: Arthur Atta sold to Fiorentina and Payero moved to Watford.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Kacper Kozłowski** — 76.6/100 (good match, confidence medium)
-  - Kacper Kozłowski → Udinese at CM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Kacper Kozłowski** — 77.3/100 (good match, confidence medium)
+  - Kacper Kozłowski → Udinese at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Gjivai Zechiël** — 76.0/100 (good match, confidence medium)
   - Gjivai Zechiël → Udinese at CM: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (50).
 - **Denis Genreau** — 75.5/100 (good match, confidence medium)

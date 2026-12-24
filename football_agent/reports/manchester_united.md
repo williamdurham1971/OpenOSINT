@@ -121,11 +121,11 @@ Budget: €60m · wage ceiling €7m net
 - **Joaquín Panichelli** — 75.9/100 (good match, confidence medium)
   - Joaquín Panichelli → Man United at ST: good match (75.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
   - ⚠ Current club publicly not selling.
-- **Georges Mikautadze** — 74.1/100 (good match, confidence medium)
-  - Georges Mikautadze → Man United at ST: good match (74.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-  - ⚠ Current club publicly not selling.
 - **Folarin Balogun** — 74.0/100 (good match, confidence medium)
   - Folarin Balogun → Man United at ST: good match (74.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+- **Georges Mikautadze** — 71.9/100 (good match, confidence medium)
+  - Georges Mikautadze → Man United at ST: good match (71.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

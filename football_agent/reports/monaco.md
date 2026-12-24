@@ -83,8 +83,8 @@ Profile: left wing-back for a back-three system, 21-26
 Why: Caio Henrique left; Nazinho/Mawissa rotating at LWB per Dec 2026 lineups  
 Budget: €10m · wage ceiling €n/am net
 
-- **Liam Scales** — 73.1/100 (good match, confidence medium)
-  - Liam Scales → Monaco at LB: good match (73.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (54).
+- **Andrei Borza** — 73.2/100 (good match, confidence medium)
+  - Andrei Borza → Monaco at LB: good match (73.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Aaron Zehnter** — 73.0/100 (good match, confidence medium)
   - Aaron Zehnter → Monaco at LB: good match (73.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
@@ -96,10 +96,10 @@ Profile: ball-playing CB, 22-27
 Why: Kehrer departed; Dier is the veteran of the back three, longer-term succession needed  
 Budget: €10m · wage ceiling €n/am net
 
-- **Liam Scales** — 72.3/100 (good match, confidence medium)
-  - Liam Scales → Monaco at CB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 - **Jack Milne** — 72.1/100 (good match, confidence medium)
   - Jack Milne → Monaco at CB: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+- **Liam Scales** — 70.1/100 (good match, confidence medium)
+  - Liam Scales → Monaco at CB: good match (70.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
 - **Sean Zawadzki** — 69.8/100 (good match, confidence medium)
   - Sean Zawadzki → Monaco at CB: good match (69.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 

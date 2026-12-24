@@ -102,8 +102,8 @@ Profile: mobile finisher, 22-26
 Why: Saïd departed; reliance on Édouard/Sotoca  
 Budget: €15m · wage ceiling €2m net
 
-- **Mohamed Bayo** — 78.1/100 (strong match, confidence medium)
-  - Mohamed Bayo → Lens at ST: strong match (78.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 76.9/100 (good match, confidence medium)
+  - Mohamed Bayo → Lens at ST: good match (76.9/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Mathis Suray** — 75.9/100 (good match, confidence medium)
   - Mathis Suray → Lens at ST: good match (75.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Andrej Ilić** — 75.2/100 (good match, confidence medium)

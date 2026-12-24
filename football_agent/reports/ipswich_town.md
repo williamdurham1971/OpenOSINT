@@ -105,8 +105,8 @@ Profile: Premier League-ready right-back, 22-28, defensively solid
 Why: Furlong (31) has a knee issue and missed the Coventry squad; Harry Clarke sold and Ben Johnson loaned out in summer 2026; Ouattara started at right-back at Coventry. Inferred from squad composition - no club statement found.  
 Budget: €15m · wage ceiling €n/am net
 
-- **Fikayo Tomori** — 82.6/100 (strong match, confidence medium)
-  - Fikayo Tomori → Ipswich at RB: strong match (82.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Fikayo Tomori** — 78.9/100 (strong match, confidence medium)
+  - Fikayo Tomori → Ipswich at RB: strong match (78.9/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 - **Mattia Zanotti** — 78.2/100 (strong match, confidence medium)
   - Mattia Zanotti → Ipswich at RB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Arnau Martínez** — 77.5/100 (good match, confidence medium)

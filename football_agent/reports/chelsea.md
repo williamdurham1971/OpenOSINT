@@ -97,10 +97,10 @@ Budget: €40m · wage ceiling €n/am net
 - **Chris Richards** — 83.5/100 (strong match, confidence medium)
   - Chris Richards → Chelsea at CB: strong match (83.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Fikayo Tomori** — 81.5/100 (strong match, confidence medium)
-  - Fikayo Tomori → Chelsea at CB: strong match (81.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Liam Scales** — 80.9/100 (strong match, confidence medium)
   - Liam Scales → Chelsea at CB: strong match (80.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Fikayo Tomori** — 80.0/100 (strong match, confidence medium)
+  - Fikayo Tomori → Chelsea at CB: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
 
 ### CM — medium priority
 Profile: deep-lying playmaker, 22-27  
@@ -111,9 +111,8 @@ Budget: €50m · wage ceiling €n/am net
   - Denis Genreau → Chelsea at CM: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Kacper Kozłowski** — 78.8/100 (strong match, confidence medium)
   - Kacper Kozłowski → Chelsea at CM: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
-- **Farès Chaïbi** — 77.5/100 (good match, confidence medium)
-  - Farès Chaïbi → Chelsea at CM: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
+- **Mathias De Amorim** — 78.3/100 (strong match, confidence medium)
+  - Mathias De Amorim → Chelsea at CM: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (51).
 
 ## Sources
 

@@ -81,8 +81,8 @@ Budget: €30m · wage ceiling €n/am net
   - Adrián Bernabé → AC Milan at CM: strong match (80.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Denis Genreau** — 77.4/100 (good match, confidence medium)
   - Denis Genreau → AC Milan at CM: good match (77.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Serginho** — 76.6/100 (good match, confidence medium)
-  - Serginho → AC Milan at CM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Kacper Kozłowski** — 76.8/100 (good match, confidence medium)
+  - Kacper Kozłowski → AC Milan at CM: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### LW — low priority
 Profile: 1v1 left-sided forward / wing-back option  

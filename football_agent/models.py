@@ -4,6 +4,7 @@ sourced from the public web and many fields are legitimately unknown."""
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from datetime import date
 from typing import Any, Optional
 
 POSITIONS = ("GK", "CB", "LB", "RB", "DM", "CM", "AM", "LW", "RW", "ST")
@@ -21,6 +22,22 @@ POSITION_NEIGHBOURS: dict[str, set[str]] = {
     "RW": {"LW", "AM", "ST", "RB"},
     "ST": {"AM", "LW", "RW"},
 }
+
+
+def age_on(date_of_birth: Optional[str], day: date) -> Optional[int]:
+    """Completed years on ``day``; None unless the birth date is a full ISO date."""
+    try:
+        b = date.fromisoformat(date_of_birth or "")
+    except ValueError:
+        return None
+    return day.year - b.year - ((day.month, day.day) < (b.month, b.day))
+
+
+def current_age(d: dict[str, Any], today: Optional[date] = None) -> Optional[int]:
+    """Age today from ``date_of_birth``. The stored ``age`` (correct on ``as_of``) goes stale on
+    the next birthday, so it is only the fallback for records without a birth date."""
+    derived = age_on(d.get("date_of_birth"), today or date.today())
+    return d.get("age") if derived is None else derived
 
 
 def _get(d: dict[str, Any], *path: str, default: Any = None) -> Any:
@@ -284,7 +301,7 @@ class Player:
         return cls(
             player_id=d["player_id"],
             name=d.get("name", d["player_id"]),
-            age=d.get("age"),
+            age=current_age(d),
             nationality=nat or [],
             position=(d.get("position") or "?").upper(),
             secondary_positions=[p.upper() for p in d.get("secondary_positions") or []],

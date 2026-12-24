@@ -66,7 +66,7 @@ Character: One of Istanbul's 'big three'; very high media pressure. Turkish pres
 | Orkun Kökçü | CM | n/a | TUR | n/a | n/a | n/a | 7 | n/a |
 | Fabio Miretti | CM | n/a | n/a | n/a | starter | n/a | n/a | n/a |
 | Junior Olaitan | AM | n/a | n/a | n/a | starter | n/a | n/a | n/a |
-| Leandro Trossard | LW | 31 | BEL | n/a | starter | n/a | n/a | n/a |
+| Leandro Trossard | LW | 32 | BEL | n/a | starter | n/a | n/a | n/a |
 | Václav Černý | RW | n/a | n/a | n/a | n/a | n/a | n/a | 8 |
 | Milot Rashica | LW | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 | Ernest Poku | RW | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
