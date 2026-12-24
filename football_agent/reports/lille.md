@@ -88,10 +88,11 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **Kacper Kozłowski** — 85.0/100 (strong match, confidence medium)
   - Kacper Kozłowski → Lille at CM: strong match (85.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Gjivai Zechiël** — 82.1/100 (strong match, confidence medium)
-  - Gjivai Zechiël → Lille at CM: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Jakob Breum** — 81.9/100 (strong match, confidence medium)
-  - Jakob Breum → Lille at CM: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Mathias De Amorim** — 84.5/100 (strong match, confidence medium)
+  - Mathias De Amorim → Lille at CM: strong match (84.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Kamory Doumbia** — 82.7/100 (strong match, confidence medium)
+  - Kamory Doumbia → Lille at CM: strong match (82.7/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### LW — medium priority
 Profile: 1v1 dribbler, 20-24  
@@ -110,8 +111,8 @@ Profile: experienced right-back, 24-29
 Why: Meunier left on a free; Tiago Santos and Hamidi are the options  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Arnau Martínez** — 80.0/100 (strong match, confidence medium)
-  - Arnau Martínez → Lille at RB: strong match (80.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Arnau Martínez** — 79.2/100 (strong match, confidence medium)
+  - Arnau Martínez → Lille at RB: strong match (79.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Rodrigo Pinheiro** — 79.1/100 (strong match, confidence medium)
   - Rodrigo Pinheiro → Lille at RB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Fikayo Tomori** — 77.4/100 (good match, confidence medium)

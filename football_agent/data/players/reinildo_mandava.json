@@ -2,12 +2,16 @@
   "player_id": "reinildo_mandava",
   "name": "Reinildo Mandava",
   "age": 32,
-  "date_of_birth": "1993-11-21",
-  "nationality": ["MOZ"],
+  "date_of_birth": "1994-01-21",
+  "nationality": [
+    "MOZ"
+  ],
   "position": "LB",
-  "secondary_positions": ["CB"],
+  "secondary_positions": [
+    "CB"
+  ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "Sunderland",
   "current_club_league": "Premier League",
   "contract_until": 2027,
@@ -19,11 +23,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": 18,
-    "starts": null,
+    "apps": 25,
+    "starts": 23,
     "minutes": 1969,
     "goals": 0,
-    "assists": 1,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,20 +39,41 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["experienced left-back", "joined free from Atletico Madrid summer 2025", "ever-present when fit for Sunderland's promotion-season squad"],
+    "tags": [
+      "experienced left-back",
+      "joined free from Atletico Madrid summer 2025",
+      "ever-present when fit for Sunderland's promotion-season squad"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["pt"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
+  "off_pitch": {
+    "languages": [
+      "pt"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
   "sources": [
     "https://www.fotmob.com/en-GB/players/600524/reinildo",
-    "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-contract-expiry-latest-5608409"
+    "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-contract-expiry-latest-5608409",
+    "https://www.laliga.com/en-ES/player/reinildo",
+    "https://www.transfermarkt.co.uk/reinildo-mandava/profil/spieler/240692",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2027 (2-year deal signed on free transfer from Atletico Madrid summer 2025). Market value EUR 4.8m (fotmob) vs EUR 4.6-6.2m (footballtransfers); used fotmob figure. estimated_fee_eur_m is a researcher estimate given age (32, turns 33 next season per source)."
+    "notes": "Contract until 30 June 2027 (2-year deal signed on free transfer from Atletico Madrid summer 2025). Market value EUR 4.8m (fotmob) vs EUR 4.6-6.2m (footballtransfers); used fotmob figure. estimated_fee_eur_m is a researcher estimate given age (32, turns 33 next season per source). CORRECTED 2026-12-24: date_of_birth 1993-11-21 -> 1994-01-21 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, assists; replaced mid-season values {\"apps\": 18, \"assists\": 1}. Filled height_cm."
   }
 }

@@ -90,8 +90,8 @@ Profile: athletic right-back who can defend 1v1 and overlap, 21-26, EU passport 
 Why: Molina sold to Roma; Pubill is the only specialist, Llorente is a converted midfielder  
 Budget: €20m · wage ceiling €3m net
 
-- **Arnau Martínez** — 81.8/100 (strong match, confidence medium)
-  - Arnau Martínez → Atlético at RB: strong match (81.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Arnau Martínez** — 81.1/100 (strong match, confidence medium)
+  - Arnau Martínez → Atlético at RB: strong match (81.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Rodrigo Pinheiro** — 79.7/100 (strong match, confidence medium)
   - Rodrigo Pinheiro → Atlético at RB: strong match (79.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Mattia Zanotti** — 78.2/100 (strong match, confidence medium)

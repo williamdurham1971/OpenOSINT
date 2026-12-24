@@ -2,7 +2,7 @@
   "player_id": "milton_delgado",
   "name": "Milton Delgado",
   "age": 21,
-  "date_of_birth": "2005-07-03",
+  "date_of_birth": "2005-06-16",
   "nationality": [
     "ARG"
   ],
@@ -11,7 +11,7 @@
     "CM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 166,
   "current_club": "CA Boca Juniors",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": 2029,
@@ -74,11 +74,14 @@
     "https://elintransigente.com/2026/07/milton-delgado-boca-precio-15-millones/",
     "https://www.futbolparatodos.com.ar/noticias/2026/05/21/boca-en-alerta-por-el-interes-europeo-sobre-milton-delgado/",
     "https://elintransigente.com/2026/09/boca-milton-delgado-galatasaray/",
-    "https://www.fichajes.com/jugador/milton-delgado/"
+    "https://www.fichajes.com/jugador/milton-delgado/",
+    "https://canchallena.lanacion.com.ar/jugador/milton-delgado-dph9lbxfnbh8g0nzc5olblzis/",
+    "https://www.transfermarkt.co.uk/milton-delgado/profil/spieler/1236677",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract renewed early 2026 to 31 Dec 2029; release clause USD 25m (converted ~EUR 22m at approx 0.9 - approximate). Transfermarkt value EUR 10m per fichajes.com snippet (2026). Stats: 64 career Primera apps / 2 assists (cumulative, not season-specific) - season stats null. Still at Boca per Sep 2026 Galatasaray-interest report. Fee = Boca's reported USD 15m ask (~EUR 13-15m). DOB from general knowledge."
+    "notes": "Contract renewed early 2026 to 31 Dec 2029; release clause USD 25m (converted ~EUR 22m at approx 0.9 - approximate). Transfermarkt value EUR 10m per fichajes.com snippet (2026). Stats: 64 career Primera apps / 2 assists (cumulative, not season-specific) - season stats null. Still at Boca per Sep 2026 Galatasaray-interest report. Fee = Boca's reported USD 15m ask (~EUR 13-15m). DOB from general knowledge. CORRECTED 2026-12-24: date_of_birth 2005-07-03 -> 2005-06-16 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

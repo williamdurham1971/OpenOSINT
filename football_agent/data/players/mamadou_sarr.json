@@ -1,8 +1,8 @@
 {
   "player_id": "mamadou_sarr",
   "name": "Mamadou Sarr",
-  "age": 20,
-  "date_of_birth": "2005-08-23",
+  "age": 21,
+  "date_of_birth": "2005-08-29",
   "nationality": [
     "FRA",
     "SEN"
@@ -16,7 +16,7 @@
   "current_club": "Real Sociedad (loan from Chelsea)",
   "current_club_league": "La Liga",
   "contract_until": 2033,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -81,11 +81,14 @@
     "https://sports.yahoo.com/articles/official-real-sociedad-sign-mamadou-090209111.html",
     "https://sports.yahoo.com/articles/chelsea-place-mamadou-sarr-transfer-091000100.html",
     "https://www.fotmob.com/players/1426170/mamadou-sarr",
-    "https://www.footballcritic.com/mamadou-sarr/profile/515685"
+    "https://www.footballcritic.com/mamadou-sarr/profile/515685",
+    "https://www.chelseafc.com/en/news/article/everything-you-need-to-know-about-mamadou-sarr",
+    "https://www.transfermarkt.co.uk/mamadou-sarr/profil/spieler/910905",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "CLUB AFTER SUMMER 2026: season-long loan Chelsea -> Real Sociedad WITHOUT purchase option (Chelsea official 'completes loan switch', Yahoo 'Official'). Parent club Chelsea, contract to 2033 (eight-year deal signed Jun 2025, fee ~EUR 14m / GBP 11.9m). market_value_eur_m null - no Transfermarkt figure captured. 2025/26: first half on loan at Strasbourg - 1,305 Ligue 1 minutes, 0G 0A, 3 yellows (FotMob); 13 Ligue 1 apps (11 starts) as of Dec 2025 (FootballCritic); Chelsea's own release cites 18 apps across Ligue 1 + Conference League. Apps/starts left null because the final Ligue 1 count after the January recall was not seen. Second half: 6 apps for Chelsea after recall (7 total for Chelsea incl. Club World Cup). estimated_fee_eur_m 15 = researcher estimate (Chelsea transfer-listed him; roughly cost price). Nationality: born in France, plays for Senegal (Yahoo); FRA passport assumed from birth. DOB/height from public record."
+    "notes": "CLUB AFTER SUMMER 2026: season-long loan Chelsea -> Real Sociedad WITHOUT purchase option (Chelsea official 'completes loan switch', Yahoo 'Official'). Parent club Chelsea, contract to 2033 (eight-year deal signed Jun 2025, fee ~EUR 14m / GBP 11.9m). market_value_eur_m null - no Transfermarkt figure captured. 2025/26: first half on loan at Strasbourg - 1,305 Ligue 1 minutes, 0G 0A, 3 yellows (FotMob); 13 Ligue 1 apps (11 starts) as of Dec 2025 (FootballCritic); Chelsea's own release cites 18 apps across Ligue 1 + Conference League. Apps/starts left null because the final Ligue 1 count after the January recall was not seen. Second half: 6 apps for Chelsea after recall (7 total for Chelsea incl. Club World Cup). estimated_fee_eur_m 15 = researcher estimate (Chelsea transfer-listed him; roughly cost price). Nationality: born in France, plays for Senegal (Yahoo); FRA passport assumed from birth. DOB/height from public record. CORRECTED 2026-12-24: date_of_birth 2005-08-23 -> 2005-08-29 (Transfermarkt and an independent source agree; neither supports the old value); age 20 -> 21 as of 2026-09-02. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-03)."
   }
 }

@@ -2,7 +2,7 @@
   "player_id": "archie_brown",
   "name": "Archie Brown",
   "age": 24,
-  "date_of_birth": "2002-05-12",
+  "date_of_birth": "2002-05-28",
   "nationality": [
     "ENG"
   ],
@@ -12,11 +12,11 @@
     "LW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 190,
   "current_club": "Fenerbahçe",
   "current_club_league": "Süper Lig",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": 17,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -25,8 +25,8 @@
   "stats_2025_26": {
     "competition": "Süper Lig",
     "apps": 25,
-    "starts": null,
-    "minutes": null,
+    "starts": 16,
+    "minutes": 1535,
     "goals": 3,
     "assists": 2,
     "xg": null,
@@ -80,11 +80,14 @@
     "https://footystats.org/players/england/archie-brown",
     "https://insidefutbol.com/2026/04/30/nottingham-forest-contacted-club-e2m-short-of-asking-price/711978/",
     "https://x.com/aspor/status/2049857342477357567",
-    "https://en.wikipedia.org/wiki/Archie_Brown_(footballer)"
+    "https://en.wikipedia.org/wiki/Archie_Brown_(footballer)",
+    "https://africa.espn.com/football/player/bio/_/id/320982/archie-brown",
+    "https://www.transfermarkt.co.uk/archie-brown/profil/spieler/581329",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "low",
-    "notes": "CLUB AFTER SUMMER 2026 NOT CONFIRMED: latest sourced items are Nottingham Forest's official EUR 16m bid vs Fenerbahçe's EUR 18m ask (A Spor / Inside Futbol, 30 Apr 2026). No report of a completed move was found, so Fenerbahçe is retained with low confidence - re-verify. Contract to 30 Jun 2028 (FotMob/Goal). market_value_eur_m null: only a FotMob 'transfer value' of EUR 10.3m was found, not a Transfermarkt figure. estimated_fee_eur_m 17 = researcher estimate anchored on the Apr 2026 bid/ask range. 2025/26 stats: FootyStats snapshot of 25 Süper Lig apps, 3 goals, 2 assists, 5 yellows (in-season, possibly not final); an A Spor/BBC-sourced post (Apr 2026) cites 4 goals + 7 assists across all competitions. Minutes null (Goal cited '1,700+ minutes' mid-season only). 'for sale' reflects the winter transfer-listing report; the club's stance after summer 2026 is unknown. Height null (not verified)."
+    "notes": "CLUB AFTER SUMMER 2026 NOT CONFIRMED: latest sourced items are Nottingham Forest's official EUR 16m bid vs Fenerbahçe's EUR 18m ask (A Spor / Inside Futbol, 30 Apr 2026). No report of a completed move was found, so Fenerbahçe is retained with low confidence - re-verify. Contract to 30 Jun 2028 (FotMob/Goal). market_value_eur_m null: only a FotMob 'transfer value' of EUR 10.3m was found, not a Transfermarkt figure. estimated_fee_eur_m 17 = researcher estimate anchored on the Apr 2026 bid/ask range. 2025/26 stats: FootyStats snapshot of 25 Süper Lig apps, 3 goals, 2 assists, 5 yellows (in-season, possibly not final); an A Spor/BBC-sourced post (Apr 2026) cites 4 goals + 7 assists across all competitions. Minutes null (Goal cited '1,700+ minutes' mid-season only). 'for sale' reflects the winter transfer-listing report; the club's stance after summer 2026 is unknown. Height null (not verified). CORRECTED 2026-12-24: date_of_birth 2002-05-12 -> 2002-05-28 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set starts, minutes. Filled height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

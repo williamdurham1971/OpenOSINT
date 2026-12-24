@@ -62,11 +62,12 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1441638/abdoulaye-toure",
-    "https://sharjah24.ae/en/Articles/2026/08/04/KMR19"
+    "https://sharjah24.ae/en/Articles/2026/08/04/KMR19",
+    "https://www.fotmob.com/players/1441638"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB given as 1 Jan 2004 (likely an administrative placeholder date rather than true DOB -- common for some African-born players in incomplete records; flagged as low-confidence). Ivorian left winger, 168cm, right-footed, market value EUR701.6k. Shortlisted for the UAE Pro League's 2025/26 Golden Boy (Best U23 Player) award. Individual 2025/26 stats not sourced -> null."
+    "notes": "DOB given as 1 Jan 2004 (likely an administrative placeholder date rather than true DOB -- common for some African-born players in incomplete records; flagged as low-confidence). Ivorian left winger, 168cm, right-footed, market value EUR701.6k. Shortlisted for the UAE Pro League's 2025/26 Golden Boy (Best U23 Player) award. Individual 2025/26 stats not sourced -> null. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2004-01-01 confirmed by FotMob and Soccerway (may still be an administrative date)."
   }
 }

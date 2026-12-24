@@ -2,16 +2,21 @@
   "player_id": "cavan_sullivan",
   "name": "Cavan Sullivan",
   "age": 16,
-  "date_of_birth": "2009-09-01",
-  "nationality": ["USA"],
+  "date_of_birth": "2009-09-28",
+  "nationality": [
+    "USA"
+  ],
   "position": "AM",
-  "secondary_positions": ["RW", "LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW",
+    "LW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 170,
   "current_club": "Philadelphia Union",
   "current_club_league": "MLS",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.5,
   "estimated_fee_eur_m": 4.6,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": "Younger brother of Philadelphia Union teammate Quinn Sullivan; brother Ronan Sullivan also a footballer per public record.",
     "public_statements": [],
     "commercial_profile": null,
@@ -73,11 +80,14 @@
     "https://en.wikipedia.org/wiki/Cavan_Sullivan",
     "https://www.goal.com/en-us/lists/cavan-sullivan-highly-philadelphia-union-manchester-city-contract/bltcafa3f6a039118cb",
     "https://www.si.com/soccer/cavan-sullivan-shows-once-more-teenage-prodigy",
-    "https://www.cbssports.com/soccer/news/cavan-sullivan-philadelphia-union-resurgence-usmnt/"
+    "https://www.cbssports.com/soccer/news/cavan-sullivan-philadelphia-union-resurgence-usmnt/",
+    "https://www.mlssoccer.com/players/cavan-sullivan/",
+    "https://www.transfermarkt.co.uk/cavan-sullivan/profil/spieler/1009732",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age is approximate: search snippets gave conflicting ages ('15' and '14' in different articles written at different times over 2024-2026); date_of_birth of 1 Sep 2009 is an ESTIMATE reverse-engineered from 'turns 18 in 2027' and press mentions of age 14-16 across 2024-2026 reporting - treat age/DOB as low-precision. The Manchester City pre-agreement (fee up to USD 5m, transfer effective 2027) and Union contract through 2028 are well corroborated across multiple outlets (Goal.com, ESPN, ussoccer-adjacent reporting). 2026 MLS goal/assist details (first goal vs Orlando 13 May, assists incl. brace vs Orlando City, assist vs Inter Miami 24 May) are sourced to SI.com; full season apps/minutes not found -> null. Because he is currently a Philadelphia Union player under contract (not yet transferred), listed as current_club Philadelphia Union with availability 'not for sale' given the already-fixed destination."
+    "notes": "Age is approximate: search snippets gave conflicting ages ('15' and '14' in different articles written at different times over 2024-2026); date_of_birth of 1 Sep 2009 is an ESTIMATE reverse-engineered from 'turns 18 in 2027' and press mentions of age 14-16 across 2024-2026 reporting - treat age/DOB as low-precision. The Manchester City pre-agreement (fee up to USD 5m, transfer effective 2027) and Union contract through 2028 are well corroborated across multiple outlets (Goal.com, ESPN, ussoccer-adjacent reporting). 2026 MLS goal/assist details (first goal vs Orlando 13 May, assists incl. brace vs Orlando City, assist vs Inter Miami 24 May) are sourced to SI.com; full season apps/minutes not found -> null. Because he is currently a Philadelphia Union player under contract (not yet transferred), listed as current_club Philadelphia Union with availability 'not for sale' given the already-fixed destination. CORRECTED 2026-12-24: date_of_birth 2009-09-01 -> 2009-09-28 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

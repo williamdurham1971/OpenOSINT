@@ -116,10 +116,10 @@ Budget: €8m · wage ceiling €n/am net
 
 - **Kevin Amaro** — 67.8/100 (good match, confidence medium)
   - Kevin Amaro → Frankfurt at RB: good match (67.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
-- **Arnau Martínez** — 66.7/100 (good match, confidence medium)
-  - Arnau Martínez → Frankfurt at RB: good match (66.7/100). Driven by statistical fit and positional need; weakest area is financial feasibility (42).
 - **Mattia Zanotti** — 66.0/100 (good match, confidence medium)
   - Mattia Zanotti → Frankfurt at RB: good match (66.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Rodrigo Pinheiro** — 65.3/100 (possible, confidence medium)
+  - Rodrigo Pinheiro → Frankfurt at RB: possible (65.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (34).
 
 ## Sources
 

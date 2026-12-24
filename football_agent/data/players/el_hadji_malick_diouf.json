@@ -2,7 +2,7 @@
   "player_id": "el_hadji_malick_diouf",
   "name": "El Hadji Malick Diouf",
   "age": 21,
-  "date_of_birth": "2004-12-14",
+  "date_of_birth": "2004-12-28",
   "nationality": [
     "SEN"
   ],
@@ -12,11 +12,11 @@
     "LW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 177,
   "current_club": "Brentford",
   "current_club_league": "Premier League",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 28.0,
   "estimated_fee_eur_m": 40,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -25,8 +25,8 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 32,
-    "starts": null,
-    "minutes": null,
+    "starts": 30,
+    "minutes": 2711,
     "goals": 0,
     "assists": 5,
     "xg": null,
@@ -72,11 +72,14 @@
     "https://www.brentfordfc.com/en/news/article/first-team-brentford-el-hadji-malick-diouf-west-ham-united-transfer",
     "https://www.capology.com/player/el-hadji-malick-diouf-38349/",
     "https://www.premierleague.com/en/players/613804/el-hadji-malick-diouf/career",
-    "https://uk.soccerway.com/player/malick-diouf/n1SNJhEe"
+    "https://uk.soccerway.com/player/malick-diouf/n1SNJhEe",
+    "https://www.11v11.com/players/el-hadji-malick-diouf-276767/",
+    "https://www.transfermarkt.co.uk/el-hadji-malick-diouf/profil/spieler/1111589",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Moved West Ham -> Brentford in summer 2026 on a five-year contract with club option of a further year (Brentford official site) -> contract_until 2031 (option year not counted); fee not stated in snippet. 2025/26 at West Ham: 32 PL apps, 5 assists (Brentford site); another source shows 17 starts/4 assists/4 yellows - kept the club-site figure. Market value EUR 27.4m cited (platform unclear) -> null. estimated_fee researcher's estimate."
+    "notes": "Moved West Ham -> Brentford in summer 2026 on a five-year contract with club option of a further year (Brentford official site) -> contract_until 2031 (option year not counted); fee not stated in snippet. 2025/26 at West Ham: 32 PL apps, 5 assists (Brentford site); another source shows 17 starts/4 assists/4 yellows - kept the club-site figure. Market value EUR 27.4m cited (platform unclear) -> null. estimated_fee researcher's estimate. CORRECTED 2026-12-24: date_of_birth 2004-12-14 -> 2004-12-28 (Transfermarkt and an independent source agree; neither supports the old value). ESPN shows 2004-12-29. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts, minutes. Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

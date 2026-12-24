@@ -109,8 +109,8 @@ Profile: successor to Adam Smith (35)
 Why: Smith ageing; Jimenez loaned out; Araujo injured.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 72.8/100 (good match, confidence medium)
-  - Arnau Martínez → Bournemouth at RB: good match (72.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Arnau Martínez** — 70.5/100 (good match, confidence medium)
+  - Arnau Martínez → Bournemouth at RB: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mattia Zanotti** — 69.7/100 (good match, confidence medium)
   - Mattia Zanotti → Bournemouth at RB: good match (69.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Timothy Castagne** — 69.1/100 (good match, confidence medium)

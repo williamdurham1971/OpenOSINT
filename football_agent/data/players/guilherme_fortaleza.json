@@ -3,9 +3,13 @@
   "name": "Guilherme",
   "age": 21,
   "date_of_birth": "2005-06-15",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "CB",
-  "secondary_positions": ["RB"],
+  "secondary_positions": [
+    "RB"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Fortaleza EC",
@@ -51,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +69,12 @@
   "sources": [
     "https://www.espn.com/soccer/player/_/id/339867/guilherme",
     "https://www.sofascore.com/football/player/guilherme/2499179",
-    "https://fbref.com/en/players/58649f05/Guilherme"
+    "https://fbref.com/en/players/58649f05/Guilherme",
+    "https://www.fotmob.com/players/1797927/guilherme"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 15 June 2005 per ESPN/Sofascore profile listed under Fortaleza EC, shirt number 43. Detailed 2025/26 statistics (apps/minutes/goals), height, preferred foot, contract length and market value could not be confirmed from available WebSearch snippets and are left null rather than guessed. Included to add centre-back depth for Fortaleza, which was previously covered in the pool by only one attacking player (Léo Cearà); confidence is low given how thin the verifiable public data is for this squad member."
+    "notes": "Born 15 June 2005 per ESPN/Sofascore profile listed under Fortaleza EC, shirt number 43. Detailed 2025/26 statistics (apps/minutes/goals), height, preferred foot, contract length and market value could not be confirmed from available WebSearch snippets and are left null rather than guessed. Included to add centre-back depth for Fortaleza, which was previously covered in the pool by only one attacking player (Léo Cearà); confidence is low given how thin the verifiable public data is for this squad member. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2005-06-15 confirmed by ESPN and FotMob."
   }
 }

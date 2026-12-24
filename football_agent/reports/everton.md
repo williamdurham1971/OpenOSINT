@@ -117,10 +117,10 @@ Profile: long-term starter, 21-25
 Why: Seamus Coleman released; O'Brien/Garner/Patterson cover the role.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 73.9/100 (good match, confidence medium)
-  - Arnau Martínez → Everton at RB: good match (73.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
 - **Mattia Zanotti** — 72.3/100 (good match, confidence medium)
   - Mattia Zanotti → Everton at RB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+- **Arnau Martínez** — 71.7/100 (good match, confidence medium)
+  - Arnau Martínez → Everton at RB: good match (71.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
 - **Rodrigo Pinheiro** — 69.0/100 (good match, confidence medium)
   - Rodrigo Pinheiro → Everton at RB: good match (69.0/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (19).
 

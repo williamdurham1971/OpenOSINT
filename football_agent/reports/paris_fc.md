@@ -101,10 +101,10 @@ Profile: athletic attacking right-back, 21-26
 Why: Hamari Traoré is 34 and Alakouch left on a free in summer 2026. Inference.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 80.5/100 (strong match, confidence medium)
-  - Arnau Martínez → Paris FC at RB: strong match (80.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Rodrigo Pinheiro** — 78.9/100 (strong match, confidence medium)
   - Rodrigo Pinheiro → Paris FC at RB: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Arnau Martínez** — 78.3/100 (strong match, confidence medium)
+  - Arnau Martínez → Paris FC at RB: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Kevin Amaro** — 76.8/100 (good match, confidence medium)
   - Kevin Amaro → Paris FC at RB: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 

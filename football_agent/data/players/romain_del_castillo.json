@@ -2,7 +2,7 @@
   "player_id": "romain_del_castillo",
   "name": "Romain Del Castillo",
   "age": 30,
-  "date_of_birth": "1996-03-01",
+  "date_of_birth": "1996-03-29",
   "nationality": [
     "FRA"
   ],
@@ -12,7 +12,7 @@
     "AM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 172,
   "current_club": "CA Osasuna",
   "current_club_league": "La Liga",
   "contract_until": 2028,
@@ -76,11 +76,14 @@
   "sources": [
     "https://www.getfootballnewsfrance.com/2026/official-romain-del-castillo-joins-osasuna-from-brest/",
     "https://www.fotmob.com/en-GB/players/696263/romain-del-castillo",
-    "https://www.archyde.com/nantes-launch-pursuit-of-brests-top-scorer-romain-del-castillo-in-winter-transfer-rush/"
+    "https://www.archyde.com/nantes-launch-pursuit-of-brests-top-scorer-romain-del-castillo-in-winter-transfer-rush/",
+    "https://www.fff.fr/equipe-nationale/joueur/8842-del-castillo-romain/fiche.html",
+    "https://www.transfermarkt.co.uk/romain-del-castillo/profil/spieler/353399",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Officially joined Osasuna from Brest on a two-year deal on deadline day, Sep 2026 (-> contract to 2028). 2025/26 stats (9 goals, 3 assists, 2,643 min) are from his Brest spell pre-move; no Osasuna minutes yet. Transfermarkt ~EUR 10m per one snippet (others EUR 3.8-6.3m ETV). Age 30 - outside the 19-26 priority band but flagged as a newly-arrived first-team winger. DOB from general knowledge. estimated_fee is researcher's estimate (transfer fee not disclosed)."
+    "notes": "Officially joined Osasuna from Brest on a two-year deal on deadline day, Sep 2026 (-> contract to 2028). 2025/26 stats (9 goals, 3 assists, 2,643 min) are from his Brest spell pre-move; no Osasuna minutes yet. Transfermarkt ~EUR 10m per one snippet (others EUR 3.8-6.3m ETV). Age 30 - outside the 19-26 priority band but flagged as a newly-arrived first-team winger. DOB from general knowledge. estimated_fee is researcher's estimate (transfer fee not disclosed). CORRECTED 2026-12-24: date_of_birth 1996-03-01 -> 1996-03-29 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

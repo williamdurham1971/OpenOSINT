@@ -104,11 +104,11 @@ Profile: athletic right-back comfortable inverting, 22-27, strong 1v1 defender
 Why: Timber's recurring groin problem and White's decline leave the right side dependent on converted centre-backs  
 Budget: €45m · wage ceiling €5m net
 
-- **Arnau Martínez** — 81.3/100 (strong match, confidence medium)
-  - Arnau Martínez → Arsenal at RB: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Chris Richards** — 81.1/100 (strong match, confidence medium)
   - Chris Richards → Arsenal at RB: strong match (81.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
+- **Arnau Martínez** — 80.6/100 (strong match, confidence medium)
+  - Arnau Martínez → Arsenal at RB: strong match (80.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Mattia Zanotti** — 80.4/100 (strong match, confidence medium)
   - Mattia Zanotti → Arsenal at RB: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 

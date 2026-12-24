@@ -2,16 +2,20 @@
   "player_id": "ruan_pablo_bahia",
   "name": "Ruan Pablo",
   "age": 18,
-  "date_of_birth": "2008-07-22",
-  "nationality": ["BRA"],
+  "date_of_birth": "2008-07-23",
+  "nationality": [
+    "BRA"
+  ],
   "position": "LW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "both",
   "height_cm": 183,
   "current_club": "EC Bahia",
   "current_club_league": "Brasileirão Série A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,14 @@
     "https://en.wikipedia.org/wiki/Ruan_Pablo",
     "https://www.espn.com/soccer/player/_/id/387949/ruan-pablo",
     "https://www.sofascore.com/football/player/ruan-pablo-barbosa-sousa/1633616",
-    "https://fbref.com/en/players/a3bbbdc7/Ruan-Pablo"
+    "https://fbref.com/en/players/a3bbbdc7/Ruan-Pablo",
+    "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-a/2025/711273",
+    "https://www.transfermarkt.co.uk/ruan-pablo/profil/spieler/1220614",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name Ruan Pablo Barbosa Sousa, born 22 July 2008 in Lauro de Freitas; joined Bahia's academy in 2019 and debuted for the first team in July 2024 aged 16. As of the 2025/26 Brasileirão he has 3 Serie A appearances, all as a substitute, 0 goals. Brazil U15/U17 international with 7 U17 caps/3 goals per Wikipedia. Contract length, market value and precise height/foot preference could not be confirmed from available snippets -> left null. Included as a genuinely young (18) verified academy prospect rather than an established starter; playing time is currently minimal."
+    "notes": "Full name Ruan Pablo Barbosa Sousa, born 22 July 2008 in Lauro de Freitas; joined Bahia's academy in 2019 and debuted for the first team in July 2024 aged 16. As of the 2025/26 Brasileirão he has 3 Serie A appearances, all as a substitute, 0 goals. Brazil U15/U17 international with 7 U17 caps/3 goals per Wikipedia. Contract length, market value and precise height/foot preference could not be confirmed from available snippets -> left null. Included as a genuinely young (18) verified academy prospect rather than an established starter; playing time is currently minimal. CORRECTED 2026-12-24: date_of_birth 2008-07-22 -> 2008-07-23 (Transfermarkt and an independent source agree; neither supports the old value). Sofascore shows 2008-07-22; the federation (CBF) date is used. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

@@ -2,7 +2,7 @@
   "player_id": "rayane_bounida",
   "name": "Rayane Bounida",
   "age": 20,
-  "date_of_birth": "2006-03-20",
+  "date_of_birth": "2006-03-03",
   "nationality": [
     "BEL"
   ],
@@ -12,11 +12,11 @@
     "LW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 179,
   "current_club": "AFC Ajax",
   "current_club_league": "Eredivisie",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -78,11 +78,14 @@
     "https://www.moroccoworldnews.com/2026/04/288357/bounida-draws-interest-from-europes-top-clubs-after-breakout-season/",
     "https://sports.yahoo.com/articles/exclusive-rayane-bounida-ajax-showman-140000319.html",
     "https://english.ajax.nl/articles/contract-extension-rayane-bounida",
-    "https://www.soccerway.com/news/soccer-eredivisie-rayane-bounida-signs-hotly-debated-three-year-contract-extension-at-ajax/t2AVxbV0"
+    "https://www.soccerway.com/news/soccer-eredivisie-rayane-bounida-signs-hotly-debated-three-year-contract-extension-at-ajax/t2AVxbV0",
+    "https://en.wikipedia.org/wiki/Rayane_Bounida",
+    "https://www.transfermarkt.co.uk/rayane-bounida/profil/spieler/598491",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until June 2028 (Ajax announcement). 2025/26 first-team figures (20 apps, 2 goals, 5 assists, all comps) are from a Morocco World News article dated April 2026, i.e. before season end - treat as partial-season. Combined Ajax 1 + Jong Ajax: 34 apps, 4 goals, 11 assists (same source). Real Madrid interest reported, but no summer-2026 move found; assumed still at Ajax. Nationality BEL (Belgian youth international) - Moroccan eligibility noted. Fee is researcher's estimate; market value not retrieved."
+    "notes": "Contract until June 2028 (Ajax announcement). 2025/26 first-team figures (20 apps, 2 goals, 5 assists, all comps) are from a Morocco World News article dated April 2026, i.e. before season end - treat as partial-season. Combined Ajax 1 + Jong Ajax: 34 apps, 4 goals, 11 assists (same source). Real Madrid interest reported, but no summer-2026 move found; assumed still at Ajax. Nationality BEL (Belgian youth international) - Moroccan eligibility noted. Fee is researcher's estimate; market value not retrieved. CORRECTED 2026-12-24: date_of_birth 2006-03-20 -> 2006-03-03 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

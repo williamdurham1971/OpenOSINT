@@ -92,8 +92,8 @@ Profile: athletic right-back cover
 Why: Trippier departed; Livramento out with knee injury leaving Dedic as only senior option.  
 Budget: €20m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 79.5/100 (strong match, confidence medium)
-  - Arnau Martínez → Newcastle at RB: strong match (79.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
+- **Arnau Martínez** — 78.8/100 (strong match, confidence medium)
+  - Arnau Martínez → Newcastle at RB: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
 - **Mattia Zanotti** — 77.9/100 (good match, confidence medium)
   - Mattia Zanotti → Newcastle at RB: good match (77.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Fikayo Tomori** — 77.1/100 (good match, confidence medium)

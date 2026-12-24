@@ -2,7 +2,7 @@
   "player_id": "luighi",
   "name": "Luighi",
   "age": 20,
-  "date_of_birth": "2006-02-12",
+  "date_of_birth": "2006-04-30",
   "nationality": [
     "BRA"
   ],
@@ -11,12 +11,12 @@
     "RW",
     "ST"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "SE Palmeiras",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 80,
@@ -76,11 +76,14 @@
   "sources": [
     "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/conheca-luighi-promessa-do-palmeiras-com-multa-de-r500-milhoes/",
     "https://en.wikipedia.org/wiki/Luighi",
-    "https://www.lance.com.br/palmeiras/garotos-da-base-se-destacam-e-salvam-palmeiras-no-campeonato-paulista.html"
+    "https://www.lance.com.br/palmeiras/garotos-da-base-se-destacam-e-salvam-palmeiras-no-campeonato-paulista.html",
+    "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-c/2025/691624",
+    "https://www.transfermarkt.co.uk/luighi/profil/spieler/1158001",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to Dec 2028 with EUR 80m clause (CNN Brasil). 2025 first-team: 8 matches, 2 starts, 1 goal (Lance snippet). Percentage-of-rights 70% per Vamo Futebol. DOB from general knowledge - verify. Fee is researcher's estimate; clause not a realistic price."
+    "notes": "Contract to Dec 2028 with EUR 80m clause (CNN Brasil). 2025 first-team: 8 matches, 2 starts, 1 goal (Lance snippet). Percentage-of-rights 70% per Vamo Futebol. DOB from general knowledge - verify. Fee is researcher's estimate; clause not a realistic price. CORRECTED 2026-12-24: date_of_birth 2006-02-12 -> 2006-04-30 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

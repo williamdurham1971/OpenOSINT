@@ -86,8 +86,8 @@ Budget: €15m · wage ceiling €2.5m net
 - **Adrián Bernabé** — 84.2/100 (strong match, confidence medium)
   - Adrián Bernabé → Porto at CM: strong match (84.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Victor Froholdt, 20) — check pathway politics.
-- **Kacper Kozłowski** — 82.3/100 (strong match, confidence medium)
-  - Kacper Kozłowski → Porto at CM: strong match (82.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Mathias De Amorim** — 82.9/100 (strong match, confidence medium)
+  - Mathias De Amorim → Porto at CM: strong match (82.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Victor Froholdt, 20) — check pathway politics.
 
 ### ST — medium priority

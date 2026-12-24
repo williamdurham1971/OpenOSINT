@@ -2,7 +2,7 @@
   "player_id": "anouar_ait_el_hadj",
   "name": "Anouar Ait El Hadj",
   "age": 24,
-  "date_of_birth": "2002-04-25",
+  "date_of_birth": "2002-04-20",
   "nationality": [
     "BEL",
     "MAR"
@@ -13,7 +13,7 @@
     "LW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 167,
   "current_club": "Union Saint-Gilloise",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2028,
@@ -75,11 +75,14 @@
   "sources": [
     "https://www.fotmob.com/players/1073471/anouar-ait-el-hadj",
     "https://africasoccer.com/anouar-ait-el-hadj-union-sg-playmaker-linked-with-surprise-move-to-amed-sk-in-turkish-super-lig/",
-    "https://www.uefa.com/uefachampionsleague/clubs/players/250118896--anouar-ait-el-hadj/statistics/"
+    "https://www.uefa.com/uefachampionsleague/clubs/players/250118896--anouar-ait-el-hadj/statistics/",
+    "https://www.footmercato.net/joueur/anouar-ait-el-hadj/",
+    "https://www.transfermarkt.co.uk/anouar-ait-el-hadj/profil/spieler/486039",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028; valued 'around EUR 5m' (africasoccer.com, summer 2026 - source of valuation not stated, entered as market_value with this caveat). 2025/26 Pro League: 2 goals, 5 assists (FotMob); apps null. Linked with Amed SK (Turkey) in summer 2026 but no move confirmed -> assumed still at Union. Nationality: Belgian international eligibility with Moroccan heritage; listed as BEL/MAR. Fee is researcher's estimate."
+    "notes": "Contract to 30 Jun 2028; valued 'around EUR 5m' (africasoccer.com, summer 2026 - source of valuation not stated, entered as market_value with this caveat). 2025/26 Pro League: 2 goals, 5 assists (FotMob); apps null. Linked with Amed SK (Turkey) in summer 2026 but no move confirmed -> assumed still at Union. Nationality: Belgian international eligibility with Moroccan heritage; listed as BEL/MAR. Fee is researcher's estimate. CORRECTED 2026-12-24: date_of_birth 2002-04-25 -> 2002-04-20 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

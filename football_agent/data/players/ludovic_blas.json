@@ -1,8 +1,8 @@
 {
   "player_id": "ludovic_blas",
   "name": "Ludovic Blas",
-  "age": 26,
-  "date_of_birth": "1999-11-24",
+  "age": 28,
+  "date_of_birth": "1997-12-31",
   "nationality": [
     "FRA"
   ],
@@ -12,11 +12,11 @@
     "CM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "Stade Rennais",
   "current_club_league": "Ligue 1",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,8 +24,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Ligue 1",
-    "apps": null,
-    "starts": null,
+    "apps": 32,
+    "starts": 15,
     "minutes": 1541,
     "goals": 5,
     "assists": 4,
@@ -73,11 +73,14 @@
   "sources": [
     "https://www.fotmob.com/players/693171",
     "https://www.footballtransfers.com/en/players/ludovic-blas",
-    "https://www.transferfeed.com/players/ludovic-blas/43309"
+    "https://www.transferfeed.com/players/ludovic-blas/43309",
+    "https://www.fff.fr/equipe-nationale/joueur/9368-blas-ludovic/fiche.html",
+    "https://www.transfermarkt.co.uk/ludovic-blas/profil/spieler/288225",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to Jun 2027 (signed Jul 2023). 2025/26 Ligue 1: 5 goals, 4 assists, 1,541 minutes (FotMob; apps not given). Market value: only ETV (EUR 14-17.2m) seen; Transfermarkt not seen -> null. One-year-remaining situation flagged by TransferFeed rumour (source quality low, not detailed) -> availability inferred as 'open to move'. DOB from general knowledge. estimated_fee is researcher's estimate."
+    "notes": "Contract to Jun 2027 (signed Jul 2023). 2025/26 Ligue 1: 5 goals, 4 assists, 1,541 minutes (FotMob; apps not given). Market value: only ETV (EUR 14-17.2m) seen; Transfermarkt not seen -> null. One-year-remaining situation flagged by TransferFeed rumour (source quality low, not detailed) -> availability inferred as 'open to move'. DOB from general knowledge. estimated_fee is researcher's estimate. CORRECTED 2026-12-24: date_of_birth 1999-11-24 -> 1997-12-31 (Transfermarkt and an independent source agree; neither supports the old value); age 26 -> 28 as of 2026-09-08. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, starts. Filled height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

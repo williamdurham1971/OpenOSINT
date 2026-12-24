@@ -2,12 +2,16 @@
   "player_id": "mauro_arambarri",
   "name": "Mauro Arambarri",
   "age": 30,
-  "date_of_birth": "1995-12-30",
-  "nationality": ["URU"],
+  "date_of_birth": "1995-09-30",
+  "nationality": [
+    "URU"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 175,
   "current_club": "Getafe",
   "current_club_league": "La Liga",
   "contract_until": 2028,
@@ -19,9 +23,9 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": 29,
-    "starts": null,
-    "minutes": null,
+    "apps": 37,
+    "starts": 37,
+    "minutes": 3255,
     "goals": 6,
     "assists": 2,
     "xg": null,
@@ -35,17 +39,41 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["defensive midfielder", "Uruguay international", "goal-scoring threat from deep (6 goals 2025/26)", "long-time Getafe anchor"],
+    "tags": [
+      "defensive midfielder",
+      "Uruguay international",
+      "goal-scoring threat from deep (6 goals 2025/26)",
+      "long-time Getafe anchor"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["es"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
-  "sources": ["https://www.flashscore.in/player/arambarri-mauro/zHQB5zMa/"],
+  "off_pitch": {
+    "languages": [
+      "es"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
+  "sources": [
+    "https://www.flashscore.in/player/arambarri-mauro/zHQB5zMa/",
+    "https://en.wikipedia.org/wiki/Mauro_Arambarri",
+    "https://www.transfermarkt.co.uk/mauro-arambarri/profil/spieler/290249",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2028. Market value EUR 9.5m per soccerway/Transfermarkt-style data. estimated_fee_eur_m is a researcher estimate reflecting age (30)."
+    "notes": "Contract until 30 June 2028. Market value EUR 9.5m per soccerway/Transfermarkt-style data. estimated_fee_eur_m is a researcher estimate reflecting age (30). CORRECTED 2026-12-24: date_of_birth 1995-12-30 -> 1995-09-30 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"apps\": 29}. Filled height_cm."
   }
 }

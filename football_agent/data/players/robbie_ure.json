@@ -12,7 +12,7 @@
   "height_cm": 189,
   "current_club": "IK Sirius",
   "current_club_league": "Allsvenskan",
-  "contract_until": 2029,
+  "contract_until": null,
   "market_value_eur_m": 2.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -76,6 +76,6 @@
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 26 Feb 2004 per search snippets. Path: Rangers academy (scored on Scottish League Cup debut, Aug 2022) -> Anderlecht (2023, lack of first-team chances) -> IK Sirius (Sweden), where he scored 31 goals in 50 games across his spell including 20 goals in 20 games in the 2025/26 Allsvenskan season, making him a target for clubs across Europe. Earned his first senior Scotland cap in Sept 2026. A Sky Sports headline references an 'unusual route from Rangers to Sevilla' which may indicate a subsequent move to Sevilla not fully confirmed in the retrieved snippets - current_club kept as IK Sirius (the club with fully corroborated 2025/26 stats) pending re-verification of any Sevilla move. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-03-30)."
+    "notes": "DOB 26 Feb 2004 per search snippets. Path: Rangers academy (scored on Scottish League Cup debut, Aug 2022) -> Anderlecht (2023, lack of first-team chances) -> IK Sirius (Sweden), where he scored 31 goals in 50 games across his spell including 20 goals in 20 games in the 2025/26 Allsvenskan season, making him a target for clubs across Europe. Earned his first senior Scotland cap in Sept 2026. A Sky Sports headline references an 'unusual route from Rangers to Sevilla' which may indicate a subsequent move to Sevilla not fully confirmed in the retrieved snippets - current_club kept as IK Sirius (the club with fully corroborated 2025/26 stats) pending re-verification of any Sevilla move. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-03-30). REVERTED 2026-12-24: contract_until 2029 from the snapshot set back to null; another club's dossier lists this player (open conflict), so the old club's contract may no longer apply."
   }
 }

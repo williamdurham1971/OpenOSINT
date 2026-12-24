@@ -82,12 +82,12 @@ Profile: athletic right-back/wing-back, 20-25, resale profile
 Why: Palestra sold to Chelsea for ~EUR 57m; Bellanova has injury reports and Zappacosta is 34.  
 Budget: €15m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 79.0/100 (strong match, confidence medium)
-  - Arnau Martínez → Atalanta at RB: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Mattia Zanotti** — 77.8/100 (good match, confidence medium)
   - Mattia Zanotti → Atalanta at RB: good match (77.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Rodrigo Pinheiro** — 77.4/100 (good match, confidence medium)
   - Rodrigo Pinheiro → Atalanta at RB: good match (77.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (44).
+- **Arnau Martínez** — 76.7/100 (good match, confidence medium)
+  - Arnau Martínez → Atalanta at RB: good match (76.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### DM — medium priority
 Profile: positional No.6 suited to Sarri's build-up, 22-27  

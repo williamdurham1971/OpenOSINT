@@ -2,7 +2,7 @@
   "player_id": "adam_wharton",
   "name": "Adam Wharton",
   "age": 22,
-  "date_of_birth": "2004-06-06",
+  "date_of_birth": "2004-02-06",
   "nationality": [
     "ENG"
   ],
@@ -11,11 +11,11 @@
     "DM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 182,
   "current_club": "Crystal Palace",
   "current_club_league": "Premier League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 70.0,
   "estimated_fee_eur_m": 90,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,7 +24,7 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 34,
-    "starts": null,
+    "starts": 29,
     "minutes": 2562,
     "goals": 1,
     "assists": 5,
@@ -73,11 +73,14 @@
     "https://fbref.com/en/players/4b542852/Adam-Wharton",
     "https://www.spotrac.com/epl/player/_/id/88347/adam-wharton",
     "https://www.goal.com/en-us/lists/adam-wharton-price-man-utd-liverpool-transfer-conference-league-crystal-palace/blt8df47b169586ce69",
-    "https://cryptobriefing.com/chelsea-adam-wharton-transfer-valuation/"
+    "https://cryptobriefing.com/chelsea-adam-wharton-transfer-valuation/",
+    "https://www.englandfootball.com/england/mens-senior-team/squad/adam-wharton",
+    "https://www.transfermarkt.co.uk/adam-wharton/profil/spieler/744149",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Still at Crystal Palace after summer 2026 (Chelsea interest reported before deadline, no move confirmed). Contract to June 2029 (Spotrac). Market value: FotMob EUR 47.7m, FootballTransfers ETV EUR 58.9-71.9m; Transfermarkt figure not seen -> null. Palace asking price reported GBP 80-100m; estimated_fee 90 is researcher's estimate. Wage GBP 35k/week gross per snippet - net not entered. Stats: PL 34 apps, 2562 min, 1 goal, 5 assists (sources vary between 26 and 34 apps)."
+    "notes": "Still at Crystal Palace after summer 2026 (Chelsea interest reported before deadline, no move confirmed). Contract to June 2029 (Spotrac). Market value: FotMob EUR 47.7m, FootballTransfers ETV EUR 58.9-71.9m; Transfermarkt figure not seen -> null. Palace asking price reported GBP 80-100m; estimated_fee 90 is researcher's estimate. Wage GBP 35k/week gross per snippet - net not entered. Stats: PL 34 apps, 2562 min, 1 goal, 5 assists (sources vary between 26 and 34 apps). CORRECTED 2026-12-24: date_of_birth 2004-06-06 -> 2004-02-06 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts. Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

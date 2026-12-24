@@ -110,6 +110,12 @@ def test_contract_not_taken_after_a_move(prov):
     assert p["contract_until"] is None
 
 
+def test_contract_not_taken_when_another_dossier_claims_the_player(prov):
+    p = _player()
+    update_player(p, prov, frozenset({"john"}))
+    assert p["contract_until"] is None and p["market_value_eur_m"] == 2.5
+
+
 def test_run_dry_then_apply_is_idempotent(prov, tmp_path):
     d = tmp_path / "data" / "players"
     d.mkdir(parents=True)

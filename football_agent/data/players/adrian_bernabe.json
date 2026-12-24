@@ -2,7 +2,7 @@
   "player_id": "adrian_bernabe",
   "name": "Adrián Bernabé",
   "age": 25,
-  "date_of_birth": "2001-05-04",
+  "date_of_birth": "2001-05-26",
   "nationality": [
     "ESP"
   ],
@@ -25,7 +25,7 @@
   "stats_2025_26": {
     "competition": "Serie A",
     "apps": 32,
-    "starts": null,
+    "starts": 31,
     "minutes": 2493,
     "goals": 3,
     "assists": 2,
@@ -73,11 +73,14 @@
     "https://us.soccerway.com/player/bernabe-adrian/Qw9q7XhE/",
     "https://www.fotmob.com/players/951714/adrian-bernabe",
     "https://www.transferfeed.com/transfers/adrian-bernabe-parma-sporting-cp/42343719",
-    "https://www.livescore.com/en/season-stats/adrian-bernabe/15813/"
+    "https://www.livescore.com/en/season-stats/adrian-bernabe/15813/",
+    "https://www.11v11.com/players/adrián-bernabé-259929/",
+    "https://www.transfermarkt.co.uk/adrian-bernabe/profil/spieler/466802",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract to 30 Jun 2027 (Soccerway); reported to have refused renewal. TransferFeed carries a Parma -> Sporting CP rumour - NOT confirmed; if it happened he is out of scope (Sporting is a UCL club). current_club kept as Parma - verify. 2025/26 Serie A: 32 apps, 2493 min, 3 goals, 2 assists (FotMob shows 1 assist). Transfermarkt value EUR 15.00m cited (date not shown). estimated_fee = market value given contract situation."
+    "notes": "Contract to 30 Jun 2027 (Soccerway); reported to have refused renewal. TransferFeed carries a Parma -> Sporting CP rumour - NOT confirmed; if it happened he is out of scope (Sporting is a UCL club). current_club kept as Parma - verify. 2025/26 Serie A: 32 apps, 2493 min, 3 goals, 2 assists (FotMob shows 1 assist). Transfermarkt value EUR 15.00m cited (date not shown). estimated_fee = market value given contract situation. CORRECTED 2026-12-24: date_of_birth 2001-05-04 -> 2001-05-26 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set starts."
   }
 }

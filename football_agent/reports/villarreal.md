@@ -81,11 +81,11 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **Kacper Kozłowski** — 83.9/100 (strong match, confidence medium)
   - Kacper Kozłowski → Villarreal at CM: strong match (83.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Javi Guerra** — 83.2/100 (strong match, confidence medium)
-  - Javi Guerra → Villarreal at CM: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Kamory Doumbia** — 83.3/100 (strong match, confidence medium)
+  - Kamory Doumbia → Villarreal at CM: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Serginho** — 83.0/100 (strong match, confidence medium)
-  - Serginho → Villarreal at CM: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Mathias De Amorim** — 83.3/100 (strong match, confidence medium)
+  - Mathias De Amorim → Villarreal at CM: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: quick right-footed CB, 22-26  

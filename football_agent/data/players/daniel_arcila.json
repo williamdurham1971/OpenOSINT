@@ -3,9 +3,13 @@
   "name": "Daniel Arcila",
   "age": 24,
   "date_of_birth": "2002-03-16",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": "left",
   "height_cm": null,
   "current_club": "Club León",
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,12 @@
     "https://en.wikipedia.org/wiki/Daniel_Arcila",
     "https://www.sofascore.com/football/player/daniel-arcila/1113526",
     "https://fbref.com/en/players/d6dfc13f/Daniel-Arcila",
-    "https://www.espn.com/soccer/player/_/id/317509/daniel-arcila"
+    "https://www.espn.com/soccer/player/_/id/317509/daniel-arcila",
+    "https://www.fotmob.com/players/1433134"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, Leon signing date, Clausura 2026 stats (14 apps, 3 goals) and the Aug 2026 scoring streak (7 goals in 6 games incl. brace vs Inter Miami) confirmed via Wikipedia/Sofascore/FBref/ESPN snippets. Market value and full-season 2026/27 Apertura totals not fully retrieved -> apps/goals shown are Clausura 2026 only; assists, minutes null."
+    "notes": "DOB, nationality, Leon signing date, Clausura 2026 stats (14 apps, 3 goals) and the Aug 2026 scoring streak (7 goals in 6 games incl. brace vs Inter Miami) confirmed via Wikipedia/Sofascore/FBref/ESPN snippets. Market value and full-season 2026/27 Apertura totals not fully retrieved -> apps/goals shown are Clausura 2026 only; assists, minutes null. DOB REVIEW 2026-12-24: DISPUTED, unchanged: 2002-03-16 (FotMob, Soccerway, Fichajes, Pulzo) vs 2002-05-16 (Transfermarkt, Wikipedia, VAVEL); no club or league page found."
   }
 }

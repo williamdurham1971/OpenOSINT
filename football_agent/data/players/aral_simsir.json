@@ -1,8 +1,8 @@
 {
   "player_id": "aral_simsir",
   "name": "Aral Şimşir",
-  "age": 23,
-  "date_of_birth": "2003-01-17",
+  "age": 24,
+  "date_of_birth": "2002-06-19",
   "nationality": [
     "TUR",
     "DEN"
@@ -13,11 +13,11 @@
     "AM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 175,
   "current_club": "Trabzonspor",
   "current_club_league": "Süper Lig",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -76,11 +76,14 @@
   "sources": [
     "https://www.tribalfootball.com/article/soccer-super-lig-trabzonspor-complete-record-deal-for-aral-simsir-4c912a4e-24a4-42b3-aeb7-3c03f91cf54b",
     "https://footystats.org/players/denmark/aral-simsir",
-    "https://www.fotmob.com/players/1126769/aral-simsir"
+    "https://www.fotmob.com/players/1126769/aral-simsir",
+    "https://lex.dk/Aral_%C5%9Eim%C5%9Fir",
+    "https://www.transfermarkt.co.uk/aral-simsir/profil/spieler/514887",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Joined Trabzonspor July 2026: EUR 13m fixed (+2m bonuses), 4-year deal + 1-year option -> contract_until 2030 (TribalFootball). 2025/26 Superliga: 6 goals, 11 assists (FootyStats/FotMob snippets, minor variation between sources). Nationality TUR (international) with Danish citizenship. Fee is researcher's estimate. DOB from general knowledge - verify."
+    "notes": "Joined Trabzonspor July 2026: EUR 13m fixed (+2m bonuses), 4-year deal + 1-year option -> contract_until 2030 (TribalFootball). 2025/26 Superliga: 6 goals, 11 assists (FootyStats/FotMob snippets, minor variation between sources). Nationality TUR (international) with Danish citizenship. Fee is researcher's estimate. DOB from general knowledge - verify. CORRECTED 2026-12-24: date_of_birth 2003-01-17 -> 2002-06-19 (Transfermarkt and an independent source agree; neither supports the old value); age 23 -> 24 as of 2026-09-08. UEFA's Nations League page shows 2003-05-17; outvoted by lex.dk, Wikipedia, Soccerway and Transfermarkt. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-25)."
   }
 }

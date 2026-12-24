@@ -1,13 +1,17 @@
 {
   "player_id": "alexander_bernhardsson",
   "name": "Alexander Bernhardsson",
-  "age": 27,
-  "date_of_birth": "1998-08-09",
-  "nationality": ["SWE"],
+  "age": 28,
+  "date_of_birth": "1998-09-08",
+  "nationality": [
+    "SWE"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 184,
   "current_club": "Holstein Kiel",
   "current_club_league": "2. Bundesliga",
   "contract_until": 2027,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Swedish forward", "leading creator at Holstein Kiel in 2025/26 (6 assists) per FotMob rating leader", "Holstein Kiel relegated to 2. Bundesliga"],
+    "tags": [
+      "Swedish forward",
+      "leading creator at Holstein Kiel in 2025/26 (6 assists) per FotMob rating leader",
+      "Holstein Kiel relegated to 2. Bundesliga"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,18 +56,23 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sv"],
+    "languages": [
+      "sv"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
     "notes": null
   },
   "sources": [
-    "https://de.soccerway.com/spieler/bernhardsson-alexander/0Ah8TRF1"
+    "https://de.soccerway.com/spieler/bernhardsson-alexander/0Ah8TRF1",
+    "https://africa.espn.com/football/player/bio/_/id/301370/alexander-bernhardsson",
+    "https://www.transfermarkt.co.uk/alexander-bernhardsson/profil/spieler/633454",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 goal tally not found in this search (a separate 2024/25 figure of 7 goals in 19 apps was seen but not reused to avoid misattributing a season); assists figure (6) is from a FotMob-derived snippet describing him as Kiel's 'chief creator' in league play 2025/26. Holstein Kiel's current league confirmed as 2. Bundesliga for 2026/27 following relegation."
+    "notes": "2025/26 goal tally not found in this search (a separate 2024/25 figure of 7 goals in 19 apps was seen but not reused to avoid misattributing a season); assists figure (6) is from a FotMob-derived snippet describing him as Kiel's 'chief creator' in league play 2025/26. Holstein Kiel's current league confirmed as 2. Bundesliga for 2026/27 following relegation. CORRECTED 2026-12-24: date_of_birth 1998-08-09 -> 1998-09-08 (Transfermarkt and an independent source agree; neither supports the old value); age 27 -> 28 as of 2026-09-09. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

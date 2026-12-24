@@ -3,7 +3,7 @@
 Dal: `claude/ai-football-agent-system-uoo48c`. Depo `williamdurham1971/OpenOSINT` adresine taşındı.
 
 ## Durum
-- 1004 oyuncu, 103 kulüp (36 UCL 2026/27 + 67 diğer; 96/103 eşleştirmeye uygun; Premier League 20/20). 335 test geçiyor (`uv run pytest tests/test_football_*.py tests/test_backtest_*.py -q`).
+- 1004 oyuncu, 103 kulüp (36 UCL 2026/27 + 67 diğer; 96/103 eşleştirmeye uygun; Premier League 20/20). 336 test geçiyor (`uv run pytest tests/test_football_*.py tests/test_backtest_*.py -q`).
 - Paneller: `python -m football_agent dashboard --out X`, `live-dashboard --statsbomb 3869685 --out X`; servis: `python -m football_agent serve` (`/app`, `/api/v2`).
 - Raporlar: `football_agent/reports/` (backtest.md, compliance.md, live_eval.md, squad_diff_2026-12-07.md, quality_summary.json).
 
@@ -17,4 +17,4 @@ Dal: `claude/ai-football-agent-system-uoo48c`. Depo `williamdurham1971/OpenOSINT
 7. Geri test: AUC 0,62 (GA 0,52–0,72, N=117), ama "geçen sezonun dakikası" tek başına 0,63; motorun değer kattığı gösterilemedi; alınmayan alternatiflerle karşılaştırma gerekli.
 8. Başarı bonusu hukuken onaylanmadı (bkz. compliance.md); avukat görüşü gerekli.
 9. Statik panel 13 MB (sınır 16 MB); sonraki kesinti adayı oyuncu bonus planları.
-10. transfermarkt-datasets eklendi (`tm-download`, `tm-import`; görüntü 2026-07-06'da donmuş). 699 oyuncu ve 159 geri test kaydı güncellendi. Elle bakılacaklar `reports/transfermarkt_players.json` içinde: doğum tarihi uyuşmayan 45 oyuncu (`match: dob mismatch`) ve istatistiği çelişen 21 oyuncu (`status: conflict`). İndirme adresi bulut ortamının izin listesine eklendi. Ticari kullanım hakkı netleşmedi.
+10. transfermarkt-datasets eklendi (`tm-download`, `tm-import`; görüntü 2026-07-06'da donmuş). 737 oyuncu ve 159 geri test kaydı güncellendi. Elle bakılacaklar `reports/transfermarkt_players.json` içinde: istatistiği çelişen 21 oyuncu (`status: conflict`) ve doğum tarihi kaynaklarda bölünmüş 2 oyuncu (`daniel_arcila`, `farid_el_melali`). Doğum tarihi uyuşmayan 45 oyuncu 2026-12-24'te incelendi (`dob_review`): 38'i düzeltildi, 5'inde bizimki doğru (4'ü adaş). Ayrıca `age` alanı bazı dosyalarda doğum tarihinden 1 yıl geride (toplu düzeltilmedi). İndirme adresi bulut ortamının izin listesine eklendi. Ticari kullanım hakkı netleşmedi.

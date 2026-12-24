@@ -3,9 +3,13 @@
   "name": "Antonio Marin",
   "age": 24,
   "date_of_birth": "2001-01-09",
-  "nationality": ["CRO"],
+  "nationality": [
+    "CRO"
+  ],
   "position": "RW",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "NK Olimpija Ljubljana",
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["hr"],
+    "languages": [
+      "hr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,12 @@
   "sources": [
     "https://www.nogomania.com/article/Antonio-Marin-signs-with-Olimpija-Ljubljana-until-December-2026",
     "https://www.espn.com.au/football/player/_/id/139156/antonio-marin",
-    "https://www.premierleague.com/en/players/241006/antonio-marin/overview"
+    "https://www.premierleague.com/en/players/241006/antonio-marin/overview",
+    "https://en.wikipedia.org/wiki/Antonio_Marin_(footballer,_born_2001)"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, contract expiry (31 Dec 2026, per Nogomania signing announcement) and Dinamo Zagreb background from Nogomania/ESPN snippets via WebSearch. 2025/26 PrvaLiga goal tally (5, later cross-referenced against a league table showing him with 9 goals for the full season in an earlier search -- the higher full-season figure is plausible as the campaign progressed, but the lower snapshot was retained here as the directly-sourced figure at time of search) -- flagged rather than silently reconciled. Assists, apps, minutes, height, preferred foot, market value, fee and wage not found -> null. Contract expiring end of 2026 makes him a near-term free agent."
+    "notes": "DOB, nationality, contract expiry (31 Dec 2026, per Nogomania signing announcement) and Dinamo Zagreb background from Nogomania/ESPN snippets via WebSearch. 2025/26 PrvaLiga goal tally (5, later cross-referenced against a league table showing him with 9 goals for the full season in an earlier search -- the higher full-season figure is plausible as the campaign progressed, but the lower snapshot was retained here as the directly-sourced figure at time of search) -- flagged rather than silently reconciled. Assists, apps, minutes, height, preferred foot, market value, fee and wage not found -> null. Contract expiring end of 2026 makes him a near-term free agent. DOB REVIEW 2026-12-24: namesake: the dataset has other players of this name; 2001-01-09 confirmed by UEFA and Wikipedia."
   }
 }

@@ -1,8 +1,8 @@
 {
   "player_id": "jorge_de_frutos",
   "name": "Jorge de Frutos",
-  "age": 26,
-  "date_of_birth": "1999-08-06",
+  "age": 29,
+  "date_of_birth": "1997-02-20",
   "nationality": [
     "ESP"
   ],
@@ -11,7 +11,7 @@
     "LW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 173,
   "current_club": "Rayo Vallecano",
   "current_club_league": "La Liga",
   "contract_until": 2028,
@@ -22,12 +22,12 @@
   "agent_status": "represented",
   "availability": "not for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "La Liga",
+    "apps": 36,
+    "starts": 31,
+    "minutes": 2485,
+    "goals": 10,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -73,11 +73,14 @@
   "sources": [
     "https://www.fotmob.com/players/797901",
     "https://www.flashscore.com/player/de-frutos-jorge/UiH85aKC/",
-    "https://www.transferfeed.com/transfers/jorge-de-frutos-rayo-vallecano/15158641"
+    "https://www.transferfeed.com/transfers/jorge-de-frutos-rayo-vallecano/15158641",
+    "https://www.laliga.com/en-US/player/de-frutos-1",
+    "https://www.transfermarkt.co.uk/jorge-de-frutos/profil/spieler/455181",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to Jun 2028; transfer value EUR 9.4m (FotMob-style snippet). 2025/26 stats not retrieved -> null. Nottingham Forest linked per TransferFeed rumour (low detail). DOB from general knowledge. estimated_fee is researcher's estimate."
+    "notes": "Contract to Jun 2028; transfer value EUR 9.4m (FotMob-style snippet). 2025/26 stats not retrieved -> null. Nottingham Forest linked per TransferFeed rumour (low detail). DOB from general knowledge. estimated_fee is researcher's estimate. CORRECTED 2026-12-24: date_of_birth 1999-08-06 -> 1997-02-20 (Transfermarkt and an independent source agree; neither supports the old value); age 26 -> 29 as of 2026-09-08. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm."
   }
 }

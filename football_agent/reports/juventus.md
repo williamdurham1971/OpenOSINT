@@ -106,10 +106,11 @@ Budget: €30m · wage ceiling €n/am net
 
 - **Adrián Bernabé** — 80.3/100 (strong match, confidence medium)
   - Adrián Bernabé → Juventus at CM: strong match (80.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Toni Fruk** — 77.8/100 (good match, confidence medium)
-  - Toni Fruk → Juventus at CM: good match (77.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Denis Genreau** — 77.6/100 (good match, confidence medium)
-  - Denis Genreau → Juventus at CM: good match (77.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Mathias De Amorim** — 78.9/100 (strong match, confidence medium)
+  - Mathias De Amorim → Juventus at CM: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Kamory Doumbia** — 78.3/100 (strong match, confidence medium)
+  - Kamory Doumbia → Juventus at CM: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

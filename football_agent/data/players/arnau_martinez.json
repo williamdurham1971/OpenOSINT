@@ -12,7 +12,7 @@
   "height_cm": 182,
   "current_club": "Girona FC",
   "current_club_league": "La Liga",
-  "contract_until": 2027,
+  "contract_until": null,
   "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -75,6 +75,6 @@
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and 2025/26 La Liga stats (2678 min, 2 goals, 3 assists) from FotMob/LaLiga.com snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-05)."
+    "notes": "DOB and 2025/26 La Liga stats (2678 min, 2 goals, 3 assists) from FotMob/LaLiga.com snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-05). REVERTED 2026-12-24: contract_until 2027 from the snapshot set back to null; another club's dossier lists this player (open conflict), so the old club's contract may no longer apply."
   }
 }

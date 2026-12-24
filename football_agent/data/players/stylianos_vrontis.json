@@ -2,12 +2,14 @@
   "player_id": "stylianos_vrontis",
   "name": "Stylianos Vrontis",
   "age": 21,
-  "date_of_birth": "2004-11-04",
-  "nationality": ["CYP"],
+  "date_of_birth": "2004-11-05",
+  "nationality": [
+    "CYP"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "APOEL FC",
   "current_club_league": "Cypriot First Division",
   "contract_until": null,
@@ -41,7 +43,9 @@
       "sent on loan to Al-Fayha (Saudi Arabia) in 2025"
     ],
     "best_system": [],
-    "weak_in": ["end product -- scored 0 goals in 18 league appearances on loan at Omonia Aradippou, 2024/25"]
+    "weak_in": [
+      "end product -- scored 0 goals in 18 league appearances on loan at Omonia Aradippou, 2024/25"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["el"],
+    "languages": [
+      "el"
+    ],
     "family_situation": null,
     "public_statements": [
       "Kerkida.net (Cypriot outlet) described him in 2025 as considered 'the next best thing' in the Cypriot contingent at APOEL."
@@ -64,11 +70,14 @@
     "notes": null
   },
   "sources": [
-    "https://en.wikipedia.org/wiki/Stylianos_Vrontis"
+    "https://en.wikipedia.org/wiki/Stylianos_Vrontis",
+    "https://www.uefa.com/uefaeuropaconferenceleague/clubs/players/250153473--stilianos-vrontis/",
+    "https://www.transfermarkt.co.uk/stylianos-vrontis/profil/spieler/724254",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, nationality, loan history (POX 2022, Omonia Aradippou 2024/25, Al-Fayha 2025) and the Kerkida.net quote all from a single Wikipedia-derived snippet via WebSearch -- not cross-verified against a second independent source, so confidence is capped at low. Current-season (2025/26 or 2026/27) apps/goals/assists at APOEL itself were not found in available snippets -> left null. Market value (EUR 200k) from an AiScore-derived snippet. Height, preferred foot, contract, fee and wage not found -> null."
+    "notes": "DOB, nationality, loan history (POX 2022, Omonia Aradippou 2024/25, Al-Fayha 2025) and the Kerkida.net quote all from a single Wikipedia-derived snippet via WebSearch -- not cross-verified against a second independent source, so confidence is capped at low. Current-season (2025/26 or 2026/27) apps/goals/assists at APOEL itself were not found in available snippets -> left null. Market value (EUR 200k) from an AiScore-derived snippet. Height, preferred foot, contract, fee and wage not found -> null. CORRECTED 2026-12-24: date_of_birth 2004-11-04 -> 2004-11-05 (Transfermarkt and an independent source agree; neither supports the old value). The Wikipedia infobox shows 2004-11-04. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

@@ -16,10 +16,10 @@
   "UKR1"
  ],
  "records": 1004,
- "changed": 699,
+ "changed": 737,
  "match": {
-  "name+dob": 680,
-  "dob mismatch": 45,
+  "name+dob": 718,
+  "dob mismatch": 7,
   "not in dataset": 192,
   "partial name+dob": 23,
   "no dob, club differs": 35,
@@ -27,23 +27,23 @@
   "name+club but age differs": 1
  },
  "verdicts": {
-  "no complete league line": 504,
-  "fill": 124,
-  "unmatched": 273,
+  "no complete league line": 524,
+  "fill": 136,
+  "unmatched": 235,
   "same": 13,
-  "replace": 69,
+  "replace": 75,
   "conflict": 21
  },
  "filled_fields": {
-  "height_cm": 473,
-  "market_value_eur_m": 464,
-  "preferred_foot": 435,
-  "starts": 183,
-  "contract_until": 160,
-  "minutes": 143,
-  "apps": 138,
-  "assists": 101,
-  "goals": 72,
+  "height_cm": 504,
+  "market_value_eur_m": 487,
+  "preferred_foot": 448,
+  "starts": 201,
+  "contract_until": 158,
+  "minutes": 156,
+  "apps": 151,
+  "assists": 110,
+  "goals": 78,
   "date_of_birth": 28
  },
  "rows": [
@@ -130,7 +130,8 @@
     "1994-03-03",
     "2000-10-14"
    ],
-   "our_dob": "2004-01-01"
+   "our_dob": "2004-01-01",
+   "dob_review": "namesake: the dataset has other players of this name; 2004-01-01 confirmed by FotMob and Soccerway (may still be an administrative date)"
   },
   {
    "id": "abdourahmane_mbodj",
@@ -249,12 +250,28 @@
   },
   {
    "id": "adam_wharton",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2004-02-06"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": 34,
+    "starts": null,
+    "minutes": 2562,
+    "goals": 1,
+    "assists": 5
+   },
+   "dataset": {
+    "apps": 34,
+    "starts": 29,
+    "minutes": 2563,
+    "goals": 1,
+    "assists": 5
+   },
+   "filled": [
+    "starts",
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2004-06-06"
+   "dob_review": "corrected 2004-06-06 -> 2004-02-06; https://www.englandfootball.com/england/mens-senior-team/squad/adam-wharton"
   },
   {
    "id": "adin_molnar",
@@ -287,12 +304,26 @@
   },
   {
    "id": "adrian_bernabe",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2001-05-26"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": 32,
+    "starts": null,
+    "minutes": 2493,
+    "goals": 3,
+    "assists": 2
+   },
+   "dataset": {
+    "apps": 32,
+    "starts": 31,
+    "minutes": 2494,
+    "goals": 3,
+    "assists": 2
+   },
+   "filled": [
+    "starts"
    ],
-   "our_dob": "2001-05-04"
+   "dob_review": "corrected 2001-05-04 -> 2001-05-26; https://www.11v11.com/players/adrián-bernabé-259929/"
   },
   {
    "id": "afimico_pululu",
@@ -641,12 +672,21 @@
   },
   {
    "id": "alexander_bernhardsson",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1998-09-08"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 6
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
    ],
-   "our_dob": "1998-08-09"
+   "dob_review": "corrected 1998-08-09 -> 1998-09-08; https://africa.espn.com/football/player/bio/_/id/301370/alexander-bernhardsson"
   },
   {
    "id": "alexander_dominguez",
@@ -1342,12 +1382,20 @@
   },
   {
    "id": "anouar_ait_el_hadj",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2002-04-20"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": 5
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm"
    ],
-   "our_dob": "2002-04-25"
+   "dob_review": "corrected 2002-04-25 -> 2002-04-20; https://www.footmercato.net/joueur/anouar-ait-el-hadj/"
   },
   {
    "id": "ansgar_knauff",
@@ -1514,7 +1562,8 @@
     "1996-06-17",
     "2008-03-05"
    ],
-   "our_dob": "2001-01-09"
+   "our_dob": "2001-01-09",
+   "dob_review": "namesake: the dataset has other players of this name; 2001-01-09 confirmed by UEFA and Wikipedia"
   },
   {
    "id": "antonio_palumbo",
@@ -1566,21 +1615,47 @@
   },
   {
    "id": "aral_simsir",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2002-06-19"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 6,
+    "assists": 11
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2003-01-17"
+   "dob_review": "corrected 2003-01-17 -> 2002-06-19; https://lex.dk/Aral_%C5%9Eim%C5%9Fir"
   },
   {
    "id": "archie_brown",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2002-05-28"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": 25,
+    "starts": null,
+    "minutes": null,
+    "goals": 3,
+    "assists": 2
+   },
+   "dataset": {
+    "apps": 25,
+    "starts": 16,
+    "minutes": 1535,
+    "goals": 3,
+    "assists": 3
+   },
+   "filled": [
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2002-05-12"
+   "dob_review": "corrected 2002-05-12 -> 2002-05-28; https://africa.espn.com/football/player/bio/_/id/320982/archie-brown"
   },
   {
    "id": "ardon_jashari",
@@ -1643,7 +1718,6 @@
    "filled": [
     "apps",
     "starts",
-    "contract_until",
     "height_cm",
     "market_value_eur_m",
     "preferred_foot"
@@ -1834,12 +1908,20 @@
   },
   {
    "id": "ayoub_el_kaabi",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1993-06-25"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 18,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm"
    ],
-   "our_dob": "1993-05-25"
+   "dob_review": "corrected 1993-05-25 -> 1993-06-25; https://www.espn.co.uk/football/player/bio/_/id/269562/ayoub-el-kaabi"
   },
   {
    "id": "ayoub_mouloua",
@@ -2162,7 +2244,8 @@
    "dataset_dobs": [
     "1998-08-28"
    ],
-   "our_dob": "2005-02-25"
+   "our_dob": "2005-02-25",
+   "dob_review": "namesake: the dataset has another player of this name; 2005-02-25 confirmed by UEFA and Wikipedia"
   },
   {
    "id": "bilal_ould_chikh",
@@ -2384,12 +2467,21 @@
   },
   {
    "id": "brian_barboza",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2008-05-14"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 3,
+    "starts": null,
+    "minutes": null,
+    "goals": 0,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2008-05-15"
+   "dob_review": "corrected 2008-05-15 -> 2008-05-14; https://www.fichajes.com/jugador/brian-javier-barboza-chamorra/"
   },
   {
    "id": "brian_brobbey",
@@ -2649,12 +2741,22 @@
   },
   {
    "id": "cavan_sullivan",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2009-09-28"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 4
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2009-09-01"
+   "dob_review": "corrected 2009-09-01 -> 2009-09-28; https://www.mlssoccer.com/players/cavan-sullivan/"
   },
   {
    "id": "cedric_don",
@@ -3079,12 +3181,20 @@
   },
   {
    "id": "craig_halkett",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1995-05-29"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 15,
+    "starts": null,
+    "minutes": 2535,
+    "goals": 4,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm"
    ],
-   "our_dob": "1995-04-08"
+   "dob_review": "corrected 1995-04-08 -> 1995-05-29; https://www.espn.co.uk/football/player/_/id/180078/craig-halkett"
   },
   {
    "id": "cristhoper_zambrano",
@@ -3201,12 +3311,20 @@
   },
   {
    "id": "damian_bobadilla",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2001-07-11"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm"
    ],
-   "our_dob": "2001-04-23"
+   "dob_review": "corrected 2001-04-23 -> 2001-07-11; https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-a/2026/836790"
   },
   {
    "id": "damian_pizarro",
@@ -3285,7 +3403,8 @@
    "dataset_dobs": [
     "2002-05-16"
    ],
-   "our_dob": "2002-03-16"
+   "our_dob": "2002-03-16",
+   "dob_review": "DISPUTED, unchanged: 2002-03-16 (FotMob, Soccerway, Fichajes, Pulzo) vs 2002-05-16 (Transfermarkt, Wikipedia, VAVEL); no club or league page found"
   },
   {
    "id": "daniel_birligea",
@@ -4005,12 +4124,29 @@
   },
   {
    "id": "el_hadji_malick_diouf",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2004-12-28"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": 32,
+    "starts": null,
+    "minutes": null,
+    "goals": 0,
+    "assists": 5
+   },
+   "dataset": {
+    "apps": 32,
+    "starts": 30,
+    "minutes": 2711,
+    "goals": 0,
+    "assists": 5
+   },
+   "filled": [
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2004-12-14"
+   "dob_review": "corrected 2004-12-14 -> 2004-12-28; https://www.11v11.com/players/el-hadji-malick-diouf-276767/"
   },
   {
    "id": "el_mehdi_al_harrar",
@@ -4681,7 +4817,8 @@
    "dataset_dobs": [
     "1997-07-13"
    ],
-   "our_dob": "1997-05-05"
+   "our_dob": "1997-05-05",
+   "dob_review": "DISPUTED, unchanged: 1997-05-05 (English Wikipedia, SoFIFA) vs 1997-07-13 (Transfermarkt, Foot Mercato) vs 1997-07-12 (Angers SCO club page)"
   },
   {
    "id": "federico_bonazzoli",
@@ -5080,12 +5217,32 @@
   },
   {
    "id": "franck_honorat",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1996-08-11"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": {
+    "apps": 28,
+    "starts": 24,
+    "minutes": 1988,
+    "goals": 2,
+    "assists": 6
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "goals",
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "1997-11-11"
+   "dob_review": "corrected 1997-11-11 -> 1996-08-11; https://www.fff.fr/equipe-nationale/joueur/9672-honorat-franck/fiche.html"
   },
   {
    "id": "franculino_dju",
@@ -5785,7 +5942,8 @@
     "2001-02-08",
     "2001-06-12"
    ],
-   "our_dob": "2005-06-15"
+   "our_dob": "2005-06-15",
+   "dob_review": "namesake: the dataset has other players of this name; 2005-06-15 confirmed by ESPN and FotMob"
   },
   {
    "id": "guilherme_madruga",
@@ -6957,12 +7115,32 @@
   },
   {
    "id": "jeremy_livolant",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1998-01-09"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": 13,
+    "starts": 13,
+    "minutes": null,
+    "goals": 3,
+    "assists": 3
+   },
+   "dataset": {
+    "apps": 33,
+    "starts": 32,
+    "minutes": 2780,
+    "goals": 3,
+    "assists": 8
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "1998-09-01"
+   "dob_review": "corrected 1998-09-01 -> 1998-01-09; https://en.wikipedia.org/wiki/J%C3%A9r%C3%A9my_Livolant"
   },
   {
    "id": "jeremy_rodriguez",
@@ -7512,12 +7690,31 @@
   },
   {
    "id": "jorge_de_frutos",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1997-02-20"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": {
+    "apps": 36,
+    "starts": 31,
+    "minutes": 2485,
+    "goals": 10,
+    "assists": 1
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "goals",
+    "minutes",
+    "starts",
+    "height_cm"
    ],
-   "our_dob": "1999-08-06"
+   "dob_review": "corrected 1999-08-06 -> 1997-02-20; https://www.laliga.com/en-US/player/de-frutos-1"
   },
   {
    "id": "jorgen_strand_larsen",
@@ -7537,12 +7734,31 @@
   },
   {
    "id": "jorthy_mokio",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2008-02-29"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": 26,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": null
+   },
+   "dataset": {
+    "apps": 26,
+    "starts": 13,
+    "minutes": 1323,
+    "goals": 2,
+    "assists": 2
+   },
+   "filled": [
+    "assists",
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2008-03-26"
+   "dob_review": "corrected 2008-03-26 -> 2008-02-29; https://www.uefa.com/uefaconferenceleague/clubs/players/250190193--jorthy-mokio/"
   },
   {
    "id": "jose_enamorado",
@@ -7848,12 +8064,29 @@
   },
   {
    "id": "justin_njinmah",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2000-11-15"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": 26,
+    "starts": null,
+    "minutes": null,
+    "goals": 5,
+    "assists": 0
+   },
+   "dataset": {
+    "apps": 33,
+    "starts": 22,
+    "minutes": 1955,
+    "goals": 5,
+    "assists": 0
+   },
+   "filled": [
+    "apps",
+    "minutes",
+    "starts",
+    "market_value_eur_m"
    ],
-   "our_dob": "2000-11-16"
+   "dob_review": "corrected 2000-11-16 -> 2000-11-15; https://datencenter.dfb.de/en/data-center/people/387015/player"
   },
   {
    "id": "kacper_kozlowski",
@@ -7907,12 +8140,28 @@
   },
   {
    "id": "kamaldeen_sulemana",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2002-02-15"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 1002,
+    "goals": 2,
+    "assists": 1
+   },
+   "dataset": {
+    "apps": 25,
+    "starts": 9,
+    "minutes": 1002,
+    "goals": 2,
+    "assists": 1
+   },
+   "filled": [
+    "apps",
+    "starts",
+    "height_cm"
    ],
-   "our_dob": "2002-03-15"
+   "dob_review": "corrected 2002-03-15 -> 2002-02-15; https://www.laliga.com/en-GB/player/kamaldeen-sulemana"
   },
   {
    "id": "kamiel_van_de_perre",
@@ -7934,12 +8183,34 @@
   },
   {
    "id": "kamory_doumbia",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2003-02-18"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": {
+    "apps": 24,
+    "starts": 22,
+    "minutes": 1766,
+    "goals": 5,
+    "assists": 4
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "goals",
+    "minutes",
+    "starts",
+    "contract_until",
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2003-01-01"
+   "dob_review": "corrected 2003-01-01 -> 2003-02-18; https://www.laliga.com/en-ES/player/kamory-doumbia"
   },
   {
    "id": "kaoru_mitoma",
@@ -8500,7 +8771,6 @@
    },
    "dataset": null,
    "filled": [
-    "contract_until",
     "market_value_eur_m",
     "preferred_foot"
    ]
@@ -8697,7 +8967,8 @@
    "dataset_dobs": [
     "1997-08-06"
    ],
-   "our_dob": "1997-06-08"
+   "our_dob": "1997-06-08",
+   "dob_review": "ours kept: 1997-06-08 is on the federation (AIFF) profile; the dataset shows 1997-08-06, a likely day/month swap"
   },
   {
    "id": "lameck_banda",
@@ -8905,12 +9176,22 @@
   },
   {
    "id": "lee_seungwon_gangwon",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2003-03-06"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 32,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 6
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2003-01-01"
+   "dob_review": "corrected 2003-01-01 -> 2003-03-06; https://en.wikipedia.org/wiki/Lee_Seung-won_(footballer)"
   },
   {
    "id": "lennon_miller",
@@ -9516,21 +9797,48 @@
   },
   {
    "id": "ludovic_blas",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1997-12-31"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 1541,
+    "goals": 5,
+    "assists": 4
+   },
+   "dataset": {
+    "apps": 32,
+    "starts": 15,
+    "minutes": 1542,
+    "goals": 5,
+    "assists": 4
+   },
+   "filled": [
+    "apps",
+    "starts",
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "1999-11-24"
+   "dob_review": "corrected 1999-11-24 -> 1997-12-31; https://www.fff.fr/equipe-nationale/joueur/9368-blas-ludovic/fiche.html"
   },
   {
    "id": "luighi",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2006-04-30"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 8,
+    "starts": 2,
+    "minutes": null,
+    "goals": 1,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2006-02-12"
+   "dob_review": "corrected 2006-02-12 -> 2006-04-30; https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-c/2025/691624"
   },
   {
    "id": "luis_gamboa",
@@ -9788,12 +10096,20 @@
   },
   {
    "id": "mamadou_sarr",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2005-08-29"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 1305,
+    "goals": 0,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "market_value_eur_m"
    ],
-   "our_dob": "2005-08-23"
+   "dob_review": "corrected 2005-08-23 -> 2005-08-29; https://www.chelseafc.com/en/news/article/everything-you-need-to-know-about-mamadou-sarr"
   },
   {
    "id": "mamour_ndiaye",
@@ -10158,12 +10474,28 @@
   },
   {
    "id": "mateo_pellegrino",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2001-10-22"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": 34,
+    "starts": null,
+    "minutes": null,
+    "goals": 9,
+    "assists": 1
+   },
+   "dataset": {
+    "apps": 37,
+    "starts": 34,
+    "minutes": 2994,
+    "goals": 9,
+    "assists": 1
+   },
+   "filled": [
+    "apps",
+    "minutes",
+    "starts"
    ],
-   "our_dob": "2001-11-25"
+   "dob_review": "corrected 2001-11-25 -> 2001-10-22; https://www.fotmob.com/players/1224237"
   },
   {
    "id": "mateo_silvetti",
@@ -10265,12 +10597,33 @@
   },
   {
    "id": "mathias_de_amorim",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2004-12-10"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 347,
+    "goals": 0,
+    "assists": 0
+   },
+   "dataset": {
+    "apps": 30,
+    "starts": 30,
+    "minutes": 2470,
+    "goals": 4,
+    "assists": 2
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "goals",
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2004-10-12"
+   "dob_review": "corrected 2004-10-12 -> 2004-12-10; https://africa.espn.com/football/player/stats/_/id/368008/mathias-de-amorim"
   },
   {
    "id": "mathis_lambourde",
@@ -10461,12 +10814,29 @@
   },
   {
    "id": "mauro_arambarri",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1995-09-30"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": 29,
+    "starts": null,
+    "minutes": null,
+    "goals": 6,
+    "assists": 2
+   },
+   "dataset": {
+    "apps": 37,
+    "starts": 37,
+    "minutes": 3255,
+    "goals": 6,
+    "assists": 2
+   },
+   "filled": [
+    "apps",
+    "minutes",
+    "starts",
+    "height_cm"
    ],
-   "our_dob": "1995-12-30"
+   "dob_review": "corrected 1995-12-30 -> 1995-09-30; https://en.wikipedia.org/wiki/Mauro_Arambarri"
   },
   {
    "id": "max_rosenfelder",
@@ -10775,12 +11145,20 @@
   },
   {
    "id": "milton_delgado",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2005-06-16"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 64,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 2
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm"
    ],
-   "our_dob": "2005-07-03"
+   "dob_review": "corrected 2005-07-03 -> 2005-06-16; https://canchallena.lanacion.com.ar/jugador/milton-delgado-dph9lbxfnbh8g0nzc5olblzis/"
   },
   {
    "id": "milton_karisa",
@@ -11673,12 +12051,21 @@
   },
   {
    "id": "nikita_iosifov",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2001-04-11"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 25,
+    "starts": null,
+    "minutes": null,
+    "goals": 7,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
    ],
-   "our_dob": "2001-01-04"
+   "dob_review": "corrected 2001-01-04 -> 2001-04-11; https://africa.espn.com/football/player/bio/_/id/304369/nikita-iosifov"
   },
   {
    "id": "niklas_jensen_wassberg",
@@ -11796,12 +12183,31 @@
   },
   {
    "id": "nnamdi_collins",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2004-01-10"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": {
+    "apps": 23,
+    "starts": 16,
+    "minutes": 1498,
+    "goals": 1,
+    "assists": 2
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "goals",
+    "minutes",
+    "starts",
+    "market_value_eur_m"
    ],
-   "our_dob": "2004-01-16"
+   "dob_review": "corrected 2004-01-16 -> 2004-01-10; https://datencenter.dfb.de/en/data-center/people/384586/player"
   },
   {
    "id": "noah_atubolu",
@@ -13084,12 +13490,21 @@
   },
   {
    "id": "rayane_bounida",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2006-03-03"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 20,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": 5
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2006-03-20"
+   "dob_review": "corrected 2006-03-20 -> 2006-03-03; https://en.wikipedia.org/wiki/Rayane_Bounida"
   },
   {
    "id": "rayane_mahrouz",
@@ -13130,12 +13545,29 @@
   },
   {
    "id": "reinildo_mandava",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1994-01-21"
+   "status": "replace",
+   "match": "name+dob",
+   "ours": {
+    "apps": 18,
+    "starts": null,
+    "minutes": 1969,
+    "goals": 0,
+    "assists": 1
+   },
+   "dataset": {
+    "apps": 25,
+    "starts": 23,
+    "minutes": 1969,
+    "goals": 0,
+    "assists": 2
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "starts",
+    "height_cm"
    ],
-   "our_dob": "1993-11-21"
+   "dob_review": "corrected 1993-11-21 -> 1994-01-21; https://www.laliga.com/en-ES/player/reinildo"
   },
   {
    "id": "reiss_nelson",
@@ -13392,7 +13824,6 @@
    },
    "dataset": null,
    "filled": [
-    "contract_until",
     "height_cm",
     "market_value_eur_m",
     "preferred_foot"
@@ -13530,12 +13961,20 @@
   },
   {
    "id": "romain_del_castillo",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "1996-03-29"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": 2643,
+    "goals": 9,
+    "assists": 3
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm"
    ],
-   "our_dob": "1996-03-01"
+   "dob_review": "corrected 1996-03-01 -> 1996-03-29; https://www.fff.fr/equipe-nationale/joueur/8842-del-castillo-romain/fiche.html"
   },
   {
    "id": "ronaldo_dejesus",
@@ -13600,13 +14039,21 @@
   },
   {
    "id": "ruan_pablo_bahia",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2003-02-01",
-    "2008-07-23"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 3,
+    "starts": 0,
+    "minutes": null,
+    "goals": 0,
+    "assists": 0
+   },
+   "dataset": null,
+   "filled": [
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2008-07-22"
+   "dob_review": "corrected 2008-07-22 -> 2008-07-23; https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-a/2025/711273"
   },
   {
    "id": "rudi_molotnikov",
@@ -13953,12 +14400,22 @@
   },
   {
    "id": "seedy_jatta",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2003-03-18"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": 4,
+    "assists": 2
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2003-08-22"
+   "dob_review": "corrected 2003-08-22 -> 2003-03-18; https://www.uefa.com/uefachampionsleague/clubs/players/250129175--seedy-jatta/"
   },
   {
    "id": "semih_kilicsoy",
@@ -14195,12 +14652,21 @@
   },
   {
    "id": "son_jeongbeom",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2007-09-28"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2007-01-01"
+   "dob_review": "corrected 2007-01-01 -> 2007-09-28; https://www.kleague.com/record/playerDetail.do?playerId=20260049"
   },
   {
    "id": "sota_nakamura",
@@ -14385,12 +14851,21 @@
   },
   {
    "id": "stylianos_vrontis",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2004-11-05"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": null,
+   "filled": [
+    "height_cm",
+    "preferred_foot"
    ],
-   "our_dob": "2004-11-04"
+   "dob_review": "corrected 2004-11-04 -> 2004-11-05; https://www.uefa.com/uefaeuropaconferenceleague/clubs/players/250153473--stilianos-vrontis/"
   },
   {
    "id": "suhail_al_noobi",
@@ -14884,12 +15359,21 @@
   },
   {
    "id": "troy_parrott",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2002-02-04"
+   "status": "no complete league line",
+   "match": "name+dob",
+   "ours": {
+    "apps": 48,
+    "starts": null,
+    "minutes": null,
+    "goals": 15,
+    "assists": 12
+   },
+   "dataset": null,
+   "filled": [
+    "market_value_eur_m",
+    "preferred_foot"
    ],
-   "our_dob": "2002-04-02"
+   "dob_review": "corrected 2002-04-02 -> 2002-02-04; https://en.wikipedia.org/wiki/Troy_Parrott"
   },
   {
    "id": "tunde_akinsola",
@@ -15567,12 +16051,32 @@
   },
   {
    "id": "wouter_goes",
-   "status": "unmatched",
-   "match": "dob mismatch",
-   "dataset_dobs": [
-    "2004-06-10"
+   "status": "fill",
+   "match": "name+dob",
+   "ours": {
+    "apps": null,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null
+   },
+   "dataset": {
+    "apps": 33,
+    "starts": 32,
+    "minutes": 2751,
+    "goals": 1,
+    "assists": 0
+   },
+   "filled": [
+    "apps",
+    "assists",
+    "goals",
+    "minutes",
+    "starts",
+    "height_cm",
+    "market_value_eur_m"
    ],
-   "our_dob": "2004-03-26"
+   "dob_review": "corrected 2004-03-26 -> 2004-06-10; https://www.livesoccertv.com/player/w-goes/530137/"
   },
   {
    "id": "yadaly_diaby",

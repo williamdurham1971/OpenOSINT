@@ -2,7 +2,7 @@
   "player_id": "seedy_jatta",
   "name": "Seedy Jatta",
   "age": 23,
-  "date_of_birth": "2003-08-22",
+  "date_of_birth": "2003-03-18",
   "nationality": [
     "NOR"
   ],
@@ -10,12 +10,12 @@
   "secondary_positions": [
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "SK Sturm Graz",
   "current_club_league": "Austrian Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,14 @@
   "sources": [
     "https://www.fotmob.com/players/1233202/seedy-jatta",
     "https://en.wikipedia.org/wiki/Seedy_Jatta",
-    "https://ke.soccerway.com/player/jatta-seedy/Kdjbh61l"
+    "https://ke.soccerway.com/player/jatta-seedy/Kdjbh61l",
+    "https://www.uefa.com/uefachampionsleague/clubs/players/250129175--seedy-jatta/",
+    "https://www.transfermarkt.co.uk/seedy-jatta/profil/spieler/661206",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 Austrian Bundesliga: 4 goals, 2 assists (FotMob snippet); apps null. Contract not retrieved. FotMob 'transfer value' EUR 1.2m is not Transfermarkt -> null. Not re-verified at Sturm after summer 2026. DOB from general knowledge. Fee is researcher's estimate."
+    "notes": "2025/26 Austrian Bundesliga: 4 goals, 2 assists (FotMob snippet); apps null. Contract not retrieved. FotMob 'transfer value' EUR 1.2m is not Transfermarkt -> null. Not re-verified at Sturm after summer 2026. DOB from general knowledge. Fee is researcher's estimate. CORRECTED 2026-12-24: date_of_birth 2003-08-22 -> 2003-03-18 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

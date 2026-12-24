@@ -2,12 +2,14 @@
   "player_id": "craig_halkett",
   "name": "Craig Halkett",
   "age": 31,
-  "date_of_birth": "1995-04-08",
-  "nationality": ["SCO"],
+  "date_of_birth": "1995-05-29",
+  "nationality": [
+    "SCO"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "Heart of Midlothian",
   "current_club_league": "Scottish Premiership",
   "contract_until": 2028,
@@ -35,21 +37,42 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["experienced center-back", "club captain", "set-piece goal threat"],
+    "tags": [
+      "experienced center-back",
+      "club captain",
+      "set-piece goal threat"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": 4, "coachability": null, "resilience": null, "discipline": null, "notes": "Appointed club captain by manager Wouter Vrancken ahead of 2026/27, replacing Lawrence Shankland who left."},
+  "mental_profile": {
+    "leadership": 4,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": "Appointed club captain by manager Wouter Vrancken ahead of 2026/27, replacing Lawrence Shankland who left."
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["en"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
+  "off_pitch": {
+    "languages": [
+      "en"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
   "sources": [
     "https://www.heartsstandard.co.uk/news/25723855.hearts-announce-new-contract-key-first-team-star/",
     "https://www.fotmob.com/en-GB/players/522130/craig-halkett",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Heart_of_Midlothian_F.C._season"
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Heart_of_Midlothian_F.C._season",
+    "https://www.espn.co.uk/football/player/_/id/180078/craig-halkett",
+    "https://www.transfermarkt.co.uk/craig-halkett/profil/spieler/253817",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Extended contract to 2028 announced 25 Dec 2025 (was set to enter final 6 months). Market value ~GBP 425k (~EUR 0.5m) per Transfermarkt via heartsstandard, date of valuation unclear. Apps/minutes/goals figure (15 apps, 4 goals, 2535 minutes) as reported around the Dec 2025 announcement, may not cover full season. estimated_fee_eur_m is a researcher estimate given age/value."
+    "notes": "Extended contract to 2028 announced 25 Dec 2025 (was set to enter final 6 months). Market value ~GBP 425k (~EUR 0.5m) per Transfermarkt via heartsstandard, date of valuation unclear. Apps/minutes/goals figure (15 apps, 4 goals, 2535 minutes) as reported around the Dec 2025 announcement, may not cover full season. estimated_fee_eur_m is a researcher estimate given age/value. CORRECTED 2026-12-24: date_of_birth 1995-04-08 -> 1995-05-29 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

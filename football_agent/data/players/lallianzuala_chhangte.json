@@ -3,9 +3,14 @@
   "name": "Lallianzuala Chhangte",
   "age": 29,
   "date_of_birth": "1997-06-08",
-  "nationality": ["IND"],
+  "nationality": [
+    "IND"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW", "ST"],
+  "secondary_positions": [
+    "LW",
+    "ST"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Mohun Bagan Super Giant",
@@ -53,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "hi"],
+    "languages": [
+      "en",
+      "hi"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "High-profile domestic ISL name; his move was covered as one of the marquee transfers of the 2026/27 Indian Super League transfer window across multiple Indian football outlets (Khel Now, MBFT, Sportscape).",
@@ -66,11 +74,12 @@
     "https://en.wikipedia.org/wiki/Lallianzuala_Chhangte",
     "https://khelnow.com/football/indian-football-isl-26-27-mohun-bagan-sg-sign-lallianzuala-chhangte",
     "https://www.mbft.in/2026/08/chhangte-joins-mb.html",
-    "https://www.sportscapemagazine.com/blog/lallianzuala-chhangte-mohun-bagan-transfer-mumbai-city-fc-isl"
+    "https://www.sportscapemagazine.com/blog/lallianzuala-chhangte-mohun-bagan-transfer-mumbai-city-fc-isl",
+    "https://www.the-aiff.com/players/profile/41386"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 8 June 1997, Indian winger, 55 India caps/9 goals) and the August 2026 free transfer from Mumbai City FC (as captain, with a year left on contract) to Mohun Bagan Super Giant on a 3-year deal worth at least INR 6.2 crore are corroborated across Wikipedia and multiple Indian football outlets. estimated_fee_eur_m set to 0 because sources describe this specifically as a free transfer (Mumbai City let him go despite contract time remaining); the INR 6.2 crore figure is his reported total contract value, not a transfer fee, so it is not entered as a fee. Detailed 2025/26 statistical output and market value were not found in available snippets. At 29 he exceeds the assignment's 18-27 target band but is included as the ISL's marquee 2026/27 domestic transfer story."
+    "notes": "Bio (DOB 8 June 1997, Indian winger, 55 India caps/9 goals) and the August 2026 free transfer from Mumbai City FC (as captain, with a year left on contract) to Mohun Bagan Super Giant on a 3-year deal worth at least INR 6.2 crore are corroborated across Wikipedia and multiple Indian football outlets. estimated_fee_eur_m set to 0 because sources describe this specifically as a free transfer (Mumbai City let him go despite contract time remaining); the INR 6.2 crore figure is his reported total contract value, not a transfer fee, so it is not entered as a fee. Detailed 2025/26 statistical output and market value were not found in available snippets. At 29 he exceeds the assignment's 18-27 target band but is included as the ISL's marquee 2026/27 domestic transfer story. DOB REVIEW 2026-12-24: ours kept: 1997-06-08 is on the federation (AIFF) profile; the dataset shows 1997-08-06, a likely day/month swap."
   }
 }

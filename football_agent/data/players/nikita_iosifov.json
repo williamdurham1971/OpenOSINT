@@ -2,12 +2,16 @@
   "player_id": "nikita_iosifov",
   "name": "Nikita Iosifov",
   "age": 25,
-  "date_of_birth": "2001-01-04",
-  "nationality": ["RUS"],
+  "date_of_birth": "2001-04-11",
+  "nationality": [
+    "RUS"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "NK Celje",
   "current_club_league": "Slovenian PrvaLiga",
   "contract_until": 2026,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ru"],
+    "languages": [
+      "ru"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,14 @@
   "sources": [
     "https://www.fotmob.com/players/1103823/nikita-iosifov",
     "https://www.premierleague.com/en/players/465168/nikita-iosifov/overview",
-    "https://www.espn.com/soccer/player/_/id/304369/nikita-iosifov"
+    "https://www.espn.com/soccer/player/_/id/304369/nikita-iosifov",
+    "https://africa.espn.com/football/player/bio/_/id/304369/nikita-iosifov",
+    "https://www.transfermarkt.co.uk/nikita-iosifov/profil/spieler/614464",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, contract expiry (30 June 2026) and market value (conflicting snippets of EUR 772k vs EUR 1.2m -- higher figure recorded) from FotMob/Soccerbase-derived snippets via WebSearch. 2025/26 domestic stats (25 apps, 7 goals) and European stats (2 goals in 12 apps, Conference/Europa League combined) from a Premier League-profile-derived snippet. Confirmed NK Celje won the 2025/26 PrvaLiga title and are now in UEFA Champions League 2026/27. Height, preferred foot, fee and wage not found -> null. Contract expiring June 2026 makes him a near-term free agent -- flagged as 'contract running down'."
+    "notes": "DOB, nationality, contract expiry (30 June 2026) and market value (conflicting snippets of EUR 772k vs EUR 1.2m -- higher figure recorded) from FotMob/Soccerbase-derived snippets via WebSearch. 2025/26 domestic stats (25 apps, 7 goals) and European stats (2 goals in 12 apps, Conference/Europa League combined) from a Premier League-profile-derived snippet. Confirmed NK Celje won the 2025/26 PrvaLiga title and are now in UEFA Champions League 2026/27. Height, preferred foot, fee and wage not found -> null. Contract expiring June 2026 makes him a near-term free agent -- flagged as 'contract running down'. CORRECTED 2026-12-24: date_of_birth 2001-01-04 -> 2001-04-11 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

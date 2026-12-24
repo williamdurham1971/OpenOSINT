@@ -2,7 +2,7 @@
   "player_id": "mateo_pellegrino",
   "name": "Mateo Pellegrino",
   "age": 24,
-  "date_of_birth": "2001-11-25",
+  "date_of_birth": "2001-10-22",
   "nationality": [
     "ARG",
     "ITA"
@@ -22,9 +22,9 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 34,
-    "starts": null,
-    "minutes": null,
+    "apps": 37,
+    "starts": 34,
+    "minutes": 2994,
     "goals": 9,
     "assists": 1,
     "xg": null,
@@ -72,11 +72,14 @@
     "https://www.sportbusy.com/players/soccer/312757/",
     "https://tribuna.com/en/persons/mateo-pellegrino-casalanguila/stat/2025-2026/",
     "https://www.fotmob.com/players/1224237/mateo-pellegrino",
-    "https://us.soccerway.com/player/pellegrino-mateo/x8In9H8M"
+    "https://us.soccerway.com/player/pellegrino-mateo/x8In9H8M",
+    "https://www.fotmob.com/players/1224237",
+    "https://www.transfermarkt.co.uk/mateo-pellegrino/profil/spieler/856530",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Renewed with Parma to 30 Jun 2029 (snippet). 2025/26 Serie A: 34 apps, 9 goals, 1 assist (SportBusy/Tribuna). Transfermarkt value EUR 10.00m cited (date not shown; other platforms EUR 9.5-14m). Milan interest is a TransferFeed rumour only. estimated_fee researcher's estimate."
+    "notes": "Renewed with Parma to 30 Jun 2029 (snippet). 2025/26 Serie A: 34 apps, 9 goals, 1 assist (SportBusy/Tribuna). Transfermarkt value EUR 10.00m cited (date not shown; other platforms EUR 9.5-14m). Milan interest is a TransferFeed rumour only. estimated_fee researcher's estimate. CORRECTED 2026-12-24: date_of_birth 2001-11-25 -> 2001-10-22 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"apps\": 34}."
   }
 }

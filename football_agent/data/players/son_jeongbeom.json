@@ -2,16 +2,20 @@
   "player_id": "son_jeongbeom",
   "name": "Son Jeong-beom",
   "age": 18,
-  "date_of_birth": "2007-01-01",
-  "nationality": ["KOR"],
+  "date_of_birth": "2007-09-28",
+  "nationality": [
+    "KOR"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 184,
   "current_club": "FC Seoul",
   "current_club_league": "K League 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.3,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ko"],
+    "languages": [
+      "ko"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,14 @@
   },
   "sources": [
     "https://www.koreajoongangdaily.com/sports/theres-a-new-son-on-the-rise-fc-seouls-star-rookie-has-sights-set-on-goals-and-glory/12714245",
-    "http://www.kleagueunited.com/2026/07/2026-k-league-1-round-16-preview.html"
+    "http://www.kleagueunited.com/2026/07/2026-k-league-1-round-16-preview.html",
+    "https://www.kleague.com/record/playerDetail.do?playerId=20260049",
+    "https://www.transfermarkt.co.uk/jeong-beom-son/profil/spieler/1154996",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Identity and profile (2007-born FC Seoul academy graduate, midfielder, breakout 2026 rookie, part of a league-leading FC Seoul side) sourced to a Korea JoongAng Daily feature and K League United round preview. Exact date of birth was not found - year 2007 is confirmed by the 'academy graduate born 2007' description in the source, so date_of_birth is approximated as 2007-01-01 (year only verified) and age is estimated; this should be corrected if a precise DOB is later found. No statistical, market-value, or transfer-preference data located; included as an early-stage scouting lead on the strength of the dedicated feature piece rather than statistical verification."
+    "notes": "Identity and profile (2007-born FC Seoul academy graduate, midfielder, breakout 2026 rookie, part of a league-leading FC Seoul side) sourced to a Korea JoongAng Daily feature and K League United round preview. Exact date of birth was not found - year 2007 is confirmed by the 'academy graduate born 2007' description in the source, so date_of_birth is approximated as 2007-01-01 (year only verified) and age is estimated; this should be corrected if a precise DOB is later found. No statistical, market-value, or transfer-preference data located; included as an early-stage scouting lead on the strength of the dedicated feature piece rather than statistical verification. CORRECTED 2026-12-24: date_of_birth 2007-01-01 -> 2007-09-28 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

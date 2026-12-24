@@ -114,10 +114,10 @@ Profile: young RB to succeed Carvajal
 Why: Carvajal 34 after serious knee injury; Valverde used as cover  
 Budget: €30m · wage ceiling €5m net
 
-- **Arnau Martínez** — 75.3/100 (good match, confidence medium)
-  - Arnau Martínez → Real Madrid at RB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Kevin Amaro** — 75.3/100 (good match, confidence medium)
   - Kevin Amaro → Real Madrid at RB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
+- **Arnau Martínez** — 74.6/100 (good match, confidence medium)
+  - Arnau Martínez → Real Madrid at RB: good match (74.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mattia Zanotti** — 73.2/100 (good match, confidence medium)
   - Mattia Zanotti → Real Madrid at RB: good match (73.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 

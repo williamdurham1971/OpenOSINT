@@ -2,16 +2,20 @@
   "player_id": "brian_barboza",
   "name": "Brian Barboza",
   "age": 18,
-  "date_of_birth": "2008-05-15",
-  "nationality": ["URU"],
+  "date_of_birth": "2008-05-14",
+  "nationality": [
+    "URU"
+  ],
   "position": "RB",
-  "secondary_positions": ["CB"],
+  "secondary_positions": [
+    "CB"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "CA Peñarol",
   "current_club_league": "Uruguayan Primera División",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.125,
   "estimated_fee_eur_m": 3.7,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,14 @@
     "https://www.tvazteca.com/aztecadeportes/toluca-ficha-uruguayo-brian-barboza-4-millones-dolares-liga-mx",
     "https://es.wikipedia.org/wiki/Brian_Barboza",
     "https://www.record.com.mx/historia/toluca-apunta-a-fichar-a-joven-promesa-uruguaya-de-penarol-2026081619051550581",
-    "https://www.supremacia.uy/jugador/brian-barboza-JUG83"
+    "https://www.supremacia.uy/jugador/brian-barboza-JUG83",
+    "https://www.fichajes.com/jugador/brian-javier-barboza-chamorra/",
+    "https://www.transfermarkt.co.uk/brian-barboza/profil/spieler/1339498",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Already agreed to move to Toluca (Liga MX) for USD ~4m per multiple Mexican outlets, effective once he remains at Peñarol until end of 2026 -> included as a real, well-documented transfer story even though his next destination is Liga MX, not Europe; 'estimated_fee_eur_m' is a rough EUR conversion of the reported USD 4m and should be treated as approximate. Position genuinely disputed between sources (RB vs CB) -> both flagged; contract_until set to 2026 reflecting the agreed departure point, not necessarily his original Peñarol contract length. Height, market value, wage not found -> null."
+    "notes": "Already agreed to move to Toluca (Liga MX) for USD ~4m per multiple Mexican outlets, effective once he remains at Peñarol until end of 2026 -> included as a real, well-documented transfer story even though his next destination is Liga MX, not Europe; 'estimated_fee_eur_m' is a rough EUR conversion of the reported USD 4m and should be treated as approximate. Position genuinely disputed between sources (RB vs CB) -> both flagged; contract_until set to 2026 reflecting the agreed departure point, not necessarily his original Peñarol contract length. Height, market value, wage not found -> null. CORRECTED 2026-12-24: date_of_birth 2008-05-15 -> 2008-05-14 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

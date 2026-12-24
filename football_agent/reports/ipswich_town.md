@@ -107,10 +107,10 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Fikayo Tomori** — 82.6/100 (strong match, confidence medium)
   - Fikayo Tomori → Ipswich at RB: strong match (82.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Arnau Martínez** — 79.8/100 (strong match, confidence medium)
-  - Arnau Martínez → Ipswich at RB: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
 - **Mattia Zanotti** — 78.2/100 (strong match, confidence medium)
   - Mattia Zanotti → Ipswich at RB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Arnau Martínez** — 77.5/100 (good match, confidence medium)
+  - Arnau Martínez → Ipswich at RB: good match (77.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
 
 ### LB — medium priority
 Profile: left-back able to compete with or cover Leif Davis  

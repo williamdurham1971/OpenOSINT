@@ -14,7 +14,7 @@
   "height_cm": 174,
   "current_club": "AFC Ajax",
   "current_club_league": "Eredivisie",
-  "contract_until": 2027,
+  "contract_until": null,
   "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -79,6 +79,6 @@
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "As of Nov 2025 he had 6 Eredivisie apps and 2 Champions League apps for 2025/26 (0 goals/0 assists); more recent 2025/26 season totals (apps/minutes) not found in available snippets -> null. Career total to date (48 apps, 3 goals for Ajax 2023-2026) is sourced but not season-specific. Height/foot from partial matches -> height only tentatively confirmed (1.74m per one source); preferred foot not found. No public statements located on happiness or transfer preference. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-28)."
+    "notes": "As of Nov 2025 he had 6 Eredivisie apps and 2 Champions League apps for 2025/26 (0 goals/0 assists); more recent 2025/26 season totals (apps/minutes) not found in available snippets -> null. Career total to date (48 apps, 3 goals for Ajax 2023-2026) is sourced but not season-specific. Height/foot from partial matches -> height only tentatively confirmed (1.74m per one source); preferred foot not found. No public statements located on happiness or transfer preference. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-28). REVERTED 2026-12-24: contract_until 2027 from the snapshot set back to null; another club's dossier lists this player (open conflict), so the old club's contract may no longer apply."
   }
 }

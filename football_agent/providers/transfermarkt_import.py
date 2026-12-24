@@ -57,9 +57,11 @@ def _write(path: Path, rec: dict[str, Any]) -> None:
     path.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def update_player(p: dict[str, Any], prov: TransfermarktOpenProvider) -> dict[str, Any]:
+def update_player(p: dict[str, Any], prov: TransfermarktOpenProvider,
+                  moved: frozenset[str] = frozenset()) -> dict[str, Any]:
     """Mutate ``p`` in place and return what happened. ``as_of`` is NOT bumped: the snapshot is
-    older than most files, so it must not make a file look fresher than it is."""
+    older than most files, so it must not make a file look fresher than it is. ``moved`` holds
+    players another club's dossier claims: their snapshot contract may be obsolete, so skip it."""
     out: dict[str, Any] = {"id": p["player_id"], "status": "unmatched"}
     row, how = prov.find_player(p["name"], p.get("date_of_birth"), [p.get("current_club")])
     out["match"] = how
@@ -97,7 +99,7 @@ def update_player(p: dict[str, Any], prov: TransfermarktOpenProvider) -> dict[st
     if p.get("market_value_eur_m") is None and mv and mv[1] >= "2025-12":
         top["market_value_eur_m"] = mv[0]
     end = (row["contract_expiration_date"] or "")[:4]
-    if (p.get("contract_until") is None and end > "2026"
+    if (p.get("contract_until") is None and end > "2026" and p["player_id"] not in moved
             and club_match(p.get("current_club"), row["current_club_name"])):
         top["contract_until"] = int(end)
     p.update(top)
@@ -161,16 +163,24 @@ def update_transfer(rec: dict[str, Any], prov: TransfermarktOpenProvider) -> dic
     return out
 
 
+def _claimed_elsewhere(data: Path) -> frozenset[str]:
+    path = data / "conflicts.json"
+    if not path.exists():
+        return frozenset()
+    return frozenset(c["player_id"] for c in json.loads(path.read_text(encoding="utf-8"))["conflicts"]
+                     if c["status"] == "open" and "listed in" in str(c["dossier_says"]))
+
+
 def run(kind: str, prov: TransfermarktOpenProvider, *, apply: bool = False,
         data: Path = DATA) -> dict[str, Any]:
     folder = data / ("players" if kind == "players" else "backtest/transfers")
-    fn = update_player if kind == "players" else update_transfer
+    moved = _claimed_elsewhere(data)
     rows, changed = [], 0
     for path in sorted(folder.glob("*.json")):
         rec = json.loads(path.read_text(encoding="utf-8"))
         if rec.get("demo") or DATASET_URL in (rec.get("sources") or []):
             continue  # already imported: running twice changes nothing
-        res = fn(rec, prov)
+        res = update_player(rec, prov, moved) if kind == "players" else update_transfer(rec, prov)
         rows.append(res)
         if res.get("filled"):
             changed += 1

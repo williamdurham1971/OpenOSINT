@@ -5,7 +5,9 @@
   "date_of_birth": "2005-02-25",
   "nationality": null,
   "position": "LB",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "SC Freiburg",
@@ -64,11 +66,12 @@
   "sources": [
     "https://www.bundesliga.com/en/player/berkay-yilmaz",
     "https://www.playmakerstats.com/player/berkay-yilmaz/954086",
-    "https://www.getfootballnewsgermany.com/2026/bundesliga-freiburg-preview-26/"
+    "https://www.getfootballnewsgermany.com/2026/bundesliga-freiburg-preview-26/",
+    "https://www.uefa.com/uefaconferenceleague/clubs/players/250171056--berkay-yilmaz/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB from Bundesliga.com/search snippet. Nationality not confirmed in snippets (name suggests Turkish/German heritage but not stated) -> left null. Loan at Nürnberg (2. Bundesliga) confirmed through 30 June 2026, 25 apps figure from snippet though goals/assists not specified. Contract length at Freiburg, market value, height, foot not found."
+    "notes": "DOB from Bundesliga.com/search snippet. Nationality not confirmed in snippets (name suggests Turkish/German heritage but not stated) -> left null. Loan at Nürnberg (2. Bundesliga) confirmed through 30 June 2026, 25 apps figure from snippet though goals/assists not specified. Contract length at Freiburg, market value, height, foot not found. DOB REVIEW 2026-12-24: namesake: the dataset has another player of this name; 2005-02-25 confirmed by UEFA and Wikipedia."
   }
 }

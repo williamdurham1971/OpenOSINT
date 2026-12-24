@@ -119,12 +119,12 @@ Budget: €40m · wage ceiling €5m net
 - **Hugo Bueno** — 80.8/100 (strong match, confidence medium)
   - Hugo Bueno → Liverpool at LB: strong match (80.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
+- **El Hadji Malick Diouf** — 79.5/100 (strong match, confidence medium)
+  - El Hadji Malick Diouf → Liverpool at LB: strong match (79.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
+  - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
 - **Arsène Kouassi** — 78.3/100 (strong match, confidence medium)
   - Arsène Kouassi → Liverpool at LB: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
-- **Lewis Hall** — 77.7/100 (good match, confidence medium)
-  - Lewis Hall → Liverpool at LB: good match (77.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
   - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
 
 ### GK — medium priority

@@ -1,17 +1,21 @@
 {
   "player_id": "jeremy_livolant",
   "name": "Jérémy Livolant",
-  "age": 27,
-  "date_of_birth": "1998-09-01",
-  "nationality": ["FRA"],
+  "age": 28,
+  "date_of_birth": "1998-01-09",
+  "nationality": [
+    "FRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "Casa Pia AC",
   "current_club_league": "Liga Portugal",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +23,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": 13,
-    "starts": 13,
-    "minutes": null,
+    "apps": 33,
+    "starts": 32,
+    "minutes": 2780,
     "goals": 3,
-    "assists": 3,
+    "assists": 8,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +39,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["forward with goal-and-assist contribution", "French journeyman forward established in Liga Portugal"],
+    "tags": [
+      "forward with goal-and-assist contribution",
+      "French journeyman forward established in Liga Portugal"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "pt"],
+    "languages": [
+      "fr",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +66,14 @@
   },
   "sources": [
     "https://gh.soccerway.com/player/livolant-jeremy/t8ElRy3n",
-    "https://africa.espn.com/football/player/_/id/231196/jeremy-livolant"
+    "https://africa.espn.com/football/player/_/id/231196/jeremy-livolant",
+    "https://en.wikipedia.org/wiki/J%C3%A9r%C3%A9my_Livolant",
+    "https://www.transfermarkt.co.uk/jeremy-livolant/profil/spieler/324806",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age 27, above the 19-26 priority band, included as a modest depth/value option: 13 starts, 3 goals, 3 assists in 2025/26 with contract to 30 June 2027. Market value not retrieved -> null; estimated_fee_eur_m is a rough researcher estimate for a mid-table Liga Portugal forward, not sourced."
+    "notes": "Age 27, above the 19-26 priority band, included as a modest depth/value option: 13 starts, 3 goals, 3 assists in 2025/26 with contract to 30 June 2027. Market value not retrieved -> null; estimated_fee_eur_m is a rough researcher estimate for a mid-table Liga Portugal forward, not sourced. CORRECTED 2026-12-24: date_of_birth 1998-09-01 -> 1998-01-09 (Transfermarkt and an independent source agree; neither supports the old value); age 27 -> 28 as of 2026-09-09. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 13, \"starts\": 13, \"assists\": 3}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

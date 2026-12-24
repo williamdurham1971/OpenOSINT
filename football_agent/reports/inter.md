@@ -97,13 +97,13 @@ Profile: box-to-box No.8 with running power, 21-26
 Why: Mkhitaryan 37, Zielinski 32; Sucic/Diouf are the only young options  
 Budget: €30m · wage ceiling €3.5m net
 
+- **Kamory Doumbia** — 79.0/100 (strong match, confidence medium)
+  - Kamory Doumbia → Inter at CM: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 - **Kacper Kozłowski** — 78.8/100 (strong match, confidence medium)
   - Kacper Kozłowski → Inter at CM: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Adrián Bernabé** — 78.1/100 (strong match, confidence medium)
   - Adrián Bernabé → Inter at CM: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Javi Guerra** — 77.2/100 (good match, confidence medium)
-  - Javi Guerra → Inter at CM: good match (77.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
 
 ### LB — medium priority
 Profile: attacking left wing-back, 20-25  

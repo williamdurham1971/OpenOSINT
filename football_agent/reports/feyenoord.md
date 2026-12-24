@@ -108,13 +108,14 @@ Profile: left-sided, quick, comfortable defending a high line, 22-27
 Why: 44 league goals conceded; Ahmedhodzic sold, Trauner released; Watanabe injury-prone in pre-season  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Wouter Goes** — 86.7/100 (strong match, confidence medium)
+  - Wouter Goes → Feyenoord at CB: strong match (86.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 - **Oumar Solet** — 86.1/100 (strong match, confidence medium)
   - Oumar Solet → Feyenoord at CB: strong match (86.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (65).
 - **Chris Richards** — 84.4/100 (strong match, confidence medium)
   - Chris Richards → Feyenoord at CB: strong match (84.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Sean Zawadzki** — 84.3/100 (strong match, confidence medium)
-  - Sean Zawadzki → Feyenoord at CB: strong match (84.3/100). Driven by positional need and statistical fit; weakest area is age & contract (50).
 
 ### LW — medium priority
 Profile: direct 1v1 winger, resale value  

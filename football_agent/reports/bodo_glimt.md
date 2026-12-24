@@ -87,13 +87,13 @@ Profile: quick, comfortable in very high line, 21-26
 Why: Gundersen injured, Aleesami is 35; high line exposed in the 5-0 defeat at Sporting  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Wouter Goes** — 79.3/100 (strong match, confidence medium)
+  - Wouter Goes → Bodø/Glimt at CB: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 - **Oumar Solet** — 79.1/100 (strong match, confidence medium)
   - Oumar Solet → Bodø/Glimt at CB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
 - **Fikayo Tomori** — 78.2/100 (strong match, confidence medium)
   - Fikayo Tomori → Bodø/Glimt at CB: strong match (78.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Maxime Estève** — 78.2/100 (strong match, confidence medium)
-  - Maxime Estève → Bodø/Glimt at CB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

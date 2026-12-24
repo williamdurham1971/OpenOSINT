@@ -2,7 +2,7 @@
   "player_id": "justin_njinmah",
   "name": "Justin Njinmah",
   "age": 25,
-  "date_of_birth": "2000-11-16",
+  "date_of_birth": "2000-11-15",
   "nationality": [
     "GER"
   ],
@@ -16,7 +16,7 @@
   "current_club": "SV Werder Bremen",
   "current_club_league": "Bundesliga",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": 9,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,9 +24,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 26,
-    "starts": null,
-    "minutes": null,
+    "apps": 33,
+    "starts": 22,
+    "minutes": 1955,
     "goals": 5,
     "assists": 0,
     "xg": null,
@@ -74,11 +74,14 @@
     "https://www.getfootballnewsgermany.com/2026/justin-njinmah-hull-off/",
     "https://www.werder.de/en/news/first-team/2025-2026/njinmah-interview-21012026",
     "https://www.fotmob.com/players/1137364/justin-njinmah",
-    "https://en.wikipedia.org/wiki/Justin_Njinmah"
+    "https://en.wikipedia.org/wiki/Justin_Njinmah",
+    "https://datencenter.dfb.de/en/data-center/people/387015/player",
+    "https://www.transfermarkt.co.uk/justin-njinmah/profil/spieler/596153",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2027. A ~EUR 9m move to Hull City collapsed in Jul 2026 after a sporting-director change; Marseille and Fiorentina reported interest. 2025/26 Bundesliga: 26 apps, 5 goals, 0 assists (FotMob 6.6 rating). Market value: FotMob EUR 4.3m / other EUR 6.7m - Transfermarkt not seen -> null. estimated_fee = the collapsed Hull fee (researcher)."
+    "notes": "Contract to 30 Jun 2027. A ~EUR 9m move to Hull City collapsed in Jul 2026 after a sporting-director change; Marseille and Fiorentina reported interest. 2025/26 Bundesliga: 26 apps, 5 goals, 0 assists (FotMob 6.6 rating). Market value: FotMob EUR 4.3m / other EUR 6.7m - Transfermarkt not seen -> null. estimated_fee = the collapsed Hull fee (researcher). CORRECTED 2026-12-24: date_of_birth 2000-11-16 -> 2000-11-15 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"apps\": 26}. Filled market_value_eur_m (value dated 2026-05-27)."
   }
 }

@@ -2,7 +2,7 @@
   "player_id": "kamory_doumbia",
   "name": "Kamory Doumbia",
   "age": 23,
-  "date_of_birth": "2003-01-01",
+  "date_of_birth": "2003-02-18",
   "nationality": [
     "MLI",
     "FRA"
@@ -11,24 +11,24 @@
   "secondary_positions": [
     "DM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 170,
   "current_club": "Stade Brestois 29",
   "current_club_league": "Ligue 1",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 9.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
   "availability": "not for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "Ligue 1",
+    "apps": 24,
+    "starts": 22,
+    "minutes": 1766,
+    "goals": 5,
+    "assists": 4,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -73,11 +73,14 @@
   },
   "sources": [
     "https://www.footballtransfers.com/en/players/kamory-doumbia",
-    "https://www.flashscoreusa.com/player/doumbia-kamory/be0ej409/transfers/"
+    "https://www.flashscoreusa.com/player/doumbia-kamory/be0ej409/transfers/",
+    "https://www.laliga.com/en-ES/player/kamory-doumbia",
+    "https://www.transfermarkt.co.uk/kamory-doumbia/profil/spieler/671594",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "ETV EUR 7.1-10.4m across sources; Transfermarkt not seen -> market_value null. Contract length and 2025/26 stats not retrieved -> null. DOB approximate (age 23 only confirmed). estimated_fee is researcher's estimate; flagged low confidence given sparse sourcing."
+    "notes": "ETV EUR 7.1-10.4m across sources; Transfermarkt not seen -> market_value null. Contract length and 2025/26 stats not retrieved -> null. DOB approximate (age 23 only confirmed). estimated_fee is researcher's estimate; flagged low confidence given sparse sourcing. CORRECTED 2026-12-24: date_of_birth 2003-01-01 -> 2003-02-18 (Transfermarkt and an independent source agree; neither supports the old value). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-01)."
   }
 }

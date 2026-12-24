@@ -93,8 +93,8 @@ Budget: €8m · wage ceiling €n/am net
   - Kevin Amaro → Freiburg at RB: strong match (78.5/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (40).
 - **Mattia Zanotti** — 71.9/100 (good match, confidence medium)
   - Mattia Zanotti → Freiburg at RB: good match (71.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Arnau Martínez** — 71.1/100 (good match, confidence medium)
-  - Arnau Martínez → Freiburg at RB: good match (71.1/100). Driven by statistical fit and positional need; weakest area is financial feasibility (42).
+- **Juan David Mosquera** — 70.3/100 (good match, confidence medium)
+  - Juan David Mosquera → Freiburg at RB: good match (70.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### CB — medium priority
 Profile: ball-playing CB 21-26  

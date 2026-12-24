@@ -80,8 +80,8 @@ Budget: €60m · wage ceiling €8m net
   - ⚠ Current club publicly not selling.
 - **Trevoh Chalobah** — 83.6/100 (strong match, confidence medium)
   - Trevoh Chalobah → Man City at RB: strong match (83.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Arnau Martínez** — 83.3/100 (strong match, confidence medium)
-  - Arnau Martínez → Man City at RB: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Mattia Zanotti** — 83.2/100 (strong match, confidence medium)
+  - Mattia Zanotti → Man City at RB: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: right-footed ball-playing CB, 22-26, aerially strong  
