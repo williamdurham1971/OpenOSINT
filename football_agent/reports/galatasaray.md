@@ -91,8 +91,8 @@ Budget: €15m · wage ceiling €4m net
   - Mohamed Bayo → Galatasaray at ST: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Paul Onuachu** — 81.6/100 (strong match, confidence medium)
   - Paul Onuachu → Galatasaray at ST: strong match (81.6/100). Driven by statistical fit and positional need; weakest area is age & contract (30).
-- **Nicolás López** — 78.6/100 (strong match, confidence medium)
-  - Nicolás López → Galatasaray at ST: strong match (78.6/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
+- **Marius Mouandilmadji** — 78.4/100 (strong match, confidence medium)
+  - Marius Mouandilmadji → Galatasaray at ST: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: right-footed, quick, UCL-experienced, 24-29  

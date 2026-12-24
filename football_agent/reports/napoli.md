@@ -124,8 +124,8 @@ Budget: €n/am · wage ceiling €n/am net
 - **Mohamed Bayo** — 71.3/100 (good match, confidence medium)
   - Mohamed Bayo → Napoli at ST: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
   - ⚠ Would block a young starter (Rasmus Højlund, 23) — check pathway politics.
-- **Nicolás López** — 70.8/100 (good match, confidence medium)
-  - Nicolás López → Napoli at ST: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Nicolás López** — 71.3/100 (good match, confidence medium)
+  - Nicolás López → Napoli at ST: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Would block a young starter (Rasmus Højlund, 23) — check pathway politics.
 - **Patrik Schick** — 70.5/100 (good match, confidence medium)
   - Patrik Schick → Napoli at ST: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).

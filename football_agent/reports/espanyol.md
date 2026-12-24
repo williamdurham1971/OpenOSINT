@@ -98,8 +98,8 @@ Profile: mobile, finishing-first striker able to pair with Roberto Fernandez in 
 Why: Low scoring under both coaches; Kike Garcia injured (hamstring) and ageing, Puado returning from ACL; attack flagged as the main pending issue by La Grada.  
 Budget: €4m · wage ceiling €n/am net
 
-- **Nicolás López** — 83.0/100 (strong match, confidence medium)
-  - Nicolás López → Espanyol at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Nicolás López** — 82.6/100 (strong match, confidence medium)
+  - Nicolás López → Espanyol at ST: strong match (82.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Ante Budimir** — 81.8/100 (strong match, confidence medium)
   - Ante Budimir → Espanyol at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.

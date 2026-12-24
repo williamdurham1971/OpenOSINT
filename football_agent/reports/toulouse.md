@@ -91,8 +91,8 @@ Budget: €8m · wage ceiling €n/am net
   - Mohamed Bayo → Toulouse at ST: strong match (80.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Paul Onuachu** — 76.8/100 (good match, confidence medium)
   - Paul Onuachu → Toulouse at ST: good match (76.8/100). Driven by statistical fit and positional need; weakest area is age & contract (40).
-- **Nicolás López** — 76.1/100 (good match, confidence medium)
-  - Nicolás López → Toulouse at ST: good match (76.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Nicolás López** — 76.0/100 (good match, confidence medium)
+  - Nicolás López → Toulouse at ST: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

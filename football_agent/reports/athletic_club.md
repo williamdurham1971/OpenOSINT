@@ -86,10 +86,10 @@ Profile: Basque-eligible centre-forward, aerial/penalty-box presence, ready now
 Why: Guruzeta out for rest of season, Sannadi out for months; Inaki Williams only available senior striker; Fichajes.net and comuniate (Nov 2026) report club working on a January signing.  
 Budget: €10m · wage ceiling €n/am net
 
-- **Nicolás López** — 83.8/100 (strong match, confidence medium)
-  - Nicolás López → Athletic at ST: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Mohamed Bayo** — 83.6/100 (strong match, confidence medium)
   - Mohamed Bayo → Athletic at ST: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Nicolás López** — 83.3/100 (strong match, confidence medium)
+  - Nicolás López → Athletic at ST: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Michele Šego** — 83.0/100 (strong match, confidence medium)
   - Michele Šego → Athletic at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 

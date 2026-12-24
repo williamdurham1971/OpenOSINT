@@ -10,9 +10,9 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 181,
-  "current_club": "West Bromwich Albion",
-  "current_club_league": "EFL Championship",
-  "contract_until": null,
+  "current_club": "Le Havre AC",
+  "current_club_league": "Ligue 1",
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": 5,
   "wage_eur_m_net": null,
@@ -68,11 +68,12 @@
     "https://www.soccerbase.com/players/player.sd?player_id=96487",
     "https://dk.soccerway.com/spiller/maja-josh/8GTKm3hc",
     "https://www.transfermarkt.co.uk/josh-maja/profil/spieler/453824",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://onefootball.com/fr/news/josh-maja-returns-to-ligue-1-and-joins-le-havre-on-one-year-deal-43217076"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "One source listed his contract as expiring 30 June 2026, which conflicts with the 'as_of' date (Sept 2026) implying he already played into 2025/26 there - contract_until therefore set to null pending clarification rather than guessing a renewal. Low output in 2025/26 (1 goal, 1 assist in 16 apps) makes him a lower priority, speculative depth/reclamation target rather than a marquee one. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "One source listed his contract as expiring 30 June 2026, which conflicts with the 'as_of' date (Sept 2026) implying he already played into 2025/26 there - contract_until therefore set to null pending clarification rather than guessing a renewal. Low output in 2025/26 (1 goal, 1 assist in 16 apps) makes him a lower priority, speculative depth/reclamation target rather than a marquee one. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: current_club 'West Bromwich Albion' -> 'Le Havre AC'; current_club_league 'EFL Championship' -> 'Ligue 1'; contract_until None -> 2027. He left West Brom out of contract and joined Le Havre on 2026-07-31 on a one-year deal with an option for a further year. Season stats were not refreshed, so as_of is unchanged."
   }
 }

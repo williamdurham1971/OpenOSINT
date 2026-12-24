@@ -10,15 +10,15 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 176,
-  "current_club": "Cerro Porteño",
-  "current_club_league": "División Profesional Paraguay (Copa de Primera)",
-  "contract_until": null,
+  "current_club": "Cruzeiro",
+  "current_club_league": "Brasileirão Série A",
+  "contract_until": 2029,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": null,
-  "availability": "open to move",
+  "availability": "loan possible",
   "stats_2025_26": {
     "competition": "División Profesional Paraguay",
     "apps": null,
@@ -40,7 +40,7 @@
     "tags": [
       "central midfielder, Cerro Porteño academy product",
       "went abroad to Brazil (Cruzeiro, then Athletico Paranaense) but struggled for consistency",
-      "returned to boyhood club Cerro Porteño in June 2025 despite reportedly having other offers on the continent",
+      "on loan at boyhood club Cerro Porteño from June 2025 to mid-2026, now back at Cruzeiro",
       "capped for Paraguay at senior, U-23 and U-17 level"
     ],
     "best_system": [],
@@ -53,7 +53,13 @@
     "discipline": null,
     "notes": "Publicly stated he chose to return to Cerro Porteño despite having other offers (OneFootball/ABC Color, 2025) -- suggests strong boyhood-club attachment and possible motivational lever for a future move framed around club identity/legacy rather than money alone."
   },
-  "injury_history": [],
+  "injury_history": [
+    {
+      "type": "ACL tear (right knee), surgery 2026-07-08, return expected in 2027",
+      "season": "2026",
+      "days_out": null
+    }
+  ],
   "off_pitch": {
     "languages": [
       "es"
@@ -75,11 +81,14 @@
     "https://www.espn.com.ar/futbol/jugador/_/id/297321/fabrizio-peralta",
     "https://www.cerro.com.py/jugadores/fabrizio-peralta",
     "https://www.transfermarkt.co.uk/fabrizio-peralta/profil/spieler/661270",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.otempo.com.br/sports/cruzeiro/2026/7/9/de-volta-ao-cruzeiro-peralta-tem-lesao-constatada-e-passa-por-cirurgia",
+    "https://www.gazetaesportiva.com/times/cruzeiro/cruzeiro-fabrizio-peralta-cirurgia-ligamento-joelho/",
+    "https://www.diarioceleste.com.br/noticias-do-cruzeiro/cerro-porteno-nao-exercera-compra-volante-do-cruzeiro/"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via ABC Color (Paraguay's leading sports daily, two separate 2025 articles on his return), OneFootball, ESPN Argentina and Cerro Porteño's own player page. Born 2 Aug 2002 in Asunción; midfielder; prior spells at Cruzeiro and Athletico Paranaense (Brazil) before returning home in June 2025. 2025/26 apps/goals/assists, height, preferred foot, contract terms and market value not found in search snippets -> null. This is the first Cerro Porteño / Paraguayan Primera entry successfully sourced in this research pass; the effective search technique was querying the player's own name (surfaced via a Wikipedia-linked squad reference) rather than generic 'joven promesa interés europeo' phrasing, which had previously returned only noise for Paraguay. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "Real, currently active player -- confirmed via ABC Color (Paraguay's leading sports daily, two separate 2025 articles on his return), OneFootball, ESPN Argentina and Cerro Porteño's own player page. Born 2 Aug 2002 in Asunción; midfielder; prior spells at Cruzeiro and Athletico Paranaense (Brazil) before returning home in June 2025. 2025/26 apps/goals/assists, height, preferred foot, contract terms and market value not found in search snippets -> null. This is the first Cerro Porteño / Paraguayan Primera entry successfully sourced in this research pass; the effective search technique was querying the player's own name (surfaced via a Wikipedia-linked squad reference) rather than generic 'joven promesa interés europeo' phrasing, which had previously returned only noise for Paraguay. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: current_club 'Cerro Porteño' -> 'Cruzeiro'; current_club_league 'División Profesional Paraguay (Copa de Primera)' -> 'Brasileirão Série A'; contract_until None -> 2029; availability 'open to move' -> 'loan possible'. Cerro Porteño only had him on loan and did not take the purchase option. He is back at Cruzeiro, had right-knee ACL surgery on 2026-07-08 and had resumed field work by late November without a return date. Most reports give a contract to June 2029 (one says December 2029). Season stats were not refreshed, so as_of is unchanged."
   }
 }

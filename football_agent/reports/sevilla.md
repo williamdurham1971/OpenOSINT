@@ -128,8 +128,8 @@ Profile: proven La Liga goalscorer
 Why: Akor Adams and Rafa Mir left; replacements Stassin (21) and Ure (22) are young.  
 Budget: €10m · wage ceiling €n/am net
 
-- **Nicolás López** — 74.3/100 (good match, confidence medium)
-  - Nicolás López → Sevilla at ST: good match (74.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Nicolás López** — 73.8/100 (good match, confidence medium)
+  - Nicolás López → Sevilla at ST: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Leandro Godoy** — 72.4/100 (good match, confidence medium)
   - Leandro Godoy → Sevilla at ST: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mohamed Bayo** — 71.6/100 (good match, confidence medium)

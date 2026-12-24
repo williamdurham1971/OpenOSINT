@@ -83,8 +83,8 @@ Budget: €5m · wage ceiling €n/am net
 
 - **Mohamed Bayo** — 85.1/100 (strong match, confidence medium)
   - Mohamed Bayo → Başakşehir at ST: strong match (85.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Nicolás López** — 84.0/100 (strong match, confidence medium)
-  - Nicolás López → Başakşehir at ST: strong match (84.0/100). Driven by positional need and statistical fit; weakest area is age & contract (55).
+- **Nicolás López** — 83.8/100 (strong match, confidence medium)
+  - Nicolás López → Başakşehir at ST: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is age & contract (55).
 - **Michele Šego** — 83.2/100 (strong match, confidence medium)
   - Michele Šego → Başakşehir at ST: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 

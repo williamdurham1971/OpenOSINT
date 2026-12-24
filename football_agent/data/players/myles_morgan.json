@@ -12,15 +12,15 @@
   ],
   "preferred_foot": null,
   "height_cm": null,
-  "current_club": "Valour FC",
-  "current_club_league": "Canadian Premier League",
+  "current_club": "New England Revolution II",
+  "current_club_league": "MLS Next Pro",
   "contract_until": 2026,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Canadian Premier League",
     "apps": null,
@@ -41,7 +41,7 @@
   "style_profile": {
     "tags": [
       "joined Valour FC from Vancouver Whitecaps FC 2 (WFC2)",
-      "signed through 2026 with a 2027 option",
+      "14 goals in the 2026 MLS NEXT Pro season for New England Revolution II",
       "Canada U-20 international: scored a hat-trick on his U-20 debut vs Dominica (2024 Concacaf U-20 Championship qualifying)",
       "4 goals in 2 matches during that qualifying window"
     ],
@@ -71,11 +71,13 @@
   "sources": [
     "https://www.canpl.ca/article/valour-fc-sign-canadian-u-21-forward-myles-morgan",
     "https://www.revolutionsoccer.net/news/revolution-ii-sign-forward-myles-morgan",
-    "https://en.wikipedia.org/wiki/Myles_Morgan"
+    "https://en.wikipedia.org/wiki/Myles_Morgan",
+    "https://www.theblazingmusket.com/p/revolution-ii-sign-myles-morgan",
+    "https://www.fotmob.com/players/1525503/myles-morgan"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Club move (WFC2 to Valour FC), contract terms, and U-20 hat-trick debut from a single CanPL.ca article snippet; DOB, CPL first-team stats and market value not corroborated elsewhere within the search budget -> null. Age (19-21 band) approximate based on the 'U-21' signing description. ADDED 2026-12-24: date_of_birth 2005-06-20 (two web sources agree); age 19 -> 21 as of 2026-09-27. Soccerway and LiveSoccerTV show 2005-05-20; the club announcement date is used."
+    "notes": "Club move (WFC2 to Valour FC), contract terms, and U-20 hat-trick debut from a single CanPL.ca article snippet; DOB, CPL first-team stats and market value not corroborated elsewhere within the search budget -> null. Age (19-21 band) approximate based on the 'U-21' signing description. ADDED 2026-12-24: date_of_birth 2005-06-20 (two web sources agree); age 19 -> 21 as of 2026-09-27. Soccerway and LiveSoccerTV show 2005-05-20; the club announcement date is used. CLUB CHECK 2026-12-24: current_club 'Valour FC' -> 'New England Revolution II'; current_club_league 'Canadian Premier League' -> 'MLS Next Pro'; availability 'open to move' -> 'contract running down'. Valour FC disbanded after the 2025 season; Revolution II signed him on 2025-12-17 on a one-year contract for 2026. No renewal or 2027 roster decision was found, so he may be out of contract on 2026-12-31. Season stats were not refreshed, so as_of is unchanged."
   }
 }

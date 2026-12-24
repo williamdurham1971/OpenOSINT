@@ -80,8 +80,8 @@ Budget: €6m · wage ceiling €n/am net
   - Leandro Godoy → Osasuna at ST: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Mohamed Bayo** — 82.2/100 (strong match, confidence medium)
   - Mohamed Bayo → Osasuna at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Nicolás López** — 81.8/100 (strong match, confidence medium)
-  - Nicolás López → Osasuna at ST: strong match (81.8/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
+- **Michele Šego** — 81.5/100 (strong match, confidence medium)
+  - Michele Šego → Osasuna at ST: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### LW — medium priority
 Profile: direct dribbling winger  

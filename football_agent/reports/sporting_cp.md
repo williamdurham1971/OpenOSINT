@@ -132,10 +132,10 @@ Budget: €10m · wage ceiling €1.5m net
 
 - **Warren Madrigal** — 68.8/100 (good match, confidence medium)
   - Warren Madrigal → Sporting CP at ST: good match (68.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
-- **Nicolás López** — 68.7/100 (good match, confidence medium)
-  - Nicolás López → Sporting CP at ST: good match (68.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (20).
 - **Ștefan Baiaram** — 68.5/100 (good match, confidence medium)
   - Ștefan Baiaram → Sporting CP at ST: good match (68.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (35).
+- **Nicolás López** — 68.2/100 (good match, confidence medium)
+  - Nicolás López → Sporting CP at ST: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (20).
 
 ## Sources
 

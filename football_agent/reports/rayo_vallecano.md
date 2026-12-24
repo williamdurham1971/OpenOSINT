@@ -108,8 +108,8 @@ Profile: 10+ goal striker
 Why: Team scored 41 league goals in 2025/26; Camello suspended and options (Nteka, Alemao) not prolific per available evidence.  
 Budget: €5m · wage ceiling €n/am net
 
-- **Nicolás López** — 82.4/100 (strong match, confidence medium)
-  - Nicolás López → Rayo Vallecano at ST: strong match (82.4/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
+- **Nicolás López** — 81.9/100 (strong match, confidence medium)
+  - Nicolás López → Rayo Vallecano at ST: strong match (81.9/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
 - **Mohamed Bayo** — 80.0/100 (strong match, confidence medium)
   - Mohamed Bayo → Rayo Vallecano at ST: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Ante Budimir** — 78.3/100 (strong match, confidence medium)

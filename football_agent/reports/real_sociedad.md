@@ -111,8 +111,8 @@ Profile: back-up No.9
 Why: Karrikaburu sold; only Oyarzabal and Oskarsson as senior strikers in MD15 list.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Nicolás López** — 72.8/100 (good match, confidence medium)
-  - Nicolás López → Real Sociedad at ST: good match (72.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Nicolás López** — 72.3/100 (good match, confidence medium)
+  - Nicolás López → Real Sociedad at ST: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Ante Budimir** — 70.8/100 (good match, confidence medium)
   - Ante Budimir → Real Sociedad at ST: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.

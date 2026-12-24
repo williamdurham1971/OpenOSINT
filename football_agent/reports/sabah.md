@@ -81,10 +81,10 @@ Budget: €1m · wage ceiling €0.4m net
 
 - **Jack Milne** — 76.5/100 (good match, confidence medium)
   - Jack Milne → Sabah at CB: good match (76.5/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Tylon Smith** — 75.5/100 (good match, confidence medium)
-  - Tylon Smith → Sabah at CB: good match (75.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 - **Umidjan Yusup** — 75.2/100 (good match, confidence medium)
   - Umidjan Yusup → Sabah at CB: good match (75.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Tylon Smith** — 74.5/100 (good match, confidence medium)
+  - Tylon Smith → Sabah at CB: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### ST — medium priority
 Profile: reliable second scorer to share load with Mickels  

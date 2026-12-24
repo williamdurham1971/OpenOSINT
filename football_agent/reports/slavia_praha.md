@@ -101,8 +101,8 @@ Budget: €3m · wage ceiling €0.6m net
 
 - **Michele Šego** — 75.6/100 (good match, confidence medium)
   - Michele Šego → Slavia Praha at ST: good match (75.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Nicolás López** — 75.2/100 (good match, confidence medium)
-  - Nicolás López → Slavia Praha at ST: good match (75.2/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
+- **Nicolás López** — 75.3/100 (good match, confidence medium)
+  - Nicolás López → Slavia Praha at ST: good match (75.3/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
 - **Simon Becher** — 74.6/100 (good match, confidence medium)
   - Simon Becher → Slavia Praha at ST: good match (74.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 

@@ -94,8 +94,8 @@ Profile: proven Süper Lig scorer
 Why: Only Fatih Kaya and Mohamed Bayo listed as forwards; Ndiaye loaned out.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Nicolás López** — 81.8/100 (strong match, confidence medium)
-  - Nicolás López → Samsunspor at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Nicolás López** — 81.5/100 (strong match, confidence medium)
+  - Nicolás López → Samsunspor at ST: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Umut Bozok** — 81.5/100 (strong match, confidence medium)
   - Umut Bozok → Samsunspor at ST: strong match (81.5/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Ante Budimir** — 80.8/100 (strong match, confidence medium)

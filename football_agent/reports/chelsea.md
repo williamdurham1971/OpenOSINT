@@ -83,11 +83,11 @@ Budget: €60m · wage ceiling €n/am net
 - **Joaquín Panichelli** — 83.0/100 (strong match, confidence medium)
   - Joaquín Panichelli → Chelsea at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (55).
   - ⚠ Current club publicly not selling.
+- **Nicolás López** — 83.0/100 (strong match, confidence medium)
+  - Nicolás López → Chelsea at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is age & contract (45).
 - **Georges Mikautadze** — 81.8/100 (strong match, confidence medium)
   - Georges Mikautadze → Chelsea at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Folarin Balogun** — 81.7/100 (strong match, confidence medium)
-  - Folarin Balogun → Chelsea at ST: strong match (81.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: right-sided CB suited to a back three  

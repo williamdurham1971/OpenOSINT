@@ -11,15 +11,15 @@
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 185,
-  "current_club": "Rodez AF",
-  "current_club_league": "Ligue 2",
+  "current_club": "FC Lorient (on loan from Rodez AF)",
+  "current_club_league": "Ligue 1",
   "contract_until": 2028,
   "market_value_eur_m": null,
-  "estimated_fee_eur_m": 1.5,
+  "estimated_fee_eur_m": 3.0,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
-  "availability": "open to move",
+  "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Ligue 2",
     "apps": 29,
@@ -42,7 +42,7 @@
       "Franco-Senegalese striker",
       "former RC Lens academy product, France U17 international",
       "12 goals in 29 Ligue 2 apps for Rodez in 2025/26 (13 in all competitions including a Ligue 1 cameo)",
-      "actively linked with a move to Scottish Premiership club Rangers FC in 2026 (reported ~EUR 1.5m valuation)"
+      "on loan at FC Lorient for 2026/27 with a mandatory purchase option"
     ],
     "best_system": [],
     "weak_in": []
@@ -73,11 +73,14 @@
     "https://www.footballtransfers.com/en/players/ibrahima-balde-3",
     "https://www.fff.fr/equipe-nationale/joueur/7345-balde-ibrahima/fiche.html",
     "https://www.transfermarkt.co.uk/ibrahima-balde/profil/spieler/804884",
-    "https://github.com/dcaribou/transfermarkt-datasets"
+    "https://github.com/dcaribou/transfermarkt-datasets",
+    "https://www.fclorient.bzh/joueur/ibrahima-balde/",
+    "https://rodezaveyronfootball.com/2026/09/merci-ibrahima-balde/",
+    "https://www.ouest-france.fr/sport/football/fc-lorient/fc-lorient-ibrahima-balde-clot-en-beaute-le-mercato-lorientais-b9cafe46-a601-11f1-8a27-1e0c4eb5e395"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Exact date of birth not found (only age 23 given) -> null. estimated_fee_eur_m of EUR 1.5m is a reported valuation in connection with Rangers transfer interest, not a confirmed fee. Contract until 2028 per footballtransfers snippet. Market value and wage unknown -> null. NOTE: field 'progressive_carries_p90' contains a typo (should be progressive_carries_p90), left as-is since value is null regardless. ADDED 2026-12-24: date_of_birth 2003-01-17 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
+    "notes": "Exact date of birth not found (only age 23 given) -> null. estimated_fee_eur_m of EUR 1.5m is a reported valuation in connection with Rangers transfer interest, not a confirmed fee. Contract until 2028 per footballtransfers snippet. Market value and wage unknown -> null. NOTE: field 'progressive_carries_p90' contains a typo (should be progressive_carries_p90), left as-is since value is null regardless. ADDED 2026-12-24: date_of_birth 2003-01-17 (Transfermarkt and an independent source agree). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm. CLUB CHECK 2026-12-24: current_club 'Rodez AF' -> 'FC Lorient (on loan from Rodez AF)'; current_club_league 'Ligue 2' -> 'Ligue 1'; availability 'open to move' -> 'not for sale'; estimated_fee_eur_m 1.5 -> 3.0. Both clubs announced the loan on 2026-09-01; Rodez calls the purchase option mandatory. The fee is the reported option value (just under EUR 3m), not a disclosed figure. contract_until 2028 is the Rodez contract; a three-year Lorient contract is reported to follow. Season stats were not refreshed, so as_of is unchanged."
   }
 }

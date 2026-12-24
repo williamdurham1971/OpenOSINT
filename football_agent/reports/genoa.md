@@ -107,8 +107,8 @@ Profile: younger goal-scoring forward
 Why: Ekhator sold; Messias is 35. Several options exist, so low priority.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Nicolás López** — 69.3/100 (good match, confidence medium)
-  - Nicolás López → Genoa at ST: good match (69.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Nicolás López** — 70.0/100 (good match, confidence medium)
+  - Nicolás López → Genoa at ST: good match (70.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Mohamed Bayo** — 69.2/100 (good match, confidence medium)
   - Mohamed Bayo → Genoa at ST: good match (69.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 - **Ante Budimir** — 68.2/100 (good match, confidence medium)
