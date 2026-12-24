@@ -3,15 +3,20 @@
   "name": "Kenyel Michel",
   "age": 21,
   "date_of_birth": "2004-09-17",
-  "nationality": ["CRC"],
+  "nationality": [
+    "CRC"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW", "ST"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "RW",
+    "ST"
+  ],
+  "preferred_foot": "left",
   "height_cm": 170,
   "current_club": "LD Alajuelense (on loan from Minnesota United FC)",
   "current_club_league": "Costa Rica Primera Division (FPD) / MLS (parent club)",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [
       "Interviewed by Costa Rican media about his feelings on returning to play for Alajuelense again (via a Ground News-aggregated report)."
@@ -69,11 +76,13 @@
     "https://www.mnufc.com/news/minnesota-united-signs-winger-kenyel-michel-from-ld-alajuelense",
     "https://www.mnufc.com/news/minnesota-united-loans-out-winger-kennel-michel-to-ld-alajuelense",
     "https://en.wikipedia.org/wiki/Kenyel_Michel",
-    "https://www.mlssoccer.com/news/minnesota-united-sign-kenyel-michel-from-alajuelense"
+    "https://www.mlssoccer.com/news/minnesota-united-sign-kenyel-michel-from-alajuelense",
+    "https://www.transfermarkt.co.uk/kenyel-michel/profil/spieler/1065039",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, career loan history (Cartagines then Alajuelense), and MLS NEXT Pro 2026 stats (8 apps, 2 assists, ~500 min) from MNUFC.com/Wikipedia/MLSSoccer.com snippets. Alajuelense-loan-spell 2026 stats and market value not found -> null. Parent club rights held by Minnesota United, hence loan-possible availability and dual-league tag covering both Minnesota United and Alajuelense per the assignment's target-club list."
+    "notes": "DOB, height, career loan history (Cartagines then Alajuelense), and MLS NEXT Pro 2026 stats (8 apps, 2 assists, ~500 min) from MNUFC.com/Wikipedia/MLSSoccer.com snippets. Alajuelense-loan-spell 2026 stats and market value not found -> null. Parent club rights held by Minnesota United, hence loan-possible availability and dual-league tag covering both Minnesota United and Alajuelense per the assignment's target-club list. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

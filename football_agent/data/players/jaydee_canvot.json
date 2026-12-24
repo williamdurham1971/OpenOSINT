@@ -3,15 +3,18 @@
   "name": "Jaydee Canvot",
   "age": 19,
   "date_of_birth": "2006-07-29",
-  "nationality": ["FRA", "SEN"],
+  "nationality": [
+    "FRA",
+    "SEN"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Crystal Palace FC",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 28.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +69,13 @@
   "sources": [
     "https://www.cpfc.co.uk/news/club/everything-you-need-to-know-about-jaydee/",
     "https://www.getfootballnewsfrance.com/2026/gffn-guide-which-prospects-could-break-through-in-ligue-1-this-season/",
-    "https://www.thesportsdb.com/player/34253697-jaydee-canvot"
+    "https://www.thesportsdb.com/player/34253697-jaydee-canvot",
+    "https://www.transfermarkt.co.uk/jaydee-canvot/profil/spieler/1006411",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "19-year-old French-Senegalese centre-back who broke through at Toulouse FC (deputising for the injured Rasmus Nicolaisen) before moving to Crystal Palace FC's official site publishing an introductory profile of him ('Everything you need to know about Jaydee'). Detailed 2025/26 stats at either club, market value, contract and wages not confirmed in indexed sources -> null. Crystal Palace is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "19-year-old French-Senegalese centre-back who broke through at Toulouse FC (deputising for the injured Rasmus Nicolaisen) before moving to Crystal Palace FC's official site publishing an introductory profile of him ('Everything you need to know about Jaydee'). Detailed 2025/26 stats at either club, market value, contract and wages not confirmed in indexed sources -> null. Crystal Palace is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

@@ -25,10 +25,10 @@
     "season": "2022/23",
     "competition": "Bundesliga",
     "apps": 31,
-    "starts": null,
-    "minutes": null,
+    "starts": 28,
+    "minutes": 2453,
     "goals": 6,
-    "assists": null,
+    "assists": 8,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -36,7 +36,9 @@
       "set-pieces",
       "high work-rate"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 50.0,
+    "market_value_date": "2023-06-22"
   },
   "destination_context": {
     "coach": "Jurgen Klopp",
@@ -50,8 +52,8 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 33,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 25,
+      "league_minutes": 2111,
       "goals": 3,
       "assists": 2
     },
@@ -65,11 +67,13 @@
     "https://en.wikipedia.org/wiki/Dominik_Szoboszlai",
     "https://anfieldindex.com/?p=68625",
     "https://www.thisisanfield.com/?p=304442",
-    "https://www.liverpoolfc.com/news/opta-analysis-10-eye-catching-themes-liverpool-2023-24"
+    "https://www.liverpoolfc.com/news/opta-analysis-10-eye-catching-themes-liverpool-2023-24",
+    "https://www.transfermarkt.co.uk/dominik-szoboszlai/profil/spieler/451276",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre Bundesliga 2022/23 31 apps/6G (Wikipedia). Season-1 33 apps/3G/2A (multiple). Fee: release clause ~EUR 70m reported (not re-verified). Midfield exits are general knowledge-level context. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre Bundesliga 2022/23 31 apps/6G (Wikipedia). Season-1 33 apps/3G/2A (multiple). Fee: release clause ~EUR 70m reported (not re-verified). Midfield exits are general knowledge-level context. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -12,11 +12,11 @@
     "CM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "Brentford",
   "current_club_league": "Premier League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 35,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -73,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Mikkel_Damsgaard",
     "https://www.premierleague.com/en/players/440089/mikkel-damsgaard/stats",
     "https://www.livescore.com/en/season-stats/mikkel-damsgaard/16488/",
-    "https://footystats.org/players/denmark/mikkel-damsgaard"
+    "https://footystats.org/players/denmark/mikkel-damsgaard",
+    "https://www.transfermarkt.co.uk/mikkel-damsgaard/profil/spieler/540941",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 2030 (+1 option) signed 22 Jan 2025 (Wikipedia). 2025/26: 33 games (24 starts), 4 goals, 4 assists, 42 chances created. Market value EUR 30.6m cited (platform unclear, not confirmed Transfermarkt) -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 2030 (+1 option) signed 22 Jan 2025 (Wikipedia). 2025/26: 33 games (24 starts), 4 goals, 4 assists, 42 chances created. Market value EUR 30.6m cited (platform unclear, not confirmed Transfermarkt) -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

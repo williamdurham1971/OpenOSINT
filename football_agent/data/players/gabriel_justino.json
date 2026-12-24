@@ -3,14 +3,18 @@
   "name": "Gabriel Justino",
   "age": 20,
   "date_of_birth": "2006-04-16",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "CB",
-  "secondary_positions": ["DM"],
+  "secondary_positions": [
+    "DM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 184,
   "current_club": "Botafogo",
   "current_club_league": "Brasileirão Série A",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.fotmob.com/players/1793991/gabriel-justino",
     "https://www.playmakerstats.com/player/gabriel-justino/969387",
-    "https://theanalyst.com/players/11191/gabriel-justino"
+    "https://theanalyst.com/players/11191/gabriel-justino",
+    "https://www.transfermarkt.co.uk/gabriel-justino/profil/spieler/1127043",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 16 April 2006; right-footed centre-back/defensive-midfield option, full name Gabriel Pereira Justino. 2025/26 Brasileirao: 9 appearances (6 starts, 3 as sub), 765 minutes, 1 goal, 0 assists, 6.81 average FotMob rating. Adds centre-back depth to Botafogo's pool coverage, which previously skewed toward attacking players (Alvaro Montoro, Danilo, Guilherme Madruga, Jordan Barrera) and a left-back (Alex Telles). Height, contract length and market value not found in available snippets -> null."
+    "notes": "Born 16 April 2006; right-footed centre-back/defensive-midfield option, full name Gabriel Pereira Justino. 2025/26 Brasileirao: 9 appearances (6 starts, 3 as sub), 765 minutes, 1 goal, 0 assists, 6.81 average FotMob rating. Adds centre-back depth to Botafogo's pool coverage, which previously skewed toward attacking players (Alvaro Montoro, Danilo, Guilherme Madruga, Jordan Barrera) and a left-back (Alex Telles). Height, contract length and market value not found in available snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, contract_until."
   }
 }

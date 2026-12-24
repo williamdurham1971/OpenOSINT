@@ -11,12 +11,12 @@
     "CM",
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 177,
   "current_club": "HNK Rijeka",
   "current_club_league": "Croatian HNL",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 9.0,
   "estimated_fee_eur_m": 7,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -70,11 +70,13 @@
   },
   "sources": [
     "https://www.fotmob.com/it/players/1300358/toni-fruk",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Croatian_Football_League"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Croatian_Football_League",
+    "https://www.transfermarkt.co.uk/toni-fruk/profil/spieler/432758",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 HNL: 9 goals, 3 assists, 1,809 min (FotMob); another snippet says 12 league goals - conflict noted, FotMob figure used. Contract not retrieved. Not re-verified at Rijeka after summer 2026. Over 18-24 band. Fee is researcher's estimate."
+    "notes": "2025/26 HNL: 9 goals, 3 assists, 1,809 min (FotMob); another snippet says 12 league goals - conflict noted, FotMob figure used. Contract not retrieved. Not re-verified at Rijeka after summer 2026. Over 18-24 band. Fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-29)."
   }
 }

@@ -5,9 +5,11 @@
   "date_of_birth": "2005-10-06",
   "nationality": null,
   "position": "ST",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "both",
+  "height_cm": 182,
   "current_club": "Watford",
   "current_club_league": "EFL Championship",
   "contract_until": 2029,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["young forward", "reportedly attracting European interest", "Watford academy-style development pathway"],
+    "tags": [
+      "young forward",
+      "reportedly attracting European interest",
+      "Watford academy-style development pathway"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -47,7 +53,11 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "muscle injury", "season": "2025/26", "days_out": null}
+    {
+      "type": "muscle injury",
+      "season": "2025/26",
+      "days_out": null
+    }
   ],
   "off_pitch": {
     "languages": null,
@@ -58,11 +68,13 @@
   },
   "sources": [
     "https://dk.soccerway.com/spiller/maamma-othmane/OEsM5Dqs",
-    "https://theanalyst.com/articles/championship-players-to-watch-stats-2026-27"
+    "https://theanalyst.com/articles/championship-players-to-watch-stats-2026-27",
+    "https://www.transfermarkt.co.uk/othmane-maamma/profil/spieler/1081219",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Nationality could not be verified from available snippets (Soccerway did not surface it in search); Transfermarkt not directly accessed. Signed for Watford for a reported EUR 1.3m fee on 11 July 2025; estimated_fee_eur_m is the researcher's rough estimate reflecting rising interest from European clubs, per theanalyst.com preview naming him a Watford player fans are excited to watch in 2026/27. Market value figure of EUR 1.3m taken as most recent Soccerway snippet (an older EUR 4.9m figure also appeared and was discarded as stale)."
+    "notes": "Nationality could not be verified from available snippets (Soccerway did not surface it in search); Transfermarkt not directly accessed. Signed for Watford for a reported EUR 1.3m fee on 11 July 2025; estimated_fee_eur_m is the researcher's rough estimate reflecting rising interest from European clubs, per theanalyst.com preview naming him a Watford player fans are excited to watch in 2026/27. Market value figure of EUR 1.3m taken as most recent Soccerway snippet (an older EUR 4.9m figure also appeared and was discarded as stale). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

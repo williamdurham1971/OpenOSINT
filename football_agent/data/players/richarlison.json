@@ -10,12 +10,12 @@
   "secondary_positions": [
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 184,
   "current_club": "Tottenham Hotspur",
   "current_club_league": "Premier League",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,8 +24,8 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 32,
-    "starts": null,
-    "minutes": null,
+    "starts": 20,
+    "minutes": 1960,
     "goals": 11,
     "assists": 4,
     "xg": null,
@@ -77,11 +77,13 @@
     "https://www.transferfeed.com/players/richarlison/91073",
     "https://www.tottenhamhotspur.com/player/212319/richarlison",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season",
-    "https://footystats.org/players/brazil/richarlison"
+    "https://footystats.org/players/brazil/richarlison",
+    "https://www.transfermarkt.co.uk/richarlison/profil/spieler/378710",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Club after summer 2026: Tottenham - an Everton deal collapsed late in the window and Sky/FootballTransfers (Sep 2026) report he stays; not re-verified against an official squad list. Contract to 30 Jun 2027 with a club option to 2028 (TransferFeed). 2025/26: 32 PL apps, 11 G, 4 A; 43 apps / 12 G all comps (Spurs season page / Wikipedia snippets); minutes/starts null. Transfermarkt figure not retrieved as a precise number - a July 2026 report cites EUR 20-25m as the club's asking price, not TM -> market value null. estimated_fee_eur_m 18 = researcher's estimate: asking price EUR 20-25m in July 2026, discounted for entering the last 10 months of contract by January 2027 (unless Spurs trigger the 2028 option). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Wage/foot/height null."
+    "notes": "Club after summer 2026: Tottenham - an Everton deal collapsed late in the window and Sky/FootballTransfers (Sep 2026) report he stays; not re-verified against an official squad list. Contract to 30 Jun 2027 with a club option to 2028 (TransferFeed). 2025/26: 32 PL apps, 11 G, 4 A; 43 apps / 12 G all comps (Spurs season page / Wikipedia snippets); minutes/starts null. Transfermarkt figure not retrieved as a precise number - a July 2026 report cites EUR 20-25m as the club's asking price, not TM -> market value null. estimated_fee_eur_m 18 = researcher's estimate: asking price EUR 20-25m in July 2026, discounted for entering the last 10 months of contract by January 2027 (unless Spurs trigger the 2028 option). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Wage/foot/height null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): 2025/26 Premier League totals summed from per-match rows set starts, minutes. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

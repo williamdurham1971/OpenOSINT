@@ -25,12 +25,14 @@
     "apps": 35,
     "starts": 35,
     "minutes": 3055,
-    "goals": null,
-    "assists": null,
+    "goals": 2,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 60.0,
+    "market_value_date": "2023-06-15"
   },
   "destination_context": {
     "coach": "Thomas Tuchel",
@@ -59,11 +61,13 @@
     "https://www.newsbytesapp.com/news/sports/decoding-bayern-munich-s-top-five-most-expensive-signings/story",
     "https://www.Livesoccertv.Com/player/kim-min-jae/329018/",
     "https://www.bundesliga.com:443/en/bundesliga/player/minjae-kim",
-    "https://www.koreajoongangdaily.com/news/2024-05-28/sports/football/What-happened-to-Kim-Minjae-The-Monsters-first-year-in-munich/2051239"
+    "https://www.koreajoongangdaily.com/news/2024-05-28/sports/football/What-happened-to-Kim-Minjae-The-Monsters-first-year-in-munich/2051239",
+    "https://www.transfermarkt.co.uk/min-jae-kim/profil/spieler/503482",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 50 (NewsBytes). Season-1 apps conflict across sources (22/24/25); 24/21/1895 used (bundesliga.com + LiveSoccerTV). Pre-transfer line single-source (LiveSoccerTV). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 50 (NewsBytes). Season-1 apps conflict across sources (22/24/25); 24/21/1895 used (bundesliga.com + LiveSoccerTV). Pre-transfer line single-source (LiveSoccerTV). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

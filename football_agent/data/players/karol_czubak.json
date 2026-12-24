@@ -3,15 +3,17 @@
   "name": "Karol Czubak",
   "age": 26,
   "date_of_birth": "2000-01-25",
-  "nationality": ["POL"],
+  "nationality": [
+    "POL"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 193,
   "current_club": "Motor Lublin",
   "current_club_league": "Ekstraklasa",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pl"],
+    "languages": [
+      "pl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Karol_Czubak",
     "https://www.footballtransfers.com/en/players/karol-czubak",
     "https://www.soccerbase.com/players/player.sd?player_id=202522",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ekstraklasa"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ekstraklasa",
+    "https://www.transfermarkt.co.uk/karol-czubak/profil/spieler/622871",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Polish striker and captain at Motor Lublin, named 2025/26 Ekstraklasa Forward of the Season after scoring 18 goals in his debut top-flight campaign following a June 2025 move. 2026/27-season snippet shows 5 goals/809 minutes so far, not included as it mixes seasons; 2025/26 total (18 goals) is the verified full-season figure used here. Apps/starts/minutes for 2025/26, market value, contract and wages not publicly available -> null."
+    "notes": "Polish striker and captain at Motor Lublin, named 2025/26 Ekstraklasa Forward of the Season after scoring 18 goals in his debut top-flight campaign following a June 2025 move. 2026/27-season snippet shows 5 goals/809 minutes so far, not included as it mixes seasons; 2025/26 total (18 goals) is the verified full-season figure used here. Apps/starts/minutes for 2025/26, market value, contract and wages not publicly available -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

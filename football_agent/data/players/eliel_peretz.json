@@ -3,15 +3,19 @@
   "name": "Eliel Peretz",
   "age": 29,
   "date_of_birth": "1996-11-18",
-  "nationality": ["ISR"],
+  "nationality": [
+    "ISR"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 189,
   "current_club": "Hapoel Be'er Sheva",
   "current_club_league": "Ligat Ha'al",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["he"],
+    "languages": [
+      "he"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +69,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Eliel_Peretz",
-    "https://www.sofascore.com/news/eliel-peretz-pulls-the-strings-for-hapoel-beer-sheva"
+    "https://www.sofascore.com/news/eliel-peretz-pulls-the-strings-for-hapoel-beer-sheva",
+    "https://www.transfermarkt.co.uk/eliel-peretz/profil/spieler/444018",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Bio (DOB 18 Nov 1996, Israeli, attacking midfielder at Hapoel Be'er Sheva, described as the team's creative fulcrum) sourced to Wikipedia and a dedicated Sofascore feature. The '2 goals leading the team' figure is from an early-season snapshot (likely only a handful of matches played) rather than a full-season total, so it should be treated as provisional; apps, assists, and full-season totals were not found. No market value, contract, or transfer-preference data found."
+    "notes": "Bio (DOB 18 Nov 1996, Israeli, attacking midfielder at Hapoel Be'er Sheva, described as the team's creative fulcrum) sourced to Wikipedia and a dedicated Sofascore feature. The '2 goals leading the team' figure is from an early-season snapshot (likely only a handful of matches played) rather than a full-season total, so it should be treated as provisional; apps, assists, and full-season totals were not found. No market value, contract, or transfer-preference data found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-11)."
   }
 }

@@ -3,11 +3,16 @@
   "name": "Ismaïla Sarr",
   "age": 28,
   "date_of_birth": "1998-02-25",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW", "ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW",
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Crystal Palace",
   "current_club_league": "Premier League",
   "contract_until": 2029,
@@ -20,7 +25,7 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 28,
-    "starts": null,
+    "starts": 24,
     "minutes": 2177,
     "goals": 9,
     "assists": 1,
@@ -54,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [
       "Reported (Yahoo Sports, Sept 2026) as pushing for a move to Liverpool on 2026 summer deadline day, described as not wanting to stay at Palace at the time.",
@@ -64,7 +71,11 @@
     "happiness_status": "unsettled",
     "happiness_notes": "Multiple September 2026 reports indicate he pushed for a deadline-day exit to Liverpool that fell through, and Saudi Pro League clubs have shown interest; Palace have publicly ruled out a sale before 2027.",
     "preferred_clubs": [
-      {"club": "Liverpool", "note": "reported to have pushed for a deadline-day move in summer 2026 that did not materialize", "source": "https://sports.yahoo.com/articles/ismaila-sarr-pushing-move-liverpool-095151291.html"}
+      {
+        "club": "Liverpool",
+        "note": "reported to have pushed for a deadline-day move in summer 2026 that did not materialize",
+        "source": "https://sports.yahoo.com/articles/ismaila-sarr-pushing-move-liverpool-095151291.html"
+      }
     ],
     "notes": null
   },
@@ -75,11 +86,13 @@
     "https://www.spotrac.com/epl/player/contracts/_/id/32752/ismaila-sarr",
     "https://www.thisisanfield.com/2026/09/ismaila-sarr-crystal-palace-transfer-status/",
     "https://sports.yahoo.com/articles/ismaila-sarr-pushing-move-liverpool-095151291.html",
-    "https://thehardtackle.com/transfer-news/2026/09/12/crystal-palace-rule-out-ismaila-sarr-sale-amid-saudi-links/"
+    "https://thehardtackle.com/transfer-news/2026/09/12/crystal-palace-rule-out-ismaila-sarr-sale-amid-saudi-links/",
+    "https://www.transfermarkt.co.uk/ismaila-sarr/profil/spieler/410225",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, contract until 2029 and market value (~EUR 35m) from FotMob/Spotrac snippets. 2025/26 Premier League stats (28 apps, 2177 min, 9 goals, 1 assist) from theanalyst/sportbusy snippets via WebSearch; starts, xG/xA and advanced per-90 metrics not found -> null. Off-pitch/happiness status based on multiple September 2026 transfer-saga reports (Liverpool deadline-day pursuit, Saudi interest, club ruling out a sale); no direct player quote found, only reported by outlets, so confidence kept medium. Age 28 is slightly above this pool's typical 18-27 target band but included for strong sourcing and current transfer-saga relevance."
+    "notes": "DOB, contract until 2029 and market value (~EUR 35m) from FotMob/Spotrac snippets. 2025/26 Premier League stats (28 apps, 2177 min, 9 goals, 1 assist) from theanalyst/sportbusy snippets via WebSearch; starts, xG/xA and advanced per-90 metrics not found -> null. Off-pitch/happiness status based on multiple September 2026 transfer-saga reports (Liverpool deadline-day pursuit, Saudi interest, club ruling out a sale); no direct player quote found, only reported by outlets, so confidence kept medium. Age 28 is slightly above this pool's typical 18-27 target band but included for strong sourcing and current transfer-saga relevance. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts. Filled preferred_foot, height_cm."
   }
 }

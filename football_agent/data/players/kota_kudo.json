@@ -3,15 +3,17 @@
   "name": "Kōta Kudō",
   "age": 22,
   "date_of_birth": "2003-08-13",
-  "nationality": ["JPN"],
+  "nationality": [
+    "JPN"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 180,
   "current_club": "Urawa Red Diamonds",
   "current_club_league": "J1 League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ja"],
+    "languages": [
+      "ja"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/K%C5%8Dta_Kud%C5%8D",
     "https://www.urawa-reds.co.jp/en/topteamtopics/242725/",
-    "https://www.premierleague.com/en/players/535653/kota-kudo/overview"
+    "https://www.premierleague.com/en/players/535653/kota-kudo/overview",
+    "https://www.transfermarkt.co.uk/kota-kudo/profil/spieler/869280",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 13 Aug 2003, 180cm/77kg centre-back, Japan U16/U21 youth caps) and the developmental-loan-to-Fagiano-Okayama-then-return-to-Urawa-Reds-for-2026/27 career path confirmed via Wikipedia and Urawa Reds' own official announcement. No 2025/26 statistical output, market value, contract length, or transfer-preference data found and left null."
+    "notes": "Bio (DOB 13 Aug 2003, 180cm/77kg centre-back, Japan U16/U21 youth caps) and the developmental-loan-to-Fagiano-Okayama-then-return-to-Urawa-Reds-for-2026/27 career path confirmed via Wikipedia and Urawa Reds' own official announcement. No 2025/26 statistical output, market value, contract length, or transfer-preference data found and left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-03)."
   }
 }

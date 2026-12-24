@@ -3,11 +3,15 @@
   "name": "Karol Linetty",
   "age": 31,
   "date_of_birth": "1995-02-02",
-  "nationality": ["POL"],
+  "nationality": [
+    "POL"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
+  "secondary_positions": [
+    "DM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 175,
   "current_club": "Kocaelispor",
   "current_club_league": "Süper Lig",
   "contract_until": 2027,
@@ -17,18 +21,61 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "open to move",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": null, "starts": null, "minutes": null,
-                    "goals": null, "assists": null, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["experienced central midfielder", "two-way", "leadership"],
-                    "best_system": ["4-3-3", "4-2-3-1"], "weak_in": null},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 25,
+    "starts": 19,
+    "minutes": 1527,
+    "goals": 0,
+    "assists": 3,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "experienced central midfielder",
+      "two-way",
+      "leadership"
+    ],
+    "best_system": [
+      "4-3-3",
+      "4-2-3-1"
+    ],
+    "weak_in": null
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["pl"], "family_situation": null, "public_statements": [],
-                "commercial_profile": "Poland senior international, ex-Sampdoria/Torino", "notes": "public record only"},
-  "sources": ["https://www.cagdaskocaeli.com.tr/foto/28190659/kocaelispor-karol-linetty-sozlesmesi-2027", "https://www.spor41.com/haber/kocaelispor/karol-linetty-uzatma-opsiyonunu-kullandi/68536.html"],
+  "off_pitch": {
+    "languages": [
+      "pl"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": "Poland senior international, ex-Sampdoria/Torino",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://www.cagdaskocaeli.com.tr/foto/28190659/kocaelispor-karol-linetty-sozlesmesi-2027",
+    "https://www.spor41.com/haber/kocaelispor/karol-linetty-uzatma-opsiyonunu-kullandi/68536.html",
+    "https://www.transfermarkt.co.uk/karol-linetty/profil/spieler/225873",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "low", "notes": "Joined free from Torino Aug 2025; extended via option to 2027, €900k guaranteed salary. 2025/26 numeric stats not sourced."}
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Joined free from Torino Aug 2025; extended via option to 2027, €900k guaranteed salary. 2025/26 numeric stats not sourced. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm."
+  }
 }

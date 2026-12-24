@@ -3,15 +3,19 @@
   "name": "Kwasi Sibo",
   "age": 28,
   "date_of_birth": "1998-06-24",
-  "nationality": ["GHA"],
+  "nationality": [
+    "GHA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 182,
   "current_club": "Genclerbirligi",
   "current_club_league": "Süper Lig",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.4,
   "estimated_fee_eur_m": 0,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Kwasi_Sibo",
     "https://www.espn.com/soccer/player/_/id/274697/kwasi-sibo",
     "https://www.realoviedo.es/en/players/kwasi-sibo",
-    "https://www.whoscored.com/players/463426/show/kwasi-sibo"
+    "https://www.whoscored.com/players/463426/show/kwasi-sibo",
+    "https://www.transfermarkt.co.uk/kwasi-sibo/profil/spieler/538006",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "12 caps for Ghana as of 2025 and named in Queiroz's 26-man 2026 World Cup squad (2 June 2026). Left Real Oviedo (La Liga) as a free agent in Aug 2026 (64 apps/1 goal there 2024-2026; 26 apps/1,686 minutes/0 goals/0 assists in his final 2026 season) and reached a preliminary agreement with Turkish club Genclerbirligi the same month -> current_club_league set to Süper Lig on that reported (not yet fully confirmed as completed) move; flag this as the least certain field. Wages, exact contract length and market value not found -> null. Real Oviedo is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "12 caps for Ghana as of 2025 and named in Queiroz's 26-man 2026 World Cup squad (2 June 2026). Left Real Oviedo (La Liga) as a free agent in Aug 2026 (64 apps/1 goal there 2024-2026; 26 apps/1,686 minutes/0 goals/0 assists in his final 2026 season) and reached a preliminary agreement with Turkish club Genclerbirligi the same month -> current_club_league set to Süper Lig on that reported (not yet fully confirmed as completed) move; flag this as the least certain field. Wages, exact contract length and market value not found -> null. Real Oviedo is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-05)."
   }
 }

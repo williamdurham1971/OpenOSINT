@@ -3,15 +3,19 @@
   "name": "Kim Yong-hak",
   "age": 23,
   "date_of_birth": "2003-05-20",
-  "nationality": ["KOR"],
+  "nationality": [
+    "KOR"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 172,
   "current_club": "Pohang Steelers",
   "current_club_league": "K League 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.125,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ko", "pt"],
+    "languages": [
+      "ko",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +71,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Kim_Yong-hak",
-    "https://www.leftbackfootball.com/home/2023/3/24/kim-yong-hak-portimonenses-tricky-winger"
+    "https://www.leftbackfootball.com/home/2023/3/24/kim-yong-hak-portimonenses-tricky-winger",
+    "https://www.transfermarkt.co.uk/yong-hak-kim/profil/spieler/706960",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio and career path (DOB 20 May 2003, born Gwangmyeong, Gwangmyeong FC -> Pohang Steelers academy 2016 -> Portimonense [Portugal] -> back to Pohang on a one-year loan from Jan 2026, extensive South Korea youth caps U16-U23) confirmed via Wikipedia and a dedicated Left Back Football feature on his time at Portimonense. current_club listed as Pohang Steelers (the loan destination as of the source date) rather than Portimonense, the presumed parent club - availability set to 'loan possible' to reflect this loan-based situation. No 2025/26 statistical output, market value, or transfer-preference statement found."
+    "notes": "Bio and career path (DOB 20 May 2003, born Gwangmyeong, Gwangmyeong FC -> Pohang Steelers academy 2016 -> Portimonense [Portugal] -> back to Pohang on a one-year loan from Jan 2026, extensive South Korea youth caps U16-U23) confirmed via Wikipedia and a dedicated Left Back Football feature on his time at Portimonense. current_club listed as Pohang Steelers (the loan destination as of the source date) rather than Portimonense, the presumed parent club - availability set to 'loan possible' to reflect this loan-based situation. No 2025/26 statistical output, market value, or transfer-preference statement found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

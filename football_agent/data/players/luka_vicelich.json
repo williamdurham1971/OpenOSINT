@@ -3,15 +3,17 @@
   "name": "Luka Vicelich",
   "age": 18,
   "date_of_birth": "2008-05-15",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 186,
   "current_club": "Auckland FC",
   "current_club_league": "A-League Men",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.175,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": "Son of Ivan Vicelich, New Zealand's most-capped men's international ('All Whites', 88 caps) and a prominent NZ football figure.",
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Luka_Vicelich",
     "https://aucklandfc.co.nz/news/auckland-fcs-youngest-ever-player-signs-pro-contract/",
-    "https://www.friendsoffootballnz.com/2026/01/22/youngster-luka-vicelich-signs-multi-year-professional-contract-with-auckland-fc/"
+    "https://www.friendsoffootballnz.com/2026/01/22/youngster-luka-vicelich-signs-multi-year-professional-contract-with-auckland-fc/",
+    "https://www.transfermarkt.co.uk/luka-vicelich/profil/spieler/1153793",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 15 May 2008. Made his professional debut for Auckland FC on 13 Aug 2025 in the Australia Cup Round of 16 vs South Melbourne, becoming the club's youngest-ever player. Signed a professional A-League Men scholarship contract through the end of the 2027-28 season on 21 Jan 2026, becoming the club's youngest-ever professional. No verified 2025/26 first-team statistics, market value or physical data found in snippets -> null. Strong, well-documented human-interest/heritage story (son of Ivan Vicelich) makes this a notable inclusion despite thin statistical record given his very young age and limited minutes."
+    "notes": "Born 15 May 2008. Made his professional debut for Auckland FC on 13 Aug 2025 in the Australia Cup Round of 16 vs South Melbourne, becoming the club's youngest-ever player. Signed a professional A-League Men scholarship contract through the end of the 2027-28 season on 21 Jan 2026, becoming the club's youngest-ever professional. No verified 2025/26 first-team statistics, market value or physical data found in snippets -> null. Strong, well-documented human-interest/heritage story (son of Ivan Vicelich) makes this a notable inclusion despite thin statistical record given his very young age and limited minutes. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

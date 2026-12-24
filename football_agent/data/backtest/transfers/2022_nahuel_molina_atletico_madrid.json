@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 35,
+    "starts": 31,
+    "minutes": 2650,
+    "goals": 7,
+    "assists": 5,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 20.0,
+    "market_value_date": "2022-06-07"
   },
   "destination_context": {
     "coach": "Diego Simeone",
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 33,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 33,
+      "league_minutes": 2872,
       "goals": 4,
-      "assists": null
+      "assists": 2
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -58,11 +60,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Nahuel_Molina",
     "https://fbref.com/en/players/23610943/",
-    "https://en.atleticodemadrid.com/noticias/molina-is-now-a-red-white-player"
+    "https://en.atleticodemadrid.com/noticias/molina-is-now-a-red-white-player",
+    "https://www.transfermarkt.co.uk/nahuel-molina/profil/spieler/424042",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee conflict: Wikipedia EUR 10m + 5m variables (10 used as fixed part), AiScore EUR 20m. Season-1 33 apps/4 G per Wikipedia + FBref. Pre-transfer: 68 Serie A apps/10 goals across 2 Udinese seasons (aggregate, not per-season) -> per-season fields null."
+    "notes": "Fee conflict: Wikipedia EUR 10m + 5m variables (10 used as fixed part), AiScore EUR 20m. Season-1 33 apps/4 G per Wikipedia + FBref. Pre-transfer: 68 Serie A apps/10 goals across 2 Udinese seasons (aggregate, not per-season) -> per-season fields null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

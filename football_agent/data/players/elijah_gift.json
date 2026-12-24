@@ -5,12 +5,14 @@
   "date_of_birth": "2006-06-11",
   "nationality": null,
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 185,
   "current_club": "Athletic Bilbao",
   "current_club_league": "La Liga",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -65,11 +67,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Elijah_Gift",
     "https://onefootball.com/en/news/sarasketa-replaces-barandalla-at-bilbao-athletic-as-elijah-gift-heads-to-eibar-on-loan-43373701",
-    "https://www.fotmob.com/th/players/1432929/elijah-gift"
+    "https://www.fotmob.com/th/players/1432929/elijah-gift",
+    "https://www.transfermarkt.co.uk/elijah-gift/profil/spieler/1038182",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name 'Elijah Gift Izobodo John' from Wikipedia snippet suggests Nigerian heritage, but nationality was not explicitly confirmed in search snippets -> left null rather than assumed. DOB, transfer fee (~EUR 1m, 2023) and 2025/26 Bilbao Athletic stats (30 apps, 2 goals) from Wikipedia/OneFootball snippets. Currently out on loan at Eibar for 2026/27; current_club kept as Athletic Bilbao (parent club). Contract length, market value, height, foot, languages not found -> null."
+    "notes": "Full name 'Elijah Gift Izobodo John' from Wikipedia snippet suggests Nigerian heritage, but nationality was not explicitly confirmed in search snippets -> left null rather than assumed. DOB, transfer fee (~EUR 1m, 2023) and 2025/26 Bilbao Athletic stats (30 apps, 2 goals) from Wikipedia/OneFootball snippets. Currently out on loan at Eibar for 2026/27; current_club kept as Athletic Bilbao (parent club). Contract length, market value, height, foot, languages not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, contract_until."
   }
 }

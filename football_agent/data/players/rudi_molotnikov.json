@@ -3,11 +3,13 @@
   "name": "Rudi Molotnikov",
   "age": 20,
   "date_of_birth": "2006-05-23",
-  "nationality": ["SCO"],
+  "nationality": [
+    "SCO"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 179,
   "current_club": "Hibernian FC",
   "current_club_league": "Scottish Premiership",
   "contract_until": 2029,
@@ -41,7 +43,9 @@
       "still very early in first-team career (4 apps, 58 minutes in 2025/26)"
     ],
     "best_system": [],
-    "weak_in": ["minimal senior minutes to date - largely unproven at first-team level"]
+    "weak_in": [
+      "minimal senior minutes to date - largely unproven at first-team level"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
     "https://www.fotmob.com/players/1418923/rudi-allan-molotnikov",
     "https://www.footballtransfers.com/en/players/rudi-molotnikov",
     "https://www.espn.co.uk/football/player/_/id/347068/rudi-molotnikov",
-    "https://theanalyst.com/players/15274/rudi-molotnikov"
+    "https://theanalyst.com/players/15274/rudi-molotnikov",
+    "https://www.transfermarkt.co.uk/rudi-molotnikov/profil/spieler/948916",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, Scotland youth caps, and contract (through 31 May 2029) confirmed via fotmob/footballtransfers.com. Market value estimates varied widely across sources (EUR 363k-700k); EUR 588k (fotmob) entered as a mid-range figure. Very small sample size (4 apps, 58 minutes) means the stats line is not very informative - flagged as low confidence overall given limited first-team track record and no independent Wikipedia biography found."
+    "notes": "DOB, Scotland youth caps, and contract (through 31 May 2029) confirmed via fotmob/footballtransfers.com. Market value estimates varied widely across sources (EUR 363k-700k); EUR 588k (fotmob) entered as a mid-range figure. Very small sample size (4 apps, 58 minutes) means the stats line is not very informative - flagged as low confidence overall given limited first-team track record and no independent Wikipedia biography found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

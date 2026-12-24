@@ -3,15 +3,17 @@
   "name": "Abdulelah Al-Amri",
   "age": 29,
   "date_of_birth": "1997-01-15",
-  "nationality": ["KSA"],
+  "nationality": [
+    "KSA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "Al-Nassr",
   "current_club_league": "Saudi Pro League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 1.4,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["academy graduate at Al-Nassr, pro since 2017", "one-year loan spell at Al-Ittihad (Sept 2024-2025) before returning to Al-Nassr", "Saudi Arabia senior international (47 caps, 2 goals)", "from Taif, Saudi Arabia"],
+    "tags": [
+      "academy graduate at Al-Nassr, pro since 2017",
+      "one-year loan spell at Al-Ittihad (Sept 2024-2025) before returning to Al-Nassr",
+      "Saudi Arabia senior international (47 caps, 2 goals)",
+      "from Taif, Saudi Arabia"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": "From Taif, Saudi Arabia.",
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Abdulelah_Al-Amri",
     "https://www.espn.com/soccer/player/_/id/256667/abdulelah-al-amri",
-    "https://www.fotmob.com/players/848600/abdulelah-al-amri"
+    "https://www.fotmob.com/players/848600/abdulelah-al-amri",
+    "https://www.transfermarkt.co.uk/abdulelah-al-amri/profil/spieler/509894",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, career path (Al-Nassr academy, Al-Ittihad loan 2024-25, national-team caps) from Wikipedia snippet. 2025/26 per-match stats, market value, wage, contract length not found -> null."
+    "notes": "DOB, height, career path (Al-Nassr academy, Al-Ittihad loan 2024-25, national-team caps) from Wikipedia snippet. 2025/26 per-match stats, market value, wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

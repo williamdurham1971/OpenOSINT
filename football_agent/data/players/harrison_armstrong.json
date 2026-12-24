@@ -3,15 +3,19 @@
   "name": "Harrison Armstrong",
   "age": 19,
   "date_of_birth": "2007-01-19",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Everton",
   "current_club_league": "Premier League",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -20,8 +24,8 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 13,
-    "starts": null,
-    "minutes": null,
+    "starts": 6,
+    "minutes": 528,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://www.evertonfc.com/teams/men/harrisonarmstrong",
     "https://www.espn.com/soccer/player/_/id/378458/harrison-armstrong",
     "https://www.premierleague.com/en/players/609873/harrison-armstrong/overview",
-    "https://www.spotrac.com/epl/player/_/id/97249"
+    "https://www.spotrac.com/epl/player/_/id/97249",
+    "https://www.transfermarkt.co.uk/harrison-armstrong/profil/spieler/1107733",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and contract-until-2028 from Spotrac/club profile snippets. 2025/26 Premier League apps (13, all 0 goals/0 assists per snippets) noted; a separate snippet citing '5 starts in 8 matches, 413 min' appears to reference Premier League 2 (U21) football rather than first-team senior stats, so it was not merged into stats_2025_26 to avoid conflating competitions. Height, foot, market value not found -> null."
+    "notes": "DOB and contract-until-2028 from Spotrac/club profile snippets. 2025/26 Premier League apps (13, all 0 goals/0 assists per snippets) noted; a separate snippet citing '5 starts in 8 matches, 413 min' appears to reference Premier League 2 (U21) football rather than first-team senior stats, so it was not merged into stats_2025_26 to avoid conflating competitions. Height, foot, market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts, minutes. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

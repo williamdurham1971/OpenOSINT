@@ -3,11 +3,13 @@
   "name": "Benjamin Tetteh",
   "age": 29,
   "date_of_birth": "1997-07-10",
-  "nationality": ["GHA"],
+  "nationality": [
+    "GHA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 193,
   "current_club": "NK Maribor",
   "current_club_league": "Slovenian PrvaLiga",
   "contract_until": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Benjamin_Tetteh",
     "https://www.playmakerstats.com/player/benjamin-tetteh/452994",
     "https://www.soccerbase.com/players/player.sd?player_id=86619",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Slovenian_PrvaLiga"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Slovenian_PrvaLiga",
+    "https://www.transfermarkt.co.uk/benjamin-tetteh/profil/spieler/306382",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Ghanaian centre-forward, joint-top scorer (12 goals with Nikita Iosifov) of the 2025/26 Slovenian PrvaLiga for NK Maribor. Apps/minutes/assists, market value, contract and wages not publicly available -> null."
+    "notes": "Ghanaian centre-forward, joint-top scorer (12 goals with Nikita Iosifov) of the 2025/26 Slovenian PrvaLiga for NK Maribor. Apps/minutes/assists, market value, contract and wages not publicly available -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

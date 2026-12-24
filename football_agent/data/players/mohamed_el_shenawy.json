@@ -3,15 +3,17 @@
   "name": "Mohamed El Shenawy",
   "age": 37,
   "date_of_birth": "1988-12-18",
-  "nationality": ["EGY"],
+  "nationality": [
+    "EGY"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 191,
   "current_club": "Al Ahly SC",
   "current_club_league": "Egyptian Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Al Ahly captain and long-time no.1", "5 clean sheets, 12 conceded in 9 EPL matches in 2025/26 sample", "set to become one of only three Egyptians (with Mohamed Salah and Trezeguet) to play two World Cups", "part of Egypt's 2026 World Cup squad"],
+    "tags": [
+      "Al Ahly captain and long-time no.1",
+      "5 clean sheets, 12 conceded in 9 EPL matches in 2025/26 sample",
+      "set to become one of only three Egyptians (with Mohamed Salah and Trezeguet) to play two World Cups",
+      "part of Egypt's 2026 World Cup squad"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,9 +55,13 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
-    "public_statements": ["Stated in a FIFA.com interview that his ultimate ambition is to win the 2026 World Cup with Egypt."],
+    "public_statements": [
+      "Stated in a FIFA.com interview that his ultimate ambition is to win the 2026 World Cup with Egypt."
+    ],
     "commercial_profile": null,
     "happiness_status": "content",
     "happiness_notes": "Long-serving club captain heading into a second World Cup at 37; no exit signals found.",
@@ -60,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Mohamed_El_Shenawy",
     "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/mohamed-el-shenawy-interview-egypt",
-    "https://footystats.org/players/egypt/mohamed-el-shenawy"
+    "https://footystats.org/players/egypt/mohamed-el-shenawy",
+    "https://www.transfermarkt.co.uk/mohamed-el-shenawy/profil/spieler/134573",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address GK under-representation via the Egyptian Premier League. Age (37) is above the requested 18-28 band but included for the strong real story (veteran national captain, second World Cup). 2025/26 EPL sample stats (9 apps, 12 conceded, 5 clean sheets) per footystats snippet -- treated as partial-season data, so starts/minutes left null. Height, foot, contract length, wages, market value not found -> null. Al Ahly is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address GK under-representation via the Egyptian Premier League. Age (37) is above the requested 18-28 band but included for the strong real story (veteran national captain, second World Cup). 2025/26 EPL sample stats (9 apps, 12 conceded, 5 clean sheets) per footystats snippet -- treated as partial-season data, so starts/minutes left null. Height, foot, contract length, wages, market value not found -> null. Al Ahly is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

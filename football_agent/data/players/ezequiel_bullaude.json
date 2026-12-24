@@ -3,15 +3,19 @@
   "name": "Ezequiel Bullaude",
   "age": 25,
   "date_of_birth": "2000-10-26",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 184,
   "current_club": "Club Tijuana (on loan from Santos Laguna)",
   "current_club_league": "Liga MX",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ezequiel_Bullaude",
     "https://www.fotmob.com/players/972098/ezequiel-bullaude",
-    "https://www.clubsantos.mx/en/players/ezequiel-eduardo-bullaude"
+    "https://www.clubsantos.mx/en/players/ezequiel-eduardo-bullaude",
+    "https://www.transfermarkt.co.uk/ezequiel-bullaude/profil/spieler/627068",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, and career path (Feyenoord/Boca Juniors loan/Fortuna Sittard loan -> Santos Laguna -> Tijuana loan) from Wikipedia/Fotmob/Club Santos snippets. The 9 apps/3 goals figure was surfaced in an earlier general Santos-Laguna-scorers search and is treated as a recent-form snapshot rather than a full-season total; minutes and market value not found -> null. Rights held by Santos Laguna (parent club) despite currently playing at Tijuana, so listed under Santos Laguna for the assignment's club-coverage purposes with loan-possible availability."
+    "notes": "DOB, nationality, and career path (Feyenoord/Boca Juniors loan/Fortuna Sittard loan -> Santos Laguna -> Tijuana loan) from Wikipedia/Fotmob/Club Santos snippets. The 9 apps/3 goals figure was surfaced in an earlier general Santos-Laguna-scorers search and is treated as a recent-form snapshot rather than a full-season total; minutes and market value not found -> null. Rights held by Santos Laguna (parent club) despite currently playing at Tijuana, so listed under Santos Laguna for the assignment's club-coverage purposes with loan-possible availability. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

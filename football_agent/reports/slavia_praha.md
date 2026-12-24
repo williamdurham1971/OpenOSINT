@@ -87,38 +87,36 @@ Profile: two-footed creator with UCL-level pace of thought, 21-26
 Why: Pech sold to Young Boys; Provod is the only established creator  
 Budget: €4m · wage ceiling €0.8m net
 
+- **Mathis Suray** — 82.1/100 (strong match, confidence medium)
+  - Mathis Suray → Slavia Praha at AM: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Bo Åsulv Hegland** — 80.1/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → Slavia Praha at AM: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (46).
-- **Serginho** — 75.3/100 (good match, confidence medium)
-  - Serginho → Slavia Praha at AM: good match (75.3/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (54).
-- **Reiss Nelson** — 74.8/100 (good match, confidence medium)
-  - Reiss Nelson → Slavia Praha at AM: good match (74.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Milutin Vidosavljević** — 79.3/100 (strong match, confidence medium)
+  - Milutin Vidosavljević → Slavia Praha at AM: strong match (79.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### ST — medium priority
 Profile: mobile striker to complement the target-man Chorý  
 Why: Tijani and Prekop departed; Chytil is the only alternative  
 Budget: €3m · wage ceiling €0.6m net
 
+- **Michele Šego** — 75.6/100 (good match, confidence medium)
+  - Michele Šego → Slavia Praha at ST: good match (75.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 75.2/100 (good match, confidence medium)
   - Nicolás López → Slavia Praha at ST: good match (75.2/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-- **Sōta Nakamura** — 72.8/100 (good match, confidence medium)
-  - Sōta Nakamura → Slavia Praha at ST: good match (72.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Tiago Coimbra** — 72.8/100 (good match, confidence medium)
-  - Tiago Coimbra → Slavia Praha at ST: good match (72.8/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Simon Becher** — 74.6/100 (good match, confidence medium)
+  - Simon Becher → Slavia Praha at ST: good match (74.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### CB — low priority
 Profile: quick left-footed CB for the back three  
 Why: Volume is fine (7 CBs) but pace against elite forwards was exposed in 2025/26 UCL  
 Budget: €3m · wage ceiling €0.6m net
 
-- **Jack Milne** — 73.7/100 (good match, confidence medium)
-  - Jack Milne → Slavia Praha at CB: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-- **Sean Zawadzki** — 66.8/100 (good match, confidence medium)
-  - Sean Zawadzki → Slavia Praha at CB: good match (66.8/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (48).
-- **Craig Halkett** — 66.2/100 (good match, confidence medium)
-  - Craig Halkett → Slavia Praha at CB: good match (66.2/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
-  - ⚠ Current club publicly not selling.
+- **Sean Zawadzki** — 72.0/100 (good match, confidence medium)
+  - Sean Zawadzki → Slavia Praha at CB: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Jack Milne** — 71.3/100 (good match, confidence medium)
+  - Jack Milne → Slavia Praha at CB: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (36).
+- **Gora Diouf** — 68.1/100 (good match, confidence medium)
+  - Gora Diouf → Slavia Praha at CB: good match (68.1/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 
 ## Sources
 

@@ -3,11 +3,15 @@
   "name": "Jordan Larsson",
   "age": 28,
   "date_of_birth": "1997-06-20",
-  "nationality": ["SWE"],
+  "nationality": [
+    "SWE"
+  ],
   "position": "ST",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 175,
   "current_club": "F.C. Copenhagen",
   "current_club_league": "Danish Superliga",
   "contract_until": 2027,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Swedish forward, son of Henrik Larsson", "FC Copenhagen's regular no.9", "consistent goal + assist output"],
+    "tags": [
+      "Swedish forward, son of Henrik Larsson",
+      "FC Copenhagen's regular no.9",
+      "consistent goal + assist output"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sv", "da"],
+    "languages": [
+      "sv",
+      "da"
+    ],
     "family_situation": "Son of former Sweden/Celtic/Barcelona striker Henrik Larsson (public record).",
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +67,13 @@
   },
   "sources": [
     "https://www.soccerway.com/player/larsson-jordan/EHQtR0f6",
-    "https://www.worldfootball.net/competition/co109/denmark-superliga/se95736/2025-2026/statistics-scorers/"
+    "https://www.worldfootball.net/competition/co109/denmark-superliga/se95736/2025-2026/statistics-scorers/",
+    "https://www.transfermarkt.co.uk/jordan-larsson/profil/spieler/308552",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 28 is above the 19-26 priority band; included as a proven, contract-2027 Superliga top scorer (25 apps, 8 goals, 5 assists 2025/26 per soccerway). Market value EUR 3.1m per soccerway."
+    "notes": "Age 28 is above the 19-26 priority band; included as a proven, contract-2027 Superliga top scorer (25 apps, 8 goals, 5 assists 2025/26 per soccerway). Market value EUR 3.1m per soccerway. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

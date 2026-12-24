@@ -100,37 +100,36 @@ Budget: €40m · wage ceiling €5m net
 - **Chris Richards** — 86.9/100 (strong match, confidence medium)
   - Chris Richards → Aston Villa at CB: strong match (86.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
+- **Calvin Bassey** — 86.8/100 (strong match, confidence medium)
+  - Calvin Bassey → Aston Villa at CB: strong match (86.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Fikayo Tomori** — 85.9/100 (strong match, confidence medium)
   - Fikayo Tomori → Aston Villa at CB: strong match (85.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Liam Scales** — 84.4/100 (strong match, confidence medium)
-  - Liam Scales → Aston Villa at CB: strong match (84.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### DM — medium priority
 Profile: ball-winning No.6 with range of passing, 21-26  
 Why: Onana out until spring 2027 with ACL, Barrenechea sold; Kamara has an injury history and Goretzka is 31 on a short contract.  
 Budget: €35m · wage ceiling €5m net
 
+- **Lucien Agoumé** — 79.1/100 (strong match, confidence medium)
+  - Lucien Agoumé → Aston Villa at DM: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Gjivai Zechiël** — 79.0/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Aston Villa at DM: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
 - **Kamiel Van de Perre** — 78.9/100 (strong match, confidence medium)
   - Kamiel Van de Perre → Aston Villa at DM: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (47).
   - ⚠ Current club publicly not selling.
-- **Adrián Bernabé** — 78.4/100 (strong match, confidence medium)
-  - Adrián Bernabé → Aston Villa at DM: strong match (78.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Nicolai Remberg** — 77.6/100 (good match, confidence medium)
-  - Nicolai Remberg → Aston Villa at DM: good match (77.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: pressing forward who runs channels and finishes at 0.5+ goals p90 (Watkins benchmark), 22-26  
 Why: Watkins (16 PL goals) sold to Al Hilal; Jackson on a structure that may be a loan; Abraham 28 and injury-uncertain.  
 Budget: €50m · wage ceiling €6m net
 
-- **Amine Gouiri** — 75.6/100 (good match, confidence high)
-  - Amine Gouiri → Aston Villa at ST: good match (75.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Warren Madrigal** — 78.8/100 (strong match, confidence high)
+  - Warren Madrigal → Aston Villa at ST: strong match (78.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Folarin Balogun** — 77.9/100 (good match, confidence high)
+  - Folarin Balogun → Aston Villa at ST: good match (77.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Georges Mikautadze** — 77.0/100 (good match, confidence high)
+  - Georges Mikautadze → Aston Villa at ST: good match (77.0/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
   - ⚠ Current club publicly not selling.
-- **Nicolò Tresoldi** — 75.4/100 (good match, confidence high)
-  - Nicolò Tresoldi → Aston Villa at ST: good match (75.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Andrej Ilić** — 74.3/100 (good match, confidence high)
-  - Andrej Ilić → Aston Villa at ST: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### AM — low priority
 Profile: creative No.10 / carrier with end product  
@@ -140,11 +139,11 @@ Budget: €25m · wage ceiling €4m net
 - **Callum O'Hare** — 72.0/100 (good match, confidence medium)
   - Callum O'Hare → Aston Villa at AM: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
   - ⚠ Would block a young starter (Johan Manzambi, 20) — check pathway politics.
-- **Ludovic Blas** — 70.0/100 (good match, confidence medium)
-  - Ludovic Blas → Aston Villa at AM: good match (70.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Kristian Hlynsson** — 72.0/100 (good match, confidence medium)
+  - Kristian Hlynsson → Aston Villa at AM: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Would block a young starter (Johan Manzambi, 20) — check pathway politics.
-- **Bo Åsulv Hegland** — 69.8/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Aston Villa at AM: good match (69.8/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (47).
+- **Ernest Muçi** — 70.3/100 (good match, confidence medium)
+  - Ernest Muçi → Aston Villa at AM: good match (70.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
   - ⚠ Would block a young starter (Johan Manzambi, 20) — check pathway politics.
 
 ## Sources

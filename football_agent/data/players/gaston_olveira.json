@@ -3,11 +3,14 @@
   "name": "Gastón Olveira",
   "age": 33,
   "date_of_birth": "1993-04-21",
-  "nationality": ["PAR", "URU"],
+  "nationality": [
+    "PAR",
+    "URU"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 191,
   "current_club": "Club Olimpia",
   "current_club_league": "División Profesional Paraguay (Copa de Primera)",
   "contract_until": null,
@@ -53,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [
       "Said in his first Paraguay national-team call-up interview (ESPN) that 'the dream of playing a World Cup is always latent.'"
@@ -69,11 +74,13 @@
     "https://espndeportes.espn.com/futbol/paraguay/nota/_/id/16392659/gaston-olveira-olimpia-seleccion-nacionalidad-gustavo-alfaro",
     "https://www.abc.com.py/deportes/futbol/olimpia/2026/09/21/alerta-olimpia-los-partidos-que-no-jugara-gaston-olveira-por-la-fecha-fifa/",
     "https://espndeportes.espn.com/futbol/paraguay/nota/_/id/16473518/gaston-olveira-seleccion-primera-convocatoria",
-    "https://d10.ultimahora.com/se-sumo-gaston-olveira-al-operativo-mundial"
+    "https://d10.ultimahora.com/se-sumo-gaston-olveira-al-operativo-mundial",
+    "https://www.transfermarkt.co.uk/gaston-olveira/profil/spieler/301722",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- goalkeeper at Club Olimpia since 2021, confirmed via TheObjective, ESPN (two separate articles), ABC Color and D10/Ultima Hora. Born 21 Apr 1993 in Montevideo, formed at River Plate (Uruguay), naturalized Paraguayan in 2026 and named in Paraguay's 26-man 2026 World Cup squad by Gustavo Alfaro as backup GK. Outside the 18-27 target age band (age 33) but included as an exceptionally well-documented, currently-active real story for the previously-uncovered Olimpia/Paraguay slot per assignment guidance that a strong verified story outweighs age fit. Apps, minutes, height, contract and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- goalkeeper at Club Olimpia since 2021, confirmed via TheObjective, ESPN (two separate articles), ABC Color and D10/Ultima Hora. Born 21 Apr 1993 in Montevideo, formed at River Plate (Uruguay), naturalized Paraguayan in 2026 and named in Paraguay's 26-man 2026 World Cup squad by Gustavo Alfaro as backup GK. Outside the 18-27 target age band (age 33) but included as an exceptionally well-documented, currently-active real story for the previously-uncovered Olimpia/Paraguay slot per assignment guidance that a strong verified story outweighs age fit. Apps, minutes, height, contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

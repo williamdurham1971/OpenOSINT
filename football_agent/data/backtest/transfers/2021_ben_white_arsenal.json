@@ -25,16 +25,18 @@
     "season": "2020/21",
     "competition": "Premier League",
     "apps": 36,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "starts": 36,
+    "minutes": 3196,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
       "ball-playing"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 28.0,
+    "market_value_date": "2021-05-28"
   },
   "destination_context": {
     "coach": "Mikel Arteta",
@@ -47,11 +49,11 @@
   "outcome": {
     "season1": {
       "season": "2021/22",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 32,
+      "league_starts": 32,
+      "league_minutes": 2880,
+      "goals": 0,
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -63,11 +65,13 @@
     "https://www.skysports.com/transfer/news/11670/12341314/ben-white-arsenal-sign-defender-from-brighton-in-50m-transfer",
     "https://www.arsenal.com/men/players/ben-white",
     "https://en.wikipedia.org/wiki/Ben_White_(footballer)",
-    "https://www.premierleague.com/news/2202251"
+    "https://www.premierleague.com/news/2202251",
+    "https://www.transfermarkt.co.uk/ben-white/profil/spieler/335721",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee GBP 50m (EUR conversion ~58.5m). Pre 2020/21: 36 PL apps verified. Season-1 league stats NOT verified in searches -> null. Arsenal finished 5th in 2021/22. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee GBP 50m (EUR conversion ~58.5m). Pre 2020/21: 36 PL apps verified. Season-1 league stats NOT verified in searches -> null. Arsenal finished 5th in 2021/22. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

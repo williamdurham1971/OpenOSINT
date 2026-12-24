@@ -3,15 +3,20 @@
   "name": "Ernest Poku",
   "age": 22,
   "date_of_birth": "2004-01-28",
-  "nationality": ["NED", "GHA"],
+  "nationality": [
+    "NED",
+    "GHA"
+  ],
   "position": "RW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "Bayer Leverkusen",
   "current_club_league": "Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +24,11 @@
   "availability": "for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
-    "minutes": 1434,
+    "apps": 29,
+    "starts": 16,
+    "minutes": 1485,
     "goals": 5,
-    "assists": 4,
+    "assists": 5,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +40,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["lightning-fast winger", "born in Hamburg to Ghanaian parents, Netherlands youth international pathway", "joined Leverkusen for EUR 12m in 2025", "reported loan exit to Besiktas after being poised to leave Leverkusen with Premier League interest (Sunderland, Nottingham Forest)"],
+    "tags": [
+      "lightning-fast winger",
+      "born in Hamburg to Ghanaian parents, Netherlands youth international pathway",
+      "joined Leverkusen for EUR 12m in 2025",
+      "reported loan exit to Besiktas after being poised to leave Leverkusen with Premier League interest (Sunderland, Nottingham Forest)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["nl", "de"],
+    "languages": [
+      "nl",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +74,13 @@
     "https://www.bundesliga.com/en/bundesliga/news/who-is-ernest-poku-bayer-leverkusen-netherlands-ghana-forward-33469",
     "https://sports.yahoo.com/articles/attacker-ernest-poku-22-poised-111500901.html",
     "https://www.bundesliga.com/en/bundesliga/news/ernest-poku-leaves-bayer-leverkusen-joins-besiktas-38823",
-    "https://onefootball.com/en/news/official-ernest-poku-joins-bayer-leverkusen-for-12m-41500117"
+    "https://onefootball.com/en/news/official-ernest-poku-joins-bayer-leverkusen-for-12m-41500117",
+    "https://www.transfermarkt.co.uk/ernest-poku/profil/spieler/718303",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 28 Jan 2004, dual Dutch/Ghanaian background (born Hamburg to Ghanaian parents, came through Amsterdam amateur side SV Robinhood) per Bundesliga.com. Joined Leverkusen for EUR 12m in 2025. Sources conflict on his current status as of Sept 2026: one Bundesliga.com headline says he 'leaves Bayer Leverkusen, joins Besiktas' on loan, while a Yahoo Sports piece frames him as merely 'poised for exit' with Sunderland/Nottingham Forest interest. current_club is kept as Bayer Leverkusen (his contracted parent club) with availability set to 'for sale' given the unresolved/loan-linked reporting; this should be re-verified. 2025/26 Bundesliga stats (1434 min, 5G/4A) from a search snippet; apps/starts not found, left null."
+    "notes": "DOB 28 Jan 2004, dual Dutch/Ghanaian background (born Hamburg to Ghanaian parents, came through Amsterdam amateur side SV Robinhood) per Bundesliga.com. Joined Leverkusen for EUR 12m in 2025. Sources conflict on his current status as of Sept 2026: one Bundesliga.com headline says he 'leaves Bayer Leverkusen, joins Besiktas' on loan, while a Yahoo Sports piece frames him as merely 'poised for exit' with Sunderland/Nottingham Forest interest. current_club is kept as Bayer Leverkusen (his contracted parent club) with availability set to 'for sale' given the unresolved/loan-linked reporting; this should be re-verified. 2025/26 Bundesliga stats (1434 min, 5G/4A) from a search snippet; apps/starts not found, left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"minutes\": 1434, \"assists\": 4}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

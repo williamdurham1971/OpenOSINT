@@ -3,15 +3,17 @@
   "name": "Gabriel Silva",
   "age": 24,
   "date_of_birth": "2002-03-22",
-  "nationality": ["POR"],
+  "nationality": [
+    "POR"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 177,
   "current_club": "SC Braga",
   "current_club_league": "Liga Portugal",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": 3.5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 40,
@@ -19,10 +21,10 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
-    "minutes": 1647,
-    "goals": 4,
+    "apps": 29,
+    "starts": 26,
+    "minutes": 2245,
+    "goals": 6,
     "assists": 0,
     "xg": null,
     "xa": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["right-footed left winger", "signed by Braga from Santa Clara for EUR 3.5m on 1 July 2026", "contract to June 2031 with a EUR 40m release clause"],
+    "tags": [
+      "right-footed left winger",
+      "signed by Braga from Santa Clara for EUR 3.5m on 1 July 2026",
+      "contract to June 2031 with a EUR 40m release clause"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://www.fotmob.com/players/1173684/gabriel-silva",
     "https://www.playmakerstats.com/player/gabriel-silva/609293",
-    "https://www.whoscored.com/players/397849/show/gabriel-silva"
+    "https://www.whoscored.com/players/397849/show/gabriel-silva",
+    "https://www.transfermarkt.co.uk/gabriel-silva/profil/spieler/627224",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 22 March 2002, right-footed, per fotmob. 2025/26 Liga Portugal season stats (1647 min, 4 goals, 0 assists) were recorded at Santa Clara before his transfer to Braga on 1 July 2026 for EUR 3.5m, contract to June 2031 with a EUR 40m release clause (per search snippets on the Braga move). current_club set to Braga as his contracted club at as_of date; apps/starts and minutes-adjusted metrics after the move not yet available."
+    "notes": "DOB 22 March 2002, right-footed, per fotmob. 2025/26 Liga Portugal season stats (1647 min, 4 goals, 0 assists) were recorded at Santa Clara before his transfer to Braga on 1 July 2026 for EUR 3.5m, contract to June 2031 with a EUR 40m release clause (per search snippets on the Braga move). current_club set to Braga as his contracted club at as_of date; apps/starts and minutes-adjusted metrics after the move not yet available. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes, goals; replaced mid-season values {\"minutes\": 1647, \"goals\": 4}. Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Armando González",
   "age": 23,
   "date_of_birth": "2003-04-20",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Olympiacos",
   "current_club_league": "Super League Greece",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 8.5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["boyhood Chivas academy product, 8 years at the club", "Liga MX Golden Boot winner (reported by SI) off a breakout 2025/26 season", "led to a Mexico national-team call-up", "moved to Olympiacos for an initial USD 10m (~EUR 8.5m) plus EUR 2m add-ons, 4-year deal + option year", "Chivas retained a 20% sell-on clause"],
+    "tags": [
+      "boyhood Chivas academy product, 8 years at the club",
+      "Liga MX Golden Boot winner (reported by SI) off a breakout 2025/26 season",
+      "led to a Mexico national-team call-up",
+      "moved to Olympiacos for an initial USD 10m (~EUR 8.5m) plus EUR 2m add-ons, 4-year deal + option year",
+      "Chivas retained a 20% sell-on clause"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [
       "'I will die for this shirt' - first public words as an Olympiacos player (Yahoo Sports, Sept 2026)."
@@ -63,11 +73,13 @@
     "https://sports.yahoo.com/articles/olympiacos-advanced-talks-sign-mexican-073531905.html",
     "https://sports.yahoo.com/articles/armando-gonzalez-die-shirt-first-163643576.html",
     "https://www.si.com/soccer/liga-mx-loses-golden-boot-winner-mexico-star-european-transfer",
-    "https://en.wikipedia.org/wiki/Armando_Gonz%C3%A1lez_(footballer,_born_2003)"
+    "https://en.wikipedia.org/wiki/Armando_Gonz%C3%A1lez_(footballer,_born_2003)",
+    "https://www.transfermarkt.co.uk/armando-gonzalez/profil/spieler/837619",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "high",
-    "notes": "DOB, transfer fee structure (USD 10m plus EUR 2m add-ons, 20% sell-on clause, 4+1 year deal) and the Golden-Boot/national-team-callup background corroborated across Yahoo Sports and SI. Public commitment quote directly sourced to a Yahoo Sports article covering his unveiling. As a brand-new arrival, no Olympiacos 2026/27 stats exist yet -> stats block reflects the prior Chivas competition with values null (Liga MX 2025/26 numbers themselves not independently re-verified this session). Market value, wage not found -> null."
+    "notes": "DOB, transfer fee structure (USD 10m plus EUR 2m add-ons, 20% sell-on clause, 4+1 year deal) and the Golden-Boot/national-team-callup background corroborated across Yahoo Sports and SI. Public commitment quote directly sourced to a Yahoo Sports article covering his unveiling. As a brand-new arrival, no Olympiacos 2026/27 stats exist yet -> stats block reflects the prior Chivas competition with values null (Liga MX 2025/26 numbers themselves not independently re-verified this session). Market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

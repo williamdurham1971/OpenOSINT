@@ -3,14 +3,16 @@
   "name": "Rodrigo Pinheiro",
   "age": 24,
   "date_of_birth": "2002-08-28",
-  "nationality": ["POR"],
+  "nationality": [
+    "POR"
+  ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "FC Famalicão",
   "current_club_league": "Liga Portugal",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -19,10 +21,10 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": 19,
-    "starts": 19,
-    "minutes": null,
-    "goals": 1,
+    "apps": 29,
+    "starts": 29,
+    "minutes": 2572,
+    "goals": 3,
     "assists": 2,
     "xg": null,
     "xa": null,
@@ -40,7 +42,9 @@
       "reported Olympiacos target, EUR 7m-rated",
       "top of several clubs' wish lists per Roundtable.io reporting"
     ],
-    "best_system": ["back-four system with attacking full-back overlaps"],
+    "best_system": [
+      "back-four system with attacking full-back overlaps"
+    ],
     "weak_in": []
   },
   "mental_profile": {
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://roundtable.io/sports/soccer/slgr/olympiacos/olympiacos-working-on-signing-famalicaos-7m-rated-defender",
     "https://www.fotmob.com/players/1080508/rodrigo-pinheiro",
-    "https://fbref.com/en/squads/2de656d5/Famalicao-Stats"
+    "https://fbref.com/en/squads/2de656d5/Famalicao-Stats",
+    "https://www.transfermarkt.co.uk/rodrigo-pinheiro/profil/spieler/549038",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 28 August 2002; right-back at Famalicao. 2025/26 Liga Portugal: 19 starts (of 19 apps), 1 goal, 2 assists, 7.19 average rating. A Roundtable.io report describes Olympiacos as working on a deal for the EUR 7m-rated defender, with 'clubs' wish lists' interest noted; no other specific suitor clubs were named so preferred_clubs/off_pitch fields are left minimal rather than invented. Height, preferred foot, contract length and precise minutes not found -> null. Genuinely adds Famalicao depth in a position (attacking right-back) not covered by the pool's existing five Famalicao-tagged entries."
+    "notes": "Born 28 August 2002; right-back at Famalicao. 2025/26 Liga Portugal: 19 starts (of 19 apps), 1 goal, 2 assists, 7.19 average rating. A Roundtable.io report describes Olympiacos as working on a deal for the EUR 7m-rated defender, with 'clubs' wish lists' interest noted; no other specific suitor clubs were named so preferred_clubs/off_pitch fields are left minimal rather than invented. Height, preferred foot, contract length and precise minutes not found -> null. Genuinely adds Famalicao depth in a position (attacking right-back) not covered by the pool's existing five Famalicao-tagged entries. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes, goals; replaced mid-season values {\"apps\": 19, \"starts\": 19, \"goals\": 1}. Filled preferred_foot, height_cm, contract_until."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Seymour Reid",
   "age": 18,
   "date_of_birth": "2008-03-04",
-  "nationality": ["JAM"],
+  "nationality": [
+    "JAM"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "New York City FC",
   "current_club_league": "MLS",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.4,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Seymour_Reid_(footballer)",
     "https://www.hudsonriverblue.com/nycfc-transfer-tracker-2/",
     "https://www.fotmob.com/players/1726789/seymour-reid",
-    "https://www.newyorkcityfc.com/players/seymour-reid/"
+    "https://www.newyorkcityfc.com/players/seymour-reid/",
+    "https://www.transfermarkt.co.uk/seymour-reid/profil/spieler/1299718",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, Jamaican nationality, and homegrown NYCFC contract through 2029 (option 2030) confirmed via Wikipedia. The '7 goals in 11 appearances' figure is from his breakout 2025 stretch per Wikipedia snippet; the '0 goals, 0 assists, 23 minutes' figure is a separate, much smaller 2026 season sample from FotMob - both are reported here together (apps=11/goals=7 from 2025, minutes=23 from limited 2026 action) because the two periods could not be fully reconciled from snippets; treat stats_2025_26 as a mixed, low-confidence composite. He is currently out on loan at Sporting Kansas City (through the 2027 MLS Sprint Season) rather than playing for NYCFC first team, hence availability set to 'loan possible' and current_club kept as parent club NYCFC per contract holder."
+    "notes": "DOB, Jamaican nationality, and homegrown NYCFC contract through 2029 (option 2030) confirmed via Wikipedia. The '7 goals in 11 appearances' figure is from his breakout 2025 stretch per Wikipedia snippet; the '0 goals, 0 assists, 23 minutes' figure is a separate, much smaller 2026 season sample from FotMob - both are reported here together (apps=11/goals=7 from 2025, minutes=23 from limited 2026 action) because the two periods could not be fully reconciled from snippets; treat stats_2025_26 as a mixed, low-confidence composite. He is currently out on loan at Sporting Kansas City (through the 2027 MLS Sprint Season) rather than playing for NYCFC first team, hence availability set to 'loan possible' and current_club kept as parent club NYCFC per contract holder. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Yago Cariello",
   "age": 27,
   "date_of_birth": "1999-07-27",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 186,
   "current_club": "Ulsan HD",
   "current_club_league": "K League 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.9,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Yago_Cariello",
     "https://www.koreatimes.co.kr/sports/20240709/k-league-champions-ulsan-sign-korean-international-jung-woo-young-and-brazilian-striker-yago",
     "https://www.fotmob.com/players/1354250/yago-cariello",
-    "https://www.sofascore.com/player/yago-cariello/1019266"
+    "https://www.sofascore.com/player/yago-cariello/1019266",
+    "https://www.transfermarkt.co.uk/yago-cariello/profil/spieler/939763",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 27 July 1999, Brazilian, 186cm, Ulsan HD no. 99, signed July 2024) confirmed via Wikipedia and Korea Times. He is reported as the 2026 K League 1 top goalscorer with 13 goals as of the search snippet (a different snippet also cited 10 goals + 1 assist for the 2024-25 'Super League' campaign, which appears to reference an earlier season/competition and was not used to avoid conflating seasons). Apps, minutes and advanced metrics for 2025/26 were not found and are left null. No market value or transfer-preference information found."
+    "notes": "Bio (DOB 27 July 1999, Brazilian, 186cm, Ulsan HD no. 99, signed July 2024) confirmed via Wikipedia and Korea Times. He is reported as the 2026 K League 1 top goalscorer with 13 goals as of the search snippet (a different snippet also cited 10 goals + 1 assist for the 2024-25 'Super League' campaign, which appears to reference an earlier season/competition and was not used to avoid conflating seasons). Apps, minutes and advanced metrics for 2025/26 were not found and are left null. No market value or transfer-preference information found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-21)."
   }
 }

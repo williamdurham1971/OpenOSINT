@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 7.5,
+    "market_value_date": "2022-06-03"
   },
   "destination_context": {
     "coach": "Imanol Alguacil",
@@ -47,7 +49,7 @@
       "season": "2022/23",
       "league_apps": 35,
       "league_starts": 29,
-      "league_minutes": null,
+      "league_minutes": 2454,
       "goals": 9,
       "assists": 4
     },
@@ -60,11 +62,13 @@
   "sources": [
     "https://www.soccerway.com/players/takefusa-kubo/482505/",
     "https://fbref.com:443/en/players/16aa3654/Takefusa-Kubo",
-    "https://www.statscrew.com/worldfootball/stats/t-REASO607/y-2022"
+    "https://www.statscrew.com/worldfootball/stats/t-REASO607/y-2022",
+    "https://www.transfermarkt.co.uk/takefusa-kubo/profil/spieler/405398",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee EUR 6.5m (Soccerway); Real Madrid reportedly retained 50% sell-on (not verified). Pre-transfer 2021/22 was a loan at Mallorca - stats not verified -> null. Lower-fee mid-table sample."
+    "notes": "Fee EUR 6.5m (Soccerway); Real Madrid reportedly retained 50% sell-on (not verified). Pre-transfer 2021/22 was a loan at Mallorca - stats not verified -> null. Lower-fee mid-table sample. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

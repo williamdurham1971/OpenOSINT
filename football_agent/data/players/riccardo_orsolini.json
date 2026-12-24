@@ -3,11 +3,13 @@
   "name": "Riccardo Orsolini",
   "age": 29,
   "date_of_birth": "1997-01-24",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "RW",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 186,
   "current_club": "Bologna",
   "current_club_league": "Serie A",
   "contract_until": 2027,
@@ -20,7 +22,7 @@
   "stats_2025_26": {
     "competition": "Serie A",
     "apps": 35,
-    "starts": null,
+    "starts": 26,
     "minutes": 2115,
     "goals": 10,
     "assists": 1,
@@ -35,20 +37,41 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left-footed right winger", "cuts inside to shoot", "prolific finisher (10 league goals, 14 all comps 2025/26)", "Italy international"],
+    "tags": [
+      "left-footed right winger",
+      "cuts inside to shoot",
+      "prolific finisher (10 league goals, 14 all comps 2025/26)",
+      "Italy international"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["it"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
+  "off_pitch": {
+    "languages": [
+      "it"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
   "sources": [
     "https://www.fotmob.com/players/661761/riccardo-orsolini",
-    "https://m.aiscore.com/player-riccardo-orsolini/zrkn6in3w0s0qle"
+    "https://m.aiscore.com/player-riccardo-orsolini/zrkn6in3w0s0qle",
+    "https://www.transfermarkt.co.uk/riccardo-orsolini/profil/spieler/368482",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract expires June 2027. Market value estimates vary widely (EUR 14.1m-25m across FotMob/AiScore/Transfermarkt-cited/Soccerway); used Soccerway's EUR 17.9m as a mid-range figure. 2025/26: 35 Serie A apps, 10 goals, 1 assist, 2115 minutes; 51 apps/14 goals all competitions. estimated_fee_eur_m is a researcher estimate near market value."
+    "notes": "Contract expires June 2027. Market value estimates vary widely (EUR 14.1m-25m across FotMob/AiScore/Transfermarkt-cited/Soccerway); used Soccerway's EUR 17.9m as a mid-range figure. 2025/26: 35 Serie A apps, 10 goals, 1 assist, 2115 minutes; 51 apps/14 goals all competitions. estimated_fee_eur_m is a researcher estimate near market value. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set starts. Filled height_cm."
   }
 }

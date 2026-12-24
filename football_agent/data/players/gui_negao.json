@@ -8,8 +8,8 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "SC Corinthians Paulista",
   "current_club_league": "Campeonato Brasileiro Série A",
   "contract_until": 2030,
@@ -66,11 +66,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Gui_Neg%C3%A3o",
     "https://www.fotmob.com/players/1652599/gui-negao",
-    "https://sofifa.com/player/13073387/guilherme-william-silva-inacio/260024"
+    "https://sofifa.com/player/13073387/guilherme-william-silva-inacio/260024",
+    "https://www.transfermarkt.co.uk/gui-negao/profil/spieler/1257133",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name Guilherme William Silva Inácio. Brazilian Série A calendar-year season. market_value_eur_m (10.6) is a FotMob transfer-value estimate, not confirmed Transfermarkt -> treat cautiously. 2026 league minutes very limited (150) so goal output (0) reflects small sample, not a full-season null-goal record. estimated_fee_eur_m is researcher's reasoned estimate given his market-value estimate and age. Career total across 2025-26 reported elsewhere as ~4 goals in 37 apps."
+    "notes": "Full name Guilherme William Silva Inácio. Brazilian Série A calendar-year season. market_value_eur_m (10.6) is a FotMob transfer-value estimate, not confirmed Transfermarkt -> treat cautiously. 2026 league minutes very limited (150) so goal output (0) reflects small sample, not a full-season null-goal record. estimated_fee_eur_m is researcher's reasoned estimate given his market-value estimate and age. Career total across 2025-26 reported elsewhere as ~4 goals in 37 apps. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

@@ -21,11 +21,11 @@
   "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 32,
+    "starts": 25,
+    "minutes": 2223,
     "goals": 12,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -70,11 +70,13 @@
     "https://www.espn.com/soccer/player/matches/_/id/241187/jean-philippe-mateta",
     "https://www.livescore.com/en/season-stats/jean-philippe-mateta/40912/",
     "https://www.footballtransfers.com/en/players/jeanphilippe-mateta",
-    "https://ca.soccerway.com/player/mateta-jean-philippe/nsFUj6GN"
+    "https://ca.soccerway.com/player/mateta-jean-philippe/nsFUj6GN",
+    "https://www.transfermarkt.co.uk/jean-philippe-mateta/profil/spieler/420002",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until June 2027 (Soccerway / Roundtable snippets, seen 2026-09-08). 2025/26: 12 Premier League goals; all-competition totals reported inconsistently as 16 goals (YouTube compilation) vs 17 goals in 46 games (snippet) - only the PL goals figure is entered; apps/minutes null. Transfermarkt value EUR 30m cited in a snippet (date not shown); FootballTransfers ETV EUR 36-44m. estimated_fee is researcher's estimate (age 29, one year left). Height/DOB/foot from public record."
+    "notes": "Contract until June 2027 (Soccerway / Roundtable snippets, seen 2026-09-08). 2025/26: 12 Premier League goals; all-competition totals reported inconsistently as 16 goals (YouTube compilation) vs 17 goals in 46 games (snippet) - only the PL goals figure is entered; apps/minutes null. Transfermarkt value EUR 30m cited in a snippet (date not shown); FootballTransfers ETV EUR 36-44m. estimated_fee is researcher's estimate (age 29, one year left). Height/DOB/foot from public record. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes, assists."
   }
 }

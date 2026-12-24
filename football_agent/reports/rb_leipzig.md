@@ -86,27 +86,27 @@ Profile: explosive 1v1 winger, 19-23, resale value
 Why: Yan Diomandé sold to Real Madrid  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Ernest Poku** — 83.9/100 (strong match, confidence medium)
-  - Ernest Poku → RB Leipzig at RW: strong match (83.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Ernest Poku** — 84.1/100 (strong match, confidence medium)
+  - Ernest Poku → RB Leipzig at RW: strong match (84.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Paul Nebel** — 81.0/100 (strong match, confidence medium)
+  - Paul Nebel → RB Leipzig at RW: strong match (81.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Andre Brooks** — 80.9/100 (strong match, confidence medium)
   - Andre Brooks → RB Leipzig at RW: strong match (80.9/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Erick Marcus** — 80.6/100 (strong match, confidence medium)
-  - Erick Marcus → RB Leipzig at RW: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
 
 ### ST — high priority
 Profile: pressing 9 with 15+ goal ceiling  
 Why: Openda sold; Gomis (1 goal in 2025/26) started matchday 1; Nkunku is only on loan  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Juan Santos** — 84.1/100 (strong match, confidence medium)
+  - Juan Santos → RB Leipzig at ST: strong match (84.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Would block a young starter (Tidiam Gomis, 20) — check pathway politics.
 - **Andrej Ilić** — 82.8/100 (strong match, confidence medium)
   - Andrej Ilić → RB Leipzig at ST: strong match (82.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Tidiam Gomis, 20) — check pathway politics.
-- **Ayase Ueda** — 80.8/100 (strong match, confidence medium)
-  - Ayase Ueda → RB Leipzig at ST: strong match (80.8/100). Driven by positional need and statistical fit; weakest area is age & contract (50).
+- **Igor Matanović** — 81.9/100 (strong match, confidence medium)
+  - Igor Matanović → RB Leipzig at ST: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-  - ⚠ Would block a young starter (Tidiam Gomis, 20) — check pathway politics.
-- **Juan Santos** — 79.8/100 (strong match, confidence medium)
-  - Juan Santos → RB Leipzig at ST: strong match (79.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Tidiam Gomis, 20) — check pathway politics.
 
 ### DM — medium priority
@@ -116,11 +116,11 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **Nicolai Remberg** — 80.9/100 (strong match, confidence medium)
   - Nicolai Remberg → RB Leipzig at DM: strong match (80.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Gjivai Zechiël** — 79.7/100 (strong match, confidence medium)
+  - Gjivai Zechiël → RB Leipzig at DM: strong match (79.7/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
 - **Kamiel Van de Perre** — 79.1/100 (strong match, confidence medium)
   - Kamiel Van de Perre → RB Leipzig at DM: strong match (79.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Adrián Bernabé** — 77.1/100 (good match, confidence medium)
-  - Adrián Bernabé → RB Leipzig at DM: good match (77.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

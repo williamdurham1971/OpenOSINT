@@ -3,15 +3,17 @@
   "name": "Yahia Fofana",
   "age": 26,
   "date_of_birth": "2000-08-21",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 194,
   "current_club": "Çaykur Rizespor",
   "current_club_league": "Süper Lig",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +21,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Süper Lig",
-    "apps": 3,
-    "starts": 3,
-    "minutes": 270,
+    "apps": 27,
+    "starts": 27,
+    "minutes": 2430,
     "goals": 0,
-    "assists": 0,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -67,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Yahia_Fofana",
     "https://www.fotmob.com/players/873566/yahia-fofana",
     "https://www.espn.com/soccer/player/_/id/261595/yahia-fofana",
-    "https://www.livescore.com/en/season-stats/yahia-fofana/2693/"
+    "https://www.livescore.com/en/season-stats/yahia-fofana/2693/",
+    "https://www.transfermarkt.co.uk/yahia-fofana/profil/spieler/418651",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Moved permanently from Angers (Ligue 1) to Caykur Rizespor (Süper Lig). 33 senior Ivory Coast caps, AFCON 2023 winner. 2025/26-into-2026/27 Süper Lig early-season line: 3 starts, 270 minutes, 8 saves, 1 clean sheet, 3 goals conceded (FotMob, as of search date). Prior season at Angers: 33 Ligue 1 apps, 7 clean sheets, 136 saves. Currently competing with Alban Lafont and Mohamed Kone for the Ivory Coast no.1 shirt ahead of the 2026 World Cup. Market value, wages, contract length, foot not found -> null. Added specifically to address the GK under-representation in the pool (Süper Lig cross-check)."
+    "notes": "Moved permanently from Angers (Ligue 1) to Caykur Rizespor (Süper Lig). 33 senior Ivory Coast caps, AFCON 2023 winner. 2025/26-into-2026/27 Süper Lig early-season line: 3 starts, 270 minutes, 8 saves, 1 clean sheet, 3 goals conceded (FotMob, as of search date). Prior season at Angers: 33 Ligue 1 apps, 7 clean sheets, 136 saves. Currently competing with Alban Lafont and Mohamed Kone for the Ivory Coast no.1 shirt ahead of the 2026 World Cup. Market value, wages, contract length, foot not found -> null. Added specifically to address the GK under-representation in the pool (Süper Lig cross-check). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 3, \"starts\": 3, \"minutes\": 270, \"assists\": 0}. Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-21)."
   }
 }

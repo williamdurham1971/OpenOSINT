@@ -3,15 +3,19 @@
   "name": "Luis Gamboa",
   "age": 17,
   "date_of_birth": "2008-10-25",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 172,
   "current_club": "Atlas FC",
   "current_club_league": "Liga MX",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Luis_Gamboa",
     "https://www.sofascore.com/football/player/luis-gamboa/1931484",
-    "https://www.espn.com/soccer/player/_/id/403848/luis-gamboa"
+    "https://www.espn.com/soccer/player/_/id/403848/luis-gamboa",
+    "https://www.transfermarkt.co.uk/luis-gamboa/profil/spieler/1155719",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, youth international record (incl. 2-goal game vs Argentina at 2025 U-17 World Cup), and Liga MX debut date from Wikipedia/Sofascore/ESPN snippets. First-team stats since debut, market value not found -> null. Very early-career prospect (one senior appearance found), included for a strong underage international pedigree."
+    "notes": "DOB, youth international record (incl. 2-goal game vs Argentina at 2025 U-17 World Cup), and Liga MX debut date from Wikipedia/Sofascore/ESPN snippets. First-team stats since debut, market value not found -> null. Very early-career prospect (one senior appearance found), included for a strong underage international pedigree. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

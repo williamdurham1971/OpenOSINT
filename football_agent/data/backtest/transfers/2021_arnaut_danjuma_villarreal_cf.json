@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2021-06-30"
   },
   "destination_context": {
     "coach": "Unai Emery",
@@ -45,11 +47,11 @@
   "outcome": {
     "season1": {
       "season": "2021/22",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 23,
+      "league_starts": 17,
+      "league_minutes": 1477,
       "goals": 10,
-      "assists": null
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -61,11 +63,13 @@
     "https://en.wikipedia.org/wiki/2021%E2%80%9322_Villarreal_CF_season",
     "https://en.wikipedia.org/wiki/Arnaut_Danjuma",
     "https://villarrealcf.es/en/100-goal-villarreal/",
-    "https://theanalyst.com/articles/arnaut-danjuma-villarreal"
+    "https://theanalyst.com/articles/arnaut-danjuma-villarreal",
+    "https://www.transfermarkt.co.uk/arnaut-danjuma/profil/spieler/355861",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee conflict: ~EUR 25m (Wikipedia / The Athletic via Goal) vs GBP 14m (Goal profile). Season-1 league apps not verified -> null. Pre-transfer 17 Championship goals per search snippet; apps null. Villarreal prev-season league position 7th (2020/21) from memory-consistent Wikipedia season context - medium. Tottenham loan from my knowledge; not in snippets."
+    "notes": "Fee conflict: ~EUR 25m (Wikipedia / The Athletic via Goal) vs GBP 14m (Goal profile). Season-1 league apps not verified -> null. Pre-transfer 17 Championship goals per search snippet; apps null. Villarreal prev-season league position 7th (2020/21) from memory-consistent Wikipedia season context - medium. Tottenham loan from my knowledge; not in snippets. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

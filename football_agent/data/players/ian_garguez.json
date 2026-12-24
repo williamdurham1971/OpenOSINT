@@ -3,15 +3,17 @@
   "name": "Ian Garguez",
   "age": 21,
   "date_of_birth": "2005-02-03",
-  "nationality": ["CHI"],
+  "nationality": [
+    "CHI"
+  ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Club Deportivo Palestino",
   "current_club_league": "Chilean Primera División",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,10 +54,16 @@
     "notes": "No public record found beyond injury reporting."
   },
   "injury_history": [
-    {"type": "fifth metatarsal fracture (left foot)", "season": "2025/26", "days_out": null}
+    {
+      "type": "fifth metatarsal fracture (left foot)",
+      "season": "2025/26",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +76,13 @@
     "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-sello-una-extensa-renovacion-para-el-promisorio-ian-garguez/2026-01-29/125325.html",
     "https://www.chicureohoy.cl/deportes/clasificatorias-2026-chile-igualo-con-uruguay-y-presento-a-ian-garguez-en-la-roja-adulta/",
     "https://www.encancha.cl/futbol-chileno/2026/9/2/alarma-en-palestino-y-la-roja-ian-garguez-fue-operado-de-urgencia-y-estara-meses-fuera-de-las-cancha-317719.html",
-    "https://www.fotmob.com/players/1636881/ian-garguez"
+    "https://www.fotmob.com/players/1636881/ian-garguez",
+    "https://www.transfermarkt.co.uk/ian-garguez/profil/spieler/1199053",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Chile senior debut (9 Sep 2025 vs Uruguay), contract renewal (Jan 2026) and a season-ending-type metatarsal fracture requiring emergency surgery (reported 2 Sep 2026, encancha.cl) are each corroborated by a dedicated article. 'not for sale' reflects the recent long-term contract extension, not a specific rejected offer -> treat as inferred availability. days_out for the fracture not specified beyond 'at least a couple of months' -> left null rather than guessing a number. Height, market value, wage, fee not found -> null."
+    "notes": "Chile senior debut (9 Sep 2025 vs Uruguay), contract renewal (Jan 2026) and a season-ending-type metatarsal fracture requiring emergency surgery (reported 2 Sep 2026, encancha.cl) are each corroborated by a dedicated article. 'not for sale' reflects the recent long-term contract extension, not a specific rejected offer -> treat as inferred availability. days_out for the fracture not specified beyond 'at least a couple of months' -> left null rather than guessing a number. Height, market value, wage, fee not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-08)."
   }
 }

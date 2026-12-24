@@ -3,14 +3,18 @@
   "name": "Ștefan Baiaram",
   "age": 23,
   "date_of_birth": "2002-12-31",
-  "nationality": ["ROU"],
+  "nationality": [
+    "ROU"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Universitatea Craiova",
   "current_club_league": "Romanian Liga I",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro"],
+    "languages": [
+      "ro"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
     "https://www.sofascore.com/football/player/stefan-baiaram/988473",
     "https://www.whoscored.com/players/477065/show/stefan-baiaram",
     "https://www.uefa.com/uefachampionsleague/clubs/players/250128959--stefan-baiaram/",
-    "https://www.premierleague.com/en/players/487218/stefan-baiaram/overview"
+    "https://www.premierleague.com/en/players/487218/stefan-baiaram/overview",
+    "https://www.transfermarkt.co.uk/stefan-baiaram/profil/spieler/686232",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and preferred foot from Sofascore/WhoScored snippets via WebSearch; market value (EUR 5m) from an AiScore squad-value snippet found in an earlier Craiova search. Position listed inconsistently across sources (midfielder vs forward) -> recorded as AM/ST. 2025/26 Superliga stats (7 goals, 4 assists, 1228 minutes, 2 yellows) from FotMob-derived snippet; apps not given -> null. Romania senior cap confirmed (46 minutes vs Wales, 6 June 2026, per WhoScored-derived snippet). Confirmed in UEFA Champions League 2026/27 squad list. Contract expiry, fee and wage not found -> null."
+    "notes": "DOB and preferred foot from Sofascore/WhoScored snippets via WebSearch; market value (EUR 5m) from an AiScore squad-value snippet found in an earlier Craiova search. Position listed inconsistently across sources (midfielder vs forward) -> recorded as AM/ST. 2025/26 Superliga stats (7 goals, 4 assists, 1228 minutes, 2 yellows) from FotMob-derived snippet; apps not given -> null. Romania senior cap confirmed (46 minutes vs Wales, 6 June 2026, per WhoScored-derived snippet). Confirmed in UEFA Champions League 2026/27 squad list. Contract expiry, fee and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, contract_until."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Darius Fălcușan",
   "age": 19,
   "date_of_birth": "2006-02-14",
-  "nationality": ["ROU"],
+  "nationality": [
+    "ROU"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 187,
   "current_club": "Universitatea Craiova",
   "current_club_league": "Romanian Liga I",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 0.1,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro"],
+    "languages": [
+      "ro"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/players/1705018/darius-falcusan",
     "https://www.sofascore.com/football/player/darius-falcusan/2638541",
-    "https://www.soccerbase.com/players/player.sd?player_id=167223"
+    "https://www.soccerbase.com/players/player.sd?player_id=167223",
+    "https://www.transfermarkt.co.uk/darius-falcusan/profil/spieler/937042",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, preferred foot, Romania U19/U17 caps and career history (Empoli, Universitatea Cluj) from FotMob/Soccerbase snippets via WebSearch. 2025/26 stats are minimal (0 goals, 0 assists, only 22 minutes) reflecting fringe/bench status this season -- included as a prospect to monitor rather than a current first-team fixture. A separately reported claim that he captained a Romania U19 side could not be independently confirmed in available snippets, so it is omitted rather than asserted. Height, contract, market value, fee and wage not found -> null."
+    "notes": "DOB, preferred foot, Romania U19/U17 caps and career history (Empoli, Universitatea Cluj) from FotMob/Soccerbase snippets via WebSearch. 2025/26 stats are minimal (0 goals, 0 assists, only 22 minutes) reflecting fringe/bench status this season -- included as a prospect to monitor rather than a current first-team fixture. A separately reported claim that he captained a Romania U19 side could not be independently confirmed in available snippets, so it is omitted rather than asserted. Height, contract, market value, fee and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-08)."
   }
 }

@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2022-05-05"
   },
   "destination_context": {
     "coach": "Luciano Spalletti",
@@ -45,7 +47,7 @@
       "season": "2022/23",
       "league_apps": 34,
       "league_starts": 30,
-      "league_minutes": null,
+      "league_minutes": 2539,
       "goals": 12,
       "assists": 10
     },
@@ -58,11 +60,13 @@
   "sources": [
     "https://sscnapoli.it/en/kvara-in-doppia-cifra-come-gol-e-assist-e-record-alla-prima-stagione-di-un-attaccante-in-serie-a/",
     "https://en.wikipedia.org/wiki/Khvicha_Kvaratskhelia",
-    "https://www.foxsports.com/soccer/khvicha-kvaratskhelia-2-player?p=9"
+    "https://www.foxsports.com/soccer/khvicha-kvaratskhelia-2-player?p=9",
+    "https://www.transfermarkt.co.uk/khvicha-kvaratskhelia/profil/spieler/502670",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "high",
-    "notes": "Fee reported EUR 10-12m (lower bound used). Season-1 verified (Napoli official + Fox). Pre-transfer: had left Rubin Kazan in 2022 and played 11 league games (8 G, 2 A) for Batumi in 2022 - a partial calendar-year season, not 2021/22 -> pre fields null. Insigne link contextual."
+    "notes": "Fee reported EUR 10-12m (lower bound used). Season-1 verified (Napoli official + Fox). Pre-transfer: had left Rubin Kazan in 2022 and played 11 league games (8 G, 2 A) for Batumi in 2022 - a partial calendar-year season, not 2021/22 -> pre fields null. Insigne link contextual. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

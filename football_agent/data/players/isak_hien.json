@@ -13,7 +13,7 @@
   "current_club": "Atalanta",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,9 +23,9 @@
     "competition": "Serie A",
     "apps": 28,
     "starts": 20,
-    "minutes": null,
+    "minutes": 1965,
     "goals": 1,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -68,11 +68,13 @@
   "sources": [
     "https://www.soccerzz.com/player/isak-hien/851461",
     "https://us.soccerway.com/player/hien-isak/hz4zWEIG/",
-    "https://scores24.live/en/soccer/p-isak-hien"
+    "https://scores24.live/en/soccer/p-isak-hien",
+    "https://www.transfermarkt.co.uk/isak-hien/profil/spieler/503075",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26: 39 apps all comps (28 Serie A / 20 starts, 9 UCL, 2 Coppa), 1 goal. Market value EUR 20-23.8m across platforms; 'EUR 20.00m' phrasing looks Transfermarkt-style but not confirmed -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26: 39 apps all comps (28 Serie A / 20 starts, 9 UCL, 2 Coppa), 1 goal. Market value EUR 20-23.8m across platforms; 'EUR 20.00m' phrasing looks Transfermarkt-style but not confirmed -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set minutes, assists. Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

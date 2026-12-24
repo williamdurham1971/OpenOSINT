@@ -3,15 +3,17 @@
   "name": "Kaina Tanimura",
   "age": 28,
   "date_of_birth": "1998-03-05",
-  "nationality": ["JPN"],
+  "nationality": [
+    "JPN"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 181,
   "current_club": "Yokohama F. Marinos",
   "current_club_league": "J1 League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 1.4,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ja"],
+    "languages": [
+      "ja"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Kaina_Tanimura",
     "https://www.jleague.jp/en/player/1630058/",
     "https://www.espn.com/soccer/player/_/id/407044/kaina-tanimura",
-    "https://www.topscorersfootball.com/j1-league"
+    "https://www.topscorersfootball.com/j1-league",
+    "https://www.transfermarkt.co.uk/kaina-tanimura/profil/spieler/732576",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (5 March 1998), height (181cm) and career path (Iwaki FC 2020-2025 -> Yokohama F. Marinos 2025) confirmed via Wikipedia/ESPN. 2026 J1 League goal tally (10, tied for league lead as of early Sept 2026) from a topscorersfootball.com snippet; other 2025/26 statistical fields (apps, minutes, assists, advanced metrics) not found in search snippets and left null rather than estimated. No market value, contract-until date, or transfer-preference statement found."
+    "notes": "DOB (5 March 1998), height (181cm) and career path (Iwaki FC 2020-2025 -> Yokohama F. Marinos 2025) confirmed via Wikipedia/ESPN. 2026 J1 League goal tally (10, tied for league lead as of early Sept 2026) from a topscorersfootball.com snippet; other 2025/26 statistical fields (apps, minutes, assists, advanced metrics) not found in search snippets and left null rather than estimated. No market value, contract-until date, or transfer-preference statement found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

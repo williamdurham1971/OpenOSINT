@@ -9,12 +9,12 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 186,
   "current_club": "Club Brugge KV",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 40,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,13 @@
     "https://www.clubbrugge.be/en/news/nicol%C3%B2-tresoldi-naar-club-brugge",
     "https://www.fotmob.com/en-GB/players/1334552/nicolo-tresoldi",
     "https://footystats.org/players/germany/nicolo-tresoldi",
-    "https://tribuna.com/en/news/2026-08-28-italy-set-to-welcome-club-brugge-striker-nicolo-tresoldi/"
+    "https://tribuna.com/en/news/2026-08-28-italy-set-to-welcome-club-brugge-striker-nicolo-tresoldi/",
+    "https://www.transfermarkt.co.uk/nicolo-tresoldi/profil/spieler/717329",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "UPDATED 2026-09-02: Confirmed still at Club Brugge after the 1 Sep 2026 deadline - he is listed on Club Brugge's current first-team page and has 3 goals in 347 minutes in the 2026/27 Pro League (FotMob snippet). Contract runs to 2029 (signed June 2025 from Hannover 96, club statement). 2025/26: 19 goals in 40 league matches / 2,500 min (FotMob/FootyStats snippets; the 40 includes Champions' Play-offs), 'total G+A 24' implies 5 assists - derived, flag; all comps 54 apps, 3,185 min, 23 G, 8 A. Starts null. Dual ITA/GER background (born Cagliari, raised in Germany, Germany youth international, now switching to Italy). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Transfermarkt value not retrieved -> null (Mercato XI lists a value but that is not Transfermarkt). estimated_fee_eur_m 40 = researcher's estimate above the rejected EUR 35m Roma bid, given contract to 2029 and the 2026/27 start."
+    "notes": "UPDATED 2026-09-02: Confirmed still at Club Brugge after the 1 Sep 2026 deadline - he is listed on Club Brugge's current first-team page and has 3 goals in 347 minutes in the 2026/27 Pro League (FotMob snippet). Contract runs to 2029 (signed June 2025 from Hannover 96, club statement). 2025/26: 19 goals in 40 league matches / 2,500 min (FotMob/FootyStats snippets; the 40 includes Champions' Play-offs), 'total G+A 24' implies 5 assists - derived, flag; all comps 54 apps, 3,185 min, 23 G, 8 A. Starts null. Dual ITA/GER background (born Cagliari, raised in Germany, Germany youth international, now switching to Italy). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Transfermarkt value not retrieved -> null (Mercato XI lists a value but that is not Transfermarkt). estimated_fee_eur_m 40 = researcher's estimate above the rejected EUR 35m Roma bid, given contract to 2029 and the 2026/27 start. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

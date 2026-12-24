@@ -3,11 +3,13 @@
   "name": "Soufiane Benjdida",
   "age": 24,
   "date_of_birth": "2001-09-05",
-  "nationality": ["MAR"],
+  "nationality": [
+    "MAR"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "Maghreb de Fès (MAS Fez)",
   "current_club_league": "Botola Pro",
   "contract_until": null,
@@ -52,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +70,13 @@
     "https://lionsdelatlas.ma/soufiane-benjdida-le-nouveau-visage-de-lefficacite-en-botola-pro/",
     "https://www.maghreb-fes.com/",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Botola_Pro",
-    "https://www.fotmob.com/players/1334889/soufiane-benjdida"
+    "https://www.fotmob.com/players/1334889/soufiane-benjdida",
+    "https://www.transfermarkt.co.uk/soufiane-benjdida/profil/spieler/913361",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "24-year-old Moroccan striker, 2025/26 Botola Pro top scorer (20 goals, ~1215 minutes per Fotmob-derived aggregator) as Maghreb de Fes won the title; came up through Raja Club Athletic before European spells at Standard Liege and RWD Molenbeek. Apps count, market value, contract and wages not publicly available -> null."
+    "notes": "24-year-old Moroccan striker, 2025/26 Botola Pro top scorer (20 goals, ~1215 minutes per Fotmob-derived aggregator) as Maghreb de Fes won the title; came up through Raja Club Athletic before European spells at Standard Liege and RWD Molenbeek. Apps count, market value, contract and wages not publicly available -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

@@ -3,11 +3,15 @@
   "name": "Antonio Palumbo",
   "age": 29,
   "date_of_birth": "1996-08-06",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 182,
   "current_club": "Palermo",
   "current_club_league": "Serie B",
   "contract_until": 2028,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["playmaking attacking midfielder", "Serie B's leading assist provider bracket (10 assists 2025/26)", "experienced Serie B/A operator"],
+    "tags": [
+      "playmaking attacking midfielder",
+      "Serie B's leading assist provider bracket (10 assists 2025/26)",
+      "experienced Serie B/A operator"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +66,13 @@
   },
   "sources": [
     "https://us.soccerway.com/player/palumbo-antonio/K2oPRv02/",
-    "https://www.fotmob.com/players/571306/antonio-palumbo"
+    "https://www.fotmob.com/players/571306/antonio-palumbo",
+    "https://www.transfermarkt.co.uk/antonio-palumbo/profil/spieler/287863",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age (29) is above the 19-26 priority band; included for elite chance-creation output (10 assists) as part of Palermo's Serie A promotion push. Market value EUR 2.0m from a Soccerway/FotMob snippet, not confirmed directly on Transfermarkt's own page."
+    "notes": "Age (29) is above the 19-26 priority band; included for elite chance-creation output (10 assists) as part of Palermo's Serie A promotion push. Market value EUR 2.0m from a Soccerway/FotMob snippet, not confirmed directly on Transfermarkt's own page. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

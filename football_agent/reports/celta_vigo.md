@@ -81,14 +81,14 @@ Profile: left-footed starting centre-back 23-28 for a back three
 Why: Club targeted two centre-backs before window close (El Gol Digital); Aidoo left; Marcos Alonso is 35.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Jack Milne** — 80.7/100 (strong match, confidence medium)
-  - Jack Milne → Celta at CB: strong match (80.7/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (50).
+- **Sean Zawadzki** — 81.3/100 (strong match, confidence medium)
+  - Sean Zawadzki → Celta at CB: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (54).
   - ⚠ Would block a young starter (Javi Rodriguez, 23) — check pathway politics.
-- **Thabo Moloisane** — 78.8/100 (strong match, confidence medium)
-  - Thabo Moloisane → Celta at CB: strong match (78.8/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Jack Milne** — 80.5/100 (strong match, confidence medium)
+  - Jack Milne → Celta at CB: strong match (80.5/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (50).
   - ⚠ Would block a young starter (Javi Rodriguez, 23) — check pathway politics.
-- **Liam Scales** — 78.4/100 (strong match, confidence medium)
-  - Liam Scales → Celta at CB: strong match (78.4/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (50).
+- **Thabo Moloisane** — 78.5/100 (strong match, confidence medium)
+  - Thabo Moloisane → Celta at CB: strong match (78.5/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Javi Rodriguez, 23) — check pathway politics.
 
 ### ST — medium priority
@@ -98,11 +98,10 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Leandro Godoy** — 76.4/100 (good match, confidence medium)
   - Leandro Godoy → Celta at ST: good match (76.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Andrej Ilić** — 74.7/100 (good match, confidence medium)
-  - Andrej Ilić → Celta at ST: good match (74.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Gorka Guruzeta** — 73.9/100 (good match, confidence medium)
-  - Gorka Guruzeta → Celta at ST: good match (73.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
+- **Mohamed Bayo** — 76.4/100 (good match, confidence medium)
+  - Mohamed Bayo → Celta at ST: good match (76.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Michele Šego** — 75.4/100 (good match, confidence medium)
+  - Michele Šego → Celta at ST: good match (75.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### LB — medium priority
 Profile: left wing-back  
@@ -111,8 +110,8 @@ Budget: €4m · wage ceiling €n/am net
 
 - **Jose Gaya** — 79.4/100 (strong match, confidence medium)
   - Jose Gaya → Celta at LB: strong match (79.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Hugo Bueno** — 70.6/100 (good match, confidence medium)
-  - Hugo Bueno → Celta at LB: good match (70.6/100). Driven by positional need and statistical fit; weakest area is financial feasibility (50).
+- **Ignacio Galván** — 70.7/100 (good match, confidence medium)
+  - Ignacio Galván → Celta at LB: good match (70.7/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 - **Reinildo Mandava** — 70.3/100 (good match, confidence medium)
   - Reinildo Mandava → Celta at LB: good match (70.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.

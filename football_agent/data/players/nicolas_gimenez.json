@@ -3,10 +3,15 @@
   "name": "Nicolas Gimenez",
   "age": 30,
   "date_of_birth": "1996-01-16",
-  "nationality": ["ARG", "UAE"],
+  "nationality": [
+    "ARG",
+    "UAE"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 179,
   "current_club": "Al Wasl FC",
   "current_club_league": "UAE Pro League",
@@ -52,7 +57,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "ar", "en"],
+    "languages": [
+      "es",
+      "ar",
+      "en"
+    ],
     "family_situation": "Born in San Justo, Argentina; later naturalized to represent the United Arab Emirates internationally.",
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +72,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Gim%C3%A9nez_(footballer,_born_1996)",
-    "https://www.fotmob.com/players/624410/nicolas-gimenez"
+    "https://www.fotmob.com/players/624410/nicolas-gimenez",
+    "https://www.transfermarkt.co.uk/nicolas-gimenez/profil/spieler/364946",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born in Argentina, later naturalized and now represents the UAE national team (per Wikipedia/Fotmob). Listed nationality includes both ARG (birth) and UAE (represented nation) for transparency. Age is above the assignment's 18-27 target band; included for the naturalization story and current strong output at Al Wasl. 2025/26 stat line (1,550 minutes, 3 goals, 7 assists) is a partial-season Fotmob snapshot, not confirmed final. Contract, market value, wage not found -> null."
+    "notes": "Born in Argentina, later naturalized and now represents the UAE national team (per Wikipedia/Fotmob). Listed nationality includes both ARG (birth) and UAE (represented nation) for transparency. Age is above the assignment's 18-27 target band; included for the naturalization story and current strong output at Al Wasl. 2025/26 stat line (1,550 minutes, 3 goals, 7 assists) is a partial-season Fotmob snapshot, not confirmed final. Contract, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

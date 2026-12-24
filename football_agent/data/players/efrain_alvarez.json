@@ -3,10 +3,15 @@
   "name": "Efraín Álvarez",
   "age": 24,
   "date_of_birth": "2002-06-19",
-  "nationality": ["MEX", "USA"],
+  "nationality": [
+    "MEX",
+    "USA"
+  ],
   "position": "AM",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "left",
   "height_cm": 175,
   "current_club": "Chivas Guadalajara",
   "current_club_league": "Liga MX",
@@ -54,7 +59,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "es"],
+    "languages": [
+      "en",
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [
       "Widely reported US-vs-Mexico national team eligibility decision culminating in his choosing Mexico, debuting for the senior team in 2021."
@@ -69,11 +77,13 @@
     "https://en.wikipedia.org/wiki/Efra%C3%ADn_%C3%81lvarez",
     "https://www.mlssoccer.com/players/efrain-alvarez/",
     "https://abc7.com/post/la-galaxy-not-looking-to-sell-us-mexico-national-efrain-alvarez---sources/10627179/",
-    "https://www.goal.com/en-us/lists/reports-chivas-secure-first-signing-ahead-of-next-tournament-with-right-winger-efrain-alvarez-set-to-join/blt225b98b6dd4a789d"
+    "https://www.goal.com/en-us/lists/reports-chivas-secure-first-signing-ahead-of-next-tournament-with-right-winger-efrain-alvarez-set-to-join/blt225b98b6dd4a789d",
+    "https://www.transfermarkt.co.uk/efrain-alvarez/profil/spieler/504113",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, full club career history (LA Galaxy II/LA Galaxy/Tijuana/Chivas with apps and goals per stint), Mexico U17/senior international record, and contract expiry (30 June 2026) confirmed via Wikipedia. Market value EUR 6.0m per Wikipedia-linked source. The 46 apps/3 goals figure is the Chivas 2025-present career total (not a single 2025/26 season split); starts/assists/minutes not found -> null."
+    "notes": "DOB, height, full club career history (LA Galaxy II/LA Galaxy/Tijuana/Chivas with apps and goals per stint), Mexico U17/senior international record, and contract expiry (30 June 2026) confirmed via Wikipedia. Market value EUR 6.0m per Wikipedia-linked source. The 46 apps/3 goals figure is the Chivas 2025-present career total (not a single 2025/26 season split); starts/assists/minutes not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

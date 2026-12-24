@@ -82,13 +82,12 @@ Profile: starting centre-back 23-28 to succeed Lejeune
 Why: Nobel Mendy sold to Hull, Mumin left; Lejeune is 35.  
 Budget: €5m · wage ceiling €n/am net
 
+- **Sean Zawadzki** — 81.4/100 (strong match, confidence medium)
+  - Sean Zawadzki → Rayo Vallecano at CB: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Jack Milne** — 80.7/100 (strong match, confidence medium)
   - Jack Milne → Rayo Vallecano at CB: strong match (80.7/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (50).
 - **Thabo Moloisane** — 78.8/100 (strong match, confidence medium)
   - Thabo Moloisane → Rayo Vallecano at CB: strong match (78.8/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Craig Halkett** — 77.7/100 (good match, confidence medium)
-  - Craig Halkett → Rayo Vallecano at CB: good match (77.7/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (50).
-  - ⚠ Current club publicly not selling.
 
 ### LB — medium priority
 Profile: attacking left-back  
@@ -97,11 +96,12 @@ Budget: €4m · wage ceiling €n/am net
 
 - **Jose Gaya** — 81.5/100 (strong match, confidence medium)
   - Jose Gaya → Rayo Vallecano at LB: strong match (81.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
+- **Mustafa Eskihellaç** — 71.1/100 (good match, confidence medium)
+  - Mustafa Eskihellaç → Rayo Vallecano at LB: good match (71.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 - **Reinildo Mandava** — 70.3/100 (good match, confidence medium)
   - Reinildo Mandava → Rayo Vallecano at LB: good match (70.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Šimun Hrgović** — 67.8/100 (good match, confidence medium)
-  - Šimun Hrgović → Rayo Vallecano at LB: good match (67.8/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: 10+ goal striker  
@@ -110,10 +110,11 @@ Budget: €5m · wage ceiling €n/am net
 
 - **Nicolás López** — 82.4/100 (strong match, confidence medium)
   - Nicolás López → Rayo Vallecano at ST: strong match (82.4/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
-- **Leandro Godoy** — 77.5/100 (good match, confidence medium)
-  - Leandro Godoy → Rayo Vallecano at ST: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Jhonder Cádiz** — 73.8/100 (good match, confidence medium)
-  - Jhonder Cádiz → Rayo Vallecano at ST: good match (73.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 80.0/100 (strong match, confidence medium)
+  - Mohamed Bayo → Rayo Vallecano at ST: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Ante Budimir** — 78.3/100 (strong match, confidence medium)
+  - Ante Budimir → Rayo Vallecano at ST: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

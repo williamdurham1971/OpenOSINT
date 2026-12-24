@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 25,
+    "starts": 16,
+    "minutes": 1415,
+    "goals": 5,
+    "assists": 7,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 60.0,
+    "market_value_date": "2023-06-13"
   },
   "destination_context": {
     "coach": "Luis Enrique",
@@ -43,9 +45,9 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 26,
+      "league_starts": 17,
+      "league_minutes": 1509,
       "goals": 3,
       "assists": 8
     },
@@ -58,11 +60,13 @@
   "sources": [
     "https://www.soccerway.com/players/-/320112/",
     "https://kwese.espn.com/soccer/player/_/id/229744/ousmane-dembele",
-    "https://www.newsbytesapp.com/news/sports/decoding-most-expensive-transfers-of-the-2023-24-ligue-1-summer/story"
+    "https://www.newsbytesapp.com/news/sports/decoding-most-expensive-transfers-of-the-2023-24-ligue-1-summer/story",
+    "https://www.transfermarkt.co.uk/ousmane-dembele/profil/spieler/288230",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 50.4 (release clause ~50). Season-1 apps 24-26 across sources -> null. Ballon d'Or remark is general knowledge, not used in fields. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 50.4 (release clause ~50). Season-1 apps 24-26 across sources -> null. Ballon d'Or remark is general knowledge, not used in fields. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_apps, season1.league_starts, season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Ronan Kpakio",
   "age": 19,
   "date_of_birth": "2007-05-25",
-  "nationality": ["WAL"],
+  "nationality": [
+    "WAL"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 178,
   "current_club": "Cardiff City",
   "current_club_league": "EFL League One",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "cy"],
+    "languages": [
+      "en",
+      "cy"
+    ],
     "family_situation": null,
     "public_statements": [
       "Told Cardiff City's own site after a match against Penybont: 'I want to keep on working hard.'"
@@ -66,11 +71,13 @@
   },
   "sources": [
     "https://www.fotmob.com/en-GB/players/1668671/ronan-kpakio",
-    "https://www.cardiffcityfc.co.uk/news/kpakio-post-penybont-i-want-keep-working-hard"
+    "https://www.cardiffcityfc.co.uk/news/kpakio-post-penybont-i-want-keep-working-hard",
+    "https://www.transfermarkt.co.uk/ronan-kpakio/profil/spieler/1005855",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "NOTE: Cardiff City play in EFL League One in 2025/26 (per Fotmob's own season stat label), not the Championship -- included despite being outside the assignment's Championship-depth focus because of the strength of the sourcing and his documented Wales senior-team interest (BBC Sport Wales headline on a new 4-year contract). DOB, height, nationality (Wales) and 2025/26 stat line (1,822 minutes, 2 goals, 6 assists) from Fotmob. Contract length/expiry year not confirmed numerically -> null. Market value, wage not found -> null."
+    "notes": "NOTE: Cardiff City play in EFL League One in 2025/26 (per Fotmob's own season stat label), not the Championship -- included despite being outside the assignment's Championship-depth focus because of the strength of the sourcing and his documented Wales senior-team interest (BBC Sport Wales headline on a new 4-year contract). DOB, height, nationality (Wales) and 2025/26 stat line (1,822 minutes, 2 goals, 6 assists) from Fotmob. Contract length/expiry year not confirmed numerically -> null. Market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m, contract_until (value dated 2026-05-12)."
   }
 }

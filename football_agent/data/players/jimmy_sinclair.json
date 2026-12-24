@@ -3,14 +3,21 @@
   "name": "Jimmy Sinclair",
   "age": 19,
   "date_of_birth": "2006-08-11",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "RW",
-  "secondary_positions": ["RWB", "RM", "LM", "LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RWB",
+    "RM",
+    "LM",
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 177,
   "current_club": "Nottingham Forest",
   "current_club_league": "Premier League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +60,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +75,13 @@
     "https://www.sofascore.com/player/jimmy-sinclair/1400429",
     "https://fbref.com/en/players/7e118f84/Jimmy-Sinclair",
     "https://www.uefa.com/uefaeuropaleague/clubs/players/250214675--james-sinclair/",
-    "https://en.wikipedia.org/wiki/Jimmy_Sinclair_(footballer,_born_2006)"
+    "https://en.wikipedia.org/wiki/Jimmy_Sinclair_(footballer,_born_2006)",
+    "https://www.transfermarkt.co.uk/jimmy-sinclair/profil/spieler/1047506",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB and 2025/26 PL2/U21 stats (19 apps, 1 goal, 3 assists) from Sofascore/FBref snippets. Only 2 senior competitive appearances confirmed to date, with limited detail (Europa League: 7 minutes, no G/A). Contract length, market value, height, foot not found in snippets -> null."
+    "notes": "DOB and 2025/26 PL2/U21 stats (19 apps, 1 goal, 3 assists) from Sofascore/FBref snippets. Only 2 senior competitive appearances confirmed to date, with limited detail (Europa League: 7 minutes, no G/A). Contract length, market value, height, foot not found in snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, contract_until."
   }
 }

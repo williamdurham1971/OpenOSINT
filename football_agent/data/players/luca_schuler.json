@@ -3,11 +3,13 @@
   "name": "Luca Schuler",
   "age": 27,
   "date_of_birth": "1999-03-22",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 190,
   "current_club": "Hertha BSC",
   "current_club_league": "2. Bundesliga",
   "contract_until": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Luca_Schuler_(footballer)",
     "https://www.bundesliga.com/en/2bundesliga/player/luca-schuler",
-    "https://www.herthabsc.com/en/teams/first-team-profiles/luca-schuler"
+    "https://www.herthabsc.com/en/teams/first-team-profiles/luca-schuler",
+    "https://www.transfermarkt.co.uk/luca-schuler/profil/spieler/388029",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 22 March 1999, German, striker, Hertha BSC no. 18) confirmed via Wikipedia and Hertha's own site. 2025/26 2. Bundesliga stats (27 apps, 15 starts, 8 goals, 1 assist, market value EUR 2.1m) from a kicker/fussballdaten-derived snippet. No contract-until date, fee, or transfer-preference statement found."
+    "notes": "Bio (DOB 22 March 1999, German, striker, Hertha BSC no. 18) confirmed via Wikipedia and Hertha's own site. 2025/26 2. Bundesliga stats (27 apps, 15 starts, 8 goals, 1 assist, market value EUR 2.1m) from a kicker/fussballdaten-derived snippet. No contract-until date, fee, or transfer-preference statement found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

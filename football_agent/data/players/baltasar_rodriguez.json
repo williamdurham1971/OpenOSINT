@@ -3,15 +3,19 @@
   "name": "Baltasar Rodríguez",
   "age": 23,
   "date_of_birth": "2003-07-09",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 173,
   "current_club": "Estudiantes de La Plata",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Baltasar_Rodr%C3%ADguez",
     "https://www.espn.com/soccer/player/_/id/339804/baltasar-rodriguez",
-    "https://www.fotmob.com/players/1362433/baltasar-rodriguez"
+    "https://www.fotmob.com/players/1362433/baltasar-rodriguez",
+    "https://www.transfermarkt.co.uk/baltasar-rodriguez/profil/spieler/1015246",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio and career path (DOB 9 July 2003, Argentine midfielder, Racing Club [2024 Copa Sudamericana + 2025 Recopa Sudamericana winner] -> Inter Miami CF loan [2025 MLS Cup winner] -> Estudiantes de La Plata from 8 Aug 2026 on a 4-year deal, Argentina U23 international) confirmed via Wikipedia and ESPN. No 2025/26 statistical output, market value, contract details beyond length, or transfer-preference statement found. Racing Club is not one of the 36 excluded UCL pilot clubs, and he has since left Racing anyway; included as a genuine current Argentine top-flight (Estudiantes) profile."
+    "notes": "Bio and career path (DOB 9 July 2003, Argentine midfielder, Racing Club [2024 Copa Sudamericana + 2025 Recopa Sudamericana winner] -> Inter Miami CF loan [2025 MLS Cup winner] -> Estudiantes de La Plata from 8 Aug 2026 on a 4-year deal, Argentina U23 international) confirmed via Wikipedia and ESPN. No 2025/26 statistical output, market value, contract details beyond length, or transfer-preference statement found. Racing Club is not one of the 36 excluded UCL pilot clubs, and he has since left Racing anyway; included as a genuine current Argentine top-flight (Estudiantes) profile. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-22)."
   }
 }

@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 32,
+    "starts": 29,
+    "minutes": 2397,
     "goals": 7,
-    "assists": null,
+    "assists": 4,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 55.0,
+    "market_value_date": "2022-06-07"
   },
   "destination_context": {
     "coach": "Christophe Galtier",
@@ -59,11 +61,13 @@
     "https://www.topmercato.com/308492-mercato-le-psg-roi-des-transferts-en-ligue-1/",
     "https://aws.fbref.com/en/squads/e2d8892c/2022-2023/Paris-Saint-Germain-Stats",
     "https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2022",
-    "https://www.foxsports.com/soccer/fabian-ruiz-player?p=4"
+    "https://www.foxsports.com/soccer/fabian-ruiz-player?p=4",
+    "https://www.transfermarkt.co.uk/fabian-ruiz/profil/spieler/350219",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 23 (Topmercato/Maxifoot; Sportskeeda GBP 20.7m). Pre 7 goals in 37 apps refers to final Napoli season per Fox (apps possibly all comps -> only goals kept). Season-1 per FBref squad row. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 23 (Topmercato/Maxifoot; Sportskeeda GBP 20.7m). Pre 7 goals in 37 apps refers to final Napoli season per Fox (apps possibly all comps -> only goals kept). Season-1 per FBref squad row. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

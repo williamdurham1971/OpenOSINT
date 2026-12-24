@@ -3,15 +3,17 @@
   "name": "Yuri Alberto",
   "age": 25,
   "date_of_birth": "2001-03-18",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 182,
   "current_club": "SC Corinthians Paulista",
   "current_club_league": "Brasileirão Série A",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 23.0,
   "estimated_fee_eur_m": 24,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -41,7 +43,9 @@
       "shirt number 9",
       "subject of a concrete EUR 24m Lazio bid in Jan 2026, rejected by Corinthians as too low"
     ],
-    "best_system": ["4-3-3 with vertical service to a mobile no.9"],
+    "best_system": [
+      "4-3-3 with vertical service to a mobile no.9"
+    ],
     "weak_in": []
   },
   "mental_profile": {
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Yuri_Alberto",
     "https://sports.yahoo.com/articles/corinthians-director-confirms-lazio-bid-182500363.html",
     "https://thelaziali.com/2026/01/09/corinthians-sporting-director-reveals-lazio-offer-yuri-alberto/",
-    "https://www.espn.com/soccer/player/_/id/266666/yuri-alberto"
+    "https://www.espn.com/soccer/player/_/id/266666/yuri-alberto",
+    "https://www.transfermarkt.co.uk/yuri-alberto/profil/spieler/489893",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "Born 18 March 2001, 182cm, Brazilian striker for Corinthians (no. 9). Corinthians sporting director Marcelo Paz publicly confirmed (Jan 2026, per Yahoo Sports/TheLaziali reporting) that Lazio bid EUR 24m for him, which Corinthians rejected as below their valuation -- used here as estimated_fee_eur_m since it is a concrete, sourced, rejected bid rather than a guess. 2025/26 Brasileirao: 3 goals, 2 assists, 1423 minutes. Market value, contract length and preferred foot not independently confirmed -> null. High confidence given the multiple corroborating, specific news reports."
+    "notes": "Born 18 March 2001, 182cm, Brazilian striker for Corinthians (no. 9). Corinthians sporting director Marcelo Paz publicly confirmed (Jan 2026, per Yahoo Sports/TheLaziali reporting) that Lazio bid EUR 24m for him, which Corinthians rejected as below their valuation -- used here as estimated_fee_eur_m since it is a concrete, sourced, rejected bid rather than a guess. 2025/26 Brasileirao: 3 goals, 2 assists, 1423 minutes. Market value, contract length and preferred foot not independently confirmed -> null. High confidence given the multiple corroborating, specific news reports. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-26)."
   }
 }

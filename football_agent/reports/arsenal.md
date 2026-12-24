@@ -91,53 +91,54 @@ Profile: left-footed or inverted left winger with 10+ goal output, 21-26, PL-ada
 Why: Trossard sold, Martinelli managed 1 PL goal and his deal ends 2027; Eze injured; Tzolis unproven  
 Budget: €60m · wage ceiling €7m net
 
+- **Federico Dimarco** — 85.0/100 (strong match, confidence medium)
+  - Federico Dimarco → Arsenal at LW: strong match (85.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 - **Oswin Appollis** — 84.6/100 (strong match, confidence medium)
   - Oswin Appollis → Arsenal at LW: strong match (84.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Ludovic Blas** — 81.9/100 (strong match, confidence medium)
-  - Ludovic Blas → Arsenal at LW: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Hugo Álvarez** — 81.5/100 (strong match, confidence medium)
-  - Hugo Álvarez → Arsenal at LW: strong match (81.5/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Lameck Banda** — 83.8/100 (strong match, confidence medium)
+  - Lameck Banda → Arsenal at LW: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### RB — medium priority
 Profile: athletic right-back comfortable inverting, 22-27, strong 1v1 defender  
 Why: Timber's recurring groin problem and White's decline leave the right side dependent on converted centre-backs  
 Budget: €45m · wage ceiling €5m net
 
+- **Arnau Martínez** — 81.3/100 (strong match, confidence medium)
+  - Arnau Martínez → Arsenal at RB: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Chris Richards** — 81.1/100 (strong match, confidence medium)
   - Chris Richards → Arsenal at RB: strong match (81.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Fikayo Tomori** — 78.8/100 (strong match, confidence medium)
-  - Fikayo Tomori → Arsenal at RB: strong match (78.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Pierre Kalulu** — 75.9/100 (good match, confidence high)
-  - Pierre Kalulu → Arsenal at RB: good match (75.9/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
-  - ⚠ Current club publicly not selling.
+- **Mattia Zanotti** — 80.4/100 (strong match, confidence medium)
+  - Mattia Zanotti → Arsenal at RB: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### ST — medium priority
 Profile: mobile second striker / rotation No. 9, 20-25, pressing profile  
 Why: Jesus sold to Barcelona; Havertz injury history; Gyokeres has no natural deputy  
 Budget: €40m · wage ceiling €5m net
 
+- **Georges Mikautadze** — 78.3/100 (strong match, confidence medium)
+  - Georges Mikautadze → Arsenal at ST: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
+  - ⚠ Current club publicly not selling.
+- **Igor Matanović** — 77.2/100 (good match, confidence medium)
+  - Igor Matanović → Arsenal at ST: good match (77.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 - **Nicolò Tresoldi** — 76.9/100 (good match, confidence medium)
   - Nicolò Tresoldi → Arsenal at ST: good match (76.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Sōta Nakamura** — 74.3/100 (good match, confidence medium)
-  - Sōta Nakamura → Arsenal at ST: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (37).
-- **Leandro Godoy** — 74.0/100 (good match, confidence medium)
-  - Leandro Godoy → Arsenal at ST: good match (74.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: young sweeper-keeper, 21-25, to succeed Raya (31 in Sept 2026)  
 Why: Kepa is a short-term backup; Meslier signed as free-transfer cover; Setford loaned out  
 Budget: €25m · wage ceiling €3m net
 
-- **Noah Atubolu** — 74.4/100 (good match, confidence medium)
-  - Noah Atubolu → Arsenal at GK: good match (74.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+- **Noah Atubolu** — 76.7/100 (good match, confidence medium)
+  - Noah Atubolu → Arsenal at GK: good match (76.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
   - ⚠ Current club publicly not selling.
+- **Maduka Okoye** — 70.8/100 (good match, confidence medium)
+  - Maduka Okoye → Arsenal at GK: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
 - **El Mehdi Al Harrar** — 69.4/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Arsenal at GK: good match (69.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
-- **Hamza Alaa** — 66.5/100 (good match, confidence medium)
-  - Hamza Alaa → Arsenal at GK: good match (66.5/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

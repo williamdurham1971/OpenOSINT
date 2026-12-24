@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 4.0,
+    "market_value_date": "2022-04-11"
   },
   "destination_context": {
     "coach": "Arne Slot",
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 32,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 21,
+      "league_minutes": 1926,
       "goals": 15,
-      "assists": null
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -59,11 +61,13 @@
     "https://espndeportes.espn.com/futbol/mexico/nota/_/id/10684012/santiago-gimenez-cruz-azul-acuerda-fichaje-feyenoord-eredivisie",
     "https://www.foxsports.com.mx/2023/03/07/los-chamaquearon-grandes-actuaciones-de-santi-gimenez-con-feyenoord-hacen-perder-dinero-a-cruz-azul/",
     "https://en.wikipedia.org/wiki/Santiago_Gim%C3%A9nez",
-    "https://nos.nl/artikel/2554394-gimenez-tekent-bij-ac-milan-en-is-duurste-feyenoorder-ooit"
+    "https://nos.nl/artikel/2554394-gimenez-tekent-bij-ac-milan-en-is-duurste-feyenoorder-ooit",
+    "https://www.transfermarkt.co.uk/santiago-gimenez/profil/spieler/552955",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR4m for 50% of rights (ESPN/Fox MX); Soccerway EUR6m. Pre-transfer Liga MX stats only from unlabeled aggregator table -> null. Season-1 Wikipedia + Goal agree (32/15). replacing_player Dessers is general record, unsourced. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR4m for 50% of rights (ESPN/Fox MX); Soccerway EUR6m. Pre-transfer Liga MX stats only from unlabeled aggregator table -> null. Season-1 Wikipedia + Goal agree (32/15). replacing_player Dessers is general record, unsourced. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2022-05-24"
   },
   "destination_context": {
     "coach": "Roger Schmidt",
@@ -45,11 +47,11 @@
   "outcome": {
     "season1": {
       "season": "2022/23",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 17,
+      "league_starts": 16,
+      "league_minutes": 1389,
+      "goals": 1,
+      "assists": 5
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -60,11 +62,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Enzo_Fern%C3%A1ndez",
     "https://buenosairesherald.com/sports/football/river-scores-millions-as-fernandez-becomes-record-signing-in-premier-league",
-    "https://www.goal.com/it/notizie/il-benfica-prende-enzo-fernandez-affare-da-18-milioni-di-euro/blt601c83e6645b6cf6"
+    "https://www.goal.com/it/notizie/il-benfica-prende-enzo-fernandez-affare-da-18-milioni-di-euro/blt601c83e6645b6cf6",
+    "https://www.transfermarkt.co.uk/enzo-fernandez/profil/spieler/648195",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee conflicting: EUR10m for 75% rights + EUR8m add-ons (Wikipedia), EUR18m (Goal/BA Herald), ~14m (ESPN) -> base 10.0 recorded. Pre-transfer River 2022 stats not found -> null. Season-1 partial (half-season); league split unverified -> null. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee conflicting: EUR10m for 75% rights + EUR8m add-ons (Wikipedia), EUR18m (Goal/BA Herald), ~14m (ESPN) -> base 10.0 recorded. Pre-transfer River 2022 stats not found -> null. Season-1 partial (half-season); league split unverified -> null. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

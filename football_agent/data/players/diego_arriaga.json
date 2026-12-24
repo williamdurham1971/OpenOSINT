@@ -11,7 +11,7 @@
     "AM"
   ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 174,
   "current_club": "Club América",
   "current_club_league": "Liga MX",
   "contract_until": null,
@@ -66,11 +66,13 @@
   },
   "sources": [
     "https://www.rotowire.com/soccer/player/diego-arriaga-44933",
-    "https://evrimagaci.org/gpt/america-youth-shine-as-club-soars-to-liga-mx-summit-544181"
+    "https://evrimagaci.org/gpt/america-youth-shine-as-club-soars-to-liga-mx-summit-544181",
+    "https://www.transfermarkt.co.uk/diego-arriaga/profil/spieler/1095597",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very early-career sample size (broke into América first team in 2025-26); Liga MX calendar-year Apertura/Clausura format. Contract length, market value not sourced -> null. estimated_fee_eur_m is a rough researcher estimate given limited track record."
+    "notes": "Very early-career sample size (broke into América first team in 2025-26); Liga MX calendar-year Apertura/Clausura format. Contract length, market value not sourced -> null. estimated_fee_eur_m is a rough researcher estimate given limited track record. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

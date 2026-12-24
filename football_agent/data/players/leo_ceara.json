@@ -3,15 +3,17 @@
   "name": "Léo Ceará",
   "age": 31,
   "date_of_birth": "1995-02-03",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "Kashima Antlers",
   "current_club_league": "J1 League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -55,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt", "ja"],
+    "languages": [
+      "pt",
+      "ja"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -69,11 +74,13 @@
     "https://www.cerezo.jp/en/news/2025-0106-1700/",
     "https://www.jleague.co/players/1388/LEO-CEARA/",
     "https://jleagueregista.wordpress.com/2025/12/21/regista-awards-2025-j1-mvp-leo-ceara/",
-    "https://www.flashscoreusa.com/news/soccer-j1-league-leo-ceara-nets-brace-as-kashima-antlers-seal-j-league-title-win/GYuciV84/"
+    "https://www.flashscoreusa.com/news/soccer-j1-league-leo-ceara-nets-brace-as-kashima-antlers-seal-j-league-title-win/GYuciV84/",
+    "https://www.transfermarkt.co.uk/leo-ceara/profil/spieler/422027",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 3 Feb 1995, Brazilian, Fortaleza-born, no. 9, moved Cerezo Osaka -> Kashima Antlers Jan 2025) and the 2025 J1 League 21-goal title-winning season with a title-clinching brace are corroborated across Wikipedia, Cerezo Osaka's own announcement, and wire coverage. 2026 season figures conflict between snippets (one source: 10 goals in 18 apps; another labeled '2026-27 J1 League': 3 goals) - both are recorded in style_profile.tags with the discrepancy flagged rather than picking one as authoritative; stats_2025_26 uses the 18-apps/10-goals figure as the more specific mid-season data point but this should be treated as provisional. At 31 he exceeds the assignment's 18-27 target band but is included as a genuine, currently-dominant J1 story (reigning J1 top scorer and title-winning striker)."
+    "notes": "Bio (DOB 3 Feb 1995, Brazilian, Fortaleza-born, no. 9, moved Cerezo Osaka -> Kashima Antlers Jan 2025) and the 2025 J1 League 21-goal title-winning season with a title-clinching brace are corroborated across Wikipedia, Cerezo Osaka's own announcement, and wire coverage. 2026 season figures conflict between snippets (one source: 10 goals in 18 apps; another labeled '2026-27 J1 League': 3 goals) - both are recorded in style_profile.tags with the discrepancy flagged rather than picking one as authoritative; stats_2025_26 uses the 18-apps/10-goals figure as the more specific mid-season data point but this should be treated as provisional. At 31 he exceeds the assignment's 18-27 target band but is included as a genuine, currently-dominant J1 story (reigning J1 top scorer and title-winning striker). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

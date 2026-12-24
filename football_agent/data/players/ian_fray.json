@@ -3,15 +3,19 @@
   "name": "Ian Fray",
   "age": 24,
   "date_of_birth": "2002-08-31",
-  "nationality": ["JAM"],
+  "nationality": [
+    "JAM"
+  ],
   "position": "CB",
-  "secondary_positions": ["RB"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "RB"
+  ],
+  "preferred_foot": "right",
   "height_cm": 183,
   "current_club": "Inter Miami CF",
   "current_club_league": "MLS",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Ian_Fray",
     "https://www.espn.com/soccer/player/_/id/316269/ian-fray",
     "https://www.intermiamicf.com/news/inter-miami-cf-signs-academy-product-mls-cup-champion-ian-fray-to-contract-extension",
-    "https://sports.yahoo.com/article/ian-frays-moment-inter-miamis-220003528.html"
+    "https://sports.yahoo.com/article/ian-frays-moment-inter-miamis-220003528.html",
+    "https://www.transfermarkt.co.uk/ian-fray/profil/spieler/744586",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality (Jamaica), and 2025 MLS stats (21 apps/13 starts/1 goal/3 assists) confirmed via Wikipedia/ESPN snippets. Contract extension reported through 2028-29 season (entered as contract_until 2029, the season's calendar year). Market value, wage, and detailed advanced stats (minutes, xg, pass completion) not found in search snippets -> null. Height approximate from ESPN listing."
+    "notes": "DOB, nationality (Jamaica), and 2025 MLS stats (21 apps/13 starts/1 goal/3 assists) confirmed via Wikipedia/ESPN snippets. Contract extension reported through 2028-29 season (entered as contract_until 2029, the season's calendar year). Market value, wage, and detailed advanced stats (minutes, xg, pass completion) not found in search snippets -> null. Height approximate from ESPN listing. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-02)."
   }
 }

@@ -22,18 +22,20 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 31,
+    "starts": 29,
+    "minutes": 2202,
+    "goals": 15,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
       "physical",
       "runs-in-behind"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 20.0,
+    "market_value_date": "2022-06-09"
   },
   "destination_context": {
     "coach": "Steve Cooper",
@@ -47,10 +49,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 27,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 17,
+      "league_minutes": 1411,
       "goals": 10,
-      "assists": null
+      "assists": 1
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -62,11 +64,13 @@
     "https://en.wikipedia.org/wiki/Taiwo_Awoniyi",
     "https://www.goal.com/en-ca/lists/premier-league-top-scorers-2022-23/bltd2dba951587004f5",
     "https://theanalyst.com/articles/taiwo-awoniyi-nottingham-forest-signing",
-    "https://www.premierleague.com/news/2669528"
+    "https://www.premierleague.com/news/2669528",
+    "https://www.transfermarkt.co.uk/taiwo-awoniyi/profil/spieler/295313",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Season-1 10 PL goals verified (multiple); 27 apps from Wikipedia table only. Pre-transfer Union 2021/22 stats not verified -> null. Fee ~GBP 17m (EUR ~20.5m) - approximate. Forest prev season Championship (4th, promoted) so PL position null. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 10 PL goals verified (multiple); 27 apps from Wikipedia table only. Pre-transfer Union 2021/22 stats not verified -> null. Fee ~GBP 17m (EUR ~20.5m) - approximate. Forest prev season Championship (4th, promoted) so PL position null. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

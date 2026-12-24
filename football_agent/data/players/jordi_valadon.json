@@ -3,15 +3,19 @@
   "name": "Jordi Valadon",
   "age": 23,
   "date_of_birth": "2003-03-04",
-  "nationality": ["AUS"],
+  "nationality": [
+    "AUS"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 174,
   "current_club": "Melbourne Victory",
   "current_club_league": "A-League Men",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.6,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["defensive midfield anchor", "described as 'unsung hero' in Melbourne Victory's 2025/26 finals run", "won 2025 club Victory Medal (2024/25 season) aged 22", "8 assists across all competitions 2024/25 (35 apps)"],
+    "tags": [
+      "defensive midfield anchor",
+      "described as 'unsung hero' in Melbourne Victory's 2025/26 finals run",
+      "won 2025 club Victory Medal (2024/25 season) aged 22",
+      "8 assists across all competitions 2024/25 (35 apps)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Jordi_Valadon",
     "https://www.fotmob.com/players/1332670/jordi-valadon",
     "https://aleagues.com.au/news/jordi-valadon-melbourne-victory-finals-series-stats-auckland-fc-tickets-how-to-watch/",
-    "https://melbournevictory.com.au/player/jordi-valadon/"
+    "https://melbournevictory.com.au/player/jordi-valadon/",
+    "https://www.transfermarkt.co.uk/jordi-valadon/profil/spieler/979025",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and 2025/26 apps/assists (19 apps, 0 goals, 2 assists) from Soccerbase/FotMob snippets. 2024/25 all-competition tally (35 apps, 8 assists) and 2025 Victory Medal award from aleagues.com.au feature article, kept as career context in style_profile rather than the 2025/26 stats block. Contract length, market value, wage not found -> null."
+    "notes": "DOB and 2025/26 apps/assists (19 apps, 0 goals, 2 assists) from Soccerbase/FotMob snippets. 2024/25 all-competition tally (35 apps, 8 assists) and 2025 Victory Medal award from aleagues.com.au feature article, kept as career context in style_profile rather than the 2025/26 stats block. Contract length, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

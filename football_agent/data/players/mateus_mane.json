@@ -3,15 +3,20 @@
   "name": "Mateus Mané",
   "age": 18,
   "date_of_birth": "2007-09-16",
-  "nationality": ["POR"],
+  "nationality": [
+    "POR"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW", "RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW",
+    "RW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "Wolverhampton Wanderers",
   "current_club_league": "Premier League",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": 20,
-    "starts": null,
-    "minutes": null,
-    "goals": 2,
-    "assists": 1,
+    "apps": 27,
+    "starts": 19,
+    "minutes": 1790,
+    "goals": 3,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Mateus_Man%C3%A9",
     "https://www.wolves.co.uk/news/mens-first-team/20250710-mane-commits-future-to-wolves/",
     "https://www.wolves.co.uk/teams/mens-first-team/mateus-mane/",
-    "https://www.premierleague.com/en/players/647671/mateus-mane/stats"
+    "https://www.premierleague.com/en/players/647671/mateus-mane/stats",
+    "https://www.transfermarkt.co.uk/mateus-mane/profil/spieler/1230661",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age/DOB and contract-until confirmed via Wolves.co.uk. 2025/26 apps/goals/assists (20/2/1) from WebSearch snippet of Wikipedia/Premier League profile; minutes, starts and advanced metrics not available -> null. Market value/fee not found in search snippets -> null."
+    "notes": "Age/DOB and contract-until confirmed via Wolves.co.uk. 2025/26 apps/goals/assists (20/2/1) from WebSearch snippet of Wikipedia/Premier League profile; minutes, starts and advanced metrics not available -> null. Market value/fee not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 20, \"goals\": 2, \"assists\": 1}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Umidjan Yusup",
   "age": 22,
   "date_of_birth": "2004-02-28",
-  "nationality": ["CHN"],
+  "nationality": [
+    "CHN"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Shanghai Port",
   "current_club_league": "Chinese Super League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.4,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["centre-back", "from Yarkant County, Xinjiang", "runner-up with China U23 at the 2026 AFC U-23 Asian Cup", "career: Xinjiang Snowland Tiancheng -> Wuhan Three Towns (2022-2024) -> Hainan Star (loan, 2023) -> Shanghai Port (2025-)", "China senior international (4 caps)"],
+    "tags": [
+      "centre-back",
+      "from Yarkant County, Xinjiang",
+      "runner-up with China U23 at the 2026 AFC U-23 Asian Cup",
+      "career: Xinjiang Snowland Tiancheng -> Wuhan Three Towns (2022-2024) -> Hainan Star (loan, 2023) -> Shanghai Port (2025-)",
+      "China senior international (4 caps)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["zh", "ug"],
+    "languages": [
+      "zh",
+      "ug"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +70,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Umidjan_Yusup",
-    "https://www.soccerzz.com/player/umidjan-yusup/1521211"
+    "https://www.soccerzz.com/player/umidjan-yusup/1521211",
+    "https://www.transfermarkt.co.uk/umidjan-yusup/profil/spieler/956819",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 28 Feb 2004, born Yarkant County Xinjiang, per Wikipedia. Career: Xinjiang Snowland Tiancheng (2021) -> Wuhan Three Towns (2022-2024) -> loan at Hainan Star (2023) -> Shanghai Port (2025-). 2025 Chinese Super League season: 1697 minutes, 0G/0A (apps count not given in accessible snippet, left null). Runner-up with China U23 at the 2026 AFC U-23 Asian Cup in Saudi Arabia; 4 caps for the China senior national team."
+    "notes": "DOB 28 Feb 2004, born Yarkant County Xinjiang, per Wikipedia. Career: Xinjiang Snowland Tiancheng (2021) -> Wuhan Three Towns (2022-2024) -> loan at Hainan Star (2023) -> Shanghai Port (2025-). 2025 Chinese Super League season: 1697 minutes, 0G/0A (apps count not given in accessible snippet, left null). Runner-up with China U23 at the 2026 AFC U-23 Asian Cup in Saudi Arabia; 4 caps for the China senior national team. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-08)."
   }
 }

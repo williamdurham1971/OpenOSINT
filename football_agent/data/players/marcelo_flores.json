@@ -3,15 +3,21 @@
   "name": "Marcelo Flores",
   "age": 22,
   "date_of_birth": "2003-10-01",
-  "nationality": ["CAN", "MEX"],
+  "nationality": [
+    "CAN",
+    "MEX"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM", "LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM",
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 164,
   "current_club": "Tigres UANL",
   "current_club_league": "Liga MX",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -55,7 +61,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "es"],
+    "languages": [
+      "en",
+      "es"
+    ],
     "family_situation": "Born to a Canadian mother and Mexican father in Georgetown, Ontario, Canada.",
     "public_statements": [
       "Formally ended his international association with Mexico and committed to represent Canada at senior level, as reported Feb 2026 (Daily Cannon)."
@@ -70,11 +79,13 @@
     "https://en.wikipedia.org/wiki/Marcelo_Flores",
     "https://www.onlinegooner.com/articles/view/mexican-international-and-arsenal-academy-star-marcelo-flores-joins-club-tigres-uanl",
     "https://dailycannon.com/2026/02/marcelo-flores-canada-2/",
-    "https://www.arsenal.com/news/marcelo-flores-joins-club-tigres-uanl"
+    "https://www.arsenal.com/news/marcelo-flores-joins-club-tigres-uanl",
+    "https://www.transfermarkt.co.uk/marcelo-flores/profil/spieler/668495",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, dual nationality background, Ipswich/Arsenal/Real Oviedo career path, and the Feb 2026 Canada allegiance switch are well corroborated across Wikipedia, Arsenal.com and Daily Cannon. Contract with Tigres confirmed through 30 June 2027 with a club option for an extra year -> contract_until entered as 2027. The 71 apps/12 goals figure is an explicit multi-season Tigres career total, not a single 2025/26 season stat line - no single-season breakdown was found in snippets, so apps/goals are reported as this career aggregate and starts/minutes/assists left null to avoid conflating periods."
+    "notes": "DOB, dual nationality background, Ipswich/Arsenal/Real Oviedo career path, and the Feb 2026 Canada allegiance switch are well corroborated across Wikipedia, Arsenal.com and Daily Cannon. Contract with Tigres confirmed through 30 June 2027 with a club option for an extra year -> contract_until entered as 2027. The 71 apps/12 goals figure is an explicit multi-season Tigres career total, not a single 2025/26 season stat line - no single-season breakdown was found in snippets, so apps/goals are reported as this career aggregate and starts/minutes/assists left null to avoid conflating periods. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

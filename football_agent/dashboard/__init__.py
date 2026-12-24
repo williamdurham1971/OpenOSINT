@@ -34,8 +34,16 @@ def _backtest_block() -> dict | None:
     elif lo is not None and lo > 0.5:
         verdict = (
             f"Zayıf ama anlamlı sinyal (AUC {auc:.2f}, GA alt sınırı 0,5 üstünde); "
-            "küçük örneklem, dikkatle yorumlayın."
+            "ücrete göre seçilmiş örneklem, dikkatle yorumlayın."
         )
+        nb = (m.get("sensitivity") or {}).get("naive_baseline_prior_minutes") or {}
+        if nb.get("auc_prior_minutes") is not None:
+            verdict += (
+                f" Yalnızca geçen sezonun dakikasına bakan basit tahmin AUC {nb['auc_prior_minutes']:.2f}, "
+                f"motor aynı {nb['n']} kayıtta {nb['auc_engine_same_rows']:.2f}: motorun buna değer "
+                "kattığı gösterilemedi."
+                if (nb.get("engine_minus_baseline_ci95") or [0])[0] <= 0 else ""
+            )
     else:
         verdict = (
             f"Henüz kanıtlanmış öngörü gücü yok: AUC {auc:.2f}, %95 GA [{lo}, {hi}] 0,5'i içeriyor "

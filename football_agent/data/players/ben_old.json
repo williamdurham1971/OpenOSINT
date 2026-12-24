@@ -3,15 +3,19 @@
   "name": "Ben Old",
   "age": 24,
   "date_of_birth": "2002-08-13",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 173,
   "current_club": "Saint-Etienne",
   "current_club_league": "Ligue 1",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "fr"],
+    "languages": [
+      "en",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +71,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Ben_Old",
-    "https://www.footballdatabase.eu/en/player/details/401438-ben-old"
+    "https://www.footballdatabase.eu/en/player/details/401438-ben-old",
+    "https://www.transfermarkt.co.uk/ben-old/profil/spieler/617021",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 13 Aug 2002 in Auckland, New Zealand. Began his career at Wellington Phoenix before moving to Saint-Etienne (Ligue 1, France), where his cumulative career figures per Wikipedia snippet are 48 appearances and 1 goal (the exact season-by-season split, and whether all 48 apps fall within 2025/26, is not specified in the snippet -> apps recorded as the career/cumulative total under stats_2025_26 with that caveat, minutes/starts/assists null). On 13 Sep 2024 he set a new Ligue 1 appearances record for a New Zealander (surpassing Bill Tuiloma's two games). Part of the New Zealand U-17 side that won the 2018 OFC U-16 Championship and qualified for the 2019 U-17 World Cup; named to New Zealand's 2026 FIFA World Cup squad on 14 May 2026. No contract length, market value or physical data found -> null. Not from one of the four Uzbek clubs or Vietnam/Thai clubs named in scope; included under the assignment's New Zealand-exports-playing-abroad fallback option."
+    "notes": "Born 13 Aug 2002 in Auckland, New Zealand. Began his career at Wellington Phoenix before moving to Saint-Etienne (Ligue 1, France), where his cumulative career figures per Wikipedia snippet are 48 appearances and 1 goal (the exact season-by-season split, and whether all 48 apps fall within 2025/26, is not specified in the snippet -> apps recorded as the career/cumulative total under stats_2025_26 with that caveat, minutes/starts/assists null). On 13 Sep 2024 he set a new Ligue 1 appearances record for a New Zealander (surpassing Bill Tuiloma's two games). Part of the New Zealand U-17 side that won the 2018 OFC U-16 Championship and qualified for the 2019 U-17 World Cup; named to New Zealand's 2026 FIFA World Cup squad on 14 May 2026. No contract length, market value or physical data found -> null. Not from one of the four Uzbek clubs or Vietnam/Thai clubs named in scope; included under the assignment's New Zealand-exports-playing-abroad fallback option. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-26)."
   }
 }

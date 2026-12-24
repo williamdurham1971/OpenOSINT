@@ -97,25 +97,25 @@ Profile: pressing No.9 comfortable in possession, 22-27
 Why: Only Douvikas and Kean after Morata/Gabrielloni exits  
 Budget: €25m · wage ceiling €3m net
 
+- **Mohamed Bayo** — 78.9/100 (strong match, confidence medium)
+  - Mohamed Bayo → Como at ST: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Andrej Ilić** — 78.0/100 (strong match, confidence medium)
   - Andrej Ilić → Como at ST: strong match (78.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Cristian Shpendi** — 75.5/100 (good match, confidence medium)
-  - Cristian Shpendi → Como at ST: good match (75.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Leandro Godoy** — 75.5/100 (good match, confidence medium)
-  - Leandro Godoy → Como at ST: good match (75.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Kevin Rodríguez** — 77.8/100 (good match, confidence medium)
+  - Kevin Rodríguez → Como at ST: good match (77.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ### DM — medium priority
 Profile: ball-winning pivot with elite passing, 21-26  
 Why: Perrone/Ricci/Da Cunha all more distributor than destroyer; UCL demands more defensive cover  
 Budget: €20m · wage ceiling €2.5m net
 
+- **Gjivai Zechiël** — 83.4/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Como at DM: strong match (83.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (50).
 - **Nicolai Remberg** — 79.6/100 (strong match, confidence medium)
   - Nicolai Remberg → Como at DM: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Kamiel Van de Perre** — 78.9/100 (strong match, confidence medium)
-  - Kamiel Van de Perre → Como at DM: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Jack Milne** — 78.5/100 (strong match, confidence medium)
-  - Jack Milne → Como at DM: strong match (78.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
+- **Oumar Solet** — 79.3/100 (strong match, confidence medium)
+  - Oumar Solet → Como at DM: strong match (79.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (60).
 
 ### LB — low priority
 Profile: inverted-capable, left-footed  
@@ -124,11 +124,10 @@ Budget: €12m · wage ceiling €1.5m net
 
 - **Jose Gaya** — 72.3/100 (good match, confidence medium)
   - Jose Gaya → Como at LB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-- **Reinildo Mandava** — 69.7/100 (good match, confidence medium)
-  - Reinildo Mandava → Como at LB: good match (69.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-  - ⚠ Current club publicly not selling.
-- **Liam Scales** — 69.3/100 (good match, confidence medium)
-  - Liam Scales → Como at LB: good match (69.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
+- **Pep Chavarría** — 71.8/100 (good match, confidence medium)
+  - Pep Chavarría → Como at LB: good match (71.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+- **Liam Scales** — 70.3/100 (good match, confidence medium)
+  - Liam Scales → Como at LB: good match (70.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (35).
 
 ## Sources
 

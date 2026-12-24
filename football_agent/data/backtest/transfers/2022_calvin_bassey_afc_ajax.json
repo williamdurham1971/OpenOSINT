@@ -35,7 +35,9 @@
       "left-footed centre-back",
       "converted left-back"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 10.0,
+    "market_value_date": "2022-06-27"
   },
   "destination_context": {
     "coach": "Alfred Schreuder",
@@ -50,9 +52,9 @@
       "season": "2022/23",
       "league_apps": 25,
       "league_starts": 20,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_minutes": 1799,
+      "goals": 1,
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -64,11 +66,13 @@
     "https://www.skysports.com/football/news/11788/12655608/calvin-bassey-ajax-sign-rangers-defender-in-deal-worth-just-under-23m",
     "https://www.fcupdate.nl/voetbalnieuws/2022/07/ajax-smijt-weer-met-miljoenen-opvolger-van-martinez-is-binnen",
     "https://english.ajax.nl/articles/ajax-and-fulham-fc-reach-agreement-on-calvin-bassey/",
-    "https://www.nhnieuws.nl/nieuws/322537/calvin-bassey-is-akkoord-met-fulham-en-vertrekt-bij-ajax"
+    "https://www.nhnieuws.nl/nieuws/322537/calvin-bassey-is-akkoord-met-fulham-en-vertrekt-bij-ajax",
+    "https://www.transfermarkt.co.uk/calvin-bassey/profil/spieler/461883",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee 'just under GBP23m' (Sky) / EUR23m (Goal) -> 23.0 approx. Pre-transfer Rangers 2021/22 apps not found -> null. Season-1 25 Eredivisie apps/20 starts (NH Nieuws, whole Ajax spell = one season). Exit fee EUR22.5m per Ajax. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee 'just under GBP23m' (Sky) / EUR23m (Goal) -> 23.0 approx. Pre-transfer Rangers 2021/22 apps not found -> null. Season-1 25 Eredivisie apps/20 starts (NH Nieuws, whole Ajax spell = one season). Exit fee EUR22.5m per Ajax. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

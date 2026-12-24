@@ -3,11 +3,13 @@
   "name": "Filip Rózga",
   "age": 20,
   "date_of_birth": "2006-08-07",
-  "nationality": ["POL"],
+  "nationality": [
+    "POL"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 176,
   "current_club": "SK Sturm Graz",
   "current_club_league": "Austrian Bundesliga",
   "contract_until": 2029,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pl", "de"],
+    "languages": [
+      "pl",
+      "de"
+    ],
     "family_situation": "Born in Skawina, Poland.",
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +69,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Filip_R%C3%B3zga",
-    "https://www.orla.fm/his-name-is-now-mentioned-by-all-fans-who-is-filip-rozga/"
+    "https://www.orla.fm/his-name-is-now-mentioned-by-all-fans-who-is-filip-rozga/",
+    "https://www.transfermarkt.co.uk/filip-rozga/profil/spieler/974365",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, transfer fee (EUR 1.7m from Cracovia, July 2025), 4-year Sturm Graz contract (through 2029), Cracovia record (42 apps, 2 goals) and Poland senior caps (4) all from Wikipedia. Market value (~GBP 2m, converted approx. to EUR 2m) from a Transfermarkt-sourced snippet, treated as approximate. 2025/26 Sturm Graz individual stats not found in a verifiable snippet -> null. Height, wage, release clause not found -> null."
+    "notes": "DOB, transfer fee (EUR 1.7m from Cracovia, July 2025), 4-year Sturm Graz contract (through 2029), Cracovia record (42 apps, 2 goals) and Poland senior caps (4) all from Wikipedia. Market value (~GBP 2m, converted approx. to EUR 2m) from a Transfermarkt-sourced snippet, treated as approximate. 2025/26 Sturm Graz individual stats not found in a verifiable snippet -> null. Height, wage, release clause not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

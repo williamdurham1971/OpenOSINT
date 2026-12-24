@@ -3,11 +3,13 @@
   "name": "Jose Gaya",
   "age": 31,
   "date_of_birth": "1995-05-25",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 172,
   "current_club": "Valencia CF",
   "current_club_league": "La Liga",
   "contract_until": 2027,
@@ -19,8 +21,8 @@
   "availability": "contract running down",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
+    "apps": 32,
+    "starts": 31,
     "minutes": 2461,
     "goals": 1,
     "assists": 2,
@@ -35,17 +37,41 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["veteran attacking left-back", "long-time Valencia captain", "high minutes load 2025/26 (2461 mins)"],
+    "tags": [
+      "veteran attacking left-back",
+      "long-time Valencia captain",
+      "high minutes load 2025/26 (2461 mins)"
+    ],
     "best_system": [],
-    "weak_in": ["age-related decline in recovery pace at 31"]
+    "weak_in": [
+      "age-related decline in recovery pace at 31"
+    ]
   },
-  "mental_profile": {"leadership": 4, "coachability": null, "resilience": null, "discipline": null, "notes": "Long-serving Valencia club captain."},
+  "mental_profile": {
+    "leadership": 4,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": "Long-serving Valencia club captain."
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["es"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
-  "sources": ["https://www.fotmob.com/players/391058/jose-gaya"],
+  "off_pitch": {
+    "languages": [
+      "es"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
+  "sources": [
+    "https://www.fotmob.com/players/391058/jose-gaya",
+    "https://www.transfermarkt.co.uk/jose-gaya/profil/spieler/221322",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2027. Market value estimates ranged EUR 2-5m across sources; used soccerway's EUR 5.0m. estimated_fee_eur_m is a researcher estimate below market value given age (31)."
+    "notes": "Contract until 30 June 2027. Market value estimates ranged EUR 2-5m across sources; used soccerway's EUR 5.0m. estimated_fee_eur_m is a researcher estimate below market value given age (31). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts. Filled height_cm."
   }
 }

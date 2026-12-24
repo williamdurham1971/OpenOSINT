@@ -3,15 +3,17 @@
   "name": "Andrej Kostić",
   "age": 19,
   "date_of_birth": "2007-01-16",
-  "nationality": ["MNE"],
+  "nationality": [
+    "MNE"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 188,
   "current_club": "FK Partizan",
   "current_club_league": "Serbian SuperLiga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,14 +37,26 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Montenegrin striker", "signed as key young No.9 for Partizan summer 2025", "scored on league debut and a brace vs Napredak Kruševac"],
+    "tags": [
+      "Montenegrin striker",
+      "signed as key young No.9 for Partizan summer 2025",
+      "scored on league debut and a brace vs Napredak Kruševac"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sr"],
+    "languages": [
+      "sr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +65,14 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://en.wikipedia.org/wiki/Andrej_Kosti%C4%87"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Andrej_Kosti%C4%87",
+    "https://www.transfermarkt.co.uk/andrej-kostic/profil/spieler/987672",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Signed a five-year contract at Partizan on 24 June 2025 (implying expiry around 2030), scored on league debut 20 Jul 2025 and a brace vs Napredak Kruševac 10 Aug 2025 per Wikipedia. Season-total 2025/26 goal/assist/app tallies not found via search -> null."
+    "notes": "Signed a five-year contract at Partizan on 24 June 2025 (implying expiry around 2030), scored on league debut 20 Jul 2025 and a brace vs Napredak Kruševac 10 Aug 2025 per Wikipedia. Season-total 2025/26 goal/assist/app tallies not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-05)."
   }
 }

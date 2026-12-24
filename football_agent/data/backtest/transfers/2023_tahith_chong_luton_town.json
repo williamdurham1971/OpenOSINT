@@ -35,7 +35,9 @@
     "style_tags": [
       "dribbler"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 3.2,
+    "market_value_date": "2023-06-01"
   },
   "destination_context": {
     "coach": "Rob Edwards",
@@ -50,9 +52,9 @@
       "season": "2023/24",
       "league_apps": 33,
       "league_starts": 20,
-      "league_minutes": null,
+      "league_minutes": 1987,
       "goals": 4,
-      "assists": null
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": null,
@@ -63,11 +65,13 @@
   "sources": [
     "https://www.premierleague.com/players/20858",
     "https://www.lutontown.co.uk/en/teams/luton-town/tahith-chong",
-    "https://www.sporting-heroes.net/football/luton-town-fc/tahith-chong-15377/league-appearances_a44466"
+    "https://www.sporting-heroes.net/football/luton-town-fc/tahith-chong-15377/league-appearances_a44466",
+    "https://www.transfermarkt.co.uk/tahith-chong/profil/spieler/344830",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee undisclosed -> null. Season-1: 33 PL apps/4 goals (club); PL site '33 (13)' read as 13 sub apps -> 20 starts (interpretation). Relegation of Luton is general knowledge not confirmed in search. left_within_24m not verified -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee undisclosed -> null. Season-1: 33 PL apps/4 goals (club); PL site '33 (13)' read as 13 sub apps -> 20 starts (interpretation). Relegation of Luton is general knowledge not confirmed in search. left_within_24m not verified -> null. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

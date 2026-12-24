@@ -25,14 +25,16 @@
     "season": "2021/22",
     "competition": "Serie A",
     "apps": 31,
-    "starts": null,
+    "starts": 28,
     "minutes": 2424,
-    "goals": null,
-    "assists": null,
+    "goals": 2,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2022-06-07"
   },
   "destination_context": {
     "coach": null,
@@ -48,8 +50,8 @@
       "league_apps": 35,
       "league_starts": 35,
       "league_minutes": 3129,
-      "goals": null,
-      "assists": null
+      "goals": 4,
+      "assists": 0
     },
     "loaned_out_within_12m": null,
     "left_within_24m": null,
@@ -60,11 +62,13 @@
   "sources": [
     "https://www.maxifoot.fr/football/article-51781.htm",
     "https://statmuse.com/fc/ask/arthur-theate-stats-with-rennes",
-    "https://www.goal.com/en-ca/player/a-theate/career/8qlz4omhgfnzyb2cgeou7xn56"
+    "https://www.goal.com/en-ca/player/a-theate/career/8qlz4omhgfnzyb2cgeou7xn56",
+    "https://www.transfermarkt.co.uk/arthur-theate/profil/spieler/368891",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 19 (Maxifoot). Pre 31 apps/2424 min from Goal.com row (labels not explicit). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 19 (Maxifoot). Pre 31 apps/2424 min from Goal.com row (labels not explicit). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.goals, season1.assists, pre_transfer.starts, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

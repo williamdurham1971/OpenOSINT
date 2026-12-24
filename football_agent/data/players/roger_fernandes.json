@@ -2,16 +2,21 @@
   "player_id": "roger_fernandes",
   "name": "Roger Fernandes",
   "age": 20,
-  "date_of_birth": null,
-  "nationality": ["GNB", "POR"],
+  "date_of_birth": "2005-11-21",
+  "nationality": [
+    "GNB",
+    "POR"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 169,
   "current_club": "Al-Ittihad",
   "current_club_league": "Saudi Pro League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +40,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["born in Guinea-Bissau; Portugal youth international", "became youngest player in Primeira Liga history on his Braga debut at 15 years 266 days", "played for Braga 2021-2025 before joining Al-Ittihad"],
+    "tags": [
+      "born in Guinea-Bissau; Portugal youth international",
+      "became youngest player in Primeira Liga history on his Braga debut at 15 years 266 days",
+      "played for Braga 2021-2025 before joining Al-Ittihad"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": "Born in Guinea-Bissau.",
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Roger_Fernandes",
     "https://www.espn.com/soccer/player/_/id/324373/roger-fernandes",
-    "https://www.spl.com.sa/en/players/84693/roger-fernandes"
+    "https://www.spl.com.sa/en/players/84693/roger-fernandes",
+    "https://www.transfermarkt.co.uk/roger-fernandes/profil/spieler/906329",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Background (Guinea-Bissau birth, Portugal youth caps, record-breaking Braga debut at 15) from Wikipedia/ESPN bio snippets confirming his listing on Al-Ittihad's current Saudi Pro League squad page. DOB, precise age basis, 2025/26 stats at Braga or Al-Ittihad, market value, wage and contract length were not found in available snippets -> null; age (20) is an approximate figure from a bio summary."
+    "notes": "Background (Guinea-Bissau birth, Portugal youth caps, record-breaking Braga debut at 15) from Wikipedia/ESPN bio snippets confirming his listing on Al-Ittihad's current Saudi Pro League squad page. DOB, precise age basis, 2025/26 stats at Braga or Al-Ittihad, market value, wage and contract length were not found in available snippets -> null; age (20) is an approximate figure from a bio summary. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

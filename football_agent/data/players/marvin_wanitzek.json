@@ -3,11 +3,15 @@
   "name": "Marvin Wanitzek",
   "age": 33,
   "date_of_birth": "1993-05-07",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 179,
   "current_club": "Karlsruher SC",
   "current_club_league": "2. Bundesliga",
   "contract_until": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Marvin_Wanitzek",
     "https://www.ka-news.de/ksc/die-aufregendsten-ksc-statistiken-der-saison-2025-26-eine-auffaellige-diskrepanz-und-ein-starspieler-7-114253901",
-    "https://www.sportschau.de/regional/swr/swr-marvin-wanitzek-der-ksc-spielmacher-mit-vorlagen-rekord-auf-schalke-100.html"
+    "https://www.sportschau.de/regional/swr/swr-marvin-wanitzek-der-ksc-spielmacher-mit-vorlagen-rekord-auf-schalke-100.html",
+    "https://www.transfermarkt.co.uk/marvin-wanitzek/profil/spieler/119581",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 7 May 1993, German, attacking midfielder at Karlsruher SC) and his 2025/26 2. Bundesliga scoring record (15 goals, ahead of Fabian Schleusener's 11 and Louey Ben Farhat's 6) confirmed via Wikipedia and ka-news.de. No market value, contract-until date, fee, or transfer-preference statement found. At 33 he well exceeds the assignment's 18-27 target band but is included as a genuine, statistically-verified current 2. Bundesliga standout with a strong public playmaking reputation (sportschau.de feature on his assist record)."
+    "notes": "Bio (DOB 7 May 1993, German, attacking midfielder at Karlsruher SC) and his 2025/26 2. Bundesliga scoring record (15 goals, ahead of Fabian Schleusener's 11 and Louey Ben Farhat's 6) confirmed via Wikipedia and ka-news.de. No market value, contract-until date, fee, or transfer-preference statement found. At 33 he well exceeds the assignment's 18-27 target band but is included as a genuine, statistically-verified current 2. Bundesliga standout with a strong public playmaking reputation (sportschau.de feature on his assist record). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

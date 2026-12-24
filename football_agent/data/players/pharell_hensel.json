@@ -3,15 +3,19 @@
   "name": "Pharell Hensel",
   "age": 19,
   "date_of_birth": "2007-06-08",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 188,
   "current_club": "VfL Wolfsburg",
   "current_club_league": "Bundesliga",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,8 +23,8 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 3,
-    "starts": null,
+    "apps": 5,
+    "starts": 1,
     "minutes": 69,
     "goals": 0,
     "assists": 0,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://www.vfl-wolfsburg.de/en/newsdetails/news-detail/detail/news/pharell-hensel-signs-professional-contract",
     "https://www.fotmob.com/players/1843927/pharrell-hensel",
-    "https://www.bundesliga.com/en/bundesliga/player/pharell-hensel"
+    "https://www.bundesliga.com/en/bundesliga/player/pharell-hensel",
+    "https://www.transfermarkt.co.uk/pharell-hensel/profil/spieler/1150105",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, contract-until-2029, and 2025/26 Bundesliga stats (3 apps, 69 min, 0G/0A) from FotMob/Bundesliga.com/VfL Wolfsburg official announcement. Market value, wage, height, foot not found -> null."
+    "notes": "DOB, contract-until-2029, and 2025/26 Bundesliga stats (3 apps, 69 min, 0G/0A) from FotMob/Bundesliga.com/VfL Wolfsburg official announcement. Market value, wage, height, foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts; replaced mid-season values {\"apps\": 3}. Filled height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

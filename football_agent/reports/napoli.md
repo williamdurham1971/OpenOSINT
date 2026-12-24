@@ -95,13 +95,12 @@ Profile: attacking full-back comfortable in back four or as wing-back, 22-27
 Why: Miguel Gutiérrez sold to Bayer Leverkusen (EUR 30m); Spinazzola and Olivera remain  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Pep Chavarría** — 79.8/100 (strong match, confidence medium)
+  - Pep Chavarría → Napoli at LB: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Tyrick Mitchell** — 79.8/100 (strong match, confidence medium)
   - Tyrick Mitchell → Napoli at LB: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Vitaliy Mykolenko** — 77.7/100 (good match, confidence medium)
-  - Vitaliy Mykolenko → Napoli at LB: good match (77.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Jose Gaya** — 76.1/100 (good match, confidence medium)
-  - Jose Gaya → Napoli at LB: good match (76.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (54).
+- **Hugo Bueno** — 79.7/100 (strong match, confidence medium)
+  - Hugo Bueno → Napoli at LB: strong match (79.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: left-footed ball-playing CB, 23-27  
@@ -111,11 +110,10 @@ Budget: €n/am · wage ceiling €n/am net
 - **Maxime Estève** — 81.1/100 (strong match, confidence medium)
   - Maxime Estève → Napoli at CB: strong match (81.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Jack Milne** — 79.5/100 (strong match, confidence medium)
-  - Jack Milne → Napoli at CB: strong match (79.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Jayden Oosterwolde** — 79.1/100 (strong match, confidence high)
-  - Jayden Oosterwolde → Napoli at CB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
-  - ⚠ Documented discipline record (see mental_profile.notes).
+- **Calvin Bassey** — 80.2/100 (strong match, confidence medium)
+  - Calvin Bassey → Napoli at CB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Strahinja Pavlović** — 79.9/100 (strong match, confidence medium)
+  - Strahinja Pavlović → Napoli at CB: strong match (79.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 
 ### ST — low priority
@@ -123,15 +121,15 @@ Profile: physical alternative to Højlund
 Why: Lukaku and Simeone left; Lucca retained as the only cover  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Mohamed Bayo** — 71.3/100 (good match, confidence medium)
+  - Mohamed Bayo → Napoli at ST: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+  - ⚠ Would block a young starter (Rasmus Højlund, 23) — check pathway politics.
 - **Nicolás López** — 70.8/100 (good match, confidence medium)
   - Nicolás López → Napoli at ST: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Would block a young starter (Rasmus Højlund, 23) — check pathway politics.
-- **Ayase Ueda** — 69.4/100 (good match, confidence medium)
-  - Ayase Ueda → Napoli at ST: good match (69.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Patrik Schick** — 70.5/100 (good match, confidence medium)
+  - Patrik Schick → Napoli at ST: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
-  - ⚠ Would block a young starter (Rasmus Højlund, 23) — check pathway politics.
-- **Andrej Ilić** — 69.3/100 (good match, confidence medium)
-  - Andrej Ilić → Napoli at ST: good match (69.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Would block a young starter (Rasmus Højlund, 23) — check pathway politics.
 
 ## Sources

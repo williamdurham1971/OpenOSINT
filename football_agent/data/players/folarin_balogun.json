@@ -3,15 +3,17 @@
   "name": "Folarin Balogun",
   "age": 25,
   "date_of_birth": "2001-07-03",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 179,
   "current_club": "AS Monaco",
   "current_club_league": "Ligue 1",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 40.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +21,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Ligue 1",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 30,
+    "starts": 26,
+    "minutes": 2247,
     "goals": 13,
-    "assists": null,
+    "assists": 5,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://sports.yahoo.com/videos/baloguns-2025-26-ligue-1-034348578.html",
     "https://theanalyst.com/players/3195/folarin-balogun",
     "https://www.sportbusy.com/players/soccer/282643/",
-    "https://www.fotmob.com/players/982677/folarin-balogun"
+    "https://www.fotmob.com/players/982677/folarin-balogun",
+    "https://www.transfermarkt.co.uk/folarin-balogun/profil/spieler/503770",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (3 Jul 2001) from FotMob/GioScore. 2025/26 Ligue 1 goal tally (13) and all-competitions total (18 goals, 4 assists, 37 apps) from sportbusy/theanalyst-derived snippets; apps/starts/minutes for the Ligue 1-only split not separately confirmed -> null. Contract to 30 June 2028 per a single snippet, not independently cross-verified -> medium confidence. Note: Monaco is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Lens and Lille are the French entries there), so he is in scope. Market value, wage and fee not found -> null. Formerly an Arsenal academy product before permanent transfer to Monaco; Arsenal is a 2026/27 UCL club but he is no longer on their books, so this is a fair 'transferred from a UCL club' case."
+    "notes": "DOB (3 Jul 2001) from FotMob/GioScore. 2025/26 Ligue 1 goal tally (13) and all-competitions total (18 goals, 4 assists, 37 apps) from sportbusy/theanalyst-derived snippets; apps/starts/minutes for the Ligue 1-only split not separately confirmed -> null. Contract to 30 June 2028 per a single snippet, not independently cross-verified -> medium confidence. Note: Monaco is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Lens and Lille are the French entries there), so he is in scope. Market value, wage and fee not found -> null. Formerly an Arsenal academy product before permanent transfer to Monaco; Arsenal is a 2026/27 UCL club but he is no longer on their books, so this is a fair 'transferred from a UCL club' case. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, starts, minutes, assists. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

@@ -92,10 +92,10 @@ Budget: €25m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 79.3/100 (strong match, confidence medium)
   - Andrej Ilić → Leeds at ST: strong match (79.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Leandro Godoy** — 76.9/100 (good match, confidence medium)
-  - Leandro Godoy → Leeds at ST: good match (76.9/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (48).
-- **Jacob Trenskow** — 76.1/100 (good match, confidence medium)
-  - Jacob Trenskow → Leeds at ST: good match (76.1/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
+- **Jonatan Braut Brunes** — 78.0/100 (strong match, confidence medium)
+  - Jonatan Braut Brunes → Leeds at ST: strong match (78.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Simon Becher** — 77.7/100 (good match, confidence medium)
+  - Simon Becher → Leeds at ST: good match (77.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### AM — medium priority
 Profile: creative No 10 / right-sided playmaker, 21-26  
@@ -106,8 +106,8 @@ Budget: €25m · wage ceiling €n/am net
   - Callum O'Hare → Leeds at AM: strong match (80.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Diego Luna** — 79.3/100 (strong match, confidence medium)
   - Diego Luna → Leeds at AM: strong match (79.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Bo Åsulv Hegland** — 77.5/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Leeds at AM: good match (77.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (47).
+- **Ernest Muçi** — 79.0/100 (strong match, confidence medium)
+  - Ernest Muçi → Leeds at AM: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ## Sources
 

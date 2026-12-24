@@ -3,15 +3,17 @@
   "name": "Rafik El Arguioui",
   "age": 21,
   "date_of_birth": "2005-07-31",
-  "nationality": ["MAR"],
+  "nationality": [
+    "MAR"
+  ],
   "position": "AM",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 178,
   "current_club": "FC Utrecht",
   "current_club_league": "Eredivisie",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +21,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 1,
+    "starts": 0,
+    "minutes": 8,
+    "goals": 0,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -51,7 +53,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["nl", "ar"],
+    "languages": [
+      "nl",
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +68,13 @@
   "sources": [
     "https://www.fotmob.com/players/1344244/rafik-el-arguioui",
     "https://getfootballnewsbene.com/utrecht-eredivisie-2025-2026-preview/",
-    "https://www.premierleague.com/en/players/573060/rafik-el-arguioui/career"
+    "https://www.premierleague.com/en/players/573060/rafik-el-arguioui/career",
+    "https://www.transfermarkt.co.uk/rafik-el-arguioui/profil/spieler/738479",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "21-year-old Dutch-born, Moroccan attacking midfielder for FC Utrecht, tipped pre-season 2025/26 as a first-team-breakthrough candidate. Detailed 2025/26 goals/assists/apps, market value, contract and wages could not be confirmed in indexed sources -> null; confidence kept low pending a fuller in-season statistical picture. Included to deepen coverage of the Eredivisie beyond the 36 UCL 2026/27 pilot clubs."
+    "notes": "21-year-old Dutch-born, Moroccan attacking midfielder for FC Utrecht, tipped pre-season 2025/26 as a first-team-breakthrough candidate. Detailed 2025/26 goals/assists/apps, market value, contract and wages could not be confirmed in indexed sources -> null; confidence kept low pending a fuller in-season statistical picture. Included to deepen coverage of the Eredivisie beyond the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

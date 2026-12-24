@@ -9,11 +9,11 @@
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "Nottingham Forest",
   "current_club_league": "Premier League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 50.0,
   "estimated_fee_eur_m": 60,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,13 @@
     "https://www.nottinghamforest.co.uk/news/2026/may/23/murillo-signs-new-deal/",
     "https://www.fotmob.com/players/1458711/murillo",
     "https://www.capology.com/player/murillo-37441/",
-    "https://ca.soccerway.com/player/murillo/40Vyq1xR"
+    "https://ca.soccerway.com/player/murillo/40Vyq1xR",
+    "https://www.transfermarkt.co.uk/murillo/profil/spieler/1005649",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Signed new deal to summer 2030 (club site, 23 May 2026); Capology still shows 2029. 2025/26: 39 games all comps, 156 clearances, 47 tackles, 43 interceptions (snippet) - goals/assists not given. Market value EUR 45.8-52.3m from FotMob/ETV, Transfermarkt not seen -> null. Hamstring issue late 2025/26 (FotMob). estimated_fee researcher's estimate."
+    "notes": "Signed new deal to summer 2030 (club site, 23 May 2026); Capology still shows 2029. 2025/26: 39 games all comps, 156 clearances, 47 tackles, 43 interceptions (snippet) - goals/assists not given. Market value EUR 45.8-52.3m from FotMob/ETV, Transfermarkt not seen -> null. Hamstring issue late 2025/26 (FotMob). estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

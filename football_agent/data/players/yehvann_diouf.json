@@ -3,15 +3,17 @@
   "name": "Yehvann Diouf",
   "age": 26,
   "date_of_birth": "1999-11-16",
-  "nationality": ["FRA"],
+  "nationality": [
+    "FRA"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "OGC Nice",
   "current_club_league": "Ligue 1",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["shot-stopper", "moved clubs within Ligue 1 in 2025", "5 clean sheets in 2025/26 through the sampled period", "prior spell: 101 league apps for Stade Reims"],
+    "tags": [
+      "shot-stopper",
+      "moved clubs within Ligue 1 in 2025",
+      "5 clean sheets in 2025/26 through the sampled period",
+      "prior spell: 101 league apps for Stade Reims"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +70,13 @@
     "https://theanalyst.com/players/3689/yehvann-diouf",
     "https://www.fotmob.com/players/766574/yehvann-diouf",
     "https://en.wikipedia.org/wiki/Yehvann_Diouf",
-    "https://fbref.com/en/players/eedea60b/Yehvann-Diouf"
+    "https://fbref.com/en/players/eedea60b/Yehvann-Diouf",
+    "https://www.transfermarkt.co.uk/yehvann-diouf/profil/spieler/448632",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address GK under-representation in the pool. Moved from Stade Reims to OGC Nice in July 2025 (101 league apps for Reims prior to the move). DOB 16 Nov 1999 per Wikipedia. 2025/26 Ligue 1 season with Nice: 26 apps, all starts, 2340 minutes, 5 clean sheets (fotmob/theanalyst snippets); minutes-derived apps/starts figure may undercount season-to-date given ongoing 2026/27 campaign. Height, preferred foot, contract length, market value, wages not found in search snippets -> null. Not affiliated with any of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address GK under-representation in the pool. Moved from Stade Reims to OGC Nice in July 2025 (101 league apps for Reims prior to the move). DOB 16 Nov 1999 per Wikipedia. 2025/26 Ligue 1 season with Nice: 26 apps, all starts, 2340 minutes, 5 clean sheets (fotmob/theanalyst snippets); minutes-derived apps/starts figure may undercount season-to-date given ongoing 2026/27 campaign. Height, preferred foot, contract length, market value, wages not found in search snippets -> null. Not affiliated with any of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-01)."
   }
 }

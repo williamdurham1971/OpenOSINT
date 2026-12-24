@@ -82,12 +82,12 @@ Profile: athletic right-back/wing-back, 20-25, resale profile
 Why: Palestra sold to Chelsea for ~EUR 57m; Bellanova has injury reports and Zappacosta is 34.  
 Budget: €15m · wage ceiling €n/am net
 
-- **Fikayo Tomori** — 73.9/100 (good match, confidence medium)
-  - Fikayo Tomori → Atalanta at RB: good match (73.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
-- **Mattia Zanotti** — 72.6/100 (good match, confidence medium)
-  - Mattia Zanotti → Atalanta at RB: good match (72.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Niccolò Pierozzi** — 71.8/100 (good match, confidence medium)
-  - Niccolò Pierozzi → Atalanta at RB: good match (71.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Arnau Martínez** — 79.0/100 (strong match, confidence medium)
+  - Arnau Martínez → Atalanta at RB: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Mattia Zanotti** — 77.8/100 (good match, confidence medium)
+  - Mattia Zanotti → Atalanta at RB: good match (77.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Rodrigo Pinheiro** — 77.4/100 (good match, confidence medium)
+  - Rodrigo Pinheiro → Atalanta at RB: good match (77.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (44).
 
 ### DM — medium priority
 Profile: positional No.6 suited to Sarri's build-up, 22-27  
@@ -113,8 +113,8 @@ Budget: €15m · wage ceiling €n/am net
 - **Jack Milne** — 72.6/100 (good match, confidence medium)
   - Jack Milne → Atalanta at CB: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
   - ⚠ Would block a young starter (Giorgio Scalvini, 22) — check pathway politics.
-- **Liam Scales** — 70.3/100 (good match, confidence medium)
-  - Liam Scales → Atalanta at CB: good match (70.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
+- **Sean Zawadzki** — 71.3/100 (good match, confidence medium)
+  - Sean Zawadzki → Atalanta at CB: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
   - ⚠ Would block a young starter (Giorgio Scalvini, 22) — check pathway politics.
 
 ## Sources

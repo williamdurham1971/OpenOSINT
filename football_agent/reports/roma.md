@@ -91,12 +91,12 @@ Profile: athletic left wing-back with stamina for a man-marking system, 21-26
 Why: Angeliño departed; Wesley is the only natural wing-back and Hermoso is a converted centre-back  
 Budget: €15m · wage ceiling €2m net
 
+- **Pep Chavarría** — 81.2/100 (strong match, confidence medium)
+  - Pep Chavarría → Roma at LB: strong match (81.2/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
+- **Hugo Bueno** — 80.3/100 (strong match, confidence medium)
+  - Hugo Bueno → Roma at LB: strong match (80.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Liam Scales** — 80.3/100 (strong match, confidence medium)
   - Liam Scales → Roma at LB: strong match (80.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Jose Gaya** — 77.9/100 (good match, confidence medium)
-  - Jose Gaya → Roma at LB: good match (77.9/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-- **Nathan Wood** — 75.9/100 (good match, confidence medium)
-  - Nathan Wood → Roma at LB: good match (75.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### AM — medium priority
 Profile: young creative No. 10 / inside forward, 20-24, resale value  
@@ -105,10 +105,12 @@ Budget: €20m · wage ceiling €2m net
 
 - **Alvyn Sanches** — 76.8/100 (good match, confidence medium)
   - Alvyn Sanches → Roma at AM: good match (76.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Bo Åsulv Hegland** — 76.3/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Roma at AM: good match (76.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (40).
-- **Ștefan Baiaram** — 75.5/100 (good match, confidence medium)
-  - Ștefan Baiaram → Roma at AM: good match (75.5/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (50).
+- **Anton Kade** — 76.8/100 (good match, confidence medium)
+  - Anton Kade → Roma at AM: good match (76.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Sebastiano Esposito** — 76.8/100 (good match, confidence medium)
+  - Sebastiano Esposito → Roma at AM: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ### ST — medium priority
 Profile: pressing backup No. 9, 20-25  
@@ -117,10 +119,11 @@ Budget: €15m · wage ceiling €2m net
 
 - **Leandro Godoy** — 78.5/100 (strong match, confidence medium)
   - Leandro Godoy → Roma at ST: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Sōta Nakamura** — 74.6/100 (good match, confidence medium)
-  - Sōta Nakamura → Roma at ST: good match (74.6/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Andrej Ilić** — 74.3/100 (good match, confidence medium)
-  - Andrej Ilić → Roma at ST: good match (74.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Callum Marshall** — 74.9/100 (good match, confidence medium)
+  - Callum Marshall → Roma at ST: good match (74.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Igor Matanović** — 74.8/100 (good match, confidence medium)
+  - Igor Matanović → Roma at ST: good match (74.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ### GK — low priority
 Profile: experienced backup, 26-32  
@@ -131,9 +134,8 @@ Budget: €3m · wage ceiling €1m net
   - El Mehdi Al Harrar → Roma at GK: possible (65.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (39).
 - **Kwadwo Bonsu** — 63.7/100 (possible, confidence medium)
   - Kwadwo Bonsu → Roma at GK: possible (63.7/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-- **Hamza Alaa** — 63.0/100 (possible, confidence medium)
-  - Hamza Alaa → Roma at GK: possible (63.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (42).
-  - ⚠ Current club publicly not selling.
+- **Amas Obasogie** — 63.1/100 (possible, confidence medium)
+  - Amas Obasogie → Roma at GK: possible (63.1/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
 
 ## Sources
 

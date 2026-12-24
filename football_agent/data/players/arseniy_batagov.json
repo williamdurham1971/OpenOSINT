@@ -9,11 +9,11 @@
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Trabzonspor",
   "current_club_league": "Süper Lig",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 11.0,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -21,11 +21,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Süper Lig",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 24,
+    "starts": 24,
+    "minutes": 2115,
+    "goals": 0,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -70,11 +70,13 @@
   "sources": [
     "https://www.capology.com/player/arseniy-batagov-37320/",
     "https://www.transferfeed.com/transfers/arseniy-batagov-trabzonspor-benfica/26099718",
-    "https://www.soccerway.com/player/batahov-arsenii/zBqCDQ4B/"
+    "https://www.soccerway.com/player/batahov-arsenii/zBqCDQ4B/",
+    "https://www.transfermarkt.co.uk/arseniy-batagov/profil/spieler/665048",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract to 30 Jun 2028; Capology gross salary EUR 310k for 2025/26 (gross -> wage_net null). Benfica EUR 22m offer reported (TransferFeed) - outcome not confirmed in results; assumed still at Trabzonspor, unverified after summer 2026 -> low confidence. 2025/26 stats not retrieved. DOB from general knowledge. Fee estimate anchored on rejected 2025 bids."
+    "notes": "Contract to 30 Jun 2028; Capology gross salary EUR 310k for 2025/26 (gross -> wage_net null). Benfica EUR 22m offer reported (TransferFeed) - outcome not confirmed in results; assumed still at Trabzonspor, unverified after summer 2026 -> low confidence. 2025/26 stats not retrieved. DOB from general knowledge. Fee estimate anchored on rejected 2025 bids. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

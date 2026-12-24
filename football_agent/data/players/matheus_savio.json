@@ -3,15 +3,20 @@
   "name": "Matheus Sávio",
   "age": 29,
   "date_of_birth": "1997-04-15",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "AM",
-  "secondary_positions": ["RW", "LW"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "RW",
+    "LW"
+  ],
+  "preferred_foot": "right",
   "height_cm": 175,
   "current_club": "Urawa Red Diamonds",
   "current_club_league": "J1 League",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.3,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +59,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt", "ja"],
+    "languages": [
+      "pt",
+      "ja"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +74,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Matheus_S%C3%A1vio",
     "https://www.espn.com/soccer/player/_/id/217502/matheus-savio",
-    "https://www.jleague.co/players/2414/MATHEUS-SAVIO/"
+    "https://www.jleague.co/players/2414/MATHEUS-SAVIO/",
+    "https://www.transfermarkt.co.uk/matheus-savio/profil/spieler/312666",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 15 Apr 1997, Brazilian, Flamengo academy, height 175cm, career path Flamengo -> Estoril loan -> CSA loan -> Kashiwa Reysol -> Urawa Red Diamonds since 20 Jan 2025 on a 2.5-year deal to 30 June 2027, no. 10, wears number 10 as an AM/wide creator) confirmed via ESPN/Wikipedia. 2025/26 statistical output not found in available search snippets and left null. No market value or transfer-preference statement found. At 29, he is older than the assignment's preferred 18-27 target band but included as a verified, currently-active J1 depth profile with a genuine cross-continental career story (Flamengo academy to long-term Japan career)."
+    "notes": "Bio (DOB 15 Apr 1997, Brazilian, Flamengo academy, height 175cm, career path Flamengo -> Estoril loan -> CSA loan -> Kashiwa Reysol -> Urawa Red Diamonds since 20 Jan 2025 on a 2.5-year deal to 30 June 2027, no. 10, wears number 10 as an AM/wide creator) confirmed via ESPN/Wikipedia. 2025/26 statistical output not found in available search snippets and left null. No market value or transfer-preference statement found. At 29, he is older than the assignment's preferred 18-27 target band but included as a verified, currently-active J1 depth profile with a genuine cross-continental career story (Flamengo academy to long-term Japan career). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-03)."
   }
 }

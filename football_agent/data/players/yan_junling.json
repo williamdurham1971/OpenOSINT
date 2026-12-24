@@ -3,15 +3,17 @@
   "name": "Yan Junling",
   "age": 35,
   "date_of_birth": "1991-01-28",
-  "nationality": ["CHN"],
+  "nationality": [
+    "CHN"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 191,
   "current_club": "Shanghai Port",
   "current_club_league": "Chinese Super League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.15,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["China national team no.1, 58-62 caps as of 2025/26", "academy product of the Genbao Football Academy", "Shanghai Port's (formerly Shanghai SIPG) first-choice keeper since 2011"],
+    "tags": [
+      "China national team no.1, 58-62 caps as of 2025/26",
+      "academy product of the Genbao Football Academy",
+      "Shanghai Port's (formerly Shanghai SIPG) first-choice keeper since 2011"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["zh"],
+    "languages": [
+      "zh"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +67,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Yan_Junling",
-    "https://www.whoscored.com/players/127204/show/yan-junling"
+    "https://www.whoscored.com/players/127204/show/yan-junling",
+    "https://www.transfermarkt.co.uk/junling-yan/profil/spieler/224161",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address GK under-representation via the Chinese Super League. Age above the 18-28 target band but included as a long-tenured national-team no.1 with a genuine story. DOB per Wikipedia; cap count varies slightly between sources (58 vs 62), so left as an approximate range in style_profile rather than a hard number. 2025/26 club statline, height, contract, wages, market value not found -> null. Shanghai Port is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address GK under-representation via the Chinese Super League. Age above the 18-28 target band but included as a long-tenured national-team no.1 with a genuine story. DOB per Wikipedia; cap count varies slightly between sources (58 vs 62), so left as an approximate range in style_profile rather than a hard number. 2025/26 club statline, height, contract, wages, market value not found -> null. Shanghai Port is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-08)."
   }
 }

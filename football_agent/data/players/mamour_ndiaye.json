@@ -3,15 +3,17 @@
   "name": "Mamour Ndiaye",
   "age": 20,
   "date_of_birth": "2005-10-22",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 192,
   "current_club": "AS Saint-Étienne",
   "current_club_league": "Ligue 2",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Mamour_Ndiaye",
     "https://www.fotmob.com/players/1478010/mamour-ndiaye",
     "https://fbref.com/en/players/f87b1fe9/Mamour-Ndiaye",
-    "https://www.espn.com/soccer/player/_/id/362285/mamour-ndiaye"
+    "https://www.espn.com/soccer/player/_/id/362285/mamour-ndiaye",
+    "https://www.transfermarkt.co.uk/mamour-ndiaye/profil/spieler/1111044",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Added specifically to address the GK under-representation in the pool. Search snippets contain an internal inconsistency: ESPN lists his current club as Saint-Etienne (Ligue 2, France) while the same search's FBref/fotmob statline for 2025/26 (10 apps, 900 min, 12 GA, 73.3% save pct) is labelled 'Eliteserien' (Norway) -- this is likely a data-aggregator mislabel or reflects a loan spell (he originally signed with Norwegian club Sarpsborg 08 in 2023) whose exact 2025/26 club could not be disambiguated from snippets; both facts are preserved above with this caveat rather than silently resolved. DOB, height from Wikipedia/fotmob. U-20 World Cup 2023 and U-20 AFCON 2023 winner with Senegal. Wages, transfer status, contract length not found -> null."
+    "notes": "Added specifically to address the GK under-representation in the pool. Search snippets contain an internal inconsistency: ESPN lists his current club as Saint-Etienne (Ligue 2, France) while the same search's FBref/fotmob statline for 2025/26 (10 apps, 900 min, 12 GA, 73.3% save pct) is labelled 'Eliteserien' (Norway) -- this is likely a data-aggregator mislabel or reflects a loan spell (he originally signed with Norwegian club Sarpsborg 08 in 2023) whose exact 2025/26 club could not be disambiguated from snippets; both facts are preserved above with this caveat rather than silently resolved. DOB, height from Wikipedia/fotmob. U-20 World Cup 2023 and U-20 AFCON 2023 winner with Senegal. Wages, transfer status, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-28)."
   }
 }

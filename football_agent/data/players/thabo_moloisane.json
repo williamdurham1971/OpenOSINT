@@ -8,12 +8,12 @@
   ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "Kaizer Chiefs",
   "current_club_league": "Betway Premiership",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.9,
   "estimated_fee_eur_m": 2,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Thabo_Moloisane",
-    "https://www.espn.com/espn/story/_/id/49107532/kaizer-chiefs-sign-favour-bafana-centre-back-thabo-moloisane"
+    "https://www.espn.com/espn/story/_/id/49107532/kaizer-chiefs-sign-favour-bafana-centre-back-thabo-moloisane",
+    "https://www.transfermarkt.co.uk/thabo-moloisane/profil/spieler/579124",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 24 Feb 1999, 178cm, right-footed. Signed by Kaizer Chiefs as a free agent following his Stellenbosch spell (Chiefs' first 2026/27 signing). 2 caps for South Africa under Hugo Broos, fell out of favour ahead of AFCON 2025. 2025/26 season: 1831 minutes, rating 6.75, 5 yellow/1 red card. Market value not retrieved -> null."
+    "notes": "DOB 24 Feb 1999, 178cm, right-footed. Signed by Kaizer Chiefs as a free agent following his Stellenbosch spell (Chiefs' first 2026/27 signing). 2 caps for South Africa under Hugo Broos, fell out of favour ahead of AFCON 2025. 2025/26 season: 1831 minutes, rating 6.75, 5 yellow/1 red card. Market value not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

@@ -3,15 +3,19 @@
   "name": "Bozhidar Kraev",
   "age": 29,
   "date_of_birth": "1997-06-23",
-  "nationality": ["BUL"],
+  "nationality": [
+    "BUL"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 186,
   "current_club": "Western Sydney Wanderers",
   "current_club_league": "A-League Men",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.55,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Bulgaria international (24 caps)", "team's leading league scorer 2025/26 (5 goals, 7 across all competitions)", "signed from Wellington Phoenix in 2024", "50 apps / 13 goals for the club 2024-2026"],
+    "tags": [
+      "Bulgaria international (24 caps)",
+      "team's leading league scorer 2025/26 (5 goals, 7 across all competitions)",
+      "signed from Wellington Phoenix in 2024",
+      "50 apps / 13 goals for the club 2024-2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["bg", "en"],
+    "languages": [
+      "bg",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Bozhidar_Kraev",
     "https://wswanderersfc.com.au/player/bozhidar-kraev/",
     "https://wswanderersfc.com.au/news/from-bulgaria-to-the-wanderers-bozhidar-kraevs-journey-to-finding-home-and-ambition-in-western-sydney/",
-    "https://footystats.org/players/bulgaria/bozhidar-kraev"
+    "https://footystats.org/players/bulgaria/bozhidar-kraev",
+    "https://www.transfermarkt.co.uk/bozhidar-kraev/profil/spieler/293607",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, Bulgaria caps (24) and career club totals (50 apps/13 goals 2024-2026) from Wikipedia/footystats snippets. 2025/26 league-goal tally (5, with 7 across all competitions) from an A-League scoring-stats snippet. Detailed per-90 stats, market value, contract length not found -> null."
+    "notes": "DOB, Bulgaria caps (24) and career club totals (50 apps/13 goals 2024-2026) from Wikipedia/footystats snippets. 2025/26 league-goal tally (5, with 7 across all competitions) from an A-League scoring-stats snippet. Detailed per-90 stats, market value, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

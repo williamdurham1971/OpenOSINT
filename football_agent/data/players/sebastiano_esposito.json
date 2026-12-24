@@ -3,11 +3,15 @@
   "name": "Sebastiano Esposito",
   "age": 23,
   "date_of_birth": "2002-07-02",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "Cagliari",
   "current_club_league": "Serie A",
   "contract_until": 2030,
@@ -19,11 +23,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": 3,
-    "assists": 4,
+    "apps": 36,
+    "starts": 34,
+    "minutes": 2702,
+    "goals": 7,
+    "assists": 5,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Italy U21 international", "well-travelled loan career (SPAL, Venezia, Basel, Anderlecht, Bari, Sampdoria, Empoli) before permanent move", "signed permanently by Cagliari after loan obligation triggered July 2026"],
+    "tags": [
+      "Italy U21 international",
+      "well-travelled loan career (SPAL, Venezia, Basel, Anderlecht, Bari, Sampdoria, Empoli) before permanent move",
+      "signed permanently by Cagliari after loan obligation triggered July 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +67,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Sebastiano_Esposito",
     "https://sports.yahoo.com/article/official-inter-milan-sell-striker-184600855.html",
-    "https://sempreinter.com/2025/08/10/done-deal-inter-sebastiano-esposito-to-join-cagliari/"
+    "https://sempreinter.com/2025/08/10/done-deal-inter-sebastiano-esposito-to-join-cagliari/",
+    "https://www.transfermarkt.co.uk/sebastiano-esposito/profil/spieler/538918",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Loan-to-buy from Inter (banned UCL club, not the current club) was made permanent for a reported EUR 4m fee, activated 1 July 2026, on a five-year deal to 2030; his Transfermarkt market value of EUR 15m was cited as of August 2026. estimated_fee_eur_m is the researcher's estimate above his market value given his long contract and rising output. 2025/26 goals/assists figures reflect his season split across loan spells culminating at Cagliari; a fuller breakdown by club was not available in this search."
+    "notes": "Loan-to-buy from Inter (banned UCL club, not the current club) was made permanent for a reported EUR 4m fee, activated 1 July 2026, on a five-year deal to 2030; his Transfermarkt market value of EUR 15m was cited as of August 2026. estimated_fee_eur_m is the researcher's estimate above his market value given his long contract and rising output. 2025/26 goals/assists figures reflect his season split across loan spells culminating at Cagliari; a fuller breakdown by club was not available in this search. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"goals\": 3, \"assists\": 4}. Filled preferred_foot, height_cm."
   }
 }

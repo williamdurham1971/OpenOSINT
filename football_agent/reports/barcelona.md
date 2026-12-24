@@ -92,6 +92,9 @@ Profile: right-footed, quick, comfortable in a very high line and 1v1 in space, 
 Why: Araujo loaned out, Christensen post-ACL, only two established senior centre-backs for a team that defends 40 metres from goal  
 Budget: €35m · wage ceiling €6m net
 
+- **Oumar Solet** — 86.2/100 (strong match, confidence medium)
+  - Oumar Solet → Barcelona at CB: strong match (86.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+  - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
 - **Fikayo Tomori** — 85.6/100 (strong match, confidence medium)
   - Fikayo Tomori → Barcelona at CB: strong match (85.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
@@ -99,21 +102,20 @@ Budget: €35m · wage ceiling €6m net
   - Chris Richards → Barcelona at CB: strong match (85.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
   - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
-- **Liam Scales** — 84.7/100 (strong match, confidence medium)
-  - Liam Scales → Barcelona at CB: strong match (84.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Would block a young starter (Pau Cubarsi, 19) — check pathway politics.
 
 ### ST — medium priority
 Profile: young high-output No. 9 who presses and links play, 20-25, resale value  
 Why: Lewandowski and Ferran gone; Jesus is 29 with injury history and no natural deputy  
 Budget: €45m · wage ceiling €6m net
 
-- **Leandro Godoy** — 77.3/100 (good match, confidence medium)
-  - Leandro Godoy → Barcelona at ST: good match (77.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Andrej Ilić** — 76.1/100 (good match, confidence medium)
-  - Andrej Ilić → Barcelona at ST: good match (76.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Dion Drena Beljo** — 74.6/100 (good match, confidence medium)
-  - Dion Drena Beljo → Barcelona at ST: good match (74.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (45).
+- **Joaquín Panichelli** — 79.8/100 (strong match, confidence medium)
+  - Joaquín Panichelli → Barcelona at ST: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Georges Mikautadze** — 78.9/100 (strong match, confidence medium)
+  - Georges Mikautadze → Barcelona at ST: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Yanis Begraoui** — 77.5/100 (good match, confidence medium)
+  - Yanis Begraoui → Barcelona at ST: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### DM — medium priority
 Profile: press-resistant No. 6/8, 20-25, able to cover Rodri  
@@ -125,8 +127,8 @@ Budget: €30m · wage ceiling €4m net
 - **Kamiel Van de Perre** — 79.0/100 (strong match, confidence medium)
   - Kamiel Van de Perre → Barcelona at DM: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Nicolai Remberg** — 78.1/100 (strong match, confidence medium)
-  - Nicolai Remberg → Barcelona at DM: strong match (78.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Lucien Agoumé** — 78.9/100 (strong match, confidence medium)
+  - Lucien Agoumé → Barcelona at DM: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: young backup, 22-26  
@@ -135,11 +137,11 @@ Budget: €8m · wage ceiling €1.5m net
 
 - **El Mehdi Al Harrar** — 73.9/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Barcelona at GK: good match (73.9/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
+- **Yahia Fofana** — 70.7/100 (good match, confidence medium)
+  - Yahia Fofana → Barcelona at GK: good match (70.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 - **Hamza Alaa** — 67.5/100 (good match, confidence medium)
   - Hamza Alaa → Barcelona at GK: good match (67.5/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
-- **Kwadwo Bonsu** — 66.6/100 (good match, confidence medium)
-  - Kwadwo Bonsu → Barcelona at GK: good match (66.6/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 
 ## Sources
 

@@ -3,15 +3,17 @@
   "name": "Hassan Kadesh",
   "age": 33,
   "date_of_birth": "1992-09-26",
-  "nationality": ["KSA"],
+  "nationality": [
+    "KSA"
+  ],
   "position": "LB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 179,
   "current_club": "Al-Ittihad",
   "current_club_league": "Saudi Pro League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 0.275,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Al-Ittihad left-back, wears no.15", "Saudi Arabia international, 21 caps and 2 goals"],
+    "tags": [
+      "Al-Ittihad left-back, wears no.15",
+      "Saudi Arabia international, 21 caps and 2 goals"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +66,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Hassan_Kadesh",
-    "https://www.sofascore.com/football/player/hassan-kadesh/847235"
+    "https://www.sofascore.com/football/player/hassan-kadesh/847235",
+    "https://www.transfermarkt.co.uk/hassan-kadesh/profil/spieler/260859",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address LB under-representation via a second Saudi Pro League club (Al-Ittihad, distinct from other Saudi entries in this pool). DOB, cap count (21 caps, 2 goals for Saudi Arabia) per Wikipedia. Height, 2025/26 statline, contract, wages, market value not found -> null. Al-Ittihad is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address LB under-representation via a second Saudi Pro League club (Al-Ittihad, distinct from other Saudi entries in this pool). DOB, cap count (21 caps, 2 goals for Saudi Arabia) per Wikipedia. Height, 2025/26 statline, contract, wages, market value not found -> null. Al-Ittihad is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

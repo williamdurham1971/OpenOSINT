@@ -3,15 +3,17 @@
   "name": "Abdoulaye Faye",
   "age": 21,
   "date_of_birth": "2004-09-22",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 191,
   "current_club": "Bayer 04 Leverkusen",
   "current_club_league": "Bundesliga",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "en"],
+    "languages": [
+      "fr",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +72,13 @@
     "https://www.bayer04.de/en-us/player/werkself/alumni/abdoulaye-faye",
     "https://en.wikipedia.org/wiki/Abdoulaye_Faye_(footballer,_born_2004)",
     "https://www.bayer04.de/en-us/news/bayer04/bayer-04-extend-abdoulaye-faye-contract-loan-move-to-celta-vigo",
-    "https://www.bundesliga.com/en/bundesliga/news/who-is-aboulaye-faye-bayer-leverkusen-senegal-defender-sweden-32940"
+    "https://www.bundesliga.com/en/bundesliga/news/who-is-aboulaye-faye-bayer-leverkusen-senegal-defender-sweden-32940",
+    "https://www.transfermarkt.co.uk/abdoulaye-faye/profil/spieler/1182738",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Currently a Leverkusen player (contract extended to 30 June 2031) but out on a season-long loan (no buy option) at Celta Vigo for 2026/27, per Bayer04.de official statement. current_club kept as Leverkusen since that is his contracted club; current_club_league reflects Leverkusen's Bundesliga registration, not the loan destination. 2025/26 stats reflect his last full season at BK Häcken/Örgryte (6 Allsvenskan + 5 Svenska Cupen apps, 2 goals) prior to the Leverkusen move, per Bundesliga.com snippet; his output at Celta Vigo in 2026/27 is not yet available. Height, market value, wage not found."
+    "notes": "Currently a Leverkusen player (contract extended to 30 June 2031) but out on a season-long loan (no buy option) at Celta Vigo for 2026/27, per Bayer04.de official statement. current_club kept as Leverkusen since that is his contracted club; current_club_league reflects Leverkusen's Bundesliga registration, not the loan destination. 2025/26 stats reflect his last full season at BK Häcken/Örgryte (6 Allsvenskan + 5 Svenska Cupen apps, 2 goals) prior to the Leverkusen move, per Bundesliga.com snippet; his output at Celta Vigo in 2026/27 is not yet available. Height, market value, wage not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

@@ -11,11 +11,11 @@
     "CM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 181,
   "current_club": "Union Saint-Gilloise",
   "current_club_league": "Belgian Pro League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,13 @@
     "https://en.wikipedia.org/wiki/Kamiel_Van_de_Perre",
     "https://www.fotmob.com/players/1417095",
     "https://www.footballtransfers.com/en/players/kamiel-van-de-perre",
-    "https://www.capology.com/player/kamiel-van-de-perre-38029/"
+    "https://www.capology.com/player/kamiel-van-de-perre-38029/",
+    "https://www.transfermarkt.co.uk/kamiel-van-de-perre/profil/spieler/655021",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "2025/26: 38 apps, 2,806 min, 0 goals, 3 assists (Wikipedia/FotMob snippet; competition split not given). Contract length not found -> null. Market value conflicting (EUR 20.9m vs EUR 6.3m estimates, neither confirmed Transfermarkt) -> null. Still at Union for 2026/27 (UEFA UCL 2026/27 listing) - note Union SG is NOT among the 36 league-phase clubs in the brief, so in scope. Fee is researcher's estimate."
+    "notes": "2025/26: 38 apps, 2,806 min, 0 goals, 3 assists (Wikipedia/FotMob snippet; competition split not given). Contract length not found -> null. Market value conflicting (EUR 20.9m vs EUR 6.3m estimates, neither confirmed Transfermarkt) -> null. Still at Union for 2026/27 (UEFA UCL 2026/27 listing) - note Union SG is NOT among the 36 league-phase clubs in the brief, so in scope. Fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

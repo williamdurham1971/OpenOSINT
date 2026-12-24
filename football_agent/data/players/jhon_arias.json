@@ -3,15 +3,20 @@
   "name": "Jhon Arias",
   "age": 28,
   "date_of_birth": "1997-09-21",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM", "LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM",
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 168,
   "current_club": "Wolverhampton Wanderers",
   "current_club_league": "Premier League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 19,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,8 +24,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
+    "apps": 23,
+    "starts": 14,
     "minutes": 1121,
     "goals": 1,
     "assists": 0,
@@ -54,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [
       "Gave an exclusive interview to Flashscore reflecting on his time at Fluminense and adapting to the Premier League after joining Wolves."
@@ -69,11 +76,13 @@
     "https://www.premierleague.com/en/news/4362136/wolves-sign-colombian-winger-jhon-arias-from-fluminense",
     "https://www.flashscore.com/news/soccer-premier-league-exclusive-wolves-jhon-arias-reflects-on-time-at-fluminense-and-moving-to-premier-league/4x7oFZrH/",
     "https://www.fotmob.com/players/1023030/jhon-arias",
-    "https://www.premierleague.com/en/players/230376/jhon-arias/stats"
+    "https://www.premierleague.com/en/players/230376/jhon-arias/stats",
+    "https://www.transfermarkt.co.uk/jhon-arias/profil/spieler/588989",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (21 Sept 1997) from Premier League/Wolves sources. Signed from Fluminense in July 2025 for a reported GBP 19m (entered as estimated_fee_eur_m as an approximation; original figure was in GBP, not converted precisely) on a four-year deal with a club option for a fifth year (entered contract_until as 2029, the maximum with the option). 2025/26 Premier League stats (1121 min, 1 goal, 0 assists, 3.26 xG, 0.62 xA, 11 chances created, 89.5% pass completion) from a FotMob-derived snippet; apps/starts not separately confirmed -> null. Age (28) is above the pool's typical 18-27 target band but included given his Copa Libertadores and Club World Cup pedigree. Market value and wage not found -> null."
+    "notes": "DOB (21 Sept 1997) from Premier League/Wolves sources. Signed from Fluminense in July 2025 for a reported GBP 19m (entered as estimated_fee_eur_m as an approximation; original figure was in GBP, not converted precisely) on a four-year deal with a club option for a fifth year (entered contract_until as 2029, the maximum with the option). 2025/26 Premier League stats (1121 min, 1 goal, 0 assists, 3.26 xG, 0.62 xA, 11 chances created, 89.5% pass completion) from a FotMob-derived snippet; apps/starts not separately confirmed -> null. Age (28) is above the pool's typical 18-27 target band but included given his Copa Libertadores and Club World Cup pedigree. Market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

@@ -3,10 +3,14 @@
   "name": "Serginho",
   "age": 26,
   "date_of_birth": "1999-12-01",
-  "nationality": ["POR"],
+  "nationality": [
+    "POR"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 181,
   "current_club": "CD Santa Clara",
   "current_club_league": "Liga Portugal",
@@ -19,11 +23,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
-    "minutes": 2040,
+    "apps": 32,
+    "starts": 31,
+    "minutes": 2582,
     "goals": 4,
-    "assists": 2,
+    "assists": 3,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.espn.co.uk/football/player/_/id/351573/serginho",
     "https://www.playmakerstats.com/player/serginho/398696",
-    "https://forzafootball.com/player/1212377733"
+    "https://forzafootball.com/player/1212377733",
+    "https://www.transfermarkt.co.uk/serginho/profil/spieler/836547",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 1 December 1999, Portuguese midfielder, full name Sergio Miguel Lobo Araujo, 181cm/77kg. Contract until 30 June 2027 and market value EUR 1.4m per Playmakerstats/aggregator profile (not cross-checked against Transfermarkt directly, which is blocked). 2025/26 Liga Portugal stats: 4 goals, 2 assists, 2040 minutes, 7.16 avg rating (highest-rated Santa Clara player in season-to-date snippets). Preferred foot could not be confirmed -> null."
+    "notes": "Born 1 December 1999, Portuguese midfielder, full name Sergio Miguel Lobo Araujo, 181cm/77kg. Contract until 30 June 2027 and market value EUR 1.4m per Playmakerstats/aggregator profile (not cross-checked against Transfermarkt directly, which is blocked). 2025/26 Liga Portugal stats: 4 goals, 2 assists, 2040 minutes, 7.16 avg rating (highest-rated Santa Clara player in season-to-date snippets). Preferred foot could not be confirmed -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"minutes\": 2040, \"assists\": 2}. Filled preferred_foot."
   }
 }

@@ -85,8 +85,9 @@ Budget: €10m · wage ceiling €1.5m net
   - Liam Scales → PSV at LB: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jose Gaya** — 77.4/100 (good match, confidence medium)
   - Jose Gaya → PSV at LB: good match (77.4/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-- **Šimun Hrgović** — 74.5/100 (good match, confidence medium)
-  - Šimun Hrgović → PSV at LB: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (50).
+- **Timothy Castagne** — 75.0/100 (good match, confidence medium)
+  - Timothy Castagne → PSV at LB: good match (75.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ### CB — medium priority
 Profile: dominant, quick centre-back for a high line, 22-27  
@@ -105,12 +106,12 @@ Profile: goal-scoring No. 10/No. 8 from midfield, 20-25
 Why: Saibari (19 goals) sold to Bayern.  
 Budget: €15m · wage ceiling €1.5m net
 
+- **Kristian Hlynsson** — 81.5/100 (strong match, confidence medium)
+  - Kristian Hlynsson → PSV at AM: strong match (81.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Mathis Suray** — 78.7/100 (strong match, confidence medium)
+  - Mathis Suray → PSV at AM: strong match (78.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Bo Åsulv Hegland** — 78.5/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → PSV at AM: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Toni Fruk** — 76.2/100 (good match, confidence medium)
-  - Toni Fruk → PSV at AM: good match (76.2/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (50).
-- **Andre Brooks** — 75.0/100 (good match, confidence medium)
-  - Andre Brooks → PSV at AM: good match (75.0/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
 
 ## Sources
 

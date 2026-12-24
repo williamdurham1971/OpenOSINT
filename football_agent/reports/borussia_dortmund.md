@@ -94,10 +94,12 @@ Budget: €35m · wage ceiling €5m net
 
 - **Andrej Ilić** — 82.8/100 (strong match, confidence medium)
   - Andrej Ilić → Dortmund at ST: strong match (82.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Bo Åsulv Hegland** — 81.2/100 (strong match, confidence medium)
-  - Bo Åsulv Hegland → Dortmund at ST: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (40).
-- **Dion Drena Beljo** — 79.3/100 (strong match, confidence medium)
-  - Dion Drena Beljo → Dortmund at ST: strong match (79.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Igor Matanović** — 81.9/100 (strong match, confidence medium)
+  - Igor Matanović → Dortmund at ST: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
+- **Joaquín Panichelli** — 81.5/100 (strong match, confidence medium)
+  - Joaquín Panichelli → Dortmund at ST: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ### DM — medium priority
 Profile: physical, press-resistant No. 6, 22-27, comfortable as the single pivot in a 3-4-2-1  
@@ -109,8 +111,8 @@ Budget: €25m · wage ceiling €4m net
 - **Kamiel Van de Perre** — 80.1/100 (strong match, confidence medium)
   - Kamiel Van de Perre → Dortmund at DM: strong match (80.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Adrián Bernabé** — 76.6/100 (good match, confidence medium)
-  - Adrián Bernabé → Dortmund at DM: good match (76.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Oumar Solet** — 77.6/100 (good match, confidence medium)
+  - Oumar Solet → Dortmund at DM: good match (77.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: young backup/successor to Kobel, 21-25  
@@ -119,23 +121,22 @@ Budget: €10m · wage ceiling €1.5m net
 
 - **El Mehdi Al Harrar** — 70.5/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Dortmund at GK: good match (70.5/100). Driven by financial feasibility and statistical fit; weakest area is cultural adaptation (47).
+- **Yahia Fofana** — 68.2/100 (good match, confidence medium)
+  - Yahia Fofana → Dortmund at GK: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
 - **Alex Paulsen** — 67.0/100 (good match, confidence medium)
   - Alex Paulsen → Dortmund at GK: good match (67.0/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (50).
-- **Hamza Alaa** — 65.1/100 (possible, confidence medium)
-  - Hamza Alaa → Dortmund at GK: possible (65.1/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
 
 ### RW — low priority
 Profile: pacy right winger/wing-back, 20-24  
 Why: Duranville and Campbell sold; width on the right relies on Couto/Ryerson  
 Budget: €20m · wage ceiling €3m net
 
-- **Ernest Poku** — 73.5/100 (good match, confidence medium)
-  - Ernest Poku → Dortmund at RW: good match (73.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
-- **Andre Brooks** — 69.4/100 (good match, confidence medium)
-  - Andre Brooks → Dortmund at RW: good match (69.4/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Erick Marcus** — 69.2/100 (good match, confidence medium)
-  - Erick Marcus → Dortmund at RW: good match (69.2/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Ernest Poku** — 73.7/100 (good match, confidence medium)
+  - Ernest Poku → Dortmund at RW: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+- **Paul Nebel** — 70.4/100 (good match, confidence medium)
+  - Paul Nebel → Dortmund at RW: good match (70.4/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
+- **Tyrhys Dolan** — 69.7/100 (good match, confidence medium)
+  - Tyrhys Dolan → Dortmund at RW: good match (69.7/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
 
 ## Sources
 

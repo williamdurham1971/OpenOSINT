@@ -13,7 +13,7 @@
     "AM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 179,
   "current_club": "Nottingham Forest",
   "current_club_league": "Premier League",
   "contract_until": 2029,
@@ -73,11 +73,13 @@
     "https://www.sportbusy.com/players/soccer/238472/",
     "https://totalfootballanalysis.com/player-analysis/elliot-anderson-scout-report-nottingham-forest-2025-2026-analysis",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Nottingham_Forest_F.C._season",
-    "https://footystats.org/players/scotland/elliot-anderson"
+    "https://footystats.org/players/scotland/elliot-anderson",
+    "https://www.transfermarkt.co.uk/elliot-anderson/profil/spieler/567576",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to June 2029 (joined from Newcastle Jun 2024 for GBP 35m). 2025/26: 37 apps, 4 goals, 4 assists, 8 yellows (Sportbusy). Market value 'EUR 45m' cited as doubled from EUR 22m - appears Transfermarkt-derived but source/date not certain. Linked to Man United/Man City/Real Madrid in 2026 (unverified rumours). Still at Forest after summer 2026 per snippets. estimated_fee researcher's estimate (GBP 80m+ asking price expected)."
+    "notes": "Contract to June 2029 (joined from Newcastle Jun 2024 for GBP 35m). 2025/26: 37 apps, 4 goals, 4 assists, 8 yellows (Sportbusy). Market value 'EUR 45m' cited as doubled from EUR 22m - appears Transfermarkt-derived but source/date not certain. Linked to Man United/Man City/Real Madrid in 2026 (unverified rumours). Still at Forest after summer 2026 per snippets. estimated_fee researcher's estimate (GBP 80m+ asking price expected). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

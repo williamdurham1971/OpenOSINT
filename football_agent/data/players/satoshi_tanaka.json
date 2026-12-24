@@ -3,15 +3,19 @@
   "name": "Satoshi Tanaka",
   "age": 24,
   "date_of_birth": "2002-08-13",
-  "nationality": ["JPN"],
+  "nationality": [
+    "JPN"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "left",
   "height_cm": 175,
   "current_club": "FC Schalke 04",
   "current_club_league": "Bundesliga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -56,7 +60,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ja", "de"],
+    "languages": [
+      "ja",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [
       "Told Schalke 04's official channel (interview, 2026) he is proud to join the club, per schalke04.de coverage of his signing."
@@ -72,11 +79,13 @@
     "https://www.bundesliga.com/en/bundesliga/news/satoshi-tanaka-who-is-schalke-s-new-midfielder-japan-37761",
     "https://en.wikipedia.org/wiki/Satoshi_Tanaka",
     "https://schalke04.de/en/interview-en/tanaka-royal-blues-2627/",
-    "https://www.footballtransfers.com/en/players/satoshi-tanaka"
+    "https://www.footballtransfers.com/en/players/satoshi-tanaka",
+    "https://www.transfermarkt.co.uk/satoshi-tanaka/profil/spieler/665618",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Career path (Shonan Bellmare academy -> KV Kortrijk loan -> Sanfrecce Hiroshima -> Fortuna Düsseldorf Jan 2026 -> Schalke 04 June 2026, contract to 2030) and bio (DOB 13 Aug 2002, 175cm, left-footed, Japan senior debut summer 2025) confirmed across Bundesliga.com and Wikipedia. 2025/26 club-level statistical output (apps/goals/assists split across Sanfrecce, Düsseldorf and Schalke mid-season moves) could not be reliably attributed to a single competition from search snippets, so stats_2025_26 numeric fields are left null rather than guessed; competition is best-estimated as 2. Bundesliga (his season before Schalke's promotion was confirmed). No market value or fee figures were found."
+    "notes": "Career path (Shonan Bellmare academy -> KV Kortrijk loan -> Sanfrecce Hiroshima -> Fortuna Düsseldorf Jan 2026 -> Schalke 04 June 2026, contract to 2030) and bio (DOB 13 Aug 2002, 175cm, left-footed, Japan senior debut summer 2025) confirmed across Bundesliga.com and Wikipedia. 2025/26 club-level statistical output (apps/goals/assists split across Sanfrecce, Düsseldorf and Schalke mid-season moves) could not be reliably attributed to a single competition from search snippets, so stats_2025_26 numeric fields are left null rather than guessed; competition is best-estimated as 2. Bundesliga (his season before Schalke's promotion was confirmed). No market value or fee figures were found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-01)."
   }
 }

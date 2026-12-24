@@ -3,15 +3,20 @@
   "name": "Facundo Buonanotte",
   "age": 21,
   "date_of_birth": "2004-12-23",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "AM",
-  "secondary_positions": ["LW", "RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW",
+    "RW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 174,
   "current_club": "Elche CF (on loan from Brighton & Hove Albion)",
   "current_club_league": "La Liga",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +74,13 @@
     "https://mundoalbiceleste.com/2026/08/07/facundo-buonanotte-joins-elche-on-loan-from-brighton/",
     "https://www.flashscore.com/player/buonanotte-facundo/Od8aJqLN/",
     "https://www.brightonandhovealbion.com/media-article/Facundo-Buonanotte-completes-Albion-transfer",
-    "https://www.tribalfootball.com/article/soccer-premier-league-done-deal-brighton-send-facundo-buonanotte-on-loan-to-elche-db6c260b-d704-473b-bbf7-64daa933fdbe"
+    "https://www.tribalfootball.com/article/soccer-premier-league-done-deal-brighton-send-facundo-buonanotte-on-loan-to-elche-db6c260b-d704-473b-bbf7-64daa933fdbe",
+    "https://www.transfermarkt.co.uk/facundo-buonanotte/profil/spieler/983989",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB (23 Dec 2004) and Brighton contract until 2027 from Wikipedia/club-site snippets. Confirmed to have joined Elche CF on a season-long loan (no buy option) in August 2026, after loan spells at Leicester City (2024/25) and reportedly Chelsea/Leeds United in 2025/26 per search snippets, though the exact 2025/26 loan club sequence was inconsistent across sources (one snippet named Chelsea, another Leeds United) so 2025/26 stats are left null rather than guessed. Early 2026/27 La Liga figures (4 apps, 1 goal) come from a single Flashscore snippet and were not cross-verified, so left out of the stats_2025_26 block and only referenced in style_profile tags. Market value, wage and fee not found -> null."
+    "notes": "DOB (23 Dec 2004) and Brighton contract until 2027 from Wikipedia/club-site snippets. Confirmed to have joined Elche CF on a season-long loan (no buy option) in August 2026, after loan spells at Leicester City (2024/25) and reportedly Chelsea/Leeds United in 2025/26 per search snippets, though the exact 2025/26 loan club sequence was inconsistent across sources (one snippet named Chelsea, another Leeds United) so 2025/26 stats are left null rather than guessed. Early 2026/27 La Liga figures (4 apps, 1 goal) come from a single Flashscore snippet and were not cross-verified, so left out of the stats_2025_26 block and only referenced in style_profile tags. Market value, wage and fee not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

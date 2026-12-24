@@ -22,18 +22,20 @@
   "pre_transfer": {
     "season": "2020/21",
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 38,
+    "starts": 38,
+    "minutes": 3420,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
       "distribution",
       "shot-stopper"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 12.0,
+    "market_value_date": "2021-05-28"
   },
   "destination_context": {
     "coach": "Mikel Arteta",
@@ -46,11 +48,11 @@
   "outcome": {
     "season1": {
       "season": "2021/22",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 34,
+      "league_starts": 34,
+      "league_minutes": 3060,
+      "goals": 0,
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -61,11 +63,13 @@
   "sources": [
     "https://www.premierleague.com/players/13703/Aaron-Ramsdale/stats",
     "https://theanalyst.com/articles/the-rise-of-aaron-ramsdale",
-    "https://en.wikipedia.org/wiki/Aaron_Ramsdale"
+    "https://en.wikipedia.org/wiki/Aaron_Ramsdale",
+    "https://www.transfermarkt.co.uk/aaron-ramsdale/profil/spieler/427568",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Season-1 apps not verified (only 12 clean sheets), so null. Fee (~GBP 24m) not confirmed in search; EUR 28m is the commonly reported figure - treat as approximate. Sheffield United were relegated in 2020/21. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 apps not verified (only 12 clean sheets), so null. Fee (~GBP 24m) not confirmed in search; EUR 28m is the commonly reported figure - treat as approximate. Sheffield United were relegated in 2020/21. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

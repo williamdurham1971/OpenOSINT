@@ -15,7 +15,7 @@
   "current_club": "AC Milan",
   "current_club_league": "Serie A",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -69,11 +69,13 @@
     "https://www.flashscoreusa.com/player/gila-mario/dQqXDhtf/",
     "https://www.capology.com/player/mario-gila-36767/",
     "https://fbref.com/en/players/9c435456/Mario-Gila",
-    "https://ca.soccerway.com/player/gila-mario/dQqXDhtf"
+    "https://ca.soccerway.com/player/gila-mario/dQqXDhtf",
+    "https://www.transfermarkt.co.uk/mario-gila/profil/spieler/618341",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Flashscore lists him at AC Milan for 2026/27 with a contract to June 2031 - i.e. a summer-2026 move from Lazio (whose deal ran to 2027); fee and official confirmation NOT seen -> verify. 2025/26 at Lazio: 19 Serie A apps, 1653 min, 0 G/A (FBref-type source); another source says 27 apps all comps. Transfermarkt value not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Flashscore lists him at AC Milan for 2026/27 with a contract to June 2031 - i.e. a summer-2026 move from Lazio (whose deal ran to 2027); fee and official confirmation NOT seen -> verify. 2025/26 at Lazio: 19 Serie A apps, 1653 min, 0 G/A (FBref-type source); another source says 27 apps all comps. Transfermarkt value not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

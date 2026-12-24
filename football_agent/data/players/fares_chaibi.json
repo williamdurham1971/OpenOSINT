@@ -13,11 +13,11 @@
     "DM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "Eintracht Frankfurt",
   "current_club_league": "Bundesliga",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -25,8 +25,8 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
+    "apps": 28,
+    "starts": 21,
     "minutes": 1797,
     "goals": 2,
     "assists": 9,
@@ -77,11 +77,13 @@
   "sources": [
     "https://www.fotmob.com/players/1345875/fares-chaibi",
     "https://us.soccerway.com/player/fares-chaibi/IusyCIkS/",
-    "https://www.footballtransfers.com/en/players/fares-chaibi"
+    "https://www.footballtransfers.com/en/players/fares-chaibi",
+    "https://www.transfermarkt.co.uk/fares-chaibi/profil/spieler/855015",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 28 Nov 2002; contract to 30 Jun 2028 (Soccerway). 2025/26 Bundesliga: 2 goals, 9 assists, 1,797 minutes (FotMob; apps not given). Market value: FotMob EUR 15.9m / Soccerway EUR 14.7m / ETV 17.7-21.6m - Transfermarkt not seen -> null. Still Frankfurt per Sep 2026 stat pages. estimated_fee is researcher's estimate."
+    "notes": "DOB 28 Nov 2002; contract to 30 Jun 2028 (Soccerway). 2025/26 Bundesliga: 2 goals, 9 assists, 1,797 minutes (FotMob; apps not given). Market value: FotMob EUR 15.9m / Soccerway EUR 14.7m / ETV 17.7-21.6m - Transfermarkt not seen -> null. Still Frankfurt per Sep 2026 stat pages. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts. Filled height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

@@ -24,11 +24,11 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "Ligue 1",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 29,
+    "starts": 13,
+    "minutes": 1285,
+    "goals": 6,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -36,7 +36,9 @@
       "pace",
       "1v1"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 28.0,
+    "market_value_date": "2023-06-27"
   },
   "destination_context": {
     "coach": "Pep Guardiola",
@@ -50,10 +52,10 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 29,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 18,
+      "league_minutes": 1594,
       "goals": 3,
-      "assists": null
+      "assists": 10
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -65,11 +67,13 @@
     "https://www.cbssports.com/soccer/news/jeremy-doku-signs-for-manchester-city-in-gbp55-million-deal-from-rennes-as-pep-guardiola-adds-elite-dribbler",
     "https://en.wikipedia.org/wiki/J%C3%A9r%C3%A9my_Doku",
     "https://www.sporting-heroes.net/football/manchester-city/jeremy-doku-16726/premier-league-appearances_a44513/default.aspx",
-    "https://www.mancity.com/news/mens/jeremy-doku-season-overview-63853436"
+    "https://www.mancity.com/news/mens/jeremy-doku-season-overview-63853436",
+    "https://www.transfermarkt.co.uk/jeremy-doku/profil/spieler/486049",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee GBP 55m / EUR 65m (Wikipedia). Season-1 29 PL apps/3G (Sporting Heroes); PL assists unverified -> null. Mahrez left for Al-Ahli summer 2023 (contextual). Pre Rennes 2022/23 stats not verified. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee GBP 55m / EUR 65m (Wikipedia). Season-1 29 PL apps/3G (Sporting Heroes); PL assists unverified -> null. Mahrez left for Al-Ahli summer 2023 (contextual). Pre Rennes 2022/23 stats not verified. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

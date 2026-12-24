@@ -56,26 +56,26 @@ Profile: starting goalkeeper
 Why: Horníček (starter in Mar 2026 XI) sold summer 2026; replacement not identified in sources  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Noah Atubolu** — 81.3/100 (strong match, confidence medium)
-  - Noah Atubolu → Braga at GK: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (45).
+- **Álex Remiro** — 85.3/100 (strong match, confidence medium)
+  - Álex Remiro → Braga at GK: strong match (85.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Unai Simón** — 83.8/100 (strong match, confidence medium)
+  - Unai Simón → Braga at GK: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **El Mehdi Al Harrar** — 79.0/100 (strong match, confidence medium)
-  - El Mehdi Al Harrar → Braga at GK: strong match (79.0/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Kwadwo Bonsu** — 75.8/100 (good match, confidence medium)
-  - Kwadwo Bonsu → Braga at GK: good match (75.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Maduka Okoye** — 82.5/100 (strong match, confidence medium)
+  - Maduka Okoye → Braga at GK: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### AM — medium priority
 Profile: creative No.10  
 Why: Zalazar sold summer 2026; Moutinho ageing  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Florin Tănase** — 78.1/100 (strong match, confidence medium)
+  - Florin Tănase → Braga at AM: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Christoph Baumgartner** — 75.7/100 (good match, confidence medium)
   - Christoph Baumgartner → Braga at AM: good match (75.7/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (45).
   - ⚠ Current club publicly not selling.
-- **Nikola Vlasic** — 75.3/100 (good match, confidence medium)
-  - Nikola Vlasic → Braga at AM: good match (75.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Toni Fruk** — 74.8/100 (good match, confidence medium)
-  - Toni Fruk → Braga at AM: good match (74.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Juan Santos** — 75.6/100 (good match, confidence medium)
+  - Juan Santos → Braga at AM: good match (75.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

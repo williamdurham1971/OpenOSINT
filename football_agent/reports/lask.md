@@ -79,12 +79,12 @@ Profile: physical No.9, 23-28, proven in a top-10 league
 Why: Kalajdžić loan ended, Entrup sold  
 Budget: €3m · wage ceiling €0.8m net
 
+- **Simon Becher** — 77.0/100 (good match, confidence medium)
+  - Simon Becher → LASK at ST: good match (77.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Zsombor Gruber** — 75.4/100 (good match, confidence medium)
   - Zsombor Gruber → LASK at ST: good match (75.4/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 - **Sōta Nakamura** — 75.1/100 (good match, confidence medium)
   - Sōta Nakamura → LASK at ST: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Bo Åsulv Hegland** — 74.9/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → LASK at ST: good match (74.9/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (31).
 
 ### CB — high priority
 Profile: right-footed, fast, 21-25, resale profile  
@@ -93,23 +93,22 @@ Budget: €3m · wage ceiling €0.7m net
 
 - **Jack Milne** — 82.7/100 (strong match, confidence medium)
   - Jack Milne → LASK at CB: strong match (82.7/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Craig Halkett** — 74.6/100 (good match, confidence medium)
-  - Craig Halkett → LASK at CB: good match (74.6/100). Driven by statistical fit and positional need; weakest area is age & contract (30).
-  - ⚠ Current club publicly not selling.
-- **Sean Zawadzki** — 72.8/100 (good match, confidence medium)
-  - Sean Zawadzki → LASK at CB: good match (72.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Sean Zawadzki** — 78.1/100 (strong match, confidence medium)
+  - Sean Zawadzki → LASK at CB: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Amìn-Elias Gröller** — 75.1/100 (good match, confidence medium)
+  - Amìn-Elias Gröller → LASK at CB: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### RB — medium priority
 Profile: attacking full-back with UCL-level athleticism  
 Why: Only Tornich added; starters not verified  
 Budget: €2m · wage ceiling €0.5m net
 
-- **Arnau Martínez** — 70.3/100 (good match, confidence medium)
-  - Arnau Martínez → LASK at RB: good match (70.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Mattia Zanotti** — 69.9/100 (good match, confidence medium)
-  - Mattia Zanotti → LASK at RB: good match (69.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Colby Donovan** — 67.3/100 (good match, confidence medium)
-  - Colby Donovan → LASK at RB: good match (67.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Ronan Kpakio** — 71.9/100 (good match, confidence medium)
+  - Ronan Kpakio → LASK at RB: good match (71.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Nathaniel Atkinson** — 69.0/100 (good match, confidence medium)
+  - Nathaniel Atkinson → LASK at RB: good match (69.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (48).
+- **Zac Zoricich** — 68.6/100 (good match, confidence medium)
+  - Zac Zoricich → LASK at RB: good match (68.6/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
 
 ## Sources
 

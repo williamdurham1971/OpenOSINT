@@ -2,7 +2,7 @@
   "player_id": "matte_smets",
   "name": "Matte Smets",
   "age": 22,
-  "date_of_birth": null,
+  "date_of_birth": "2004-01-04",
   "nationality": [
     "BEL"
   ],
@@ -11,11 +11,11 @@
     "RB"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "KRC Genk",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -71,11 +71,13 @@
   "sources": [
     "https://www.footballtransfers.com/en/players/matte-smets/transfer-news",
     "https://www.transferfeed.com/players/matte-smets/372217",
-    "https://onefootball.com/en/transfers/43122587"
+    "https://onefootball.com/en/transfers/43122587",
+    "https://www.transfermarkt.co.uk/matte-smets/profil/spieler/1019174",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Renewed with Genk in June/July 2026 to 30 Jun 2030 (OneFootball 'confirmed transfer' listing + FootballTransfers). Wolfsburg bids of EUR 16m and 19m rejected Feb 2026 -> fee estimate EUR 18m anchored on those. 2025/26 stats not retrieved -> null. DOB not retrieved (age 22 per snippets)."
+    "notes": "Renewed with Genk in June/July 2026 to 30 Jun 2030 (OneFootball 'confirmed transfer' listing + FootballTransfers). Wolfsburg bids of EUR 16m and 19m rejected Feb 2026 -> fee estimate EUR 18m anchored on those. 2025/26 stats not retrieved -> null. DOB not retrieved (age 22 per snippets). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

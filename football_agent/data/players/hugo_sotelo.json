@@ -3,15 +3,19 @@
   "name": "Hugo Sotelo",
   "age": 22,
   "date_of_birth": "2003-12-19",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Celta de Vigo",
   "current_club_league": "La Liga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://rccelta.es/en/equipo/actualidad/hugo-sotelo-to-play-on-loan-at-levante-ud/",
     "https://www.levanteud.com/en/news/hugo-sotelo-begins-a-new-chapter-at-levante-ud",
     "https://en.wikipedia.org/wiki/Hugo_Sotelo",
-    "https://www.laliga.com/en-GB/player/hugo-sotelo"
+    "https://www.laliga.com/en-GB/player/hugo-sotelo",
+    "https://www.transfermarkt.co.uk/hugo-sotelo/profil/spieler/892221",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB from earlier Wikipedia search snippet (19 Dec 2003). On a season-long loan to Levante UD for 2026/27 (Celta/Levante official statements), with Levante holding a 50% buy option -- current_club kept as Celta since that is his contracted parent club. 2025/26-specific stats not isolated from the 'more than 80 appearances' career total in snippets -> left null. Contract-until, market value, height, foot not found."
+    "notes": "DOB from earlier Wikipedia search snippet (19 Dec 2003). On a season-long loan to Levante UD for 2026/27 (Celta/Levante official statements), with Levante holding a 50% buy option -- current_club kept as Celta since that is his contracted parent club. 2025/26-specific stats not isolated from the 'more than 80 appearances' career total in snippets -> left null. Contract-until, market value, height, foot not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

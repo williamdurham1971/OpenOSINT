@@ -3,11 +3,13 @@
   "name": "Trent Kone-Doherty",
   "age": 20,
   "date_of_birth": "2006-06-30",
-  "nationality": ["IRL"],
+  "nationality": [
+    "IRL"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 175,
   "current_club": "Molde FK",
   "current_club_league": "Eliteserien",
   "contract_until": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["young left winger, right-footed (inverted)", "Republic of Ireland U21/U19/U17 international", "scored a first Molde hat-trick vs HamKam described as part of a 'rapid rise'", "11 goals, 2 assists in 19 apps across all competitions in 2025"],
+    "tags": [
+      "young left winger, right-footed (inverted)",
+      "Republic of Ireland U21/U19/U17 international",
+      "scored a first Molde hat-trick vs HamKam described as part of a 'rapid rise'",
+      "11 goals, 2 assists in 19 apps across all competitions in 2025"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +70,13 @@
     "https://www.fotmob.com/players/1347272/trent-kone-doherty",
     "https://africasoccer.com/trent-kone-doherty-scores-first-molde-hat-trick-as-ivorian-winger-continues-rapid-rise/",
     "https://www.soccerbase.com/players/player.sd?player_id=161541",
-    "https://www.espn.com/soccer/player/_/id/342686/trent-kone-doherty"
+    "https://www.espn.com/soccer/player/_/id/342686/trent-kone-doherty",
+    "https://www.transfermarkt.co.uk/trent-kone-doherty/profil/spieler/944140",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "6 goals/1 assist in 21 league matches is his 2025 Eliteserien league record per Sofascore/Soccerbase snippet. One source (africasoccer.com headline) describes him as an 'Ivorian winger' while his official national-team representation (Ireland U21/U19/U17 per Soccerbase) points to Irish nationality -- nationality set to IRL as the better-sourced, cap-based data point, but this discrepancy is flagged. Contract, fee, wage unknown -> null."
+    "notes": "6 goals/1 assist in 21 league matches is his 2025 Eliteserien league record per Sofascore/Soccerbase snippet. One source (africasoccer.com headline) describes him as an 'Ivorian winger' while his official national-team representation (Ireland U21/U19/U17 per Soccerbase) points to Irish nationality -- nationality set to IRL as the better-sourced, cap-based data point, but this discrepancy is flagged. Contract, fee, wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

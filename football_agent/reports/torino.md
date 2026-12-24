@@ -84,14 +84,15 @@ Profile: natural left-back, 22-27
 Why: Rodriguez (34) has a hamstring tendon lesion and midfielder Gineitis is being used at LB in the Sky line-up.  
 Budget: €6m · wage ceiling €n/am net
 
+- **Mustafa Eskihellaç** — 73.0/100 (good match, confidence medium)
+  - Mustafa Eskihellaç → Torino at LB: good match (73.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
+  - ⚠ Would block a young starter (Gvidas Gineitis, 22) — check pathway politics.
+- **Liberato Cacace** — 72.6/100 (good match, confidence medium)
+  - Liberato Cacace → Torino at LB: good match (72.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+  - ⚠ Would block a young starter (Gvidas Gineitis, 22) — check pathway politics.
 - **Liam Scales** — 72.5/100 (good match, confidence medium)
   - Liam Scales → Torino at LB: good match (72.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Would block a young starter (Gvidas Gineitis, 22) — check pathway politics.
-- **Jose Gaya** — 72.4/100 (good match, confidence medium)
-  - Jose Gaya → Torino at LB: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-  - ⚠ Would block a young starter (Gvidas Gineitis, 22) — check pathway politics.
-- **Šimun Hrgović** — 69.8/100 (good match, confidence medium)
-  - Šimun Hrgović → Torino at LB: good match (69.8/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Gvidas Gineitis, 22) — check pathway politics.
 
 ### CB — medium priority
@@ -103,12 +104,11 @@ Budget: €8m · wage ceiling €n/am net
   - Craig Halkett → Torino at CB: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
   - ⚠ Would block a young starter (Alessandro Comuzzo, 21) — check pathway politics.
+- **Sean Zawadzki** — 76.6/100 (good match, confidence medium)
+  - Sean Zawadzki → Torino at CB: good match (76.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+  - ⚠ Would block a young starter (Alessandro Comuzzo, 21) — check pathway politics.
 - **Jack Milne** — 76.2/100 (good match, confidence medium)
   - Jack Milne → Torino at CB: good match (76.2/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-  - ⚠ Would block a young starter (Alessandro Comuzzo, 21) — check pathway politics.
-- **Amir Rrahmani** — 73.9/100 (good match, confidence medium)
-  - Amir Rrahmani → Torino at CB: good match (73.9/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
   - ⚠ Would block a young starter (Alessandro Comuzzo, 21) — check pathway politics.
 
 ### GK — low priority
@@ -118,11 +118,10 @@ Budget: €5m · wage ceiling €n/am net
 
 - **El Mehdi Al Harrar** — 67.3/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Torino at GK: good match (67.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Hamza Alaa** — 62.8/100 (possible, confidence medium)
-  - Hamza Alaa → Torino at GK: possible (62.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
-- **Kwadwo Bonsu** — 62.8/100 (possible, confidence medium)
-  - Kwadwo Bonsu → Torino at GK: possible (62.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Yahia Fofana** — 63.3/100 (possible, confidence medium)
+  - Yahia Fofana → Torino at GK: possible (63.3/100). Driven by statistical fit and positional need; weakest area is positional need (45).
+- **Hamad Al-Meqbaali** — 63.0/100 (possible, confidence medium)
+  - Hamad Al-Meqbaali → Torino at GK: possible (63.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

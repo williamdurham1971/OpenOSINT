@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 13.0,
+    "market_value_date": "2023-06-27"
   },
   "destination_context": {
     "coach": "José Mourinho",
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 16,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 9,
+      "league_minutes": 775,
       "goals": 4,
-      "assists": null
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -60,11 +62,13 @@
   "sources": [
     "https://www.asroma.com/en/news/68777/houssem-aouar-signs-for-the-giallorossi",
     "https://en.wikipedia.org/wiki/Houssem_Aouar",
-    "https://www.calciomercato.com/giocatore/h-aouar/carriera/412hlm2edd05jd1ad597brcvd"
+    "https://www.calciomercato.com/giocatore/h-aouar/carriera/412hlm2edd05jd1ad597brcvd",
+    "https://www.transfermarkt.co.uk/houssem-aouar/profil/spieler/395693",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Arrival widely described as a free transfer after Lyon contract expiry, but no fee/free status confirmed in my search -> fee null. Exit fee unknown (Fichajes EUR 12m is a valuation) -> null. Nationality DZA (switched from France to Algeria internationally) from knowledge. Low-fee/early-exit sample."
+    "notes": "Arrival widely described as a free transfer after Lyon contract expiry, but no fee/free status confirmed in my search -> fee null. Exit fee unknown (Fichajes EUR 12m is a valuation) -> null. Nationality DZA (switched from France to Algeria internationally) from knowledge. Low-fee/early-exit sample. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

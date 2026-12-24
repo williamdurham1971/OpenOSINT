@@ -80,14 +80,14 @@ Profile: box-to-box No.8 with UCL experience, 23-27, physical, secure under pres
 Why: Eustaquio sold to Swansea; midfield relies on 19-21-year-olds behind Varela.  
 Budget: €15m · wage ceiling €2.5m net
 
+- **Serginho** — 85.0/100 (strong match, confidence medium)
+  - Serginho → Porto at CM: strong match (85.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Would block a young starter (Victor Froholdt, 20) — check pathway politics.
 - **Adrián Bernabé** — 84.2/100 (strong match, confidence medium)
   - Adrián Bernabé → Porto at CM: strong match (84.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Victor Froholdt, 20) — check pathway politics.
-- **Serginho** — 83.2/100 (strong match, confidence medium)
-  - Serginho → Porto at CM: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Would block a young starter (Victor Froholdt, 20) — check pathway politics.
-- **Nikola Vlasic** — 79.5/100 (strong match, confidence medium)
-  - Nikola Vlasic → Porto at CM: strong match (79.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Kacper Kozłowski** — 82.3/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Porto at CM: strong match (82.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Victor Froholdt, 20) — check pathway politics.
 
 ### ST — medium priority
@@ -97,10 +97,10 @@ Budget: €15m · wage ceiling €2m net
 
 - **Leandro Godoy** — 76.5/100 (good match, confidence medium)
   - Leandro Godoy → Porto at ST: good match (76.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Andrej Ilić** — 75.9/100 (good match, confidence medium)
-  - Andrej Ilić → Porto at ST: good match (75.9/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Gift Orban** — 75.0/100 (good match, confidence medium)
-  - Gift Orban → Porto at ST: good match (75.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Warren Madrigal** — 76.3/100 (good match, confidence medium)
+  - Warren Madrigal → Porto at ST: good match (76.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Juan Santos** — 76.1/100 (good match, confidence medium)
+  - Juan Santos → Porto at ST: good match (76.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### LB — low priority
 Profile: attacking left-back comfortable in a high line  
@@ -111,9 +111,8 @@ Budget: €8m · wage ceiling €1.5m net
   - Jose Gaya → Porto at LB: good match (74.5/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 - **Šimun Hrgović** — 68.5/100 (good match, confidence medium)
   - Šimun Hrgović → Porto at LB: good match (68.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-- **Josué Caicedo** — 66.7/100 (good match, confidence medium)
-  - Josué Caicedo → Porto at LB: good match (66.7/100). Driven by financial feasibility and tactical / system fit; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Ignacio Galván** — 68.2/100 (good match, confidence medium)
+  - Ignacio Galván → Porto at LB: good match (68.2/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (48).
 
 ## Sources
 

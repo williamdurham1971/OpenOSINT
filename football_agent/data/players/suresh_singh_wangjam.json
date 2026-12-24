@@ -3,11 +3,15 @@
   "name": "Suresh Singh Wangjam",
   "age": 26,
   "date_of_birth": "2000-08-07",
-  "nationality": ["IND"],
+  "nationality": [
+    "IND"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 166,
   "current_club": "Bengaluru FC",
   "current_club_league": "Indian Super League",
   "contract_until": 2028,
@@ -54,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "hi"],
+    "languages": [
+      "en",
+      "hi"
+    ],
     "family_situation": null,
     "public_statements": [
       "'I always saw my future with Bengaluru FC' - Suresh Singh Wangjam, quoted in a Bengaluru FC/ISL.com feature interview."
@@ -69,11 +76,13 @@
     "https://theprint.in/sport/i-always-saw-my-future-with-bengaluru-fc-midfielder-suresh-singh-wangjam/1608874/",
     "https://www.indiansuperleague.com/clubs/1874-atk-mohun-bagan-profile/news/i-always-saw-my-future-with-bengaluru-fc-midfielder-suresh-singh-wangjam",
     "https://www.fotmob.com/players/1104376/suresh-singh-wangjam",
-    "https://africa.espn.com/football/player/bio/_/id/266613/suresh-singh-wangjam"
+    "https://africa.espn.com/football/player/bio/_/id/266613/suresh-singh-wangjam",
+    "https://www.transfermarkt.co.uk/suresh-singh/profil/spieler/468146",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 7 Aug 2000, Manipur-born, AIFF Elite Academy/2017 U-17 World Cup pathway, Indian Arrows -> Bengaluru FC 2019, 84 apps/1 goal/3 assists, India senior caps, 2021 SAFF Championship winner, 5-year contract extension June 2023 to 2027-28) confirmed via ThePrint interview and ISL.com. Given the explicit public 'I always saw my future with Bengaluru FC' quote and long-term contract, availability is set to 'not for sale' and happiness_status to 'content' per the schema's evidence bar. Detailed 2025/26 statistics and market value not found and left null."
+    "notes": "Bio (DOB 7 Aug 2000, Manipur-born, AIFF Elite Academy/2017 U-17 World Cup pathway, Indian Arrows -> Bengaluru FC 2019, 84 apps/1 goal/3 assists, India senior caps, 2021 SAFF Championship winner, 5-year contract extension June 2023 to 2027-28) confirmed via ThePrint interview and ISL.com. Given the explicit public 'I always saw my future with Bengaluru FC' quote and long-term contract, availability is set to 'not for sale' and happiness_status to 'content' per the schema's evidence bar. Detailed 2025/26 statistics and market value not found and left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled preferred_foot, height_cm."
   }
 }

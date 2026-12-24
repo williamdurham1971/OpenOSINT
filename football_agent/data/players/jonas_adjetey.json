@@ -3,15 +3,17 @@
   "name": "Jonas Adjetey",
   "age": 22,
   "date_of_birth": "2003-12-13",
-  "nationality": ["GHA"],
+  "nationality": [
+    "GHA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 188,
   "current_club": "VfL Wolfsburg",
   "current_club_league": "Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 6.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Jonas_Adjetey",
     "https://www.fotmob.com/players/1432344/jonas-adjetey",
     "https://www.ghanaweb.com/GhanaHomePage/SportsArchive/From-Construction-Sites-to-the-Bundesliga-Jonas-Adjetey-s-rise-to-Wolfsburg-2020425",
-    "https://www.espn.com/soccer/player/_/id/341627/jonas-adjetey"
+    "https://www.espn.com/soccer/player/_/id/341627/jonas-adjetey",
+    "https://www.transfermarkt.co.uk/jonas-adjetey/profil/spieler/734676",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "13 caps for Ghana since 2024, 3 apps at the 2026 World Cup. Career: Basel U21 (2022-23), Basel senior (2023-2026, 58 apps incl. 37 apps/33 starts in the 2024/25 double-winning season), then a 4.5-year deal with VfL Wolfsburg signed Feb 2026 (5 Bundesliga apps so far). Wages, transfer fee, market value not found -> null. VfL Wolfsburg is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "13 caps for Ghana since 2024, 3 apps at the 2026 World Cup. Career: Basel U21 (2022-23), Basel senior (2023-2026, 58 apps incl. 37 apps/33 starts in the 2024/25 double-winning season), then a 4.5-year deal with VfL Wolfsburg signed Feb 2026 (5 Bundesliga apps so far). Wages, transfer fee, market value not found -> null. VfL Wolfsburg is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-27)."
   }
 }

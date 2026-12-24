@@ -3,15 +3,17 @@
   "name": "Andrei Borza",
   "age": 20,
   "date_of_birth": "2005-11-12",
-  "nationality": ["ROU"],
+  "nationality": [
+    "ROU"
+  ],
   "position": "LB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 180,
   "current_club": "Rapid Bucuresti",
   "current_club_league": "Romanian Liga I",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro"],
+    "languages": [
+      "ro"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   },
   "sources": [
     "https://www.fotmob.com/it/players/1336714/andrei-borza",
-    "https://www.fotmob.com/teams/9738/overview/rapid-bucuresti"
+    "https://www.fotmob.com/teams/9738/overview/rapid-bucuresti",
+    "https://www.transfermarkt.co.uk/andrei-borza/profil/spieler/723826",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB and 2025/26 stats (2 goals, 3 assists, 1596 minutes, 1 yellow) from a FotMob-derived team-overview snippet via WebSearch; apps not given -> null. Preferred foot, height, contract, market value not found -> null. Only a single source type (FotMob) could be corroborated; treat stats as season-in-progress and approximate."
+    "notes": "DOB and 2025/26 stats (2 goals, 3 assists, 1596 minutes, 1 yellow) from a FotMob-derived team-overview snippet via WebSearch; apps not given -> null. Preferred foot, height, contract, market value not found -> null. Only a single source type (FotMob) could be corroborated; treat stats as season-in-progress and approximate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-08)."
   }
 }

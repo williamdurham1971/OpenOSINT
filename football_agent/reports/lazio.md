@@ -78,10 +78,11 @@ Budget: €8m · wage ceiling €n/am net
 
 - **Jose Gaya** — 75.0/100 (good match, confidence medium)
   - Jose Gaya → Lazio at LB: good match (75.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Liam Scales** — 72.5/100 (good match, confidence medium)
-  - Liam Scales → Lazio at LB: good match (72.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Mahmoud Bentayg** — 71.9/100 (good match, confidence medium)
-  - Mahmoud Bentayg → Lazio at LB: good match (71.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Mustafa Eskihellaç** — 73.4/100 (good match, confidence medium)
+  - Mustafa Eskihellaç → Lazio at LB: good match (73.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
+- **Liberato Cacace** — 72.6/100 (good match, confidence medium)
+  - Liberato Cacace → Lazio at LB: good match (72.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### AM — low priority
 Profile: No.10 for a 4-2-3-1 alternative  
@@ -93,8 +94,8 @@ Budget: €n/am · wage ceiling €n/am net
   - ⚠ Current club publicly not selling.
 - **Antonio Palumbo** — 71.6/100 (good match, confidence medium)
   - Antonio Palumbo → Lazio at AM: good match (71.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Ludovic Blas** — 70.6/100 (good match, confidence medium)
-  - Ludovic Blas → Lazio at AM: good match (70.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Toni Fruk** — 70.8/100 (good match, confidence medium)
+  - Toni Fruk → Lazio at AM: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ### GK — low priority
 Profile: experienced back-up/competition for Mandas  
@@ -103,11 +104,10 @@ Budget: €3m · wage ceiling €n/am net
 
 - **El Mehdi Al Harrar** — 67.3/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Lazio at GK: good match (67.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Hamad Al-Meqbaali** — 64.0/100 (possible, confidence medium)
+  - Hamad Al-Meqbaali → Lazio at GK: possible (64.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 - **Kwadwo Bonsu** — 63.4/100 (possible, confidence medium)
   - Kwadwo Bonsu → Lazio at GK: possible (63.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-- **Hamza Alaa** — 62.8/100 (possible, confidence medium)
-  - Hamza Alaa → Lazio at GK: possible (62.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

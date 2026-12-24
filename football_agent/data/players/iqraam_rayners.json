@@ -8,12 +8,12 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 174,
   "current_club": "Mamelodi Sundowns",
   "current_club_league": "Betway Premiership",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.8,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1076668/iqraam-rayners",
-    "https://en.wikipedia.org/wiki/Iqraam_Rayners"
+    "https://en.wikipedia.org/wiki/Iqraam_Rayners",
+    "https://www.transfermarkt.co.uk/iqraam-rayners/profil/spieler/337884",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 19 Dec 1995. Signed by Mamelodi Sundowns from Stellenbosch on a free transfer, 22 Aug 2024; excellent strike rate since (24 goals/37 apps). 24 caps and 5 goals for South Africa. Individual 2025/26-season-only split not sourced (career-at-club totals used) -> flagged. Market value not retrieved -> null."
+    "notes": "DOB 19 Dec 1995. Signed by Mamelodi Sundowns from Stellenbosch on a free transfer, 22 Aug 2024; excellent strike rate since (24 goals/37 apps). 24 caps and 5 goals for South Africa. Individual 2025/26-season-only split not sourced (career-at-club totals used) -> flagged. Market value not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

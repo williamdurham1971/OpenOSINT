@@ -3,11 +3,13 @@
   "name": "Nikolaos Lolis",
   "age": 21,
   "date_of_birth": "2005-01-20",
-  "nationality": ["GRE"],
+  "nationality": [
+    "GRE"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 187,
   "current_club": "Olympiacos",
   "current_club_league": "Super League Greece",
   "contract_until": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["PAS Giannina academy product from Ioannina", "signed with Olympiacos July 2024", "promoted to Olympiacos first-team squad for 2025/26 but as of this session's sources still registered/playing with Olympiacos B (reserve side)", "Greece U21 and U19 international"],
+    "tags": [
+      "PAS Giannina academy product from Ioannina",
+      "signed with Olympiacos July 2024",
+      "promoted to Olympiacos first-team squad for 2025/26 but as of this session's sources still registered/playing with Olympiacos B (reserve side)",
+      "Greece U21 and U19 international"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["el"],
+    "languages": [
+      "el"
+    ],
     "family_situation": "From Ioannina, Greece.",
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +68,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Nikolaos_Lolis",
-    "https://www.playmakerstats.com/player/nikolaos-lolis/1048884"
+    "https://www.playmakerstats.com/player/nikolaos-lolis/1048884",
+    "https://www.transfermarkt.co.uk/nikolaos-lolis/profil/spieler/896156",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, academy background (PAS Giannina), 2024 Olympiacos signing and Greece youth-international caps from Wikipedia snippet. As of this session's sources he is still primarily tied to Olympiacos's reserve/B team (Super League Greece 2) rather than confirmed first-team minutes in 2025/26, despite a reported first-team-squad promotion - flagged as an unproven, developmental depth entry rather than an established starter. No goals/assists, market value, wage, or contract data found -> null."
+    "notes": "DOB, academy background (PAS Giannina), 2024 Olympiacos signing and Greece youth-international caps from Wikipedia snippet. As of this session's sources he is still primarily tied to Olympiacos's reserve/B team (Super League Greece 2) rather than confirmed first-team minutes in 2025/26, despite a reported first-team-squad promotion - flagged as an unproven, developmental depth entry rather than an established starter. No goals/assists, market value, wage, or contract data found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

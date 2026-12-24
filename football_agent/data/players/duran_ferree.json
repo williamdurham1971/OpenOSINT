@@ -3,15 +3,17 @@
   "name": "Duran Ferree",
   "age": 19,
   "date_of_birth": "2006-09-28",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "San Diego FC",
   "current_club_league": "MLS",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["San Diego native, San Diego FC's inaugural signing as a 2025 MLS expansion club", "prior spell at San Diego Loyal SC (USL Championship)", "featured for USA at 2023 FIFA U-17 World Cup", "established starting goalkeeper role at 19"],
+    "tags": [
+      "San Diego native, San Diego FC's inaugural signing as a 2025 MLS expansion club",
+      "prior spell at San Diego Loyal SC (USL Championship)",
+      "featured for USA at 2023 FIFA U-17 World Cup",
+      "established starting goalkeeper role at 19"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +69,13 @@
   "sources": [
     "https://www.mlssoccer.com/news/san-diego-fc-make-goalkeeper-duran-ferree-inaugural-signing",
     "https://www.sandiegofc.com/news/san-diego-fc-signs-san-diego-native-u-s-youth-national-goalkeeper-duran-ferree",
-    "https://www.espn.com/soccer/player/_/id/336963/duran-ferree"
+    "https://www.espn.com/soccer/player/_/id/336963/duran-ferree",
+    "https://www.transfermarkt.co.uk/duran-ferree/profil/spieler/978562",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address GK under-representation via MLS, a genuinely young (19yo) prospect story: San Diego FC's inaugural signing as an expansion club, homegrown to the city, and already the club's starting goalkeeper. DOB confirmed via ESPN. 2025/26 statline, height, foot, contract, wages, market value not found in snippets -> null. San Diego FC is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address GK under-representation via MLS, a genuinely young (19yo) prospect story: San Diego FC's inaugural signing as an expansion club, homegrown to the city, and already the club's starting goalkeeper. DOB confirmed via ESPN. 2025/26 statline, height, foot, contract, wages, market value not found in snippets -> null. San Diego FC is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

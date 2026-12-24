@@ -3,11 +3,13 @@
   "name": "Umut Bozok",
   "age": 29,
   "date_of_birth": "1996-09-19",
-  "nationality": ["TUR"],
+  "nationality": [
+    "TUR"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "Eyüpspor",
   "current_club_league": "Süper Lig",
   "contract_until": 2026,
@@ -17,18 +19,61 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "for sale",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": null, "starts": null, "minutes": null,
-                    "goals": 4, "assists": null, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["experienced striker", "penalty-box finisher"],
-                    "best_system": ["4-2-3-1", "4-4-2"], "weak_in": ["pace"]},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 32,
+    "starts": 22,
+    "minutes": 2101,
+    "goals": 6,
+    "assists": 6,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "experienced striker",
+      "penalty-box finisher"
+    ],
+    "best_system": [
+      "4-2-3-1",
+      "4-4-2"
+    ],
+    "weak_in": [
+      "pace"
+    ]
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["tr"], "family_situation": null, "public_statements": [],
-                "commercial_profile": "Turkey senior international pool, journeyman Süper Lig striker", "notes": "public record only"},
-  "sources": ["https://tr.soccerway.com/oyuncu/bozok-umut/x0V3PhUo"],
+  "off_pitch": {
+    "languages": [
+      "tr"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": "Turkey senior international pool, journeyman Süper Lig striker",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://tr.soccerway.com/oyuncu/bozok-umut/x0V3PhUo",
+    "https://www.transfermarkt.co.uk/umut-bozok/profil/spieler/259025",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "low", "notes": "Conflicting Turkish press reports: some sources claim a July 2026 move to Başakşehir, but Soccerway shows him still at Eyüpspor with 4 goals in 2025/26 and contract to 30.06.2026. Recorded here as Eyüpspor pending clearer confirmation; treat current_club as uncertain."}
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Conflicting Turkish press reports: some sources claim a July 2026 move to Başakşehir, but Soccerway shows him still at Eyüpspor with 4 goals in 2025/26 and contract to 30.06.2026. Recorded here as Eyüpspor pending clearer confirmation; treat current_club as uncertain. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"goals\": 4}. Filled height_cm."
+  }
 }

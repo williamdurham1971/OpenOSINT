@@ -3,11 +3,15 @@
   "name": "Kacper Kozłowski",
   "age": 22,
   "date_of_birth": "2003-10-16",
-  "nationality": ["POL"],
+  "nationality": [
+    "POL"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 182,
   "current_club": "Gaziantep FK",
   "current_club_league": "Süper Lig",
   "contract_until": 2029,
@@ -17,19 +21,61 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "open to move",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": null, "starts": null, "minutes": null,
-                    "goals": null, "assists": null, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["young progressive midfielder", "was youngest EURO player in 2021", "buy-to-sell profile"],
-                    "best_system": ["4-3-3", "possession-based"], "weak_in": null},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 31,
+    "starts": 30,
+    "minutes": 2653,
+    "goals": 6,
+    "assists": 3,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "young progressive midfielder",
+      "was youngest EURO player in 2021",
+      "buy-to-sell profile"
+    ],
+    "best_system": [
+      "4-3-3",
+      "possession-based"
+    ],
+    "weak_in": null
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["pl"], "family_situation": null, "public_statements": [],
-                "commercial_profile": "Poland U21/senior pool prospect; ex-Brighton signing (reported €4-5m fee in 2021)",
-                "notes": "public record only"},
-  "sources": ["https://gaziantepfk.org/haberler/transfer-kacper-kozlowski-gazi-antep-te", "https://tr.soccerway.com/oyuncu/kozlowski-kacper/jRPmWlS6"],
+  "off_pitch": {
+    "languages": [
+      "pl"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": "Poland U21/senior pool prospect; ex-Brighton signing (reported €4-5m fee in 2021)",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://gaziantepfk.org/haberler/transfer-kacper-kozlowski-gazi-antep-te",
+    "https://tr.soccerway.com/oyuncu/kozlowski-kacper/jRPmWlS6",
+    "https://www.transfermarkt.co.uk/kacper-kozlowski/profil/spieler/554284",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "low", "notes": "Signed a 3-year deal at Gaziantep FK from Vitesse (contract_until estimated 2029, unverified exact year). Prior season at Vitesse: 8 goal contributions in 33 apps. 2025/26 Süper Lig numeric stats not sourced. Strong resale-to-Europe candidate given age and prior Brighton pedigree."}
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Signed a 3-year deal at Gaziantep FK from Vitesse (contract_until estimated 2029, unverified exact year). Prior season at Vitesse: 8 goal contributions in 33 apps. 2025/26 Süper Lig numeric stats not sourced. Strong resale-to-Europe candidate given age and prior Brighton pedigree. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm."
+  }
 }

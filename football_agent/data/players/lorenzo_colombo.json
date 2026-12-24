@@ -3,11 +3,13 @@
   "name": "Lorenzo Colombo",
   "age": 24,
   "date_of_birth": "2002-03-08",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "Genoa",
   "current_club_league": "Serie A",
   "contract_until": 2029,
@@ -19,8 +21,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
+    "apps": 38,
+    "starts": 30,
     "minutes": 2346,
     "goals": 7,
     "assists": 1,
@@ -35,17 +37,40 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left-footed target striker", "moved AC Milan -> Genoa 2026 for EUR 10m", "regular starter at Genoa 2025/26 (2346 mins)"],
+    "tags": [
+      "left-footed target striker",
+      "moved AC Milan -> Genoa 2026 for EUR 10m",
+      "regular starter at Genoa 2025/26 (2346 mins)"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["it"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
-  "sources": ["https://www.fotmob.com/players/1050163/lorenzo-colombo", "https://www.footballtransfers.com/en/players/lorenzo-colombo"],
+  "off_pitch": {
+    "languages": [
+      "it"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
+  "sources": [
+    "https://www.fotmob.com/players/1050163/lorenzo-colombo",
+    "https://www.footballtransfers.com/en/players/lorenzo-colombo",
+    "https://www.transfermarkt.co.uk/lorenzo-colombo/profil/spieler/487843",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2029. Transferred from AC Milan to Genoa in 2026 for EUR 10m (exact date not specified in source). Market value EUR 5.1-6.9m range, used EUR 6.0m midpoint. estimated_fee_eur_m is researcher estimate."
+    "notes": "Contract until 30 June 2029. Transferred from AC Milan to Genoa in 2026 for EUR 10m (exact date not specified in source). Market value EUR 5.1-6.9m range, used EUR 6.0m midpoint. estimated_fee_eur_m is researcher estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts. Filled height_cm."
   }
 }

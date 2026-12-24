@@ -88,8 +88,8 @@ Profile: fast, aerially dominant centre-back, 23-27, left-footed preferred
 Why: 48 conceded in the league; Bartra and Llorente are 30-plus, Natan and Gomez the only younger options.  
 Budget: €15m · wage ceiling €2.5m net
 
-- **Jack Milne** — 83.5/100 (strong match, confidence medium)
-  - Jack Milne → Real Betis at CB: strong match (83.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
+- **Jack Milne** — 82.7/100 (strong match, confidence medium)
+  - Jack Milne → Real Betis at CB: strong match (82.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
 - **Fikayo Tomori** — 82.6/100 (strong match, confidence medium)
   - Fikayo Tomori → Real Betis at CB: strong match (82.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Liam Scales** — 82.2/100 (strong match, confidence medium)
@@ -105,8 +105,8 @@ Budget: €12m · wage ceiling €2m net
 - **Dálcio** — 76.7/100 (good match, confidence medium)
   - Dálcio → Real Betis at DM: good match (76.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
   - ⚠ Current club publicly not selling.
-- **Beni** — 75.4/100 (good match, confidence medium)
-  - Beni → Real Betis at DM: good match (75.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Gjivai Zechiël** — 75.5/100 (good match, confidence medium)
+  - Gjivai Zechiël → Real Betis at DM: good match (75.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### GK — low priority
 Profile: experienced back-up/challenger, 26-32  
@@ -115,11 +115,11 @@ Budget: €5m · wage ceiling €1m net
 
 - **El Mehdi Al Harrar** — 71.0/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Real Betis at GK: good match (71.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (39).
-- **Yehvann Diouf** — 66.3/100 (good match, confidence medium)
-  - Yehvann Diouf → Real Betis at GK: good match (66.3/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (50).
-  - ⚠ Current club publicly not selling.
 - **Stanley Nwabali** — 65.2/100 (possible, confidence medium)
   - Stanley Nwabali → Real Betis at GK: possible (65.2/100). Driven by financial feasibility and tactical / system fit; weakest area is age & contract (30).
+- **Hamza Alaa** — 64.0/100 (possible, confidence medium)
+  - Hamza Alaa → Real Betis at GK: possible (64.0/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (39).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

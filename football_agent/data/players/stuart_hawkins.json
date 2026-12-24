@@ -3,7 +3,9 @@
   "name": "Stuart Hawkins",
   "age": 19,
   "date_of_birth": "2006-09-18",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -11,7 +13,7 @@
   "current_club": "Seattle Sounders FC",
   "current_club_league": "MLS",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.175,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Stuart_Hawkins",
     "https://www.soccerwire.com/news/mls-next-star-stuart-hawkins-signs-homegrown-deal-with-seattle-sounders-at-age-16/",
     "https://www.espn.com/soccer/player/_/id/371080/stuart-hawkins",
-    "https://www.starsandstripesfc.com/athletes-in-focus/45247/ssfc-spotlight-stuart-hawkins-taking-opportunities-down-the-stretch"
+    "https://www.starsandstripesfc.com/athletes-in-focus/45247/ssfc-spotlight-stuart-hawkins-taking-opportunities-down-the-stretch",
+    "https://www.transfermarkt.co.uk/stuart-hawkins/profil/spieler/994256",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, homegrown signing and Tacoma Defiance/youth international record confirmed via Wikipedia/SoccerWire. Original contract reported as running 'until 2026 with options for 2027 and 2028' -> contract_until entered conservatively as 2026 (the guaranteed year); club options for 2027/28 not counted as certain. First-team stats (11 apps, 1 goal) from Wikipedia; minutes/starts/assists not found -> null."
+    "notes": "DOB, height, homegrown signing and Tacoma Defiance/youth international record confirmed via Wikipedia/SoccerWire. Original contract reported as running 'until 2026 with options for 2027 and 2028' -> contract_until entered conservatively as 2026 (the guaranteed year); club options for 2027/28 not counted as certain. First-team stats (11 apps, 1 goal) from Wikipedia; minutes/starts/assists not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-02)."
   }
 }

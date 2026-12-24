@@ -84,12 +84,12 @@ Profile: box-to-box midfielder with ball-carrying, 21-25 (Udinese resale profile
 Why: Arthur Atta sold to Fiorentina and Payero moved to Watford.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Christ Inao Oulaï** — 74.1/100 (good match, confidence medium)
-  - Christ Inao Oulaï → Udinese at CM: good match (74.1/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Serginho** — 73.3/100 (good match, confidence medium)
-  - Serginho → Udinese at CM: good match (73.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (44).
-- **Tommaso Berti** — 71.0/100 (good match, confidence medium)
-  - Tommaso Berti → Udinese at CM: good match (71.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Kacper Kozłowski** — 76.6/100 (good match, confidence medium)
+  - Kacper Kozłowski → Udinese at CM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Gjivai Zechiël** — 76.0/100 (good match, confidence medium)
+  - Gjivai Zechiël → Udinese at CM: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (50).
+- **Denis Genreau** — 75.5/100 (good match, confidence medium)
+  - Denis Genreau → Udinese at CM: good match (75.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### CB — low priority
 Profile: young athletic CB, 20-24  
@@ -98,11 +98,10 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Jack Milne** — 72.6/100 (good match, confidence medium)
   - Jack Milne → Udinese at CB: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-- **Craig Halkett** — 67.2/100 (good match, confidence medium)
-  - Craig Halkett → Udinese at CB: good match (67.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (20).
-  - ⚠ Current club publicly not selling.
-- **Liam Scales** — 67.2/100 (good match, confidence medium)
-  - Liam Scales → Udinese at CB: good match (67.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (27).
+- **Sean Zawadzki** — 69.5/100 (good match, confidence medium)
+  - Sean Zawadzki → Udinese at CB: good match (69.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
+- **Botond Balogh** — 68.3/100 (good match, confidence medium)
+  - Botond Balogh → Udinese at CB: good match (68.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (53).
 
 ## Sources
 

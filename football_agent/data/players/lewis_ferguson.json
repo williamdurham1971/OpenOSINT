@@ -12,11 +12,11 @@
     "DM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 181,
   "current_club": "Bologna",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 14.0,
   "estimated_fee_eur_m": 20,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -25,10 +25,10 @@
   "stats_2025_26": {
     "competition": "Serie A",
     "apps": 27,
-    "starts": null,
-    "minutes": null,
+    "starts": 17,
+    "minutes": 1596,
     "goals": 1,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -77,11 +77,13 @@
     "https://www.capology.com/player/lewis-ferguson-36396/",
     "https://www.playmakerstats.com/player/lewis-ferguson/602073",
     "https://www.footballtransfers.com/en/players/lewis-ferguson",
-    "https://ca.soccerway.com/player/ferguson-lewis/Q995M7Dt"
+    "https://ca.soccerway.com/player/ferguson-lewis/Q995M7Dt",
+    "https://www.transfermarkt.co.uk/lewis-ferguson/profil/spieler/428563",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Capology). 2025/26: 27 Serie A apps, 1 goal, 7 yellows, 1 red; 14 Europa League apps, 2 Coppa, 2 Supercoppa. Market value 'around GBP 15.5m per Transfermarkt' cited without date -> null; ETV EUR 17-21m. ACL in Apr 2024 is public record (researcher's knowledge). estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Capology). 2025/26: 27 Serie A apps, 1 goal, 7 yellows, 1 red; 14 Europa League apps, 2 Coppa, 2 Supercoppa. Market value 'around GBP 15.5m per Transfermarkt' cited without date -> null; ETV EUR 17-21m. ACL in Apr 2024 is public record (researcher's knowledge). estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set starts, minutes, assists. Filled height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

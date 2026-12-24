@@ -8,12 +8,12 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Brighton & Hove Albion",
   "current_club_league": "Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -84,11 +84,13 @@
     "https://www.espn.com/soccer/player/_/id/289645/evan-ferguson",
     "https://www.asroma.com/en/news/73528/evan-ferguson-is-a-roma-player",
     "https://www.brightonandhovealbion.com/media-article/mft-transfer-news-evan-ferguson-as-roma-loan-july-2025",
-    "https://www.footballtransfers.com/en/players/evan-ferguson/transfer-news"
+    "https://www.footballtransfers.com/en/players/evan-ferguson/transfer-news",
+    "https://www.transfermarkt.co.uk/evan-ferguson/profil/spieler/648046",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "low",
-    "notes": "Club after summer 2026: Brighton (parent club) - Roma did not exercise their ~EUR 40m option after a difficult 2025/26 loan ended by ankle surgery (Wikipedia/ESPN snippets, June 2026); no summer-2026 move found but not verified against an official squad list. Brighton contract expiry not retrieved -> null (he signed a long-term deal in 2023, believed to run to 2029, unverified). 2025/26 Roma stats not retrieved -> null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 15 = researcher's estimate for a 21/22-year-old with elite pedigree but two lost seasons; a January 2027 loan is the realistic structure. Injury history is public record (ESPN/Wikipedia) but days_out not retrieved. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null."
+    "notes": "Club after summer 2026: Brighton (parent club) - Roma did not exercise their ~EUR 40m option after a difficult 2025/26 loan ended by ankle surgery (Wikipedia/ESPN snippets, June 2026); no summer-2026 move found but not verified against an official squad list. Brighton contract expiry not retrieved -> null (he signed a long-term deal in 2023, believed to run to 2029, unverified). 2025/26 Roma stats not retrieved -> null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 15 = researcher's estimate for a 21/22-year-old with elite pedigree but two lost seasons; a January 2027 loan is the realistic structure. Injury history is public record (ESPN/Wikipedia) but days_out not retrieved. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

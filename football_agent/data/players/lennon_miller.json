@@ -3,15 +3,19 @@
   "name": "Lennon Miller",
   "age": 20,
   "date_of_birth": "2006-08-25",
-  "nationality": ["SCO"],
+  "nationality": [
+    "SCO"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Udinese Calcio",
   "current_club_league": "Serie A",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +23,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 24,
+    "starts": 9,
+    "minutes": 991,
+    "goals": 0,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Lennon_Miller",
     "https://sports.yahoo.com/article/official-udinese-sign-lennon-miller-194500002.html",
     "https://www.skysports.com/football/news/11796/13410116/lennon-miller-joins-udinese-from-the-scottish-premiership-to-serie-a-the-rise-of-the-scotland-midfielder-as-he-departs-motherwell",
-    "https://news.stv.tv/sport/motherwell-sell-teenage-midfielder-lennon-miller-to-udinese-in-club-record-deal"
+    "https://news.stv.tv/sport/motherwell-sell-teenage-midfielder-lennon-miller-to-udinese-in-club-record-deal",
+    "https://www.transfermarkt.co.uk/lennon-miller/profil/spieler/924857",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "20-year-old Scottish midfielder (full name Lennon Lee Miller) who moved from Motherwell to Udinese in August 2025 for a Motherwell club-record fee, entering his second season in Serie A in 2026/27 in line to replace Arthur Atta after his move to Fiorentina. 2025/26 stats, market value, contract and wages not publicly confirmed in indexed sources -> null. Fits the pilot's 18-27 target age band; Udinese is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "20-year-old Scottish midfielder (full name Lennon Lee Miller) who moved from Motherwell to Udinese in August 2025 for a Motherwell club-record fee, entering his second season in Serie A in 2026/27 in line to replace Arthur Atta after his move to Fiorentina. 2025/26 stats, market value, contract and wages not publicly confirmed in indexed sources -> null. Fits the pilot's 18-27 target age band; Udinese is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-29)."
   }
 }

@@ -10,8 +10,8 @@
   "secondary_positions": [
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 184,
   "current_club": "KV Kortrijk",
   "current_club_league": "Belgian Pro League",
   "contract_until": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Goduine_Koyalipou",
-    "https://www.fotmob.com/players/864154/goduine-koyalipou"
+    "https://www.fotmob.com/players/864154/goduine-koyalipou",
+    "https://www.transfermarkt.co.uk/goduine-koyalipou/profil/spieler/525140",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 15 Feb 2000, born Bangui, Central African Republic, moved to France age 7, 184cm, right-footed. Currently on loan at KV Kortrijk from RC Lens (an excluded UCL league-phase club, but Koyalipou himself is playing for Kortrijk, not excluded). Prior clubs: Niort, Lausanne-Sport, Beveren, CSKA Sofia. Market value EUR1.5-2.2m range, EUR1.8m used. 2025/26 individual stats not sourced -> null."
+    "notes": "DOB 15 Feb 2000, born Bangui, Central African Republic, moved to France age 7, 184cm, right-footed. Currently on loan at KV Kortrijk from RC Lens (an excluded UCL league-phase club, but Koyalipou himself is playing for Kortrijk, not excluded). Prior clubs: Niort, Lausanne-Sport, Beveren, CSKA Sofia. Market value EUR1.5-2.2m range, EUR1.8m used. 2025/26 individual stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

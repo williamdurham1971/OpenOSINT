@@ -3,15 +3,17 @@
   "name": "Ignacio Ovando",
   "age": 18,
   "date_of_birth": "2007-06-29",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Rosario Central",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 6.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -56,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -72,11 +76,13 @@
     "https://www.whoscored.com/players/552836/show/ignacio-ovando",
     "https://espndeportes.espn.com/futbol/jugador/_/id/400123/ignacio-ovando",
     "https://gol.conmebol.com/libertadores/es/news/rosario-central-en-la-conmebol-libertadores-2026-resultados-plantel-y-calendario",
-    "https://www.puntal.com.ar/libertadores/rosario-central-goleo-la-universidad-central-y-aseguro-el-pase-octavos-la-copa-libertadores-2026-n257965"
+    "https://www.puntal.com.ar/libertadores/rosario-central-goleo-la-universidad-central-y-aseguro-el-pase-octavos-la-copa-libertadores-2026-n257965",
+    "https://www.transfermarkt.co.uk/ignacio-ovando/profil/spieler/1297993",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player confirmed via Spanish Wikipedia, Rosario Central official site, Sofascore, WhoScored, ESPN, CONMEBOL's own Libertadores news portal and Puntal.com.ar. Born 29 June 2007 in Gualeguaychú, Entre Ríos; central defender, shirt no. 46. Called up by Lionel Scaloni as a training sparring partner for the senior Argentina squad ahead of the 2026 World Cup, per Wikipedia-sourced reporting dated 26 May 2026 -- notable public validation of his profile even though not a full senior cap. UPDATED 2026-09-27: CONMEBOL's own Libertadores portal reports he played all 6 group-stage matches (as a starter) and scored twice (vs Universidad Central and vs Libertad), becoming Rosario Central's youngest-ever Copa Libertadores scorer -- stats_2025_26 field updated to reflect this specific, better-sourced competition breakdown rather than the earlier vaguer 'all competitions' figure. Minutes, height, preferred foot, contract terms and market value still not found in search snippets -> null."
+    "notes": "Real, currently active player confirmed via Spanish Wikipedia, Rosario Central official site, Sofascore, WhoScored, ESPN, CONMEBOL's own Libertadores news portal and Puntal.com.ar. Born 29 June 2007 in Gualeguaychú, Entre Ríos; central defender, shirt no. 46. Called up by Lionel Scaloni as a training sparring partner for the senior Argentina squad ahead of the 2026 World Cup, per Wikipedia-sourced reporting dated 26 May 2026 -- notable public validation of his profile even though not a full senior cap. UPDATED 2026-09-27: CONMEBOL's own Libertadores portal reports he played all 6 group-stage matches (as a starter) and scored twice (vs Universidad Central and vs Libertad), becoming Rosario Central's youngest-ever Copa Libertadores scorer -- stats_2025_26 field updated to reflect this specific, better-sourced competition breakdown rather than the earlier vaguer 'all competitions' figure. Minutes, height, preferred foot, contract terms and market value still not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-22)."
   }
 }

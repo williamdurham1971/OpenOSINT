@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 31,
+    "starts": 31,
+    "minutes": 2579,
     "goals": 21,
-    "assists": null,
+    "assists": 7,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2022-06-08"
   },
   "destination_context": {
     "coach": null,
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2022/23",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 19,
+      "league_starts": 15,
+      "league_minutes": 1233,
+      "goals": 9,
+      "assists": 5
     },
     "loaned_out_within_12m": null,
     "left_within_24m": null,
@@ -58,11 +60,13 @@
   "sources": [
     "https://english.ajax.nl/articles/ajax-and-borussia-dortmund-reach-agreement-for-sebastien-haller",
     "https://www.foxsports.com/articles/soccer/dortmund-signs-ajax-striker-haller-to-replace-haaland",
-    "https://english.ajax.nl/articles/the-22-magnificent-stats-for-our-departing-striker-haller/"
+    "https://english.ajax.nl/articles/the-22-magnificent-stats-for-our-departing-striker-haller/",
+    "https://www.transfermarkt.co.uk/sebastien-haller/profil/spieler/181375",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee 31 base (up to 34.5) per Ajax. Pre: Eredivisie top scorer 21 goals 2021/22 (apps not retrieved). Season-1 numbers not verified -> null; illness is a non-football confounder for backtests. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 31 base (up to 34.5) per Ajax. Pre: Eredivisie top scorer 21 goals 2021/22 (apps not retrieved). Season-1 numbers not verified -> null; illness is a non-football confounder for backtests. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

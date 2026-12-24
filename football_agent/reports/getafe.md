@@ -79,14 +79,14 @@ Profile: ball-playing central midfielder/set-piece taker 24-29
 Why: Luis Milla and Mauro Arambarri both left in summer 2026; Uche absent in autumn.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Serginho** — 81.8/100 (strong match, confidence medium)
-  - Serginho → Getafe at CM: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Serginho** — 83.6/100 (strong match, confidence medium)
+  - Serginho → Getafe at CM: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Mario Martin, 22) — check pathway politics.
-- **Antonio Palumbo** — 76.8/100 (good match, confidence medium)
-  - Antonio Palumbo → Getafe at CM: good match (76.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **László Bénes** — 82.5/100 (strong match, confidence medium)
+  - László Bénes → Getafe at CM: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Mario Martin, 22) — check pathway politics.
-- **Alfonso Barco** — 76.0/100 (good match, confidence medium)
-  - Alfonso Barco → Getafe at CM: good match (76.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Timothé Cognat** — 80.4/100 (strong match, confidence medium)
+  - Timothé Cognat → Getafe at CM: strong match (80.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Mario Martin, 22) — check pathway politics.
 
 ### RB — medium priority
@@ -94,12 +94,12 @@ Profile: younger right-back
 Why: Nyom and Iglesias left; Femenia is 35 and was injured in Sept; Andres Garcia covering.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 72.6/100 (good match, confidence medium)
-  - Arnau Martínez → Getafe at RB: good match (72.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Mattia Zanotti** — 69.7/100 (good match, confidence medium)
-  - Mattia Zanotti → Getafe at RB: good match (69.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Kevin Amaro** — 68.5/100 (good match, confidence medium)
-  - Kevin Amaro → Getafe at RB: good match (68.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Kevin Amaro** — 73.8/100 (good match, confidence medium)
+  - Kevin Amaro → Getafe at RB: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Ronan Kpakio** — 69.9/100 (good match, confidence medium)
+  - Ronan Kpakio → Getafe at RB: good match (69.9/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (49).
+- **Nathaniel Atkinson** — 68.8/100 (good match, confidence medium)
+  - Nathaniel Atkinson → Getafe at RB: good match (68.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (48).
 
 ### LB — low priority
 Profile: left-back succession  
@@ -108,11 +108,11 @@ Budget: €3m · wage ceiling €n/am net
 
 - **Jose Gaya** — 66.9/100 (good match, confidence medium)
   - Jose Gaya → Getafe at LB: good match (66.9/100). Driven by statistical fit and positional need; weakest area is positional need (48).
-- **Stefan Petrović** — 63.3/100 (possible, confidence medium)
-  - Stefan Petrović → Getafe at LB: possible (63.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Mohamed Naoufel Khacef** — 65.3/100 (possible, confidence medium)
+  - Mohamed Naoufel Khacef → Getafe at LB: possible (65.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Ahmed Fatouh** — 64.2/100 (possible, confidence medium)
+  - Ahmed Fatouh → Getafe at LB: possible (64.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
   - ⚠ Current club publicly not selling.
-- **Šimun Hrgović** — 62.4/100 (possible, confidence medium)
-  - Šimun Hrgović → Getafe at LB: possible (62.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

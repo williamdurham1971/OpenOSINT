@@ -10,7 +10,7 @@
   "secondary_positions": [
     "CM"
   ],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 179,
   "current_club": "River Plate",
   "current_club_league": "Liga Profesional de Fútbol Argentina",
@@ -68,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Tob%C3%ADas_Andrada",
     "https://www.fotmob.com/players/1761527/tobias-andrada",
-    "https://www.infobae.com/deportes/2026/08/01/river-plate-hizo-oficial-la-contratacion-de-tobias-andrada-como-su-septimo-refuerzo-en-el-mercado-el-monto-de-la-operacion/"
+    "https://www.infobae.com/deportes/2026/08/01/river-plate-hizo-oficial-la-contratacion-de-tobias-andrada-como-su-septimo-refuerzo-en-el-mercado-el-monto-de-la-operacion/",
+    "https://www.transfermarkt.co.uk/tobias-andrada/profil/spieler/1384266",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Stats line (24 apps, 1 goal) is from his final Vélez Sarsfield season before the 1 Aug 2026 transfer to River Plate; only 1 app for River Plate itself so far. market_value_eur_m (7.4) is a FotMob estimate, not confirmed Transfermarkt. Argentine league runs calendar-year Apertura/Clausura format."
+    "notes": "Stats line (24 apps, 1 goal) is from his final Vélez Sarsfield season before the 1 Aug 2026 transfer to River Plate; only 1 app for River Plate itself so far. market_value_eur_m (7.4) is a FotMob estimate, not confirmed Transfermarkt. Argentine league runs calendar-year Apertura/Clausura format. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

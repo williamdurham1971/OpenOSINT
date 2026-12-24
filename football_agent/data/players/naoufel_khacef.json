@@ -3,7 +3,9 @@
   "name": "Mohamed Naoufel Khacef",
   "age": 28,
   "date_of_birth": "1997-10-27",
-  "nationality": ["ALG"],
+  "nationality": [
+    "ALG"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
@@ -11,7 +13,7 @@
   "current_club": "CR Belouizdad",
   "current_club_league": "Algerian Ligue 1",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,14 +37,27 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left-back", "Algeria U23 international pedigree", "long-tenured CR Belouizdad squad member, contract to June 2026"],
+    "tags": [
+      "left-back",
+      "Algeria U23 international pedigree",
+      "long-tenured CR Belouizdad squad member, contract to June 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +66,15 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://en.wikipedia.org/wiki/Naoufel_Khacef", "https://www.espn.com/soccer/player/_/id/285543/naoufel-khacef"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Naoufel_Khacef",
+    "https://www.espn.com/soccer/player/_/id/285543/naoufel-khacef",
+    "https://www.transfermarkt.co.uk/naoufel-khacef/profil/spieler/462738",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 28, at upper edge of pilot's target band; included as a long-serving CR Belouizdad left-back with a contract confirmed through June 2026. 2025/26 season stats and market value not found via search -> null."
+    "notes": "Age 28, at upper edge of pilot's target band; included as a long-serving CR Belouizdad left-back with a contract confirmed through June 2026. 2025/26 season stats and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled market_value_eur_m (value dated 2026-06-11)."
   }
 }

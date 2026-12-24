@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2022-05-27"
   },
   "destination_context": {
     "coach": null,
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 24,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 20,
+      "league_minutes": 1397,
       "goals": 6,
-      "assists": null
+      "assists": 6
     },
     "loaned_out_within_12m": null,
     "left_within_24m": null,
@@ -60,11 +62,13 @@
   "sources": [
     "https://www.goal.com/en-ug/lists/completed-bundesliga-transfers/blt62bbe52734dcd573",
     "https://www.wikipedia.com/wiki/Karim_Adeyemi",
-    "https://www.bvb.de/eng/News/Overview/Karim-Adeyemi-named-2022-2023-Rookie-of-the-Season"
+    "https://www.bvb.de/eng/News/Overview/Karim-Adeyemi-named-2022-2023-Rookie-of-the-Season",
+    "https://www.transfermarkt.co.uk/karim-adeyemi/profil/spieler/496094",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 30 (Goal). Pre 29 apps/19 goals Austrian Bundesliga (Wikipedia + club). replacing_player Haaland is contextual (same-window departure), not a sourced club statement. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 30 (Goal). Pre 29 apps/19 goals Austrian Bundesliga (Wikipedia + club). replacing_player Haaland is contextual (same-window departure), not a sourced club statement. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

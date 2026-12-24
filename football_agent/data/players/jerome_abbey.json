@@ -3,9 +3,13 @@
   "name": "Jerome Abbey",
   "age": 16,
   "date_of_birth": "2009-09-16",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Wolverhampton Wanderers",
@@ -19,9 +23,9 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 1,
+    "starts": 0,
+    "minutes": 16,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Jerome_Abbey",
     "https://www.wolves.co.uk/news/academy/20260922-abbey-signs-first-professional-contract/",
     "https://www.expressandstar.com/sport/football/wolverhampton-wanderers/wolves-record-breaker-signs-first-professional-contract-9143432",
-    "https://www.shropshirestar.com/sport/football/wolverhampton-wanderers/englands-first-sub-and-a-prisoner-of-war-the-16-year-olds-to-play-for-wolves-8645942"
+    "https://www.shropshirestar.com/sport/football/wolverhampton-wanderers/englands-first-sub-and-a-prisoner-of-war-the-16-year-olds-to-play-for-wolves-8645942",
+    "https://www.transfermarkt.co.uk/jerome-abbey/profil/spieler/1370903",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Well below the typical 18-25 agency-target band (age 16) but included as a verified, notable real story (club's youngest-ever PL debutant, first pro contract signed Sept 2026). Only one senior appearance (as a substitute) is publicly confirmed; full-season stats, contract length, market value and physical data not available -> null. Realistically pre-agency-representation stage; flagged as a long-term watch, not an active transfer target."
+    "notes": "Well below the typical 18-25 agency-target band (age 16) but included as a verified, notable real story (club's youngest-ever PL debutant, first pro contract signed Sept 2026). Only one senior appearance (as a substitute) is publicly confirmed; full-season stats, contract length, market value and physical data not available -> null. Realistically pre-agency-representation stage; flagged as a long-term watch, not an active transfer target. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes."
   }
 }

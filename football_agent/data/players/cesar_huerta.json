@@ -3,15 +3,20 @@
   "name": "César Huerta",
   "age": 25,
   "date_of_birth": "2000-12-03",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW", "AM"],
+  "secondary_positions": [
+    "RW",
+    "AM"
+  ],
   "preferred_foot": "right",
   "height_cm": 171,
   "current_club": "Pumas UNAM",
   "current_club_league": "Liga MX",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -56,7 +61,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "fr", "en"],
+    "languages": [
+      "es",
+      "fr",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -69,11 +78,13 @@
     "https://en.wikipedia.org/wiki/C%C3%A9sar_Huerta",
     "https://www.fotmob.com/players/977404/cesar-huerta",
     "https://fbref.com/en/players/de2f44ce/Cesar-Huerta",
-    "https://www.espn.com/soccer/player/_/id/265969/cesar-huerta"
+    "https://www.espn.com/soccer/player/_/id/265969/cesar-huerta",
+    "https://www.transfermarkt.co.uk/cesar-huerta/profil/spieler/540315",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, career totals, and Anderlecht spell (Jan 2025-Jun 2026) confirmed via Wikipedia/Fotmob/ESPN snippets. 2025/26 Liga MX stats since returning to Pumas not found via WebSearch (post-return sample likely small) -> null. A search-engine-synthesized note mentioned earlier Lazio interest which pre-dates the confirmed Anderlecht move; kept as a style_profile tag rather than a hard fact given ambiguity between the two reported suitors."
+    "notes": "DOB, height, career totals, and Anderlecht spell (Jan 2025-Jun 2026) confirmed via Wikipedia/Fotmob/ESPN snippets. 2025/26 Liga MX stats since returning to Pumas not found via WebSearch (post-return sample likely small) -> null. A search-engine-synthesized note mentioned earlier Lazio interest which pre-dates the confirmed Anderlecht move; kept as a style_profile tag rather than a hard fact given ambiguity between the two reported suitors. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-04)."
   }
 }

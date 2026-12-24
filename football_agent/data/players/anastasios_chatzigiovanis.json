@@ -3,11 +3,15 @@
   "name": "Anastasios Chatzigiovanis",
   "age": 29,
   "date_of_birth": "1997-05-31",
-  "nationality": ["GRE"],
+  "nationality": [
+    "GRE"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 177,
   "current_club": "AC Omonia",
   "current_club_league": "Cypriot First Division",
   "contract_until": 2027,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["el"],
+    "languages": [
+      "el"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.fotmob.com/players/801780/anastasios-chatzigiovanis",
     "https://en.wikipedia.org/wiki/Anastasios_Chatzigiovanis",
-    "https://www.footballtransfers.com/en/players/tasos-chatzigiovanis"
+    "https://www.footballtransfers.com/en/players/tasos-chatzigiovanis",
+    "https://www.transfermarkt.co.uk/anastasios-chatzigiovanis/profil/spieler/402887",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, contract expiry (31 May 2027) and Greece cap count (15) from Wikipedia/FootballTransfers snippets via WebSearch. 2025/26 stats (13 apps, 6 starts, 2 goals, 0 assists across all competitions) from a Wikipedia-derived snippet, minutes not given -> null. Market value (EUR 1.2m) from an earlier Omonia squad-value snippet. Preferred foot, height, fee and wage not found -> null. Age 29 is above the pilot's 18-27 target band but included as a senior Greek international on a title-winning Cypriot squad."
+    "notes": "DOB, nationality, contract expiry (31 May 2027) and Greece cap count (15) from Wikipedia/FootballTransfers snippets via WebSearch. 2025/26 stats (13 apps, 6 starts, 2 goals, 0 assists across all competitions) from a Wikipedia-derived snippet, minutes not given -> null. Market value (EUR 1.2m) from an earlier Omonia squad-value snippet. Preferred foot, height, fee and wage not found -> null. Age 29 is above the pilot's 18-27 target band but included as a senior Greek international on a title-winning Cypriot squad. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

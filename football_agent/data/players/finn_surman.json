@@ -3,15 +3,17 @@
   "name": "Finn Surman",
   "age": 22,
   "date_of_birth": "2003-09-23",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 190,
   "current_club": "Portland Timbers",
   "current_club_league": "MLS",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://www.mlssoccer.com/news/finn-surman-world-cup-profile-new-zealand-portland-timbers-defender",
     "https://www.timbers.com/news/timbers-sign-defender-finn-surman",
     "https://www.fotmob.com/players/1325761/finn-surman",
-    "https://www.mlssoccer.com/news/portland-s-finn-surman-dreams-of-world-cup-history-with-new-zealand"
+    "https://www.mlssoccer.com/news/portland-s-finn-surman-dreams-of-world-cup-history-with-new-zealand",
+    "https://www.transfermarkt.co.uk/finn-surman/profil/spieler/724809",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB/age, club move history and World Cup selection from MLSsoccer.com/Timbers.com snippets. 2025/26 season stats and market value not retrieved via WebSearch (blocked egress to transfermarkt/fbref) -> null. Reported 'two rejected Burnley bids' and Derby County interest came from a search-engine synthesized answer, not a directly quoted primary source in the snippets returned; treated as medium-confidence transfer buzz rather than confirmed fact and not used to set availability to 'for sale'."
+    "notes": "DOB/age, club move history and World Cup selection from MLSsoccer.com/Timbers.com snippets. 2025/26 season stats and market value not retrieved via WebSearch (blocked egress to transfermarkt/fbref) -> null. Reported 'two rejected Burnley bids' and Derby County interest came from a search-engine synthesized answer, not a directly quoted primary source in the snippets returned; treated as medium-confidence transfer buzz rather than confirmed fact and not used to set availability to 'for sale'. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

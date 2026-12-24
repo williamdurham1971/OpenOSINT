@@ -107,35 +107,34 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Fikayo Tomori** — 82.6/100 (strong match, confidence medium)
   - Fikayo Tomori → Ipswich at RB: strong match (82.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Mattia Zanotti** — 72.9/100 (good match, confidence medium)
-  - Mattia Zanotti → Ipswich at RB: good match (72.9/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Niccolò Pierozzi** — 72.5/100 (good match, confidence medium)
-  - Niccolò Pierozzi → Ipswich at RB: good match (72.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Arnau Martínez** — 79.8/100 (strong match, confidence medium)
+  - Arnau Martínez → Ipswich at RB: strong match (79.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
+- **Mattia Zanotti** — 78.2/100 (strong match, confidence medium)
+  - Mattia Zanotti → Ipswich at RB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### LB — medium priority
 Profile: left-back able to compete with or cover Leif Davis  
 Why: Townsend released and Ashley Young retired; Davis is the only specialist left-back in the sourced squad (Greaves can cover). A 1 Dec 2026 round-up headline links Ipswich with Archie Brown (rumour only, details not read).  
 Budget: €15m · wage ceiling €n/am net
 
+- **Hugo Bueno** — 77.5/100 (good match, confidence medium)
+  - Hugo Bueno → Ipswich at LB: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Liam Scales** — 77.0/100 (good match, confidence medium)
   - Liam Scales → Ipswich at LB: good match (77.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Jose Gaya** — 76.8/100 (good match, confidence medium)
   - Jose Gaya → Ipswich at LB: good match (76.8/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-- **Reinildo Mandava** — 74.2/100 (good match, confidence medium)
-  - Reinildo Mandava → Ipswich at LB: good match (74.2/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-  - ⚠ Current club publicly not selling.
 
 ### ST — low priority
 Profile: proven Premier League finisher, short-term or loan  
 Why: Team is 17th and winless in eight; no forward reported with more than 3 league goals (unverified). Three strikers already bought in 2026, so only a clear upgrade makes sense.  
 Budget: €20m · wage ceiling €n/am net
 
-- **Jacob Trenskow** — 70.5/100 (good match, confidence medium)
-  - Jacob Trenskow → Ipswich at ST: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Andrej Ilić** — 69.6/100 (good match, confidence medium)
-  - Andrej Ilić → Ipswich at ST: good match (69.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Nicolás López** — 69.0/100 (good match, confidence medium)
-  - Nicolás López → Ipswich at ST: good match (69.0/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (26).
+- **Richarlison de Andrade** — 73.3/100 (good match, confidence medium)
+  - Richarlison de Andrade → Ipswich at ST: good match (73.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Paul Onuachu** — 71.5/100 (good match, confidence medium)
+  - Paul Onuachu → Ipswich at ST: good match (71.5/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
+- **Mohamed Bayo** — 71.2/100 (good match, confidence medium)
+  - Mohamed Bayo → Ipswich at ST: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (42).
 
 ## Sources
 

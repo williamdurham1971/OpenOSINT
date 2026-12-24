@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 7.5,
+    "market_value_date": "2022-06-08"
   },
   "destination_context": {
     "coach": "Ruud van Nistelrooy",
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 30,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 19,
+      "league_minutes": 1760,
       "goals": 9,
-      "assists": null
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -62,11 +64,13 @@
     "https://www.fcupdate.nl/voetbalnieuws/2022/07/psv-betaalt-vier-miljoen-voor-til-langdurig-contract-ligt-klaar",
     "https://en.wikipedia.org/wiki/Guus_Til",
     "https://wikiwand.com/en/articles/Guus_Til",
-    "https://www.flashscore.com/news/soccer-eredivisie-guus-til-signs-two-year-contract-extension-at-eredivisie-champions-psv/MPHhcgv9"
+    "https://www.flashscore.com/news/soccer-eredivisie-guus-til-signs-two-year-contract-extension-at-eredivisie-champions-psv/MPHhcgv9",
+    "https://www.transfermarkt.co.uk/guus-til/profil/spieler/372267",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR3m (aggregators) vs EUR4m (fcupdate) -> 3.0. Pre 32 apps/15 goals Feyenoord loan (Wikipedia). Season-1 30/9 from Wikiwand mirror only (single source). Coach van Nistelrooy general record. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR3m (aggregators) vs EUR4m (fcupdate) -> 3.0. Pre 32 apps/15 goals Feyenoord loan (Wikipedia). Season-1 30/9 from Wikiwand mirror only (single source). Coach van Nistelrooy general record. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 60.0,
+    "market_value_date": "2021-06-09"
   },
   "destination_context": {
     "coach": "Julian Nagelsmann",
@@ -46,8 +48,8 @@
       "league_apps": 28,
       "league_starts": 25,
       "league_minutes": 2211,
-      "goals": null,
-      "assists": null
+      "goals": 1,
+      "assists": 6
     },
     "loaned_out_within_12m": null,
     "left_within_24m": false,
@@ -58,11 +60,13 @@
   "sources": [
     "https://statista.com/statistics/595464/bundesliga-most-expensive-transfers-to-clubs",
     "https://www.goal.com/en-ke/player/d-upamecano/career/x4qyxhfr2vi007sazoqe5vit",
-    "https://aws.fbref.com/en/squads/054efa67/2021-2022/Bayern-Munich-Stats"
+    "https://aws.fbref.com/en/squads/054efa67/2021-2022/Bayern-Munich-Stats",
+    "https://www.transfermarkt.co.uk/dayot-upamecano/profil/spieler/344695",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 42.5 (Statista; t-online says ~43.5). Pre-season 15 Bundesliga apps per Goal.com table (conflicts possible). Season-1 28 apps/25 starts/2211 min from FBref squad table row via search snippet; goals/assists unclear -> null. Coach Nagelsmann (2021/22 Bayern coach, general knowledge). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 42.5 (Statista; t-online says ~43.5). Pre-season 15 Bundesliga apps per Goal.com table (conflicts possible). Season-1 28 apps/25 starts/2211 min from FBref squad table row via search snippet; goals/assists unclear -> null. Coach Nagelsmann (2021/22 Bayern coach, general knowledge). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -80,13 +80,14 @@ Profile: proven Premier League-ready No.9 to complement/cover Joao Pedro
 Why: Leading scorer Joao Pedro injured in Dec 2026 and Emanuel Emegha is carrying the line in predicted XIs (Al Jazeera, Sports Mole GW13 'Emegha or Welbeck').  
 Budget: €60m · wage ceiling €n/am net
 
-- **Nicolás López** — 81.5/100 (strong match, confidence medium)
-  - Nicolás López → Chelsea at ST: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (26).
-- **Andrej Ilić** — 80.6/100 (strong match, confidence medium)
-  - Andrej Ilić → Chelsea at ST: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Nicolò Tresoldi** — 79.4/100 (strong match, confidence medium)
-  - Nicolò Tresoldi → Chelsea at ST: strong match (79.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Joaquín Panichelli** — 83.0/100 (strong match, confidence medium)
+  - Joaquín Panichelli → Chelsea at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (55).
   - ⚠ Current club publicly not selling.
+- **Georges Mikautadze** — 81.8/100 (strong match, confidence medium)
+  - Georges Mikautadze → Chelsea at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
+- **Folarin Balogun** — 81.7/100 (strong match, confidence medium)
+  - Folarin Balogun → Chelsea at ST: strong match (81.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: right-sided CB suited to a back three  
@@ -106,13 +107,13 @@ Profile: deep-lying playmaker, 22-27
 Why: Enzo Fernandez sold to Manchester City; Henderson is a short-term veteran solution.  
 Budget: €50m · wage ceiling €n/am net
 
+- **Denis Genreau** — 79.1/100 (strong match, confidence medium)
+  - Denis Genreau → Chelsea at CM: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Kacper Kozłowski** — 78.8/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Chelsea at CM: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
 - **Farès Chaïbi** — 77.5/100 (good match, confidence medium)
   - Farès Chaïbi → Chelsea at CM: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Adrián Bernabé** — 77.3/100 (good match, confidence medium)
-  - Adrián Bernabé → Chelsea at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Musab Al-Juwayr** — 77.3/100 (good match, confidence medium)
-  - Musab Al-Juwayr → Chelsea at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (47).
 
 ## Sources
 

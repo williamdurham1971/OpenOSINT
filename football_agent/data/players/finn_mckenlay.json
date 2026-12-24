@@ -3,10 +3,15 @@
   "name": "Finn McKenlay",
   "age": 21,
   "date_of_birth": "2005-09-04",
-  "nationality": ["NZL", "ENG"],
+  "nationality": [
+    "NZL",
+    "ENG"
+  ],
   "position": "DM",
-  "secondary_positions": ["CB"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CB"
+  ],
+  "preferred_foot": "both",
   "height_cm": 190,
   "current_club": "Auckland FC",
   "current_club_league": "A-League Men",
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Finn_McKenlay",
     "https://aucklandfc.co.nz/player/finn-mckenlay/",
-    "https://www.fotmob.com/players/1583761/finn-mckenlay"
+    "https://www.fotmob.com/players/1583761/finn-mckenlay",
+    "https://www.transfermarkt.co.uk/finn-mckenlay/profil/spieler/1122320",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Finn Hunter McKenlay, born 4 Sep 2005 in London, England (New Zealand-eligible), 190cm. Signed for New Zealand club Eastern Suburbs in 2023 before joining Auckland FC on 20 June 2024 ahead of the club's inaugural A-League Men season; made his A-League/professional debut 15 Dec 2024 (2-2 draw with Melbourne City). Represented New Zealand U19/U20, won the 2024 OFC U19 Championship. Market value EUR 117k per a fotmob-linked snippet. No verified 2025/26 statistics found -> null. Contract length and wage not found -> null."
+    "notes": "Full name Finn Hunter McKenlay, born 4 Sep 2005 in London, England (New Zealand-eligible), 190cm. Signed for New Zealand club Eastern Suburbs in 2023 before joining Auckland FC on 20 June 2024 ahead of the club's inaugural A-League Men season; made his A-League/professional debut 15 Dec 2024 (2-2 draw with Melbourne City). Represented New Zealand U19/U20, won the 2024 OFC U19 Championship. Market value EUR 117k per a fotmob-linked snippet. No verified 2025/26 statistics found -> null. Contract length and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

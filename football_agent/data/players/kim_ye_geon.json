@@ -3,11 +3,16 @@
   "name": "Kim Ye-geon",
   "age": 18,
   "date_of_birth": "2008-08-07",
-  "nationality": ["KOR"],
+  "nationality": [
+    "KOR"
+  ],
   "position": "AM",
-  "secondary_positions": ["RW", "LW"],
+  "secondary_positions": [
+    "RW",
+    "LW"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 170,
   "current_club": "Red Star Belgrade",
   "current_club_league": "Serbian SuperLiga",
   "contract_until": null,
@@ -35,7 +40,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["attacking midfielder/winger", "widely rated as the most promising talent in Korean football", "first high schooler to turn pro at Jeonbuk Hyundai Motors (July 2026)", "signed a five-year contract with Red Star Belgrade in August 2026", "had been on track to join Feyenoord's youth academy as a child before COVID-19 cancelled the move"],
+    "tags": [
+      "attacking midfielder/winger",
+      "widely rated as the most promising talent in Korean football",
+      "first high schooler to turn pro at Jeonbuk Hyundai Motors (July 2026)",
+      "signed a five-year contract with Red Star Belgrade in August 2026",
+      "had been on track to join Feyenoord's youth academy as a child before COVID-19 cancelled the move"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ko"],
+    "languages": [
+      "ko"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +73,13 @@
   "sources": [
     "https://www.koreajoongangdaily.com/sports/red-star-belgrade-sign-jeonbuk-hot-prospect-kim-yegeon/12842080",
     "https://www.taegukwarriors.com/kim-ye-geon-from-viral-prodigy-to-jeonbuk-pro-to-an-imminent-move-to-fk-crvena-zvezda/",
-    "https://en.sedaily.com/sports/2026/08/31/kim-ye-gun-makes-serbian-league-debut-for-red-star-belgrade"
+    "https://en.sedaily.com/sports/2026/08/31/kim-ye-gun-makes-serbian-league-debut-for-red-star-belgrade",
+    "https://www.transfermarkt.co.uk/ye-geon-kim/profil/spieler/927795",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 7 Aug 2008 per ESPN. Signed a full professional contract with Jeonbuk Hyundai Motors in July 2026 as the first high schooler in club history to turn pro, then moved to Red Star Belgrade (Serbia) on a five-year deal in August 2026, making his Serbian league debut 31 Aug 2026. K League 1 stats given (8 apps, 1 goal) are his brief Jeonbuk debut season before the move. Transfer fee not found in accessible snippets, left null."
+    "notes": "DOB 7 Aug 2008 per ESPN. Signed a full professional contract with Jeonbuk Hyundai Motors in July 2026 as the first high schooler in club history to turn pro, then moved to Red Star Belgrade (Serbia) on a five-year deal in August 2026, making his Serbian league debut 31 Aug 2026. K League 1 stats given (8 apps, 1 goal) are his brief Jeonbuk debut season before the move. Transfer fee not found in accessible snippets, left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

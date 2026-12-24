@@ -72,12 +72,12 @@ Profile: proven Serie A goalscorer, 24-30, immediate impact
 Why: Kean (2025/26 top scorer) sold to Como; team losing relegation six-pointers 1-0 (Udinese, 29 Nov 2026).  
 Budget: €20m · wage ceiling €n/am net
 
+- **Richarlison de Andrade** — 82.2/100 (strong match, confidence medium)
+  - Richarlison de Andrade → Fiorentina at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Andrej Ilić** — 80.3/100 (strong match, confidence medium)
   - Andrej Ilić → Fiorentina at ST: strong match (80.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 79.9/100 (strong match, confidence medium)
-  - Leandro Godoy → Fiorentina at ST: strong match (79.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Nicolás López** — 79.9/100 (strong match, confidence medium)
-  - Nicolás López → Fiorentina at ST: strong match (79.9/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (52).
+- **Mohamed Bayo** — 80.1/100 (strong match, confidence medium)
+  - Mohamed Bayo → Fiorentina at ST: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: experienced leader-type CB for a relegation fight  

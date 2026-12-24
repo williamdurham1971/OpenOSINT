@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 30,
+    "starts": 29,
+    "minutes": 2628,
+    "goals": 24,
+    "assists": 6,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2023-06-21"
   },
   "destination_context": {
     "coach": "Míchel",
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 36,
+      "league_starts": 32,
+      "league_minutes": 2605,
       "goals": 24,
-      "assists": null
+      "assists": 8
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://theanalyst.com/articles/artem-dovbyk-girona-ukraine-euro-2024/",
     "https://gironafc.cat/en/news/dovbyk-top-scorer-of-first-division",
     "https://www.football-espana.net/2024/08/02/roma-confirm-signing-of-top-scorer-in-la-liga-in-deal-nearing-e40m",
-    "https://en.wikipedia.org/wiki/Artem_Dovbyk"
+    "https://en.wikipedia.org/wiki/Artem_Dovbyk",
+    "https://www.transfermarkt.co.uk/artem-dovbyk/profil/spieler/343537",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee varies EUR 7-7.75m; 7.75 most repeated. Goals verified; league apps not verified -> null. Girona 2022/23 finish 10th from memory (not in snippets) - low confidence on that field. Pre-transfer null."
+    "notes": "Fee varies EUR 7-7.75m; 7.75 most repeated. Goals verified; league apps not verified -> null. Girona 2022/23 finish 10th from memory (not in snippets) - low confidence on that field. Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

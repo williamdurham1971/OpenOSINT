@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2023-06-08"
   },
   "destination_context": {
     "coach": "Carlo Ancelotti",
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 10,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 4,
+      "league_minutes": 373,
       "goals": 6,
-      "assists": null
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -60,11 +62,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Arda_G%C3%BCler",
     "https://www.vavel.com/en-us/data/arda-guler/bio/",
-    "https://theanalyst.com/eu/2023/07/how-good-is-arda-guler-real-madrid/"
+    "https://theanalyst.com/eu/2023/07/how-good-is-arda-guler-real-madrid/",
+    "https://www.transfermarkt.co.uk/arda-guler/profil/spieler/861410",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee: initial EUR 20m (release clause EUR 17.5m); other trackers EUR 24-30m with add-ons. Season-1 apps conflict (Wikipedia versions 6/2 vs 10/6; VAVEL 12/6 all comps); 10/6 chosen as consistent with the 6-goal record. Pre-transfer null."
+    "notes": "Fee: initial EUR 20m (release clause EUR 17.5m); other trackers EUR 24-30m with add-ons. Season-1 apps conflict (Wikipedia versions 6/2 vs 10/6; VAVEL 12/6 all comps); 10/6 chosen as consistent with the 6-goal record. Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

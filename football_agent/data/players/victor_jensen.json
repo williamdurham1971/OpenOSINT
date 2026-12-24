@@ -3,14 +3,18 @@
   "name": "Victor Jensen",
   "age": 26,
   "date_of_birth": "2000-02-08",
-  "nationality": ["DEN"],
+  "nationality": [
+    "DEN"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 175,
   "current_club": "FC Utrecht",
   "current_club_league": "Eredivisie",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
@@ -20,10 +24,10 @@
   "stats_2025_26": {
     "competition": "Eredivisie",
     "apps": 8,
-    "starts": null,
-    "minutes": null,
+    "starts": 7,
+    "minutes": 540,
     "goals": 5,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Ajax academy product", "returned to Utrecht 2023 after loans at Nordsjaelland and Rosenborg", "strong early-season scoring rate (5 goals in 8 apps 2025/26)"],
+    "tags": [
+      "Ajax academy product",
+      "returned to Utrecht 2023 after loans at Nordsjaelland and Rosenborg",
+      "strong early-season scoring rate (5 goals in 8 apps 2025/26)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -47,10 +55,17 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "knee", "season": "2025/26", "days_out": null}
+    {
+      "type": "knee",
+      "season": "2025/26",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["da", "nl"],
+    "languages": [
+      "da",
+      "nl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +74,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Victor_Jensen",
     "https://africa.espn.com/football/player/bio/_/id/263618/victor-jensen",
-    "https://nl.soccerway.com/speler/jensen-victor/SY5PCFgn"
+    "https://nl.soccerway.com/speler/jensen-victor/SY5PCFgn",
+    "https://www.transfermarkt.co.uk/victor-jensen/profil/spieler/400548",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract end date conflicting/stale (search shows 30 June 2026 already passed) -> set to null pending verification; likely renewed given he is still an Utrecht regular in Sept 2026. Currently managing a knee injury per search snippet, which limited his 2025/26 apps to 8 so far despite a strong 5-goal return. Market value low (EUR 1.3-2.5m range per differing sources, midpoint used)."
+    "notes": "Contract end date conflicting/stale (search shows 30 June 2026 already passed) -> set to null pending verification; likely renewed given he is still an Utrecht regular in Sept 2026. Currently managing a knee injury per search snippet, which limited his 2025/26 apps to 8 so far despite a strong 5-goal return. Market value low (EUR 1.3-2.5m range per differing sources, midpoint used). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set starts, minutes, assists. Filled preferred_foot, contract_until."
   }
 }

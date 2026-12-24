@@ -13,12 +13,12 @@
     "AM",
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 178,
   "current_club": "Juventus FC (on loan at Atlético Madrid, 2026/27)",
   "current_club_league": "La Liga (loan) / Serie A (parent)",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -80,11 +80,13 @@
     "https://www.blackwhitereadallover.com/juventus-transfer-rumors-news/41123/officially-official-jonathan-david-leaves-juventus-on-loan-to-atletico-madrid",
     "https://www.blackwhitereadallover.com/juventus-transfer-rumors-news/41072/jonathan-david-juventus-atletico-madrid-2026-serie-a-la-liga-summer-transfer-rumors",
     "https://www.juvefc.com/jonathan-david-juventus-future/",
-    "https://au.soccerway.com/player/david-jonathan/CSvtXj2E"
+    "https://au.soccerway.com/player/david-jonathan/CSvtXj2E",
+    "https://www.transfermarkt.co.uk/jonathan-david/profil/spieler/533738",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Club after summer 2026: contract owned by Juventus, on a season-long loan at Atlético Madrid for 2026/27 with a EUR 25m purchase option payable over four years (Juventus announcement via BWRAO). Contract to 2030 is from his free-transfer signing in summer 2025 (five-year deal, researcher's recollection - not re-verified this session). 2025/26: 5 goals in 28 apps all competitions (BWRAO/Juvefc snippets); assists/minutes/starts null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 25 = the option price Atlético hold; if they decline, Juventus would likely accept a similar or lower fee in summer 2027. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null. Nationality: CAN (international), USA (birth), HTI (heritage) - only CAN is sporting nationality."
+    "notes": "Club after summer 2026: contract owned by Juventus, on a season-long loan at Atlético Madrid for 2026/27 with a EUR 25m purchase option payable over four years (Juventus announcement via BWRAO). Contract to 2030 is from his free-transfer signing in summer 2025 (five-year deal, researcher's recollection - not re-verified this session). 2025/26: 5 goals in 28 apps all competitions (BWRAO/Juvefc snippets); assists/minutes/starts null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 25 = the option price Atlético hold; if they decline, Juventus would likely accept a similar or lower fee in summer 2027. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null. Nationality: CAN (international), USA (birth), HTI (heritage) - only CAN is sporting nationality. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

@@ -25,15 +25,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 24,
+    "starts": 8,
+    "minutes": 813,
+    "goals": 1,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 25.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Stefano Pioli",
@@ -47,8 +49,8 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 36,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 32,
+      "league_minutes": 2621,
       "goals": 12,
       "assists": 8
     },
@@ -61,11 +63,13 @@
   "sources": [
     "https://www.si.com/soccer/one-key-statistic-highlights-christian-pulisic-s-serie-a-impact-for-ac-milan",
     "https://nbcsports.com/soccer/news/christian-pulisic-tracker-usmnt-star-dealing-with-injury-latest-updates-video-highlights",
-    "https://www.goal.com/en/lists/christian-pulisic-ac-milan-signing-statistic-summer-transfer-business/blt9c8f54f0177d7d68"
+    "https://www.goal.com/en/lists/christian-pulisic-ac-milan-signing-statistic-summer-transfer-business/blt9c8f54f0177d7d68",
+    "https://www.transfermarkt.co.uk/christian-pulisic/profil/spieler/315779",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee (commonly cited ~EUR 20m) NOT verified in search -> null. Season-1 verified (SI + NBC). Pre-transfer null."
+    "notes": "Fee (commonly cited ~EUR 20m) NOT verified in search -> null. Season-1 verified (SI + NBC). Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

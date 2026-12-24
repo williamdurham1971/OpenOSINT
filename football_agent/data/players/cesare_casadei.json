@@ -16,7 +16,7 @@
   "current_club": "Torino",
   "current_club_league": "Serie A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -73,11 +73,13 @@
     "https://www.capology.com/player/cesare-casadei-37631/",
     "https://www.playmakerstats.com/player/cesare-casadei/762066",
     "https://www.livescore.com/en/season-stats/cesare-casadei/16028/",
-    "https://ca.soccerway.com/player/casadei-cesare/6BpuEEGC"
+    "https://ca.soccerway.com/player/casadei-cesare/6BpuEEGC",
+    "https://www.transfermarkt.co.uk/cesare-casadei/profil/spieler/622380",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2029 (Capology); joined from Chelsea 2025 for ~EUR 13m. 2025/26: 27 apps, 4 goals, 5 assists (competition split not given). Market value EUR 13.5-19.9m across platforms, Transfermarkt not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2029 (Capology); joined from Chelsea 2025 for ~EUR 13m. 2025/26: 27 apps, 4 goals, 5 assists (competition split not given). Market value EUR 13.5-19.9m across platforms, Transfermarkt not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

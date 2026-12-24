@@ -10,12 +10,12 @@
   "secondary_positions": [
     "CB"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 179,
   "current_club": "Pyramids FC",
   "current_club_league": "Egyptian Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -66,11 +66,13 @@
   "sources": [
     "https://www.fotmob.com/players/825009/mohamed-chibi",
     "https://en.wikipedia.org/wiki/Mohamed_Chibi",
-    "https://www.espn.com/soccer/player/_/id/197200/mohamed-chibi"
+    "https://www.espn.com/soccer/player/_/id/197200/mohamed-chibi",
+    "https://www.transfermarkt.co.uk/mohamed-chibi/profil/spieler/197714",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Older than the 18-25 priority band but included for verified continental pedigree (AFCON 2025 + Arab Cup 2025 winner with Morocco, CAF CL winner with Pyramids). 2025/26 individual stats not sourced -> null. Market value and contract length unverified -> null."
+    "notes": "Older than the 18-25 priority band but included for verified continental pedigree (AFCON 2025 + Arab Cup 2025 winner with Morocco, CAF CL winner with Pyramids). 2025/26 individual stats not sourced -> null. Market value and contract length unverified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

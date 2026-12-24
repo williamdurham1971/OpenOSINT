@@ -26,7 +26,7 @@
   "stats_2025_26": {
     "competition": "Serie A",
     "apps": 33,
-    "starts": null,
+    "starts": 31,
     "minutes": 2563,
     "goals": 0,
     "assists": 2,
@@ -82,11 +82,13 @@
     "https://www.fotmob.com/players/749662/fikayo-tomori",
     "https://www.footitalia.com/news/milan-transfer-news-endrick-tomori",
     "https://milanreports.com/2026/09/02/tomori-reinsated-fofana-sevilla/",
-    "https://ca.sports.yahoo.com/news/why-fulham-failed-sign-fikayo-215000782.html"
+    "https://ca.sports.yahoo.com/news/why-fulham-failed-sign-fikayo-215000782.html",
+    "https://www.transfermarkt.co.uk/fikayo-tomori/profil/spieler/303254",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "CLUB AFTER SUMMER 2026: stays at AC Milan - the ~EUR 15m Fulham move collapsed on deadline day (no club-to-club agreement, no personal terms) and he was reinstated into Amorim's squad (MilanReports 2 Sep, FootItalia, Yahoo). Contract to 30 Jun 2027 (TransferFeed). market_value_eur_m = Transfermarkt EUR 17.0m (2026; another source shows 19.9m). estimated_fee_eur_m 15 mirrors Milan's reported Jul 2026 asking range (EUR 15-20m) and the Fulham fee - as a player entering his final contract year who was publicly surplus, January 2027 availability is realistic. 2025/26 Serie A: aggregators give 33 apps (FotMob: 2,563 min, 6Y 1R, 15 clean sheets) or 36 apps (SportBusy); 33 recorded, starts null; 0 goals 2 assists. Nationality: England international with Canadian birth and Nigerian heritage (public record)."
+    "notes": "CLUB AFTER SUMMER 2026: stays at AC Milan - the ~EUR 15m Fulham move collapsed on deadline day (no club-to-club agreement, no personal terms) and he was reinstated into Amorim's squad (MilanReports 2 Sep, FootItalia, Yahoo). Contract to 30 Jun 2027 (TransferFeed). market_value_eur_m = Transfermarkt EUR 17.0m (2026; another source shows 19.9m). estimated_fee_eur_m 15 mirrors Milan's reported Jul 2026 asking range (EUR 15-20m) and the Fulham fee - as a player entering his final contract year who was publicly surplus, January 2027 availability is realistic. 2025/26 Serie A: aggregators give 33 apps (FotMob: 2,563 min, 6Y 1R, 15 clean sheets) or 36 apps (SportBusy); 33 recorded, starts null; 0 goals 2 assists. Nationality: England international with Canadian birth and Nigerian heritage (public record). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set starts."
   }
 }

@@ -3,10 +3,12 @@
   "name": "Isaías Violante",
   "age": 22,
   "date_of_birth": "2003-10-20",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 173,
   "current_club": "Club América",
   "current_club_league": "Liga MX",
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Isa%C3%ADas_Violante",
     "https://www.goal.com/en-us/lists/club-america-mexico-isaias-violante-toluca-apertura-2025/bltb273b83ed9065f7f",
     "https://www.fotmob.com/players/1197375/isaias-violante",
-    "https://www.365scores.com/en-us/football/player/isaias-violante-104860"
+    "https://www.365scores.com/en-us/football/player/isaias-violante-104860",
+    "https://www.transfermarkt.co.uk/isaias-violante/profil/spieler/668496",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, market value (EUR 6.2m) and transfer fee (~USD 4m) confirmed via Wikipedia/365Scores/Goal.com. Two slightly different assist counts appeared across snippets (3 assists in 18 apps vs. 4 assists in 23 matches, likely different competition scopes or as-of dates) - the more conservative 18-app/3-assist figure is entered; noted the discrepancy here rather than silently picking one. Minutes and detailed advanced stats not found -> null."
+    "notes": "DOB, height, market value (EUR 6.2m) and transfer fee (~USD 4m) confirmed via Wikipedia/365Scores/Goal.com. Two slightly different assist counts appeared across snippets (3 assists in 18 apps vs. 4 assists in 23 matches, likely different competition scopes or as-of dates) - the more conservative 18-app/3-assist figure is entered; noted the discrepancy here rather than silently picking one. Minutes and detailed advanced stats not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

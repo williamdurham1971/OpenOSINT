@@ -3,15 +3,20 @@
   "name": "Ibrahim Maza",
   "age": 20,
   "date_of_birth": "2005-11-24",
-  "nationality": ["ALG", "GER"],
+  "nationality": [
+    "ALG",
+    "GER"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Bayer 04 Leverkusen",
   "current_club_league": "Bundesliga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 45.0,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
-    "minutes": 360,
-    "goals": 1,
-    "assists": 1,
+    "apps": 28,
+    "starts": 20,
+    "minutes": 1854,
+    "goals": 3,
+    "assists": 5,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -53,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de", "ar"],
+    "languages": [
+      "de",
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +74,13 @@
     "https://en.wikipedia.org/wiki/Ibrahim_Maza",
     "https://www.bayer04.de/en-us/player/werkself/bayer-04-leverkusen/ibrahim-maza",
     "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-youth-first-signings-under-ten-hag-tillman-quansah-maza-rolfes-33066",
-    "https://www.fotmob.com/players/1457626/ibrahim-maza"
+    "https://www.fotmob.com/players/1457626/ibrahim-maza",
+    "https://www.transfermarkt.co.uk/ibrahim-maza/profil/spieler/905011",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, contract-until-2030, and EUR 12m transfer fee from Wikipedia/Bayer04.de/Bundesliga.com snippets. Nationality listed as dual Algeria/Germany based on general public knowledge of the player being a German-born Algeria international; should be re-verified against a primary source. 2025/26 stats shown (360 min, 1G/1A) are explicitly labeled '2026/2027 season' in the source snippet -- entered here as his most recent available Bundesliga form since the split between 2025/26 and 2026/27 was ambiguous in the snippet; apps/starts not given -> null. Market value, wage, height, foot not found."
+    "notes": "DOB, contract-until-2030, and EUR 12m transfer fee from Wikipedia/Bayer04.de/Bundesliga.com snippets. Nationality listed as dual Algeria/Germany based on general public knowledge of the player being a German-born Algeria international; should be re-verified against a primary source. 2025/26 stats shown (360 min, 1G/1A) are explicitly labeled '2026/2027 season' in the source snippet -- entered here as his most recent available Bundesliga form since the split between 2025/26 and 2026/27 was ambiguous in the snippet; apps/starts not given -> null. Market value, wage, height, foot not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"minutes\": 360, \"goals\": 1, \"assists\": 1}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Alexis Cantero",
   "age": 23,
   "date_of_birth": "2003-02-05",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "LB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 175,
   "current_club": "FC Orenburg",
   "current_club_league": "Russian Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.9,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Alexis_Cantero",
     "https://www.fotmob.com/players/1458556/alexis-cantero",
-    "https://www.365scores.com/football/player/alexis-cantero-121746"
+    "https://www.365scores.com/football/player/alexis-cantero-121746",
+    "https://www.transfermarkt.co.uk/alexis-cantero/profil/spieler/980773",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio and career path (DOB 5 Feb 2003, Asunción-born, 175cm left-back, Guaraní academy -> Guaraní first team 2022 [68 apps/1 goal] -> Olimpia summer 2025 -> loan with option to buy to FC Orenburg [Russia] early 2026, Paraguay U20/U23 caps) confirmed via Wikipedia and fotmob/365scores. current_club set to Orenburg (Russian Premier League) to reflect the active loan rather than parent club Olimpia, per the loan-move facts found; parent-club contract details, fee, and 2025/26 statistics were not found and are left null."
+    "notes": "Bio and career path (DOB 5 Feb 2003, Asunción-born, 175cm left-back, Guaraní academy -> Guaraní first team 2022 [68 apps/1 goal] -> Olimpia summer 2025 -> loan with option to buy to FC Orenburg [Russia] early 2026, Paraguay U20/U23 caps) confirmed via Wikipedia and fotmob/365scores. current_club set to Orenburg (Russian Premier League) to reflect the active loan rather than parent club Olimpia, per the loan-move facts found; parent-club contract details, fee, and 2025/26 statistics were not found and are left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

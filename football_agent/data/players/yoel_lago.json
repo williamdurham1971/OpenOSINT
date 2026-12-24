@@ -3,7 +3,9 @@
   "name": "Yoel Lago",
   "age": 22,
   "date_of_birth": "2004-03-25",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -11,7 +13,7 @@
   "current_club": "Celta de Vigo",
   "current_club_league": "La Liga",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,9 +21,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": 335,
+    "apps": 12,
+    "starts": 11,
+    "minutes": 940,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Yoel_Lago",
     "https://www.sofascore.com/football/player/yoel-lago/1145100",
-    "https://fbref.com/en/players/edd4e7a5/Yoel-Lago"
+    "https://fbref.com/en/players/edd4e7a5/Yoel-Lago",
+    "https://www.transfermarkt.co.uk/yoel-lago/profil/spieler/939374",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, foot, contract-until-2029 and 2025/26 La Liga minutes (335, 0G/0A) from Sofascore/FotMob snippets. Apps/starts breakdown, market value not found -> null."
+    "notes": "DOB, height, foot, contract-until-2029 and 2025/26 La Liga minutes (335, 0G/0A) from Sofascore/FotMob snippets. Apps/starts breakdown, market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"minutes\": 335}. Filled market_value_eur_m (value dated 2026-06-05)."
   }
 }

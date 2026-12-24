@@ -3,15 +3,18 @@
   "name": "Enrique Aguilar",
   "age": 19,
   "date_of_birth": "2007-01-27",
-  "nationality": ["SUI", "ESP"],
+  "nationality": [
+    "SUI",
+    "ESP"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "FC Red Bull Salzburg",
   "current_club_league": "Austrian Bundesliga",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -43,7 +46,9 @@
       "Switzerland U16-U19 international"
     ],
     "best_system": [],
-    "weak_in": ["still developing through Salzburg's feeder-club pathway (Liefering) rather than an established first-team starter"]
+    "weak_in": [
+      "still developing through Salzburg's feeder-club pathway (Liefering) rather than an established first-team starter"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -54,7 +59,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de", "fr", "es"],
+    "languages": [
+      "de",
+      "fr",
+      "es"
+    ],
     "family_situation": "Dual Swiss-Spanish citizenship.",
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +74,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Enrique_Aguilar_(footballer)",
-    "https://onefootball.com/en/news/contract-extension-with-enrique-aguilar-40725376"
+    "https://onefootball.com/en/news/contract-extension-with-enrique-aguilar-40725376",
+    "https://www.transfermarkt.co.uk/enrique-aguilar/profil/spieler/1057525",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, dual citizenship, academy path (Black Stars Basel/Basel -> Salzburg academy Feb 2023 -> FC Liefering Aug 2024), contract extension to 2027 (Feb 2025), 2025 Club World Cup squad inclusion, and Switzerland youth caps all from Wikipedia/OneFootball. First-team Bundesliga stats not found in a verifiable snippet -> null (still primarily a Liefering/youth pathway player as of the sources found). Height, market value, wage not found -> null. Availability set to 'not for sale' as a long-contract academy asset."
+    "notes": "DOB, dual citizenship, academy path (Black Stars Basel/Basel -> Salzburg academy Feb 2023 -> FC Liefering Aug 2024), contract extension to 2027 (Feb 2025), 2025 Club World Cup squad inclusion, and Switzerland youth caps all from Wikipedia/OneFootball. First-team Bundesliga stats not found in a verifiable snippet -> null (still primarily a Liefering/youth pathway player as of the sources found). Height, market value, wage not found -> null. Availability set to 'not for sale' as a long-contract academy asset. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

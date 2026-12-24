@@ -3,15 +3,17 @@
   "name": "Jonathan Burkardt",
   "age": 26,
   "date_of_birth": "2000-07-11",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Eintracht Frankfurt",
   "current_club_league": "Bundesliga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,10 +21,10 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 4,
-    "starts": null,
-    "minutes": null,
-    "goals": 3,
+    "apps": 22,
+    "starts": 15,
+    "minutes": 1340,
+    "goals": 13,
     "assists": 1,
     "xg": null,
     "xa": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Germany international striker", "product of Mainz academy", "top-scoring German player in Bundesliga 2024/25 with 18 goals in 29 games"],
+    "tags": [
+      "Germany international striker",
+      "product of Mainz academy",
+      "top-scoring German player in Bundesliga 2024/25 with 18 goals in 29 games"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://sports.yahoo.com/article/frankfurt-signs-germany-forward-jonathan-164835956.html",
     "https://www.bundesliga.com/en/bundesliga/news/jonathan-burkardt-signs-for-eintracht-frankfurt-mainz-transfer-germany-32598",
-    "https://www.statmuse.com/fc/player/jonathan-burkardt-30520"
+    "https://www.statmuse.com/fc/player/jonathan-burkardt-30520",
+    "https://www.transfermarkt.co.uk/jonathan-burkardt/profil/spieler/333647",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 11 July 2000 and transfer from Mainz to Eintracht Frankfurt (July 2025, contract to June 2030) per Yahoo Sports/Bundesliga.com. Prior season (2024/25) at Mainz: 18 goals in 29 Bundesliga games, club record. 2025/26 Bundesliga stats snippet (4 apps, 3 goals, 1 assist) is early-season and likely a partial-season snapshot; minutes/starts not found, left null."
+    "notes": "DOB 11 July 2000 and transfer from Mainz to Eintracht Frankfurt (July 2025, contract to June 2030) per Yahoo Sports/Bundesliga.com. Prior season (2024/25) at Mainz: 18 goals in 29 Bundesliga games, club record. 2025/26 Bundesliga stats snippet (4 apps, 3 goals, 1 assist) is early-season and likely a partial-season snapshot; minutes/starts not found, left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, goals; replaced mid-season values {\"apps\": 4, \"goals\": 3}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

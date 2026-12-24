@@ -3,15 +3,17 @@
   "name": "Abakar Sylla",
   "age": 23,
   "date_of_birth": "2002-12-25",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 188,
   "current_club": "Gaziantep FK",
   "current_club_league": "Süper Lig",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -66,11 +68,13 @@
     "https://en.wikipedia.org/wiki/Abakar_Sylla",
     "https://www.getfootballnewsfrance.com/2026/official-abakar-sylla-leaves-strasbourg/",
     "https://www.rcstrasbourgalsace.fr/en/abakar-sylla-loaned-to-nantes/",
-    "https://www.fotmob.com/players/1359613/abakar-sylla"
+    "https://www.fotmob.com/players/1359613/abakar-sylla",
+    "https://www.transfermarkt.co.uk/abakar-sylla/profil/spieler/962555",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "A once-promising EUR 20m Club Brugge-to-Strasbourg signing whose game time dropped off (only 3 apps/65 minutes on loan at Nantes in the second half of 2025/26) before leaving Strasbourg permanently for Gaziantep FK (Turkish Super Lig) -- a step down in level that may indicate a player description worth flagging as a change in trajectory rather than a rising prospect. 6 caps for Ivory Coast. DOB from Wikipedia. Height, wages, transfer fee to Gaziantep, market value not found -> null. None of Club Brugge, Strasbourg, Nantes or Gaziantep is one of the 36 UCL 2026/27 pilot clubs (note: Club Brugge itself IS on that list, but this is a past club, not his current one, so no exclusion applies)."
+    "notes": "A once-promising EUR 20m Club Brugge-to-Strasbourg signing whose game time dropped off (only 3 apps/65 minutes on loan at Nantes in the second half of 2025/26) before leaving Strasbourg permanently for Gaziantep FK (Turkish Super Lig) -- a step down in level that may indicate a player description worth flagging as a change in trajectory rather than a rising prospect. 6 caps for Ivory Coast. DOB from Wikipedia. Height, wages, transfer fee to Gaziantep, market value not found -> null. None of Club Brugge, Strasbourg, Nantes or Gaziantep is one of the 36 UCL 2026/27 pilot clubs (note: Club Brugge itself IS on that list, but this is a past club, not his current one, so no exclusion applies). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

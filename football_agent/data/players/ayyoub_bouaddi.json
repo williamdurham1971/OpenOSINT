@@ -13,11 +13,11 @@
     "AM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Manchester City",
   "current_club_league": "Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 50.0,
   "estimated_fee_eur_m": 110,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -26,7 +26,7 @@
   "stats_2025_26": {
     "competition": "Ligue 1",
     "apps": 30,
-    "starts": null,
+    "starts": 28,
     "minutes": 2330,
     "goals": 0,
     "assists": 1,
@@ -81,11 +81,13 @@
     "https://www.footballtransfers.com/en/players/ayyoub-bouaddi",
     "https://www.fotmob.com/players/1561552/ayyoub-bouaddi",
     "https://ligue1.com/en/player-sheet/l1_championship_player_2025_158_90486/statistics",
-    "https://totalfootballanalysis.com/player-analysis/ayyoub-bouaddi-scout-report-lille-2025-2026-analysis-tactics"
+    "https://totalfootballanalysis.com/player-analysis/ayyoub-bouaddi-scout-report-lille-2025-2026-analysis-tactics",
+    "https://www.transfermarkt.co.uk/ayyoub-bouaddi/profil/spieler/1097139",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "CLUB AFTER SUMMER 2026: Manchester City - official club article 'Bouaddi completes move to City' (mancity.com, 2026) and aggregator entry of a Lille -> Man City transfer at EUR 95m. Contract length NOT recorded: one snippet said '18-month contract', which is implausible for a EUR 95m teenager and is likely an aggregator error - left null. market_value_eur_m null: only ETV ranges (EUR 39-48m) seen, Transfermarkt figure not captured; a 'EUR 100m valuation' quoted by Foot-Africa refers to Lille's asking price. 2025/26 Ligue 1: 30 apps, 2,330 min, 0 goals, 1 assist; 42 apps all competitions (FotMob/Ligue1.com). estimated_fee_eur_m 110 = researcher estimate of what City would demand in 2027 (above the EUR 95m paid); effectively not for sale. Height, foot from public profiles; preferred foot right per aggregator listings (not double-checked)."
+    "notes": "CLUB AFTER SUMMER 2026: Manchester City - official club article 'Bouaddi completes move to City' (mancity.com, 2026) and aggregator entry of a Lille -> Man City transfer at EUR 95m. Contract length NOT recorded: one snippet said '18-month contract', which is implausible for a EUR 95m teenager and is likely an aggregator error - left null. market_value_eur_m null: only ETV ranges (EUR 39-48m) seen, Transfermarkt figure not captured; a 'EUR 100m valuation' quoted by Foot-Africa refers to Lille's asking price. 2025/26 Ligue 1: 30 apps, 2,330 min, 0 goals, 1 assist; 42 apps all competitions (FotMob/Ligue1.com). estimated_fee_eur_m 110 = researcher estimate of what City would demand in 2027 (above the EUR 95m paid); effectively not for sale. Height, foot from public profiles; preferred foot right per aggregator listings (not double-checked). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set starts. Filled height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

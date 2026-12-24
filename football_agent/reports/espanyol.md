@@ -100,36 +100,37 @@ Budget: €4m · wage ceiling €n/am net
 
 - **Nicolás López** — 83.0/100 (strong match, confidence medium)
   - Nicolás López → Espanyol at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 79.7/100 (strong match, confidence medium)
-  - Leandro Godoy → Espanyol at ST: strong match (79.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Jhonder Cádiz** — 77.3/100 (good match, confidence medium)
-  - Jhonder Cádiz → Espanyol at ST: good match (77.3/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Ante Budimir** — 81.8/100 (strong match, confidence medium)
+  - Ante Budimir → Espanyol at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
+- **Michele Šego** — 80.0/100 (strong match, confidence medium)
+  - Michele Šego → Espanyol at ST: strong match (80.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CM — medium priority
 Profile: box-to-box midfielder with legs, available immediately, loan  
 Why: Calatrava (summer's biggest signing) out with cruciate rupture until ~May 2027; Urko doubtful; Moscardo forced off early at Alaves (reason unverified).  
 Budget: €2m · wage ceiling €n/am net
 
-- **Serginho** — 77.0/100 (good match, confidence medium)
-  - Serginho → Espanyol at CM: good match (77.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Alfonso Barco** — 72.5/100 (good match, confidence medium)
-  - Alfonso Barco → Espanyol at CM: good match (72.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Salah Eddine Bouziani** — 70.8/100 (good match, confidence medium)
-  - Salah Eddine Bouziani → Espanyol at CM: good match (70.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Serginho** — 78.9/100 (strong match, confidence medium)
+  - Serginho → Espanyol at CM: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Denis Genreau** — 74.8/100 (good match, confidence medium)
+  - Denis Genreau → Espanyol at CM: good match (74.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Asier Osambela** — 73.6/100 (good match, confidence medium)
+  - Asier Osambela → Espanyol at CM: good match (73.6/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### RB — low priority
 Profile: right wing-back / right-sided cover able to play in a back three  
 Why: El Hilali suspended after red card and described as hard to replace (La Grada); Gorosabel has not debuted; 19-year-old Santiago is a converted winger.  
 Budget: €2m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 67.8/100 (good match, confidence medium)
-  - Arnau Martínez → Espanyol at RB: good match (67.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Alan Núñez** — 65.2/100 (possible, confidence medium)
+  - Alan Núñez → Espanyol at RB: possible (65.2/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
   - ⚠ Would block a young starter (Omar El Hilali, 23) — check pathway politics.
-- **Mattia Zanotti** — 64.9/100 (possible, confidence medium)
-  - Mattia Zanotti → Espanyol at RB: possible (64.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Gilberto Flores** — 64.7/100 (possible, confidence medium)
+  - Gilberto Flores → Espanyol at RB: possible (64.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (40).
   - ⚠ Would block a young starter (Omar El Hilali, 23) — check pathway politics.
-- **Kevin Amaro** — 64.3/100 (possible, confidence medium)
-  - Kevin Amaro → Espanyol at RB: possible (64.3/100). Driven by statistical fit and positional need; weakest area is positional need (39).
+- **Zayed Sultan** — 64.4/100 (possible, confidence medium)
+  - Zayed Sultan → Espanyol at RB: possible (64.4/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Omar El Hilali, 23) — check pathway politics.
 
 ## Sources

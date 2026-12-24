@@ -209,6 +209,7 @@ def score_records(records: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], 
                 "apps_share": oc.apps_share,
                 "season1_success": oc.season1_success,
                 "early_exit": oc.early_exit,
+                "prior_minutes": snap.player.stats.minutes,
                 "record_confidence": (rec.get("data_quality") or {}).get("confidence"),
             }
         )
@@ -239,6 +240,8 @@ def evaluate(records: list[dict[str, Any]]) -> dict[str, Any]:
     ap = [r for r in rows if r["apps_share"] is not None]
     lab = [r for r in rows if r["season1_success"] is not None]
     ex = [r for r in rows if r["early_exit"] is not None]
+
+    pm = [r for r in lab if r["prior_minutes"] is not None]
 
     def corr_block(sub, key):
         x = [r["total"] for r in sub]
@@ -297,6 +300,19 @@ def evaluate(records: list[dict[str, Any]]) -> dict[str, Any]:
             "sensitivity": {
                 "auc_season1_success_minutes_known_only": auc_block(
                     [r for r in lab if r["minutes_share"] is not None], "season1_success"),
+                "naive_baseline_prior_minutes": {
+                    "n": len(pm),
+                    "auc_prior_minutes": _r(auc([r["prior_minutes"] for r in pm],
+                                                [r["season1_success"] for r in pm])),
+                    "auc_engine_same_rows": _r(auc([r["total"] for r in pm],
+                                                   [r["season1_success"] for r in pm])),
+                    "engine_minus_baseline_ci95": bootstrap_ci(
+                        lambda t, m, y: None if auc(t, y) is None else auc(t, y) - auc(m, y),
+                        [r["total"] for r in pm], [r["prior_minutes"] for r in pm],
+                        [r["season1_success"] for r in pm]),
+                    "note": "Baseline = last season's league minutes alone. The engine adds value "
+                            "only if it clearly beats this number.",
+                },
                 "auc_early_exit_total_without_financial": {
                     "n": len(ex),
                     "auc": _r(auc([r["total"] - DEFAULT_WEIGHTS.financial * r["dims"]["financial"]
@@ -320,21 +336,27 @@ def _fmt(v: Any) -> str:
 def _tr_summary(res: dict[str, Any]) -> list[str]:
     m = res["metrics"]
     sp, au = m["spearman_total_vs_minutes_share"], m["auc_season1_success"]
+    nb = m["sensitivity"]["naive_baseline_prior_minutes"]
+    signal = bool(au["ci95"] and au["ci95"][0] > 0.5)
     deg = [d for d, v in res["per_dimension"].items() if v["distinct_values"] <= 1]
     return [
         "## Yönetici özeti (Türkçe)",
         "",
         f"- {res['n_records']} gerçek, kaynaklı tarihi transfer kaydı motorla puanlandı "
         f"({res['n_scored']} puanlandı). Motor ağırlıkları DEĞİŞTİRİLMEDİ.",
-        f"- Sonuç etiketi olan kayıt sayısı çok az: ilk sezon lig dakikası yalnızca "
-        f"{res['label_coverage']['minutes_share']} kayıtta var; 'ilk sezon başarısı' etiketi "
+        f"- İlk sezon lig dakikası {res['label_coverage']['minutes_share']} kayıtta var; 'ilk sezon başarısı' etiketi "
         f"{au['n']} kayıtta belirlenebildi.",
         f"- Motor toplam puanı ile dakika payı arasındaki Spearman korelasyonu: "
         f"{_fmt(sp['spearman'])} (N={sp['n']}, %95 GA {_fmt(sp['ci95'])}).",
         f"- 'İlk sezon başarısı' için AUC: {_fmt(au['auc'])} (N={au['n']}, %95 GA "
         f"{_fmt(au['ci95'])}). 0.5 = yazı-tura.",
-        "- Güven aralıkları çok geniş; bu veriyle motorun öngörü gücü KANITLANAMAZ ve "
-        "ÇÜRÜTÜLEMEZ. Sonuçlar yön gösterici, karar verici değil.",
+        ("- Güven aralığının altı 0.5'in üstünde: zayıf bir sinyal var, güçlü öngörü değil. "
+         "Örneklem ücrete göre seçilmiş büyük transferlerdir; genellenemez." if signal else
+         "- Güven aralığı 0.5'i içeriyor; bu veriyle motorun öngörü gücü KANITLANAMAZ ve ÇÜRÜTÜLEMEZ."),
+        f"- Basit kıyas: yalnızca geçen sezonun lig dakikasıyla tahmin AUC {_fmt(nb['auc_prior_minutes'])}, "
+        f"motor aynı kayıtlarda {_fmt(nb['auc_engine_same_rows'])} (N={nb['n']}, fark %95 GA "
+        f"{_fmt(nb['engine_minus_baseline_ci95'])}). Motor bu kıyası açıkça geçmedikçe "
+        "karmaşıklığının değer kattığı söylenemez.",
         f"- Tarihsel kayıtlarda olmayan girdiler yüzünden bazı boyutlar sabit/nötr kaldı: "
         f"{', '.join(deg) or 'yok'}. Mental profil hiçbir kayıtta yok.",
         "- Veriden öğrenilen 'tercih edilen ağırlıklar' sadece bilgi amaçlıdır; küçük N "
@@ -398,11 +420,15 @@ def to_markdown(res: dict[str, Any]) -> str:
     if sens:
         mk = sens["auc_season1_success_minutes_known_only"]
         ef = sens["auc_early_exit_total_without_financial"]
+        nb = sens["naive_baseline_prior_minutes"]
         L += ["", "### Sensitivity (adversarial review)", "",
+              f"- Naive baseline (last season's league minutes only): AUC "
+              f"{_fmt(nb['auc_prior_minutes'])} vs engine {_fmt(nb['auc_engine_same_rows'])} on the "
+              f"same {nb['n']} rows; difference 95% CI {_fmt(nb['engine_minus_baseline_ci95'])}.",
               f"- AUC season1_success on minutes-known rows only (loan-outs with unknown "
               f"minutes excluded): {_fmt(mk['auc'])} (N={mk['n']}, positives={mk['positives']}, "
-              f"95% CI {_fmt(mk['ci95'])}). The headline AUC depends heavily on label "
-              f"construction; neither number is evidence of skill at this N.",
+              f"95% CI {_fmt(mk['ci95'])}). If this differs from the headline "
+              f"AUC, the headline depends on label construction.",
               f"- AUC early_exit with the financial term removed: {_fmt(ef['auc'])} "
               f"(N={ef['n']}). The headline early-exit AUC is driven largely by the "
               f"fee-disclosed flag and cultural_fit, so it should not be read as the engine "

@@ -3,11 +3,13 @@
   "name": "Federico Bonazzoli",
   "age": 28,
   "date_of_birth": "1997-05-21",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 185,
   "current_club": "Cremonese",
   "current_club_league": "Serie B",
   "contract_until": 2028,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["experienced Italian forward", "led Cremonese's scoring in their 2025/26 Serie A season before relegation", "now back at Serie B level for 2026/27"],
+    "tags": [
+      "experienced Italian forward",
+      "led Cremonese's scoring in their 2025/26 Serie A season before relegation",
+      "now back at Serie B level for 2026/27"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +64,13 @@
   },
   "sources": [
     "https://de.soccerway.com/players/-/273833",
-    "https://se.soccerway.com/spelare/bonazzoli-federico/pEYPJXO8"
+    "https://se.soccerway.com/spelare/bonazzoli-federico/pEYPJXO8",
+    "https://www.transfermarkt.co.uk/federico-bonazzoli/profil/spieler/241527",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Cremonese were promoted to Serie A for 2025/26 then relegated back to Serie B at season's end - stats_2025_26 reflect his Serie A campaign at Cremonese (their final season before relegation) since Serie B 2026/27 numbers are not yet available this early in the season; competition field flagged to make that clear. Market value figure varied between EUR 964k-2.4m across mirrors of the same source; the EUR 2.4m figure used is the most frequently cited. Age (28) is above the 19-26 priority band."
+    "notes": "Cremonese were promoted to Serie A for 2025/26 then relegated back to Serie B at season's end - stats_2025_26 reflect his Serie A campaign at Cremonese (their final season before relegation) since Serie B 2026/27 numbers are not yet available this early in the season; competition field flagged to make that clear. Market value figure varied between EUR 964k-2.4m across mirrors of the same source; the EUR 2.4m figure used is the most frequently cited. Age (28) is above the 19-26 priority band. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

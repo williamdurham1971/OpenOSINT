@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2020/21",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 34,
+    "starts": 34,
+    "minutes": 2989,
+    "goals": 1,
+    "assists": 4,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 25.0,
+    "market_value_date": "2021-06-10"
   },
   "destination_context": {
     "coach": "Ronald Koeman",
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 3,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_starts": 1,
+      "league_minutes": 90,
+      "goals": 0,
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -58,11 +60,13 @@
   "sources": [
     "https://www.fcbarcelona.com/en/news/2240292/agreement-with-tottenham-hotspur-for-the-transfer-of-emerson-royal",
     "https://fourfourtwo.com/news/tottenham-transfer-news-emerson-royal-admits-disappointment-at-barcelona-sale",
-    "https://www.ibtimes.co.uk/barcelona-successfully-ship-off-257-million-defender-1693997"
+    "https://www.ibtimes.co.uk/barcelona-successfully-ship-off-257-million-defender-1693997",
+    "https://www.transfermarkt.co.uk/emerson-royal/profil/spieler/476344",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "high",
-    "notes": "Buyback EUR 9m and sale EUR 25m from FCB official + press. Note buy was a clause exercised from Betis (player was co-owned/loaned there). Goals/assists for 3 apps not verified -> null. Pre-transfer null."
+    "notes": "Buyback EUR 9m and sale EUR 25m from FCB official + press. Note buy was a clause exercised from Betis (player was co-owned/loaned there). Goals/assists for 3 apps not verified -> null. Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

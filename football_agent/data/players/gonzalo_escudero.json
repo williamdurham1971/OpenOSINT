@@ -3,15 +3,17 @@
   "name": "Gonzalo Escudero",
   "age": 19,
   "date_of_birth": "2007-04-01",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 180,
   "current_club": "Racing Club",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 0.05,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +72,13 @@
     "https://www.racingclub.com.ar/futbol/selectivo/jugador/1496_escudero/",
     "https://www.sofascore.com/football/player/gonzalo-escudero/1482416",
     "https://www.espn.com.ar/futbol/jugador/_/id/361553/gonzalo-escudero",
-    "https://mx.soccerway.com/jugador/escudero-gonzalo/O80UbBBS/"
+    "https://mx.soccerway.com/jugador/escudero-gonzalo/O80UbBBS/",
+    "https://www.transfermarkt.co.uk/gonzalo-escudero/profil/spieler/1119049",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player confirmed via Spanish Wikipedia, Racing Club's own reserve-squad profile page, Sofascore, ESPN Argentina and Soccerway. Born 1 April 2007; 180cm; wears no. 43; central defender. 2024 Copa Sudamericana winner and 2024 U-20 call-up are well documented historical facts. Current 2026 minutes are thin (1 Copa Sudamericana appearance, 7 minutes; mostly reserve-team football per Sofascore snippet) -- flagged as fringe/developing rather than an established starter; apps/starts breakdown, preferred foot, contract and market value not found in search snippets -> null."
+    "notes": "Real, currently active player confirmed via Spanish Wikipedia, Racing Club's own reserve-squad profile page, Sofascore, ESPN Argentina and Soccerway. Born 1 April 2007; 180cm; wears no. 43; central defender. 2024 Copa Sudamericana winner and 2024 U-20 call-up are well documented historical facts. Current 2026 minutes are thin (1 Copa Sudamericana appearance, 7 minutes; mostly reserve-team football per Sofascore snippet) -- flagged as fringe/developing rather than an established starter; apps/starts breakdown, preferred foot, contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-22)."
   }
 }

@@ -14,7 +14,7 @@
   "height_cm": 190,
   "current_club": "AS Roma (loan from Fenerbahçe)",
   "current_club_league": "Serie A",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 13,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": 1.6,
@@ -24,7 +24,7 @@
   "stats_2025_26": {
     "competition": "Süper Lig",
     "apps": 31,
-    "starts": null,
+    "starts": 29,
     "minutes": 2626,
     "goals": 0,
     "assists": 0,
@@ -81,11 +81,13 @@
     "https://onefootball.com/en/news/moretto-roma-oosterwolde-done-deal-43322144",
     "https://www.livescore.com/en/season-stats/jayden-oosterwolde/15824/",
     "https://www.fotmob.com/players/1174351/jayden-oosterwolde",
-    "https://en.wikipedia.org/wiki/Jayden_Oosterwolde"
+    "https://en.wikipedia.org/wiki/Jayden_Oosterwolde",
+    "https://www.transfermarkt.co.uk/jayden-oosterwolde/profil/spieler/591361",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "CLUB AFTER SUMMER 2026: Football Italia / RomaPress / Moretto (late Aug 2026) report a DONE DEAL - loan from Fenerbahçe to AS Roma with an approx. EUR 15-18m option that becomes an obligation on appearance/team objectives (league position, UCL knockout qualification); he is to sign a four-year deal on ~EUR 1.6m per season. Snippets say 'official announcement in the coming hours' - the official Roma release itself was not seen, hence medium not high. contract_until null: Fenerbahçe contract end date not in snippets and the Roma 4-year deal only starts on activation. market_value_eur_m = EUR 13.0m Transfermarkt (quoted by Türkiye Today, Aug 2026). estimated_fee_eur_m = 18 mirrors the reported option/obligation price (researcher's anchor). wage_eur_m_net 1.6 is the reported Roma salary; not confirmed whether net or gross. 2025/26 Süper Lig stats from LiveScore/FotMob snippet (31 apps, 2,626 min, 0G 0A, 13Y 1R); starts null; European/cup games not included. DOB/height from public record (Wikipedia)."
+    "notes": "CLUB AFTER SUMMER 2026: Football Italia / RomaPress / Moretto (late Aug 2026) report a DONE DEAL - loan from Fenerbahçe to AS Roma with an approx. EUR 15-18m option that becomes an obligation on appearance/team objectives (league position, UCL knockout qualification); he is to sign a four-year deal on ~EUR 1.6m per season. Snippets say 'official announcement in the coming hours' - the official Roma release itself was not seen, hence medium not high. contract_until null: Fenerbahçe contract end date not in snippets and the Roma 4-year deal only starts on activation. market_value_eur_m = EUR 13.0m Transfermarkt (quoted by Türkiye Today, Aug 2026). estimated_fee_eur_m = 18 mirrors the reported option/obligation price (researcher's anchor). wage_eur_m_net 1.6 is the reported Roma salary; not confirmed whether net or gross. 2025/26 Süper Lig stats from LiveScore/FotMob snippet (31 apps, 2,626 min, 0G 0A, 13Y 1R); starts null; European/cup games not included. DOB/height from public record (Wikipedia). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set starts. Filled contract_until."
   }
 }

@@ -2,16 +2,18 @@
   "player_id": "alistair_johnston",
   "name": "Alistair Johnston",
   "age": null,
-  "date_of_birth": null,
-  "nationality": ["CAN"],
+  "date_of_birth": "1998-10-08",
+  "nationality": [
+    "CAN"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "Celtic FC",
   "current_club_league": "Scottish Premiership",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Celtic's regular right-back", "Canada international, expected to be a key figure for Canada at the 2026 World Cup (co-hosts)", "publicly tipped by former Scotland international Jackie McNamara to stand out at the World Cup"],
+    "tags": [
+      "Celtic's regular right-back",
+      "Canada international, expected to be a key figure for Canada at the 2026 World Cup (co-hosts)",
+      "publicly tipped by former Scotland international Jackie McNamara to stand out at the World Cup"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "fr"],
+    "languages": [
+      "en",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -58,11 +67,13 @@
     "notes": null
   },
   "sources": [
-    "https://www.scotsman.com/sport/football/scottish-premiership/latest-premiership-news/rangers-submit-bid-for-ex-serie-a-man-celtic-dealt-blow-former-hibs-starlet-returns-scottish-transfer-news-8666813"
+    "https://www.scotsman.com/sport/football/scottish-premiership/latest-premiership-news/rangers-submit-bid-for-ex-serie-a-man-celtic-dealt-blow-former-hibs-starlet-returns-scottish-transfer-news-8666813",
+    "https://www.transfermarkt.co.uk/alistair-johnston/profil/spieler/637446",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Added to address RB under-representation via the Scottish Premiership. Identified as Celtic's right-back and a notable Canada 2026 World Cup prospect (co-host nation) per a Scotsman transfer-news roundup; this is a thinner single-article sourcing base than other entries in this batch, so confidence is set to low pending a fuller profile (Wikipedia/club page) lookup. Age, DOB, height, statline, contract, wages, market value not found -> null. Celtic is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address RB under-representation via the Scottish Premiership. Identified as Celtic's right-back and a notable Canada 2026 World Cup prospect (co-host nation) per a Scotsman transfer-news roundup; this is a thinner single-article sourcing base than other entries in this batch, so confidence is set to low pending a fuller profile (Wikipedia/club page) lookup. Age, DOB, height, statline, contract, wages, market value not found -> null. Celtic is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, height_cm, market_value_eur_m, contract_until (value dated 2026-05-20)."
   }
 }

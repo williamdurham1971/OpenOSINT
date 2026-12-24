@@ -3,15 +3,17 @@
   "name": "Ilyas Ansah",
   "age": 21,
   "date_of_birth": "2004-11-08",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 197,
   "current_club": "Hull City",
   "current_club_league": "Premier League",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": 17,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -20,8 +22,8 @@
   "stats_2025_26": {
     "competition": "Bundesliga",
     "apps": 33,
-    "starts": null,
-    "minutes": null,
+    "starts": 23,
+    "minutes": 1903,
     "goals": 5,
     "assists": 1,
     "xg": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["striker", "was Union Berlin's top scorer during the 2025/26 Bundesliga season", "sold to Hull City for a club-record EUR 17m fee (31 Aug 2026)", "high-energy runner (405 sprints, 1611 intensive runs recorded in a Bundesliga season)"],
+    "tags": [
+      "striker",
+      "was Union Berlin's top scorer during the 2025/26 Bundesliga season",
+      "sold to Hull City for a club-record EUR 17m fee (31 Aug 2026)",
+      "high-energy runner (405 sprints, 1611 intensive runs recorded in a Bundesliga season)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +70,13 @@
     "https://www.sofascore.com/news/hull-city-sign-ilyas-ansah-from-union-berlin-in-e17m-deal",
     "https://www.fc-union-berlin.de/en/news/ilyas-ansah-is-moving-to-hull-city-se8y4g",
     "https://www.bundesliga.com/en/bundesliga/news/ilyas-ansah-leaves-union-berlin-for-hull-city-premier-league-38803",
-    "https://www.wearehullcity.co.uk/news/2026/october/11/hull-city-2-2-everton/"
+    "https://www.wearehullcity.co.uk/news/2026/october/11/hull-city-2-2-everton/",
+    "https://www.transfermarkt.co.uk/ilyas-ansah/profil/spieler/1035765",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 8 Nov 2004 per search snippets. Was 1. FC Union Berlin's top scorer in the 2025/26 Bundesliga season (33 apps, 5 goals, 1 assist). Sold to EFL Championship club Hull City for a reported EUR 17m fee on 31 Aug 2026, signing through 30 June 2031. Note one source headline mischaracterises Hull City as 'Premier League' - Hull City play in the EFL Championship, which is used here as the correct current_club_league. UPDATE 2026-12-07: the preceding sentence is wrong - Hull City won the 2025/26 Championship play-off and play in the 2026/27 Premier League (bundesliga.com headline was correct; wearehullcity.co.uk match report). current_club_league corrected to Premier League."
+    "notes": "DOB 8 Nov 2004 per search snippets. Was 1. FC Union Berlin's top scorer in the 2025/26 Bundesliga season (33 apps, 5 goals, 1 assist). Sold to EFL Championship club Hull City for a reported EUR 17m fee on 31 Aug 2026, signing through 30 June 2031. Note one source headline mischaracterises Hull City as 'Premier League' - Hull City play in the EFL Championship, which is used here as the correct current_club_league. UPDATE 2026-12-07: the preceding sentence is wrong - Hull City won the 2025/26 Championship play-off and play in the 2026/27 Premier League (bundesliga.com headline was correct; wearehullcity.co.uk match report). current_club_league corrected to Premier League. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set starts, minutes. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

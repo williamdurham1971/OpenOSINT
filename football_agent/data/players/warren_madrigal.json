@@ -3,15 +3,17 @@
   "name": "Warren Madrigal",
   "age": 22,
   "date_of_birth": "2004-07-24",
-  "nationality": ["CRC"],
+  "nationality": [
+    "CRC"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Nashville SC",
   "current_club_league": "MLS",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["forward", "Deportivo Saprissa academy product (5 years)", "signed by Nashville SC through the 2028-29 MLS season with a 2029-30 option", "Costa Rica national team regular (6 goals in 26 caps)"],
+    "tags": [
+      "forward",
+      "Deportivo Saprissa academy product (5 years)",
+      "signed by Nashville SC through the 2028-29 MLS season with a 2029-30 option",
+      "Costa Rica national team regular (6 goals in 26 caps)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Warren_Madrigal",
     "https://ticotimes.net/2026/01/01/costa-ricas-warren-madrigal-joins-nashville-sc-in-major-league-soccer-move",
-    "https://www.nashvillesc.com/news/nashville-sc-signs-forward-warren-madrigal-from-costa-rica"
+    "https://www.nashvillesc.com/news/nashville-sc-signs-forward-warren-madrigal-from-costa-rica",
+    "https://www.transfermarkt.co.uk/warren-madrigal/profil/spieler/799682",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 24 July 2004 per fotmob/ESPN. Came through Deportivo Saprissa's academy (5 years) before Nashville SC signed him (announced 1 Jan 2026) through the 2028-29 MLS season with a 2029-30 club option. 2025/26 MLS stats: 836 minutes, 5 goals, 2 assists per fotmob. Costa Rica senior international with 6 goals in 26 caps. Apps/starts totals not found, left null."
+    "notes": "DOB 24 July 2004 per fotmob/ESPN. Came through Deportivo Saprissa's academy (5 years) before Nashville SC signed him (announced 1 Jan 2026) through the 2028-29 MLS season with a 2029-30 club option. 2025/26 MLS stats: 836 minutes, 5 goals, 2 assists per fotmob. Costa Rica senior international with 6 goals in 26 caps. Apps/starts totals not found, left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

@@ -87,10 +87,10 @@ Budget: €n/am · wage ceiling €n/am net
 - **Victor Froholdt** — 82.2/100 (strong match, confidence medium)
   - Victor Froholdt → Benfica at CM: strong match (82.2/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
   - ⚠ Current club publicly not selling.
+- **Serginho** — 80.2/100 (strong match, confidence medium)
+  - Serginho → Benfica at CM: strong match (80.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Adrián Bernabé** — 79.5/100 (strong match, confidence medium)
   - Adrián Bernabé → Benfica at CM: strong match (79.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Serginho** — 78.4/100 (strong match, confidence medium)
-  - Serginho → Benfica at CM: strong match (78.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

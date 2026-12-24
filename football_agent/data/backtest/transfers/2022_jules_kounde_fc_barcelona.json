@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 60.0,
+    "market_value_date": "2022-06-03"
   },
   "destination_context": {
     "coach": "Xavi Hernández",
@@ -47,7 +49,7 @@
       "season": "2022/23",
       "league_apps": 29,
       "league_starts": 28,
-      "league_minutes": null,
+      "league_minutes": 2428,
       "goals": 1,
       "assists": 3
     },
@@ -60,11 +62,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Jules_Kound%C3%A9",
     "https://www.vavel.com/en/data/jules-kounde/stats/",
-    "https://foxsports.com/soccer/barcelona-team?p=38"
+    "https://foxsports.com/soccer/barcelona-team?p=38",
+    "https://www.transfermarkt.co.uk/jules-kounde/profil/spieler/411975",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Season-1 verified by two sources. Pre-transfer Sevilla La Liga line from VAVEL table (season label inferred as 2021/22 - medium). Fee EUR 50m base widely reported but NOT confirmed in search snippets."
+    "notes": "Season-1 verified by two sources. Pre-transfer Sevilla La Liga line from VAVEL table (season label inferred as 2021/22 - medium). Fee EUR 50m base widely reported but NOT confirmed in search snippets. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

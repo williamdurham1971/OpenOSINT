@@ -104,8 +104,8 @@ Budget: €2m · wage ceiling €n/am net
   - ⚠ Current club publicly not selling.
 - **Kwasi Sibo** — 78.1/100 (strong match, confidence medium)
   - Kwasi Sibo → Konyaspor at DM: strong match (78.1/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Jack Milne** — 76.3/100 (good match, confidence medium)
-  - Jack Milne → Konyaspor at DM: good match (76.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Grzegorz Tomasiewicz** — 76.6/100 (good match, confidence medium)
+  - Grzegorz Tomasiewicz → Konyaspor at DM: good match (76.6/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### LW — medium priority
 Profile: two wingers requested  
@@ -116,21 +116,21 @@ Budget: €2m · wage ceiling €n/am net
   - Đorđe Ivanović → Konyaspor at LW: good match (72.5/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
 - **Alassane Gueye** — 72.0/100 (good match, confidence medium)
   - Alassane Gueye → Konyaspor at LW: good match (72.0/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Bilal Ould-Chikh** — 70.2/100 (good match, confidence medium)
-  - Bilal Ould-Chikh → Konyaspor at LW: good match (70.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Lorenzo Biliboc** — 70.4/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Konyaspor at LW: good match (70.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### LB — low priority
 Profile: left-back  
 Why: Requested by Palut in July 2026; Masuaku since added.  
 Budget: €1m · wage ceiling €n/am net
 
+- **Ignacio Galván** — 64.2/100 (possible, confidence medium)
+  - Ignacio Galván → Konyaspor at LB: possible (64.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Stefan Petrović** — 62.1/100 (possible, confidence medium)
   - Stefan Petrović → Konyaspor at LB: possible (62.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
   - ⚠ Current club publicly not selling.
-- **Umut Erdem** — 61.8/100 (possible, confidence medium)
-  - Umut Erdem → Konyaspor at LB: possible (61.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-- **Oleksandr Zinchenko** — 61.6/100 (possible, confidence medium)
-  - Oleksandr Zinchenko → Konyaspor at LB: possible (61.6/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **David Čolina** — 62.0/100 (possible, confidence medium)
+  - David Čolina → Konyaspor at LB: possible (62.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

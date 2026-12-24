@@ -3,15 +3,17 @@
   "name": "Darío Osorio",
   "age": 22,
   "date_of_birth": "2004-01-24",
-  "nationality": ["CHI"],
+  "nationality": [
+    "CHI"
+  ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 184,
   "current_club": "Crystal Palace",
   "current_club_league": "Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["right winger", "Chile international (22 caps, 2 goals)", "121 apps, 25 goals, 18 assists across 2023-2026 spell at FC Midtjylland", "joined Crystal Palace on a season-long loan with option to buy in 2026", "was tracked by Arsenal, Liverpool and Everton before the Palace move"],
+    "tags": [
+      "right winger",
+      "Chile international (22 caps, 2 goals)",
+      "121 apps, 25 goals, 18 assists across 2023-2026 spell at FC Midtjylland",
+      "joined Crystal Palace on a season-long loan with option to buy in 2026",
+      "was tracked by Arsenal, Liverpool and Everton before the Palace move"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +70,13 @@
   "sources": [
     "https://sports.yahoo.com/articles/crystal-palace-add-chile-international-001500497.html",
     "https://www.cpfc.co.uk/news/announcement/dario-osorio-joins-crystal-palace/",
-    "https://www.fotmob.com/en-GB/players/1329007/dario-osorio"
+    "https://www.fotmob.com/en-GB/players/1329007/dario-osorio",
+    "https://www.transfermarkt.co.uk/dario-osorio/profil/spieler/881116",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Dario Esteban Osorio Osorio, born 24 Jan 2004 in Hijuelas, Chile, per fotmob/CPFC.co.uk. Rose through Universidad de Chile academy, transferred to FC Midtjylland (31 Aug 2023, ~EUR 5m, contract to 2028); 121 apps/25 goals/18 assists across that spell. Joined Crystal Palace in 2026 on a season-long loan with an option to buy (per Yahoo Sports/CPFC.co.uk); current_club/league set to Crystal Palace/Premier League accordingly, with availability 'loan possible' reflecting the loan structure. 2025/26 stats (11 apps, 2G/3A) are his final Midtjylland Superliga form before the move; Premier League/Palace stats not yet available at as_of date."
+    "notes": "Full name Dario Esteban Osorio Osorio, born 24 Jan 2004 in Hijuelas, Chile, per fotmob/CPFC.co.uk. Rose through Universidad de Chile academy, transferred to FC Midtjylland (31 Aug 2023, ~EUR 5m, contract to 2028); 121 apps/25 goals/18 assists across that spell. Joined Crystal Palace in 2026 on a season-long loan with an option to buy (per Yahoo Sports/CPFC.co.uk); current_club/league set to Crystal Palace/Premier League accordingly, with availability 'loan possible' reflecting the loan structure. 2025/26 stats (11 apps, 2G/3A) are his final Midtjylland Superliga form before the move; Premier League/Palace stats not yet available at as_of date. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-25)."
   }
 }

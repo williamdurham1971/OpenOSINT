@@ -2,7 +2,7 @@
   "player_id": "joao_rego",
   "name": "João Rego",
   "age": 20,
-  "date_of_birth": null,
+  "date_of_birth": "2005-06-20",
   "nationality": [
     "POR"
   ],
@@ -11,12 +11,12 @@
     "RW",
     "ST"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "SL Benfica",
   "current_club_league": "Liga Portugal",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 100,
@@ -25,10 +25,10 @@
   "stats_2025_26": {
     "competition": "Liga Portugal",
     "apps": 8,
-    "starts": null,
-    "minutes": null,
+    "starts": 0,
+    "minutes": 59,
     "goals": 1,
-    "assists": null,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -68,11 +68,13 @@
     "https://onefootball.com/en/news/benfica-confirm-joao-rego-contract-renewal-until-2030-42480500",
     "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/benfica-blinda-joao-rego-saiba-qual-e-a-clausula-de-rescisao-do-avancado",
     "https://www.slbenfica.pt/en-us/futebol/plantel-principal/rego-joao",
-    "https://www.fotmob.com/players/1418747/joao-rego"
+    "https://www.fotmob.com/players/1418747/joao-rego",
+    "https://www.transfermarkt.co.uk/joao-rego/profil/spieler/931415",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Renewed to 2029/30 in Feb 2026 with EUR 100m release clause (OneFootball/Record). 2025/26 Liga Portugal: 8 apps, 1 goal (Flashscore/FotMob snippet); another snippet credits 1 assist - not entered. DOB not retrieved. Fee is researcher's estimate for a fringe player (clause is not a realistic price). Age 20 per search snippet."
+    "notes": "Renewed to 2029/30 in Feb 2026 with EUR 100m release clause (OneFootball/Record). 2025/26 Liga Portugal: 8 apps, 1 goal (Flashscore/FotMob snippet); another snippet credits 1 assist - not entered. DOB not retrieved. Fee is researcher's estimate for a fringe player (clause is not a realistic price). Age 20 per search snippet. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): 2025/26 Liga Portugal totals summed from per-match rows set starts, minutes, assists. Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

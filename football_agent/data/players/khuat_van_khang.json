@@ -3,11 +3,16 @@
   "name": "Khuat Van Khang",
   "age": 23,
   "date_of_birth": "2003-05-11",
-  "nationality": ["VIE"],
+  "nationality": [
+    "VIE"
+  ],
   "position": "AM",
-  "secondary_positions": ["LW", "RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW",
+    "RW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 172,
   "current_club": "Viettel (The Cong-Viettel)",
   "current_club_league": "V.League 1",
   "contract_until": null,
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["vi"],
+    "languages": [
+      "vi"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Khu%E1%BA%A5t_V%C4%83n_Khang",
     "https://www.espn.com/soccer/player/_/id/355193/khuat-van-khang",
-    "https://www.fotmob.com/players/1478892/van-khang-khuat"
+    "https://www.fotmob.com/players/1478892/van-khang-khuat",
+    "https://www.transfermarkt.co.uk/van-khang-khuat/profil/spieler/879321",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 11 May 2003 in Phuc Tho, Hanoi. Signed with Viettel's academy in 2013, made his V.League 1 professional debut in October 2022. Represented Vietnam at U15/U16/U20/U23 and senior level; won gold at the Bangkok 2025 SEA Games and third place at the Saudi Arabia 2026 AFC U-23 Asian Cup. 3 league goals credited to a 'Van Khang Khuat' in an earlier Muangthong-search context snippet on Viettel's current scoring list, matched here to this player given the distinctive name -> goals=3 for 2025/26, other stat fields not found -> null. No contract length, market value, height or foot data found -> null."
+    "notes": "Born 11 May 2003 in Phuc Tho, Hanoi. Signed with Viettel's academy in 2013, made his V.League 1 professional debut in October 2022. Represented Vietnam at U15/U16/U20/U23 and senior level; won gold at the Bangkok 2025 SEA Games and third place at the Saudi Arabia 2026 AFC U-23 Asian Cup. 3 league goals credited to a 'Van Khang Khuat' in an earlier Muangthong-search context snippet on Viettel's current scoring list, matched here to this player given the distinctive name -> goals=3 for 2025/26, other stat fields not found -> null. No contract length, market value, height or foot data found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

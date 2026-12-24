@@ -3,15 +3,17 @@
   "name": "Jesús Orozco Chiquete",
   "age": 24,
   "date_of_birth": "2002-02-19",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 188,
   "current_club": "Cruz Azul",
   "current_club_league": "Liga MX",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 5.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Jes%C3%BAs_Orozco_(Mexican_footballer)",
     "https://www.fotmob.com/players/1249286/jesus-orozco",
     "https://www.365scores.com/en-us/football/player/jesus-orozco-99927",
-    "https://fbref.com/en/players/39af4ba6/Jesus-Orozco"
+    "https://fbref.com/en/players/39af4ba6/Jesus-Orozco",
+    "https://www.transfermarkt.co.uk/jesus-orozco-chiquete/profil/spieler/915155",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, Mexico NT honors, and Jan 2025 Cruz Azul transfer terms (swap with Luis Romo plus USD 4.5m) confirmed via Wikipedia. Contract expiry 30 June 2026 per fotmob/365Scores, entered as contract_until 2026 - notable since this makes him a near free agent. 2026/27 season Liga MX stats shown are partial (270 minutes, 0g/0a) per fotmob snippet; full apps/starts not found -> null."
+    "notes": "DOB, Mexico NT honors, and Jan 2025 Cruz Azul transfer terms (swap with Luis Romo plus USD 4.5m) confirmed via Wikipedia. Contract expiry 30 June 2026 per fotmob/365Scores, entered as contract_until 2026 - notable since this makes him a near free agent. 2026/27 season Liga MX stats shown are partial (270 minutes, 0g/0a) per fotmob snippet; full apps/starts not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

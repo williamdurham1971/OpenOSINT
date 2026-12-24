@@ -80,36 +80,34 @@ Budget: €25m · wage ceiling €n/am net
 
 - **Andre Brooks** — 85.7/100 (strong match, confidence medium)
   - Andre Brooks → Fulham at RW: strong match (85.7/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Oswin Appollis** — 85.2/100 (strong match, confidence medium)
-  - Oswin Appollis → Fulham at RW: strong match (85.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Diego Luna** — 84.0/100 (strong match, confidence medium)
   - Diego Luna → Fulham at RW: strong match (84.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Oswin Appollis** — 82.8/100 (strong match, confidence medium)
+  - Oswin Appollis → Fulham at RW: strong match (82.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: left-footed starter, 23-27  
 Why: Diop sold to Ipswich; Andersen (30) has a knee injury.  
 Budget: €20m · wage ceiling €n/am net
 
-- **Liam Scales** — 80.4/100 (strong match, confidence medium)
-  - Liam Scales → Fulham at CB: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Jack Milne** — 80.2/100 (strong match, confidence medium)
-  - Jack Milne → Fulham at CB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Jayden Oosterwolde** — 77.0/100 (good match, confidence medium)
-  - Jayden Oosterwolde → Fulham at CB: good match (77.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
-  - ⚠ Documented discipline record (see mental_profile.notes).
-  - ⚠ Current club publicly not selling.
+- **Liam Scales** — 81.4/100 (strong match, confidence medium)
+  - Liam Scales → Fulham at CB: strong match (81.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Sean Zawadzki** — 78.5/100 (strong match, confidence medium)
+  - Sean Zawadzki → Fulham at CB: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Jack Milne** — 77.8/100 (good match, confidence medium)
+  - Jack Milne → Fulham at CB: good match (77.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### GK — medium priority
 Profile: successor/No.2, 24-30  
 Why: Benda left, Lecomte out for the season (Achilles), Leno 34.  
 Budget: €8m · wage ceiling €n/am net
 
+- **Yahia Fofana** — 73.9/100 (good match, confidence medium)
+  - Yahia Fofana → Fulham at GK: good match (73.9/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (45).
 - **Alex Paulsen** — 73.5/100 (good match, confidence medium)
   - Alex Paulsen → Fulham at GK: good match (73.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 - **Patrick Schulte** — 72.8/100 (good match, confidence medium)
   - Patrick Schulte → Fulham at GK: good match (72.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **El Mehdi Al Harrar** — 71.8/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Fulham at GK: good match (71.8/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### AM — low priority
 Profile: creative 10, 21-26  
@@ -120,8 +118,8 @@ Budget: €15m · wage ceiling €n/am net
   - Diego Luna → Fulham at AM: good match (74.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 - **Andre Brooks** — 73.5/100 (good match, confidence medium)
   - Andre Brooks → Fulham at AM: good match (73.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (35).
-- **Bo Åsulv Hegland** — 72.3/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Fulham at AM: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (47).
+- **Kristian Hlynsson** — 73.2/100 (good match, confidence medium)
+  - Kristian Hlynsson → Fulham at AM: good match (73.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 
 ## Sources
 

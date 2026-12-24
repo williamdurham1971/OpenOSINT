@@ -3,11 +3,13 @@
   "name": "Fabrizio Peralta",
   "age": 23,
   "date_of_birth": "2002-08-02",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "Cerro Porteño",
   "current_club_league": "División Profesional Paraguay (Copa de Primera)",
   "contract_until": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [
       "Told local media (ABC Color/OneFootball, 2025) that he chose to return to Cerro Porteño despite having other offers, citing his attachment to the club."
@@ -69,11 +73,13 @@
     "https://www.abc.com.py/deportes/futbol/cerro-porteno/2025/06/26/fabrizio-peralta-el-primero-en-ser-oficializado/",
     "https://onefootball.com/en/news/fabrizio-peralta-conto-por-que-eligio-a-cerro-porteno-pese-a-tener-otras-ofertas-41289575",
     "https://www.espn.com.ar/futbol/jugador/_/id/297321/fabrizio-peralta",
-    "https://www.cerro.com.py/jugadores/fabrizio-peralta"
+    "https://www.cerro.com.py/jugadores/fabrizio-peralta",
+    "https://www.transfermarkt.co.uk/fabrizio-peralta/profil/spieler/661270",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via ABC Color (Paraguay's leading sports daily, two separate 2025 articles on his return), OneFootball, ESPN Argentina and Cerro Porteño's own player page. Born 2 Aug 2002 in Asunción; midfielder; prior spells at Cruzeiro and Athletico Paranaense (Brazil) before returning home in June 2025. 2025/26 apps/goals/assists, height, preferred foot, contract terms and market value not found in search snippets -> null. This is the first Cerro Porteño / Paraguayan Primera entry successfully sourced in this research pass; the effective search technique was querying the player's own name (surfaced via a Wikipedia-linked squad reference) rather than generic 'joven promesa interés europeo' phrasing, which had previously returned only noise for Paraguay."
+    "notes": "Real, currently active player -- confirmed via ABC Color (Paraguay's leading sports daily, two separate 2025 articles on his return), OneFootball, ESPN Argentina and Cerro Porteño's own player page. Born 2 Aug 2002 in Asunción; midfielder; prior spells at Cruzeiro and Athletico Paranaense (Brazil) before returning home in June 2025. 2025/26 apps/goals/assists, height, preferred foot, contract terms and market value not found in search snippets -> null. This is the first Cerro Porteño / Paraguayan Primera entry successfully sourced in this research pass; the effective search technique was querying the player's own name (surfaced via a Wikipedia-linked squad reference) rather than generic 'joven promesa interés europeo' phrasing, which had previously returned only noise for Paraguay. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

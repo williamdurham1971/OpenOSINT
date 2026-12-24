@@ -26,7 +26,7 @@
     "competition": "Bundesliga",
     "apps": 26,
     "starts": 24,
-    "minutes": null,
+    "minutes": 2071,
     "goals": 8,
     "assists": 11,
     "injury_days_prev_2_seasons": null,
@@ -35,7 +35,9 @@
       "dribbler",
       "chance-creator"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 100.0,
+    "market_value_date": "2021-05-28"
   },
   "destination_context": {
     "coach": "Ole Gunnar Solskjaer",
@@ -50,9 +52,9 @@
       "season": "2021/22",
       "league_apps": 29,
       "league_starts": 20,
-      "league_minutes": null,
+      "league_minutes": 1901,
       "goals": 3,
-      "assists": null
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -64,11 +66,13 @@
     "https://www.bundesliga.com/en/bundesliga/news/how-does-jadon-sancho-get-his-goals-and-assists-borussia-dortmund-england-11981",
     "https://bundesliga.com/en/bundesliga/news/most-assists-2020-21-sane-sancho-kimmich-muller-lewandowski-12923",
     "https://www.sporting-heroes.net/football/manchester-united/jadon-sancho-14921/premier-league-appearances_a42280",
-    "https://en.wikipedia.org/wiki/Jadon_Sancho"
+    "https://en.wikipedia.org/wiki/Jadon_Sancho",
+    "https://www.transfermarkt.co.uk/jadon-sancho/profil/spieler/401173",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre-transfer Bundesliga 2020/21 26 apps(24 starts)/8G/11A verified. Season 1: 29 apps (9 as sub -> 20 starts)/3G verified; assists conflicting (3 in one table) so null. Missed 7 BL matches through injury in 2020/21 (days unsourced). age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre-transfer Bundesliga 2020/21 26 apps(24 starts)/8G/11A verified. Season 1: 29 apps (9 as sub -> 20 starts)/3G verified; assists conflicting (3 in one table) so null. Missed 7 BL matches through injury in 2020/21 (days unsourced). age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.assists, pre_transfer.minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

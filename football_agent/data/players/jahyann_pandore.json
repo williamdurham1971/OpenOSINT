@@ -3,11 +3,15 @@
   "name": "Jahyann Pandore",
   "age": 18,
   "date_of_birth": "2007-11-25",
-  "nationality": ["FRA"],
+  "nationality": [
+    "FRA"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "FC Metz",
   "current_club_league": "Ligue 1",
   "contract_until": null,
@@ -19,11 +23,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Ligue 1",
-    "apps": 2,
-    "starts": null,
-    "minutes": null,
+    "apps": 4,
+    "starts": 0,
+    "minutes": 85,
     "goals": 1,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Jahyann_Pandore",
     "https://www.fotmob.com/players/1928651/jahyann-pandore",
-    "https://www.espn.com/soccer/player/_/id/420467/jahyann-pandore"
+    "https://www.espn.com/soccer/player/_/id/420467/jahyann-pandore",
+    "https://www.transfermarkt.co.uk/jahyann-pandore/profil/spieler/1306999",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "18-year-old French midfielder, made his Ligue 1 debut for FC Metz on 19 April 2026 and scored in his second appearance (4-4 draw vs Le Havre). Very early-career sample (2 apps, 1 goal recorded) so his standing as a first-team regular is not yet established -- flagged accordingly. Market value, contract and wages not publicly available -> null. Squarely in the pilot's 18-27 target age band; Metz is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "18-year-old French midfielder, made his Ligue 1 debut for FC Metz on 19 April 2026 and scored in his second appearance (4-4 draw vs Le Havre). Very early-career sample (2 apps, 1 goal recorded) so his standing as a first-team regular is not yet established -- flagged accordingly. Market value, contract and wages not publicly available -> null. Squarely in the pilot's 18-27 target age band; Metz is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 2}. Filled preferred_foot, height_cm."
   }
 }

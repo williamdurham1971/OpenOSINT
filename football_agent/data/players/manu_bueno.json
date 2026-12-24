@@ -3,15 +3,17 @@
   "name": "Manu Bueno",
   "age": 21,
   "date_of_birth": "2004-07-27",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": 178,
   "current_club": "Sevilla FC",
   "current_club_league": "La Liga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,9 +21,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": 78,
+    "apps": 8,
+    "starts": 2,
+    "minutes": 270,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
     "https://www.sofascore.com/football/player/bueno-manu/1142094",
     "https://www.espn.com/soccer/player/_/id/356228/manu-bueno",
     "https://www.fotmob.com/players/1428849/manu-bueno",
-    "https://www.comuniate.com/en/noticias/36979/sevilla-fc-fantasy-guide-202627-squad-likely-starting-xi-and-recommended-players"
+    "https://www.comuniate.com/en/noticias/36979/sevilla-fc-fantasy-guide-202627-squad-likely-starting-xi-and-recommended-players",
+    "https://www.transfermarkt.co.uk/manu-bueno/profil/spieler/766723",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, height, foot, and 2025/26 La Liga minutes (78, 0G/0A) from FotMob/Sofascore snippets. Career total cited as 15 appearances across 3 seasons at Sevilla with 1 goal, but per-season breakdown unclear -> apps/starts left null for 2025/26 specifically. Contract-until, market value not found."
+    "notes": "DOB, height, foot, and 2025/26 La Liga minutes (78, 0G/0A) from FotMob/Sofascore snippets. Career total cited as 15 appearances across 3 seasons at Sevilla with 1 goal, but per-season breakdown unclear -> apps/starts left null for 2025/26 specifically. Contract-until, market value not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"minutes\": 78}. Filled market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

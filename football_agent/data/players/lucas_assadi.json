@@ -3,15 +3,19 @@
   "name": "Lucas Assadi",
   "age": 22,
   "date_of_birth": "2004-01-08",
-  "nationality": ["CHI"],
+  "nationality": [
+    "CHI"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 172,
   "current_club": "Universidad de Chile",
   "current_club_league": "Chilean Primera División",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 6,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,9 +39,15 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["attacking midfielder/second striker", "full Chile youth pathway (U17-U23 and senior caps)", "previously productive creative player (8 goal contributions in an earlier campaign per separate season snippet)"],
+    "tags": [
+      "attacking midfielder/second striker",
+      "full Chile youth pathway (U17-U23 and senior caps)",
+      "previously productive creative player (8 goal contributions in an earlier campaign per separate season snippet)"
+    ],
     "best_system": [],
-    "weak_in": ["minimal 2026 minutes so far in available data - possible injury or rotation issue, unconfirmed"]
+    "weak_in": [
+      "minimal 2026 minutes so far in available data - possible injury or rotation issue, unconfirmed"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -48,18 +58,22 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
     "notes": null
   },
   "sources": [
-    "https://www.fotmob.com/players/1278686/lucas-assadi"
+    "https://www.fotmob.com/players/1278686/lucas-assadi",
+    "https://www.transfermarkt.co.uk/lucas-assadi/profil/spieler/718213",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very low sourced minutes (89) for the most recent season snippet found conflicts with his reputation as a key creative player (an earlier, undated snippet had him with 8 goal contributions) - reason for the discrepancy (injury, rotation, data lag) could not be verified, so both figures are reported transparently rather than reconciled. Contract and market value not found."
+    "notes": "Very low sourced minutes (89) for the most recent season snippet found conflicts with his reputation as a key creative player (an earlier, undated snippet had him with 8 goal contributions) - reason for the discrepancy (injury, rotation, data lag) could not be verified, so both figures are reported transparently rather than reconciled. Contract and market value not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-08)."
   }
 }

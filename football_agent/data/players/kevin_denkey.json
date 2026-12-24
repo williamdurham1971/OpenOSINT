@@ -3,15 +3,17 @@
   "name": "Kévin Denkey",
   "age": 25,
   "date_of_birth": "2000-11-30",
-  "nationality": ["TOG"],
+  "nationality": [
+    "TOG"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "FC Cincinnati",
   "current_club_league": "MLS",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": 15.3,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://fbref.com/en/players/0d3585b5/Kevin-Denkey",
     "https://www.aiscore.com/player-kevin-denkey/edq09i5yormfmqx",
     "https://www.fotmob.com/th/players/820477/kevin-denkey",
-    "https://www.sofascore.com/football/player/kevin-denkey/862470"
+    "https://www.sofascore.com/football/player/kevin-denkey/862470",
+    "https://www.transfermarkt.co.uk/kevin-denkey/profil/spieler/482072",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (30 Nov 2000) from FotMob/FBref. Transferred from Cercle Brugge to FC Cincinnati on 30 Jan 2025 for a reported EUR 15.3m fee (entered as estimated_fee_eur_m, reflecting the actual completed transfer), contract to 31 Dec 2028. Early-2026 MLS stats found (2 goals, 0 assists, 405 minutes) may reflect only a partial season slice per the snippet -> apps/starts left null pending fuller verification. Note: Cercle Brugge (his previous club) is a separate entity from Club Brugge, which IS one of the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory; Denkey played for Cercle Brugge, not Club Brugge, and has since transferred to MLS side FC Cincinnati, which is not a UCL club either way, so he is in scope. Market value and wage not found -> null."
+    "notes": "DOB (30 Nov 2000) from FotMob/FBref. Transferred from Cercle Brugge to FC Cincinnati on 30 Jan 2025 for a reported EUR 15.3m fee (entered as estimated_fee_eur_m, reflecting the actual completed transfer), contract to 31 Dec 2028. Early-2026 MLS stats found (2 goals, 0 assists, 405 minutes) may reflect only a partial season slice per the snippet -> apps/starts left null pending fuller verification. Note: Cercle Brugge (his previous club) is a separate entity from Club Brugge, which IS one of the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory; Denkey played for Cercle Brugge, not Club Brugge, and has since transferred to MLS side FC Cincinnati, which is not a UCL club either way, so he is in scope. Market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

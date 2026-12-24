@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Primeira Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 30,
+    "starts": 27,
+    "minutes": 2266,
+    "goals": 2,
+    "assists": 4,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 30.0,
+    "market_value_date": "2022-05-31"
   },
   "destination_context": {
     "coach": "Christophe Galtier",
@@ -43,9 +45,9 @@
   "outcome": {
     "season1": {
       "season": "2022/23",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 36,
+      "league_starts": 29,
+      "league_minutes": 2460,
       "goals": 2,
       "assists": 3
     },
@@ -58,11 +60,13 @@
   "sources": [
     "https://www.topmercato.com/308492-mercato-le-psg-roi-des-transferts-en-ligue-1/",
     "https://www.statmuse.com/fc/ask/vitinha-stats-with-psg",
-    "https://foot-africa.com/en/player/vitinha/"
+    "https://foot-africa.com/en/player/vitinha/",
+    "https://www.transfermarkt.co.uk/vitinha/profil/spieler/487469",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee 41.5 (Topmercato; another source 40). Season-1 Ligue 1 appearance count unresolved (22 per one aggregator vs. 36 all comps) -> null; 2G/3A appear in both. Pre-transfer Porto stats not retrieved. Coach Galtier from general knowledge. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 41.5 (Topmercato; another source 40). Season-1 Ligue 1 appearance count unresolved (22 per one aggregator vs. 36 all comps) -> null; 2G/3A appear in both. Pre-transfer Porto stats not retrieved. Coach Galtier from general knowledge. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_apps, season1.league_starts, season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

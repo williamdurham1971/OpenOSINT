@@ -3,15 +3,17 @@
   "name": "Martin Erlić",
   "age": 28,
   "date_of_birth": "1998-01-24",
-  "nationality": ["CRO"],
+  "nationality": [
+    "CRO"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 192,
   "current_club": "FC Midtjylland",
   "current_club_league": "Danish Superliga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": 6,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Croatia international (13 caps, 1 goal)", "part of Croatia's 2022 World Cup third-place squad (unused substitute)", "career at Sassuolo, Spezia and Bologna in Serie A", "signed by Midtjylland 4 Aug 2025 for a club-record EUR 5m plus EUR 1m in bonuses, 5-year deal"],
+    "tags": [
+      "Croatia international (13 caps, 1 goal)",
+      "part of Croatia's 2022 World Cup third-place squad (unused substitute)",
+      "career at Sassuolo, Spezia and Bologna in Serie A",
+      "signed by Midtjylland 4 Aug 2025 for a club-record EUR 5m plus EUR 1m in bonuses, 5-year deal"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["hr", "it"],
+    "languages": [
+      "hr",
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Martin_Erli%C4%87",
     "https://www.soccerway.com/news/soccer-superliga-fc-midtjylland-make-biggest-purchase-in-club-s-history-to-sign-croatian-international/ARTSD8Gc",
-    "https://www.espn.com/soccer/player/_/id/216579/martin-erlic"
+    "https://www.espn.com/soccer/player/_/id/216579/martin-erlic",
+    "https://www.transfermarkt.co.uk/martin-erlic/profil/spieler/357003",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, Serie A career and Croatia caps/2022 World Cup squad inclusion from Wikipedia. Transfer terms (club-record EUR 5m + EUR 1m bonuses, 5-year deal signed 4 Aug 2025 -> contract_until approximated as 2030) from a Soccerway club-record report. As a mid-2025 arrival, no clean 2025/26 Midtjylland per-match stats were found -> stats block reflects his final season at Bologna with values null. Market value, wage not found -> null."
+    "notes": "DOB, height, Serie A career and Croatia caps/2022 World Cup squad inclusion from Wikipedia. Transfer terms (club-record EUR 5m + EUR 1m bonuses, 5-year deal signed 4 Aug 2025 -> contract_until approximated as 2030) from a Soccerway club-record report. As a mid-2025 arrival, no clean 2025/26 Midtjylland per-match stats were found -> stats block reflects his final season at Bologna with values null. Market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-25)."
   }
 }

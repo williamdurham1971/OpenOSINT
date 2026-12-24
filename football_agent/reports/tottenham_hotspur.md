@@ -82,14 +82,13 @@ Profile: established Premier League No.1, 25-30
 Why: Media flagged that summer spending did not extend to a Vicario replacement; reliance on Kinsky with veteran Dubravka as backup (LiveScore/Hotspur HQ Everton preview).  
 Budget: €30m · wage ceiling €n/am net
 
-- **Noah Atubolu** — 75.0/100 (good match, confidence medium)
-  - Noah Atubolu → Tottenham at GK: good match (75.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Maduka Okoye** — 79.5/100 (strong match, confidence medium)
+  - Maduka Okoye → Tottenham at GK: strong match (79.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Noah Atubolu** — 77.3/100 (good match, confidence medium)
+  - Noah Atubolu → Tottenham at GK: good match (77.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Guglielmo Vicario** — 73.2/100 (good match, confidence medium)
-  - Guglielmo Vicario → Tottenham at GK: good match (73.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Mostafa Shobeir** — 72.7/100 (good match, confidence medium)
-  - Mostafa Shobeir → Tottenham at GK: good match (72.7/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Álex Remiro** — 77.2/100 (good match, confidence medium)
+  - Álex Remiro → Tottenham at GK: good match (77.2/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (53).
 
 ### DM — low priority
 Profile: defensive screen to complement Tonali/Fernandes  
@@ -98,10 +97,10 @@ Budget: €25m · wage ceiling €n/am net
 
 - **Nicolai Remberg** — 72.6/100 (good match, confidence medium)
   - Nicolai Remberg → Tottenham at DM: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Gjivai Zechiël** — 71.4/100 (good match, confidence medium)
+  - Gjivai Zechiël → Tottenham at DM: good match (71.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 - **Adrián Bernabé** — 71.3/100 (good match, confidence medium)
   - Adrián Bernabé → Tottenham at DM: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-- **Jack Milne** — 71.2/100 (good match, confidence medium)
-  - Jack Milne → Tottenham at DM: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
 
 ## Sources
 

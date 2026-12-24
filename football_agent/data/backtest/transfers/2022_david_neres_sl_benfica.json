@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 20.0,
+    "market_value_date": "2022-05-18"
   },
   "destination_context": {
     "coach": "Roger Schmidt",
@@ -60,11 +62,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/David_Neres",
     "https://fbref.com/en/squads/a77c513e/2022-2023/c32/Benfica-Stats-Primeira-Liga",
-    "https://www.statscrew.com/worldfootball/stats/t-SLBBE415/y-2022"
+    "https://www.statscrew.com/worldfootball/stats/t-SLBBE415/y-2022",
+    "https://www.transfermarkt.co.uk/david-neres/profil/spieler/469822",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR15.3m reported; Wikipedia notes net cost only EUR0.3m due to a Benfica-Shakhtar agreement. Pre-transfer stats not found (UPL suspended by war) -> null. Season-1 FBref and StatsCrew agree. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR15.3m reported; Wikipedia notes net cost only EUR0.3m due to a Benfica-Shakhtar agreement. Pre-transfer stats not found (UPL suspended by war) -> null. Season-1 FBref and StatsCrew agree. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -15,7 +15,7 @@
   "current_club": "Udinese",
   "current_club_league": "Serie A",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 23.0,
   "estimated_fee_eur_m": 20,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,9 +23,9 @@
   "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 32,
-    "starts": null,
-    "minutes": null,
+    "apps": 35,
+    "starts": 34,
+    "minutes": 2961,
     "goals": 3,
     "assists": 1,
     "xg": null,
@@ -73,11 +73,13 @@
     "https://one-versus-one.com/en/players/Oumar-Solet",
     "https://www.flashscore.in/player/solet-oumar/x0D9qCxE/",
     "https://ca.soccerway.com/player/solet-oumar/x0D9qCxE",
-    "https://www.soccerbase.com/players/player.sd?player_id=106673"
+    "https://www.soccerbase.com/players/player.sd?player_id=106673",
+    "https://www.transfermarkt.co.uk/oumar-solet/profil/spieler/463665",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2027 (Soccerway) - one year left. 2025/26 Serie A: 32 apps, 3 goals, 1 assist, 1 yellow. Market value EUR 19.9m cited (platform unclear) -> null. Joined Udinese as free agent Jan 2025. estimated_fee researcher's estimate given contract length."
+    "notes": "Contract to 30 Jun 2027 (Soccerway) - one year left. 2025/26 Serie A: 32 apps, 3 goals, 1 assist, 1 yellow. Market value EUR 19.9m cited (platform unclear) -> null. Joined Udinese as free agent Jan 2025. estimated_fee researcher's estimate given contract length. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"apps\": 32}. Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

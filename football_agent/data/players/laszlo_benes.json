@@ -3,11 +3,15 @@
   "name": "László Bénes",
   "age": 28,
   "date_of_birth": "1997-09-09",
-  "nationality": ["SVK"],
+  "nationality": [
+    "SVK"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 181,
   "current_club": "Kayserispor",
   "current_club_league": "Süper Lig",
   "contract_until": 2026,
@@ -17,19 +21,61 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "loan possible",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": 26, "starts": null, "minutes": null,
-                    "goals": 4, "assists": 2, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["left-footed central midfielder", "set-piece delivery", "Bundesliga pedigree"],
-                    "best_system": ["4-2-3-1", "4-3-3"], "weak_in": null},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 32,
+    "starts": 29,
+    "minutes": 2581,
+    "goals": 7,
+    "assists": 2,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "left-footed central midfielder",
+      "set-piece delivery",
+      "Bundesliga pedigree"
+    ],
+    "best_system": [
+      "4-2-3-1",
+      "4-3-3"
+    ],
+    "weak_in": null
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["sk", "de"], "family_situation": null, "public_statements": [],
-                "commercial_profile": "Slovakia senior international, ex-Borussia Mönchengladbach/Union Berlin",
-                "notes": "public record only"},
-  "sources": ["https://tr.soccerway.com/oyuncu/benes-laszlo/UsQXxleR"],
+  "off_pitch": {
+    "languages": [
+      "sk",
+      "de"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": "Slovakia senior international, ex-Borussia Mönchengladbach/Union Berlin",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://tr.soccerway.com/oyuncu/benes-laszlo/UsQXxleR",
+    "https://www.transfermarkt.co.uk/laszlo-benes/profil/spieler/243188",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "medium", "notes": "On loan from Union Berlin to Kayserispor through 30.06.2026 (contract_until reflects loan end, not a permanent deal). 2025/26 apps/goals/assists sourced (26 apps, 4 goals, 2 assists) — output well below his 2023/24 peak (13G/11A) at Gladbach."}
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "On loan from Union Berlin to Kayserispor through 30.06.2026 (contract_until reflects loan end, not a permanent deal). 2025/26 apps/goals/assists sourced (26 apps, 4 goals, 2 assists) — output well below his 2023/24 peak (13G/11A) at Gladbach. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals; replaced mid-season values {\"apps\": 26, \"goals\": 4}. Filled height_cm."
+  }
 }

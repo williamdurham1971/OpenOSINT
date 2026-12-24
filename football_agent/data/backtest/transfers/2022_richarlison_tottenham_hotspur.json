@@ -25,10 +25,10 @@
     "season": "2021/22",
     "competition": "Premier League",
     "apps": 30,
-    "starts": null,
-    "minutes": null,
+    "starts": 28,
+    "minutes": 2528,
     "goals": 10,
-    "assists": null,
+    "assists": 5,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -36,7 +36,9 @@
       "aerial",
       "versatile forward"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 48.0,
+    "market_value_date": "2022-06-15"
   },
   "destination_context": {
     "coach": "Antonio Conte",
@@ -51,7 +53,7 @@
       "season": "2022/23",
       "league_apps": 27,
       "league_starts": 12,
-      "league_minutes": null,
+      "league_minutes": 1006,
       "goals": 1,
       "assists": 3
     },
@@ -64,11 +66,13 @@
   "sources": [
     "https://www.sporting-heroes.net/football/tottenham-hotspur/richarlison-14446/premier-league-appearances_a43655/default.aspx",
     "https://www.sportskeeda.com/football/he-flop-season-gabby-agbonlahor-rips-tottenham-summer-signing-performances-pl",
-    "https://tottenhamhotspur.com/news/2024/february/players-to-have-scored-10-goals-for-us-in-a-premier-league-season"
+    "https://tottenhamhotspur.com/news/2024/february/players-to-have-scored-10-goals-for-us-in-a-premier-league-season",
+    "https://www.transfermarkt.co.uk/richarlison/profil/spieler/378710",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre Everton 2021/22 30 apps/10G (single source). Season-1 27 apps/12 starts/1G/3A verified. Fee ~GBP 50m initial (EUR ~58m) not re-verified. Formation 3-4-3 under Conte - general characterisation. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre Everton 2021/22 30 apps/10G (single source). Season-1 27 apps/12 starts/1G/3A verified. Fee ~GBP 50m initial (EUR ~58m) not re-verified. Formation 3-4-3 under Conte - general characterisation. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

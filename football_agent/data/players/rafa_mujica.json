@@ -3,11 +3,15 @@
   "name": "Rafa Mujica",
   "age": 27,
   "date_of_birth": "1998-10-29",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "ST",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "Al Sadd SC",
   "current_club_league": "Qatar Stars League",
   "contract_until": 2028,
@@ -55,7 +59,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": "Born in Las Palmas, Canary Islands, Spain.",
     "public_statements": [
       "Told Qatar Tribune his main objective was 'to score more goals.'",
@@ -71,11 +78,13 @@
     "https://en.wikipedia.org/wiki/Rafa_Mujica",
     "https://www.the-afc.com/en/more/transfers/news/al_sadd_sign_spanish_forward_rafa_mujica.html",
     "https://al-saddclub.com/al-sadd-sign-rafa-mujica-on-four-year-deal/",
-    "https://www.qatar-tribune.com/article/165271/sports/mujica-hat-trick-takes-al-sadd-to-the-top-of-league-standings"
+    "https://www.qatar-tribune.com/article/165271/sports/mujica-hat-trick-takes-al-sadd-to-the-top-of-league-standings",
+    "https://www.transfermarkt.co.uk/rafa-mujica/profil/spieler/361504",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "DOB, Barcelona academy background, Spain U19 caps, EUR 10m transfer fee and 4-year Al Sadd contract (from 1 July 2024, so through 2028) all confirmed via Wikipedia, AFC's own transfer news and Al Sadd's own site. Named QSL Top Goalscorer (25 April 2026) per Qatar Tribune, though the exact goal tally for that award was not given in the retrieved snippet -> stats_2025_26 numeric fields left null. Availability set to 'not for sale' given his status as a marquee, high-fee signing under a long contract. Market value, wage, height not found -> null."
+    "notes": "DOB, Barcelona academy background, Spain U19 caps, EUR 10m transfer fee and 4-year Al Sadd contract (from 1 July 2024, so through 2028) all confirmed via Wikipedia, AFC's own transfer news and Al Sadd's own site. Named QSL Top Goalscorer (25 April 2026) per Qatar Tribune, though the exact goal tally for that award was not given in the retrieved snippet -> stats_2025_26 numeric fields left null. Availability set to 'not for sale' given his status as a marquee, high-fee signing under a long contract. Market value, wage, height not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

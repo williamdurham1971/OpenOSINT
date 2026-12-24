@@ -3,15 +3,19 @@
   "name": "Lewis Orford",
   "age": 20,
   "date_of_birth": "2006-02-18",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "West Ham United",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 0.3,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://www.whufc.com/en/teams/mens-team/lewis-orford",
     "https://www.fotmob.com/en-GB/players/1331666/lewis-orford",
     "https://www.stevenagefc.com/news/2025/september/01/lewis-orford-joins-on-loan-from-west-ham-united/",
-    "https://readwestham.com/2026/08/01/back-where-it-belongs-lewis-orford-sends-west-ham-promotion-message/"
+    "https://readwestham.com/2026/08/01/back-where-it-belongs-lewis-orford-sends-west-ham-promotion-message/",
+    "https://www.transfermarkt.co.uk/lewis-orford/profil/spieler/845809",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB from FotMob snippet. Stats shown (1110 min, 3 goals, 2 assists) are from Premier League 2 (U21) football per the snippet, not senior first-team stats; he has one confirmed senior PL appearance (vs Crystal Palace, Jan 2025) with detail not broken out separately -> apps/starts left null. Contract-until, market value, height, foot not found."
+    "notes": "DOB from FotMob snippet. Stats shown (1110 min, 3 goals, 2 assists) are from Premier League 2 (U21) football per the snippet, not senior first-team stats; he has one confirmed senior PL appearance (vs Crystal Palace, Jan 2025) with detail not broken out separately -> apps/starts left null. Contract-until, market value, height, foot not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2025-12-17)."
   }
 }

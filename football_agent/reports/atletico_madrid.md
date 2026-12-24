@@ -90,20 +90,20 @@ Profile: athletic right-back who can defend 1v1 and overlap, 21-26, EU passport 
 Why: Molina sold to Roma; Pubill is the only specialist, Llorente is a converted midfielder  
 Budget: €20m · wage ceiling €3m net
 
-- **Arnau Martínez** — 73.6/100 (good match, confidence medium)
-  - Arnau Martínez → Atlético at RB: good match (73.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Fikayo Tomori** — 72.9/100 (good match, confidence medium)
-  - Fikayo Tomori → Atlético at RB: good match (72.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-- **Rodrigo Pinheiro** — 71.0/100 (good match, confidence medium)
-  - Rodrigo Pinheiro → Atlético at RB: good match (71.0/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Arnau Martínez** — 81.8/100 (strong match, confidence medium)
+  - Arnau Martínez → Atlético at RB: strong match (81.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Rodrigo Pinheiro** — 79.7/100 (strong match, confidence medium)
+  - Rodrigo Pinheiro → Atlético at RB: strong match (79.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Mattia Zanotti** — 78.2/100 (strong match, confidence medium)
+  - Mattia Zanotti → Atlético at RB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### AM — medium priority
 Profile: creative No. 10 / second striker, 22-27, Spanish-speaking  
 Why: Griezmann (free) and Almada (EUR 10m) both left; Lee Kang-in is the only new creator  
 Budget: €30m · wage ceiling €5m net
 
-- **Toni Fruk** — 77.7/100 (good match, confidence medium)
-  - Toni Fruk → Atlético at AM: good match (77.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Toni Fruk** — 78.4/100 (strong match, confidence medium)
+  - Toni Fruk → Atlético at AM: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Ștefan Baiaram** — 77.2/100 (good match, confidence medium)
   - Ștefan Baiaram → Atlético at AM: good match (77.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Callum O'Hare** — 76.6/100 (good match, confidence medium)
@@ -114,26 +114,25 @@ Profile: left-footed centre-back, 22-26
 Why: Giménez loaned out, Lenglet's status unclear; Hancko is the only left-footed option behind Romero/Le Normand  
 Budget: €25m · wage ceiling €3m net
 
-- **Jack Milne** — 73.6/100 (good match, confidence medium)
-  - Jack Milne → Atlético at CB: good match (73.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
-- **Liam Scales** — 71.3/100 (good match, confidence medium)
-  - Liam Scales → Atlético at CB: good match (71.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (42).
-- **Maxime Estève** — 71.2/100 (good match, confidence medium)
-  - Maxime Estève → Atlético at CB: good match (71.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
+- **Sean Zawadzki** — 74.2/100 (good match, confidence medium)
+  - Sean Zawadzki → Atlético at CB: good match (74.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+- **Oumar Solet** — 73.7/100 (good match, confidence medium)
+  - Oumar Solet → Atlético at CB: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (41).
+- **Liam Scales** — 72.3/100 (good match, confidence medium)
+  - Liam Scales → Atlético at CB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (47).
 
 ### GK — low priority
 Profile: long-term successor to Oblak (33), 22-26  
 Why: Oblak and Musso are both over 30; Moldovan loaned out  
 Budget: €15m · wage ceiling €2m net
 
+- **Yahia Fofana** — 71.4/100 (good match, confidence medium)
+  - Yahia Fofana → Atlético at GK: good match (71.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+- **Yehvann Diouf** — 71.0/100 (good match, confidence medium)
+  - Yehvann Diouf → Atlético at GK: good match (71.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+  - ⚠ Current club publicly not selling.
 - **El Mehdi Al Harrar** — 69.4/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Atlético at GK: good match (69.4/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
-- **Hamza Alaa** — 66.9/100 (good match, confidence medium)
-  - Hamza Alaa → Atlético at GK: good match (66.9/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (50).
-  - ⚠ Current club publicly not selling.
-- **Kauê** — 64.8/100 (possible, confidence medium)
-  - Kauê → Atlético at GK: possible (64.8/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
 
 ## Sources
 

@@ -12,23 +12,23 @@
     "CM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Sevilla FC",
   "current_club_league": "La Liga",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 35,
   "agent_status": "represented",
   "availability": "for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "La Liga",
+    "apps": 34,
+    "starts": 31,
+    "minutes": 2693,
+    "goals": 1,
+    "assists": 3,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -77,11 +77,13 @@
     "https://www.fichajes.net/noticias/oferta-30m-lucien-agoume-20260817.html",
     "https://www.givemesport.com/man-utd-offered-lucien-agoume-transfer-sevilla-deadline/",
     "https://thepeoplesperson.com/2026/02/26/lucien-agoume-united-chief-vivells-plans-for-sevilla-midfielder-emerge-307076/",
-    "https://www.footballtransfers.com/en/players/lucien-agoume"
+    "https://www.footballtransfers.com/en/players/lucien-agoume",
+    "https://www.transfermarkt.co.uk/lucien-agoume/profil/spieler/569384",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to Jun 2028 and EUR 35m release clause per GiveMeSport (Jun 2026); Sevilla reportedly offered him to Man United for ~GBP 20m, and received a EUR 25m+5m Saudi offer in Aug 2026 that the player declined -> availability 'for sale'. Market value: only footballtransfers ETV (EUR 9.5-11.6m) seen, Transfermarkt not seen -> null. 2025/26 stats not retrieved. estimated_fee is researcher's estimate."
+    "notes": "Contract to Jun 2028 and EUR 35m release clause per GiveMeSport (Jun 2026); Sevilla reportedly offered him to Man United for ~GBP 20m, and received a EUR 25m+5m Saudi offer in Aug 2026 that the player declined -> availability 'for sale'. Market value: only footballtransfers ETV (EUR 9.5-11.6m) seen, Transfermarkt not seen -> null. 2025/26 stats not retrieved. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

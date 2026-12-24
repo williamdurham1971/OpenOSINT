@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Primeira Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 28,
+    "starts": 25,
+    "minutes": 2279,
+    "goals": 1,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 4.0,
+    "market_value_date": "2022-05-31"
   },
   "destination_context": {
     "coach": "Rúben Amorim",
@@ -61,11 +63,13 @@
     "https://www.sporting.pt/en/news/football/main-team/2022-07-03/morita-joins-sporting-cp",
     "https://footballtransfers.com/en/players/hidemasa-morita",
     "https://fbref.com/pt/equipes/13dc44fd/2022-2023/c32/Sporting-CP-Estatisticas-Primeira-Liga",
-    "https://www.statscrew.com/worldfootball/stats/t-SPOCP592/y-2022"
+    "https://www.statscrew.com/worldfootball/stats/t-SPOCP592/y-2022",
+    "https://www.transfermarkt.co.uk/hidemasa-morita/profil/spieler/524315",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR3.5m (Soccerway/FootballTransfers); contract to 2026, EUR45m clause (Sporting). Pre Santa Clara 2021/22 stats not found -> null. replacing_player Palhinha (sold to Fulham Jul 2022) general record, unsourced here. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR3.5m (Soccerway/FootballTransfers); contract to 2026, EUR45m clause (Sporting). Pre Santa Clara 2021/22 stats not found -> null. replacing_player Palhinha (sold to Fulham Jul 2022) general record, unsourced here. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

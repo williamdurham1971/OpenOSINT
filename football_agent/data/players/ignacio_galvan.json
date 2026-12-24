@@ -3,15 +3,17 @@
   "name": "Ignacio Galván",
   "age": 23,
   "date_of_birth": "2002-09-06",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "LB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 181,
   "current_club": "Atlético Tucumán",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.275,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Ignacio_Galv%C3%A1n",
     "https://www.espn.com.ar/futbol/jugador/_/id/313958/ignacio-galvan",
     "https://www.racingdealma.com.ar/galvan-racing-en-mercado-de-pases/",
-    "https://www.zerozero.com.ar/jugador/ignacio-galvan/853595"
+    "https://www.zerozero.com.ar/jugador/ignacio-galvan/853595",
+    "https://www.transfermarkt.co.uk/ignacio-galvan/profil/spieler/863140",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Wikipedia, ESPN Argentina, Racing de Alma (Racing Club fan/news site tracking his transfer status) and zerozero.es. Born 6 Sep 2002. Racing Club academy graduate (joined at 12) and 2024 Copa Sudamericana winner; currently out on loan at Atlético Tucumán from Racing Club, per a 2026 transfer-market piece noting he 'volverá a Racing' (will return to Racing) at the end of the loan. Entered under current_club = Atlético Tucumán (his active club), with Racing Club ownership/history documented -- helps cover both Racing Club's pipeline and the previously-uncovered Atlético Tucumán. Current-season stats, height, preferred foot, contract and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via Wikipedia, ESPN Argentina, Racing de Alma (Racing Club fan/news site tracking his transfer status) and zerozero.es. Born 6 Sep 2002. Racing Club academy graduate (joined at 12) and 2024 Copa Sudamericana winner; currently out on loan at Atlético Tucumán from Racing Club, per a 2026 transfer-market piece noting he 'volverá a Racing' (will return to Racing) at the end of the loan. Entered under current_club = Atlético Tucumán (his active club), with Racing Club ownership/history documented -- helps cover both Racing Club's pipeline and the previously-uncovered Atlético Tucumán. Current-season stats, height, preferred foot, contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-22)."
   }
 }

@@ -3,11 +3,14 @@
   "name": "Fábio Abreu",
   "age": 33,
   "date_of_birth": "1993-01-29",
-  "nationality": ["POR", "AGO"],
+  "nationality": [
+    "POR",
+    "AGO"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 184,
   "current_club": "Beijing Guoan",
   "current_club_league": "Chinese Super League",
   "contract_until": null,
@@ -35,7 +38,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["born in Lisbon of Angolan descent", "career through Portuguese lower/mid tiers (Maritimo B, Penafiel, Moreirense) before Saudi/UAE spells (Al Batin, Khor Fakkan)", "led the entire Chinese Super League scoring charts in the 2025 season (24 goals, 6 assists in 29 matches)", "at Beijing Guoan since 2023"],
+    "tags": [
+      "born in Lisbon of Angolan descent",
+      "career through Portuguese lower/mid tiers (Maritimo B, Penafiel, Moreirense) before Saudi/UAE spells (Al Batin, Khor Fakkan)",
+      "led the entire Chinese Super League scoring charts in the 2025 season (24 goals, 6 assists in 29 matches)",
+      "at Beijing Guoan since 2023"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": "Born in Lisbon, Portugal, of Angolan descent.",
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/F%C3%A1bio_Abreu",
     "https://www.espn.com/soccer/player/_/id/208131/fabio-abreu",
-    "https://us.soccerway.com/player/abreu-fabio/vgu34XPq/"
+    "https://us.soccerway.com/player/abreu-fabio/vgu34XPq/",
+    "https://www.transfermarkt.co.uk/fabio-abreu/profil/spieler/292398",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, career path and 2025 CSL scoring-charts leadership (24 goals, 6 assists, 29 apps as of Nov 2025) from Wikipedia snippet, corroborated by an ESPN bio listing him at Beijing Guoan. That scoring tally is explicitly for the 2025 calendar/CSL season rather than a 2025/26 cross-year season, but entered under stats_2025_26 per the schema's field naming - flagged for clarity. Market value, wage, contract length not found -> null."
+    "notes": "DOB, career path and 2025 CSL scoring-charts leadership (24 goals, 6 assists, 29 apps as of Nov 2025) from Wikipedia snippet, corroborated by an ESPN bio listing him at Beijing Guoan. That scoring tally is explicitly for the 2025 calendar/CSL season rather than a 2025/26 cross-year season, but entered under stats_2025_26 per the schema's field naming - flagged for clarity. Market value, wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

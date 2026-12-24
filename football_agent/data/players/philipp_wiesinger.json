@@ -3,15 +3,19 @@
   "name": "Philipp Wiesinger",
   "age": 32,
   "date_of_birth": "1994-05-23",
-  "nationality": ["AUT"],
+  "nationality": [
+    "AUT"
+  ],
   "position": "CB",
-  "secondary_positions": ["RB"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "RB"
+  ],
+  "preferred_foot": "both",
   "height_cm": 181,
   "current_club": "Austria Wien",
   "current_club_league": "Austrian Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.45,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -41,7 +45,9 @@
       "Austria senior international since Nov 2020, scored on his debut vs Luxembourg"
     ],
     "best_system": [],
-    "weak_in": ["age 32, an experience/leadership profile rather than a growth target"]
+    "weak_in": [
+      "age 32, an experience/leadership profile rather than a growth target"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -52,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": "Born in Salzburg, Austria.",
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +71,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Philipp_Wiesinger",
-    "https://www.espn.com/soccer/player/_/id/258887/philipp-wiesinger"
+    "https://www.espn.com/soccer/player/_/id/258887/philipp-wiesinger",
+    "https://www.transfermarkt.co.uk/philipp-wiesinger/profil/spieler/159139",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, career path (USK Anif -> FC Liefering -> LASK 2016-2024 -> Austria Wien 2024) and Austria debut (11 Nov 2020 vs Luxembourg, scored) from Wikipedia/ESPN. He is a former LASK player now at Austria Wien, so does not fall under the 'current LASK first-teamer' exclusion. Age (32) is above the 18-27 target band; included as an experienced Austria-international leadership profile. 2025/26 individual stats not found in a verifiable snippet -> null. Contract, market value, wage not found -> null."
+    "notes": "DOB, height, career path (USK Anif -> FC Liefering -> LASK 2016-2024 -> Austria Wien 2024) and Austria debut (11 Nov 2020 vs Luxembourg, scored) from Wikipedia/ESPN. He is a former LASK player now at Austria Wien, so does not fall under the 'current LASK first-teamer' exclusion. Age (32) is above the 18-27 target band; included as an experienced Austria-international leadership profile. 2025/26 individual stats not found in a verifiable snippet -> null. Contract, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

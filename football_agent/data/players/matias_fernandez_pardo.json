@@ -12,12 +12,12 @@
     "RW",
     "ST"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Newcastle United",
   "current_club_league": "Premier League",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 35.0,
   "estimated_fee_eur_m": 65,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -80,11 +80,13 @@
     "https://www.espn.com/soccer/story/_/id/49793900/newcastle-sign-matias-fernandez-pardo-reported-51m-deal-lille",
     "https://en.wikipedia.org/wiki/Matias_Fernandez-Pardo",
     "https://thehardtackle.com/transfer-news/2026/08/30/lille-unwilling-to-sell-matias-fernandez-pardo-amid-premier-league-links/",
-    "https://www.sportsboom.co.uk/football/transfer-news/exclusive-matas-fernandez-pardo-ignites-a-60m-battle-between-arsenal-city-and-atletico"
+    "https://www.sportsboom.co.uk/football/transfer-news/exclusive-matas-fernandez-pardo-ignites-a-60m-battle-between-arsenal-city-and-atletico",
+    "https://www.transfermarkt.co.uk/matias-fernandez-pardo/profil/spieler/724129",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "IMPORTANT CORRECTION to the target brief: NOT at Lille. Newcastle United signed him from Lille on/around 31 Aug-1 Sep 2026 for GBP 51m (~EUR 59m), long-term contract to 2031, shirt No. 20 (Sky Sports / NUFC official / ESPN). DOB 3 Feb 2005 (Wikipedia snippet). 2025/26: 8 goals in 41 apps all competitions for Lille (Sky); assists/minutes/starts not retrieved -> null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 65 = researcher's estimate; realistically unavailable before 2028. Foot/height/wage null."
+    "notes": "IMPORTANT CORRECTION to the target brief: NOT at Lille. Newcastle United signed him from Lille on/around 31 Aug-1 Sep 2026 for GBP 51m (~EUR 59m), long-term contract to 2031, shirt No. 20 (Sky Sports / NUFC official / ESPN). DOB 3 Feb 2005 (Wikipedia snippet). 2025/26: 8 goals in 41 apps all competitions for Lille (Sky); assists/minutes/starts not retrieved -> null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 65 = researcher's estimate; realistically unavailable before 2028. Foot/height/wage null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

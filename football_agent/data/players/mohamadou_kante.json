@@ -3,15 +3,19 @@
   "name": "Mohamadou Kanté",
   "age": 21,
   "date_of_birth": "2005-09-20",
-  "nationality": ["FRA"],
+  "nationality": [
+    "FRA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 189,
   "current_club": "West Ham United",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2031,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "en"],
+    "languages": [
+      "fr",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://www.espn.com/soccer/player/_/id/368333/mohamadou-kante",
     "https://readwestham.com/squad/mohamadou-kante/",
     "https://www.premierleague.com/en/players/630699/mohamadou-kante/overview",
-    "https://eastlondontimes.co.uk/help-resources/mohamadou-kante-west-ham-debut-impact-midfield-promise/"
+    "https://eastlondontimes.co.uk/help-resources/mohamadou-kante-west-ham-debut-impact-midfield-promise/",
+    "https://www.transfermarkt.co.uk/mohamadou-kante/profil/spieler/1081995",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB (20 Sep 2005) from Premier League/ESPN profile snippets. 2025/26 stats (713 min, 3 goals, 1 assist) are from Premier League 2 (U21) football, per FotMob/statshub snippets, not senior PL football -> apps left null since the breakdown between U21 and first-team minutes was not verifiable. A search snippet also referenced a '3-0 Championship win over Derby County' first-team goal for Kante, which is inconsistent with West Ham playing in the Premier League in 2026/27; this claim could not be corroborated and is deliberately excluded from stats to avoid reporting an unverified/likely-erroneous figure. Contract length, market value, height and fee not found -> null."
+    "notes": "DOB (20 Sep 2005) from Premier League/ESPN profile snippets. 2025/26 stats (713 min, 3 goals, 1 assist) are from Premier League 2 (U21) football, per FotMob/statshub snippets, not senior PL football -> apps left null since the breakdown between U21 and first-team minutes was not verifiable. A search snippet also referenced a '3-0 Championship win over Derby County' first-team goal for Kante, which is inconsistent with West Ham playing in the Premier League in 2026/27; this claim could not be corroborated and is deliberately excluded from stats to avoid reporting an unverified/likely-erroneous figure. Contract length, market value, height and fee not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

@@ -3,11 +3,13 @@
   "name": "Colby Donovan",
   "age": 19,
   "date_of_birth": "2006-09-07",
-  "nationality": ["SCO"],
+  "nationality": [
+    "SCO"
+  ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 186,
   "current_club": "Celtic FC",
   "current_club_league": "Scottish Premiership",
   "contract_until": null,
@@ -42,7 +44,9 @@
       "16 total league apps for Celtic across two seasons, 14 of them in 2025-26"
     ],
     "best_system": [],
-    "weak_in": ["still a squad/rotation player rather than an established starter"]
+    "weak_in": [
+      "still a squad/rotation player rather than an established starter"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://www.fotmob.com/en-GB/players/1663615/colby-donovan",
     "https://www.footballtransfers.com/en/players/c-donovan",
     "https://www.celticfc.com/players/colby-donovan/",
-    "https://www.flashscore.com/player/donovan-colby/bcFkCYyD/"
+    "https://www.flashscore.com/player/donovan-colby/bcFkCYyD/",
+    "https://www.transfermarkt.co.uk/colby-donovan/profil/spieler/1208182",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, Scotland U21/U19 caps, and trophy history (Premiership 2024-25/2025-26, League Cup 2024-25) confirmed via fotmob/footballtransfers.com. Market value estimates ranged EUR 0.9-1.4m across sources (Transfermarkt equivalent cited as ~GBP 1.5m); higher figure entered. Goals/assists and minutes not found in snippets -> null. No mainstream Wikipedia page found."
+    "notes": "DOB, Scotland U21/U19 caps, and trophy history (Premiership 2024-25/2025-26, League Cup 2024-25) confirmed via fotmob/footballtransfers.com. Market value estimates ranged EUR 0.9-1.4m across sources (Transfermarkt equivalent cited as ~GBP 1.5m); higher figure entered. Goals/assists and minutes not found in snippets -> null. No mainstream Wikipedia page found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

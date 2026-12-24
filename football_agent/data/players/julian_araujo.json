@@ -2,16 +2,19 @@
   "player_id": "julian_araujo",
   "name": "Julián Araujo",
   "age": null,
-  "date_of_birth": null,
-  "nationality": ["MEX", "USA"],
+  "date_of_birth": "2001-08-13",
+  "nationality": [
+    "MEX",
+    "USA"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 176,
   "current_club": "AFC Bournemouth",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +38,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Mexico international right-back", "moved to Bournemouth from Barcelona on a five-year deal (Aug 2024)", "spent second half of 2025/26 on loan at Celtic (13 apps before quad injury)", "back at Bournemouth for 2026/27 but had left-thigh surgery in preseason"],
+    "tags": [
+      "Mexico international right-back",
+      "moved to Bournemouth from Barcelona on a five-year deal (Aug 2024)",
+      "spent second half of 2025/26 on loan at Celtic (13 apps before quad injury)",
+      "back at Bournemouth for 2026/27 but had left-thigh surgery in preseason"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -47,11 +55,22 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "quadriceps", "season": "2025/26", "days_out": null},
-    {"type": "left thigh muscle (surgery)", "season": "2026/27 preseason", "days_out": null}
+    {
+      "type": "quadriceps",
+      "season": "2025/26",
+      "days_out": null
+    },
+    {
+      "type": "left thigh muscle (surgery)",
+      "season": "2026/27 preseason",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +82,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Juli%C3%A1n_Araujo",
     "https://www.premierleague.com/en/news/4081774",
-    "https://sports.yahoo.com/articles/julian-araujo-set-stay-bournemouth-130000597.html"
+    "https://sports.yahoo.com/articles/julian-araujo-set-stay-bournemouth-130000597.html",
+    "https://www.transfermarkt.co.uk/julian-araujo/profil/spieler/513970",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address RB under-representation. Injury-heavy recent history confirmed via multiple 2026 reports: loan spell at Celtic cut short by a quad injury (13 apps), followed by preseason left-thigh surgery ahead of 2026/27 -- likely to delay his start to the season, flagged for the matching engine. Age, DOB, height, contract length, wages, market value not found -> null. Bournemouth and Celtic are not among the 36 UCL 2026/27 pilot clubs; Barcelona (former club) is on that list but he departed in 2024."
+    "notes": "Added to address RB under-representation. Injury-heavy recent history confirmed via multiple 2026 reports: loan spell at Celtic cut short by a quad injury (13 apps), followed by preseason left-thigh surgery ahead of 2026/27 -- likely to delay his start to the season, flagged for the matching engine. Age, DOB, height, contract length, wages, market value not found -> null. Bournemouth and Celtic are not among the 36 UCL 2026/27 pilot clubs; Barcelona (former club) is on that list but he departed in 2024. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, height_cm, market_value_eur_m, contract_until (value dated 2026-05-20)."
   }
 }

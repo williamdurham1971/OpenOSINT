@@ -124,6 +124,13 @@ Aşağıdaki modüller `python -m football_agent <komut>` ve FastAPI (`python -m
   dosyası çelişirse (ör. oyuncu kulübün kadrosunda yok) kayıt açılır; yalnızca insan, kanıt URL'siyle çözer.
   Panoda "Doğrulama bekliyor" kartı.
 - `providers/`: Wyscout / StatsBomb API / Opta için arayüz iskeletleri; lisans olmadan veri döndürmez.
+- `tm-download` / `tm-import players|backtest [--apply] [--report F]`: açık
+  [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) görüntüsü. Biten sezon toplamları,
+  boy, ayak, doğum tarihi, sözleşme ve piyasa değeri boşluklarını doldurur; `--apply` olmadan yazmaz. Kimlik
+  yalnızca ad + doğum tarihi (ya da ad + kulüp) ile kabul edilir, çelişen kayıt yazılmaz, raporlanır
+  (`reports/transfermarkt_players.json`, `transfermarkt_backtest.json`). Görüntü **2026-07-06'da donmuş**: 2026/27
+  kadrosu yok, `as_of` tarihleri bu yüzden ilerletilmez. Ham dosyalar git'e girmez. Veri Transfermarkt'tan
+  toplanmıştır; **ticari kullanımdan önce hak durumu avukatla netleştirilmeli.**
 - **Sınırlar:** Bugün tüm kulüp dosyaları "bayat", oyuncuların çoğu "eskiyor": veri tek seferlik bir araştırma
   turundan geliyor, otomatik yenileme lisanslı sağlayıcı olmadan çalışmaz. Çözme uç noktası
   `data/conflicts.json`'a yazar ve **kimlik doğrulaması yoktur**; dağıtımdan önce yetkilendirme şart.
@@ -142,9 +149,9 @@ Aşağıdaki modüller `python -m football_agent <komut>` ve FastAPI (`python -m
 ### Motor geri testi (`backtest/`)
 - `backtest` / `GET /backtest/summary`: 162 geçmiş transfer, transfer anındaki bilgiyle puanlanıp ilk sezon sonucuyla
   karşılaştırılır (`reports/backtest.md|json`). Panoda "Motor doğrulaması (geri test)" kartı.
-- **Dürüst sonuç:** İlk sezon başarı AUC'si 0,64, %95 GA [0,32; 0,91] — **0,5'i içeriyor, öngörü gücü kanıtlanmadı**
-  (N=18). Erken ayrılık AUC'si (0,38) çoğunlukla bonservisin açıklanıp açıklanmadığından gelir; finansal boyut
-  çıkınca 0,46. Taktik, sakatlık ve mental boyutlar bu veri setinde sabit, ihtiyaç boyutu totolojik (transfer
+- **Dürüst sonuç:** İlk sezon başarı AUC'si 0,62, %95 GA [0,52; 0,72] (N=117): zayıf bir sinyal var. Ama yalnızca
+  geçen sezonun lig dakikasına bakan basit tahmin aynı 83 kayıtta 0,63, motor 0,62 veriyor; **motorun buna değer
+  kattığı gösterilemedi**. Erken ayrılık AUC'si 0,37 (finansal boyut çıkınca 0,40). Taktik, sakatlık ve mental boyutlar bu veri setinde sabit, ihtiyaç boyutu totolojik (transfer
   zaten olmuş) ve "alınmayan oyuncu" karşılaştırması yok: motorun eşleştirme mantığı bu testle **doğrulanmış sayılmaz**.
   Başarı etiketi asimetrik (kiralık gidişler dakika bilinmeden başarısız sayılıyor).
 

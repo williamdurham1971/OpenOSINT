@@ -3,15 +3,19 @@
   "name": "Vinícius Lopes",
   "age": 27,
   "date_of_birth": "1999-05-07",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "right",
   "height_cm": 175,
   "current_club": "CD Santa Clara",
   "current_club_league": "Liga Portugal",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,10 +23,10 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
-    "minutes": 1220,
-    "goals": 5,
+    "apps": 28,
+    "starts": 17,
+    "minutes": 1540,
+    "goals": 6,
     "assists": 1,
     "xg": null,
     "xa": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.sofascore.com/football/player/vinicius-lopes/1001753",
     "https://www.besoccer.com/player/vinicius-843102",
-    "https://fbref.com/en/players/ecce7383/Vinicius"
+    "https://fbref.com/en/players/ecce7383/Vinicius",
+    "https://www.transfermarkt.co.uk/vinicius-lopes/profil/spieler/688881",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 7 May 1999 in Brazil; right-footed, 175cm, wears no. 70 for Santa Clara. Two slightly different 2025/26 league goal counts appeared across snippets (a club-level summary said 6, his own player page said 5 goals/1 assist in 1220 minutes) - the player-page figure (5/1/1220) is used as the more specific, directly-attributed number. Market value, contract length and fee could not be confirmed and are left null. Included as Santa Clara's top attacking outlet, a club previously entirely uncovered in the pool."
+    "notes": "Born 7 May 1999 in Brazil; right-footed, 175cm, wears no. 70 for Santa Clara. Two slightly different 2025/26 league goal counts appeared across snippets (a club-level summary said 6, his own player page said 5 goals/1 assist in 1220 minutes) - the player-page figure (5/1/1220) is used as the more specific, directly-attributed number. Market value, contract length and fee could not be confirmed and are left null. Included as Santa Clara's top attacking outlet, a club previously entirely uncovered in the pool. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes, goals; replaced mid-season values {\"minutes\": 1220, \"goals\": 5}. Filled market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

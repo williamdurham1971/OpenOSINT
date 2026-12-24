@@ -3,14 +3,16 @@
   "name": "Francesco Camarda",
   "age": 18,
   "date_of_birth": "2008-03-10",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 189,
   "current_club": "US Lecce",
   "current_club_league": "Serie A",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 14.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -19,11 +21,11 @@
   "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 17,
-    "starts": null,
-    "minutes": null,
+    "apps": 21,
+    "starts": 7,
+    "minutes": 679,
     "goals": 1,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Widely covered since his record-breaking Serie A debut as a 15-year-old, giving him a high public profile relative to his output so far.",
@@ -66,11 +70,13 @@
     "https://www.fotmob.com/players/1554575/francesco-camarda",
     "https://www.playmakerstats.com/player/francesco-camarda/1038729",
     "https://www.livescore.com/en/season-stats/francesco-camarda/79499/",
-    "https://www.goal.com/en/lists/nxgn-2026-best-teenage-wonderkids-football/blt2f8486395140dacd"
+    "https://www.goal.com/en/lists/nxgn-2026-best-teenage-wonderkids-football/blt2f8486395140dacd",
+    "https://www.transfermarkt.co.uk/francesco-camarda/profil/spieler/1058368",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "18-year-old Italian striker, the youngest player ever to appear in Serie A (debut for AC Milan aged 15), on loan at Lecce from AC Milan through 30 June 2026 (17 apps, 1 goal in 2025/26; struggling to make a consistent impact per Goal.com's NXGN 2026 feature). Market value EUR 14.5m per Fotmob-derived data. AC Milan is not one of the 36 UCL 2026/27 pilot clubs. Exact minutes, assists, contract and wages not publicly available -> null."
+    "notes": "18-year-old Italian striker, the youngest player ever to appear in Serie A (debut for AC Milan aged 15), on loan at Lecce from AC Milan through 30 June 2026 (17 apps, 1 goal in 2025/26; struggling to make a consistent impact per Goal.com's NXGN 2026 feature). Market value EUR 14.5m per Fotmob-derived data. AC Milan is not one of the 36 UCL 2026/27 pilot clubs. Exact minutes, assists, contract and wages not publicly available -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 17}. Filled preferred_foot, height_cm, contract_until."
   }
 }

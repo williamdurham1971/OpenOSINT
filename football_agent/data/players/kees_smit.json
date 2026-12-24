@@ -12,11 +12,11 @@
     "AM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "AZ Alkmaar",
   "current_club_league": "Eredivisie",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 20,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -25,8 +25,8 @@
   "stats_2025_26": {
     "competition": "Eredivisie",
     "apps": 26,
-    "starts": null,
-    "minutes": null,
+    "starts": 23,
+    "minutes": 2139,
     "goals": 3,
     "assists": 2,
     "xg": null,
@@ -72,11 +72,13 @@
     "https://www.fotmob.com/players/1417581/kees-smit",
     "https://footystats.org/players/netherlands/kees-smit",
     "https://tribuna.com/en/persons/kees-smit/",
-    "https://en.wikipedia.org/wiki/Kees_Smit"
+    "https://en.wikipedia.org/wiki/Kees_Smit",
+    "https://www.transfermarkt.co.uk/kees-smit/profil/spieler/859035",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Still at AZ for 2026/27 (no summer-2026 move reported in search results). 2025/26 Eredivisie: 26 apps, 3 goals, 2 assists (FootyStats/FotMob snippets); minutes conflicting between sources (1,668 vs 2,136) -> null. Market value conflicting: EUR 5.0m (Transfermarkt-style figure dated May 2025) vs EUR 22m (AiScore, unverified) -> null. estimated_fee_eur_m EUR 20m is the researcher's estimate. Contract until 2028 per Tribuna."
+    "notes": "Still at AZ for 2026/27 (no summer-2026 move reported in search results). 2025/26 Eredivisie: 26 apps, 3 goals, 2 assists (FootyStats/FotMob snippets); minutes conflicting between sources (1,668 vs 2,136) -> null. Market value conflicting: EUR 5.0m (Transfermarkt-style figure dated May 2025) vs EUR 22m (AiScore, unverified) -> null. estimated_fee_eur_m EUR 20m is the researcher's estimate. Contract until 2028 per Tribuna. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set starts, minutes. Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

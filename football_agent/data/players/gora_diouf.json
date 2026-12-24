@@ -3,15 +3,17 @@
   "name": "Gora Diouf",
   "age": 22,
   "date_of_birth": "2003-09-20",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 185,
   "current_club": "KV Mechelen",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -65,11 +67,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Gora_Diouf",
     "https://www.espn.com/soccer/player/_/id/350454/gora-diouf",
-    "https://us.soccerway.com/player/diouf-gora/6cwkTzBJ/"
+    "https://us.soccerway.com/player/diouf-gora/6cwkTzBJ/",
+    "https://www.transfermarkt.co.uk/gora-diouf/profil/spieler/1049965",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Career path: FC Sion (Switzerland, signed Aug 2022, senior debut April 2023) -> KV Mechelen (Belgian Pro League, signed 30 June 2025, contract to 2028). 2025/26 season so far: 8 apps, 0 goals, 1 assist. Only underage (U20 training camp, 2022) international involvement with Senegal found, no senior caps confirmed in snippets. Height/DOB from Wikipedia/ESPN. Wages, market value, transfer fee not found -> null. KV Mechelen is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Career path: FC Sion (Switzerland, signed Aug 2022, senior debut April 2023) -> KV Mechelen (Belgian Pro League, signed 30 June 2025, contract to 2028). 2025/26 season so far: 8 apps, 0 goals, 1 assist. Only underage (U20 training camp, 2022) international involvement with Senegal found, no senior caps confirmed in snippets. Height/DOB from Wikipedia/ESPN. Wages, market value, transfer fee not found -> null. KV Mechelen is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-04)."
   }
 }

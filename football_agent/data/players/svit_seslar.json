@@ -3,7 +3,9 @@
   "name": "Svit Sešlar",
   "age": 24,
   "date_of_birth": "2002-01-09",
-  "nationality": ["SVN"],
+  "nationality": [
+    "SVN"
+  ],
   "position": "AM",
   "secondary_positions": [],
   "preferred_foot": "left",
@@ -11,7 +13,7 @@
   "current_club": "NK Celje",
   "current_club_league": "Slovenian PrvaLiga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sl"],
+    "languages": [
+      "sl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://www.sofascore.com/football/player/svit-seslar/946291",
     "https://fbref.com/en/players/db23db2e/Svit-Seslar",
-    "https://www.fotmob.com/players/1284555/svit-seslar"
+    "https://www.fotmob.com/players/1284555/svit-seslar",
+    "https://www.transfermarkt.co.uk/svit-seslar/profil/spieler/603368",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, preferred foot and Slovenia senior national team status from Sofascore/FotMob snippets via WebSearch. 2025/26 PrvaLiga goal tally (7) confirmed; assists, apps, minutes not found -> null. Confirmed teammate of Nikita Iosifov on Celje's title-winning, Champions-League-bound squad (per earlier Celje research). Contract expiry, market value, fee and wage not found -> null."
+    "notes": "DOB, height, preferred foot and Slovenia senior national team status from Sofascore/FotMob snippets via WebSearch. 2025/26 PrvaLiga goal tally (7) confirmed; assists, apps, minutes not found -> null. Confirmed teammate of Nikita Iosifov on Celje's title-winning, Champions-League-bound squad (per earlier Celje research). Contract expiry, market value, fee and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2025-12-17)."
   }
 }

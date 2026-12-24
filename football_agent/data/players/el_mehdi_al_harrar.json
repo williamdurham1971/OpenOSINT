@@ -3,11 +3,13 @@
   "name": "El Mehdi Al Harrar",
   "age": 25,
   "date_of_birth": "2000-11-30",
-  "nationality": ["MAR"],
+  "nationality": [
+    "MAR"
+  ],
   "position": "GK",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 192,
   "current_club": "Raja CA",
   "current_club_league": "Botola Pro",
   "contract_until": 2027,
@@ -66,11 +68,13 @@
   "sources": [
     "https://www.fotmob.com/players/1687452/el-mehdi-al-harrar",
     "https://www.soccerway.com/player/harrar-mehdi/hYuTvQIs/",
-    "https://www.goal.com/en/player/e-al-harrar/_1ZVNxYma4i3YMZ6wllyo"
+    "https://www.goal.com/en/player/e-al-harrar/_1ZVNxYma4i3YMZ6wllyo",
+    "https://www.transfermarkt.co.uk/el-mehdi-al-harrar/profil/spieler/822538",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added specifically to address the GK under-representation in the pool (Moroccan Botola Pro cross-check). 2025/26 Botola Pro: 1,890 minutes played (high among Botola keepers), 2 yellow cards; apps/starts/clean sheets/goals-against not broken out in snippets -> null. Multiple honours with Morocco (CHAN 2024, Arab Cup 2025) and Raja (Moroccan Cup 2023/24). Height, wages, and any European transfer interest not found in search snippets -> null."
+    "notes": "Added specifically to address the GK under-representation in the pool (Moroccan Botola Pro cross-check). 2025/26 Botola Pro: 1,890 minutes played (high among Botola keepers), 2 yellow cards; apps/starts/clean sheets/goals-against not broken out in snippets -> null. Multiple honours with Morocco (CHAN 2024, Arab Cup 2025) and Raja (Moroccan Cup 2023/24). Height, wages, and any European transfer interest not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

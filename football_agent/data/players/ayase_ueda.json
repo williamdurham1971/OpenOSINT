@@ -8,8 +8,8 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "LOSC Lille",
   "current_club_league": "Ligue 1",
   "contract_until": 2030,
@@ -22,7 +22,7 @@
   "stats_2025_26": {
     "competition": "Eredivisie",
     "apps": 31,
-    "starts": null,
+    "starts": 31,
     "minutes": 2535,
     "goals": 25,
     "assists": 1,
@@ -77,11 +77,13 @@
     "https://www.sofascore.com/news/ayase-ueda-joins-lille-fee-fit-and-form-to-watch",
     "https://www.fotmob.com/leagues/57/stats/season/27131/players/goals/team/10235/feyenoord",
     "https://footystats.org/players/japan/ayase-ueda",
-    "https://www.transferfeed.com/transfers/ayase-ueda-feyenoord-losc-lille/51214412"
+    "https://www.transferfeed.com/transfers/ayase-ueda-feyenoord-losc-lille/51214412",
+    "https://www.transfermarkt.co.uk/ayase-ueda/profil/spieler/589128",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "UPDATED 2026-09-02: Feyenoord confirmed his sale to LOSC Lille on deadline day (1 Sep 2026); Lille pay at least EUR 20m and he signed a four-year deal to mid-2030 (Goal.com / GFFN / Sofascore snippets). 2025/26 Eredivisie line (31 apps, 2,535 min, 25 goals, 1 assist, 2 yellows) from FotMob/FootyStats snippets; starts not given -> null. market_value_eur_m 20.0 = Transfermarkt figure quoted in a Sep 2026 Sofascore/search snippet (FotMob has 17.3). estimated_fee_eur_m 30 is the researcher's estimate: a club that just paid ~EUR 20m for a 28-year-old on a 4-year deal will demand a premium; realistically a Jan-2027 move is implausible and summer 2027 is the earliest window. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot, height, wage, xG unverified -> null. Style tags inferred from the stat line, not a scouting report."
+    "notes": "UPDATED 2026-09-02: Feyenoord confirmed his sale to LOSC Lille on deadline day (1 Sep 2026); Lille pay at least EUR 20m and he signed a four-year deal to mid-2030 (Goal.com / GFFN / Sofascore snippets). 2025/26 Eredivisie line (31 apps, 2,535 min, 25 goals, 1 assist, 2 yellows) from FotMob/FootyStats snippets; starts not given -> null. market_value_eur_m 20.0 = Transfermarkt figure quoted in a Sep 2026 Sofascore/search snippet (FotMob has 17.3). estimated_fee_eur_m 30 is the researcher's estimate: a club that just paid ~EUR 20m for a 28-year-old on a 4-year deal will demand a premium; realistically a Jan-2027 move is implausible and summer 2027 is the earliest window. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot, height, wage, xG unverified -> null. Style tags inferred from the stat line, not a scouting report. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set starts. Filled preferred_foot, height_cm."
   }
 }

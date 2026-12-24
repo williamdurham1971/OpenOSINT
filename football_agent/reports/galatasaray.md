@@ -87,24 +87,24 @@ Profile: physical second striker able to start 10-15 games, 23-29
 Why: Icardi departure (contract ended) leaves Osimhen without a verified like-for-like alternative  
 Budget: €15m · wage ceiling €4m net
 
+- **Mohamed Bayo** — 82.1/100 (strong match, confidence medium)
+  - Mohamed Bayo → Galatasaray at ST: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Paul Onuachu** — 81.6/100 (strong match, confidence medium)
+  - Paul Onuachu → Galatasaray at ST: strong match (81.6/100). Driven by statistical fit and positional need; weakest area is age & contract (30).
 - **Nicolás López** — 78.6/100 (strong match, confidence medium)
   - Nicolás López → Galatasaray at ST: strong match (78.6/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
-- **Andrej Ilić** — 75.6/100 (good match, confidence medium)
-  - Andrej Ilić → Galatasaray at ST: good match (75.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 74.8/100 (good match, confidence medium)
-  - Leandro Godoy → Galatasaray at ST: good match (74.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: right-footed, quick, UCL-experienced, 24-29  
 Why: Nelsson contract terminated Sept 2026; only two senior specialist CBs plus Ayhan  
 Budget: €12m · wage ceiling €3m net
 
-- **Liam Scales** — 75.7/100 (good match, confidence medium)
-  - Liam Scales → Galatasaray at CB: good match (75.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Sean Zawadzki** — 77.9/100 (good match, confidence medium)
+  - Sean Zawadzki → Galatasaray at CB: good match (77.9/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
+- **Jack Milne** — 75.3/100 (good match, confidence medium)
+  - Jack Milne → Galatasaray at CB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Fikayo Tomori** — 75.0/100 (good match, confidence medium)
   - Fikayo Tomori → Galatasaray at CB: good match (75.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Jack Milne** — 74.7/100 (good match, confidence medium)
-  - Jack Milne → Galatasaray at CB: good match (74.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: experienced No.2 comfortable with build-up  
@@ -115,9 +115,8 @@ Budget: €3m · wage ceiling €1m net
   - El Mehdi Al Harrar → Galatasaray at GK: good match (70.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Kauê** — 65.2/100 (possible, confidence medium)
   - Kauê → Galatasaray at GK: possible (65.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Hamza Alaa** — 64.3/100 (possible, confidence medium)
-  - Hamza Alaa → Galatasaray at GK: possible (64.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-  - ⚠ Current club publicly not selling.
+- **Hamad Al-Meqbaali** — 64.6/100 (possible, confidence medium)
+  - Hamad Al-Meqbaali → Galatasaray at GK: possible (64.6/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

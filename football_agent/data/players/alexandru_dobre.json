@@ -3,15 +3,17 @@
   "name": "Alexandru Dobre",
   "age": 27,
   "date_of_birth": "1998-08-30",
-  "nationality": ["ROU"],
+  "nationality": [
+    "ROU"
+  ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 185,
   "current_club": "Rapid Bucuresti",
   "current_club_league": "Romanian Liga I",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro"],
+    "languages": [
+      "ro"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Alex_Dobre",
     "https://www.espn.com/soccer/player/_/id/264440/alexandru-dobre",
-    "https://www.sofascore.com/football/player/mihai-alexandru-dobre/897623"
+    "https://www.sofascore.com/football/player/mihai-alexandru-dobre/897623",
+    "https://www.transfermarkt.co.uk/alexandru-dobre/profil/spieler/365770",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and national-team call-up history from Wikipedia/ESPN snippets via WebSearch. Contract listed as signed Oct 2024 'until June 2026' per Wikipedia snippet, so contract_until set to 2026 and availability marked 'contract running down' -- club may since have extended it, unverified. 2025/26 Superliga stats (13 goals, 1 assist, 2284 minutes) from ESPN-derived snippet; apps not given -> null. Height, preferred foot, market value and fee not found -> null. Age (27) is above the pilot's 18-27 target band ceiling but included as Rapid's clear top scorer this season."
+    "notes": "DOB and national-team call-up history from Wikipedia/ESPN snippets via WebSearch. Contract listed as signed Oct 2024 'until June 2026' per Wikipedia snippet, so contract_until set to 2026 and availability marked 'contract running down' -- club may since have extended it, unverified. 2025/26 Superliga stats (13 goals, 1 assist, 2284 minutes) from ESPN-derived snippet; apps not given -> null. Height, preferred foot, market value and fee not found -> null. Age (27) is above the pilot's 18-27 target band ceiling but included as Rapid's clear top scorer this season. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-08)."
   }
 }

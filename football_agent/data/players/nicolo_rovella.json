@@ -11,11 +11,11 @@
     "CM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 179,
   "current_club": "Lazio",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 23.0,
   "estimated_fee_eur_m": 35,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,11 +23,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 8,
-    "starts": null,
-    "minutes": 342,
+    "apps": 11,
+    "starts": 6,
+    "minutes": 512,
     "goals": 0,
-    "assists": null,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -72,11 +72,13 @@
     "https://www.capology.com/player/nicolo-rovella-37229/",
     "https://tribuna.com/en/news/2025-08-01-nicolo-rovellas-50m-release-clause-expires-as-lazio-reportedly-plan-contract-extension-un/",
     "https://tribuna.com/en/persons/nicolo-rovella/stat/2025-2026/serie-a/",
-    "https://us.soccerway.com/player/rovella-nicolo/bPQZKve0"
+    "https://us.soccerway.com/player/rovella-nicolo/bPQZKve0",
+    "https://www.transfermarkt.co.uk/nicolo-rovella/profil/spieler/525704",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Capology); EUR 50m release clause expired 31 Jul 2025 and Lazio reportedly planned extension to 2030 (Tribuna) - extension not confirmed. 2025/26 Serie A: only 8 apps / 342 min, 0 goals (Tribuna) - reason (injury) not sourced. Transfermarkt value not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Capology); EUR 50m release clause expired 31 Jul 2025 and Lazio reportedly planned extension to 2030 (Tribuna) - extension not confirmed. 2025/26 Serie A: only 8 apps / 342 min, 0 goals (Tribuna) - reason (injury) not sourced. Transfermarkt value not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 8, \"minutes\": 342}. Filled height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

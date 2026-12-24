@@ -3,15 +3,19 @@
   "name": "Ryotaro Araki",
   "age": 24,
   "date_of_birth": "2002-01-29",
-  "nationality": ["JPN"],
+  "nationality": [
+    "JPN"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
   "height_cm": 170,
   "current_club": "Sint-Truiden",
   "current_club_league": "Belgian Pro League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.85,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["attacking midfielder", "won AFC U23 Asian Cup 2024 with Japan U23", "123 appearances, 14 goals across 2020-2026 spell at Kashima Antlers", "signed by Sint-Truiden (Belgium) for the 2026/27 season"],
+    "tags": [
+      "attacking midfielder",
+      "won AFC U23 Asian Cup 2024 with Japan U23",
+      "123 appearances, 14 goals across 2020-2026 spell at Kashima Antlers",
+      "signed by Sint-Truiden (Belgium) for the 2026/27 season"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ja"],
+    "languages": [
+      "ja"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ry%C5%8Dtar%C5%8D_Araki",
     "https://global.espn.com/football/player/_/id/297239/ryotaro-araki",
-    "https://www.jleague.co/players/1972/Ryotaro-ARAKI/"
+    "https://www.jleague.co/players/1972/Ryotaro-ARAKI/",
+    "https://www.transfermarkt.co.uk/ryotaro-araki/profil/spieler/566011",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 29 Jan 2002, born Kumamoto, per Wikipedia. Career at Kashima Antlers 2020-2026 (123 apps, 14 goals) before signing for Sint-Truiden (Belgian Pro League) in July 2026. Stats given (16 matches, 923 min, 1 goal) are his final 2026 J1 League season at Kashima, prior to the Belgium move; no Belgian Pro League stats yet available at as_of date since the move was very recent. current_club set to Sint-Truiden per the confirmed transfer."
+    "notes": "DOB 29 Jan 2002, born Kumamoto, per Wikipedia. Career at Kashima Antlers 2020-2026 (123 apps, 14 goals) before signing for Sint-Truiden (Belgian Pro League) in July 2026. Stats given (16 matches, 923 min, 1 goal) are his final 2026 J1 League season at Kashima, prior to the Belgium move; no Belgian Pro League stats yet available at as_of date since the move was very recent. current_club set to Sint-Truiden per the confirmed transfer. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-03)."
   }
 }

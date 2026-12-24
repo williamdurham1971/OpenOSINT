@@ -72,14 +72,14 @@ Profile: box-to-box/creative central midfielder 22-27
 Why: Rocco Reitz sold (~EUR 20m); midfield relies on 18-year-old Mohya.  
 Budget: €10m · wage ceiling €n/am net
 
-- **Nikola Vlasic** — 80.4/100 (strong match, confidence medium)
-  - Nikola Vlasic → Gladbach at CM: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **László Bénes** — 83.9/100 (strong match, confidence medium)
+  - László Bénes → Gladbach at CM: strong match (83.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Wael Mohya, 18) — check pathway politics.
-- **Callum O'Hare** — 79.9/100 (strong match, confidence medium)
-  - Callum O'Hare → Gladbach at CM: strong match (79.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Serginho** — 81.3/100 (strong match, confidence medium)
+  - Serginho → Gladbach at CM: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (34).
   - ⚠ Would block a young starter (Wael Mohya, 18) — check pathway politics.
-- **Serginho** — 79.5/100 (strong match, confidence medium)
-  - Serginho → Gladbach at CM: strong match (79.5/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (34).
+- **Kacper Kozłowski** — 80.6/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Gladbach at CM: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Wael Mohya, 18) — check pathway politics.
 
 ### ST — high priority
@@ -89,23 +89,22 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 81.3/100 (strong match, confidence medium)
   - Andrej Ilić → Gladbach at ST: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 77.6/100 (good match, confidence medium)
-  - Leandro Godoy → Gladbach at ST: good match (77.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Gorka Guruzeta** — 77.0/100 (good match, confidence medium)
-  - Gorka Guruzeta → Gladbach at ST: good match (77.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
+- **Mohamed Bayo** — 81.3/100 (strong match, confidence medium)
+  - Mohamed Bayo → Gladbach at ST: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Mathis Suray** — 78.6/100 (strong match, confidence medium)
+  - Mathis Suray → Gladbach at ST: strong match (78.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### LW — medium priority
 Profile: pace winger 21-26  
 Why: Ngoumou left on a free; Bolin only on loan.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Alassane Gueye** — 69.9/100 (good match, confidence medium)
-  - Alassane Gueye → Gladbach at LW: good match (69.9/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Darko Churlinov** — 69.5/100 (good match, confidence medium)
-  - Darko Churlinov → Gladbach at LW: good match (69.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Diego Luna** — 69.4/100 (good match, confidence medium)
-  - Diego Luna → Gladbach at LW: good match (69.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Lameck Banda** — 75.2/100 (good match, confidence medium)
+  - Lameck Banda → Gladbach at LW: good match (75.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Michele Šego** — 70.9/100 (good match, confidence medium)
+  - Michele Šego → Gladbach at LW: good match (70.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Lorenzo Biliboc** — 70.8/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Gladbach at LW: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

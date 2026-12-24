@@ -25,10 +25,10 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 30,
-    "starts": null,
-    "minutes": null,
+    "starts": 28,
+    "minutes": 2532,
     "goals": 1,
-    "assists": null,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -72,11 +72,13 @@
     "https://www.capology.com/player/calvin-bassey-36525/",
     "https://www.afrik-foot.com/en-ng/calvin-bassey-why-fulham-must-renew",
     "https://www.spotrac.com/epl/player/_/id/85575/calvin-bassey",
-    "https://www.soccerway.com/player/bassey-calvin/faJVc0Mk/"
+    "https://www.soccerway.com/player/bassey-calvin/faJVc0Mk/",
+    "https://www.transfermarkt.co.uk/calvin-bassey/profil/spieler/461883",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract expires 30 Jun 2027 (Capology). Fulham reported to intend a four-year renewal but parties 'some way apart' (Afrik-Foot, summer 2026); Inter, Newcastle, Bournemouth, Tottenham reportedly checked - unverified. 2025/26 PL: 30 of 38 apps, 1 goal, 7 clean sheets. Transfermarkt value ~EUR 27m cited by Afrik-Foot (date not exact, 2026). estimated_fee researcher's estimate."
+    "notes": "Contract expires 30 Jun 2027 (Capology). Fulham reported to intend a four-year renewal but parties 'some way apart' (Afrik-Foot, summer 2026); Inter, Newcastle, Bournemouth, Tottenham reportedly checked - unverified. 2025/26 PL: 30 of 38 apps, 1 goal, 7 clean sheets. Transfermarkt value ~EUR 27m cited by Afrik-Foot (date not exact, 2026). estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts, minutes, assists."
   }
 }

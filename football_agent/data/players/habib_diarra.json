@@ -13,11 +13,11 @@
     "RW"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "Sunderland",
   "current_club_league": "Premier League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 35.0,
   "estimated_fee_eur_m": 35,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -71,11 +71,13 @@
   "sources": [
     "https://www.fotmob.com/en-GB/players/1285866/habib-diarra",
     "https://www.premierleague.com/en/players/547027/habib-diarra/stats",
-    "https://ca.soccerway.com/player/diarra-habib/nFakLd1E"
+    "https://ca.soccerway.com/player/diarra-habib/nFakLd1E",
+    "https://www.transfermarkt.co.uk/habib-diarra/profil/spieler/876631",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2030 (Soccerway). 2025/26: 14 apps, 2 goals, 4 assists (snippet - low app count suggests injury absence; not verified). Market value EUR 31.7m per FotMob-type ETV, Transfermarkt not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2030 (Soccerway). 2025/26: 14 apps, 2 goals, 4 assists (snippet - low app count suggests injury absence; not verified). Market value EUR 31.7m per FotMob-type ETV, Transfermarkt not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

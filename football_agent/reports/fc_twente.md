@@ -57,13 +57,12 @@ Profile: attacking full-back
 Why: Mats Rots departure (FCUpdate June 2026); replacement bought from Go Ahead Eagles for ~EUR 1m  
 Budget: €n/am · wage ceiling €n/am net
 
+- **David Raum** — 78.2/100 (strong match, confidence medium)
+  - David Raum → Twente at LB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Pep Chavarría** — 78.1/100 (strong match, confidence medium)
+  - Pep Chavarría → Twente at LB: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jose Gaya** — 77.1/100 (good match, confidence medium)
   - Jose Gaya → Twente at LB: good match (77.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Tyrick Mitchell** — 76.7/100 (good match, confidence medium)
-  - Tyrick Mitchell → Twente at LB: good match (76.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Vitaliy Mykolenko** — 75.9/100 (good match, confidence medium)
-  - Vitaliy Mykolenko → Twente at LB: good match (75.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

@@ -3,14 +3,18 @@
   "name": "Nicolai Remberg",
   "age": 26,
   "date_of_birth": "2000-06-19",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Hamburger SV",
   "current_club_league": "2. Bundesliga",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 6.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -20,7 +24,7 @@
   "stats_2025_26": {
     "competition": "Bundesliga",
     "apps": 32,
-    "starts": null,
+    "starts": 32,
     "minutes": 2880,
     "goals": 0,
     "assists": 2,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://www.fotmob.com/players/1188890/nicolai-remberg",
     "https://en.wikipedia.org/wiki/Nicolai_Remberg",
     "https://www.espn.com/soccer/player/stats/_/id/321226/nicolai-remberg",
-    "https://www.bundesliga.com/en/2bundesliga/player/nicolai-remberg"
+    "https://www.bundesliga.com/en/2bundesliga/player/nicolai-remberg",
+    "https://www.transfermarkt.co.uk/nicolai-remberg/profil/spieler/592534",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Core bio (DOB 19 June 2000, German, HSV defensive midfielder) confirmed by Wikipedia and ESPN. 2025/26 stats (32 apps, 2880 min, 0 goals, 2 assists, 88.77% pass completion, 0.41 key passes p90) are from fotmob and reflect the Bundesliga season (HSV's brief 2025/26 top-flight stint before relegation back to 2. Bundesliga for 2026/27) - labeled 'Bundesliga' in stats_2025_26.competition accordingly even though current_club_league (2026/27) is 2. Bundesliga. Contract-until date, height, foot preference, market approach and any happiness signal could not be verified and are left null. Fee reported for his 2025 HSV transfer (EUR 2.4m release clause from Holstein Kiel) is historical, not a current asking price, so estimated_fee_eur_m left null."
+    "notes": "Core bio (DOB 19 June 2000, German, HSV defensive midfielder) confirmed by Wikipedia and ESPN. 2025/26 stats (32 apps, 2880 min, 0 goals, 2 assists, 88.77% pass completion, 0.41 key passes p90) are from fotmob and reflect the Bundesliga season (HSV's brief 2025/26 top-flight stint before relegation back to 2. Bundesliga for 2026/27) - labeled 'Bundesliga' in stats_2025_26.competition accordingly even though current_club_league (2026/27) is 2. Bundesliga. Contract-until date, height, foot preference, market approach and any happiness signal could not be verified and are left null. Fee reported for his 2025 HSV transfer (EUR 2.4m release clause from Holstein Kiel) is historical, not a current asking price, so estimated_fee_eur_m left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set starts. Filled preferred_foot, height_cm, contract_until."
   }
 }

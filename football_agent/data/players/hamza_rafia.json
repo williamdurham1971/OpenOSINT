@@ -10,8 +10,8 @@
   "secondary_positions": [
     "CM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Esperance Sportive de Tunis",
   "current_club_league": "Ligue Professionnelle 1",
   "contract_until": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1093766/hamza-rafia",
-    "https://en.wikipedia.org/wiki/Hamza_Rafia"
+    "https://en.wikipedia.org/wiki/Hamza_Rafia",
+    "https://www.transfermarkt.co.uk/hamza-rafia/profil/spieler/418571",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 2 April 1999. Born in France (Tunisian parents), represented France at youth level before debuting for Tunisia senior team in 2019. Career: Lecce, Pescara, Juventus Next Gen, Cremonese, Standard Liege, Juventus, Lyon B, now Esperance de Tunis. 2025/26 individual stats not sourced -> null. Market value not retrieved -> null."
+    "notes": "DOB 2 April 1999. Born in France (Tunisian parents), represented France at youth level before debuting for Tunisia senior team in 2019. Career: Lecce, Pescara, Juventus Next Gen, Cremonese, Standard Liege, Juventus, Lyon B, now Esperance de Tunis. 2025/26 individual stats not sourced -> null. Market value not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

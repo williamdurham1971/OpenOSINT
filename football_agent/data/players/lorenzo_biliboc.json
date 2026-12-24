@@ -3,15 +3,18 @@
   "name": "Lorenzo Biliboc",
   "age": 19,
   "date_of_birth": "2006-10-22",
-  "nationality": ["ROU", "ITA"],
+  "nationality": [
+    "ROU",
+    "ITA"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "CFR Cluj",
   "current_club_league": "Romanian Liga I",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro", "it"],
+    "languages": [
+      "ro",
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://www.fotmob.com/players/1684558/lorenzo-biliboc",
     "https://www.sofascore.com/football/player/lorenzo-biliboc/1476703",
-    "https://www.uefa.com/uefaconferenceleague/clubs/players/250180713--lorenzo-biliboc/"
+    "https://www.uefa.com/uefaconferenceleague/clubs/players/250180713--lorenzo-biliboc/",
+    "https://www.transfermarkt.co.uk/lorenzo-biliboc/profil/spieler/993687",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, dual nationality and preferred foot from FotMob/Sofascore snippets via WebSearch. 2025/26 Superliga stats (7 goals, 1 assist, 1370 minutes, 1 yellow) and early 2026/27 form (1 goal, 322 minutes as of search date) from FotMob-derived snippets; apps count not given -> null. Confirmed playing UEFA Conference League 2026/27 per UEFA.com listing. Contract expiry, market value, fee, height and wage not found -> null."
+    "notes": "DOB, dual nationality and preferred foot from FotMob/Sofascore snippets via WebSearch. 2025/26 Superliga stats (7 goals, 1 assist, 1370 minutes, 1 yellow) and early 2026/27 form (1 goal, 322 minutes as of search date) from FotMob-derived snippets; apps count not given -> null. Confirmed playing UEFA Conference League 2026/27 per UEFA.com listing. Contract expiry, market value, fee, height and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-08)."
   }
 }

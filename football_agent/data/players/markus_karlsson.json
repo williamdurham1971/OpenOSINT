@@ -3,11 +3,16 @@
   "name": "Markus Karlsson",
   "age": 22,
   "date_of_birth": "2004-01-20",
-  "nationality": ["SWE"],
+  "nationality": [
+    "SWE"
+  ],
   "position": "DM",
-  "secondary_positions": ["RB", "CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RB",
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Hammarby IF",
   "current_club_league": "Allsvenskan",
   "contract_until": 2029,
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sv"],
+    "languages": [
+      "sv"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Markus_Karlsson_(footballer,_born_2004)",
     "https://www.fotmob.com/players/1351066/markus-karlsson",
     "https://www.uefa.com/uefaeuropaleague/clubs/players/250163018--markus-karlsson/",
-    "https://www.espn.com/soccer/player/_/id/22967/markus-karlsson"
+    "https://www.espn.com/soccer/player/_/id/22967/markus-karlsson",
+    "https://www.transfermarkt.co.uk/markus-karlsson/profil/spieler/688042",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, positional versatility (club defender/national-team midfielder), Sweden youth caps, and contract (through Dec 2029) confirmed via Wikipedia/fotmob. UEFA Europa League listing suggests Hammarby involvement in European competition, consistent with a high market value for an Allsvenskan player. 2026 stats (628 min, 0g/1a, 7.77 avg rating) from fotmob; apps/starts not found -> null."
+    "notes": "DOB, positional versatility (club defender/national-team midfielder), Sweden youth caps, and contract (through Dec 2029) confirmed via Wikipedia/fotmob. UEFA Europa League listing suggests Hammarby involvement in European competition, consistent with a high market value for an Allsvenskan player. 2026 stats (628 min, 0g/1a, 7.77 avg rating) from fotmob; apps/starts not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

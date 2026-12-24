@@ -16,7 +16,7 @@
   "current_club": "Atalanta",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 40,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -73,11 +73,13 @@
     "https://www.fotmob.com/players/1095432/charles-de-ketelaere",
     "https://www.espn.com/soccer/player/stats/_/id/296319/charles-de-ketelaere",
     "https://footystats.org/players/belgium/charles-de-ketelaere",
-    "https://us.soccerway.com/player/de-ketelaere-charles/2eOa3r1T"
+    "https://us.soccerway.com/player/de-ketelaere-charles/2eOa3r1T",
+    "https://www.transfermarkt.co.uk/charles-de-ketelaere/profil/spieler/435772",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26 Serie A: 31 apps (26 starts), 2188 min, 3 goals, 5 assists, 4 yellows. Market value EUR 34.7m cited (platform unclear) -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26 Serie A: 31 apps (26 starts), 2188 min, 3 goals, 5 assists, 4 yellows. Market value EUR 34.7m cited (platform unclear) -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

@@ -3,11 +3,13 @@
   "name": "Bleon Kurtulus",
   "age": 19,
   "date_of_birth": "2007-06-24",
-  "nationality": ["SWE"],
+  "nationality": [
+    "SWE"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Malmö FF",
   "current_club_league": "Allsvenskan",
   "contract_until": 2030,
@@ -42,7 +44,9 @@
       "3 yellow cards in 379 minutes in the 2026 Allsvenskan season - relatively high card rate for limited minutes"
     ],
     "best_system": [],
-    "weak_in": ["small early-career sample size at top-flight level"]
+    "weak_in": [
+      "small early-career sample size at top-flight level"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sv"],
+    "languages": [
+      "sv"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://www.fotmob.com/players/1623779/bleon-kurtulus",
     "https://www.espn.com/soccer/player/_/id/381647/bleon-kurtulus",
     "https://www.footballtransfers.com/en/players/bleon-kurtulus",
-    "https://www.sofascore.com/football/player/kurtulus-bleon/1548897"
+    "https://www.sofascore.com/football/player/kurtulus-bleon/1548897",
+    "https://www.transfermarkt.co.uk/bleon-kurtulus/profil/spieler/1069508",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, Sweden youth caps, Halmstad-to-Malmo transfer (2026) and contract through Dec 2030 confirmed via fotmob/ESPN. Market value estimates varied across sources (EUR 1.5m-3.0m); EUR 1.9m (fotmob) entered as a representative mid-range figure, with the range noted here. 2026 Allsvenskan stats (11 apps, 379 min, 0g/0a, 3 yellow cards) from fotmob; starts not found -> null."
+    "notes": "DOB, nationality, Sweden youth caps, Halmstad-to-Malmo transfer (2026) and contract through Dec 2030 confirmed via fotmob/ESPN. Market value estimates varied across sources (EUR 1.5m-3.0m); EUR 1.9m (fotmob) entered as a representative mid-range figure, with the range noted here. 2026 Allsvenskan stats (11 apps, 379 min, 0g/0a, 3 yellow cards) from fotmob; starts not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

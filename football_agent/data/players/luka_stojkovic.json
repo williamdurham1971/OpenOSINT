@@ -11,12 +11,12 @@
     "CM",
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "GNK Dinamo Zagreb",
   "current_club_league": "Croatian HNL",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,13 @@
   "sources": [
     "https://www.fotmob.com/players/1358149",
     "https://www.transferfeed.com/clubs/dinamo-zagreb/498",
-    "https://m.aiscore.com/team-dinamo-zagreb/el6keginoocg75d/squad"
+    "https://m.aiscore.com/team-dinamo-zagreb/el6keginoocg75d/squad",
+    "https://www.transfermarkt.co.uk/luka-stojkovic/profil/spieler/665266",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 HNL: 5 goals, 8 assists, 1,280 min (FotMob snippet). Contract length not retrieved. Transfer interest reported but no move found -> assumed still at Dinamo, unverified after summer 2026. Fee is researcher's estimate."
+    "notes": "2025/26 HNL: 5 goals, 8 assists, 1,280 min (FotMob snippet). Contract length not retrieved. Transfer interest reported but no move found -> assumed still at Dinamo, unverified after summer 2026. Fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-29)."
   }
 }

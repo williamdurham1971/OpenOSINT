@@ -23,8 +23,8 @@
     "season": "2020/21",
     "competition": "Serie A",
     "apps": 36,
-    "starts": null,
-    "minutes": null,
+    "starts": 32,
+    "minutes": 2888,
     "goals": 24,
     "assists": 11,
     "injury_days_prev_2_seasons": null,
@@ -34,7 +34,9 @@
       "physical",
       "penalty-box-finisher"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 100.0,
+    "market_value_date": "2021-05-26"
   },
   "destination_context": {
     "coach": "Thomas Tuchel",
@@ -48,10 +50,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 26,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 16,
+      "league_minutes": 1586,
       "goals": 8,
-      "assists": null
+      "assists": 1
     },
     "loaned_out_within_12m": true,
     "left_within_24m": true,
@@ -63,11 +65,13 @@
     "https://inter.it/en/news/2021-05-31-lukaku-2020-21-serie-a-mvp",
     "https://www.sporting-heroes.net/football/chelsea-fc/romelu-lukaku-11677/premiership-appearances_a29066",
     "https://www.chelseafc.com/en/news/article/end-of-term-report--romelu-lukaku-s-2021-222",
-    "https://thenationalnews.com/sport/football/2022/06/30/romelu-lukaku-delighted-to-be-back-after-rejoining-inter-milan-from-chelsea"
+    "https://thenationalnews.com/sport/football/2022/06/30/romelu-lukaku-delighted-to-be-back-after-rejoining-inter-milan-from-chelsea",
+    "https://www.transfermarkt.co.uk/romelu-lukaku/profil/spieler/96341",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre: Serie A 2020/21 36 apps/24G/11A (Serie A MVP) verified. Season-1 26 apps/8G PL verified. Fee: reported GBP 97.5m; EUR figure ~113-115m varies by source. left_within_24m counts the loan exit. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre: Serie A 2020/21 36 apps/24G/11A (Serie A MVP) verified. Season-1 26 apps/8G PL verified. Fee: reported GBP 97.5m; EUR figure ~113-115m varies by source. left_within_24m counts the loan exit. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.starts, pre_transfer.minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

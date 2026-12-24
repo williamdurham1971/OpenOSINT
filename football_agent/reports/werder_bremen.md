@@ -76,12 +76,12 @@ Profile: second striker / Fullkrug successor 21-26
 Why: Fullkrug is 33 and the sole prolific scorer; Njinmah reported injured.  
 Budget: €6m · wage ceiling €n/am net
 
-- **Leandro Godoy** — 77.6/100 (good match, confidence medium)
-  - Leandro Godoy → Werder Bremen at ST: good match (77.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Zsombor Gruber** — 76.7/100 (good match, confidence medium)
-  - Zsombor Gruber → Werder Bremen at ST: good match (76.7/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Bo Åsulv Hegland** — 76.2/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Werder Bremen at ST: good match (76.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (40).
+- **Mohamed Bayo** — 82.5/100 (strong match, confidence medium)
+  - Mohamed Bayo → Werder Bremen at ST: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Michele Šego** — 78.5/100 (strong match, confidence medium)
+  - Michele Šego → Werder Bremen at ST: strong match (78.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Adrian Benedyczak** — 78.3/100 (strong match, confidence medium)
+  - Adrian Benedyczak → Werder Bremen at ST: strong match (78.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: young left-sided CB 20-25  
@@ -90,35 +90,34 @@ Budget: €5m · wage ceiling €n/am net
 
 - **Jack Milne** — 77.2/100 (good match, confidence medium)
   - Jack Milne → Werder Bremen at CB: good match (77.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Craig Halkett** — 71.7/100 (good match, confidence medium)
-  - Craig Halkett → Werder Bremen at CB: good match (71.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (47).
-  - ⚠ Current club publicly not selling.
-- **Botond Balogh** — 70.7/100 (good match, confidence medium)
-  - Botond Balogh → Werder Bremen at CB: good match (70.7/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Sean Zawadzki** — 76.3/100 (good match, confidence medium)
+  - Sean Zawadzki → Werder Bremen at CB: good match (76.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Botond Balogh** — 73.5/100 (good match, confidence medium)
+  - Botond Balogh → Werder Bremen at CB: good match (73.5/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### AM — medium priority
 Profile: creative 10 22-27  
 Why: Romano Schmid sold to Frosinone; Bittencourt left.  
 Budget: €5m · wage ceiling €n/am net
 
+- **Mathis Suray** — 74.3/100 (good match, confidence medium)
+  - Mathis Suray → Werder Bremen at AM: good match (74.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Danel Sinani** — 73.7/100 (good match, confidence medium)
   - Danel Sinani → Werder Bremen at AM: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Diego Luna** — 73.3/100 (good match, confidence medium)
-  - Diego Luna → Werder Bremen at AM: good match (73.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Bo Åsulv Hegland** — 73.0/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Werder Bremen at AM: good match (73.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (40).
+- **Victor Jensen** — 73.7/100 (good match, confidence medium)
+  - Victor Jensen → Werder Bremen at AM: good match (73.7/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (54).
 
 ### CM — medium priority
 Profile: box-to-box midfielder  
 Why: Jens Stage (2025/26 top scorer) out until 2027 with thigh injury.  
 Budget: €4m · wage ceiling €n/am net
 
-- **Serginho** — 73.8/100 (good match, confidence medium)
-  - Serginho → Werder Bremen at CM: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (34).
-- **Filip Rózga** — 70.9/100 (good match, confidence medium)
-  - Filip Rózga → Werder Bremen at CM: good match (70.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Antonio Palumbo** — 70.6/100 (good match, confidence medium)
-  - Antonio Palumbo → Werder Bremen at CM: good match (70.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **László Bénes** — 79.6/100 (strong match, confidence medium)
+  - László Bénes → Werder Bremen at CM: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Serginho** — 75.7/100 (good match, confidence medium)
+  - Serginho → Werder Bremen at CM: good match (75.7/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (34).
+- **Denis Genreau** — 74.2/100 (good match, confidence medium)
+  - Denis Genreau → Werder Bremen at CM: good match (74.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ## Sources
 

@@ -3,15 +3,19 @@
   "name": "David Babunski",
   "age": 32,
   "date_of_birth": "1994-03-01",
-  "nationality": ["MKD"],
+  "nationality": [
+    "MKD"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "FK Vardar",
   "current_club_league": "Macedonian First Football League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.25,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,14 +39,29 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["La Masia (Barcelona) academy graduate", "attacking midfielder", "wide-ranging career: Barcelona B, Red Star Belgrade (2016 SuperLiga winner), Japan, Romania, Hungary, Dundee United (Scotland)", "returned to boyhood-country club Vardar wearing No.6"],
+    "tags": [
+      "La Masia (Barcelona) academy graduate",
+      "attacking midfielder",
+      "wide-ranging career: Barcelona B, Red Star Belgrade (2016 SuperLiga winner), Japan, Romania, Hungary, Dundee United (Scotland)",
+      "returned to boyhood-country club Vardar wearing No.6"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["mk", "es", "en"],
+    "languages": [
+      "mk",
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +70,15 @@
     "preferred_clubs": [],
     "notes": "Seven years at Barcelona's La Masia academy alongside Gerard Deulofeu and Adama Traoré before senior career in Serbia, Japan, Romania, Hungary and Scotland."
   },
-  "sources": ["https://en.wikipedia.org/wiki/David_Babunski", "https://www.fotmob.com/players/477614/david-babunski"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/David_Babunski",
+    "https://www.fotmob.com/players/477614/david-babunski",
+    "https://www.transfermarkt.co.uk/david-babunski/profil/spieler/133628",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age 32, well outside pilot's usual 18-27 target band; included for his distinctive La Masia-to-Vardar career story rather than as a prime transfer target. 2025/26 season stats, contract and market value not found via search -> null."
+    "notes": "Age 32, well outside pilot's usual 18-27 target band; included for his distinctive La Masia-to-Vardar career story rather than as a prime transfer target. 2025/26 season stats, contract and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2025-12-18)."
   }
 }

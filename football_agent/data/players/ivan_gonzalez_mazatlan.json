@@ -3,15 +3,19 @@
   "name": "Iván González",
   "age": 19,
   "date_of_birth": "2006-10-06",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "RB",
-  "secondary_positions": ["RWB"],
+  "secondary_positions": [
+    "RWB"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 175,
   "current_club": "Mazatlán FC",
   "current_club_league": "Liga MX",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.1,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.sofascore.com/football/player/ivan-gonzalez/2193631",
     "https://www.fotmob.com/players/1783542/ivan-gonzalez",
-    "https://www.espn.com/soccer/team/squad/_/id/20702/mazatlan-fc"
+    "https://www.espn.com/soccer/team/squad/_/id/20702/mazatlan-fc",
+    "https://www.transfermarkt.co.uk/ivan-gonzalez/profil/spieler/1200339",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, position, and 2025/26 Apertura sample (221 minutes, 0g/0a, avg FotMob rating 6.28, 1 yellow) from a search-engine synthesized answer citing FotMob/ESPN squad-list snippets. National-team involvement described only generically ('plays for the Mexico national team') without confirmation of youth vs senior level; not verified further given search budget, so treated as unconfirmed and omitted from style_profile as a caps count. Still an early-career fringe squad player rather than an established starter -- included for genuine Mazatlán academy pedigree, low confidence overall."
+    "notes": "DOB, position, and 2025/26 Apertura sample (221 minutes, 0g/0a, avg FotMob rating 6.28, 1 yellow) from a search-engine synthesized answer citing FotMob/ESPN squad-list snippets. National-team involvement described only generically ('plays for the Mexico national team') without confirmation of youth vs senior level; not verified further given search budget, so treated as unconfirmed and omitted from style_profile as a caps count. Still an early-career fringe squad player rather than an established starter -- included for genuine Mazatlán academy pedigree, low confidence overall. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-05-20)."
   }
 }

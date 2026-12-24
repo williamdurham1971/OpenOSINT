@@ -3,11 +3,13 @@
   "name": "Erison",
   "age": 27,
   "date_of_birth": "1999-04-13",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 180,
   "current_club": "Kawasaki Frontale",
   "current_club_league": "J1 League",
   "contract_until": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Erison_(footballer)",
     "https://www.jleague.co/en/players/7835/ERISON/",
-    "https://www.fotmob.com/players/1227341"
+    "https://www.fotmob.com/players/1227341",
+    "https://www.transfermarkt.co.uk/erison/profil/spieler/787238",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 13 April 1999, Brazilian, full name Erison Danilo de Souza, Kawasaki Frontale striker since 2024) and cumulative career record (26 goals/69 apps 2024-2026) confirmed via Wikipedia/J.League profile. 2026 season tally of 6 goals is from a mid-season aiscore/fotmob-derived snapshot, so apps and full-season totals may be incomplete and are left null where not explicitly given. Market value (~EUR 2.0m) from fotmob squad-value data. No contract-until date, fee, or transfer-preference statement found."
+    "notes": "Bio (DOB 13 April 1999, Brazilian, full name Erison Danilo de Souza, Kawasaki Frontale striker since 2024) and cumulative career record (26 goals/69 apps 2024-2026) confirmed via Wikipedia/J.League profile. 2026 season tally of 6 goals is from a mid-season aiscore/fotmob-derived snapshot, so apps and full-season totals may be incomplete and are left null where not explicitly given. Market value (~EUR 2.0m) from fotmob squad-value data. No contract-until date, fee, or transfer-preference statement found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

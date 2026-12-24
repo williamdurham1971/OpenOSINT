@@ -13,7 +13,7 @@
   "current_club": "Real Sociedad",
   "current_club_league": "La Liga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,13 @@
   "sources": [
     "https://us.soccerway.com/player/oskarsson-orri-steinn/K2gCwDJE/",
     "https://www.footballtransfers.com/en/players/orri-steinn-oskarsson-1",
-    "https://www.espn.com/soccer/player/stats/_/id/341367/orri-oskarsson"
+    "https://www.espn.com/soccer/player/stats/_/id/341367/orri-oskarsson",
+    "https://www.transfermarkt.co.uk/orri-oskarsson/profil/spieler/660438",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "2025/26 = 4 goals in 13 apps (Soccerway; competition scope not explicit, starts/minutes null). Contract to 30 Jun 2030; joined for EUR 20m (footballtransfers). Market value: ETV EUR 13.8-16.8m, another source EUR 11.4m (platform unclear) -> null. Availability 'open to move' is researcher's inference from low minutes, not sourced. DOB/height from general knowledge. estimated_fee is researcher's estimate."
+    "notes": "2025/26 = 4 goals in 13 apps (Soccerway; competition scope not explicit, starts/minutes null). Contract to 30 Jun 2030; joined for EUR 20m (footballtransfers). Market value: ETV EUR 13.8-16.8m, another source EUR 11.4m (platform unclear) -> null. Availability 'open to move' is researcher's inference from low minutes, not sourced. DOB/height from general knowledge. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-05)."
   }
 }

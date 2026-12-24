@@ -15,7 +15,7 @@
   "current_club": "Tigres UANL",
   "current_club_league": "Liga MX",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": 7,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +67,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Diego_S%C3%A1nchez_(footballer,_born_2005)",
     "https://khelnow.com/football/who-is-diego-sanchez-tigres-uanl-wonderkid-202607",
-    "https://www.tigres.com.mx/en/team/diego-sanchez/"
+    "https://www.tigres.com.mx/en/team/diego-sanchez/",
+    "https://www.transfermarkt.co.uk/diego-sanchez/profil/spieler/1094408",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Liga MX runs calendar-year Apertura/Clausura tournaments; stats are Apertura 2026 only (season in progress). Market value and fee not sourced from Transfermarkt -> estimated_fee_eur_m is researcher's reasoned estimate for a fringe Liga MX first-teamer with youth-international pedigree."
+    "notes": "Liga MX runs calendar-year Apertura/Clausura tournaments; stats are Apertura 2026 only (season in progress). Market value and fee not sourced from Transfermarkt -> estimated_fee_eur_m is researcher's reasoned estimate for a fringe Liga MX first-teamer with youth-international pedigree. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-20)."
   }
 }

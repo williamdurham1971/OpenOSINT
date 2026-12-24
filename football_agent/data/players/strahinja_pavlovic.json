@@ -15,7 +15,7 @@
   "current_club": "AC Milan",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 40.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,11 +23,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 26,
-    "starts": null,
-    "minutes": null,
-    "goals": 4,
-    "assists": null,
+    "apps": 34,
+    "starts": 33,
+    "minutes": 2870,
+    "goals": 5,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -72,11 +72,13 @@
     "https://www.soccerway.com/player/pavlovic-strahinja/Qm2DVwBO/",
     "https://www.livescore.com/en/season-stats/strahinja-pavlovic/13291/",
     "https://www.footballtransfers.com/en/players/strahinja-pavlovich",
-    "https://one-versus-one.com/en/players/Strahinja-Pavlovic"
+    "https://one-versus-one.com/en/players/Strahinja-Pavlovic",
+    "https://www.transfermarkt.co.uk/strahinja-pavlovic/profil/spieler/574671",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26 Serie A: 26 apps, 4 goals. Market value EUR 18-35m range across platforms, Transfermarkt not seen -> null. Joined from Salzburg 2024 for EUR 18.5m. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26 Serie A: 26 apps, 4 goals. Market value EUR 18-35m range across platforms, Transfermarkt not seen -> null. Joined from Salzburg 2024 for EUR 18.5m. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 26, \"goals\": 4}. Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

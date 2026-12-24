@@ -15,7 +15,7 @@
   "current_club": "Juventus",
   "current_club_league": "Serie A",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": 22,
   "wage_eur_m_net": 2.5,
   "release_clause_eur_m": null,
@@ -70,11 +70,13 @@
     "https://www.blackwhitereadallover.com/transfers/40603/official-juventus-sign-bologna-center-back-jhon-lucumi-2026-serie-a-summer-transfers-team-news",
     "https://www.blackwhitereadallover.com/juventus-transfer-rumors-news/40583/jhon-lucumi-juventus-bologna-2026-serie-a-summer-transfer-rumors-done-deal",
     "https://m.aiscore.com/player-jhon-lucumi/69759ijvx3tok23",
-    "https://www.flashscoreusa.com/player/lucumi-jhon/O8NaVz3G/"
+    "https://www.flashscoreusa.com/player/lucumi-jhon/O8NaVz3G/",
+    "https://www.transfermarkt.co.uk/jhon-lucumi/profil/spieler/413565",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Joined Juventus from Bologna in summer 2026: EUR 19.5m initial, up to EUR 22m total, four-year contract to 2030, reported EUR 2.5m net/yr (BWRAO 'officially official'). His Bologna deal had one year left with a EUR 28m clause that expired mid-July. 2025/26 at Bologna: 29 Serie A apps, 1 goal, 5 yellows. Transfermarkt value not seen -> null. estimated_fee = fee just paid."
+    "notes": "Joined Juventus from Bologna in summer 2026: EUR 19.5m initial, up to EUR 22m total, four-year contract to 2030, reported EUR 2.5m net/yr (BWRAO 'officially official'). His Bologna deal had one year left with a EUR 28m clause that expired mid-July. 2025/26 at Bologna: 29 Serie A apps, 1 goal, 5 yellows. Transfermarkt value not seen -> null. estimated_fee = fee just paid. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

@@ -67,39 +67,39 @@ Profile: experienced right-sided CB for back three, 24-30
 Why: Bombito out after leg surgery and Rotowire flags defensive depth as Nice's main concern in Dec 2026  
 Budget: €6m · wage ceiling €n/am net
 
+- **Sean Zawadzki** — 82.9/100 (strong match, confidence medium)
+  - Sean Zawadzki → Nice at CB: strong match (82.9/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (53).
 - **Craig Halkett** — 81.3/100 (strong match, confidence medium)
   - Craig Halkett → Nice at CB: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 - **Jack Milne** — 80.2/100 (strong match, confidence medium)
   - Jack Milne → Nice at CB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Liam Scales** — 78.5/100 (strong match, confidence medium)
-  - Liam Scales → Nice at CB: strong match (78.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### DM — high priority
 Profile: defensive midfielder, 23-29  
 Why: Abergel (ACL) and Vanhoutte injured; Sanson not fit  
 Budget: €5m · wage ceiling €n/am net
 
+- **Sean Zawadzki** — 82.1/100 (strong match, confidence medium)
+  - Sean Zawadzki → Nice at DM: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
 - **Dálcio** — 81.5/100 (strong match, confidence medium)
   - Dálcio → Nice at DM: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 - **Jack Milne** — 79.4/100 (strong match, confidence medium)
   - Jack Milne → Nice at DM: strong match (79.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Njegoš Petrović** — 77.2/100 (good match, confidence medium)
-  - Njegoš Petrović → Nice at DM: good match (77.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### RB — medium priority
 Profile: right wing-back  
 Why: Antoine Mendy ACL  
 Budget: €4m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 70.9/100 (good match, confidence medium)
-  - Arnau Martínez → Nice at RB: good match (70.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Kevin Amaro** — 71.7/100 (good match, confidence medium)
+  - Kevin Amaro → Nice at RB: good match (71.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Pierre Kalulu** — 70.3/100 (good match, confidence medium)
   - Pierre Kalulu → Nice at RB: good match (70.3/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
   - ⚠ Current club publicly not selling.
-- **Mattia Zanotti** — 69.9/100 (good match, confidence medium)
-  - Mattia Zanotti → Nice at RB: good match (69.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Ronan Kpakio** — 70.0/100 (good match, confidence medium)
+  - Ronan Kpakio → Nice at RB: good match (70.0/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

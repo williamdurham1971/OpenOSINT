@@ -3,11 +3,15 @@
   "name": "Youcef Belaïli",
   "age": 34,
   "date_of_birth": "1992-03-14",
-  "nationality": ["ALG"],
+  "nationality": [
+    "ALG"
+  ],
   "position": "LW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 179,
   "current_club": "Espérance de Tunis",
   "current_club_league": "Ligue Professionnelle 1",
   "contract_until": null,
@@ -35,14 +39,28 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Algeria international left winger, 59 caps", "current Espérance de Tunis captain", "AFCON 2019 winner and FIFA Arab Cup 2021 winner with Algeria", "top scorer for Espérance across all competitions in 2024/25 (20 goals)"],
+    "tags": [
+      "Algeria international left winger, 59 caps",
+      "current Espérance de Tunis captain",
+      "AFCON 2019 winner and FIFA Arab Cup 2021 winner with Algeria",
+      "top scorer for Espérance across all competitions in 2024/25 (20 goals)"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": 5, "coachability": null, "resilience": null, "discipline": null, "notes": "Serves as club captain, a public leadership marker."},
+  "mental_profile": {
+    "leadership": 5,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": "Serves as club captain, a public leadership marker."
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +69,16 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://en.wikipedia.org/wiki/Youcef_Bela%C3%AFli", "https://www.fotmob.com/players/535523/mohamed-youcef-belaili", "https://www.espn.com/soccer/player/_/id/264770/Youcef-Bela%C3%AFli"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Youcef_Bela%C3%AFli",
+    "https://www.fotmob.com/players/535523/mohamed-youcef-belaili",
+    "https://www.espn.com/soccer/player/_/id/264770/Youcef-Bela%C3%AFli",
+    "https://www.transfermarkt.co.uk/youcef-belaili/profil/spieler/175014",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age 34, well above the pilot's usual 18-27 band; included for his very strong, highly-verified public profile (AFCON/Arab Cup winner, Espérance captain, 2024/25 season top scorer with 20 goals across competitions per a Wikipedia season page). Set availability to 'not for sale' reflecting his captain/talisman status, an inference rather than a direct sourced quote -> flagged. 2025/26-specific stats, contract and market value not found via search -> null."
+    "notes": "Age 34, well above the pilot's usual 18-27 band; included for his very strong, highly-verified public profile (AFCON/Arab Cup winner, Espérance captain, 2024/25 season top scorer with 20 goals across competitions per a Wikipedia season page). Set availability to 'not for sale' reflecting his captain/talisman status, an inference rather than a direct sourced quote -> flagged. 2025/26-specific stats, contract and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

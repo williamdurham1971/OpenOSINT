@@ -3,7 +3,9 @@
   "name": "Marko Gjorgjievski",
   "age": 26,
   "date_of_birth": "2000-04-18",
-  "nationality": ["MKD"],
+  "nationality": [
+    "MKD"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -11,7 +13,7 @@
   "current_club": "KF Shkëndija",
   "current_club_league": "Macedonian First Football League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.25,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,14 +37,26 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["tall target-man striker (190cm)", "wide-ranging career across North Macedonia, Serbia and Romania (CFR Cluj, Hermannstadt)", "North Macedonia U21/U19 international pedigree"],
+    "tags": [
+      "tall target-man striker (190cm)",
+      "wide-ranging career across North Macedonia, Serbia and Romania (CFR Cluj, Hermannstadt)",
+      "North Macedonia U21/U19 international pedigree"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["mk"],
+    "languages": [
+      "mk"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +65,15 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://www.fotmob.com/players/1114586/marko-gjorgjievski", "https://www.sofascore.com/football/player/marko-gjorgjievski/992208"],
+  "sources": [
+    "https://www.fotmob.com/players/1114586/marko-gjorgjievski",
+    "https://www.sofascore.com/football/player/marko-gjorgjievski/992208",
+    "https://www.transfermarkt.co.uk/marko-gjorgjievski/profil/spieler/584105",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio and 2025/26 stats (2 goals, 1 assist, 1102 minutes, 3 yellow cards) from FotMob/Sofascore snippets; yellow cards omitted (not in schema). Contract and market value not found via search -> null."
+    "notes": "Bio and 2025/26 stats (2 goals, 1 assist, 1102 minutes, 3 yellow cards) from FotMob/Sofascore snippets; yellow cards omitted (not in schema). Contract and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-08)."
   }
 }

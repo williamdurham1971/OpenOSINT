@@ -3,11 +3,15 @@
   "name": "Nguyen Hai Long",
   "age": 26,
   "date_of_birth": "2000-08-27",
-  "nationality": ["VIE"],
+  "nationality": [
+    "VIE"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "both",
+  "height_cm": 168,
   "current_club": "Ha Noi FC",
   "current_club_league": "V.League 1",
   "contract_until": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["vi"],
+    "languages": [
+      "vi"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Hai_Long",
     "https://vietnamnews.vn/sports/771272/from-an-outcast-to-a-rising-v-league-1-star.html",
-    "https://e.vnexpress.net/news/sports/football/vietnamese-midfielder-praised-for-performance-against-manchester-united-4891993.html"
+    "https://e.vnexpress.net/news/sports/football/vietnamese-midfielder-praised-for-performance-against-manchester-united-4891993.html",
+    "https://www.transfermarkt.co.uk/hai-long-nguyen/profil/spieler/743966",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 27 Aug 2000 in Quang Ninh. Trained at the Viettel Football Center (national U-13 runner-up, U-15 champion) before being let go and returning to train with Than Quang Ninh in 2015; now plays for Ha Noi FC (shirt no. 14), one of the assignment's named target clubs. 25 caps / 7 goals for the Vietnam national team as of the sourced snippet; won the AFF Cup / ASEAN Championship with Vietnam. A VnExpress headline references praise for his performance in a match against Manchester United, almost certainly an exhibition/summer-tour friendly rather than a competitive fixture -- flagged as such since the exact fixture context could not be independently confirmed from the snippet. No 2025/26 statistics, contract length or market value found -> null."
+    "notes": "Born 27 Aug 2000 in Quang Ninh. Trained at the Viettel Football Center (national U-13 runner-up, U-15 champion) before being let go and returning to train with Than Quang Ninh in 2015; now plays for Ha Noi FC (shirt no. 14), one of the assignment's named target clubs. 25 caps / 7 goals for the Vietnam national team as of the sourced snippet; won the AFF Cup / ASEAN Championship with Vietnam. A VnExpress headline references praise for his performance in a match against Manchester United, almost certainly an exhibition/summer-tour friendly rather than a competitive fixture -- flagged as such since the exact fixture context could not be independently confirmed from the snippet. No 2025/26 statistics, contract length or market value found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

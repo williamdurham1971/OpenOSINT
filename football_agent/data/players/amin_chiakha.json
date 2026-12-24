@@ -3,15 +3,17 @@
   "name": "Amin Chiakha",
   "age": 20,
   "date_of_birth": "2006-03-12",
-  "nationality": ["ALG"],
+  "nationality": [
+    "ALG"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 191,
   "current_club": "Rosenborg BK",
   "current_club_league": "Eliteserien",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr"],
+    "languages": [
+      "ar",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +70,13 @@
     "https://www.espn.com/soccer/player/_/id/387488/amin-chiakha",
     "https://www.fotmob.com/en-GB/players/1555050/amin-chiakha",
     "https://fbref.com/en/players/53955b35/Amin-Chiakha",
-    "https://www.topscorersfootball.com/eliteserien"
+    "https://www.topscorersfootball.com/eliteserien",
+    "https://www.transfermarkt.co.uk/amin-chiakha/profil/spieler/1017261",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "20-year-old Algerian forward, 2026 Eliteserien top scorer (13 goals) for Rosenborg BK. Age/height/nationality from a Fotmob/WhoScored-derived snippet, not independently cross-checked on a second primary source -> medium confidence. Apps/minutes/assists, market value, contract and wages not publicly available -> null. Fits the pilot's 18-27 target age band well and plays for a club outside the 36 UCL 2026/27 clubs."
+    "notes": "20-year-old Algerian forward, 2026 Eliteserien top scorer (13 goals) for Rosenborg BK. Age/height/nationality from a Fotmob/WhoScored-derived snippet, not independently cross-checked on a second primary source -> medium confidence. Apps/minutes/assists, market value, contract and wages not publicly available -> null. Fits the pilot's 18-27 target age band well and plays for a club outside the 36 UCL 2026/27 clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-28)."
   }
 }

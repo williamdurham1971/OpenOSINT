@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 18.0,
+    "market_value_date": "2023-06-27"
   },
   "destination_context": {
     "coach": "Luis Enrique",
@@ -45,11 +47,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 25,
+      "league_starts": 18,
+      "league_minutes": 1377,
+      "goals": 4,
+      "assists": 7
     },
     "loaned_out_within_12m": null,
     "left_within_24m": false,
@@ -60,11 +62,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Bradley_Barcola",
     "https://www.soccerway.com/player/barcola-bradley/lhGD3RgS",
-    "https://foxsports.com/articles/soccer/winger-bradley-barcola-moves-from-struggling-lyon-to-french-champion-paris-saintgermain"
+    "https://foxsports.com/articles/soccer/winger-bradley-barcola-moves-from-struggling-lyon-to-french-champion-paris-saintgermain",
+    "https://www.transfermarkt.co.uk/bradley-barcola/profil/spieler/708265",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee 45 (Soccerway, Wikipedia). Signed 31 Aug 2023, five-year deal. Pre-transfer 2022/23 Lyon stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 45 (Soccerway, Wikipedia). Signed 31 Aug 2023, five-year deal. Pre-transfer 2022/23 Lyon stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

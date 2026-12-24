@@ -79,25 +79,25 @@ Profile: progressive box-to-box/deep playmaker, 21-27
 Why: Tonali sold to Spurs and Bruno Guimaraes reportedly sold to Arsenal; current pivot Joelinton/Gonzalez with Miley injured.  
 Budget: €50m · wage ceiling €n/am net
 
+- **Kacper Kozłowski** — 84.9/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Newcastle at CM: strong match (84.9/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (48).
 - **Callum O'Hare** — 82.3/100 (strong match, confidence medium)
   - Callum O'Hare → Newcastle at CM: strong match (82.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Farès Chaïbi** — 82.2/100 (strong match, confidence medium)
   - Farès Chaïbi → Newcastle at CM: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Musab Al-Juwayr** — 81.9/100 (strong match, confidence medium)
-  - Musab Al-Juwayr → Newcastle at CM: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (47).
 
 ### RB — medium priority
 Profile: athletic right-back cover  
 Why: Trippier departed; Livramento out with knee injury leaving Dedic as only senior option.  
 Budget: €20m · wage ceiling €n/am net
 
+- **Arnau Martínez** — 79.5/100 (strong match, confidence medium)
+  - Arnau Martínez → Newcastle at RB: strong match (79.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
+- **Mattia Zanotti** — 77.9/100 (good match, confidence medium)
+  - Mattia Zanotti → Newcastle at RB: good match (77.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Fikayo Tomori** — 77.1/100 (good match, confidence medium)
   - Fikayo Tomori → Newcastle at RB: good match (77.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Colby Donovan** — 71.6/100 (good match, confidence medium)
-  - Colby Donovan → Newcastle at RB: good match (71.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Arnau Martínez** — 71.3/100 (good match, confidence medium)
-  - Arnau Martínez → Newcastle at RB: good match (71.3/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
 
 ### LW — medium priority
 Profile: direct 1v1 winger  
@@ -106,11 +106,10 @@ Budget: €35m · wage ceiling €n/am net
 
 - **Oswin Appollis** — 80.1/100 (strong match, confidence medium)
   - Oswin Appollis → Newcastle at LW: strong match (80.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Lameck Banda** — 76.4/100 (good match, confidence medium)
+  - Lameck Banda → Newcastle at LW: good match (76.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Leandro Trossard** — 74.3/100 (good match, confidence medium)
   - Leandro Trossard → Newcastle at LW: good match (74.3/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
-  - ⚠ Current club publicly not selling.
-- **Marcus Tavernier** — 73.2/100 (good match, confidence medium)
-  - Marcus Tavernier → Newcastle at LW: good match (73.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 
 ## Sources

@@ -3,15 +3,17 @@
   "name": "Thomas Meunier",
   "age": 34,
   "date_of_birth": "1991-09-12",
-  "nationality": ["BEL"],
+  "nationality": [
+    "BEL"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 190,
   "current_club": "Sunderland",
   "current_club_league": "Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["veteran Belgium international right-back", "developed at Club Brugge (converted from winger to RB there)", "played at Lille 2024-2026 before joining newly-promoted Sunderland", "part of Belgium's 2026 World Cup Group G squad"],
+    "tags": [
+      "veteran Belgium international right-back",
+      "developed at Club Brugge (converted from winger to RB there)",
+      "played at Lille 2024-2026 before joining newly-promoted Sunderland",
+      "part of Belgium's 2026 World Cup Group G squad"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "en"],
+    "languages": [
+      "fr",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Thomas_Meunier",
     "https://the-goalpost.com/players/thomas-meunier",
-    "https://fbref.com/en/players/e162b013/Thomas-Meunier"
+    "https://fbref.com/en/players/e162b013/Thomas-Meunier",
+    "https://www.transfermarkt.co.uk/thomas-meunier/profil/spieler/100986",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address RB under-representation via a promoted Premier League club (Sunderland). DOB per Wikipedia. Career path (Club Brugge to Lille 2024-2026 to Sunderland 2026) per fotmob/fandom snippets. 2025/26 statline, height, contract length, wages, market value not found -> null. Neither Club Brugge (his development club, and note it IS one of the 36 UCL pilot clubs, but he left it in 2015/16 long ago) nor Sunderland/Lille are current affiliations that trigger exclusion."
+    "notes": "Added to address RB under-representation via a promoted Premier League club (Sunderland). DOB per Wikipedia. Career path (Club Brugge to Lille 2024-2026 to Sunderland 2026) per fotmob/fandom snippets. 2025/26 statline, height, contract length, wages, market value not found -> null. Neither Club Brugge (his development club, and note it IS one of the 36 UCL pilot clubs, but he left it in 2015/16 long ago) nor Sunderland/Lille are current affiliations that trigger exclusion. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

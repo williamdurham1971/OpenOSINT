@@ -3,15 +3,17 @@
   "name": "Aiden Hezarkhani",
   "age": 19,
   "date_of_birth": "2007-06-28",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "RW",
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": null,
   "current_club": "Real Salt Lake",
   "current_club_league": "MLS",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   },
   "sources": [
     "https://www.rsl.com/news/real-salt-lake-youth-players-shine-brightly-in-fast-2026-start",
-    "https://www.espn.com/soccer/team/squad/_/id/4771/real-salt-lake"
+    "https://www.espn.com/soccer/team/squad/_/id/4771/real-salt-lake",
+    "https://www.transfermarkt.co.uk/aiden-hezarkhani/profil/spieler/1242126",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, foot, and early-2026 stats (2 goals in 322 minutes across 2 starts) from an RSL.com feature and squad-list snippet. Small sample size (breakout still in progress); market value, full-season stats and contract details not found -> null."
+    "notes": "DOB, foot, and early-2026 stats (2 goals in 322 minutes across 2 starts) from an RSL.com feature and squad-list snippet. Small sample size (breakout still in progress); market value, full-season stats and contract details not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

@@ -86,12 +86,12 @@ Profile: mobile No.9, 22-27
 Why: Openda (loan) injured; Merah used as false nine  
 Budget: €15m · wage ceiling €n/am net
 
+- **Mohamed Bayo** — 76.5/100 (good match, confidence medium)
+  - Mohamed Bayo → Lyon at ST: good match (76.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Juan Santos** — 75.1/100 (good match, confidence medium)
+  - Juan Santos → Lyon at ST: good match (75.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Andrej Ilić** — 74.4/100 (good match, confidence medium)
   - Andrej Ilić → Lyon at ST: good match (74.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 73.6/100 (good match, confidence medium)
-  - Leandro Godoy → Lyon at ST: good match (73.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Ibrahima Baldé** — 72.5/100 (good match, confidence medium)
-  - Ibrahima Baldé → Lyon at ST: good match (72.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### LW — low priority
 Profile: 1v1 winger  
@@ -102,8 +102,8 @@ Budget: €10m · wage ceiling €n/am net
   - Alassane Gueye → Lyon at LW: good match (70.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Oswin Appollis** — 70.5/100 (good match, confidence medium)
   - Oswin Appollis → Lyon at LW: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-- **Hugo Álvarez** — 68.2/100 (good match, confidence medium)
-  - Hugo Álvarez → Lyon at LW: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Lorenzo Biliboc** — 69.8/100 (good match, confidence medium)
+  - Lorenzo Biliboc → Lyon at LW: good match (69.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 
 ## Sources
 

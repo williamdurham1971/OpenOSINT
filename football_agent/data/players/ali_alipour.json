@@ -8,12 +8,12 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 181,
   "current_club": "Persepolis FC",
   "current_club_league": "Persian Gulf Pro League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.7,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Ali_Alipour",
-    "https://www.fotmob.com/en-GB/players/505960/ali-alipour"
+    "https://www.fotmob.com/en-GB/players/505960/ali-alipour",
+    "https://www.transfermarkt.co.uk/ali-alipour/profil/spieler/249360",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 11 Nov 1995, 181cm. Iran international (15 caps, 1 goal since 2018). Leads Persepolis's 2025/26 league scoring with 6 goals as of search date. Returned to Persepolis on a free transfer from Gil Vicente (Portugal) in 2024. Note: the 2025/26 Persian Gulf Pro League season was suspended indefinitely in early 2026 due to the Iran war, so season stats are incomplete and league status/current club currency should be treated with caution -> confidence low."
+    "notes": "DOB 11 Nov 1995, 181cm. Iran international (15 caps, 1 goal since 2018). Leads Persepolis's 2025/26 league scoring with 6 goals as of search date. Returned to Persepolis on a free transfer from Gil Vicente (Portugal) in 2024. Note: the 2025/26 Persian Gulf Pro League season was suspended indefinitely in early 2026 due to the Iran war, so season stats are incomplete and league status/current club currency should be treated with caution -> confidence low. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

@@ -16,7 +16,7 @@
   "current_club": "Valencia CF",
   "current_club_league": "La Liga",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 9.0,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": 24,
-    "starts": null,
-    "minutes": null,
-    "goals": 3,
-    "assists": 2,
+    "apps": 34,
+    "starts": 20,
+    "minutes": 1763,
+    "goals": 4,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -76,11 +76,13 @@
     "https://www.valenciacf.com/official-statement-diego-lopez",
     "https://www.footballtransfers.com/en/players/diego-lopez-11",
     "https://www.besoccer.com/player/d-lopez-879174",
-    "https://www.transferfeed.com/transfers/diego-lopez-valencia/12358138"
+    "https://www.transferfeed.com/transfers/diego-lopez-valencia/12358138",
+    "https://www.transfermarkt.co.uk/diego-lopez/profil/spieler/617081",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Renewal to June 2029 per Valencia official statement. DOB 13 May 2002, 172 cm (BeSoccer). 2025/26 La Liga: 24 apps, 3 goals, 2 assists (snippet; starts/minutes not given). Market value: only ETV (EUR 14.1-17.2m) seen; Transfermarkt not seen -> null. estimated_fee is researcher's estimate."
+    "notes": "Renewal to June 2029 per Valencia official statement. DOB 13 May 2002, 172 cm (BeSoccer). 2025/26 La Liga: 24 apps, 3 goals, 2 assists (snippet; starts/minutes not given). Market value: only ETV (EUR 14.1-17.2m) seen; Transfermarkt not seen -> null. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 24, \"goals\": 3, \"assists\": 2}. Filled market_value_eur_m (value dated 2026-06-05)."
   }
 }

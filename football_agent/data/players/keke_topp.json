@@ -3,15 +3,17 @@
   "name": "Keke Topp",
   "age": 22,
   "date_of_birth": "2004-03-25",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 192,
   "current_club": "SV Werder Bremen",
   "current_club_league": "Bundesliga",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,9 +37,15 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["target man height (1.92m)", "rotation/backup striker", "low output relative to minutes"],
+    "tags": [
+      "target man height (1.92m)",
+      "rotation/backup striker",
+      "low output relative to minutes"
+    ],
     "best_system": [],
-    "weak_in": ["converting chances - only 1 goal from 631 minutes in 2025/26"]
+    "weak_in": [
+      "converting chances - only 1 goal from 631 minutes in 2025/26"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -47,10 +55,16 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "knee", "season": "2025/26", "days_out": null}
+    {
+      "type": "knee",
+      "season": "2025/26",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +73,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Keke_Topp",
     "https://www.bundesliga.com/en/player/keke-topp",
-    "https://fbref.com/en/players/ebb32f3a/Keke-Topp"
+    "https://fbref.com/en/players/ebb32f3a/Keke-Topp",
+    "https://www.transfermarkt.co.uk/keke-topp/profil/spieler/701757",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "20 apps/631 min/1 goal/1 assist 2025/26 Bundesliga corroborated via Bundesliga.com and fbref-referenced search snippets. Currently carrying a knee injury per search results as of Sept 2026; duration unknown. Market value not retrieved -> null; estimated_fee_eur_m is the researcher's rough estimate for a squad-depth forward with mediocre output, not a sourced figure."
+    "notes": "20 apps/631 min/1 goal/1 assist 2025/26 Bundesliga corroborated via Bundesliga.com and fbref-referenced search snippets. Currently carrying a knee injury per search results as of Sept 2026; duration unknown. Market value not retrieved -> null; estimated_fee_eur_m is the researcher's rough estimate for a squad-depth forward with mediocre output, not a sourced figure. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-27)."
   }
 }

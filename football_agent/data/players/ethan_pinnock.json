@@ -3,11 +3,13 @@
   "name": "Ethan Pinnock",
   "age": 32,
   "date_of_birth": "1993-05-29",
-  "nationality": ["JAM"],
+  "nationality": [
+    "JAM"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 194,
   "current_club": "Coventry City",
   "current_club_league": "Premier League",
   "contract_until": 2027,
@@ -21,9 +23,9 @@
     "competition": "Premier League",
     "apps": 4,
     "starts": 4,
-    "minutes": null,
+    "minutes": 321,
     "goals": 0,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,21 +37,44 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["veteran center-back", "Jamaica international", "signed new 4-year deal to 2027", "limited 2025/26 minutes (4 apps by late March)"],
+    "tags": [
+      "veteran center-back",
+      "Jamaica international",
+      "signed new 4-year deal to 2027",
+      "limited 2025/26 minutes (4 apps by late March)"
+    ],
     "best_system": [],
-    "weak_in": ["age-related decline in pace at 32"]
+    "weak_in": [
+      "age-related decline in pace at 32"
+    ]
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["en"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
+  "off_pitch": {
+    "languages": [
+      "en"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
   "sources": [
     "https://uk.soccerway.com/player/pinnock-ethan/EsUW9DS3/",
     "https://www.fotmob.com/ja/players/711357/ethan-pinnock",
-    "https://www.brentfordfc.com/en/news/first-team-ethan-pinnock-brentford-coventry-city-transfer"
+    "https://www.brentfordfc.com/en/news/first-team-ethan-pinnock-brentford-coventry-city-transfer",
+    "https://www.transfermarkt.co.uk/ethan-pinnock/profil/spieler/442248",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Market value EUR 4.0m per fotmob/soccerway. Only 4 Premier League apps recorded through late March in the 2025/26 season snippet retrieved, suggesting reduced role behind other CBs - not confirmed why (rotation vs injury). estimated_fee_eur_m is a researcher estimate reflecting age and reduced playing time. UPDATE 2026-12-07: current_club changed Brentford -> Coventry City; Brentford confirmed the permanent transfer (Aug 2026, brentfordfc.com). contract_until (2027), availability, market value and estimated fee still describe his Brentford situation and were NOT re-researched; media report a Coventry deal to 2029 (not club-confirmed)."
+    "notes": "Market value EUR 4.0m per fotmob/soccerway. Only 4 Premier League apps recorded through late March in the 2025/26 season snippet retrieved, suggesting reduced role behind other CBs - not confirmed why (rotation vs injury). estimated_fee_eur_m is a researcher estimate reflecting age and reduced playing time. UPDATE 2026-12-07: current_club changed Brentford -> Coventry City; Brentford confirmed the permanent transfer (Aug 2026, brentfordfc.com). contract_until (2027), availability, market value and estimated fee still describe his Brentford situation and were NOT re-researched; media report a Coventry deal to 2029 (not club-confirmed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set minutes, assists. Filled preferred_foot, height_cm."
   }
 }

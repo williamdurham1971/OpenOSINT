@@ -3,15 +3,18 @@
   "name": "Santiago Ramos Mingo",
   "age": 24,
   "date_of_birth": "2001-11-21",
-  "nationality": ["ARG", "ITA"],
+  "nationality": [
+    "ARG",
+    "ITA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 186,
   "current_club": "EC Bahia",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -51,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "pt"],
+    "languages": [
+      "es",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
     "https://atarde.com.br/esportes/ecbahia/bahia-estipula-valor-minimo-para-negociar-ramos-mingo-alvo-de-clubes-europeus-1398960",
     "https://www.bnews.com.br/noticias/esporte/vai-sair-zagueiro-do-bahia-e-monitorado-por-nova-equipe-europeia-saiba-qual.html",
     "https://en.wikipedia.org/wiki/Santiago_Ramos_Mingo",
-    "https://www.ogol.com.br/jogador/santiago-ramos-mingo/733142"
+    "https://www.ogol.com.br/jogador/santiago-ramos-mingo/733142",
+    "https://www.transfermarkt.co.uk/santiago-ramos-mingo/profil/spieler/688593",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Dual Argentina/Italy nationality, Boca Juniors origin, USD 4.5m Bahia transfer (Jan 2025) and contract to end-2029 are corroborated across Wikipedia and ogol.com.br. Olympique de Marseille interest and Bahia's minimum-price stance ('does not negotiate for less than ~EUR 10m') are reported by A TARDE (atarde.com.br) - 'not for sale' below that threshold reflects the club's stated position, not a confirmed rejection of Marseille specifically. estimated_fee_eur_m, market value and wage not independently confirmed -> null."
+    "notes": "Dual Argentina/Italy nationality, Boca Juniors origin, USD 4.5m Bahia transfer (Jan 2025) and contract to end-2029 are corroborated across Wikipedia and ogol.com.br. Olympique de Marseille interest and Bahia's minimum-price stance ('does not negotiate for less than ~EUR 10m') are reported by A TARDE (atarde.com.br) - 'not for sale' below that threshold reflects the club's stated position, not a confirmed rejection of Marseille specifically. estimated_fee_eur_m, market value and wage not independently confirmed -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

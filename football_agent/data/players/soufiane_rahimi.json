@@ -10,12 +10,12 @@
   "secondary_positions": [
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Al Ain FC",
   "current_club_league": "UAE Pro League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 6.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Soufiane_Rahimi",
-    "https://www.fotmob.com/players/988749"
+    "https://www.fotmob.com/players/988749",
+    "https://www.transfermarkt.co.uk/soufiane-rahimi/profil/spieler/598506",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 2 June 1996. 2025/26 UAE Pro League: 4 goals, 4 assists, 953 minutes as of search date. Career at Al Ain: 47 goals in 109 apps since 2021; prior Raja CA spell (2017-2021, 30 goals in 83 apps). Morocco senior international with 43 caps/14 goals, AFCON 2025 winner. Higher estimated_fee reflects proven Gulf-league goal output and continental honours despite being over 25."
+    "notes": "DOB 2 June 1996. 2025/26 UAE Pro League: 4 goals, 4 assists, 953 minutes as of search date. Career at Al Ain: 47 goals in 109 apps since 2021; prior Raja CA spell (2017-2021, 30 goals in 83 apps). Morocco senior international with 43 caps/14 goals, AFCON 2025 winner. Higher estimated_fee reflects proven Gulf-league goal output and continental honours despite being over 25. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

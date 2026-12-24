@@ -3,15 +3,17 @@
   "name": "Charlie Pavey",
   "age": 18,
   "date_of_birth": "2008-06-07",
-  "nationality": ["SWE"],
+  "nationality": [
+    "SWE"
+  ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": null,
   "current_club": "AIK",
   "current_club_league": "Allsvenskan",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.4,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -42,7 +44,9 @@
       "still very limited senior minutes so far (144 minutes in 2026 Allsvenskan)"
     ],
     "best_system": [],
-    "weak_in": ["minimal first-team sample size to date"]
+    "weak_in": [
+      "minimal first-team sample size to date"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sv"],
+    "languages": [
+      "sv"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Charlie_Pavey",
     "https://www.fotmob.com/players/1711401",
     "https://www.hudl.com/blog/three-talents-scandinavia-2026",
-    "https://www.espn.com/soccer/player/_/id/353460/charlie-pavey"
+    "https://www.espn.com/soccer/player/_/id/353460/charlie-pavey",
+    "https://www.transfermarkt.co.uk/charlie-pavey/profil/spieler/1183410",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, contract (through 31 Dec 2027), Sweden youth caps, and the PSV Eindhoven-rejection story confirmed via Wikipedia and a Hudl scouting blog naming him as one of '3 Scandinavian talents to watch in 2026'. 2026 stats (144 minutes, 0g/0a, 1 yellow card) from fotmob; apps/starts not found separately -> null. Market value and wage not found -> null."
+    "notes": "DOB, contract (through 31 Dec 2027), Sweden youth caps, and the PSV Eindhoven-rejection story confirmed via Wikipedia and a Hudl scouting blog naming him as one of '3 Scandinavian talents to watch in 2026'. 2026 stats (144 minutes, 0g/0a, 1 yellow card) from fotmob; apps/starts not found separately -> null. Market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-03-30)."
   }
 }

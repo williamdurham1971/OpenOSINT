@@ -12,7 +12,7 @@
   "height_cm": 190,
   "current_club": "Eintracht Frankfurt (loan from SC Freiburg)",
   "current_club_league": "Bundesliga",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 25,
   "estimated_fee_eur_m": 22,
   "wage_eur_m_net": null,
@@ -77,11 +77,13 @@
     "https://footystats.org/players/germany/noah-atubolu",
     "https://www.wkyc.com/article/syndication/associatedpress/frankfurt-signs-goalkeeper-noah-atubolu-from-freiburg-as-the-bundesliga-season-starts/616-3500bc0f-4c38-464c-b057-49a07ea94cc1",
     "https://www.badische-zeitung.de/noah-atubolu-verlaesst-den-sc-freiburg-das-ende-einer-irrwitzigen-transfergeschichte",
-    "https://www.watson.ch/sport/transferticker/483686793-transfer-news-noah-atubolu-von-freiburg-nach-frankfurt"
+    "https://www.watson.ch/sport/transferticker/483686793-transfer-news-noah-atubolu-von-freiburg-nach-frankfurt",
+    "https://www.transfermarkt.co.uk/noah-atubolu/profil/spieler/526845",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "CLUB AFTER SUMMER 2026: Eintracht Frankfurt on a season-long loan from SC Freiburg, completed 28 Aug 2026 (AP via WKYC, Watson, Badische Zeitung), with a purchase option that becomes an obligation under undisclosed conditions. He EXTENDED his Freiburg contract as part of the deal - new end date not disclosed, so contract_until null (previous deal ran to Jun 2027). market_value_eur_m = Transfermarkt EUR 25.0m (Jun 2026 report; Soccerway shows 19.0m). 2025/26 Bundesliga: 34 apps/starts, 3,060 min, 6 clean sheets, 52 conceded, 101 saves / 158 shots (Opta Analyst / FootyStats). estimated_fee_eur_m 22 = researcher estimate anchored on MV; the Frankfurt obligation price was not disclosed. Practically unavailable for Jan 2027."
+    "notes": "CLUB AFTER SUMMER 2026: Eintracht Frankfurt on a season-long loan from SC Freiburg, completed 28 Aug 2026 (AP via WKYC, Watson, Badische Zeitung), with a purchase option that becomes an obligation under undisclosed conditions. He EXTENDED his Freiburg contract as part of the deal - new end date not disclosed, so contract_until null (previous deal ran to Jun 2027). market_value_eur_m = Transfermarkt EUR 25.0m (Jun 2026 report; Soccerway shows 19.0m). 2025/26 Bundesliga: 34 apps/starts, 3,060 min, 6 clean sheets, 52 conceded, 101 saves / 158 shots (Opta Analyst / FootyStats). estimated_fee_eur_m 22 = researcher estimate anchored on MV; the Frankfurt obligation price was not disclosed. Practically unavailable for Jan 2027. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled contract_until."
   }
 }

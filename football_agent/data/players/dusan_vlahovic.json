@@ -3,15 +3,17 @@
   "name": "Dušan Vlahović",
   "age": 26,
   "date_of_birth": "2000-01-28",
-  "nationality": ["SRB"],
+  "nationality": [
+    "SRB"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 190,
   "current_club": "Juventus",
   "current_club_league": "Serie A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 35.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -20,8 +22,8 @@
   "stats_2025_26": {
     "competition": "Serie A",
     "apps": 19,
-    "starts": null,
-    "minutes": null,
+    "starts": 11,
+    "minutes": 970,
     "goals": 7,
     "assists": 1,
     "xg": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sr", "it"],
+    "languages": [
+      "sr",
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [
       "Quoted saying he is 'only thinking about the present' when asked about renewing his Juventus contract (2025/26 season)."
@@ -68,11 +73,13 @@
     "https://www.fotmob.com/players/737857/dusan-vlahovic",
     "https://www.sportbusy.com/players/soccer/235677/",
     "https://www.blackwhitereadallover.com/serie-a-campionato-2025-26-juventus/38973/same-goals-different-story-what-the-numbers-actually-say-about-dusan-vlahovic",
-    "https://footystats.org/players/serbia/dusan-vlahovic"
+    "https://footystats.org/players/serbia/dusan-vlahovic",
+    "https://www.transfermarkt.co.uk/dusan-vlahovic/profil/spieler/357498",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (28 Jan 2000) from FotMob. 2025/26 Serie A stats (19 apps, 7 goals, 1 assist) cross-referenced between sportbusy.com and statmuse-derived snippets. Exact current contract expiry date not confirmed in this search session (widely reported historically as June 2026, but a search result implied ongoing 2025/26-season renewal talks, which would be inconsistent with an already-expired contract, so left null rather than guessed). Note: Juventus is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Inter, Napoli, Roma and Como are the Italian entries there), so he is in scope. Market value, wage and fee not found -> null."
+    "notes": "DOB (28 Jan 2000) from FotMob. 2025/26 Serie A stats (19 apps, 7 goals, 1 assist) cross-referenced between sportbusy.com and statmuse-derived snippets. Exact current contract expiry date not confirmed in this search session (widely reported historically as June 2026, but a search result implied ongoing 2025/26-season renewal talks, which would be inconsistent with an already-expired contract, so left null rather than guessed). Note: Juventus is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Inter, Napoli, Roma and Como are the Italian entries there), so he is in scope. Market value, wage and fee not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set starts, minutes. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

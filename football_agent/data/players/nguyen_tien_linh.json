@@ -3,11 +3,13 @@
   "name": "Nguyen Tien Linh",
   "age": 28,
   "date_of_birth": "1997-10-20",
-  "nationality": ["VIE"],
+  "nationality": [
+    "VIE"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Cong An Ho Chi Minh City",
   "current_club_league": "V.League 1",
   "contract_until": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["vi"],
+    "languages": [
+      "vi"
+    ],
     "family_situation": null,
     "public_statements": [
       "Publicly stated (vietnam.vn, 2026) that he hopes to still be called up to the Vietnamese national team after being left out of a squad and after winning the National Cup with his club."
@@ -67,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Ti%E1%BA%BFn_Linh",
     "https://www.fotmob.com/players/747451/nguyen-tien-linh",
-    "https://www.vietnam.vn/en/tien-linh-mong-van-duoc-goi-len-tuyen-viet-nam"
+    "https://www.vietnam.vn/en/tien-linh-mong-van-duoc-goi-len-tuyen-viet-nam",
+    "https://www.transfermarkt.co.uk/tien-linh-nguyen/profil/spieler/432433",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 20 Oct 1997 in Cam Giang, Hai Duong. Youth/senior career at Becamex Binh Duong 2016-2025 (181 apps, 70 goals), moved to Cong An Ho Chi Minh City in 2025 as captain. 66 caps / 26 goals for Vietnam; won ASEAN Championship 2018 and 2024, SEA Games gold 2019 and 2021, and the 2024 Vietnamese Golden Ball (Vietnam's Ballon d'Or equivalent). Current club is Cong An Ho Chi Minh City, not one of the three named target clubs (Hanoi FC / Cong An Ha Noi / Viettel), included as a fallback-scope V.League 1 star with an exceptionally well-documented national-team career; 2025/26 club statistics not found in snippets -> null."
+    "notes": "Born 20 Oct 1997 in Cam Giang, Hai Duong. Youth/senior career at Becamex Binh Duong 2016-2025 (181 apps, 70 goals), moved to Cong An Ho Chi Minh City in 2025 as captain. 66 caps / 26 goals for Vietnam; won ASEAN Championship 2018 and 2024, SEA Games gold 2019 and 2021, and the 2024 Vietnamese Golden Ball (Vietnam's Ballon d'Or equivalent). Current club is Cong An Ho Chi Minh City, not one of the three named target clubs (Hanoi FC / Cong An Ha Noi / Viettel), included as a fallback-scope V.League 1 star with an exceptionally well-documented national-team career; 2025/26 club statistics not found in snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

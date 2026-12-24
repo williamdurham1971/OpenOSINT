@@ -36,7 +36,9 @@
       "pressing",
       "high work rate"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 25.0,
+    "market_value_date": "2022-05-27"
   },
   "destination_context": {
     "coach": "Jesse Marsch",
@@ -50,8 +52,8 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 36,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 28,
+      "league_minutes": 2383,
       "goals": 1,
       "assists": 3
     },
@@ -65,11 +67,13 @@
     "https://www.skysports.com/football/news/11715/12621990/leeds-sign-salzburg-midfielder-aaronson-on-five-year-deal",
     "https://itv.com/news/calendar/2022-05-26/leeds-uniteds-new-25m-signing",
     "https://www.goal.com/en/lists/stuff-happens-usmnt-star-brenden-aaronson-what-went-wrong-leeds-annoying-start-union-berlin-loan-transfer/blt8cd49e3197439d72",
-    "https://www.bundesliga.com/en/bundesliga/news/brenden-aaronson-joins-union-berlin-on-loan-from-leeds-united-23950"
+    "https://www.bundesliga.com/en/bundesliga/news/brenden-aaronson-joins-union-berlin-on-loan-from-leeds-united-23950",
+    "https://www.transfermarkt.co.uk/brenden-aaronson/profil/spieler/393323",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR29m (Sky) / ~GBP25m (ITV); undisclosed officially. Deal agreed May 2022. Pre stats all comps (Bundesliga-only not found). Season-1 36 PL apps/1g/3a per one report; others give 40-41 all comps. loaned_out_within_12m: loan in July 2023 = next summer window, roughly 12-13 months after signing; flagged ambiguous. replacing_player Raphinha (sold to Barcelona Jul 2022) general record, unsourced. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR29m (Sky) / ~GBP25m (ITV); undisclosed officially. Deal agreed May 2022. Pre stats all comps (Bundesliga-only not found). Season-1 36 PL apps/1g/3a per one report; others give 40-41 all comps. loaned_out_within_12m: loan in July 2023 = next summer window, roughly 12-13 months after signing; flagged ambiguous. replacing_player Raphinha (sold to Barcelona Jul 2022) general record, unsourced. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

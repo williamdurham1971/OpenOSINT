@@ -3,11 +3,15 @@
   "name": "Marley Leuluai",
   "age": 19,
   "date_of_birth": "2006-11-08",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "DM",
-  "secondary_positions": ["CB"],
+  "secondary_positions": [
+    "CB"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 181,
   "current_club": "Auckland FC",
   "current_club_league": "A-League Men",
   "contract_until": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": "Son of former rugby league international Kylie Leuluai (Phillip 'Kylie' Leuluai).",
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Marley_Leuluai",
     "https://www.rnz.co.nz/news/sport/1415854/auckland-fc-sign-marley-leuluai-of-rugby-league-family-on-scholarship-deal",
-    "https://www.friendsoffootballnz.com/2026/09/17/a-league-champs-auckland-fc-sign-former-burnley-youngster-marley-leuluai/"
+    "https://www.friendsoffootballnz.com/2026/09/17/a-league-champs-auckland-fc-sign-former-burnley-youngster-marley-leuluai/",
+    "https://www.transfermarkt.co.uk/marley-leuluai/profil/spieler/1092671",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Marley Johannes Leuluai, born 8 Nov 2006. Spotted at a local tournament, joined Blackburn Rovers then Manchester City's academy in 2018; moved to Burnley at the end of 2022/23 season and signed his first professional contract with Burnley on his 17th birthday (Nov 2023, running to 2026). Captained New Zealand at the 2023 FIFA U17 World Cup. Signed for reigning A-League champions Auckland FC on a scholarship deal in September 2026 after a trial in which he featured off the bench in a pre-season friendly against Tottenham Hotspur. Son of former rugby league international Kylie Leuluai. No verified competitive statistics, market value or wage data at Auckland FC found (too recent a signing) -> null."
+    "notes": "Full name Marley Johannes Leuluai, born 8 Nov 2006. Spotted at a local tournament, joined Blackburn Rovers then Manchester City's academy in 2018; moved to Burnley at the end of 2022/23 season and signed his first professional contract with Burnley on his 17th birthday (Nov 2023, running to 2026). Captained New Zealand at the 2023 FIFA U17 World Cup. Signed for reigning A-League champions Auckland FC on a scholarship deal in September 2026 after a trial in which he featured off the bench in a pre-season friendly against Tottenham Hotspur. Son of former rugby league international Kylie Leuluai. No verified competitive statistics, market value or wage data at Auckland FC found (too recent a signing) -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

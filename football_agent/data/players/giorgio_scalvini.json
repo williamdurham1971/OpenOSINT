@@ -15,7 +15,7 @@
   "current_club": "Atalanta",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 38.0,
   "estimated_fee_eur_m": 35,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -92,11 +92,13 @@
     "https://www.fotmob.com/players/1202358/giorgio-scalvini",
     "https://www.flashscore.co.uk/player/scalvini-giorgio/hvC4gron/injury-history/",
     "https://www.footballtransfers.com/en/players/giorgio-scalvini",
-    "https://us.soccerway.com/player/scalvini-giorgio/hvC4gron"
+    "https://us.soccerway.com/player/scalvini-giorgio/hvC4gron",
+    "https://www.transfermarkt.co.uk/giorgio-scalvini/profil/spieler/571604",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26: 16 apps, 2 goals, 2 cards (FotMob). Three short injuries in 2025/26 per Flashscore (dates given, days computed). ACL in 2024 is public record (researcher's knowledge; days_out not sourced). Transfermarkt value not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26: 16 apps, 2 goals, 2 cards (FotMob). Three short injuries in 2025/26 per Flashscore (dates given, days computed). ACL in 2024 is public record (researcher's knowledge; days_out not sourced). Transfermarkt value not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

@@ -23,10 +23,10 @@
     "season": "2022/23",
     "competition": "Serie A",
     "apps": 32,
-    "starts": null,
-    "minutes": null,
+    "starts": 20,
+    "minutes": 1835,
     "goals": 9,
-    "assists": null,
+    "assists": 4,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -34,7 +34,9 @@
       "runs-in-behind",
       "young"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 45.0,
+    "market_value_date": "2023-06-15"
   },
   "destination_context": {
     "coach": "Erik ten Hag",
@@ -48,10 +50,10 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 30,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 25,
+      "league_minutes": 2171,
       "goals": 10,
-      "assists": null
+      "assists": 2
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -62,11 +64,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Rasmus_H%C3%B8jlund",
     "https://www.manutd.com/en/news/detail/rasmus-hojlund-top-scorer-2023-24-man-utd-list-of-leading-marksmen",
-    "https://www.goal.com/en-gb/lists/twelve-games-no-goals-why-can-t-man-utd-gbp72m-striker-rasmus-hojlund-score-premier-league/blta74c7ad22ff059e0"
+    "https://www.goal.com/en-gb/lists/twelve-games-no-goals-why-can-t-man-utd-gbp72m-striker-rasmus-hojlund-score-premier-league/blta74c7ad22ff059e0",
+    "https://www.transfermarkt.co.uk/rasmus-hojlund/profil/spieler/610442",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre Serie A 2022/23 32 apps/9G and season-1 30 apps/10G from Wikipedia + club. Fee GBP 72m headline (Goal) incl. add-ons; EUR 73.9m approximate. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre Serie A 2022/23 32 apps/9G and season-1 30 apps/10G from Wikipedia + club. Fee GBP 72m headline (Goal) incl. add-ons; EUR 73.9m approximate. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

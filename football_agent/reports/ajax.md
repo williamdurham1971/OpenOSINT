@@ -78,24 +78,25 @@ Budget: €n/am · wage ceiling €n/am net
 - **Maxime Estève** — 80.7/100 (strong match, confidence medium)
   - Maxime Estève → Ajax at CB: strong match (80.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
+- **Oumar Solet** — 80.7/100 (strong match, confidence medium)
+  - Oumar Solet → Ajax at CB: strong match (80.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
 - **Chris Richards** — 80.6/100 (strong match, confidence medium)
   - Chris Richards → Ajax at CB: strong match (80.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Liam Scales** — 77.8/100 (good match, confidence medium)
-  - Liam Scales → Ajax at CB: good match (77.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### GK — low priority
 Profile: long-term No.1  
 Why: Ter Stegen reported only as a loan (single, unverified source); Paes selected over him on 22 Nov 2026 - long-term ownership of the position unresolved  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Noah Atubolu** — 73.7/100 (good match, confidence medium)
-  - Noah Atubolu → Ajax at GK: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Álex Remiro** — 75.0/100 (good match, confidence medium)
+  - Álex Remiro → Ajax at GK: good match (75.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Noah Atubolu** — 74.5/100 (good match, confidence medium)
+  - Noah Atubolu → Ajax at GK: good match (74.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
-- **El Mehdi Al Harrar** — 69.0/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Ajax at GK: good match (69.0/100). Driven by financial feasibility and statistical fit; weakest area is cultural adaptation (40).
-- **Álex Remiro** — 65.0/100 (possible, confidence medium)
-  - Álex Remiro → Ajax at GK: possible (65.0/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (45).
+- **Unai Simón** — 71.2/100 (good match, confidence medium)
+  - Unai Simón → Ajax at GK: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

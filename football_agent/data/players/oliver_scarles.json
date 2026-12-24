@@ -3,15 +3,19 @@
   "name": "Oliver Scarles",
   "age": 20,
   "date_of_birth": "2005-12-12",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "LB",
-  "secondary_positions": ["CB"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CB"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 180,
   "current_club": "West Ham United",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,8 +23,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
+    "apps": 13,
+    "starts": 9,
     "minutes": 657,
     "goals": 0,
     "assists": 0,
@@ -50,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +67,13 @@
   },
   "sources": [
     "https://www.fotmob.com/en-GB/players/1315319/oliver-scarles",
-    "https://en.wikipedia.org/wiki/Oliver_Scarles"
+    "https://en.wikipedia.org/wiki/Oliver_Scarles",
+    "https://www.transfermarkt.co.uk/oliver-scarles/profil/spieler/922563",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB and 2025/26 Premier League minutes (657, 0G/0A) from FotMob snippet. Apps/starts breakdown, contract length, market value, height and foot not found in search snippets -> null. Limited public profile beyond basic stats at time of research."
+    "notes": "DOB and 2025/26 Premier League minutes (657, 0G/0A) from FotMob snippet. Apps/starts breakdown, contract length, market value, height and foot not found in search snippets -> null. Limited public profile beyond basic stats at time of research. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

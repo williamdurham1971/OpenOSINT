@@ -3,14 +3,18 @@
   "name": "Danel Sinani",
   "age": 29,
   "date_of_birth": "1997-04-05",
-  "nationality": ["LUX"],
+  "nationality": [
+    "LUX"
+  ],
   "position": "AM",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": "left",
   "height_cm": 185,
   "current_club": "FC St. Pauli",
   "current_club_league": "2. Bundesliga",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 1.9,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
@@ -19,8 +23,8 @@
   "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
+    "apps": 30,
+    "starts": 23,
     "minutes": 2068,
     "goals": 5,
     "assists": 3,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Luxembourg international", "attacking midfielder/left winger", "joint top scorer 2025/26 for St Pauli", "contract extension talks failed, set to leave summer 2026"],
+    "tags": [
+      "Luxembourg international",
+      "attacking midfielder/left winger",
+      "joint top scorer 2025/26 for St Pauli",
+      "contract extension talks failed, set to leave summer 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "de", "en"],
+    "languages": [
+      "fr",
+      "de",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +69,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Danel_Sinani",
-    "https://www.rotowire.com/soccer/player/danel-sinani-30312"
+    "https://www.rotowire.com/soccer/player/danel-sinani-30312",
+    "https://www.transfermarkt.co.uk/danel-sinani/profil/spieler/346499",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "One source stated he 'will leave St Pauli this summer' (2026) after failed contract talks - implying he may already have left as a free agent by this research date; current_club and contract_until kept cautious (contract_until null) since his post-departure destination was not confirmed in this search. St Pauli were relegated from the Bundesliga to 2. Bundesliga for 2026/27, hence league updated. Age (29) above priority band."
+    "notes": "One source stated he 'will leave St Pauli this summer' (2026) after failed contract talks - implying he may already have left as a free agent by this research date; current_club and contract_until kept cautious (contract_until null) since his post-departure destination was not confirmed in this search. St Pauli were relegated from the Bundesliga to 2. Bundesliga for 2026/27, hence league updated. Age (29) above priority band. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts. Filled contract_until."
   }
 }

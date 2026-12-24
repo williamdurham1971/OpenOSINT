@@ -34,7 +34,9 @@
       "runs-in-behind",
       "finisher"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 22.0,
+    "market_value_date": "2021-06-02"
   },
   "destination_context": {
     "coach": "Brendan Rodgers",
@@ -48,10 +50,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 23,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 13,
+      "league_minutes": 1161,
       "goals": 5,
-      "assists": null
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -62,11 +64,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Patson_Daka",
     "https://www.sporting-heroes.net/football/leicester-city-fc/patson-daka-16490/league-appearances_a42281",
-    "https://www.lcfc.com/media-article/Maddison-Vardy-Barnes-and-Daka-City's-202122-Top-Scorers"
+    "https://www.lcfc.com/media-article/Maddison-Vardy-Barnes-and-Daka-City's-202122-Top-Scorers",
+    "https://www.transfermarkt.co.uk/patson-daka/profil/spieler/365172",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre 27 goals in 28 Austrian BL games (player of season) verified. Season-1 23 apps/5G verified by Wikipedia + Sporting Heroes (Fox gives a conflicting all-comps line). Fee ~EUR 30m not verified in search, approximate. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre 27 goals in 28 Austrian BL games (player of season) verified. Season-1 23 apps/5G verified by Wikipedia + Sporting Heroes (Fox gives a conflicting all-comps line). Fee ~EUR 30m not verified in search, approximate. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

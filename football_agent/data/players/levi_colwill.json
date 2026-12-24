@@ -15,7 +15,7 @@
   "current_club": "Chelsea",
   "current_club_league": "Premier League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 50.0,
   "estimated_fee_eur_m": 55,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -77,11 +77,13 @@
     "https://www.si.com/soccer/levi-colwill-acl-injury-miss-majority-2025-26",
     "https://www.beinsports.com/en-us/soccer/premier-league/articles/colwill-has-fire-in-his-belly-after-injury-hit-season-with-chelsea-2026-07-27",
     "https://www.spotrac.com/epl/player/_/id/73133/levi-colwill",
-    "https://www.thechelseachronicle.com/news/levi-colwill-contract-update-as-chelsea-defender-impresses-following-injury-return/"
+    "https://www.thechelseachronicle.com/news/levi-colwill-contract-update-as-chelsea-defender-impresses-following-injury-return/",
+    "https://www.transfermarkt.co.uk/levi-colwill/profil/spieler/614258",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "ACL injury Aug 2025, returned May 2026 with 4 appearances in the final month (beIN). Contract to 30 Jun 2029 (Spotrac). Market value EUR 47-53m per FotMob/ETV, Transfermarkt not seen -> null. Long-term injury makes him a watch-list item rather than an immediate target; estimated_fee researcher's estimate."
+    "notes": "ACL injury Aug 2025, returned May 2026 with 4 appearances in the final month (beIN). Contract to 30 Jun 2029 (Spotrac). Market value EUR 47-53m per FotMob/ETV, Transfermarkt not seen -> null. Long-term injury makes him a watch-list item rather than an immediate target; estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-03)."
   }
 }

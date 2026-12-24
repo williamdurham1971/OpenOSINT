@@ -3,15 +3,17 @@
   "name": "Mihai Toma",
   "age": 19,
   "date_of_birth": "2007-02-17",
-  "nationality": ["ROU"],
+  "nationality": [
+    "ROU"
+  ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 172,
   "current_club": "FCSB",
   "current_club_league": "Romanian Liga I",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -40,7 +42,9 @@
       "low output so far (0 goals, 1 assist in 1,339 minutes 2025/26) despite consistent playing time"
     ],
     "best_system": [],
-    "weak_in": ["end product / final third decision-making at current stage"]
+    "weak_in": [
+      "end product / final third decision-making at current stage"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -51,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro"],
+    "languages": [
+      "ro"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +68,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1425773/mihai-toma",
-    "https://www.sofascore.com/player/toma-mihai/1446612"
+    "https://www.sofascore.com/player/toma-mihai/1446612",
+    "https://www.transfermarkt.co.uk/mihai-toma/profil/spieler/992820",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB and 2025/26 stats (0 goals, 1 assist, 1339 minutes, 3 yellows) from FotMob-derived snippet via WebSearch; apps not given -> null. Nationality inferred as Romanian from club/context, not explicitly confirmed in snippet -- flagged as lower confidence. Preferred foot, height, contract, market value not found -> null."
+    "notes": "DOB and 2025/26 stats (0 goals, 1 assist, 1339 minutes, 3 yellows) from FotMob-derived snippet via WebSearch; apps not given -> null. Nationality inferred as Romanian from club/context, not explicitly confirmed in snippet -- flagged as lower confidence. Preferred foot, height, contract, market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-08)."
   }
 }

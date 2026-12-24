@@ -3,15 +3,20 @@
   "name": "Suphanat Mueanta",
   "age": 24,
   "date_of_birth": "2002-08-02",
-  "nationality": ["THA"],
+  "nationality": [
+    "THA"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW", "ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW",
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 173,
   "current_club": "RB Omiya Ardija",
   "current_club_league": "J2 League (Japan)",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["th"],
+    "languages": [
+      "th"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "One of Thai football's most recognizable young stars given record-breaking youth debut/goalscoring history, per multiple aggregator/profile sources.",
@@ -66,11 +73,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Suphanat_Mueanta",
     "https://www.fotmob.com/players/924207/suphanat-mueanta",
-    "https://www.footballtransfers.com/en/players/suphanat-mueanta"
+    "https://www.footballtransfers.com/en/players/suphanat-mueanta",
+    "https://www.transfermarkt.co.uk/suphanat-mueanta/profil/spieler/568362",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 2 Aug 2002 in Sisaket, Thailand. Career at Buriram United 2018-2026: 132 apps, 38 goals; loan at OH Leuven (Belgium) 2023-2024: 16 apps, 1 goal. Transferred from Buriram United to RB Omiya Ardija (Japan, J2 League) on 27 June 2026, squad number 21; 2026/27 J2 League form per Fotmob snippet: 1 goal, 1 assist, 163 minutes (apps/starts not broken out -> null). Holds Thai League 1 youngest-player and youngest-goalscorer records (debut goal at 15) and the AFC Champions League youngest-goalscorer record (age 16). Won 15 titles with Buriram United including multiple Thai FA Cups, the ASEAN Club Championship, League Cups and Thai League titles. Current club is technically outside the Thai League 1 focus (moved to Japan mid-2026) but included as the most prominent recent Buriram United academy/first-team product and a clear example of a Thai League export."
+    "notes": "Born 2 Aug 2002 in Sisaket, Thailand. Career at Buriram United 2018-2026: 132 apps, 38 goals; loan at OH Leuven (Belgium) 2023-2024: 16 apps, 1 goal. Transferred from Buriram United to RB Omiya Ardija (Japan, J2 League) on 27 June 2026, squad number 21; 2026/27 J2 League form per Fotmob snippet: 1 goal, 1 assist, 163 minutes (apps/starts not broken out -> null). Holds Thai League 1 youngest-player and youngest-goalscorer records (debut goal at 15) and the AFC Champions League youngest-goalscorer record (age 16). Won 15 titles with Buriram United including multiple Thai FA Cups, the ASEAN Club Championship, League Cups and Thai League titles. Current club is technically outside the Thai League 1 focus (moved to Japan mid-2026) but included as the most prominent recent Buriram United academy/first-team product and a clear example of a Thai League export. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15)."
   }
 }

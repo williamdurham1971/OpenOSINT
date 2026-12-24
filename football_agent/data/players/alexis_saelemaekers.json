@@ -13,11 +13,11 @@
     "LW"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "AC Milan",
   "current_club_league": "Serie A",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,13 @@
     "https://www.capology.com/player/alexis-saelemaekers-36338/",
     "https://www.fotmob.com/players/921341/alexis-saelemaekers",
     "https://www.soccerway.com/player/saelemaekers-alexis/n5cPVwks/",
-    "https://www.playmakerstats.com/player/alexis-saelemaekers/531350"
+    "https://www.playmakerstats.com/player/alexis-saelemaekers/531350",
+    "https://www.transfermarkt.co.uk/alexis-saelemaekers/profil/spieler/381950",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2027 (Capology/Soccerway); Playmakerstats lists him at Milan for 2026/27. 2025/26: 22 apps, 2 goals, 3 assists (competition split not given). Market value EUR 16.7-20.4m per ETV, Transfermarkt not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2027 (Capology/Soccerway); Playmakerstats lists him at Milan for 2026/27. 2025/26: 22 apps, 2 goals, 3 assists (competition split not given). Market value EUR 16.7-20.4m per ETV, Transfermarkt not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

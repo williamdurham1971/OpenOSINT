@@ -3,15 +3,19 @@
   "name": "Michal Beran",
   "age": 25,
   "date_of_birth": "2000-08-22",
-  "nationality": ["CZE"],
+  "nationality": [
+    "CZE"
+  ],
   "position": "DM",
-  "secondary_positions": ["CB"],
+  "secondary_positions": [
+    "CB"
+  ],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 167,
   "current_club": "SK Sigma Olomouc",
   "current_club_league": "Czech First League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["defensive midfielder", "signed a five-year contract with Sigma Olomouc on 2 September 2025", "made Czech Republic national team debut on 8 September 2025 vs Saudi Arabia (1-1 friendly)", "2 senior caps for Czechia"],
+    "tags": [
+      "defensive midfielder",
+      "signed a five-year contract with Sigma Olomouc on 2 September 2025",
+      "made Czech Republic national team debut on 8 September 2025 vs Saudi Arabia (1-1 friendly)",
+      "2 senior caps for Czechia"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["cs"],
+    "languages": [
+      "cs"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +72,13 @@
     "https://www.fotmob.com/players/1069822/michal-beran",
     "https://www.uefa.com/european-qualifiers/teams/players/250143412--michal-beran/",
     "https://onefootball.com/en/transfers/41647152",
-    "https://www.whoscored.com/players/401625/show/michal-beran"
+    "https://www.whoscored.com/players/401625/show/michal-beran",
+    "https://www.transfermarkt.co.uk/michal-beran/profil/spieler/664456",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "National-team debut and 5-year contract signing dates are well sourced. Detailed 2025/26 club stats (apps, minutes, goals) were not found in available search snippets -> null. Market value, fee and wage unknown -> null."
+    "notes": "National-team debut and 5-year contract signing dates are well sourced. Detailed 2025/26 club stats (apps, minutes, goals) were not found in available search snippets -> null. Market value, fee and wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

@@ -8,12 +8,12 @@
   ],
   "position": "LB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 181,
   "current_club": "Zamalek SC",
   "current_club_league": "Egyptian Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -63,11 +63,13 @@
   "sources": [
     "https://www.moroccoworldnews.com/2026/08/332825/moroccos-mahmoud-bentayg-attracts-interest-from-french-and-turkish-clubs/",
     "https://www.fotmob.com/players/1433278/mahmoud-bentayg",
-    "https://en.wikipedia.org/wiki/Mahmoud_Bentayg"
+    "https://en.wikipedia.org/wiki/Mahmoud_Bentayg",
+    "https://www.transfermarkt.co.uk/mahmoud-bentayg/profil/spieler/840920",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 30 Oct 1999 (Wikipedia/ESPN). Born Casablanca; career path AJ Sportive -> Tihad AS -> Raja CA -> Saint-Etienne -> Zamalek (2025). Moroccan press (Aug 2026) reports concrete interest from French and Turkish clubs -> good export signal, hence estimated_fee_eur_m set higher than typical Egyptian-league full-back. Won Egyptian league title and Arab Cup with Zamalek in 2025/26. 2025/26 individual stats (apps/goals/assists) not sourced -> null. Market value not retrieved -> null."
+    "notes": "DOB 30 Oct 1999 (Wikipedia/ESPN). Born Casablanca; career path AJ Sportive -> Tihad AS -> Raja CA -> Saint-Etienne -> Zamalek (2025). Moroccan press (Aug 2026) reports concrete interest from French and Turkish clubs -> good export signal, hence estimated_fee_eur_m set higher than typical Egyptian-league full-back. Won Egyptian league title and Arab Cup with Zamalek in 2025/26. 2025/26 individual stats (apps/goals/assists) not sourced -> null. Market value not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

@@ -3,15 +3,19 @@
   "name": "Piero Quispe",
   "age": 25,
   "date_of_birth": "2001-08-14",
-  "nationality": ["PER"],
+  "nationality": [
+    "PER"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 170,
   "current_club": "Universitario de Deportes",
   "current_club_league": "Liga 1 Peru",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -55,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Piero_Quispe",
     "https://sydneyfc.com/news/sydney-fc-sign-peruvian-star-young-midfielder-piero-quispe/",
-    "https://www.espn.com/soccer/player/_/id/316523/piero-quispe"
+    "https://www.espn.com/soccer/player/_/id/316523/piero-quispe",
+    "https://www.transfermarkt.co.uk/piero-quispe/profil/spieler/871655",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio and career path (DOB 14 Aug 2001, Universitario -> Pumas UNAM after 2023 title-winning/Player-of-the-Year season -> Sydney FC loan 2025-26 -> back to Universitario 2026, 12 Peru caps/1 goal, 2024 Copa América) confirmed across Wikipedia, Sydney FC's own announcement, and ESPN. The 'returned to Universitario in 2026' detail comes from a fotmob squad-listing snippet describing his 2026 club as Universitario rather than a dedicated return announcement, so should be re-verified; treated as current best information. No 2025/26 statistical output, market value, or transfer-preference statement found."
+    "notes": "Bio and career path (DOB 14 Aug 2001, Universitario -> Pumas UNAM after 2023 title-winning/Player-of-the-Year season -> Sydney FC loan 2025-26 -> back to Universitario 2026, 12 Peru caps/1 goal, 2024 Copa América) confirmed across Wikipedia, Sydney FC's own announcement, and ESPN. The 'returned to Universitario in 2026' detail comes from a fotmob squad-listing snippet describing his 2026 club as Universitario rather than a dedicated return announcement, so should be re-verified; treated as current best information. No 2025/26 statistical output, market value, or transfer-preference statement found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

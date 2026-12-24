@@ -8,12 +8,12 @@
   ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 178,
   "current_club": "Al-Nassr FC",
   "current_club_league": "Saudi Pro League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": 10,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -71,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Abdulmalik_Al-Jaber",
     "https://www.fotmob.com/players/1640879/abdulmalik-al-jaber",
-    "https://www.spl.com.sa/en/players/84586/abdulmalik-al-jaber"
+    "https://www.spl.com.sa/en/players/84586/abdulmalik-al-jaber",
+    "https://www.transfermarkt.co.uk/abdulmalik-al-jaber/profil/spieler/1020852",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Recorded 0 appearances for Al-Nassr in 2025/26 as of the sources retrieved, reportedly due to injury (expected return around early Jan 2026); current fitness/game-time status for Sept 2026 NOT independently confirmed -> flagged low confidence. estimated_fee_eur_m is a rough researcher estimate reflecting unproven Saudi Pro League status despite a promising European development spell."
+    "notes": "Recorded 0 appearances for Al-Nassr in 2025/26 as of the sources retrieved, reportedly due to injury (expected return around early Jan 2026); current fitness/game-time status for Sept 2026 NOT independently confirmed -> flagged low confidence. estimated_fee_eur_m is a rough researcher estimate reflecting unproven Saudi Pro League status despite a promising European development spell. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

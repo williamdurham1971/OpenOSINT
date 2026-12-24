@@ -9,11 +9,11 @@
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 174,
   "current_club": "Jeonbuk Hyundai Motors",
   "current_club_league": "K League 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.35,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1440173/woo-jin-choi",
-    "https://en.wikipedia.org/wiki/Choi_Woo-jin"
+    "https://en.wikipedia.org/wiki/Choi_Woo-jin",
+    "https://www.transfermarkt.co.uk/woo-jin-choi/profil/spieler/1087020",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "K League runs a calendar-year (Feb-Nov/Dec) season, recorded as '2026'. Market value and contract details not sourced -> null; estimated_fee_eur_m is a rough researcher estimate."
+    "notes": "K League runs a calendar-year (Feb-Nov/Dec) season, recorded as '2026'. Market value and contract details not sourced -> null; estimated_fee_eur_m is a rough researcher estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

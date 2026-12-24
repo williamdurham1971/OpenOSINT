@@ -72,12 +72,11 @@ Budget: €5m · wage ceiling €n/am net
 - **Jack Milne** — 81.8/100 (strong match, confidence medium)
   - Jack Milne → Union Berlin at CB: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Leopold Querfeld, 23) — check pathway politics.
+- **Sean Zawadzki** — 81.6/100 (strong match, confidence medium)
+  - Sean Zawadzki → Union Berlin at CB: strong match (81.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+  - ⚠ Would block a young starter (Leopold Querfeld, 23) — check pathway politics.
 - **Craig Halkett** — 78.7/100 (strong match, confidence medium)
   - Craig Halkett → Union Berlin at CB: strong match (78.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-  - ⚠ Would block a young starter (Leopold Querfeld, 23) — check pathway politics.
-- **Pierre Kalulu** — 76.4/100 (good match, confidence medium)
-  - Pierre Kalulu → Union Berlin at CB: good match (76.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
   - ⚠ Would block a young starter (Leopold Querfeld, 23) — check pathway politics.
 
@@ -86,12 +85,12 @@ Profile: proven Bundesliga scorer 23-28
 Why: 2025/26 top scorer only 6 goals (Burke); Latte Lath on loan; Ilic injured ('Sturmer-Alarm' per Berliner Kurier).  
 Budget: €5m · wage ceiling €n/am net
 
-- **Leandro Godoy** — 77.6/100 (good match, confidence medium)
-  - Leandro Godoy → Union Berlin at ST: good match (77.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Nicolás López** — 75.7/100 (good match, confidence medium)
-  - Nicolás López → Union Berlin at ST: good match (75.7/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (40).
-- **Sōta Nakamura** — 75.7/100 (good match, confidence medium)
-  - Sōta Nakamura → Union Berlin at ST: good match (75.7/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Mohamed Bayo** — 80.5/100 (strong match, confidence medium)
+  - Mohamed Bayo → Union Berlin at ST: strong match (80.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Michele Šego** — 78.5/100 (strong match, confidence medium)
+  - Michele Šego → Union Berlin at ST: strong match (78.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Mathis Suray** — 77.9/100 (good match, confidence medium)
+  - Mathis Suray → Union Berlin at ST: good match (77.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: succession for Ronnow (34)  
@@ -100,11 +99,10 @@ Budget: €2m · wage ceiling €n/am net
 
 - **El Mehdi Al Harrar** — 65.0/100 (possible, confidence medium)
   - El Mehdi Al Harrar → Union Berlin at GK: possible (65.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Hamza Alaa** — 62.7/100 (possible, confidence medium)
-  - Hamza Alaa → Union Berlin at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
-- **Kwadwo Bonsu** — 62.7/100 (possible, confidence medium)
-  - Kwadwo Bonsu → Union Berlin at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Amas Obasogie** — 62.7/100 (possible, confidence medium)
+  - Amas Obasogie → Union Berlin at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Hamad Al-Meqbaali** — 62.7/100 (possible, confidence medium)
+  - Hamad Al-Meqbaali → Union Berlin at GK: possible (62.7/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

@@ -3,15 +3,19 @@
   "name": "Nicolai Vallys",
   "age": 29,
   "date_of_birth": "1996-09-04",
-  "nationality": ["DEN"],
+  "nationality": [
+    "DEN"
+  ],
   "position": "LW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 189,
   "current_club": "Brøndby IF",
   "current_club_league": "Danish Superliga",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["wide playmaker", "Brondby's leading scorer 2025/26 (5 goals, 8 in all competitions)", "returned from a 2025 injury layoff"],
+    "tags": [
+      "wide playmaker",
+      "Brondby's leading scorer 2025/26 (5 goals, 8 in all competitions)",
+      "returned from a 2025 injury layoff"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -47,10 +55,16 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "unspecified", "season": "2025/26", "days_out": 20}
+    {
+      "type": "unspecified",
+      "season": "2025/26",
+      "days_out": 20
+    }
   ],
   "off_pitch": {
-    "languages": ["da"],
+    "languages": [
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -58,11 +72,13 @@
   },
   "sources": [
     "https://us.soccerway.com/player/vallys-nicolai/ddhFSCV7/",
-    "https://www.soccerbase.com/players/player.sd?player_id=121834"
+    "https://www.soccerbase.com/players/player.sd?player_id=121834",
+    "https://www.transfermarkt.co.uk/nicolai-vallys/profil/spieler/524081",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age 29, well above the 19-26 priority band; included as a contract-2027, currently-productive Superliga wide player (19 apps, 5 goals, 5 assists 2025/26) rather than a young prospect. Injury recorded 1-20 Sept 2025 (type unspecified in source). Market value not retrieved -> null."
+    "notes": "Age 29, well above the 19-26 priority band; included as a contract-2027, currently-productive Superliga wide player (19 apps, 5 goals, 5 assists 2025/26) rather than a young prospect. Injury recorded 1-20 Sept 2025 (type unspecified in source). Market value not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-25)."
   }
 }

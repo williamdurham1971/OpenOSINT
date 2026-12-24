@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-24",
   "seed": 20261207,
   "n_bootstrap": 1000,
   "n_records": 162,
@@ -7,9 +7,9 @@
   "skipped": [],
   "lookahead_violations": 0,
   "label_coverage": {
-    "minutes_share": 23,
-    "apps_share": 125,
-    "season1_success": 18,
+    "minutes_share": 154,
+    "apps_share": 160,
+    "season1_success": 117,
     "early_exit": 131
   },
   "success_threshold": 0.5,
@@ -111,82 +111,110 @@
   },
   "metrics": {
     "spearman_total_vs_minutes_share": {
-      "n": 23,
-      "spearman": 0.272,
+      "n": 154,
+      "spearman": 0.172,
       "ci95": [
-        -0.203,
-        0.653
+        0.021,
+        0.315
       ]
     },
     "spearman_total_vs_apps_share_exploratory": {
-      "n": 125,
-      "spearman": -0.171,
+      "n": 160,
+      "spearman": -0.0,
       "ci95": [
-        -0.338,
-        -0.002
+        -0.153,
+        0.15
       ]
     },
     "auc_season1_success": {
-      "n": 18,
-      "positives": 6,
-      "auc": 0.639,
+      "n": 117,
+      "positives": 63,
+      "auc": 0.619,
       "ci95": [
-        0.319,
-        0.912
+        0.523,
+        0.722
       ]
     },
     "auc_early_exit_inverse": {
       "n": 131,
       "positives": 39,
-      "auc": 0.384,
+      "auc": 0.366,
       "ci95": [
-        0.28,
-        0.49
+        0.267,
+        0.473
       ],
       "note": "AUC of total for predicting early exit; <0.5 means higher scores exit less."
     },
     "success_by_bucket": [
       {
         "bucket": 1,
-        "of": 3,
-        "score_min": 62.0,
-        "score_max": 63.8,
-        "n": 6,
-        "successes": 2,
-        "success_rate": 0.333
+        "of": 5,
+        "score_min": 54.0,
+        "score_max": 63.9,
+        "n": 23,
+        "successes": 9,
+        "success_rate": 0.391
       },
       {
         "bucket": 2,
-        "of": 3,
-        "score_min": 64.6,
-        "score_max": 66.2,
-        "n": 6,
-        "successes": 1,
-        "success_rate": 0.167
+        "of": 5,
+        "score_min": 64.5,
+        "score_max": 67.3,
+        "n": 23,
+        "successes": 11,
+        "success_rate": 0.478
       },
       {
         "bucket": 3,
-        "of": 3,
-        "score_min": 66.5,
-        "score_max": 73.9,
-        "n": 6,
-        "successes": 3,
+        "of": 5,
+        "score_min": 67.7,
+        "score_max": 72.1,
+        "n": 24,
+        "successes": 12,
         "success_rate": 0.5
+      },
+      {
+        "bucket": 4,
+        "of": 5,
+        "score_min": 72.4,
+        "score_max": 74.7,
+        "n": 23,
+        "successes": 14,
+        "success_rate": 0.609
+      },
+      {
+        "bucket": 5,
+        "of": 5,
+        "score_min": 74.8,
+        "score_max": 80.8,
+        "n": 24,
+        "successes": 17,
+        "success_rate": 0.708
       }
     ],
     "sensitivity": {
       "auc_season1_success_minutes_known_only": {
-        "n": 10,
-        "positives": 6,
-        "auc": 0.812,
+        "n": 117,
+        "positives": 63,
+        "auc": 0.619,
         "ci95": [
-          0.278,
-          1.0
+          0.523,
+          0.722
         ]
+      },
+      "naive_baseline_prior_minutes": {
+        "n": 83,
+        "auc_prior_minutes": 0.628,
+        "auc_engine_same_rows": 0.621,
+        "engine_minus_baseline_ci95": [
+          -0.101,
+          0.087
+        ],
+        "note": "Baseline = last season's league minutes alone. The engine adds value only if it clearly beats this number."
       },
       "auc_early_exit_total_without_financial": {
         "n": 131,
-        "auc": 0.46,
+        "auc": 0.401,
         "note": "Removes the fee-disclosure-driven financial term; if the early-exit AUC moves toward 0.5 the 'signal' is a fee-disclosure confound."
       }
     }
@@ -198,26 +226,26 @@
       "distinct_values": 2,
       "mean_coverage": 0.9,
       "spearman_vs_minutes_share": {
-        "n": 23,
-        "value": null
+        "n": 154,
+        "value": -0.053
       },
       "auc_season1_success": {
-        "n": 18,
-        "value": 0.458
+        "n": 117,
+        "value": 0.492
       }
     },
     "statistical_fit": {
       "weight": 0.2,
-      "neutral_default_count": 154,
-      "distinct_values": 8,
-      "mean_coverage": 0.025,
+      "neutral_default_count": 49,
+      "distinct_values": 81,
+      "mean_coverage": 0.343,
       "spearman_vs_minutes_share": {
-        "n": 23,
-        "value": 0.258
+        "n": 154,
+        "value": 0.259
       },
       "auc_season1_success": {
-        "n": 18,
-        "value": 0.618
+        "n": 117,
+        "value": 0.621
       }
     },
     "tactical_fit": {
@@ -226,11 +254,11 @@
       "distinct_values": 1,
       "mean_coverage": 0.167,
       "spearman_vs_minutes_share": {
-        "n": 23,
+        "n": 154,
         "value": null
       },
       "auc_season1_success": {
-        "n": 18,
+        "n": 117,
         "value": 0.5
       }
     },
@@ -240,12 +268,12 @@
       "distinct_values": 3,
       "mean_coverage": 0.552,
       "spearman_vs_minutes_share": {
-        "n": 23,
-        "value": 0.186
+        "n": 154,
+        "value": -0.076
       },
       "auc_season1_success": {
-        "n": 18,
-        "value": 0.542
+        "n": 117,
+        "value": 0.473
       }
     },
     "age_contract": {
@@ -254,12 +282,12 @@
       "distinct_values": 3,
       "mean_coverage": 0.373,
       "spearman_vs_minutes_share": {
-        "n": 23,
-        "value": 0.0
+        "n": 154,
+        "value": 0.018
       },
       "auc_season1_success": {
-        "n": 18,
-        "value": 0.542
+        "n": 117,
+        "value": 0.537
       }
     },
     "injury_risk": {
@@ -268,11 +296,11 @@
       "distinct_values": 1,
       "mean_coverage": 0.693,
       "spearman_vs_minutes_share": {
-        "n": 23,
+        "n": 154,
         "value": null
       },
       "auc_season1_success": {
-        "n": 18,
+        "n": 117,
         "value": 0.5
       }
     },
@@ -282,11 +310,11 @@
       "distinct_values": 1,
       "mean_coverage": 0.0,
       "spearman_vs_minutes_share": {
-        "n": 23,
+        "n": 154,
         "value": null
       },
       "auc_season1_success": {
-        "n": 18,
+        "n": 117,
         "value": 0.5
       }
     },
@@ -296,37 +324,37 @@
       "distinct_values": 39,
       "mean_coverage": 0.563,
       "spearman_vs_minutes_share": {
-        "n": 23,
-        "value": -0.04
+        "n": 154,
+        "value": -0.141
       },
       "auc_season1_success": {
-        "n": 18,
-        "value": 0.528
+        "n": 117,
+        "value": 0.477
       }
     }
   },
   "reweighting": {
-    "n": 18,
+    "n": 117,
     "method": "L2-regularised (lambda=1) logistic regression on standardised dimension scores, pure-python gradient descent. Constant dimensions are dropped. Data-preferred weights = positive coefficients rescaled to raw score units and normalised to sum 1 (negative coefficients -> 0).",
-    "warning": "OVERFITTING WARNING: N=18 labelled transfers for up to 8 features. These weights are descriptive only, have very wide uncertainty and must NOT be copied into matching/weights.py.",
+    "warning": "OVERFITTING WARNING: N=117 labelled transfers for up to 8 features. These weights are descriptive only, have very wide uncertainty and must NOT be copied into matching/weights.py.",
     "dropped_constant_dimensions": [
       "tactical_fit",
       "injury_risk",
       "mental_chemistry"
     ],
     "coefficients_standardised": {
-      "need_fit": -0.3,
-      "statistical_fit": 0.685,
-      "financial": 0.248,
-      "age_contract": 0.158,
-      "cultural_fit": -0.108
+      "need_fit": -0.048,
+      "statistical_fit": 0.433,
+      "financial": -0.073,
+      "age_contract": 0.135,
+      "cultural_fit": -0.176
     },
     "data_preferred_weights": {
       "need_fit": 0.0,
-      "statistical_fit": 0.616,
+      "statistical_fit": 0.504,
       "tactical_fit": 0.0,
-      "financial": 0.189,
-      "age_contract": 0.194,
+      "financial": 0.0,
+      "age_contract": 0.496,
       "injury_risk": 0.0,
       "mental_chemistry": 0.0,
       "cultural_fit": 0.0
@@ -341,18 +369,18 @@
       "mental_chemistry": 0.1,
       "cultural_fit": 0.07
     },
-    "loo_auc_reweighted": 0.208,
-    "auc_current_engine_same_rows": 0.639,
+    "loo_auc_reweighted": 0.516,
+    "auc_current_engine_same_rows": 0.619,
     "loo_note": "Feature standardisation is computed on all rows before LOO (a minor leak that slightly flatters the LOO AUC)."
   },
   "rows": [
     {
       "transfer_id": "2021_aaron_ramsdale_arsenal",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 77.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -362,7 +390,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -371,10 +399,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.8947,
+      "apps_share": 0.8947,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 3420,
       "record_confidence": "low"
     },
     {
@@ -402,19 +431,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7263,
       "apps_share": 0.8421,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 2672,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_andre_silva_rb_leipzig",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 73.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -424,7 +454,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -433,10 +463,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6797,
       "apps_share": 0.9706,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 2773,
       "record_confidence": "medium"
     },
     {
@@ -464,19 +495,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.4319,
+      "apps_share": 0.6053,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_ben_white_arsenal",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 77.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -486,7 +518,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -495,10 +527,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.8421,
+      "apps_share": 0.8421,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 3196,
       "record_confidence": "low"
     },
     {
@@ -530,15 +563,16 @@
       "apps_share": 0.8235,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_donyell_malen_borussia_dortmund",
       "to_league": "Bundesliga",
-      "total": 68.7,
+      "total": 78.5,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.1,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -548,7 +582,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -557,19 +591,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5533,
       "apps_share": 0.7941,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 2455,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_eduardo_camavinga_real_madrid",
       "to_league": "La Liga",
-      "total": 65.9,
+      "total": 69.6,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 68.74,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -579,7 +614,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -588,19 +623,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3594,
       "apps_share": 0.6842,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2412,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_eldor_shomurodov_as_roma",
       "to_league": "Serie A",
-      "total": 62.0,
+      "total": 64.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 63.19,
         "tactical_fit": 50.0,
         "financial": 50.0,
         "age_contract": 75.0,
@@ -610,7 +646,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.0,
         "age_contract": 0.5,
@@ -619,19 +655,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2243,
       "apps_share": 0.7368,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 1677,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_emerson_royal_fc_barcelona",
       "to_league": "La Liga",
-      "total": 66.5,
+      "total": 76.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -641,7 +678,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -650,10 +687,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.0263,
       "apps_share": 0.0789,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 2989,
       "record_confidence": "high"
     },
     {
@@ -681,19 +719,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5558,
       "apps_share": 0.9211,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_gaetan_laborde_stade_rennais",
       "to_league": "Ligue 1",
-      "total": 66.5,
+      "total": 75.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 93.35,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -703,7 +742,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -712,10 +751,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.802,
       "apps_share": 0.8947,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 3270,
       "record_confidence": "medium"
     },
     {
@@ -747,15 +787,16 @@
       "apps_share": 0.9211,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_ibrahima_konate_liverpool",
       "to_league": "Premier League",
-      "total": 65.1,
+      "total": 60.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 26.73,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -765,7 +806,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -774,19 +815,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2895,
       "apps_share": 0.2895,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 694,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_jack_grealish_manchester_city",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 76.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 93.7,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -796,7 +838,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -805,19 +847,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5602,
       "apps_share": 0.6842,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2185,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_jadon_sancho_manchester_united",
       "to_league": "Premier League",
-      "total": 66.2,
+      "total": 74.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 91.42,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -827,7 +870,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -836,19 +879,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5558,
       "apps_share": 0.7632,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2071,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_joaquin_correa_inter_milan",
       "to_league": "Serie A",
-      "total": 67.3,
+      "total": 72.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 74.09,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -858,7 +902,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -867,19 +911,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2991,
       "apps_share": 0.6842,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": null,
+      "prior_minutes": 1945,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_josh_sargent_norwich_city",
       "to_league": "Premier League",
-      "total": 71.5,
+      "total": 73.9,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 62.02,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -889,7 +934,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -898,10 +943,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4617,
       "apps_share": 0.6842,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2521,
       "record_confidence": "medium"
     },
     {
@@ -929,10 +975,11 @@
         "cultural_fit": 0.0
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7886,
       "apps_share": 0.8529,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -960,19 +1007,20 @@
         "cultural_fit": 0.6
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7819,
       "apps_share": 0.8158,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_leon_bailey_aston_villa",
       "to_league": "Premier League",
-      "total": 65.9,
+      "total": 74.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 92.88,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -982,7 +1030,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -991,19 +1039,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2208,
       "apps_share": 0.4737,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2144,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_loic_bade_stade_rennais",
       "to_league": "Ligue 1",
-      "total": 66.5,
+      "total": 76.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 98.33,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1013,7 +1062,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -1022,19 +1071,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2877,
       "apps_share": 0.3684,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 2610,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_manuel_locatelli_juventus",
       "to_league": "Serie A",
-      "total": 67.3,
+      "total": 76.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 97.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -1044,7 +1094,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1053,19 +1103,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6325,
       "apps_share": 0.8158,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2885,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_manuel_ugarte_sporting_cp",
       "to_league": "Primeira Liga",
-      "total": 68.7,
+      "total": 70.4,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 58.66,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1075,7 +1126,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1084,19 +1135,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.3601,
+      "apps_share": 0.7353,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 1523,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_marcel_sabitzer_bayern_munich",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 71.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 90.58,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1106,7 +1158,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -1119,6 +1171,7 @@
       "apps_share": 0.7353,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 2029,
       "record_confidence": "medium"
     },
     {
@@ -1146,19 +1199,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.8167,
+      "apps_share": 0.9474,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_matheus_cunha_atletico_madrid",
       "to_league": "La Liga",
-      "total": 66.0,
+      "total": 70.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 74.16,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1168,7 +1222,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1177,10 +1231,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3076,
       "apps_share": 0.7632,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 2152,
       "record_confidence": "medium"
     },
     {
@@ -1208,10 +1263,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.8421,
       "apps_share": 0.8421,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -1243,15 +1299,16 @@
       "apps_share": 0.8235,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 1619,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_myron_boadu_as_monaco",
       "to_league": "Ligue 1",
-      "total": 64.2,
+      "total": 71.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 86.27,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1261,7 +1318,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -1270,10 +1327,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.2769,
+      "apps_share": 0.8158,
+      "season1_success": false,
       "early_exit": null,
+      "prior_minutes": 2531,
       "record_confidence": "low"
     },
     {
@@ -1301,10 +1359,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3395,
       "apps_share": 0.6053,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -1332,10 +1391,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.4395,
+      "apps_share": 0.8235,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
@@ -1363,19 +1423,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5266,
       "apps_share": 0.8947,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_raphael_varane_manchester_united",
       "to_league": "Premier League",
-      "total": 64.6,
+      "total": 74.6,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -1385,7 +1446,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1394,19 +1455,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.5348,
+      "apps_share": 0.5789,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2716,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_rodrigo_de_paul_atletico_madrid",
       "to_league": "La Liga",
-      "total": 66.4,
+      "total": 76.4,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -1416,7 +1478,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1425,10 +1487,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6301,
       "apps_share": 0.9474,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 3203,
       "record_confidence": "medium"
     },
     {
@@ -1456,19 +1519,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3497,
       "apps_share": 0.6765,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_romelu_lukaku_chelsea",
       "to_league": "Premier League",
-      "total": 66.0,
+      "total": 76.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -1478,7 +1542,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1487,19 +1551,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4637,
       "apps_share": 0.6842,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 2888,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_soualiho_meite_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 65.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 59.67,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -1509,7 +1574,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1522,15 +1587,16 @@
       "apps_share": 0.5,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 921,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2021_steven_berghuis_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 63.8,
+      "total": 73.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -1540,7 +1606,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1553,6 +1619,7 @@
       "apps_share": 0.9706,
       "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2648,
       "record_confidence": "low"
     },
     {
@@ -1580,19 +1647,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7196,
       "apps_share": 0.9118,
       "season1_success": null,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "high"
     },
     {
       "transfer_id": "2021_takehiro_tomiyasu_arsenal",
       "to_league": "Premier League",
-      "total": 70.8,
+      "total": 80.8,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1602,7 +1670,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1611,19 +1679,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4924,
       "apps_share": 0.5526,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2719,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2021_tammy_abraham_as_roma",
       "to_league": "Serie A",
-      "total": 66.0,
+      "total": 69.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 66.72,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -1633,7 +1702,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1642,10 +1711,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.9056,
+      "apps_share": 0.9737,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1034,
       "record_confidence": "medium"
     },
     {
@@ -1673,19 +1743,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.6157,
+      "apps_share": 0.8235,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_antony_manchester_united",
       "to_league": "Premier League",
-      "total": 63.7,
+      "total": 70.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 84.7,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1695,7 +1766,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1704,19 +1775,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5316,
       "apps_share": 0.6579,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1735,
       "record_confidence": "high"
     },
     {
       "transfer_id": "2022_arnaud_kalimuendo_stade_rennais",
       "to_league": "Ligue 1",
-      "total": 66.5,
+      "total": 56.6,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 0.24,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1726,7 +1798,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.25,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -1735,10 +1807,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.5447,
+      "apps_share": 0.7895,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 6,
       "record_confidence": "low"
     },
     {
@@ -1770,15 +1843,16 @@
       "apps_share": 0.9211,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 2424,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_aurelien_tchouameni_real_madrid",
       "to_league": "La Liga",
-      "total": 65.9,
+      "total": 75.9,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1788,7 +1862,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1797,10 +1871,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6199,
       "apps_share": 0.8684,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2931,
       "record_confidence": "medium"
     },
     {
@@ -1828,19 +1903,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6968,
       "apps_share": 0.9474,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_brian_brobbey_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 63.0,
+      "total": 54.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 4.96,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1850,7 +1926,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.25,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1859,10 +1935,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.5386,
+      "apps_share": 0.9412,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 124,
       "record_confidence": "low"
     },
     {
@@ -1890,19 +1967,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5879,
       "apps_share": 0.7353,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_casemiro_manchester_united",
       "to_league": "Premier League",
-      "total": 63.7,
+      "total": 73.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 97.7,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -1912,7 +1990,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1921,10 +1999,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6219,
       "apps_share": 0.7368,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2576,
       "record_confidence": "medium"
     },
     {
@@ -1952,19 +2031,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3219,
       "apps_share": 0.8421,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_danilo_feyenoord",
       "to_league": "Eredivisie",
-      "total": 66.0,
+      "total": 67.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 55.44,
         "tactical_fit": 50.0,
         "financial": 100.0,
         "age_contract": 75.0,
@@ -1974,7 +2054,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -1983,19 +2063,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4353,
       "apps_share": 1.0,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": null,
+      "prior_minutes": 272,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_darwin_nunez_liverpool",
       "to_league": "Premier League",
-      "total": 61.3,
+      "total": 69.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 89.78,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2005,7 +2086,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 1.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2014,19 +2095,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4965,
       "apps_share": 0.7632,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 1989,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_david_carmo_fc_porto",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 61.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 38.29,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2036,7 +2118,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2045,10 +2127,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.2072,
+      "apps_share": 0.2647,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 994,
       "record_confidence": "low"
     },
     {
@@ -2080,15 +2163,16 @@
       "apps_share": 0.9118,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_david_raum_rb_leipzig",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 73.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -2098,7 +2182,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -2107,10 +2191,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5516,
       "apps_share": 0.8235,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 2761,
       "record_confidence": "medium"
     },
     {
@@ -2138,19 +2223,20 @@
         "cultural_fit": 0.0
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.4539,
+      "apps_share": 0.5,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_erling_haaland_manchester_city",
       "to_league": "Premier League",
-      "total": 65.1,
+      "total": 72.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 88.3,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -2160,7 +2246,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2169,19 +2255,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.812,
       "apps_share": 0.9211,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1915,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_fabian_ruiz_paris_saint_germain",
       "to_league": "Ligue 1",
-      "total": 65.9,
+      "total": 75.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 97.94,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -2191,7 +2278,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -2204,15 +2291,16 @@
       "apps_share": 0.7105,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 2397,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_filip_kostic_juventus",
       "to_league": "Serie A",
-      "total": 61.3,
+      "total": 70.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 94.06,
         "tactical_fit": 50.0,
         "financial": 50.0,
         "age_contract": 75.0,
@@ -2222,7 +2310,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.0,
         "age_contract": 0.5,
@@ -2231,19 +2319,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7541,
       "apps_share": 0.9737,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2524,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_gabriel_jesus_arsenal",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 74.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 87.56,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2253,7 +2342,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2262,19 +2351,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6067,
       "apps_share": 0.6842,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1878,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_giacomo_raspadori_ssc_napoli",
       "to_league": "Serie A",
-      "total": 66.5,
+      "total": 73.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 82.73,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -2284,7 +2374,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2293,19 +2383,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2637,
       "apps_share": 0.6579,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2754,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_gleison_bremer_juventus",
       "to_league": "Serie A",
-      "total": 67.3,
+      "total": 77.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2315,7 +2406,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2324,10 +2415,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7719,
       "apps_share": 0.7895,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2893,
       "record_confidence": "medium"
     },
     {
@@ -2355,19 +2447,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5752,
       "apps_share": 0.8824,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_hidemasa_morita_sporting_cp",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 65.4,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 57.92,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2377,7 +2470,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2390,15 +2483,16 @@
       "apps_share": 0.8529,
       "season1_success": true,
       "early_exit": null,
+      "prior_minutes": 2279,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_isco_sevilla_fc",
       "to_league": "La Liga",
-      "total": 68.8,
+      "total": 65.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 33.73,
         "tactical_fit": 50.0,
         "financial": 100.0,
         "age_contract": 60.0,
@@ -2408,7 +2502,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2417,19 +2511,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2348,
       "apps_share": 0.3158,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 324,
       "record_confidence": "high"
     },
     {
       "transfer_id": "2022_jesse_lingard_nottingham_forest",
       "to_league": "Premier League",
-      "total": 75.2,
+      "total": 76.6,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 57.12,
         "tactical_fit": 50.0,
         "financial": 100.0,
         "age_contract": 75.0,
@@ -2439,7 +2534,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2448,19 +2543,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2711,
       "apps_share": 0.4474,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 356,
       "record_confidence": "high"
     },
     {
       "transfer_id": "2022_joao_palhinha_fulham",
       "to_league": "Premier League",
-      "total": 66.9,
+      "total": 71.4,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 72.41,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2470,7 +2566,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2479,10 +2575,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.9102,
       "apps_share": 0.9211,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1880,
       "record_confidence": "medium"
     },
     {
@@ -2514,6 +2611,7 @@
       "apps_share": 0.9412,
       "season1_success": null,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -2541,10 +2639,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7099,
       "apps_share": 0.7632,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -2576,15 +2675,16 @@
       "apps_share": 0.8158,
       "season1_success": false,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_kalvin_phillips_manchester_city",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 69.6,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 61.44,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2594,7 +2694,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2607,6 +2707,7 @@
       "apps_share": 0.3158,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 1595,
       "record_confidence": "medium"
     },
     {
@@ -2634,10 +2735,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4565,
       "apps_share": 0.7059,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -2665,19 +2767,20 @@
         "cultural_fit": 0.6
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7424,
       "apps_share": 0.8947,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "high"
     },
     {
       "transfer_id": "2022_kim_min_jae_ssc_napoli",
       "to_league": "Serie A",
-      "total": 65.2,
+      "total": 75.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.52,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2687,7 +2790,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2696,10 +2799,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.893,
       "apps_share": 0.9211,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": 2674,
       "record_confidence": "medium"
     },
     {
@@ -2727,19 +2831,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3298,
       "apps_share": 0.8158,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_lisandro_martinez_manchester_united",
       "to_league": "Premier League",
-      "total": 64.5,
+      "total": 69.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 73.65,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2749,7 +2854,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2758,10 +2863,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.619,
+      "apps_share": 0.7105,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1912,
       "record_confidence": "low"
     },
     {
@@ -2793,15 +2899,16 @@
       "apps_share": null,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_marc_cucurella_chelsea",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 77.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2811,7 +2918,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 1.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2820,19 +2927,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4906,
       "apps_share": 0.6316,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 3092,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_matthijs_de_ligt_bayern_munich",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 73.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.52,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -2842,7 +2950,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -2855,15 +2963,16 @@
       "apps_share": 0.9118,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 2674,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_nahuel_molina_atletico_madrid",
       "to_league": "La Liga",
-      "total": 66.4,
+      "total": 76.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.07,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2873,7 +2982,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2882,19 +2991,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.8398,
       "apps_share": 0.8684,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2650,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_nico_schlotterbeck_borussia_dortmund",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 73.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -2904,7 +3014,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -2917,15 +3027,16 @@
       "apps_share": 0.8235,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 2788,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_owen_wijndal_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 63.0,
+      "total": 73.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.78,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -2935,7 +3046,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2944,19 +3055,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.4389,
+      "apps_share": 0.5882,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 2688,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_raheem_sterling_chelsea",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 75.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 92.54,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2966,7 +3078,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -2975,19 +3087,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5561,
       "apps_share": 0.7368,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2127,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_raphinha_fc_barcelona",
       "to_league": "La Liga",
-      "total": 66.7,
+      "total": 74.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 90.39,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -2997,7 +3110,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3006,10 +3119,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6094,
       "apps_share": 0.9474,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2923,
       "record_confidence": "medium"
     },
     {
@@ -3037,10 +3151,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5734,
       "apps_share": 0.6842,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
@@ -3072,15 +3187,16 @@
       "apps_share": 0.6053,
       "season1_success": null,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_richarlison_tottenham_hotspur",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 74.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 83.58,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3090,7 +3206,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 1.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3099,19 +3215,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2942,
       "apps_share": 0.7105,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2528,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_robert_lewandowski_fc_barcelona",
       "to_league": "La Liga",
-      "total": 64.7,
+      "total": 74.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 40.0,
@@ -3121,7 +3238,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3130,19 +3247,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.8339,
       "apps_share": 0.8947,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2952,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_ryan_gravenberch_bayern_munich",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 71.9,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 94.26,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3152,7 +3270,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -3161,19 +3279,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.183,
       "apps_share": 0.7059,
       "season1_success": null,
       "early_exit": true,
+      "prior_minutes": 2213,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_sadio_mane_bayern_munich",
       "to_league": "Bundesliga",
-      "total": 68.7,
+      "total": 78.7,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3183,7 +3302,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -3192,10 +3311,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4676,
       "apps_share": 0.7353,
       "season1_success": null,
       "early_exit": true,
+      "prior_minutes": 2825,
       "record_confidence": "medium"
     },
     {
@@ -3223,19 +3343,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6294,
       "apps_share": 0.9412,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_sebastien_haller_borussia_dortmund",
       "to_league": "Bundesliga",
-      "total": 68.7,
+      "total": 78.7,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3245,7 +3366,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -3254,19 +3375,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.4029,
+      "apps_share": 0.5588,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 2579,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_sofiane_diop_ogc_nice",
       "to_league": "Ligue 1",
-      "total": 66.5,
+      "total": 74.4,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 89.08,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3276,7 +3398,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -3285,19 +3407,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3599,
       "apps_share": 0.5789,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 1954,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_steven_bergwijn_afc_ajax",
       "to_league": "Eredivisie",
-      "total": 63.8,
+      "total": 66.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 61.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3307,7 +3430,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3316,19 +3439,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7686,
       "apps_share": 0.9412,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": null,
+      "prior_minutes": 550,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_taiwo_awoniyi_nottingham_forest",
       "to_league": "Premier League",
-      "total": 71.5,
+      "total": 79.5,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 90.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3338,7 +3462,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3347,10 +3471,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4126,
       "apps_share": 0.7105,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2202,
       "record_confidence": "medium"
     },
     {
@@ -3378,19 +3503,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7175,
       "apps_share": 0.9211,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_takumi_minamino_as_monaco",
       "to_league": "Ligue 1",
-      "total": 63.8,
+      "total": 55.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 7.12,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3400,7 +3526,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.25,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -3413,15 +3539,16 @@
       "apps_share": 0.4737,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 178,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_vitinha_paris_saint_germain",
       "to_league": "Ligue 1",
-      "total": 64.2,
+      "total": 73.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 95.32,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3431,7 +3558,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -3440,19 +3567,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.7193,
+      "apps_share": 0.9474,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 2266,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2022_wesley_fofana_chelsea",
       "to_league": "Premier League",
-      "total": 66.5,
+      "total": 61.4,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 24.27,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3462,7 +3590,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3471,19 +3599,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.3471,
       "apps_share": 0.3947,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 630,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2022_yves_bissouma_tottenham_hotspur",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 73.6,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 81.51,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3493,7 +3622,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 1.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3502,19 +3631,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2936,
       "apps_share": 0.6053,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2116,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_alexander_sorloth_villarreal_cf",
       "to_league": "La Liga",
-      "total": 65.5,
+      "total": 55.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 0.2,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3524,7 +3654,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.25,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3533,19 +3663,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.7284,
+      "apps_share": 0.8947,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": 5,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_alexis_mac_allister_liverpool",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 77.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3555,7 +3686,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3568,15 +3699,16 @@
       "apps_share": 0.8684,
       "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2886,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_anatoliy_trubin_sl_benfica",
       "to_league": "Primeira Liga",
-      "total": 63.0,
+      "total": 72.4,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 96.67,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -3586,7 +3718,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3595,19 +3727,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.8235,
       "apps_share": 0.8235,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2520,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_andre_onana_manchester_united",
       "to_league": "Premier League",
-      "total": 66.0,
+      "total": 72.6,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 83.2,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3617,7 +3750,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3626,10 +3759,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 1.0,
       "apps_share": 1.0,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2160,
       "record_confidence": "medium"
     },
     {
@@ -3657,19 +3791,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.1091,
       "apps_share": 0.2632,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_artem_dovbyk_girona_fc",
       "to_league": "La Liga",
-      "total": 64.5,
+      "total": 74.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3679,7 +3814,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3688,10 +3823,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.7617,
+      "apps_share": 0.9474,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": 2628,
       "record_confidence": "medium"
     },
     {
@@ -3719,10 +3855,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.4343,
+      "apps_share": 0.8235,
+      "season1_success": false,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
@@ -3750,10 +3887,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.4993,
+      "apps_share": 0.9118,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
@@ -3781,19 +3919,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.45,
+      "apps_share": 0.7353,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_caglar_soyuncu_atletico_madrid",
       "to_league": "La Liga",
-      "total": 69.1,
+      "total": 63.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 20.38,
         "tactical_fit": 50.0,
         "financial": 100.0,
         "age_contract": 75.0,
@@ -3803,7 +3942,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3812,10 +3951,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.0322,
       "apps_share": 0.1579,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 529,
       "record_confidence": "medium"
     },
     {
@@ -3847,15 +3987,16 @@
       "apps_share": 0.6471,
       "season1_success": null,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_christian_pulisic_ac_milan",
       "to_league": "Serie A",
-      "total": 60.7,
+      "total": 57.4,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 33.32,
         "tactical_fit": 50.0,
         "financial": 50.0,
         "age_contract": 75.0,
@@ -3865,7 +4006,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.0,
         "age_contract": 0.5,
@@ -3874,19 +4015,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7664,
       "apps_share": 0.9474,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 813,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_christopher_nkunku_chelsea",
       "to_league": "Premier League",
-      "total": 65.9,
+      "total": 73.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 87.94,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3896,7 +4038,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3905,10 +4047,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.1284,
+      "apps_share": 0.2895,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 1897,
       "record_confidence": "medium"
     },
     {
@@ -3936,10 +4079,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.3405,
+      "apps_share": 0.7353,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
@@ -3971,15 +4115,16 @@
       "apps_share": 0.6053,
       "season1_success": false,
       "early_exit": null,
+      "prior_minutes": 858,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_declan_rice_arsenal",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 77.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -3989,7 +4134,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 1.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -3998,19 +4143,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.9447,
+      "apps_share": 1.0,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 3272,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_dominik_szoboszlai_liverpool",
       "to_league": "Premier League",
-      "total": 70.7,
+      "total": 80.5,
       "dims": {
         "need_fit": 100.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.06,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4020,7 +4166,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4029,10 +4175,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6173,
       "apps_share": 0.8684,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2453,
       "record_confidence": "medium"
     },
     {
@@ -4064,15 +4211,16 @@
       "apps_share": 0.8529,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_fran_garcia_real_madrid",
       "to_league": "La Liga",
-      "total": 67.3,
+      "total": 77.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4082,7 +4230,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4091,19 +4239,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4079,
       "apps_share": 0.6579,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 3399,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_fred_fenerbahce",
       "to_league": "Süper Lig",
-      "total": 65.8,
+      "total": 70.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 74.66,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4113,7 +4262,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4126,15 +4275,16 @@
       "apps_share": 0.6579,
       "season1_success": true,
       "early_exit": null,
+      "prior_minutes": 1233,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_gianluca_scamacca_atalanta",
       "to_league": "Serie A",
-      "total": 67.0,
+      "total": 63.6,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 33.44,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4144,7 +4294,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4153,19 +4303,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4266,
       "apps_share": 0.7632,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 928,
       "record_confidence": "high"
     },
     {
       "transfer_id": "2023_granit_xhaka_bayer_leverkusen",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 73.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4175,7 +4326,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -4188,15 +4339,16 @@
       "apps_share": null,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 3004,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_harry_kane_bayern_munich",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 73.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4206,7 +4358,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -4215,10 +4367,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.9291,
+      "apps_share": 0.9412,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 3408,
       "record_confidence": "medium"
     },
     {
@@ -4246,10 +4399,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2266,
       "apps_share": 0.4211,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -4277,19 +4431,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.531,
+      "apps_share": 0.8824,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_james_maddison_tottenham_hotspur",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 77.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.72,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4299,7 +4454,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 1.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4308,19 +4463,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6298,
       "apps_share": 0.7368,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2486,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_jerdy_schouten_psv_eindhoven",
       "to_league": "Eredivisie",
-      "total": 63.8,
+      "total": 73.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 96.59,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4330,7 +4486,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4339,19 +4495,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.7931,
+      "apps_share": 0.8529,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 2516,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_jeremy_doku_manchester_city",
       "to_league": "Premier League",
-      "total": 63.8,
+      "total": 69.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 75.7,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4361,7 +4518,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4370,19 +4527,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.4661,
       "apps_share": 0.7632,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 1285,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_jesper_lindstrom_ssc_napoli",
       "to_league": "Serie A",
-      "total": 66.5,
+      "total": 73.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 83.88,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4392,7 +4550,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4401,19 +4559,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.1216,
       "apps_share": 0.5789,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 1694,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_josko_gvardiol_manchester_city",
       "to_league": "Premier League",
-      "total": 65.1,
+      "total": 71.9,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 83.59,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4423,7 +4582,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4432,19 +4591,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.681,
       "apps_share": 0.7368,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2170,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_jude_bellingham_real_madrid",
       "to_league": "La Liga",
-      "total": 64.7,
+      "total": 74.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4454,7 +4614,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4463,19 +4623,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6795,
       "apps_share": 0.7368,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2692,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_kai_havertz_arsenal",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 72.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 77.38,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4485,7 +4646,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 1.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4494,10 +4655,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.7719,
       "apps_share": 0.9737,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 2579,
       "record_confidence": "medium"
     },
     {
@@ -4529,6 +4691,7 @@
       "apps_share": 0.7059,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 3055,
       "record_confidence": "medium"
     },
     {
@@ -4560,15 +4723,16 @@
       "apps_share": 0.6765,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 2841,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_lois_openda_rb_leipzig",
       "to_league": "Bundesliga",
-      "total": 57.8,
+      "total": 67.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 50.0,
         "age_contract": 60.0,
@@ -4578,7 +4742,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.0,
         "age_contract": 0.0,
@@ -4587,19 +4751,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.8876,
       "apps_share": 1.0,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 2532,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_lucas_hernandez_paris_saint_germain",
       "to_league": "Ligue 1",
-      "total": 66.2,
+      "total": 59.9,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 18.41,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4609,7 +4774,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -4618,19 +4783,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6258,
       "apps_share": 0.7941,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 478,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_manuel_ugarte_paris_saint_germain",
       "to_league": "Ligue 1",
-      "total": 64.2,
+      "total": 72.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 91.21,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4640,7 +4806,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -4649,19 +4815,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6317,
       "apps_share": 0.7353,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": 2368,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_marcel_sabitzer_borussia_dortmund",
       "to_league": "Bundesliga",
-      "total": 63.0,
+      "total": 65.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 62.5,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4671,7 +4838,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -4680,19 +4847,20 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6415,
       "apps_share": 0.7353,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 625,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_mason_mount_manchester_united",
       "to_league": "Premier League",
-      "total": 67.3,
+      "total": 69.2,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 59.6,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4702,7 +4870,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4711,10 +4879,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.1503,
       "apps_share": 0.3684,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 1655,
       "record_confidence": "medium"
     },
     {
@@ -4742,19 +4911,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.8351,
       "apps_share": 0.8947,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_moises_caicedo_chelsea",
       "to_league": "Premier League",
-      "total": 66.5,
+      "total": 76.5,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -4764,7 +4934,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4777,15 +4947,16 @@
       "apps_share": 0.9211,
       "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 3141,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_morten_hjulmand_sporting_cp",
       "to_league": "Primeira Liga",
-      "total": 63.8,
+      "total": 73.8,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -4795,7 +4966,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -4804,10 +4975,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.719,
       "apps_share": 0.8824,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": null,
+      "prior_minutes": 2964,
       "record_confidence": "low"
     },
     {
@@ -4835,19 +5007,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2792,
       "apps_share": 0.3684,
       "season1_success": false,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_niclas_fullkrug_borussia_dortmund",
       "to_league": "Bundesliga",
-      "total": 57.8,
+      "total": 67.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 99.58,
         "tactical_fit": 50.0,
         "financial": 50.0,
         "age_contract": 60.0,
@@ -4857,7 +5030,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.0,
         "age_contract": 0.0,
@@ -4866,10 +5039,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.7278,
+      "apps_share": 0.8529,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": 2479,
       "record_confidence": "medium"
     },
     {
@@ -4897,10 +5071,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.1922,
+      "apps_share": 0.3235,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
@@ -4928,19 +5103,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2547,
       "apps_share": 0.7368,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_oriol_romeu_fc_barcelona",
       "to_league": "La Liga",
-      "total": 61.3,
+      "total": 71.3,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 50.0,
         "age_contract": 60.0,
@@ -4950,7 +5126,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.0,
         "age_contract": 0.5,
@@ -4959,10 +5135,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.2719,
       "apps_share": 0.7368,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 2952,
       "record_confidence": "medium"
     },
     {
@@ -4994,15 +5171,16 @@
       "apps_share": 0.7941,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 3193,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_ousmane_dembele_paris_saint_germain",
       "to_league": "Ligue 1",
-      "total": 66.2,
+      "total": 71.9,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 78.3,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -5012,7 +5190,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.0,
@@ -5021,19 +5199,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
+      "minutes_share": 0.4931,
+      "apps_share": 0.7647,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": 1415,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_randal_kolo_muani_paris_saint_germain",
       "to_league": "Ligue 1",
-      "total": 61.0,
+      "total": 71.0,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 50.0,
         "age_contract": 60.0,
@@ -5043,7 +5222,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.0,
         "age_contract": 0.0,
@@ -5052,19 +5231,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.4131,
+      "apps_share": 0.7647,
+      "season1_success": false,
       "early_exit": true,
+      "prior_minutes": 2647,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_rasmus_hojlund_manchester_united",
       "to_league": "Premier League",
-      "total": 65.2,
+      "total": 70.9,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 78.28,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -5074,7 +5254,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -5083,19 +5263,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.6348,
       "apps_share": 0.7895,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1835,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_romeo_lavia_chelsea",
       "to_league": "Premier League",
-      "total": 66.5,
+      "total": 73.7,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 85.93,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 60.0,
@@ -5105,7 +5286,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.5,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -5114,19 +5295,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.0094,
       "apps_share": 0.0263,
-      "season1_success": null,
+      "season1_success": false,
       "early_exit": false,
+      "prior_minutes": 2231,
       "record_confidence": "medium"
     },
     {
       "transfer_id": "2023_ruben_loftus_cheek_ac_milan",
       "to_league": "Serie A",
-      "total": 66.0,
+      "total": 63.9,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 39.9,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -5136,7 +5318,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -5145,10 +5327,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.6085,
+      "apps_share": 0.7632,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": 1542,
       "record_confidence": "medium"
     },
     {
@@ -5180,6 +5363,7 @@
       "apps_share": 0.9737,
       "season1_success": true,
       "early_exit": null,
+      "prior_minutes": 1966,
       "record_confidence": "medium"
     },
     {
@@ -5207,19 +5391,20 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.581,
       "apps_share": 0.8684,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": null,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
       "transfer_id": "2023_tijjani_reijnders_ac_milan",
       "to_league": "Serie A",
-      "total": 64.1,
+      "total": 74.1,
       "dims": {
         "need_fit": 72.0,
-        "statistical_fit": 50.0,
+        "statistical_fit": 100.0,
         "tactical_fit": 50.0,
         "financial": 85.0,
         "age_contract": 75.0,
@@ -5229,7 +5414,7 @@
       },
       "coverage": {
         "need_fit": 0.9,
-        "statistical_fit": 0.0,
+        "statistical_fit": 0.5,
         "tactical_fit": 0.0,
         "financial": 0.6,
         "age_contract": 0.5,
@@ -5242,6 +5427,7 @@
       "apps_share": 0.8421,
       "season1_success": null,
       "early_exit": null,
+      "prior_minutes": 3048,
       "record_confidence": "low"
     },
     {
@@ -5273,6 +5459,7 @@
       "apps_share": 0.9211,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -5300,10 +5487,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5082,
       "apps_share": 0.6765,
       "season1_success": null,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "medium"
     },
     {
@@ -5331,10 +5519,11 @@
         "cultural_fit": 0.15
       },
       "lookahead_violation": false,
-      "minutes_share": null,
-      "apps_share": null,
-      "season1_success": null,
+      "minutes_share": 0.9526,
+      "apps_share": 0.9706,
+      "season1_success": true,
       "early_exit": false,
+      "prior_minutes": null,
       "record_confidence": "low"
     },
     {
@@ -5362,10 +5551,11 @@
         "cultural_fit": 0.75
       },
       "lookahead_violation": false,
-      "minutes_share": null,
+      "minutes_share": 0.5769,
       "apps_share": 0.8947,
-      "season1_success": null,
+      "season1_success": true,
       "early_exit": true,
+      "prior_minutes": null,
       "record_confidence": "medium"
     }
   ]

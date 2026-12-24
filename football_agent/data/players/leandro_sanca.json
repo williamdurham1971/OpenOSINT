@@ -3,15 +3,19 @@
   "name": "Leandro Mário Baldé Sanca",
   "age": 26,
   "date_of_birth": "2000-01-04",
-  "nationality": ["GNB"],
+  "nationality": [
+    "GNB"
+  ],
   "position": "LW",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 184,
   "current_club": "Piast Gliwice",
   "current_club_league": "Ekstraklasa",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.75,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left winger who can play as a striker", "Guinea-Bissau international", "career via Portuguese football: Chaves, Famalicão, Casa Pia, Braga B, Académica, Braga, then Spezia (Italy)", "leading scorer for Piast Gliwice early in 2026/27 season"],
+    "tags": [
+      "left winger who can play as a striker",
+      "Guinea-Bissau international",
+      "career via Portuguese football: Chaves, Famalicão, Casa Pia, Braga B, Académica, Braga, then Spezia (Italy)",
+      "leading scorer for Piast Gliwice early in 2026/27 season"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +71,13 @@
   "sources": [
     "https://www.fotmob.com/en-GB/players/1165261/leandro-sanca",
     "https://africa.espn.com/football/player/stats/_/id/304066/sanca",
-    "https://www.flashscore.com/player/sanca-leandro/lAJGAXqn/"
+    "https://www.flashscore.com/player/sanca-leandro/lAJGAXqn/",
+    "https://www.transfermarkt.co.uk/leandro-sanca/profil/spieler/539154",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "3 goals in 5 matches figure is from early 2026/27 season (per AiScore/ESPN snippet), a small sample -> treated as current-season indicator only, not full-season stats. Full 2025/26 season stats, contract expiry, market value and wage not found in search snippets -> null."
+    "notes": "3 goals in 5 matches figure is from early 2026/27 season (per AiScore/ESPN snippet), a small sample -> treated as current-season indicator only, not full-season stats. Full 2025/26 season stats, contract expiry, market value and wage not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

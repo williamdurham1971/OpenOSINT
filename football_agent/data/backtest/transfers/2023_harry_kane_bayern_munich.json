@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 38,
+    "starts": 38,
+    "minutes": 3408,
+    "goals": 30,
+    "assists": 3,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 90.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Thomas Tuchel",
@@ -43,9 +45,9 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 32,
+      "league_starts": 32,
+      "league_minutes": 2843,
       "goals": 36,
       "assists": 8
     },
@@ -59,11 +61,13 @@
     "https://www.teamtalk.com/news/most-expensive-bundesliga-signings",
     "https://www.bundesliga.com/de/bundesliga/news/harry-kane-fc-bayern-munchen-torschutzen-konig-torjager-kanone-saison-2023-24-27477",
     "https://bundesliga.com/en/bundesliga/news/harry-kane-england-bayern-munich-bundesliga-career-in-numbers-25080",
-    "https://fcbayern.com/en/news/2024/05/harry-kane-wins-european-golden-boot-top-scorer-haaland-mbappe"
+    "https://fcbayern.com/en/news/2024/05/harry-kane-wins-european-golden-boot-top-scorer-haaland-mbappe",
+    "https://www.transfermarkt.co.uk/harry-kane/profil/spieler/132098",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 95 (TeamTalk; other reports up to ~100 with add-ons). Season-1 apps not cleanly retrieved -> null. Pre-transfer Spurs 2022/23 stats not retrieved. Coach Tuchel from Bundesliga.com debut article. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 95 (TeamTalk; other reports up to ~100 with add-ons). Season-1 apps not cleanly retrieved -> null. Pre-transfer Spurs 2022/23 stats not retrieved. Coach Tuchel from Bundesliga.com debut article. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_apps, season1.league_starts, season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

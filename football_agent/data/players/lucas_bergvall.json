@@ -12,11 +12,11 @@
     "DM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 187,
   "current_club": "Tottenham Hotspur",
   "current_club_league": "Premier League",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 35.0,
   "estimated_fee_eur_m": 50,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -80,11 +80,13 @@
     "https://www.spotrac.com/epl/player/contracts/_/id/92530/lucas-bergvall",
     "https://www.fotmob.com/players/1386775/lucas-bergvall",
     "https://iconpolls.com/blogs/lucas-bergvall-in-2026-net-worth-and-salary-injury-wife-parents-height-and-faqs",
-    "https://ca.soccerway.com/player/bergvall-lucas/th3mAHj9"
+    "https://ca.soccerway.com/player/bergvall-lucas/th3mAHj9",
+    "https://www.transfermarkt.co.uk/lucas-bergvall/profil/spieler/866246",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2031 (Spotrac). 2025/26: 18 apps, 1 goal, 2 assists (competition split not given). Concussion 2-22 Nov 2025 and another absence 29 Dec 2025-3 Jan 2026 per snippet. Market value EUR 39-42m from FotMob/ETV, Transfermarkt not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2031 (Spotrac). 2025/26: 18 apps, 1 goal, 2 assists (competition split not given). Concussion 2-22 Nov 2025 and another absence 29 Dec 2025-3 Jan 2026 per snippet. Market value EUR 39-42m from FotMob/ETV, Transfermarkt not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

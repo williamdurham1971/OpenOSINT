@@ -2,16 +2,18 @@
   "player_id": "darius_randell",
   "name": "Darius Randell",
   "age": null,
-  "date_of_birth": null,
-  "nationality": ["USA"],
+  "date_of_birth": "2007-08-25",
+  "nationality": [
+    "USA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "Minnesota United FC",
   "current_club_league": "MLS",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.15,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   },
   "sources": [
     "https://www.mnufc.com/news/minnesota-united-signs-darius-randell-to-homegrown-contract",
-    "https://www.mlssoccer.com/news/minnesota-united-sign-homegrown-forward-darius-randell"
+    "https://www.mlssoccer.com/news/minnesota-united-sign-homegrown-forward-darius-randell",
+    "https://www.transfermarkt.co.uk/darius-randell/profil/spieler/1152597",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract terms, club-record 'youngest debutant/second-youngest signee' claims, and the scoring U.S. Open Cup debut are from MNUFC.com/MLSSoccer.com snippets. Exact DOB/age not found in the snippets retrieved -> null; described only as very young (a club-record-setting academy debutant). Market value, later-season stats not found -> null. Confidence kept low given how thin the verified data set is."
+    "notes": "Contract terms, club-record 'youngest debutant/second-youngest signee' claims, and the scoring U.S. Open Cup debut are from MNUFC.com/MLSSoccer.com snippets. Exact DOB/age not found in the snippets retrieved -> null; described only as very young (a club-record-setting academy debutant). Market value, later-season stats not found -> null. Confidence kept low given how thin the verified data set is. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

@@ -23,9 +23,9 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": 11,
-    "starts": 11,
-    "minutes": null,
+    "apps": 24,
+    "starts": 17,
+    "minutes": 1491,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -80,11 +80,13 @@
     "https://www.spurs-web.com/spurs-news/ten-stats-that-show-kevin-danso-will-push-thomas-frank-for-more-starts-at-tottenham/",
     "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/tottenham-announce-danso-loan-exit-to-pl-rival-club_604238.html",
     "https://lastwordonsports.com/football/2026/09/01/tottenham-sunderland-danso/",
-    "https://www.spurs-web.com/spurs-news/here-we-go-tottenham-loan-kevin-danso-price-tag-revealed-on-obligation-to-buy/"
+    "https://www.spurs-web.com/spurs-news/here-we-go-tottenham-loan-kevin-danso-price-tag-revealed-on-obligation-to-buy/",
+    "https://www.transfermarkt.co.uk/kevin-danso/profil/spieler/263236",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "CLUB AFTER SUMMER 2026: deadline-day (1 Sep 2026) loan Tottenham -> Sunderland, announced by Spurs (Sports Mole): GBP 2.5m loan fee, obligation to buy GBP 22.25m if Sunderland stay in the Premier League, then a four-year contract (+1). Parent-club contract with Tottenham runs to Jun 2030 (Capology). market_value_eur_m = Transfermarkt EUR 20m (2026, down from ~25m). 2025/26: 36 apps all competitions (Tottenham official); PL 11 apps/11 starts, 0G 0A, 4Y (ESPN); UCL 4 apps, 199 min. PL minutes null. estimated_fee_eur_m 26 = EUR equivalent of the Sunderland obligation (~GBP 22.25m). Not realistically available in Jan 2027; summer 2027 depends on Sunderland's survival."
+    "notes": "CLUB AFTER SUMMER 2026: deadline-day (1 Sep 2026) loan Tottenham -> Sunderland, announced by Spurs (Sports Mole): GBP 2.5m loan fee, obligation to buy GBP 22.25m if Sunderland stay in the Premier League, then a four-year contract (+1). Parent-club contract with Tottenham runs to Jun 2030 (Capology). market_value_eur_m = Transfermarkt EUR 20m (2026, down from ~25m). 2025/26: 36 apps all competitions (Tottenham official); PL 11 apps/11 starts, 0G 0A, 4Y (ESPN); UCL 4 apps, 199 min. PL minutes null. estimated_fee_eur_m 26 = EUR equivalent of the Sunderland obligation (~GBP 22.25m). Not realistically available in Jan 2027; summer 2027 depends on Sunderland's survival. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"apps\": 11, \"starts\": 11}."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Gustav Mortensen",
   "age": 22,
   "date_of_birth": "2004-03-19",
-  "nationality": ["DEN"],
+  "nationality": [
+    "DEN"
+  ],
   "position": "LB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 175,
   "current_club": "Standard Liège",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Danish youth international", "signed by Standard Liege on 15 Jan 2026 on a deal to June 2030, beating Westerlo to the signing", "young left-back prospect"],
+    "tags": [
+      "Danish youth international",
+      "signed by Standard Liege on 15 Jan 2026 on a deal to June 2030, beating Westerlo to the signing",
+      "young left-back prospect"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da"],
+    "languages": [
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Gustav_Mortensen",
     "https://sports.yahoo.com/articles/standard-liege-beat-westerlo-signing-195400332.html",
-    "https://www.fotmob.com/players/1257304/gustav-mortensen"
+    "https://www.fotmob.com/players/1257304/gustav-mortensen",
+    "https://www.transfermarkt.co.uk/gustav-mortensen/profil/spieler/685679",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address LB under-representation via the Belgian Pro League. DOB, age, transfer date (15 Jan 2026) and contract length (to June 2030) per Wikipedia/Yahoo Sports/fotmob snippets. Named a Danish youth international; senior caps not confirmed. Height, foot, 2025/26 statline, wages, market value not found -> null. Standard Liege is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address LB under-representation via the Belgian Pro League. DOB, age, transfer date (15 Jan 2026) and contract length (to June 2030) per Wikipedia/Yahoo Sports/fotmob snippets. Named a Danish youth international; senior caps not confirmed. Height, foot, 2025/26 statline, wages, market value not found -> null. Standard Liege is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

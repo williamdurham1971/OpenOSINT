@@ -25,10 +25,10 @@
     "season": "2022/23",
     "competition": "Premier League",
     "apps": 37,
-    "starts": null,
-    "minutes": null,
+    "starts": 36,
+    "minutes": 3272,
     "goals": 4,
-    "assists": null,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -36,7 +36,9 @@
       "progressive carrier",
       "captain"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 90.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Mikel Arteta",
@@ -49,11 +51,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 38,
+      "league_starts": 37,
+      "league_minutes": 3231,
       "goals": 7,
-      "assists": null
+      "assists": 9
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -64,11 +66,13 @@
   "sources": [
     "https://www.skysports.com:443/football/player/147658/declan-rice",
     "https://uk.soccerway.com/players/declan-rice/408158",
-    "https://global.espn.com/football/player/stats/_/id/238262/declan-rice"
+    "https://global.espn.com/football/player/stats/_/id/238262/declan-rice",
+    "https://www.transfermarkt.co.uk/declan-rice/profil/spieler/357662",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Season-1 PL apps conflicting (Sky '36 (1)', Soccerway 38 all comps) -> null; 7 PL goals per Sky (ESPN shows 6) . Pre West Ham 2022/23: 37 PL apps/4 goals (Soccerway, columns partly unlabelled). Fee GBP 100m + 5m add-ons (EUR ~116.6m) widely reported, not re-verified. Xhaka left for Leverkusen same window. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 PL apps conflicting (Sky '36 (1)', Soccerway 38 all comps) -> null; 7 PL goals per Sky (ESPN shows 6) . Pre West Ham 2022/23: 37 PL apps/4 goals (Soccerway, columns partly unlabelled). Fee GBP 100m + 5m add-ons (EUR ~116.6m) widely reported, not re-verified. Xhaka left for Leverkusen same window. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -64,7 +64,10 @@ def test_record_schema(tid):
     if r["date_of_birth"]:
         assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["date_of_birth"])
         assert 16 <= r["age_at_transfer"] <= 40
-    assert set(r["pre_transfer"]) == PRE
+    extra = set(r["pre_transfer"]) - PRE  # optional pair added by `tm-import backtest`
+    assert PRE <= set(r["pre_transfer"]) and extra in (set(), {"market_value_eur_m", "market_value_date"})
+    if extra:
+        assert r["pre_transfer"]["market_value_date"] <= f"{r['window'][:4]}-06-30"  # no look-ahead
     assert set(r["destination_context"]) == DEST
     assert set(r["outcome"]) == OUT
     assert set(r["outcome"]["season1"]) == S1

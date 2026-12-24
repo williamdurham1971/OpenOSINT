@@ -3,15 +3,19 @@
   "name": "Giovanni Baroni",
   "age": 17,
   "date_of_birth": "2009-01-21",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "left",
   "height_cm": 183,
   "current_club": "Talleres de Córdoba",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +74,13 @@
     "https://viapais.com.ar/cordoba/quien-es-giovanni-baroni-el-debutante-mas-joven-de-talleres-en-los-ultimos-20-anos/",
     "https://www.perfil.com/noticias/cordoba/gio-baroni-talleres-y-el-delicado-arte-de-ilusionarse.phtml",
     "https://www.minutouno.com/deportes/quien-es-giovanni-baroni-la-joya-talleres-que-rescato-al-equipo-la-copa-argentina-n6242798",
-    "https://www.fotmob.com/players/1783366"
+    "https://www.fotmob.com/players/1783366",
+    "https://www.transfermarkt.co.uk/giovanni-baroni/profil/spieler/1265841",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player confirmed via multiple Argentine outlets (Infobae, Perfil, ViaPais, Minuto Uno) and club site as of 2026 Torneo Apertura. DOB (21 Jan 2009), height (183cm) and left foot from Soccerway/club profile snippets. 2025/26 stats (817 minutes, 0 goals, 3 assists in current Apertura) from Fotmob snippet; apps/starts breakdown, weight, contract terms, market value and commercial details not found in search snippets -> null. No transfer/valuation reporting found yet given his age and recency of debut (Jan 2026), consistent with an early-stage scouting target rather than an active sale case."
+    "notes": "Real, currently active player confirmed via multiple Argentine outlets (Infobae, Perfil, ViaPais, Minuto Uno) and club site as of 2026 Torneo Apertura. DOB (21 Jan 2009), height (183cm) and left foot from Soccerway/club profile snippets. 2025/26 stats (817 minutes, 0 goals, 3 assists in current Apertura) from Fotmob snippet; apps/starts breakdown, weight, contract terms, market value and commercial details not found in search snippets -> null. No transfer/valuation reporting found yet given his age and recency of debut (Jan 2026), consistent with an early-stage scouting target rather than an active sale case. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-22)."
   }
 }

@@ -3,15 +3,19 @@
   "name": "Denis Genreau",
   "age": 27,
   "date_of_birth": "1999-05-21",
-  "nationality": ["AUS"],
+  "nationality": [
+    "AUS"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "Melbourne Victory",
   "current_club_league": "A-League Men",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["deep-lying playmaker", "box-to-box engine", "Australia international", "born in Paris, raised in Melbourne", "signed 3-year deal with Melbourne Victory ahead of 2025/26"],
+    "tags": [
+      "deep-lying playmaker",
+      "box-to-box engine",
+      "Australia international",
+      "born in Paris, raised in Melbourne",
+      "signed 3-year deal with Melbourne Victory ahead of 2025/26"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "fr"],
+    "languages": [
+      "en",
+      "fr"
+    ],
     "family_situation": "Born in Paris, France; grew up in Melbourne, Australia. No further public detail found.",
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +74,13 @@
     "https://en.wikipedia.org/wiki/Denis_Genreau",
     "https://www.fotmob.com/players/814530/denis-genreau",
     "https://www.espn.com/soccer/player/_/id/240957/denis-genreau",
-    "https://melbournevictory.com.au/player/denis-genreau/"
+    "https://melbournevictory.com.au/player/denis-genreau/",
+    "https://www.transfermarkt.co.uk/denis-genreau/profil/spieler/470618",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, France birth / Australia international status and 2025/26 A-League stats (2 goals, 4 assists, 1773 minutes, 1 red card) sourced from Wikipedia and FotMob snippets via WebSearch (Transfermarkt/fbref not directly fetchable in this sandbox). Market value, wage, and detailed per-90 stats not found -> null. Contract-until year (2028) taken from a 'three-year deal ahead of 2025/26' reference; treated as approximate given season-count arithmetic, flagged medium confidence."
+    "notes": "DOB, France birth / Australia international status and 2025/26 A-League stats (2 goals, 4 assists, 1773 minutes, 1 red card) sourced from Wikipedia and FotMob snippets via WebSearch (Transfermarkt/fbref not directly fetchable in this sandbox). Market value, wage, and detailed per-90 stats not found -> null. Contract-until year (2028) taken from a 'three-year deal ahead of 2025/26' reference; treated as approximate given season-count arithmetic, flagged medium confidence. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

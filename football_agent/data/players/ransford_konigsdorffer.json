@@ -13,7 +13,7 @@
     "LW"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 182,
   "current_club": "1. FSV Mainz 05",
   "current_club_league": "Bundesliga",
   "contract_until": null,
@@ -75,11 +75,13 @@
   "sources": [
     "https://www.hsv.de/en/news/ransford-koenigsdoerffer-to-leave-hsv",
     "https://en.wikipedia.org/wiki/Ransford-Yeboah_K%C3%B6nigsd%C3%B6rffer",
-    "https://www.transferfeed.com/transfers/ransford-konigsdorffer-hamburger-sv/12362071"
+    "https://www.transferfeed.com/transfers/ransford-konigsdorffer-hamburger-sv/12362071",
+    "https://www.transfermarkt.co.uk/ransford-konigsdorffer/profil/spieler/470038",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "HSV official: leaves on expiry (30 Jun 2026) to join Mainz 05; Mainz contract length not seen -> null. Transfermarkt EUR 6m (snippet, 2026). 2025/26: 5 goals in 28 apps for HSV (Wikipedia/snippet; scope presumed all comps). DOB from general knowledge. estimated_fee is researcher's estimate."
+    "notes": "HSV official: leaves on expiry (30 Jun 2026) to join Mainz 05; Mainz contract length not seen -> null. Transfermarkt EUR 6m (snippet, 2026). 2025/26: 5 goals in 28 apps for HSV (Wikipedia/snippet; scope presumed all comps). DOB from general knowledge. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled height_cm."
   }
 }

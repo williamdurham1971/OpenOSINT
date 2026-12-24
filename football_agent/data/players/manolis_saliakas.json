@@ -3,15 +3,17 @@
   "name": "Manolis Saliakas",
   "age": 30,
   "date_of_birth": "1996-09-12",
-  "nationality": ["GRE"],
+  "nationality": [
+    "GRE"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 177,
   "current_club": "Olympiacos",
   "current_club_league": "Super League Greece",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Olympiacos's regular right-back, wears no.2", "Greece international, 4 senior caps plus extensive youth-team history (U17-U21)", "born in Heraklion, Crete"],
+    "tags": [
+      "Olympiacos's regular right-back, wears no.2",
+      "Greece international, 4 senior caps plus extensive youth-team history (U17-U21)",
+      "born in Heraklion, Crete"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["el"],
+    "languages": [
+      "el"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +67,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Manolis_Saliakas",
-    "https://www.espn.com/soccer/player/_/id/202696/manolis-saliakas"
+    "https://www.espn.com/soccer/player/_/id/202696/manolis-saliakas",
+    "https://www.transfermarkt.co.uk/manolis-saliakas/profil/spieler/242661",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address RB under-representation via Super League Greece. DOB and cap count (4 senior Greece caps) per Wikipedia. 2025/26 club statline, height, contract, wages, market value not found -> null. Olympiacos is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address RB under-representation via Super League Greece. DOB and cap count (4 senior Greece caps) per Wikipedia. 2025/26 club statline, height, contract, wages, market value not found -> null. Olympiacos is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

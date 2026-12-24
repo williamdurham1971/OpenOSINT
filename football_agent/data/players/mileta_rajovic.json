@@ -3,15 +3,17 @@
   "name": "Mileta Rajović",
   "age": 27,
   "date_of_birth": "1999-07-17",
-  "nationality": ["DEN"],
+  "nationality": [
+    "DEN"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 196,
   "current_club": "Legia Warsaw",
   "current_club_league": "Ekstraklasa",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Danish striker", "Legia Warsaw's leading league scorer in 2025/26 (3 league goals, 7 goals across all competitions)", "made permanent move to Legia Warsaw from Watford FC in July 2025"],
+    "tags": [
+      "Danish striker",
+      "Legia Warsaw's leading league scorer in 2025/26 (3 league goals, 7 goals across all competitions)",
+      "made permanent move to Legia Warsaw from Watford FC in July 2025"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da"],
+    "languages": [
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +69,13 @@
     "https://www.espn.com/soccer/player/_/id/357141/mileta-rajovic",
     "https://the72.co.uk/2025/07/09/watford-mileta-rajovic-permanent-legia-warsaw-move/",
     "https://legia.com/en/articles/mileta-rajovic-zawodnikiem-legii-warszawa",
-    "https://www.soccerbase.com/players/player.sd?player_id=172564"
+    "https://www.soccerbase.com/players/player.sd?player_id=172564",
+    "https://www.transfermarkt.co.uk/mileta-rajovic/profil/spieler/525919",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Nationality listed as Danish per ESPN/Soccerbase snippets despite the Montenegrin-sounding surname (unverified family background) -- flagged rather than guessed. 3 league goals / 7 all-competitions figure per search snippet; apps/minutes/assists not found -> null. Contract, market value, wage unknown -> null."
+    "notes": "Nationality listed as Danish per ESPN/Soccerbase snippets despite the Montenegrin-sounding surname (unverified family background) -- flagged rather than guessed. 3 league goals / 7 all-competitions figure per search snippet; apps/minutes/assists not found -> null. Contract, market value, wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

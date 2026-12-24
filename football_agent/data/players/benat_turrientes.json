@@ -2,7 +2,7 @@
   "player_id": "benat_turrientes",
   "name": "Beñat Turrientes",
   "age": 24,
-  "date_of_birth": null,
+  "date_of_birth": "2002-01-31",
   "nationality": [
     "ESP"
   ],
@@ -10,24 +10,24 @@
   "secondary_positions": [
     "DM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Real Sociedad",
   "current_club_league": "La Liga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
   "availability": "not for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "La Liga",
+    "apps": 27,
+    "starts": 16,
+    "minutes": 1347,
+    "goals": 0,
+    "assists": 3,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -74,11 +74,13 @@
   "sources": [
     "https://www.transferfeed.com/transfers/benat-turrientes-real-sociedad/9164623",
     "https://www.footballtransfers.com/en/players/benat-turrientes",
-    "https://us.soccerway.com/player/turrientes-benat/WtVfJtAm/"
+    "https://us.soccerway.com/player/turrientes-benat/WtVfJtAm/",
+    "https://www.transfermarkt.co.uk/benat-turrientes/profil/spieler/634431",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract extended to 2030 (TransferFeed). Age 24 from footballtransfers. Market value: only ETV range EUR 7.7-12m seen; Transfermarkt not seen -> null. 2025/26 stats not retrieved. DOB not retrieved. estimated_fee is researcher's estimate."
+    "notes": "Contract extended to 2030 (TransferFeed). Age 24 from footballtransfers. Market value: only ETV range EUR 7.7-12m seen; Transfermarkt not seen -> null. 2025/26 stats not retrieved. DOB not retrieved. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

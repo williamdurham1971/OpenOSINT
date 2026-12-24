@@ -8,12 +8,12 @@
   ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 167,
   "current_club": "Al-Taawoun FC",
   "current_club_league": "Saudi Pro League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.25,
   "estimated_fee_eur_m": 7,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -63,11 +63,13 @@
     "notes": null
   },
   "sources": [
-    "https://www.spl.com.sa/en/teams/3089/al-taawoun/squad"
+    "https://www.spl.com.sa/en/teams/3089/al-taawoun/squad",
+    "https://www.transfermarkt.co.uk/mohammed-al-qahtani/profil/spieler/951682",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "On loan at Al-Taawoun from Al-Hilal (a UCL-restricted-list-adjacent parent club is not itself excluded since Al-Hilal is not in the 36-club UCL list; current match action is at Al-Taawoun). Detailed 2025/26 output not found -> stats fields null. estimated_fee_eur_m is a rough researcher estimate; slightly above the 18-25 priority band (24) but included as a squad-depth SPL winger with top-club (Al-Hilal) pedigree."
+    "notes": "On loan at Al-Taawoun from Al-Hilal (a UCL-restricted-list-adjacent parent club is not itself excluded since Al-Hilal is not in the 36-club UCL list; current match action is at Al-Taawoun). Detailed 2025/26 output not found -> stats fields null. estimated_fee_eur_m is a rough researcher estimate; slightly above the 18-25 priority band (24) but included as a squad-depth SPL winger with top-club (Al-Hilal) pedigree. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

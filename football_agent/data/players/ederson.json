@@ -15,7 +15,7 @@
   "current_club": "Atalanta",
   "current_club_league": "Serie A",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 45.0,
   "estimated_fee_eur_m": 45,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -77,11 +77,13 @@
     "https://www.beinsports.com/en-us/soccer/serie-a/articles/ederson-signs-new-atalanta-contract-following-collapse-of-man-utd-move-2026-07-17",
     "https://blscouting.substack.com/p/ederson-atalanta-scout-report-202526",
     "https://www.capology.com/player/ederson-36348/",
-    "https://us.soccerway.com/player/ederson-silva/fqEsbNyA/"
+    "https://us.soccerway.com/player/ederson-silva/fqEsbNyA/",
+    "https://www.transfermarkt.co.uk/ederson/profil/spieler/607854",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "beIN (17 Jul 2026): a ~EUR 45m move to Man United collapsed after United reported knee problems in the medical; Ederson then signed a new FIVE-YEAR Atalanta contract -> contract_until 2031 (assumed to run to Jun 2031; exact end date not seen). 2025/26: 37 apps, 3 goals, 2 assists, 89% pass completion (X post by a fan account - low-grade source; scout report corroborates 189 regains / 1849 passes). Transfermarkt value not seen -> null. Knee flag is public record but Atalanta re-signed him, so severity is disputed. estimated_fee anchored on the collapsed United fee."
+    "notes": "beIN (17 Jul 2026): a ~EUR 45m move to Man United collapsed after United reported knee problems in the medical; Ederson then signed a new FIVE-YEAR Atalanta contract -> contract_until 2031 (assumed to run to Jun 2031; exact end date not seen). 2025/26: 37 apps, 3 goals, 2 assists, 89% pass completion (X post by a fan account - low-grade source; scout report corroborates 189 regains / 1849 passes). Transfermarkt value not seen -> null. Knee flag is public record but Atalanta re-signed him, so severity is disputed. estimated_fee anchored on the collapsed United fee. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

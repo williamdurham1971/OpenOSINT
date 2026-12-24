@@ -3,15 +3,20 @@
   "name": "Estêvão",
   "age": 19,
   "date_of_birth": "2007-04-24",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW", "AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW",
+    "AM"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 178,
   "current_club": "Chelsea",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2033,
+  "market_value_eur_m": 80.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt", "en"],
+    "languages": [
+      "pt",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +74,13 @@
     "https://www.chelseafc.com/en/teams/profile/estevao",
     "https://fbref.com/en/players/2eda11b1/Estevao-Willian",
     "https://www.transferhunt.com/player/estevao-willian-almeida-de-oliveira-goncalves/425733",
-    "https://www.livescore.com/en/season-stats/estevao-willian/78292/"
+    "https://www.livescore.com/en/season-stats/estevao-willian/78292/",
+    "https://www.transfermarkt.co.uk/estevao/profil/spieler/1056993",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (24 Apr 2007) from FBref/Chelsea site. Transferred from Palmeiras to Chelsea in summer 2025 (deal agreed a year prior). 2025/26 Premier League stats (25 apps, 2 goals, 2 assists) from a livescore-derived snippet; minutes/starts not confirmed -> null. Contract length, market value, wage and fee not found -> null. Note: Chelsea is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Arsenal, Aston Villa, Liverpool, Manchester City and Manchester United are the English entries there), so he is in scope."
+    "notes": "DOB (24 Apr 2007) from FBref/Chelsea site. Transferred from Palmeiras to Chelsea in summer 2025 (deal agreed a year prior). 2025/26 Premier League stats (25 apps, 2 goals, 2 assists) from a livescore-derived snippet; minutes/starts not confirmed -> null. Contract length, market value, wage and fee not found -> null. Note: Chelsea is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Arsenal, Aston Villa, Liverpool, Manchester City and Manchester United are the English entries there), so he is in scope. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

@@ -73,24 +73,24 @@ Profile: left-footed starter, 22-27
 Why: Marcos Senesi left on a free to Tottenham; rumoured targets included Jhon Lucumi and Arthur Theate (left-sided CBs).  
 Budget: €25m · wage ceiling €n/am net
 
-- **Jack Milne** — 84.2/100 (strong match, confidence medium)
-  - Jack Milne → Bournemouth at CB: strong match (84.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Jack Milne** — 83.4/100 (strong match, confidence medium)
+  - Jack Milne → Bournemouth at CB: strong match (83.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Liam Scales** — 82.9/100 (strong match, confidence medium)
   - Liam Scales → Bournemouth at CB: strong match (82.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Fikayo Tomori** — 82.3/100 (strong match, confidence medium)
-  - Fikayo Tomori → Bournemouth at CB: strong match (82.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Oumar Solet** — 82.7/100 (strong match, confidence medium)
+  - Oumar Solet → Bournemouth at CB: strong match (82.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### CM — medium priority
 Profile: box-to-box depth, 22-28  
 Why: Scott and Toth thigh injuries; Europa League fixture load.  
 Budget: €15m · wage ceiling €n/am net
 
-- **Nikola Vlasic** — 76.2/100 (good match, confidence medium)
-  - Nikola Vlasic → Bournemouth at CM: good match (76.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Adrián Bernabé** — 76.0/100 (good match, confidence medium)
-  - Adrián Bernabé → Bournemouth at CM: good match (76.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Callum O'Hare** — 74.5/100 (good match, confidence medium)
-  - Callum O'Hare → Bournemouth at CM: good match (74.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Kacper Kozłowski** — 77.3/100 (good match, confidence medium)
+  - Kacper Kozłowski → Bournemouth at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
+- **Denis Genreau** — 77.0/100 (good match, confidence medium)
+  - Denis Genreau → Bournemouth at CM: good match (77.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Timothé Cognat** — 76.3/100 (good match, confidence medium)
+  - Timothé Cognat → Bournemouth at CM: good match (76.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### LW — medium priority
 Profile: direct winger, 20-25  
@@ -99,22 +99,23 @@ Budget: €30m · wage ceiling €n/am net
 
 - **Oswin Appollis** — 81.1/100 (strong match, confidence medium)
   - Oswin Appollis → Bournemouth at LW: strong match (81.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Lameck Banda** — 75.9/100 (good match, confidence medium)
+  - Lameck Banda → Bournemouth at LW: good match (75.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Diego Luna** — 75.2/100 (good match, confidence medium)
   - Diego Luna → Bournemouth at LW: good match (75.2/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
-- **Alassane Gueye** — 72.8/100 (good match, confidence medium)
-  - Alassane Gueye → Bournemouth at LW: good match (72.8/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
 
 ### RB — low priority
 Profile: successor to Adam Smith (35)  
 Why: Smith ageing; Jimenez loaned out; Araujo injured.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Fikayo Tomori** — 65.9/100 (possible, confidence medium)
-  - Fikayo Tomori → Bournemouth at RB: possible (65.9/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (30).
-- **Colby Donovan** — 65.6/100 (possible, confidence medium)
-  - Colby Donovan → Bournemouth at RB: possible (65.6/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Arnau Martínez** — 65.3/100 (possible, confidence medium)
-  - Arnau Martínez → Bournemouth at RB: possible (65.3/100). Driven by statistical fit and positional need; weakest area is positional need (45).
+- **Arnau Martínez** — 72.8/100 (good match, confidence medium)
+  - Arnau Martínez → Bournemouth at RB: good match (72.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Mattia Zanotti** — 69.7/100 (good match, confidence medium)
+  - Mattia Zanotti → Bournemouth at RB: good match (69.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Timothy Castagne** — 69.1/100 (good match, confidence medium)
+  - Timothy Castagne → Bournemouth at RB: good match (69.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

@@ -3,15 +3,19 @@
   "name": "Kevin Amaro",
   "age": 22,
   "date_of_birth": "2004-03-03",
-  "nationality": ["URU"],
+  "nationality": [
+    "URU"
+  ],
   "position": "RW",
-  "secondary_positions": ["RB"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RB"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 177,
   "current_club": "Liverpool FC (Montevideo)",
   "current_club_league": "Primera División Uruguaya",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -55,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -69,11 +75,13 @@
     "https://en.wikipedia.org/wiki/Kevin_Amaro",
     "https://totalfootballanalysis.com/player-analysis/kevin-amaro-scout-report-liverpool-2025-analysis-tactics",
     "https://es.besoccer.com/jugador/k-amaro-3296887",
-    "https://www.ceroacero.es/jugador/kevin-amaro/1000967"
+    "https://www.ceroacero.es/jugador/kevin-amaro/1000967",
+    "https://www.transfermarkt.co.uk/kevin-amaro/profil/spieler/1038224",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via ESPN Argentina (dedicated profile piece), Wikipedia, Total Football Analysis (tactical scout report), BeSoccer and ceroacero.es. Born 3 Mar 2004 in Montevideo. Named in the 2025 Liga AUF Uruguaya Team of the Year and made his senior Uruguay debut on 9 Sep 2025 vs Chile after being the only domestic-league player called up by Bielsa. ESPN headline framed him as a player of interest to River Plate, though no fee/formal bid is reported in snippets. 2025 Apertura stats (2882 minutes, 1 goal, 1 assist) from Wikipedia/ESPN. Sources describe him variously as a right-back and a right winger (used in a wide, attacking right-sided role) -- entered as RW with RB as secondary. Height, preferred foot, current contract and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via ESPN Argentina (dedicated profile piece), Wikipedia, Total Football Analysis (tactical scout report), BeSoccer and ceroacero.es. Born 3 Mar 2004 in Montevideo. Named in the 2025 Liga AUF Uruguaya Team of the Year and made his senior Uruguay debut on 9 Sep 2025 vs Chile after being the only domestic-league player called up by Bielsa. ESPN headline framed him as a player of interest to River Plate, though no fee/formal bid is reported in snippets. 2025 Apertura stats (2882 minutes, 1 goal, 1 assist) from Wikipedia/ESPN. Sources describe him variously as a right-back and a right winger (used in a wide, attacking right-sided role) -- entered as RW with RB as secondary. Height, preferred foot, current contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

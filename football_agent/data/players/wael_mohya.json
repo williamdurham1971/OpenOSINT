@@ -3,15 +3,17 @@
   "name": "Wael Mohya",
   "age": 17,
   "date_of_birth": "2008-12-31",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "AM",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 179,
   "current_club": "Borussia Mönchengladbach",
   "current_club_league": "Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 17.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Bundesliga.com ran a feature profile ('Who is Wael Mohya? The record-breaking Borussia Monchengladbach starlet') indicating a rapidly rising media profile.",
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Wael_Mohya",
     "https://www.bundesliga.com/en/bundesliga/news/who-is-wael-mohya-borussia-monchengladbach-record-breaker-36360",
     "https://www.bundesliga.com/en/bundesliga/news/borussia-monchengladbach-heidenheim-match-report-highlights-matchday-28-wael-mohya-36743",
-    "https://tacticalfootballanalysis.com/wael-mohya-scout-report-at-borussia-monchengladbach-2025-2026-the-next-iteration-of-gladbachs-creative-identity-player-analysis/"
+    "https://tacticalfootballanalysis.com/wael-mohya-scout-report-at-borussia-monchengladbach-2025-2026-the-next-iteration-of-gladbachs-creative-identity-player-analysis/",
+    "https://www.transfermarkt.co.uk/wael-mohya/profil/spieler/1070979",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "17-year-old German attacking midfielder, Borussia Monchengladbach's youngest-ever debutant and youngest-ever goalscorer (scored vs Bayern Munich on Matchday 25, 2025/26), with 18 senior apps and 2 goals in his breakout season. Market value, contract and wages not publicly available -> null. Below the pilot's typical 18-27 age band (he is 17) but included for an exceptional, well-documented current story; Borussia Monchengladbach is not one of the 36 UCL 2026/27 pilot clubs (Borussia Dortmund is the excluded German club besides Bayern, RB Leipzig and Stuttgart)."
+    "notes": "17-year-old German attacking midfielder, Borussia Monchengladbach's youngest-ever debutant and youngest-ever goalscorer (scored vs Bayern Munich on Matchday 25, 2025/26), with 18 senior apps and 2 goals in his breakout season. Market value, contract and wages not publicly available -> null. Below the pilot's typical 18-27 age band (he is 17) but included for an exceptional, well-documented current story; Borussia Monchengladbach is not one of the 36 UCL 2026/27 pilot clubs (Borussia Dortmund is the excluded German club besides Bayern, RB Leipzig and Stuttgart). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

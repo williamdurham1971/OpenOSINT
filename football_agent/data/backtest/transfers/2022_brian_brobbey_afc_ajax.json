@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Bundesliga (Jul-Dec 2021) + Eredivisie loan at Ajax (Jan-Jun 2022)",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 9,
+    "starts": 1,
+    "minutes": 124,
+    "goals": 0,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 9.0,
+    "market_value_date": "2022-06-08"
   },
   "destination_context": {
     "coach": "Alfred Schreuder",
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2022/23",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 32,
+      "league_starts": 17,
+      "league_minutes": 1648,
+      "goals": 13,
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -58,11 +60,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Brian_Brobbey",
     "https://nos.nl/artikel/2476771-ajacied-brobbey-in-rijtje-met-van-basten-en-romario-nu-slaap-ik-beter",
-    "https://eredivisie.nl/nieuws/tweede-johan-cruijff-talent-van-de-maand-prijs-voor-brobbey/"
+    "https://eredivisie.nl/nieuws/tweede-johan-cruijff-talent-van-de-maand-prijs-voor-brobbey/",
+    "https://www.transfermarkt.co.uk/brian-brobbey/profil/spieler/473169",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR16.35m + EUR3m add-ons. Pre-transfer: only 252 Bundesliga minutes at Leipzig before Jan 2022 loan back to Ajax; loan-spell stats not found -> null. replacing_player Haller (sold to Dortmund Jul 2022) is general record, not sourced here. left_within_24m=false based on Wikipedia showing him still at Ajax into 2023/24. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR16.35m + EUR3m add-ons. Pre-transfer: only 252 Bundesliga minutes at Leipzig before Jan 2022 loan back to Ajax; loan-spell stats not found -> null. replacing_player Haller (sold to Dortmund Jul 2022) is general record, not sourced here. left_within_24m=false based on Wikipedia showing him still at Ajax into 2023/24. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

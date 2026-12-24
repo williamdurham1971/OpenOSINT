@@ -90,14 +90,14 @@ Profile: durable starting-level centre-back, 23-28
 Why: Bremer has a reported injury relapse history; numerically the group is large, so need is about quality/availability, not numbers. Evidence weak (undated reports).  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Strahinja Pavlović** — 78.8/100 (strong match, confidence medium)
+  - Strahinja Pavlović → Juventus at CB: strong match (78.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+  - ⚠ Current club publicly not selling.
 - **Chris Richards** — 77.6/100 (good match, confidence medium)
   - Chris Richards → Juventus at CB: good match (77.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Fikayo Tomori** — 77.5/100 (good match, confidence medium)
-  - Fikayo Tomori → Juventus at CB: good match (77.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
-- **Maxime Estève** — 77.0/100 (good match, confidence medium)
-  - Maxime Estève → Juventus at CB: good match (77.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
+- **Calvin Bassey** — 77.5/100 (good match, confidence medium)
+  - Calvin Bassey → Juventus at CB: good match (77.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
 
 ### CM — medium priority
 Profile: ball-winning/box-to-box midfielder, 21-26  
@@ -106,11 +106,10 @@ Budget: €30m · wage ceiling €n/am net
 
 - **Adrián Bernabé** — 80.3/100 (strong match, confidence medium)
   - Adrián Bernabé → Juventus at CM: strong match (80.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Farès Chaïbi** — 77.4/100 (good match, confidence medium)
-  - Farès Chaïbi → Juventus at CM: good match (77.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
-- **Nikola Vlasic** — 77.4/100 (good match, confidence medium)
-  - Nikola Vlasic → Juventus at CM: good match (77.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Toni Fruk** — 77.8/100 (good match, confidence medium)
+  - Toni Fruk → Juventus at CM: good match (77.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Denis Genreau** — 77.6/100 (good match, confidence medium)
+  - Denis Genreau → Juventus at CM: good match (77.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

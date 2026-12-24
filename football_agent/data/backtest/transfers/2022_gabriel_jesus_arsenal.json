@@ -22,11 +22,11 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 28,
+    "starts": 21,
+    "minutes": 1878,
+    "goals": 8,
+    "assists": 9,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -34,7 +34,9 @@
       "link-up",
       "dribbler"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 50.0,
+    "market_value_date": "2022-06-15"
   },
   "destination_context": {
     "coach": "Mikel Arteta",
@@ -49,7 +51,7 @@
       "season": "2022/23",
       "league_apps": 26,
       "league_starts": 24,
-      "league_minutes": null,
+      "league_minutes": 2075,
       "goals": 11,
       "assists": 6
     },
@@ -62,11 +64,13 @@
   "sources": [
     "https://fbref.com:443/en/squads/18bb7c10/2022-2023/c9/Arsenal-Stats-Premier-League",
     "https://statmuse.com/fc/ask/gabriel-jesus-stats-with-arsenal",
-    "https://www.premierleague.com/news/2977994"
+    "https://www.premierleague.com/news/2977994",
+    "https://www.transfermarkt.co.uk/gabriel-jesus/profil/spieler/363205",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Season-1 26 apps/24 starts/11G/6A verified (FBref, StatMuse). Pre-transfer City 2021/22 stats not verified -> null. Fee GBP 45m (EUR ~52m) widely reported, not re-verified. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 26 apps/24 starts/11G/6A verified (FBref, StatMuse). Pre-transfer City 2021/22 stats not verified -> null. Fee GBP 45m (EUR ~52m) widely reported, not re-verified. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

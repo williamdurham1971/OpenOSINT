@@ -3,7 +3,9 @@
   "name": "Karim Coulibaly",
   "age": 19,
   "date_of_birth": "2007-05-23",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "left",
@@ -19,11 +21,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 14,
-    "starts": null,
-    "minutes": null,
+    "apps": 27,
+    "starts": 24,
+    "minutes": 2122,
     "goals": 1,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left-footed centre-back", "German youth international", "academy graduate"],
+    "tags": [
+      "left-footed centre-back",
+      "German youth international",
+      "academy graduate"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +65,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Karim_Coulibaly_(footballer,_born_2007)",
     "https://www.bundesliga.com/en/player/karim-coulibaly",
-    "https://us.soccerway.com/player/coulibaly-karim/hvZLXkvg/"
+    "https://us.soccerway.com/player/coulibaly-karim/hvZLXkvg/",
+    "https://www.transfermarkt.co.uk/karim-coulibaly/profil/spieler/1084638",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2027 and 14 Bundesliga apps / 1 goal in 2025/26 corroborated across Wikipedia and soccerway. Market value range EUR 18.7-20.6m per Transfermarkt-derived snippets, midpoint used. Minutes, assists, and other advanced stats not found -> null. Rare left-footed CB at 19, unproven at senior level beyond one Bundesliga season."
+    "notes": "Contract until 30 June 2027 and 14 Bundesliga apps / 1 goal in 2025/26 corroborated across Wikipedia and soccerway. Market value range EUR 18.7-20.6m per Transfermarkt-derived snippets, midpoint used. Minutes, assists, and other advanced stats not found -> null. Rare left-footed CB at 19, unproven at senior level beyond one Bundesliga season. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 14}."
   }
 }

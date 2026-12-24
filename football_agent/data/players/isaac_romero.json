@@ -3,11 +3,13 @@
   "name": "Isaac Romero",
   "age": 26,
   "date_of_birth": "2000-05-18",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "Sevilla",
   "current_club_league": "La Liga",
   "contract_until": 2028,
@@ -19,8 +21,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
+    "apps": 29,
+    "starts": 18,
     "minutes": 1490,
     "goals": 4,
     "assists": 0,
@@ -35,17 +37,39 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left-footed striker", "Sevilla academy product", "modest 2025/26 goal return (4 goals in 1490 mins)"],
+    "tags": [
+      "left-footed striker",
+      "Sevilla academy product",
+      "modest 2025/26 goal return (4 goals in 1490 mins)"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": "1 red card in 2025/26 per fotmob."},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": "1 red card in 2025/26 per fotmob."
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["es"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
-  "sources": ["https://www.fotmob.com/players/1130991/isaac-romero"],
+  "off_pitch": {
+    "languages": [
+      "es"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
+  "sources": [
+    "https://www.fotmob.com/players/1130991/isaac-romero",
+    "https://www.transfermarkt.co.uk/isaac-romero/profil/spieler/687609",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2028. Market value ~EUR 5.0m per fotmob/AiScore. estimated_fee_eur_m is a researcher estimate."
+    "notes": "Contract until 30 June 2028. Market value ~EUR 5.0m per fotmob/AiScore. estimated_fee_eur_m is a researcher estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts. Filled height_cm."
   }
 }

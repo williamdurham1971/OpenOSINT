@@ -3,14 +3,18 @@
   "name": "Hugo Álvarez",
   "age": 23,
   "date_of_birth": "2003-07-02",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "LW",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "Celta de Vigo",
   "current_club_league": "La Liga",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 7.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Hugo_%C3%81lvarez_(footballer,_born_2003)",
     "https://www.fotmob.com/players/1308414/hugo-alvarez",
     "https://fbref.com/en/players/6f392eb8/Hugo-Alvarez",
-    "https://www.uefa.com/uefaeuropaleague/clubs/players/250153794--hugo-alvarez/"
+    "https://www.uefa.com/uefaeuropaleague/clubs/players/250153794--hugo-alvarez/",
+    "https://www.transfermarkt.co.uk/hugo-alvarez/profil/spieler/892929",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, foot, market value and 2025/26 La Liga stats (28 apps/15 starts/1337 min/4 goals/2 assists) from FotMob snippet; Europa League figures from UEFA.com. Contract-until, wage, and advanced per-90 metrics not found in search snippets -> null."
+    "notes": "DOB, height, foot, market value and 2025/26 La Liga stats (28 apps/15 starts/1337 min/4 goals/2 assists) from FotMob snippet; Europa League figures from UEFA.com. Contract-until, wage, and advanced per-90 metrics not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled contract_until."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Damián Pizarro",
   "age": 21,
   "date_of_birth": "2005-03-28",
-  "nationality": ["CHI"],
+  "nationality": [
+    "CHI"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 187,
   "current_club": "Audax Italiano",
   "current_club_league": "Chilean Primera División",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Dami%C3%A1n_Pizarro",
     "https://www.worldfootball.net/person/pe814133/damian-pizarro/",
     "https://www.soccerzz.com/player/damian-pizarro/918932",
-    "https://ca.sports.yahoo.com/news/official-dami-n-pizarro-joins-002200115.html"
+    "https://ca.sports.yahoo.com/news/official-dami-n-pizarro-joins-002200115.html",
+    "https://www.transfermarkt.co.uk/damian-pizarro/profil/spieler/950593",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "21-year-old Chilean striker, owned by Udinese (Serie A) but has been on a fast-moving multi-loan journey in 2025/26 (Racing Club Argentina, then Le Havre, then reportedly back to Chile at Audax Italiano per Wikipedia as of the search date). Given the volume of conflicting loan reports across sources, current_club should be re-verified before outreach. 2025/26 individual stats, market value, contract and wages not confirmed -> null. Included to deepen the under-represented Chilean Primera Division."
+    "notes": "21-year-old Chilean striker, owned by Udinese (Serie A) but has been on a fast-moving multi-loan journey in 2025/26 (Racing Club Argentina, then Le Havre, then reportedly back to Chile at Audax Italiano per Wikipedia as of the search date). Given the volume of conflicting loan reports across sources, current_club should be re-verified before outreach. 2025/26 individual stats, market value, contract and wages not confirmed -> null. Included to deepen the under-represented Chilean Primera Division. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-22)."
   }
 }

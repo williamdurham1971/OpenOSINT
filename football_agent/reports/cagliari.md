@@ -76,25 +76,25 @@ Profile: experienced starting CB, 25-30
 Why: Pisacane is starting young Kofler and Rodriguez while Mina (32) is benched; no sourced depth beyond them.  
 Budget: €5m · wage ceiling €n/am net
 
+- **Sean Zawadzki** — 76.8/100 (good match, confidence medium)
+  - Sean Zawadzki → Cagliari at CB: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Jack Milne** — 75.8/100 (good match, confidence medium)
   - Jack Milne → Cagliari at CB: good match (75.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
 - **Craig Halkett** — 74.7/100 (good match, confidence medium)
   - Craig Halkett → Cagliari at CB: good match (74.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
   - ⚠ Current club publicly not selling.
-- **Thabo Moloisane** — 73.5/100 (good match, confidence medium)
-  - Thabo Moloisane → Cagliari at CB: good match (73.5/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### AM — low priority
 Profile: creative No.10 / chance creator  
 Why: Gaetano sold to Atalanta; Fazzini and Maldini are the replacements.  
 Budget: €5m · wage ceiling €n/am net
 
+- **Florin Tănase** — 69.7/100 (good match, confidence medium)
+  - Florin Tănase → Cagliari at AM: good match (69.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 - **Bo Åsulv Hegland** — 69.3/100 (good match, confidence medium)
   - Bo Åsulv Hegland → Cagliari at AM: good match (69.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (40).
-- **Diego Luna** — 67.9/100 (good match, confidence medium)
-  - Diego Luna → Cagliari at AM: good match (67.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Antonio Palumbo** — 67.1/100 (good match, confidence medium)
-  - Antonio Palumbo → Cagliari at AM: good match (67.1/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
+- **Mathis Suray** — 68.1/100 (good match, confidence medium)
+  - Mathis Suray → Cagliari at AM: good match (68.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
 
 ## Sources
 

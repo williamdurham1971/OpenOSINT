@@ -23,15 +23,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Primeira Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 12,
+    "starts": 12,
+    "minutes": 994,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2022-05-31"
   },
   "destination_context": {
     "coach": "Sérgio Conceição",
@@ -44,11 +46,11 @@
   "outcome": {
     "season1": {
       "season": "2022/23",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 9,
+      "league_starts": 7,
+      "league_minutes": 634,
+      "goals": 0,
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -60,11 +62,13 @@
     "https://en.wikipedia.org/wiki/David_Carmo",
     "https://www.abola.pt/futebol/noticias/david-carmo-no-olympiakos-os-detalhes-do-negocio-2024011621585323196",
     "https://pt.soccerway.com/noticias/oficial-fc-porto-empresta-david-carmo-ao-olympiacos/rTGuNu5m",
-    "https://observador.pt/2024/08/25/david-carmo-emprestado-ao-olympiacos-apos-trocar-fc-porto-pelo-nottingham-forest/"
+    "https://observador.pt/2024/08/25/david-carmo-emprestado-ao-olympiacos-apos-trocar-fc-porto-pelo-nottingham-forest/",
+    "https://www.transfermarkt.co.uk/david-carmo/profil/spieler/498237",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee ~EUR20m + add-ons. Pre-transfer Braga 2021/22 stats not found -> null. Season-1 league split not found -> null; only multi-season totals (conflicting). Nationality: Angolan international, Portuguese-born (Wikipedia) - verify. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee ~EUR20m + add-ons. Pre-transfer Braga 2021/22 stats not found -> null. Season-1 league split not found -> null; only multi-season totals (conflicting). Nationality: Angolan international, Portuguese-born (Wikipedia) - verify. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

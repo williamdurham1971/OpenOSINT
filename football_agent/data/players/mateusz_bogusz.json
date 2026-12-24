@@ -3,15 +3,20 @@
   "name": "Mateusz Bogusz",
   "age": 25,
   "date_of_birth": "2001-08-22",
-  "nationality": ["POL"],
+  "nationality": [
+    "POL"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM", "LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM",
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "Houston Dynamo FC",
   "current_club_league": "MLS",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 6.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +58,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pl", "es", "en"],
+    "languages": [
+      "pl",
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +74,13 @@
   "sources": [
     "https://www.houstonchronicle.com/sports/dynamo/article/mateusz-bogusz-transfer-21321811.php",
     "https://www.houstondynamofc.com/news/houston-dynamo-fc-sign-dynamic-polish-international-attacker-mateusz-bogusz-as-a-designated-player",
-    "https://www.espn.com/soccer/player/_/id/287841/mateusz-bogusz"
+    "https://www.espn.com/soccer/player/_/id/287841/mateusz-bogusz",
+    "https://www.transfermarkt.co.uk/mateusz-bogusz/profil/spieler/431475",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, transfer history (Cruz Azul to Houston, Jan 2026), contract length, and 2026 MLS stats (25 apps, 6g/1a) confirmed via Houston Chronicle/Houston Dynamo/ESPN snippets. Market value, wages, and detailed advanced stats not retrieved (transfermarkt/fbref blocked) -> null."
+    "notes": "DOB, transfer history (Cruz Azul to Houston, Jan 2026), contract length, and 2026 MLS stats (25 apps, 6g/1a) confirmed via Houston Chronicle/Houston Dynamo/ESPN snippets. Market value, wages, and detailed advanced stats not retrieved (transfermarkt/fbref blocked) -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

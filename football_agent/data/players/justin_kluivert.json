@@ -13,11 +13,11 @@
     "ST"
   ],
   "preferred_foot": "both",
-  "height_cm": null,
+  "height_cm": 173,
   "current_club": "AFC Bournemouth",
   "current_club_league": "Premier League",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -87,11 +87,13 @@
     "https://www.capology.com/player/justin-kluivert-36285/",
     "https://www.fotmob.com/players/794253/justin-kluivert",
     "https://www.footballtransfers.com/en/players/justin-kluivert",
-    "https://au.soccerway.com/player/kluivert-justin/fq4lU5sI"
+    "https://au.soccerway.com/player/kluivert-justin/fq4lU5sI",
+    "https://www.transfermarkt.co.uk/justin-kluivert/profil/spieler/330659",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Capology). 2025/26: 18 apps, 2 goals, 0 assists all comps (snippet), season disrupted by knee/groin/calf injuries (Soccerway injury record - durations not given). Market value EUR 27-33m per FotMob/ETV/AiScore, Transfermarkt not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Capology). 2025/26: 18 apps, 2 goals, 0 assists all comps (snippet), season disrupted by knee/groin/calf injuries (Soccerway injury record - durations not given). Market value EUR 27-33m per FotMob/ETV/AiScore, Transfermarkt not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

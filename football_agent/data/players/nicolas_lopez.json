@@ -3,11 +3,13 @@
   "name": "Nicolás López",
   "age": 32,
   "date_of_birth": "1993-10-01",
-  "nationality": ["URU"],
+  "nationality": [
+    "URU"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "Nacional",
   "current_club_league": "Liga AUF Uruguaya",
   "contract_until": 2026,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["prolific veteran striker", "Nacional's top scorer (21 goals in 2025 Apertura campaign)", "Uruguay senior international (16 caps, 10 goals)", "contract expires Dec 2026"],
+    "tags": [
+      "prolific veteran striker",
+      "Nacional's top scorer (21 goals in 2025 Apertura campaign)",
+      "Uruguay senior international (16 caps, 10 goals)",
+      "contract expires Dec 2026"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,18 +55,22 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
     "notes": null
   },
   "sources": [
-    "https://www.fotmob.com/players/362194/nicolas-lopez"
+    "https://www.fotmob.com/players/362194/nicolas-lopez",
+    "https://www.transfermarkt.co.uk/nicolas-lopez/profil/spieler/185593",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age (32) well above priority band; included for exceptional 2025 goal output (21 goals) and short remaining contract (31 Dec 2026) making him a low-cost, short-term reinforcement rather than a resale/export project. The 2025/26 stat line quoted (21 goals, 2628 min) is his full 2025 Apertura+Clausura season; the following Apertura 2026 season shows minimal minutes (8 min, 0 goals) per the same source, suggesting a slow start or fitness issue not otherwise explained in available snippets."
+    "notes": "Age (32) well above priority band; included for exceptional 2025 goal output (21 goals) and short remaining contract (31 Dec 2026) making him a low-cost, short-term reinforcement rather than a resale/export project. The 2025/26 stat line quoted (21 goals, 2628 min) is his full 2025 Apertura+Clausura season; the following Apertura 2026 season shows minimal minutes (8 min, 0 goals) per the same source, suggesting a slow start or fitness issue not otherwise explained in available snippets. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

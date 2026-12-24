@@ -3,15 +3,19 @@
   "name": "Asier Osambela",
   "age": 21,
   "date_of_birth": "2004-10-30",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 186,
   "current_club": "CA Osasuna",
   "current_club_league": "La Liga",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,9 +23,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": 8,
+    "apps": 17,
     "starts": 2,
-    "minutes": 236,
+    "minutes": 333,
     "goals": 1,
     "assists": 0,
     "xg": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Asier_Osambela",
     "https://www.osasuna.es/en/news/read/2755",
     "https://www.laliga.com/en-GB/player/asier-osambela",
-    "https://www.espn.com/soccer/player/_/id/381628/asier-osambela"
+    "https://www.espn.com/soccer/player/_/id/381628/asier-osambela",
+    "https://www.transfermarkt.co.uk/asier-osambela/profil/spieler/1038512",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "21-year-old Spanish central midfielder for CA Osasuna, contract through 2026 (renewed March 2024); 2025/26 La Liga: 8 apps, 2 starts, 236 minutes, 1 goal per club/ESPN-derived data. Market value and wages not publicly available -> null. Fits the pilot's 18-27 target age band; Osasuna is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "21-year-old Spanish central midfielder for CA Osasuna, contract through 2026 (renewed March 2024); 2025/26 La Liga: 8 apps, 2 starts, 236 minutes, 1 goal per club/ESPN-derived data. Market value and wages not publicly available -> null. Fits the pilot's 18-27 target age band; Osasuna is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, minutes; replaced mid-season values {\"apps\": 8, \"minutes\": 236}. Filled preferred_foot, market_value_eur_m (value dated 2026-06-05)."
   }
 }

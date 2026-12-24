@@ -3,15 +3,17 @@
   "name": "Jonathan Khemdee",
   "age": 24,
   "date_of_birth": "2002-05-09",
-  "nationality": ["THA"],
+  "nationality": [
+    "THA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 191,
   "current_club": "Ratchaburi",
   "current_club_league": "Thai League 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["th", "da"],
+    "languages": [
+      "th",
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [
       "Publicly vowed (Thairath, reported via ESPN/Bangkok Post-linked coverage) not to let Buriram United become Thai League 1 champions while at Ratchaburi."
@@ -67,11 +72,13 @@
   "sources": [
     "https://www.espn.com.au/football/player/_/id/315917/jonathan-khemdee",
     "https://en.thairath.co.th/sport/thaifootball/2924783",
-    "https://www.bangkokpost.com/sports/3218865/jonathan-comes-in-for-injured-pansa"
+    "https://www.bangkokpost.com/sports/3218865/jonathan-comes-in-for-injured-pansa",
+    "https://www.transfermarkt.co.uk/jonathan-khemdee/profil/spieler/656695",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 9 May 2002. Prior career at OB Odense (Denmark) before signing a three-year deal with Ratchaburi (Thai League 1) per ESPN bio snippet. Called up to the Thailand national team. Not currently at one of the assignment's three named Thai target clubs (Buriram/BG Pathum/Muangthong) -- included as a fallback Thai League 1 example given his unusual Denmark-to-Thailand development path and the direct, sourced quote about Buriram United's title race. No 2025/26 statistics, contract length or market value found -> null."
+    "notes": "Born 9 May 2002. Prior career at OB Odense (Denmark) before signing a three-year deal with Ratchaburi (Thai League 1) per ESPN bio snippet. Called up to the Thailand national team. Not currently at one of the assignment's three named Thai target clubs (Buriram/BG Pathum/Muangthong) -- included as a fallback Thai League 1 example given his unusual Denmark-to-Thailand development path and the direct, sourced quote about Buriram United's title race. No 2025/26 statistics, contract length or market value found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15)."
   }
 }

@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 6.0,
+    "market_value_date": "2023-06-26"
   },
   "destination_context": {
     "coach": "Laurent Blanc",
@@ -61,11 +63,13 @@
     "https://en.wikipedia.org/wiki/Ernest_Nuamah",
     "https://ligue1.com/articles/l1_article_424-",
     "https://www.belganewsagency.eu/belgian-club-rwdm-buys-striker-for-record-fee-but-loans-him-out-immediately-to-lyon",
-    "https://sporza.be/nl/2024/07/07/spooktransfer-is-voltooid-lyon-neemt-ernest-nuamah-voor-28-5-mi~1720380467118/"
+    "https://sporza.be/nl/2024/07/07/spooktransfer-is-voltooid-lyon-neemt-ernest-nuamah-voor-28-5-mi~1720380467118/",
+    "https://www.transfermarkt.co.uk/ernest-nuamah/profil/spieler/955070",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "loan=true reflects legal structure (RWDM ownership, loan to Lyon); fee_eur_m 25.0 is the Nordsjaelland->RWDM fee. Pre/Season-1 Wikipedia & Ligue1.com agree. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "loan=true reflects legal structure (RWDM ownership, loan to Lyon); fee_eur_m 25.0 is the Nordsjaelland->RWDM fee. Pre/Season-1 Wikipedia & Ligue1.com agree. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -12,7 +12,7 @@
     "RW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 177,
   "current_club": "CA Osasuna",
   "current_club_league": "La Liga",
   "contract_until": 2029,
@@ -23,12 +23,12 @@
   "agent_status": "represented",
   "availability": "not for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "La Liga",
+    "apps": 31,
+    "starts": 26,
+    "minutes": 2154,
+    "goals": 0,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -76,11 +76,13 @@
     "https://getfootballnewsspain.com/osasuna-name-asking-price-for-girona-athletic-club-target-aimar-oroz/",
     "https://www.footboom1.com/en/news/football/2622712-osasuna-stands-firm-on-aimar-oroz-amid-transfer-speculation",
     "https://www.capology.com/player/aimar-oroz-37222/",
-    "https://www.transferfeed.com/transfers/aimar-oroz-osasuna/3842831"
+    "https://www.transferfeed.com/transfers/aimar-oroz-osasuna/3842831",
+    "https://www.transfermarkt.co.uk/aimar-oroz/profil/spieler/634131",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2029 (Capology). Release clause reported as EUR 30m after renewal (news) vs EUR 34.8m (another source) - used 30. Market value EUR 16m from snippet (platform not explicit); AiScore EUR 7.5m. Athletic Club and Girona interest (2026). 2025/26 stats not retrieved. DOB from general knowledge, not re-verified. estimated_fee is researcher's estimate."
+    "notes": "Contract to 30 Jun 2029 (Capology). Release clause reported as EUR 30m after renewal (news) vs EUR 34.8m (another source) - used 30. Market value EUR 16m from snippet (platform not explicit); AiScore EUR 7.5m. Athletic Club and Girona interest (2026). 2025/26 stats not retrieved. DOB from general knowledge, not re-verified. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm."
   }
 }

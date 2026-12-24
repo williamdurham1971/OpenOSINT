@@ -8,8 +8,8 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 177,
   "current_club": "Esperance Sportive de Tunis",
   "current_club_league": "Ligue Professionnelle 1",
   "contract_until": null,
@@ -61,11 +61,13 @@
   },
   "sources": [
     "https://africasoccer.com/algerian-forward-kouceila-boualia-commits-to-esperance-sportive-de-tunis-on-four-year-deal/",
-    "https://www.365scores.com/football/player/kouceila-boualia-96381"
+    "https://www.365scores.com/football/player/kouceila-boualia-96381",
+    "https://www.transfermarkt.co.uk/kouceila-boualia/profil/spieler/848796",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 14 March 2001. Signed a four-year deal with Esperance Tunis from JS Kabylie on 25 Aug 2025 for a reported EUR620k transfer fee. Joint-top scorer for Esperance in 2025/26 (6 goals) as of search date. Contract runs approx. to 2029 (four-year deal from Aug 2025) but exact year not explicitly confirmed -> contract_until left null."
+    "notes": "DOB 14 March 2001. Signed a four-year deal with Esperance Tunis from JS Kabylie on 25 Aug 2025 for a reported EUR620k transfer fee. Joint-top scorer for Esperance in 2025/26 (6 goals) as of search date. Contract runs approx. to 2029 (four-year deal from Aug 2025) but exact year not explicitly confirmed -> contract_until left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

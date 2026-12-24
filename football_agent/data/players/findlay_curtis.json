@@ -3,11 +3,15 @@
   "name": "Findlay Curtis",
   "age": 20,
   "date_of_birth": "2006-06-09",
-  "nationality": ["SCO"],
+  "nationality": [
+    "SCO"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Rangers FC",
   "current_club_league": "Scottish Premiership",
   "contract_until": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Findlay_Curtis",
     "https://www.rangers.co.uk/article/findlay-curtis-becomes-scotlands-youngest-world-cup-player/78FozP2ZBDf5QJDe5r336I",
     "https://www.skysports.com/football/news/12017/13545649/world-cup-2026-steve-clarke-names-craig-gordon-findlay-curtis-ross-stewart-in-scotlands-26-man-squad",
-    "https://www.fotmob.com/players/1558461/findlay-curtis"
+    "https://www.fotmob.com/players/1558461/findlay-curtis",
+    "https://www.transfermarkt.co.uk/findlay-curtis/profil/spieler/1082993",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, World Cup 2026 record (youngest-ever Scotland WC player, appearing vs Haiti), and Kilmarnock loan record (5 goals in 14 apps) confirmed via Wikipedia/Rangers.co.uk/Sky Sports. Market value EUR 1.1m per fotmob. Stats field combines Rangers (13 apps, 1 goal) and Kilmarnock loan (14 apps, 5 goals) career figures per Wikipedia since a single combined 2025/26 season total was not found in snippets - competition field notes this split. Contract length and wage not found -> null. Loan status as of search date unclear (may have returned to Rangers after World Cup) -> availability set to 'loan possible' as a conservative default."
+    "notes": "DOB, World Cup 2026 record (youngest-ever Scotland WC player, appearing vs Haiti), and Kilmarnock loan record (5 goals in 14 apps) confirmed via Wikipedia/Rangers.co.uk/Sky Sports. Market value EUR 1.1m per fotmob. Stats field combines Rangers (13 apps, 1 goal) and Kilmarnock loan (14 apps, 5 goals) career figures per Wikipedia since a single combined 2025/26 season total was not found in snippets - competition field notes this split. Contract length and wage not found -> null. Loan status as of search date unclear (may have returned to Rangers after World Cup) -> availability set to 'loan possible' as a conservative default. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

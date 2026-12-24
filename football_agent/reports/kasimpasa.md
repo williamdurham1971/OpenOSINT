@@ -74,10 +74,10 @@ Budget: €2m · wage ceiling €n/am net
 
 - **Bo Åsulv Hegland** — 74.0/100 (good match, confidence medium)
   - Bo Åsulv Hegland → Kasımpaşa at AM: good match (74.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
-- **Serginho** — 70.8/100 (good match, confidence medium)
-  - Serginho → Kasımpaşa at AM: good match (70.8/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
-- **Feisal Salum** — 70.4/100 (good match, confidence medium)
-  - Feisal Salum → Kasımpaşa at AM: good match (70.4/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
+- **Florin Tănase** — 72.5/100 (good match, confidence medium)
+  - Florin Tănase → Kasımpaşa at AM: good match (72.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Serginho** — 72.1/100 (good match, confidence medium)
+  - Serginho → Kasımpaşa at AM: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: senior centre-back  

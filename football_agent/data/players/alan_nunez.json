@@ -3,15 +3,17 @@
   "name": "Alan Núñez",
   "age": 21,
   "date_of_birth": "2004-10-01",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "Argentinos Juniors",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/08/03/alan-nunez-jugara-en-argentinos-juniors/",
     "https://www.espn.com/soccer/player/_/id/318200/alan-nunez",
     "https://www.versus.com.py/versus/2025/03/06/alan-nunez-y-la-gran-mision-de-consolidarse-en-cerro-porteno/",
-    "https://www.fichajes.com/jugador/alan-herminio-nunez-duarte/"
+    "https://www.fichajes.com/jugador/alan-herminio-nunez-duarte/",
+    "https://www.transfermarkt.co.uk/alan-nunez/profil/spieler/912703",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- Paraguayan international-track right-back whose move FROM Cerro Porteño TO Argentinos Juniors (18-month loan with purchase option, agreed early Aug 2026) is confirmed by ABC Color (Paraguay's leading sports daily) dated 3 Aug 2026, corroborated by ESPN and Fichajes profile pages. DOB 1 Oct 2004, born in Luque, Paraguay, per ESPN/Fichajes. 2025/26 loan spell at CD Nacional (Portugal) stats (21 apps, 1 goal, 2 assists) per ABC Color report. Height, preferred foot, exact minutes, contract terms and market value not found in search snippets -> null. Entered as current_club = Argentinos Juniors (his club as of the Aug 2026 transfer), satisfying the Argentinos Juniors research target while his origin (Cerro Porteño) and Paraguayan nationality also document the Paraguay pipeline."
+    "notes": "Real, currently active player -- Paraguayan international-track right-back whose move FROM Cerro Porteño TO Argentinos Juniors (18-month loan with purchase option, agreed early Aug 2026) is confirmed by ABC Color (Paraguay's leading sports daily) dated 3 Aug 2026, corroborated by ESPN and Fichajes profile pages. DOB 1 Oct 2004, born in Luque, Paraguay, per ESPN/Fichajes. 2025/26 loan spell at CD Nacional (Portugal) stats (21 apps, 1 goal, 2 assists) per ABC Color report. Height, preferred foot, exact minutes, contract terms and market value not found in search snippets -> null. Entered as current_club = Argentinos Juniors (his club as of the Aug 2026 transfer), satisfying the Argentinos Juniors research target while his origin (Cerro Porteño) and Paraguayan nationality also document the Paraguay pipeline. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

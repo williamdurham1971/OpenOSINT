@@ -3,15 +3,17 @@
   "name": "Gabriel Pereira",
   "age": 26,
   "date_of_birth": "2000-05-07",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 188,
   "current_club": "CR Vasco da Gama",
   "current_club_league": "Brasileirão Série A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 6.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Gabriel_Pereira_(footballer,_born_2000)",
     "https://www.fotmob.com/players/1288187/gabriel-pereira",
     "https://www.sofascore.com/football/player/gabriel-pereira/992652",
-    "https://onefootball.com/en/news/vasco-register-two-new-players-for-copa-sudamericana-semi-final-43509093"
+    "https://onefootball.com/en/news/vasco-register-two-new-players-for-copa-sudamericana-semi-final-43509093",
+    "https://www.transfermarkt.co.uk/gabriel-pereira/profil/spieler/742095",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 7 May 2000; centre-back currently on loan at Vasco da Gama from FC Copenhagen for the 2026 season, per Wikipedia/Onefootball reporting of his Copa Sudamericana registration. Prior clubs Volta Redonda, Vilafranquense (loan then permanent), Gil Vicente, Copenhagen confirmed via Wikipedia. 2025/26 Brasileirao statistics, market value, contract length and preferred foot could not be verified from available snippets and are left null. Parent club remains Copenhagen so ownership/registration details on any future permanent move were not found."
+    "notes": "Born 7 May 2000; centre-back currently on loan at Vasco da Gama from FC Copenhagen for the 2026 season, per Wikipedia/Onefootball reporting of his Copa Sudamericana registration. Prior clubs Volta Redonda, Vilafranquense (loan then permanent), Gil Vicente, Copenhagen confirmed via Wikipedia. 2025/26 Brasileirao statistics, market value, contract length and preferred foot could not be verified from available snippets and are left null. Parent club remains Copenhagen so ownership/registration details on any future permanent move were not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-25)."
   }
 }

@@ -2,16 +2,18 @@
   "player_id": "unai_simon",
   "name": "Unai Simón",
   "age": 29,
-  "date_of_birth": null,
-  "nationality": ["ESP"],
+  "date_of_birth": "1997-06-11",
+  "nationality": [
+    "ESP"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 191,
   "current_club": "Athletic Club (Bilbao)",
   "current_club_league": "La Liga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +21,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 37,
+    "starts": 37,
+    "minutes": 3330,
+    "goals": 0,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Athletic Club's long-standing no.1, in his eighth full first-team campaign", "2026 World Cup Golden Glove winner (10 saves, 7 clean sheets, 1 goal conceded in 8 matches)", "Spain international no.1"],
+    "tags": [
+      "Athletic Club's long-standing no.1, in his eighth full first-team campaign",
+      "2026 World Cup Golden Glove winner (10 saves, 7 clean sheets, 1 goal conceded in 8 matches)",
+      "Spain international no.1"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "eu"],
+    "languages": [
+      "es",
+      "eu"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +69,13 @@
   "sources": [
     "https://www.espn.com/soccer/player/_/id/222375/unai-simon",
     "https://www.athletic-club.eus/en/players/unai-simon-mendibil/",
-    "https://en.wikipedia.org/wiki/Unai_Sim%C3%B3n"
+    "https://en.wikipedia.org/wiki/Unai_Sim%C3%B3n",
+    "https://www.transfermarkt.co.uk/unai-simon/profil/spieler/262396",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address GK under-representation. Age (29) and height (191cm/6'3\") per ESPN/soccerbase snippets. Named Golden Glove winner at the 2026 World Cup per search summary. Athletic Club's Basque-only recruitment policy makes him effectively unsellable, hence availability=not for sale. DOB, exact contract end date, 2025/26 club statline, wages, market value not found in snippets -> null. Athletic Club is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address GK under-representation. Age (29) and height (191cm/6'3\") per ESPN/soccerbase snippets. Named Golden Glove winner at the 2026 World Cup per search summary. Athletic Club's Basque-only recruitment policy makes him effectively unsellable, hence availability=not for sale. DOB, exact contract end date, 2025/26 club statline, wages, market value not found in snippets -> null. Athletic Club is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled date_of_birth, preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

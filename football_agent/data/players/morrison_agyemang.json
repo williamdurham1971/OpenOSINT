@@ -3,15 +3,17 @@
   "name": "Morrison Agyemang",
   "age": 21,
   "date_of_birth": "2004-12-21",
-  "nationality": ["GHA"],
+  "nationality": [
+    "GHA"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 191,
   "current_club": "Charlotte FC",
   "current_club_league": "MLS",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -55,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +72,13 @@
     "https://www.charlottefootballclub.com/news/charlotte-fc-defender-morrison-agyemang-named-to-the-mls-team-of-the-matchday-for-matchday-14",
     "https://www.charlottefootballclub.com/clfc/news/crown-legacy-fc-signs-ghanaian-defender-morrison-agyemang-from-croatian-side-hnk-sibenik",
     "https://www.charlottefootballclub.com/news/the-boy-from-accra",
-    "https://www.espn.com/soccer/player/_/id/419242/morrison-agyemang"
+    "https://www.espn.com/soccer/player/_/id/419242/morrison-agyemang",
+    "https://www.transfermarkt.co.uk/morrison-agyemang/profil/spieler/1246704",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, career path (Sibenik -> Crown Legacy -> Charlotte FC first team), contract, and a standout-match stat line from Charlotte FC/ESPN snippets. Full-season 2026 apps/minutes and market value not found -> null."
+    "notes": "DOB, height, career path (Sibenik -> Crown Legacy -> Charlotte FC first team), contract, and a standout-match stat line from Charlotte FC/ESPN snippets. Full-season 2026 apps/minutes and market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-02)."
   }
 }

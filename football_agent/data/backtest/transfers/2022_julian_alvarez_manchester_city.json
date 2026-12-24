@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 23.0,
+    "market_value_date": "2022-05-24"
   },
   "destination_context": {
     "coach": "Pep Guardiola",
@@ -49,7 +51,7 @@
       "league_starts": 13,
       "league_minutes": 1465,
       "goals": 9,
-      "assists": null
+      "assists": 1
     },
     "loaned_out_within_12m": false,
     "left_within_24m": null,
@@ -62,11 +64,13 @@
     "https://www.skysports.com/football/news/11095/12621727/julian-alvarez-everything-you-need-to-know-about-manchester-citys-incoming-striker-from-river-plate",
     "https://premierleague.com/players/52723",
     "https://fbref.com/en/squads/b8fd03ef/2022-2023/Stats",
-    "https://global.espn.com/football/story/_/id/40745655/julian-alvarez-seals-transfer-atletico-madrid-man-city"
+    "https://global.espn.com/football/story/_/id/40745655/julian-alvarez-seals-transfer-atletico-madrid-man-city",
+    "https://www.transfermarkt.co.uk/julian-alvarez/profil/spieler/576024",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee GBP14m initial (City) / EUR17m / ~GBP18m reported -> 17.0. Contract 5.5 years (stored 5). Pre = Argentine 2021 calendar season (35 apps/20g/9a, Sky). Season-1 PL site + FBref agree. Exit fee to Atlético reported GBP82m incl. add-ons - not converted, null. left_within_24m set... see notes; treat as ambiguous. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee GBP14m initial (City) / EUR17m / ~GBP18m reported -> 17.0. Contract 5.5 years (stored 5). Pre = Argentine 2021 calendar season (35 apps/20g/9a, Sky). Season-1 PL site + FBref agree. Exit fee to Atlético reported GBP82m incl. add-ons - not converted, null. left_within_24m set... see notes; treat as ambiguous. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -3,15 +3,17 @@
   "name": "David Datro Fofana",
   "age": 23,
   "date_of_birth": "2002-12-22",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 181,
   "current_club": "Servette FC",
   "current_club_league": "Swiss Super League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": 3.5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -41,7 +43,9 @@
       "Ivory Coast U23 and senior international"
     ],
     "best_system": [],
-    "weak_in": ["settling into a club and sustaining form after his Chelsea move -- five different clubs/loans in under 3 years before Servette"]
+    "weak_in": [
+      "settling into a club and sustaining form after his Chelsea move -- five different clubs/loans in under 3 years before Servette"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
     "https://en.wikipedia.org/wiki/David_Datro_Fofana",
     "https://www.fotmob.com/players/1207581/david-datro-fofana",
     "https://thehardtackle.com/transfer-news/2026/08/28/david-datro-fofana-set-to-join-servette-as-deal-agreed/",
-    "https://www.footballtransfers.com/en/players/david-datro-fofana"
+    "https://www.footballtransfers.com/en/players/david-datro-fofana",
+    "https://www.transfermarkt.co.uk/david-datro-fofana/profil/spieler/787232",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, nationality and full transfer history (Molde, Chelsea GBP 8-10m Jan 2023, loans at Union Berlin/Burnley/Goztepe/Fatih Karagumruk/Strasbourg, permanent move to Servette for EUR 3.5m Aug 2026) from Wikipedia/FotMob/TheHardTackle snippets via WebSearch. Early 2026/27 Servette stats (0 goals, 0 assists, 55 minutes) reflect a brand-new arrival, not representative of ability. Contract expiry, market value, preferred foot and wage not found -> null. The 'resilience' rating is the researcher's own inference from an unusually unsettled transfer record and is explicitly flagged as low-confidence and non-behavioural, per schema guidance to restrict mental-profile fields to documented public behaviour."
+    "notes": "DOB, height, nationality and full transfer history (Molde, Chelsea GBP 8-10m Jan 2023, loans at Union Berlin/Burnley/Goztepe/Fatih Karagumruk/Strasbourg, permanent move to Servette for EUR 3.5m Aug 2026) from Wikipedia/FotMob/TheHardTackle snippets via WebSearch. Early 2026/27 Servette stats (0 goals, 0 assists, 55 minutes) reflect a brand-new arrival, not representative of ability. Contract expiry, market value, preferred foot and wage not found -> null. The 'resilience' rating is the researcher's own inference from an unusually unsettled transfer record and is explicitly flagged as low-confidence and non-behavioural, per schema guidance to restrict mental-profile fields to documented public behaviour. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-01)."
   }
 }

@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 25,
+    "starts": 19,
+    "minutes": 1542,
+    "goals": 0,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 25.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Stefano Pioli",
@@ -45,11 +47,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 29,
+      "league_starts": 26,
+      "league_minutes": 2081,
       "goals": 6,
-      "assists": null
+      "assists": 2
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -60,11 +62,13 @@
   "sources": [
     "https://www.acmilan.com/en/teams/men-first-team/players/ruben-loftus-cheek/biography",
     "https://wikipedia.com/wiki/2023%E2%80%9324_AC_Milan_season",
-    "https://football-italia.net/loftus-cheek-milan-made-bargain-signing-in-getting-e15m-midfielder-from-chelsea/"
+    "https://football-italia.net/loftus-cheek-milan-made-bargain-signing-in-getting-e15m-midfielder-from-chelsea/",
+    "https://www.transfermarkt.co.uk/ruben-loftus-cheek/profil/spieler/202886",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee EUR 16m + 4m add-ons (Wikipedia) vs EUR 15m (Football Italia). League goals verified; league apps not verified -> null. Pre-transfer null."
+    "notes": "Fee EUR 16m + 4m add-ons (Wikipedia) vs EUR 15m (Football Italia). League goals verified; league apps not verified -> null. Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

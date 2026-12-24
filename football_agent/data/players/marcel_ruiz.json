@@ -2,15 +2,20 @@
   "player_id": "marcel_ruiz",
   "name": "Marcel Ruiz",
   "age": 25,
-  "date_of_birth": null,
-  "nationality": ["MEX", "USA"],
+  "date_of_birth": "2000-10-26",
+  "nationality": [
+    "MEX",
+    "USA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Deportivo Toluca",
   "current_club_league": "Liga MX",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 10,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +74,13 @@
     "https://www.fotmob.com/players/950681/marcel-ruiz",
     "https://en.wikipedia.org/wiki/Marcel_Ruiz_(footballer)",
     "https://www.365scores.com/en-us/football/team/toluca-2078/squad",
-    "https://global.espn.com/football/player/_/id/272395/marcel-ruiz"
+    "https://global.espn.com/football/player/_/id/272395/marcel-ruiz",
+    "https://www.transfermarkt.co.uk/marcel-ruiz/profil/spieler/597728",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age (25) and dual Mexico/USA-eligible background implied by Wikipedia page existing under 'Marcel Ruiz (footballer)' with cross-border youth history; exact DOB not found in snippets -> null. Vice-captaincy and Toluca title record confirmed via fotmob summary. Market value jump (EUR 7.1m to EUR 10m across different fotmob snapshots in the same search) is noted rather than reconciled - both figures appeared in results for what seems to be slightly different as-of dates; EUR 10m (most recent-labeled) entered. Apps/starts not found -> null."
+    "notes": "Age (25) and dual Mexico/USA-eligible background implied by Wikipedia page existing under 'Marcel Ruiz (footballer)' with cross-border youth history; exact DOB not found in snippets -> null. Vice-captaincy and Toluca title record confirmed via fotmob summary. Market value jump (EUR 7.1m to EUR 10m across different fotmob snapshots in the same search) is noted rather than reconciled - both figures appeared in results for what seems to be slightly different as-of dates; EUR 10m (most recent-labeled) entered. Apps/starts not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, height_cm, contract_until."
   }
 }

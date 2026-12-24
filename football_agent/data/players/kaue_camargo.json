@@ -3,10 +3,12 @@
   "name": "Kauê",
   "age": 22,
   "date_of_birth": "2004-02-08",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 190,
   "current_club": "SC Corinthians Paulista",
   "current_club_league": "Brasileirão Série A",
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Kau%C3%AA_(footballer,_born_February_2004)",
     "https://www.sofascore.com/football/player/kaue/1382923",
-    "https://www.playmakerstats.com/player/kaue/790126"
+    "https://www.playmakerstats.com/player/kaue/790126",
+    "https://www.transfermarkt.co.uk/kaue/profil/spieler/1005653",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born in Santa Cruz do Rio Pardo, Sao Paulo, on 8 Feb 2004; joined Corinthians academy at 15 and rose through U17/U20 ranks; late-2025 first-team debut backup goalkeeper. Contract to Dec 2029 and market value EUR 315k per Sportsdunia/BeSoccer-style aggregator snippets (medium confidence, not cross-checked against Transfermarkt directly due to access restrictions). Precise 2025/26 apps/minutes and save percentage varied across sources (70-72%) so left as null/qualitative rather than picking one unverified number."
+    "notes": "Born in Santa Cruz do Rio Pardo, Sao Paulo, on 8 Feb 2004; joined Corinthians academy at 15 and rose through U17/U20 ranks; late-2025 first-team debut backup goalkeeper. Contract to Dec 2029 and market value EUR 315k per Sportsdunia/BeSoccer-style aggregator snippets (medium confidence, not cross-checked against Transfermarkt directly due to access restrictions). Precise 2025/26 apps/minutes and save percentage varied across sources (70-72%) so left as null/qualitative rather than picking one unverified number. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

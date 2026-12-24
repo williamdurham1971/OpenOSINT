@@ -33,7 +33,9 @@
       "creator",
       "set-pieces"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2021-06-30"
   },
   "destination_context": {
     "coach": "Dean Smith",
@@ -47,10 +49,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 35,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 22,
+      "league_minutes": 1901,
       "goals": 4,
-      "assists": null
+      "assists": 6
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -62,11 +64,13 @@
     "https://www.sporting-heroes.net/football/aston-villa/emiliano-buendia-15109/premier-league-appearances_a42168",
     "https://premierleague.com/news/2168473",
     "https://www.avfc.co.uk/news/2021/july/The-Numbers-Emiliano-Buend-a",
-    "https://wikipedia.com/wiki/Emi_Buendia"
+    "https://wikipedia.com/wiki/Emi_Buendia",
+    "https://www.transfermarkt.co.uk/emiliano-buendia/profil/spieler/321247",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee GBP 33m (EUR ~38.4m). Pre Championship 2020/21 39 apps/15G/16A verified. Season-1 35 apps/4G verified; assists conflicting -> null. Coach was Dean Smith at signing (replaced by Steven Gerrard Nov 2021). age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee GBP 33m (EUR ~38.4m). Pre Championship 2020/21 39 apps/15G/16A verified. Season-1 35 apps/4G verified; assists conflicting -> null. Coach was Dean Smith at signing (replaced by Steven Gerrard Nov 2021). age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

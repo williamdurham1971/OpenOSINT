@@ -3,15 +3,17 @@
   "name": "Arnau Martínez",
   "age": 23,
   "date_of_birth": "2003-04-25",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Girona FC",
   "current_club_league": "La Liga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,8 +21,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
+    "apps": 35,
+    "starts": 33,
     "minutes": 2678,
     "goals": 2,
     "assists": 3,
@@ -51,7 +53,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "ca"],
+    "languages": [
+      "es",
+      "ca"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +68,13 @@
   "sources": [
     "https://www.fotmob.com/en-GB/players/1194892/arnau-martinez",
     "https://www.laliga.com/en-GB/player/arnau-1",
-    "https://www.playmakerstats.com/player/arnau-martinez/829462"
+    "https://www.playmakerstats.com/player/arnau-martinez/829462",
+    "https://www.transfermarkt.co.uk/arnau-martinez/profil/spieler/826224",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and 2025/26 La Liga stats (2678 min, 2 goals, 3 assists) from FotMob/LaLiga.com snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null."
+    "notes": "DOB and 2025/26 La Liga stats (2678 min, 2 goals, 3 assists) from FotMob/LaLiga.com snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

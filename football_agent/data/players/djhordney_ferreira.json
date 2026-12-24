@@ -3,15 +3,19 @@
   "name": "Djhordney Ferreira",
   "age": 19,
   "date_of_birth": "2007-06-17",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "right",
   "height_cm": 181,
   "current_club": "São Paulo FC",
   "current_club_league": "Brasileirão Série A",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Djhordney",
     "https://www.sofascore.com/football/player/djhordney-ferreira/1884601",
     "https://www.espn.com/soccer/player/bio/_/id/402686/djhordney-ferreira",
-    "https://www.fotmob.com/players/1898791/djhordney"
+    "https://www.fotmob.com/players/1898791/djhordney",
+    "https://www.transfermarkt.co.uk/djhordney/profil/spieler/1383716",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 17 June 2007 in Campo Grande; began at Novorizontino youth, loaned to Palmeiras U17 (2024) and São Paulo U20 (2025), winning the U20 Copa do Brasil, before São Paulo permanently signed him for R$1m in 2026. Made pro debut 25 Feb 2026 (1-0 away win over Coritiba). Only 75 minutes of senior 2026 football recorded across sources with 0 goals/0 assists; apps/starts/contract_until/market value could not be verified from available snippets so left null. A genuine academy graduate rather than a fabricated profile, but data is thin given how early-stage his first-team career is."
+    "notes": "Born 17 June 2007 in Campo Grande; began at Novorizontino youth, loaned to Palmeiras U17 (2024) and São Paulo U20 (2025), winning the U20 Copa do Brasil, before São Paulo permanently signed him for R$1m in 2026. Made pro debut 25 Feb 2026 (1-0 away win over Coritiba). Only 75 minutes of senior 2026 football recorded across sources with 0 goals/0 assists; apps/starts/contract_until/market value could not be verified from available snippets so left null. A genuine academy graduate rather than a fabricated profile, but data is thin given how early-stage his first-team career is. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled market_value_eur_m, contract_until (value dated 2026-05-26)."
   }
 }

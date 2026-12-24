@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 35,
+    "starts": 12,
+    "minutes": 1233,
+    "goals": 2,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 20.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "İsmail Kartal",
@@ -60,11 +62,13 @@
   "sources": [
     "https://dailysabah.com/sports/football/fenerbahces-summer-transfer-splash-fuels-hope-ahead-of-new-season",
     "https://fbref.com/en/squads/ae1e2d7d/2023-2024/c26/Fenerbahce-Stats-Super-Lig",
-    "https://www.tff.org/Resources/Tamsaha/227-sayi-ekim/52-53/"
+    "https://www.tff.org/Resources/Tamsaha/227-sayi-ekim/52-53/",
+    "https://www.transfermarkt.co.uk/fred/profil/spieler/191614",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR9,743,589 per KAP disclosure (Daily Sabah); a TFF magazine piece conflicts. Pre-transfer Man Utd 2022/23 stats not retrieved -> null. Season-1 per FBref. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR9,743,589 per KAP disclosure (Daily Sabah); a TFF magazine piece conflicts. Pre-transfer Man Utd 2022/23 stats not retrieved -> null. Season-1 per FBref. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

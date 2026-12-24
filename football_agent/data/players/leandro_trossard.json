@@ -12,12 +12,12 @@
     "AM",
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 172,
   "current_club": "Beşiktaş JK",
   "current_club_league": "Süper Lig",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 18.0,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -80,11 +80,13 @@
     "https://www.si.com/soccer/arsenal-forward-exploring-opportunities-contract-offer",
     "https://theanalyst.com/players/3773/leandro-trossard",
     "https://one-versus-one.com/en/players/Leandro-Trossard",
-    "https://www.footballtransfers.com/en/players/leandro-trossard"
+    "https://www.footballtransfers.com/en/players/leandro-trossard",
+    "https://www.transfermarkt.co.uk/leandro-trossard/profil/spieler/144028",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "Club after summer 2026: Beşiktaş - Arsenal officially confirmed the sale (Sky Sports): GBP 17m (GBP 15.3m + 1.7m add-ons, ~EUR 20m), three-year contract to 2029 with a one-year option. 2025/26 PL: 31 apps, 21 starts, 2,007 min, 6 G, 6 A (Opta Analyst / one-versus-one snippets). Transfermarkt value not retrieved (FootballTransfers EUR 12.4-15.1m) -> null. estimated_fee_eur_m 12 = researcher's estimate for a 31/32-year-old one year into a Turkish contract; a return to a UCL club in 2027 would more likely be at a modest fee or via a Saudi bid (Al-Ittihad offered ~EUR 35m in 2025, Goal). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Wage/height null; left-footed is from public scouting consensus, not a fetched source."
+    "notes": "Club after summer 2026: Beşiktaş - Arsenal officially confirmed the sale (Sky Sports): GBP 17m (GBP 15.3m + 1.7m add-ons, ~EUR 20m), three-year contract to 2029 with a one-year option. 2025/26 PL: 31 apps, 21 starts, 2,007 min, 6 G, 6 A (Opta Analyst / one-versus-one snippets). Transfermarkt value not retrieved (FootballTransfers EUR 12.4-15.1m) -> null. estimated_fee_eur_m 12 = researcher's estimate for a 31/32-year-old one year into a Turkish contract; a return to a UCL club in 2027 would more likely be at a modest fee or via a Saudi bid (Al-Ittihad offered ~EUR 35m in 2025, Goal). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Wage/height null; left-footed is from public scouting consensus, not a fetched source. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

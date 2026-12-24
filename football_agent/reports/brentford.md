@@ -74,39 +74,38 @@ Profile: physical penalty-box striker, 22-28, able to start immediately
 Why: Sports Mole reports a 'striker crisis' before the Arsenal game (Thiago and Wilson out; Furo ankle); Thiago was transfer-linked to Milan/Juventus/Atletico in summer 2026 - succession risk.  
 Budget: €30m · wage ceiling €n/am net
 
+- **Richarlison de Andrade** — 81.6/100 (strong match, confidence medium)
+  - Richarlison de Andrade → Brentford at ST: strong match (81.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Andrej Ilić** — 81.3/100 (strong match, confidence medium)
   - Andrej Ilić → Brentford at ST: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Ayase Ueda** — 79.2/100 (strong match, confidence medium)
-  - Ayase Ueda → Brentford at ST: strong match (79.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Jacob Trenskow** — 79.2/100 (strong match, confidence medium)
-  - Jacob Trenskow → Brentford at ST: strong match (79.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Jonatan Braut Brunes** — 80.5/100 (strong match, confidence medium)
+  - Jonatan Braut Brunes → Brentford at ST: strong match (80.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: right-sided starter, 22-27  
 Why: Nathan Collins out with a knee injury; Schuster (20) still developing.  
 Budget: €20m · wage ceiling €n/am net
 
+- **Oumar Solet** — 81.7/100 (strong match, confidence medium)
+  - Oumar Solet → Brentford at CB: strong match (81.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
 - **Jack Milne** — 81.2/100 (strong match, confidence medium)
   - Jack Milne → Brentford at CB: strong match (81.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
 - **Liam Scales** — 79.6/100 (strong match, confidence medium)
   - Liam Scales → Brentford at CB: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Fikayo Tomori** — 77.6/100 (good match, confidence medium)
-  - Fikayo Tomori → Brentford at CB: good match (77.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### RB — low priority
 Profile: cover full-back  
 Why: Hickey (thigh) out, Kayode the only fit specialist.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Tristan Brown** — 64.6/100 (possible, confidence medium)
-  - Tristan Brown → Brentford at RB: possible (64.6/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Kevin Amaro** — 68.2/100 (good match, confidence medium)
+  - Kevin Amaro → Brentford at RB: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (26).
   - ⚠ Would block a young starter (Michael Kayode, 22) — check pathway politics.
-- **Arnau Martínez** — 63.9/100 (possible, confidence medium)
-  - Arnau Martínez → Brentford at RB: possible (63.9/100). Driven by statistical fit and positional need; weakest area is positional need (48).
+- **Ronan Kpakio** — 68.0/100 (good match, confidence medium)
+  - Ronan Kpakio → Brentford at RB: good match (68.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
   - ⚠ Would block a young starter (Michael Kayode, 22) — check pathway politics.
-- **Mattia Zanotti** — 63.9/100 (possible, confidence medium)
-  - Mattia Zanotti → Brentford at RB: possible (63.9/100). Driven by statistical fit and positional need; weakest area is positional need (45).
+- **Juan David Mosquera** — 66.2/100 (good match, confidence medium)
+  - Juan David Mosquera → Brentford at RB: good match (66.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
   - ⚠ Would block a young starter (Michael Kayode, 22) — check pathway politics.
 
 ## Sources

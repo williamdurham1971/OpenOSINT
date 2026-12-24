@@ -3,15 +3,17 @@
   "name": "Mattia Zanotti",
   "age": 23,
   "date_of_birth": "2003-01-11",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 173,
   "current_club": "FC Lugano",
   "current_club_league": "Swiss Super League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -51,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   "sources": [
     "https://www.fotmob.com/players/1276510/mattia-zanotti",
     "https://en.wikipedia.org/wiki/Mattia_Zanotti",
-    "https://www.sofascore.com/football/player/mattia-zanotti/1012175"
+    "https://www.sofascore.com/football/player/mattia-zanotti/1012175",
+    "https://www.transfermarkt.co.uk/mattia-zanotti/profil/spieler/582353",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality and preferred foot from FotMob/Wikipedia/Sofascore snippets via WebSearch. 2025/26 stats (1 goal, 3 assists, 2551 minutes) per FotMob snippet, apps count not given -> null. Height, contract expiry, market value and fee not found in available snippets -> null."
+    "notes": "DOB, nationality and preferred foot from FotMob/Wikipedia/Sofascore snippets via WebSearch. 2025/26 stats (1 goal, 3 assists, 2551 minutes) per FotMob snippet, apps count not given -> null. Height, contract expiry, market value and fee not found in available snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

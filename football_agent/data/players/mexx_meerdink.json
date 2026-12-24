@@ -9,11 +9,11 @@
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 182,
   "current_club": "AZ Alkmaar",
   "current_club_league": "Eredivisie",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -21,8 +21,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
+    "apps": 19,
+    "starts": 9,
     "minutes": 881,
     "goals": 5,
     "assists": 1,
@@ -67,11 +67,13 @@
   "sources": [
     "https://www.fotmob.com/players/1321125/mexx-meerdink",
     "https://www.espn.com/soccer/player/stats/_/id/332465/mexx-meerdink",
-    "https://www.espn.com/soccer/team-stats/_/gameId/401875615"
+    "https://www.espn.com/soccer/team-stats/_/gameId/401875615",
+    "https://www.transfermarkt.co.uk/mexx-meerdink/profil/spieler/678546",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Still at AZ per ESPN match data from Sep 2026 (Heerenveen 2-3 AZ, 6 Sep 2026). 2025/26 Eredivisie: 5 goals, 1 assist in 881 minutes (FotMob); apps null. Contract length not found -> null. Availability 'open to move' is researcher's inference from a rotation role, not sourced. Fee is researcher's estimate."
+    "notes": "Still at AZ per ESPN match data from Sep 2026 (Heerenveen 2-3 AZ, 6 Sep 2026). 2025/26 Eredivisie: 5 goals, 1 assist in 881 minutes (FotMob); apps null. Contract length not found -> null. Availability 'open to move' is researcher's inference from a rotation role, not sourced. Fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set apps, starts. Filled height_cm, market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

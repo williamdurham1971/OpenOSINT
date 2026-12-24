@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2022-05-27"
   },
   "destination_context": {
     "coach": "Jesse Marsch",
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 26,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 21,
+      "league_minutes": 1961,
       "goals": 3,
-      "assists": null
+      "assists": 1
     },
     "loaned_out_within_12m": true,
     "left_within_24m": true,
@@ -61,11 +63,13 @@
     "https://www.skysports.com/football/news/11065/12629858/rasmus-kristensen-leeds-united-complete-signing-of-denmark-right-back-from-red-bull-salzburg",
     "https://YorkshireEveningPost.co.uk/sport/football/leeds-united/rasmus-kristensen-contract-length-and-transfer-fee-revealed-as-leeds-united-agree-second-summer-signing-3724906",
     "https://en.wikipedia.org/wiki/Rasmus_Kristensen",
-    "https://www.sportinglife.com/football/news/rasmus-kristensen-leeds-defender-joins-roma-on-season-long-loan/210746"
+    "https://www.sportinglife.com/football/news/rasmus-kristensen-leeds-defender-joins-roma-on-season-long-loan/210746",
+    "https://www.transfermarkt.co.uk/rasmus-nissen-kristensen/profil/spieler/369684",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee conflicting: ~GBP10m (Leeds per YEP), GBP8.5m (AFP), EUR13m (Soccerway) -> null. Pre-transfer stats not found -> null. Season-1 26 PL apps/3 goals (Wikipedia). Loan to Roma ~13 months after signing (June 2022 -> July 2023) flagged as next-window loan. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee conflicting: ~GBP10m (Leeds per YEP), GBP8.5m (AFP), EUR13m (Soccerway) -> null. Pre-transfer stats not found -> null. Season-1 26 PL apps/3 goals (Wikipedia). Loan to Roma ~13 months after signing (June 2022 -> July 2023) flagged as next-window loan. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

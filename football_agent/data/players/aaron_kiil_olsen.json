@@ -3,10 +3,12 @@
   "name": "Aaron Kiil Olsen",
   "age": 24,
   "date_of_birth": "2001-05-20",
-  "nationality": ["NOR"],
+  "nationality": [
+    "NOR"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 183,
   "current_club": "Vålerenga",
   "current_club_league": "Eliteserien",
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["no"],
+    "languages": [
+      "no"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://www.footballtransfers.com/en/players/aaron-kiil-olsen",
     "https://www.sofascore.com/football/player/olsen-aaron-kiil/1121289",
     "https://grokipedia.com/page/aaron_kiil_olsen",
-    "https://www.aiscore.com/player-a-olsen/ndqmlioerw8hokv"
+    "https://www.aiscore.com/player-a-olsen/ndqmlioerw8hokv",
+    "https://www.transfermarkt.co.uk/aaron-kiil-olsen/profil/spieler/633546",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, contract (through Dec 2027), Norway U21 caps, and 2024 OBOS-ligaen/2025 Eliteserien season details confirmed via footballtransfers.com/Sofascore. Market value estimates ranged EUR 0.8-1.2m across sources; EUR 0.9m entered as a representative figure. Minutes, assists and starts for the 2025/26 season not found in snippets -> null. No mainstream Wikipedia entry found (only a Grokipedia AI-summary page), so confidence kept at medium rather than high."
+    "notes": "DOB, height, contract (through Dec 2027), Norway U21 caps, and 2024 OBOS-ligaen/2025 Eliteserien season details confirmed via footballtransfers.com/Sofascore. Market value estimates ranged EUR 0.8-1.2m across sources; EUR 0.9m entered as a representative figure. Minutes, assists and starts for the 2025/26 season not found in snippets -> null. No mainstream Wikipedia entry found (only a Grokipedia AI-summary page), so confidence kept at medium rather than high. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Cedric Itten",
   "age": 29,
   "date_of_birth": "1996-12-27",
-  "nationality": ["SUI"],
+  "nationality": [
+    "SUI"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 190,
   "current_club": "SV Werder Bremen",
   "current_club_league": "Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de", "fr"],
+    "languages": [
+      "de",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Cedric_Itten",
     "https://www.werder.de/en/news/first-team/2026-2027/itten-transfer-21062026",
     "https://www.getfootballnewsgermany.com/2026/cedric-itten-bremen/",
-    "https://bluewin.ch/en/sport/football/cedric-itten-is-on-fire-at-fortuna-duesseldorf-2837828.html"
+    "https://bluewin.ch/en/sport/football/cedric-itten-is-on-fire-at-fortuna-duesseldorf-2837828.html",
+    "https://www.transfermarkt.co.uk/cedric-itten/profil/spieler/243856",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 27 Dec 1996, Swiss international striker) and the June 2026 transfer from Fortuna Düsseldorf to SV Werder Bremen confirmed via Wikipedia and Werder's own transfer announcement. 15-league-goal tally for 2025/26 at Fortuna Düsseldorf (a season that still ended in relegation) corroborated by Get German Football News and Bluewin. current_club reflects the post-move destination (Werder Bremen, Bundesliga) rather than Fortuna Düsseldorf itself, consistent with the assignment's note that players who moved FROM a target club are fair game; Werder Bremen is not one of the 36 excluded UCL pilot clubs. Apps/assists/market value/fee not found and left null."
+    "notes": "Bio (DOB 27 Dec 1996, Swiss international striker) and the June 2026 transfer from Fortuna Düsseldorf to SV Werder Bremen confirmed via Wikipedia and Werder's own transfer announcement. 15-league-goal tally for 2025/26 at Fortuna Düsseldorf (a season that still ended in relegation) corroborated by Get German Football News and Bluewin. current_club reflects the post-move destination (Werder Bremen, Bundesliga) rather than Fortuna Düsseldorf itself, consistent with the assignment's note that players who moved FROM a target club are fair game; Werder Bremen is not one of the 36 excluded UCL pilot clubs. Apps/assists/market value/fee not found and left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

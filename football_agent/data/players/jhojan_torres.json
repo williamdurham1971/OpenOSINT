@@ -3,14 +3,18 @@
   "name": "Jhojan Torres",
   "age": 23,
   "date_of_birth": "2003-01-12",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "Independiente Santa Fe",
   "current_club_league": "Categoría Primera A (Colombia)",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 0.86,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.fotmob.com/players/1422890/jhojan-torres",
     "https://www.sofascore.com/football/player/jhojan-torres/1394726",
-    "https://www.statshub.com/player/jhojan-torres/381988"
+    "https://www.statshub.com/player/jhojan-torres/381988",
+    "https://www.transfermarkt.co.uk/jhojan-torres/profil/spieler/1045952",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "23-year-old Colombian defensive midfielder for Independiente Santa Fe; 2026 Primera A season line (0 goals, 0 assists, 959 minutes, 6 yellow cards) and EUR 0.86m market value from Fotmob-derived aggregator snippets, not cross-verified against a second primary source. Apps/starts count and contract/wages not publicly available -> null. Included to deepen the under-represented Categoría Primera A (Colombia)."
+    "notes": "23-year-old Colombian defensive midfielder for Independiente Santa Fe; 2026 Primera A season line (0 goals, 0 assists, 959 minutes, 6 yellow cards) and EUR 0.86m market value from Fotmob-derived aggregator snippets, not cross-verified against a second primary source. Apps/starts count and contract/wages not publicly available -> null. Included to deepen the under-represented Categoría Primera A (Colombia). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, contract_until."
   }
 }

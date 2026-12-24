@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2020/21",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 34,
+    "starts": 32,
+    "minutes": 2885,
+    "goals": 4,
+    "assists": 3,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2021-05-25"
   },
   "destination_context": {
     "coach": "Massimiliano Allegri",
@@ -47,9 +49,9 @@
       "season": "2021/22",
       "league_apps": 31,
       "league_starts": 23,
-      "league_minutes": null,
+      "league_minutes": 2163,
       "goals": 3,
-      "assists": null
+      "assists": 4
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -60,11 +62,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Manuel_Locatelli",
     "https://www.futbolfantasy.com/jugadores/manuel-locatelli/serie-a-21-22",
-    "https://juventus.com/en/news/articles/stat-of-the-game-torino-juventus"
+    "https://juventus.com/en/news/articles/stat-of-the-game-torino-juventus",
+    "https://www.transfermarkt.co.uk/manuel-locatelli/profil/spieler/265088",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee = obligation EUR 25m (excludes add-ons and any loan fee). Season-1 31 apps/23 starts/3 G from Futbolfantasy (single source). Pre-transfer null (Sassuolo aggregate only). Euro 2020 winner before move (context, not stored)."
+    "notes": "Fee = obligation EUR 25m (excludes add-ons and any loan fee). Season-1 31 apps/23 starts/3 G from Futbolfantasy (single source). Pre-transfer null (Sassuolo aggregate only). Euro 2020 winner before move (context, not stored). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

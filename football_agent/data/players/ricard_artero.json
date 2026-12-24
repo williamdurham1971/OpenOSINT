@@ -3,10 +3,12 @@
   "name": "Ricard Artero",
   "age": 23,
   "date_of_birth": "2003-02-05",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 181,
   "current_club": "Girona FC",
   "current_club_league": "La Liga",
@@ -52,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "ca"],
+    "languages": [
+      "es",
+      "ca"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ricard_Artero",
     "https://www.sofascore.com/player/ricard-artero/1134432",
-    "https://www.besoccer.com/player/artero-993251"
+    "https://www.besoccer.com/player/artero-993251",
+    "https://www.transfermarkt.co.uk/ricard-artero/profil/spieler/906025",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, height, contract-until-2026, and career totals (18 senior apps, 35 Girona B apps) from Wikipedia/Sofascore/BeSoccer snippets. 2025/26-specific season stats not isolated from career totals in the snippets available -> left null. Market value, wage, foot not found."
+    "notes": "DOB, height, contract-until-2026, and career totals (18 senior apps, 35 Girona B apps) from Wikipedia/Sofascore/BeSoccer snippets. 2025/26-specific season stats not isolated from career totals in the snippets available -> left null. Market value, wage, foot not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

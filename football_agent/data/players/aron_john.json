@@ -2,16 +2,20 @@
   "player_id": "aron_john",
   "name": "Aron John",
   "age": 20,
-  "date_of_birth": null,
-  "nationality": ["USA"],
+  "date_of_birth": "2006-04-03",
+  "nationality": [
+    "USA"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
   "height_cm": null,
   "current_club": "Charlotte FC",
   "current_club_league": "MLS",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.075,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
   "sources": [
     "https://www.mlssoccer.com/news/charlotte-fc-sign-homegrown-midfielder-aron-john",
     "https://www.charlottefootballclub.com/news/charlotte-fc-signs-academy-graduate-aron-john-to-a-homegrown-contract",
-    "https://www.charlottefootballclub.com/players/aron-john/"
+    "https://www.charlottefootballclub.com/players/aron-john/",
+    "https://www.transfermarkt.co.uk/aron-john/profil/spieler/1140229",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age (20) and career/contract details from MLSSoccer.com/Charlotte FC snippets. DOB, first-team 2025/26 stats, and market value not found via WebSearch and set to null. Still primarily an MLS NEXT Pro / breaking-in first-team prospect rather than an established starter; included for genuine academy pedigree and record-setting underage output."
+    "notes": "Age (20) and career/contract details from MLSSoccer.com/Charlotte FC snippets. DOB, first-team 2025/26 stats, and market value not found via WebSearch and set to null. Still primarily an MLS NEXT Pro / breaking-in first-team prospect rather than an established starter; included for genuine academy pedigree and record-setting underage output. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, market_value_eur_m (value dated 2026-06-02)."
   }
 }

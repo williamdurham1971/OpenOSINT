@@ -81,23 +81,22 @@ Budget: €1m · wage ceiling €0.4m net
 
 - **Jack Milne** — 76.5/100 (good match, confidence medium)
   - Jack Milne → Sabah at CB: good match (76.5/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Sean Zawadzki** — 73.6/100 (good match, confidence medium)
-  - Sean Zawadzki → Sabah at CB: good match (73.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Maxime Estève** — 71.9/100 (good match, confidence medium)
-  - Maxime Estève → Sabah at CB: good match (71.9/100). Driven by positional need and statistical fit; weakest area is financial feasibility (0).
-  - ⚠ Current club publicly not selling.
+- **Umidjan Yusup** — 75.2/100 (good match, confidence medium)
+  - Umidjan Yusup → Sabah at CB: good match (75.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Oumar Solet** — 73.5/100 (good match, confidence medium)
+  - Oumar Solet → Sabah at CB: good match (73.5/100). Driven by positional need and statistical fit; weakest area is financial feasibility (10).
 
 ### ST — medium priority
 Profile: reliable second scorer to share load with Mickels  
 Why: Mickels dependency; Mbina unproven at this level  
 Budget: €1m · wage ceiling €0.4m net
 
+- **Simon Becher** — 73.0/100 (good match, confidence medium)
+  - Simon Becher → Sabah at ST: good match (73.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Oliver Jordan Hagen** — 72.8/100 (good match, confidence medium)
   - Oliver Jordan Hagen → Sabah at ST: good match (72.8/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-- **Bo Åsulv Hegland** — 71.9/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Sabah at ST: good match (71.9/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Eli Junior Kroupi** — 71.2/100 (good match, confidence medium)
-  - Eli Junior Kroupi → Sabah at ST: good match (71.2/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
+- **Darius Randell** — 72.5/100 (good match, confidence medium)
+  - Darius Randell → Sabah at ST: good match (72.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
 
 ### GK — low priority
@@ -105,14 +104,12 @@ Profile: experienced European-level No.1 if Pokatilov struggles
 Why: Pokatilov is the only internationally experienced goalkeeper verified  
 Budget: €0.5m · wage ceiling €0.3m net
 
-- **Yehvann Diouf** — 63.8/100 (possible, confidence medium)
-  - Yehvann Diouf → Sabah at GK: possible (63.8/100). Driven by statistical fit and positional need; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
+- **Amas Obasogie** — 64.0/100 (possible, confidence medium)
+  - Amas Obasogie → Sabah at GK: possible (64.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Kasper Schmeichel** — 63.1/100 (possible, confidence medium)
+  - Kasper Schmeichel → Sabah at GK: possible (63.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 - **Kauê** — 62.6/100 (possible, confidence medium)
   - Kauê → Sabah at GK: possible (62.6/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **Hamza Alaa** — 62.5/100 (possible, confidence medium)
-  - Hamza Alaa → Sabah at GK: possible (62.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

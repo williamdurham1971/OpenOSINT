@@ -13,7 +13,7 @@
     "LW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 169,
   "current_club": "1. FSV Mainz 05",
   "current_club_league": "Bundesliga",
   "contract_until": 2027,
@@ -25,11 +25,11 @@
   "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 22,
-    "starts": null,
-    "minutes": null,
-    "goals": 2,
-    "assists": 1,
+    "apps": 30,
+    "starts": 24,
+    "minutes": 2078,
+    "goals": 5,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -78,11 +78,13 @@
     "https://bulinews.com/heidel-reveals-agreement-between-paul-nebel-and-mainz-05",
     "https://www.fussballdaten.de/news/mainz-kaempft-paul-nebel-verlaengerung-sommertransfer/",
     "https://www.ligainsider.de/paul-nebel_20674/",
-    "https://en.wikipedia.org/wiki/Paul_Nebel"
+    "https://en.wikipedia.org/wiki/Paul_Nebel",
+    "https://www.transfermarkt.co.uk/paul-nebel/profil/spieler/503160",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2027 (club statement). Market value EUR 18m (AiScore 'player value' snippet - platform uncertain). 2025/26 Bundesliga: 22 apps, 2 goals, 1 assist (Wikipedia/bundesliga snippet; starts/minutes null). Still Mainz per ligainsider 2026/27 profile; Stuttgart, Leipzig, Frankfurt, Coventry linked. DOB 10 Oct 2002 (Wikipedia). estimated_fee is researcher's estimate given 1 year left."
+    "notes": "Contract to 30 Jun 2027 (club statement). Market value EUR 18m (AiScore 'player value' snippet - platform uncertain). 2025/26 Bundesliga: 22 apps, 2 goals, 1 assist (Wikipedia/bundesliga snippet; starts/minutes null). Still Mainz per ligainsider 2026/27 profile; Stuttgart, Leipzig, Frankfurt, Coventry linked. DOB 10 Oct 2002 (Wikipedia). estimated_fee is researcher's estimate given 1 year left. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 22, \"goals\": 2, \"assists\": 1}. Filled height_cm."
   }
 }

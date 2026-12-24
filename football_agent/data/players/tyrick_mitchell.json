@@ -11,7 +11,7 @@
     "LWB"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 181,
   "current_club": "Crystal Palace",
   "current_club_league": "Premier League",
   "contract_until": 2027,
@@ -24,7 +24,7 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 38,
-    "starts": null,
+    "starts": 36,
     "minutes": 3253,
     "goals": 1,
     "assists": 2,
@@ -72,11 +72,13 @@
     "https://www.capology.com/player/tyrick-mitchell-36404/",
     "https://uk.sports.yahoo.com/news/crystal-palace-doing-everything-agree-173315826.html",
     "https://www.caughtoffside.com/2026/09/08/crystal-palace-working-agree-deal-england-defender/",
-    "https://gh.soccerway.com/player/mitchell-tyrick/tbyIjQ0h/transfers"
+    "https://gh.soccerway.com/player/mitchell-tyrick/tbyIjQ0h/transfers",
+    "https://www.transfermarkt.co.uk/tyrick-mitchell/profil/spieler/730893",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract expires 30 Jun 2027 (Capology/Soccerway); Roundtable reports Palace hold a one-year extension option. Market value EUR 24.5m from Soccerway snippet (Transfermarkt-derived, seen 2026-09-08). 2025/26 PL: 38 apps, 3253 min, 1 goal, 2 assists, 101 tackles, 34 interceptions (PL/analysis snippets). Palace reported (8 Sep 2026) to be negotiating a new contract; Arsenal/Milan/Atletico interest reported by rumour sites - unverified. estimated_fee is researcher's estimate. Gross wage GBP 2.08m/yr remaining per Capology - net not given."
+    "notes": "Contract expires 30 Jun 2027 (Capology/Soccerway); Roundtable reports Palace hold a one-year extension option. Market value EUR 24.5m from Soccerway snippet (Transfermarkt-derived, seen 2026-09-08). 2025/26 PL: 38 apps, 3253 min, 1 goal, 2 assists, 101 tackles, 34 interceptions (PL/analysis snippets). Palace reported (8 Sep 2026) to be negotiating a new contract; Arsenal/Milan/Atletico interest reported by rumour sites - unverified. estimated_fee is researcher's estimate. Gross wage GBP 2.08m/yr remaining per Capology - net not given. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts. Filled height_cm."
   }
 }

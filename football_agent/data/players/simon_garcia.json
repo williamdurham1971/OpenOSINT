@@ -3,15 +3,17 @@
   "name": "Simón García",
   "age": 21,
   "date_of_birth": "2005-01-11",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 186,
   "current_club": "Rio Ave FC",
   "current_club_league": "Liga Portugal",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.4,
   "estimated_fee_eur_m": 3.07,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://www.semana.com/deportes/articulo/atletico-nacional-se-consolida-como-la-fabrica-de-defensas-en-colombia-top-10-actualizado-con-simon-garcia/202600/",
     "https://www.365scores.com/es/news/simon-garcia-rio-ave-atletico-nacional/",
     "https://es-us.noticias.yahoo.com/atl%C3%A9tico-nacional-concreta-importante-venta-225040285.html",
-    "https://www.sofascore.com/football/player/garcia-simon/1602863"
+    "https://www.sofascore.com/football/player/garcia-simon/1602863",
+    "https://www.transfermarkt.co.uk/simon-garcia/profil/spieler/1202035",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "Real, currently active player -- well-sourced via Semana (two articles), 365Scores, Yahoo Noticias and Sofascore. Born 11 Jan 2005 in Ibagué, Tolima; 186cm central defender; Atlético Nacional academy product. Officially transferred to Rio Ave FC (Portugal) on 4 Sep 2026: Rio Ave acquired 75% of his rights for EUR 2.3m (implying an approx. full valuation of ~EUR 3.07m, entered as estimated_fee_eur_m), Atlético Nacional retaining 25%; signed through 2031. Availability set 'not for sale' given the just-completed transfer and long new contract. Apps/starts/goals at Atlético Nacional prior to the move, preferred foot, wage and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- well-sourced via Semana (two articles), 365Scores, Yahoo Noticias and Sofascore. Born 11 Jan 2005 in Ibagué, Tolima; 186cm central defender; Atlético Nacional academy product. Officially transferred to Rio Ave FC (Portugal) on 4 Sep 2026: Rio Ave acquired 75% of his rights for EUR 2.3m (implying an approx. full valuation of ~EUR 3.07m, entered as estimated_fee_eur_m), Atlético Nacional retaining 25%; signed through 2031. Availability set 'not for sale' given the just-completed transfer and long new contract. Apps/starts/goals at Atlético Nacional prior to the move, preferred foot, wage and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-04)."
   }
 }

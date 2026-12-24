@@ -11,11 +11,11 @@
     "LW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 171,
   "current_club": "AFC Ajax",
   "current_club_league": "Eredivisie",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 13.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,8 +24,8 @@
   "stats_2025_26": {
     "competition": "Eredivisie",
     "apps": 29,
-    "starts": null,
-    "minutes": null,
+    "starts": 16,
+    "minutes": 1560,
     "goals": 6,
     "assists": 6,
     "xg": null,
@@ -75,11 +75,13 @@
     "https://www.fotmob.com/players/1337911/oscar-gloukh",
     "https://en.wikipedia.org/wiki/Oscar_Gloukh",
     "https://eredivisie.com/clubs/ajax/players/oscar-gloukh/",
-    "https://www.ajaxdaily.com/2025/oscar-gloukh-ajaxs-new-number-10-making-his-mark/"
+    "https://www.ajaxdaily.com/2025/oscar-gloukh-ajaxs-new-number-10-making-his-mark/",
+    "https://www.transfermarkt.co.uk/oscar-gloukh/profil/spieler/930571",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Joined Ajax 1 Aug 2025 on a five-year deal (-> 2030). 2025/26 Eredivisie: 29 apps, 6 goals, 6 assists (Wikipedia/FotMob snippets). Still at Ajax in 2026/27 (ESPN 2026-27 Ajax stats list him with 3 goals so far). Transfermarkt value not retrieved -> null; fee is researcher's estimate. Preferred foot from general knowledge, not re-verified."
+    "notes": "Joined Ajax 1 Aug 2025 on a five-year deal (-> 2030). 2025/26 Eredivisie: 29 apps, 6 goals, 6 assists (Wikipedia/FotMob snippets). Still at Ajax in 2026/27 (ESPN 2026-27 Ajax stats list him with 3 goals so far). Transfermarkt value not retrieved -> null; fee is researcher's estimate. Preferred foot from general knowledge, not re-verified. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set starts, minutes. Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

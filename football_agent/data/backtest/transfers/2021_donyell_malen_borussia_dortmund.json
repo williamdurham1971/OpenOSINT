@@ -25,14 +25,16 @@
     "season": "2020/21",
     "competition": "Eredivisie",
     "apps": 32,
-    "starts": null,
-    "minutes": null,
+    "starts": 26,
+    "minutes": 2455,
     "goals": 19,
     "assists": 8,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 30.0,
+    "market_value_date": "2021-05-27"
   },
   "destination_context": {
     "coach": null,
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 27,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 20,
+      "league_minutes": 1693,
       "goals": 5,
-      "assists": null
+      "assists": 6
     },
     "loaned_out_within_12m": null,
     "left_within_24m": false,
@@ -61,11 +63,13 @@
     "https://www.t-online.de/sport/fussball/bundesliga/id_90720188/transfermarkt-im-corona-bann-sparsame-shopping-tour-in-der-bundesliga.html",
     "https://en.wikipedia.org/wiki/Donyell_Malen",
     "https://bundesliga.com/en/bundesliga/news/donyell-malen-finally-fulfilling-his-promise-to-power-borussia-dortmund-s-title-tilt-23315",
-    "https://www.statscrew.com/worldfootball/stats/p-malendon001"
+    "https://www.statscrew.com/worldfootball/stats/p-malendon001",
+    "https://www.transfermarkt.co.uk/donyell-malen/profil/spieler/326029",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre 32 matches/19 goals (Wikipedia; may be league-only or all comps), 8 assists (bundesliga.com). Season-1 27 apps/5 goals consistent across statscrew and bundesliga.com. Replacing-Sancho link is contextual inference from timing. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Pre 32 matches/19 goals (Wikipedia; may be league-only or all comps), 8 assists (bundesliga.com). Season-1 27 apps/5 goals consistent across statscrew and bundesliga.com. Replacing-Sancho link is contextual inference from timing. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.starts, pre_transfer.minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

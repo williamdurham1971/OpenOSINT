@@ -3,15 +3,17 @@
   "name": "Salah Mohsen",
   "age": 28,
   "date_of_birth": "1998-09-01",
-  "nationality": ["EGY"],
+  "nationality": [
+    "EGY"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 184,
   "current_club": "Al Masry SC",
   "current_club_league": "Egyptian Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar"],
+    "languages": [
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/826686/salah-mohsen",
-    "https://www.flashscoreusa.com/player/salah-mohsen/QPBb4Ipn/"
+    "https://www.flashscoreusa.com/player/salah-mohsen/QPBb4Ipn/",
+    "https://www.transfermarkt.co.uk/salah-mohsen/profil/spieler/470009",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 1 September 1998 (age 28 as of Sept 2026); Egypt/Egypt U23 international striker with an Al Ahly SC trophy-laden past (CAF Champions League, CAF Super Cup, Egyptian Premier League and Cup) before moving down to Ceramica Cleopatra, Smouha SC, ENPPI and now Al Masry SC. 2025/26 Egyptian Premier League: 6 goals, 1 assist, 990 minutes, 7.24 average rating (Al Masry's standout performer per Fotmob club snippet). Height, preferred foot, contract length and market value not found in available snippets -> null. His trophy history with Al Ahly (not one of the 36 UCL pilot clubs) is publicly documented career history, not a current-club conflict."
+    "notes": "Born 1 September 1998 (age 28 as of Sept 2026); Egypt/Egypt U23 international striker with an Al Ahly SC trophy-laden past (CAF Champions League, CAF Super Cup, Egyptian Premier League and Cup) before moving down to Ceramica Cleopatra, Smouha SC, ENPPI and now Al Masry SC. 2025/26 Egyptian Premier League: 6 goals, 1 assist, 990 minutes, 7.24 average rating (Al Masry's standout performer per Fotmob club snippet). Height, preferred foot, contract length and market value not found in available snippets -> null. His trophy history with Al Ahly (not one of the 36 UCL pilot clubs) is publicly documented career history, not a current-club conflict. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

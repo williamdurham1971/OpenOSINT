@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 7,
+    "starts": 6,
+    "minutes": 529,
+    "goals": 1,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Diego Simeone",
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 6,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_starts": 1,
+      "league_minutes": 110,
+      "goals": 0,
+      "assists": 0
     },
     "loaned_out_within_12m": true,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://en.atleticodemadrid.com/noticias/agreement-with-fenerbahce-for-the-loan-of-s-y-nc",
     "https://www.football-espana.net/2024/01/29/atletico-madrid-confirm-loan-move-for-defender-in-exchange-for-e2m-fee",
     "https://en.atleticodemadrid.com/noticias/s-y-nc-to-fenerbah-e-on-a-permanent-basis",
-    "https://wikiwand.com/en/articles/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC"
+    "https://wikiwand.com/en/articles/%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC",
+    "https://www.transfermarkt.co.uk/caglar-soyuncu/profil/spieler/320141",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Free transfer (contract expired at Leicester) - fee 0 from knowledge, consistent with sources not citing a fee; not a top-fee signing, included as low-fee/flop sample. Season-1 apps from a Wikipedia mirror (single source). Permanent exit fee not verified -> null."
+    "notes": "Free transfer (contract expired at Leicester) - fee 0 from knowledge, consistent with sources not citing a fee; not a top-fee signing, included as low-fee/flop sample. Season-1 apps from a Wikipedia mirror (single source). Permanent exit fee not verified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

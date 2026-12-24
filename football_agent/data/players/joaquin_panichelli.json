@@ -12,8 +12,8 @@
   "height_cm": 190,
   "current_club": "RC Strasbourg Alsace",
   "current_club_league": "Ligue 1",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 35.0,
   "estimated_fee_eur_m": 35,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -21,11 +21,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Ligue 1",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 27,
+    "starts": 24,
+    "minutes": 2196,
     "goals": 16,
-    "assists": null,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -79,11 +79,13 @@
     "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Panichelli",
     "https://gegensports.com/en/joaquin-panichelli-scout-report-2026-strasbourg/",
     "https://www.getfootballnewsfrance.com/2025/profile-joaquin-panichelli-the-future-of-strasbourgs-attack/",
-    "https://www.playmakerstats.com/player/joaquin-panichelli/1021345"
+    "https://www.playmakerstats.com/player/joaquin-panichelli/1021345",
+    "https://www.transfermarkt.co.uk/joaquin-panichelli/profil/spieler/1064871",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "2025/26: 16 Ligue 1 goals, 20 in all comps (Wikipedia season page); apps not given. Strasbourg rejected ~EUR 50m offers (Chelsea/Milan/Barcelona) in Feb 2026; ACL rupture late Mar 2026 froze the market - return date unknown. Contract length and Transfermarkt value not seen -> null. Still Strasbourg per Playmakerstats 2026/27 profile. Height/foot from scouting reports (approx). estimated_fee is researcher's estimate discounted for injury."
+    "notes": "2025/26: 16 Ligue 1 goals, 20 in all comps (Wikipedia season page); apps not given. Strasbourg rejected ~EUR 50m offers (Chelsea/Milan/Barcelona) in Feb 2026; ACL rupture late Mar 2026 froze the market - return date unknown. Contract length and Transfermarkt value not seen -> null. Still Strasbourg per Playmakerstats 2026/27 profile. Height/foot from scouting reports (approx). estimated_fee is researcher's estimate discounted for injury. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, starts, minutes, assists. Filled market_value_eur_m, contract_until (value dated 2026-06-01)."
   }
 }

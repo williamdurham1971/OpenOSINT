@@ -22,11 +22,11 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Primeira Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 27,
+    "starts": 23,
+    "minutes": 1880,
+    "goals": 3,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -34,7 +34,9 @@
       "ball-winner",
       "aerial"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 25.0,
+    "market_value_date": "2022-05-31"
   },
   "destination_context": {
     "coach": "Marco Silva",
@@ -48,10 +50,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 35,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 35,
+      "league_minutes": 3113,
       "goals": 3,
-      "assists": null
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -63,11 +65,13 @@
     "https://www.premierleague.com/en/news/2910222",
     "https://www.fulhamfc.com/players/joao-palhinha",
     "https://fulham.fandom.com/wiki/Jo%C3%A3o_Palhinha",
-    "https://www.livescore.com/en/news/in-focus-joao-palhinha-fulham-leicester-premier-league-preview-2023010311193228858/?isAdult=false"
+    "https://www.livescore.com/en/news/in-focus-joao-palhinha-fulham-leicester-premier-league-preview-2023010311193228858/?isAdult=false",
+    "https://www.transfermarkt.co.uk/joao-palhinha/profil/spieler/257455",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee undisclosed: GBP 20m (fan wiki) vs ~GBP 17m (LiveScore); EUR 20m approximate. Season-1 35 apps/3 goals from fan wiki only; tackles 147-148 from PL. Pre-transfer Sporting stats not verified -> null. exit to Bayern left out of exit_fee since outside window and fee not verified. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee undisclosed: GBP 20m (fan wiki) vs ~GBP 17m (LiveScore); EUR 20m approximate. Season-1 35 apps/3 goals from fan wiki only; tackles 147-148 from PL. Pre-transfer Sporting stats not verified -> null. exit to Bayern left out of exit_fee since outside window and fee not verified. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

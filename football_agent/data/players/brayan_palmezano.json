@@ -3,15 +3,19 @@
   "name": "Brayan Palmezano",
   "age": 25,
   "date_of_birth": "2000-09-17",
-  "nationality": ["VEN"],
+  "nationality": [
+    "VEN"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": "left",
   "height_cm": 169,
   "current_club": "Deportivo Táchira",
   "current_club_league": "Liga FUTVE (Venezuela)",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://www.balonazos.com/brayan-palmezano-vuelve-a-venezuela-el-10-marabino-refuerza-al-dvo-tachira-hasta-2027/",
     "https://www.sofascore.com/football/player/brayan-palmezano/879539",
     "https://deportivotachira.com/etiquetas/brayan-palmezano/",
-    "https://www.ceroacero.es/jugador/brayan-palmezano/530568"
+    "https://www.ceroacero.es/jugador/brayan-palmezano/530568",
+    "https://www.transfermarkt.co.uk/brayan-palmezano/profil/spieler/486832",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Wikipedia, Balonazos (dedicated transfer article), Sofascore, Deportivo Táchira's own site and ceroacero.es. Full name Brayan Enrique Palmezano Reyes, born 17 Sep 2000 in Maracaibo, 169cm, left-footed. Already has genuine international club experience (Chile's Huachipato -- 2023 league title -- and Greece's Atromitos) before returning to Venezuela's Deportivo Táchira in 2026 on a deal through 2027. Age (25) is at the upper edge of, but within, the target band. 2026 stats thin so far (1 app, 0 goals per snippets, early in his Táchira tenure). Market value, wage and exact height-verified secondary sourcing beyond Wikipedia not found in snippets -> null where applicable."
+    "notes": "Real, currently active player -- confirmed via Wikipedia, Balonazos (dedicated transfer article), Sofascore, Deportivo Táchira's own site and ceroacero.es. Full name Brayan Enrique Palmezano Reyes, born 17 Sep 2000 in Maracaibo, 169cm, left-footed. Already has genuine international club experience (Chile's Huachipato -- 2023 league title -- and Greece's Atromitos) before returning to Venezuela's Deportivo Táchira in 2026 on a deal through 2027. Age (25) is at the upper edge of, but within, the target band. 2026 stats thin so far (1 app, 0 goals per snippets, early in his Táchira tenure). Market value, wage and exact height-verified secondary sourcing beyond Wikipedia not found in snippets -> null where applicable. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2025-12-12)."
   }
 }

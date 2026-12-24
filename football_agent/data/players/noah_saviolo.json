@@ -3,15 +3,18 @@
   "name": "Noah Saviolo",
   "age": 22,
   "date_of_birth": "2004-03-07",
-  "nationality": ["BEL", "POR"],
+  "nationality": [
+    "BEL",
+    "POR"
+  ],
   "position": "LW",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 181,
   "current_club": "Vitória SC (Guimarães)",
   "current_club_league": "Liga Portugal",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,9 +22,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 30,
+    "starts": 22,
+    "minutes": 1961,
     "goals": 2,
     "assists": 4,
     "xg": null,
@@ -53,7 +56,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "pt", "nl"],
+    "languages": [
+      "fr",
+      "pt",
+      "nl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://www.espn.com/soccer/player/_/id/410817/noah-saviolo",
     "https://scores24.live/en/soccer/p-n-saviolo",
     "https://rudygaletti.substack.com/p/vitoria-guimaraes-in-the-spotlight",
-    "https://tribuna.com/en/persons/noah-jose-saviolo/"
+    "https://tribuna.com/en/persons/noah-jose-saviolo/",
+    "https://www.transfermarkt.co.uk/noah-saviolo/profil/spieler/671669",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 7 March 2004; dual Belgian and Portuguese nationality, left winger, right-footed, contract to 30 June 2028. Named Liga Portugal Young Player of the Month for December 2025 and featured in the January 2026 Taca da Liga final win over Braga. 2025/26 league stats: 2 goals, 4 assists (apps/minutes not specified in snippets -> null). A rudygaletti.substack.com scouting piece (Sept 2026) names him among several Vitoria Guimaraes youngsters (with Tony Strata, Oumar Camara, Goncalo Nogueira) attracting European club interest, but does not name specific suitor clubs, so preferred_clubs left empty. Height and market value not found -> null."
+    "notes": "Born 7 March 2004; dual Belgian and Portuguese nationality, left winger, right-footed, contract to 30 June 2028. Named Liga Portugal Young Player of the Month for December 2025 and featured in the January 2026 Taca da Liga final win over Braga. 2025/26 league stats: 2 goals, 4 assists (apps/minutes not specified in snippets -> null). A rudygaletti.substack.com scouting piece (Sept 2026) names him among several Vitoria Guimaraes youngsters (with Tony Strata, Oumar Camara, Goncalo Nogueira) attracting European club interest, but does not name specific suitor clubs, so preferred_clubs left empty. Height and market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes. Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

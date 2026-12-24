@@ -3,10 +3,15 @@
   "name": "Kilian Bevis",
   "age": 28,
   "date_of_birth": "1998-02-13",
-  "nationality": ["GLP", "FRA"],
+  "nationality": [
+    "GLP",
+    "FRA"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
   "height_cm": 173,
   "current_club": "Wuhan Three Towns",
   "current_club_league": "Chinese Super League",
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Kilian_Bevis",
     "https://www.espn.com/soccer/player/_/id/370539/kilian-bevis",
-    "https://www.fotmob.com/teams/1029687/overview/wuhan-three-towns"
+    "https://www.fotmob.com/teams/1029687/overview/wuhan-three-towns",
+    "https://www.transfermarkt.co.uk/kilian-bevis/profil/spieler/608430",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 13 February 1998 in Villepinte, France; plays internationally for Guadeloupe; attacking midfielder, 173cm, at Wuhan Three Towns. Unusually specific, verifiable lower-league career path (Castelvetro and Messina in Italy's Serie D, then Birkirkara and Valletta in Malta) per Wikipedia -- a genuine, non-generic biography. 2025/26 CSL: 3 goals, 3 assists per club-level snippet (second-best attacking output at the club after Jhonder Cadiz). Exact apps/minutes, contract length and precise market value not independently confirmed beyond an aggregator estimate (EUR 1.0m) -> flagged medium confidence."
+    "notes": "Born 13 February 1998 in Villepinte, France; plays internationally for Guadeloupe; attacking midfielder, 173cm, at Wuhan Three Towns. Unusually specific, verifiable lower-league career path (Castelvetro and Messina in Italy's Serie D, then Birkirkara and Valletta in Malta) per Wikipedia -- a genuine, non-generic biography. 2025/26 CSL: 3 goals, 3 assists per club-level snippet (second-best attacking output at the club after Jhonder Cadiz). Exact apps/minutes, contract length and precise market value not independently confirmed beyond an aggregator estimate (EUR 1.0m) -> flagged medium confidence. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

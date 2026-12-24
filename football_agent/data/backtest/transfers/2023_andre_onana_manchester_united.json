@@ -22,18 +22,20 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 24,
+    "starts": 24,
+    "minutes": 2160,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
       "sweeper-keeper",
       "distribution"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2023-06-15"
   },
   "destination_context": {
     "coach": "Erik ten Hag",
@@ -47,10 +49,10 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 38,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 38,
+      "league_minutes": 3420,
       "goals": 0,
-      "assists": null
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -62,11 +64,13 @@
     "https://www.Premierleague.com/players/11026/Andr%C3%A9-Onana/stats",
     "https://www.planetfootball.com/premier-league/goalkeepers-most-errors-leading-goals-2023",
     "https://premierleague.com/news/3963145",
-    "https://www.goal.com/en-gb/lists/andre-onana-man-utd-david-de-gea-goalkeeper-not-upgrade/blt647be813181a9126"
+    "https://www.goal.com/en-gb/lists/andre-onana-man-utd-david-de-gea-goalkeeper-not-upgrade/blt647be813181a9126",
+    "https://www.transfermarkt.co.uk/andre-onana/profil/spieler/234509",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Season-1 38 PL apps, 9 clean sheets (PL site). Fee GBP 47m (Goal) - EUR ~52.5m conversion approximate. De Gea left as free agent summer 2023. Pre-transfer Inter stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 38 PL apps, 9 clean sheets (PL site). Fee GBP 47m (Goal) - EUR ~52.5m conversion approximate. De Gea left as free agent summer 2023. Pre-transfer Inter stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

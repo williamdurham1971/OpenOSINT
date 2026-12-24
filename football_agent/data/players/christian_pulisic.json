@@ -16,7 +16,7 @@
   "current_club": "AC Milan",
   "current_club_league": "Serie A",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 40.0,
   "estimated_fee_eur_m": 45,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,9 +24,9 @@
   "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 30,
+    "starts": 18,
+    "minutes": 1612,
     "goals": 8,
     "assists": 4,
     "xg": null,
@@ -76,11 +76,13 @@
     "https://www.foxsports.com/stories/soccer/why-christian-pulisics-ac-milan-contract-talks-have-been-put-on-hold-amid-simmering-transfer-interest-explained",
     "https://www.goal.com/en/lists/christian-pulisic-contract-update-ac-milan-date-talks-usmnt-star-details-improved-offer-revealed/blt6cfd31cdbf2b0373",
     "https://worldsoccertalk.com/news/christian-pulisics-difficult-2026-takes-new-twist-with-worrying-milan-renewal-news/",
-    "https://www.fotmob.com/players/688295/christian-pulisic"
+    "https://www.fotmob.com/players/688295/christian-pulisic",
+    "https://www.transfermarkt.co.uk/christian-pulisic/profil/spieler/315779",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract to June 2027 with a Milan unilateral option to 2028; renewal talks were put on standby until end of 2025/26 and reports since are mixed (one says agreement to 2028+ at EUR 4-5m/yr, another 'worrying' news in 2026) - status after summer 2026 NOT confirmed, so contract_until stays 2027. 2025/26 Serie A: 8 goals, 4 assists per FotMob snippet (season described as injury-disrupted - not verified). Transfermarkt value not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to June 2027 with a Milan unilateral option to 2028; renewal talks were put on standby until end of 2025/26 and reports since are mixed (one says agreement to 2028+ at EUR 4-5m/yr, another 'worrying' news in 2026) - status after summer 2026 NOT confirmed, so contract_until stays 2027. 2025/26 Serie A: 8 goals, 4 assists per FotMob snippet (season described as injury-disrupted - not verified). Transfermarkt value not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes. Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

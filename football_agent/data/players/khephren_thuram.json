@@ -15,7 +15,7 @@
   "current_club": "Juventus",
   "current_club_league": "Serie A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 38.0,
   "estimated_fee_eur_m": 45,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,8 +23,8 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
+    "apps": 35,
+    "starts": 30,
     "minutes": 2453,
     "goals": 3,
     "assists": 3,
@@ -72,11 +72,13 @@
     "https://www.fotmob.com/players/980793/khephren-thuram-ulien",
     "https://www.livescore.com/en/season-stats/khephren-thuram/2670/",
     "https://www.uefa.com/uefachampionsleague/clubs/players/250106722--khephren-thuram/statistics/",
-    "https://ca.soccerway.com/player/thuram-kephren/bDU1sgDT"
+    "https://ca.soccerway.com/player/thuram-kephren/bDU1sgDT",
+    "https://www.transfermarkt.co.uk/khephren-thuram/profil/spieler/463618",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2029 (Soccerway). 2025/26 Serie A: 3 goals, 3 assists, 2453 min, 2 yellows (FotMob) - apps count not given. Market value EUR 30-39m across ETV/AiScore/Soccerway, Transfermarkt not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2029 (Soccerway). 2025/26 Serie A: 3 goals, 3 assists, 2453 min, 2 yellows (FotMob) - apps count not given. Market value EUR 30-39m across ETV/AiScore/Soccerway, Transfermarkt not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts. Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

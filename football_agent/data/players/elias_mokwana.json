@@ -3,15 +3,19 @@
   "name": "Elias Mokwana",
   "age": 26,
   "date_of_birth": "1999-09-08",
-  "nationality": ["RSA"],
+  "nationality": [
+    "RSA"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "Espérance de Tunis",
   "current_club_league": "Ligue Professionnelle 1",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.6,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,32 +39,50 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["South African winger", "signed a three-year deal at Espérance in August 2024", "publicly linked with a move to Kaizer Chiefs (South Africa), which Espérance rejected"],
+    "tags": [
+      "South African winger",
+      "signed a three-year deal at Espérance in August 2024",
+      "publicly linked with a move to Kaizer Chiefs (South Africa), which Espérance rejected"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
     "happiness_status": null,
     "happiness_notes": null,
     "preferred_clubs": [
-      {"club": "Kaizer Chiefs", "note": "Reported Kaizer Chiefs (South Africa) transfer target; Espérance de Tunis publicly rejected offers to keep him.", "source": "https://blog.hollywoodbets.net/soccer/not-for-sale-esperance-de-tunis-reject-offers-for-kaizer-chiefs-target-ellias-mokwana-amid-transfer-window-reshuffle/"}
+      {
+        "club": "Kaizer Chiefs",
+        "note": "Reported Kaizer Chiefs (South Africa) transfer target; Espérance de Tunis publicly rejected offers to keep him.",
+        "source": "https://blog.hollywoodbets.net/soccer/not-for-sale-esperance-de-tunis-reject-offers-for-kaizer-chiefs-target-ellias-mokwana-amid-transfer-window-reshuffle/"
+      }
     ],
     "notes": null
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Elias_Mokwana",
     "https://blog.hollywoodbets.net/soccer/not-for-sale-esperance-de-tunis-reject-offers-for-kaizer-chiefs-target-ellias-mokwana-amid-transfer-window-reshuffle/",
-    "https://playbook.easybet.co.za/esperance-block-kaizer-chiefs-pursuit-of-elias-mokwana/"
+    "https://playbook.easybet.co.za/esperance-block-kaizer-chiefs-pursuit-of-elias-mokwana/",
+    "https://www.transfermarkt.co.uk/elias-mokwana/profil/spieler/968496",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Signed a three-year contract in August 2024 (implying expiry around 2027, entered as approximate). Availability set to 'not for sale' per multiple reports that Espérance rejected Kaizer Chiefs bids. 2025/26 season stats, market value not found via search -> null."
+    "notes": "Signed a three-year contract in August 2024 (implying expiry around 2027, entered as approximate). Availability set to 'not for sale' per multiple reports that Espérance rejected Kaizer Chiefs bids. 2025/26 season stats, market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

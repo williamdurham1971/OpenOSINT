@@ -3,10 +3,12 @@
   "name": "Isak Jensen",
   "age": 22,
   "date_of_birth": "2003-12-23",
-  "nationality": ["DEN"],
+  "nationality": [
+    "DEN"
+  ],
   "position": "LW",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 186,
   "current_club": "AZ Alkmaar",
   "current_club_league": "Eredivisie",
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Danish left winger, born Odense", "part of AZ's summer recruitment drive ahead of 2025/26", "long-term contract to June 2030"],
+    "tags": [
+      "Danish left winger, born Odense",
+      "part of AZ's summer recruitment drive ahead of 2025/26",
+      "long-term contract to June 2030"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da"],
+    "languages": [
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://www.playmakerstats.com/player/isak-jensen/834913",
     "https://www.worldfootball.net/player_summary/isak-jensen/conference-league-qual-2025-2026/az-alkmaar/3/",
-    "https://www.soccerbase.com/players/player.sd?player_id=135297"
+    "https://www.soccerbase.com/players/player.sd?player_id=135297",
+    "https://www.transfermarkt.co.uk/isak-jensen/profil/spieler/801886",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "28 apps/2 goals/4 assists figure spans across competitions (league + Conference League qualifiers) per source, not a pure league-only split -> flagged. Wage and agent status not found -> null."
+    "notes": "28 apps/2 goals/4 assists figure spans across competitions (league + Conference League qualifiers) per source, not a pure league-only split -> flagged. Wage and agent status not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

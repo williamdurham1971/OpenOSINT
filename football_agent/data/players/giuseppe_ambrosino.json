@@ -3,11 +3,13 @@
   "name": "Giuseppe Ambrosino",
   "age": 23,
   "date_of_birth": "2003-09-10",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 187,
   "current_club": "Modena FC",
   "current_club_league": "Serie B",
   "contract_until": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Giuseppe_Ambrosino",
     "https://www.fotmob.com/players/1316205/giuseppe-ambrosino",
     "https://sports.yahoo.com/article/u21-talent-ambrosino-targeted-cremonese-150100369.html",
-    "https://www.footballinsider247.com/celtic-plan-to-sign-giuseppe-ambrosino-and-another-star-striker/"
+    "https://www.footballinsider247.com/celtic-plan-to-sign-giuseppe-ambrosino-and-another-star-striker/",
+    "https://www.transfermarkt.co.uk/giuseppe-ambrosino/profil/spieler/707295",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, parent club (Napoli, on loan at Modena for 2026/27 Serie B season) confirmed via Wikipedia/Fotmob. Stats (439 minutes, 2 goals, 2 assists) are a partial/early-season 2026/27 snapshot per Fotmob, entered under stats_2025_26 per schema field naming but explicitly refer to the 2026/27 season -- flagged here. Prior reported transfer interest from Cremonese, Cagliari and Celtic per Yahoo Sports / Football Insider, treated as reported interest rather than confirmed bids. Height, contract, market value, wage not found -> null. Availability set to 'loan possible' since he is currently out on loan from Napoli."
+    "notes": "DOB, parent club (Napoli, on loan at Modena for 2026/27 Serie B season) confirmed via Wikipedia/Fotmob. Stats (439 minutes, 2 goals, 2 assists) are a partial/early-season 2026/27 snapshot per Fotmob, entered under stats_2025_26 per schema field naming but explicitly refer to the 2026/27 season -- flagged here. Prior reported transfer interest from Cremonese, Cagliari and Celtic per Yahoo Sports / Football Insider, treated as reported interest rather than confirmed bids. Height, contract, market value, wage not found -> null. Availability set to 'loan possible' since he is currently out on loan from Napoli. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

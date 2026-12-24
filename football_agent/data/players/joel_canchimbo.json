@@ -3,15 +3,19 @@
   "name": "Joel Canchimbo",
   "age": 20,
   "date_of_birth": "2005-08-12",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "ST",
-  "secondary_positions": ["RW"],
+  "secondary_positions": [
+    "RW"
+  ],
   "preferred_foot": "right",
   "height_cm": 177,
   "current_club": "Junior FC (Barranquilla)",
   "current_club_league": "Categoría Primera A (Colombia)",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://es.wikipedia.org/wiki/Joel_Canchimbo",
     "https://www.fotmob.com/players/1527100/joel-canchimbo",
-    "https://tribuna.com/en/persons/joel-andres-canchimbo-morales/"
+    "https://tribuna.com/en/persons/joel-andres-canchimbo-morales/",
+    "https://www.transfermarkt.co.uk/joel-canchimbo/profil/spieler/1166097",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Mexican-club interest is reported only in aggregated search-result summaries without a directly identified named outlet -> treated as a soft signal ('open to move'), not a confirmed bid. Apps/starts conflicting across sources (one snippet cites 22-27 matches, another only reports minutes) -> apps and starts left null, only the more specific 941-minute/4-goal/1-assist split retained. Contract_until, market value, wage, fee not found -> null."
+    "notes": "Mexican-club interest is reported only in aggregated search-result summaries without a directly identified named outlet -> treated as a soft signal ('open to move'), not a confirmed bid. Apps/starts conflicting across sources (one snippet cites 22-27 matches, another only reports minutes) -> apps and starts left null, only the more specific 941-minute/4-goal/1-assist split retained. Contract_until, market value, wage, fee not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

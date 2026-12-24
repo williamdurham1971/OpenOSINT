@@ -3,11 +3,13 @@
   "name": "Oswaldo Virgen",
   "age": 21,
   "date_of_birth": "2005-04-07",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "Deportivo Toluca",
   "current_club_league": "Liga MX",
   "contract_until": null,
@@ -42,7 +44,9 @@
       "part of a Toluca squad that has won 6 titles including Apertura 2025/26, Apertura and Clausura 2024/25 Liga MX"
     ],
     "best_system": [],
-    "weak_in": ["limited first-team minutes so far (10 apps, 1 goal in 2025/26)"]
+    "weak_in": [
+      "limited first-team minutes so far (10 apps, 1 goal in 2025/26)"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://www.fotmob.com/players/1367053/oswaldo-virgen",
     "https://www.espn.com/soccer/player/_/id/398704/oswaldo-virgen",
     "https://www.flashscore.com/player/virgen-oswaldo/E3Y1B7J6/",
-    "https://www.aiscore.com/team-mexico-u20/0m2q15io00hm76x/squad"
+    "https://www.aiscore.com/team-mexico-u20/0m2q15io00hm76x/squad",
+    "https://www.transfermarkt.co.uk/oswaldo-virgen/profil/spieler/1087293",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, preferred foot, market value (EUR 1.2m, though other databases show EUR 0.9-1.0m - range noted) and Mexico U20 record confirmed via fotmob/ESPN/Flashscore snippets. No Wikipedia page found for independent cross-check, hence medium (not high) confidence. 2025/26 Liga MX stats (10 apps, 1 goal) from fotmob; minutes/assists/starts not found -> null. Contract length and wage not found -> null."
+    "notes": "DOB, preferred foot, market value (EUR 1.2m, though other databases show EUR 0.9-1.0m - range noted) and Mexico U20 record confirmed via fotmob/ESPN/Flashscore snippets. No Wikipedia page found for independent cross-check, hence medium (not high) confidence. 2025/26 Liga MX stats (10 apps, 1 goal) from fotmob; minutes/assists/starts not found -> null. Contract length and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

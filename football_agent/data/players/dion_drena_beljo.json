@@ -13,7 +13,7 @@
   "current_club": "GNK Dinamo Zagreb",
   "current_club_league": "Croatian HNL",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -72,11 +72,13 @@
   "sources": [
     "https://www.getfootballnewsgermany.com/2025/official-augsburg-sell-dion-drena-beljo-to-zagreb/",
     "https://www.fotmob.com/players/1186606/dion-drena-beljo",
-    "https://www.transferfeed.com/players/dion-beljo/238095"
+    "https://www.transferfeed.com/players/dion-beljo/238095",
+    "https://www.transfermarkt.co.uk/dion-beljo/profil/spieler/618350",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Joined Dinamo from Augsburg Jul 2025 (EUR 5m + 2.5m), contract to 30 Jun 2030. 2025/26 HNL: 12 goals, 1 assist, 1,494 min (FotMob); a second snippet claims 27 goals in 30 apps 'domestic season' - conflicting, not entered. Lille/Leicester/Burnley/Newcastle interest reported; no completed summer-2026 move found -> assumed still at Dinamo, unverified. Height/foot from general knowledge. Fee = midpoint of agent's quoted EUR 12-15m."
+    "notes": "Joined Dinamo from Augsburg Jul 2025 (EUR 5m + 2.5m), contract to 30 Jun 2030. 2025/26 HNL: 12 goals, 1 assist, 1,494 min (FotMob); a second snippet claims 27 goals in 30 apps 'domestic season' - conflicting, not entered. Lille/Leicester/Burnley/Newcastle interest reported; no completed summer-2026 move found -> assumed still at Dinamo, unverified. Height/foot from general knowledge. Fee = midpoint of agent's quoted EUR 12-15m. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

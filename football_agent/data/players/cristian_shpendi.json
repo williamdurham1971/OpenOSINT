@@ -3,11 +3,13 @@
   "name": "Cristian Shpendi",
   "age": 22,
   "date_of_birth": "2003-05-19",
-  "nationality": ["ALB"],
+  "nationality": [
+    "ALB"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Cesena",
   "current_club_league": "Serie B",
   "contract_until": 2028,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["young number 9", "strong long-term underlying record (41 goals in 121 career apps)", "Albania senior international candidate", "22 years old with long contract already signed"],
+    "tags": [
+      "young number 9",
+      "strong long-term underlying record (41 goals in 121 career apps)",
+      "Albania senior international candidate",
+      "22 years old with long contract already signed"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it", "sq"],
+    "languages": [
+      "it",
+      "sq"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +66,13 @@
   },
   "sources": [
     "https://de.soccerway.com/spieler/shpendi-cristian/4MMcPxki",
-    "https://global.espn.com/football/player/_/id/323973/cristian-shpendi"
+    "https://global.espn.com/football/player/_/id/323973/cristian-shpendi",
+    "https://www.transfermarkt.co.uk/cristian-shpendi/profil/spieler/908760",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Long contract (to 2028) reduces near-term availability likelihood, but strong age/output profile (22, 10 goals/4 assists in Serie B 2025/26) makes him a plausible buy-to-develop target if Cesena entertain offers. Market value taken from a Soccerway snippet, not a direct Transfermarkt page visit."
+    "notes": "Long contract (to 2028) reduces near-term availability likelihood, but strong age/output profile (22, 10 goals/4 assists in Serie B 2025/26) makes him a plausible buy-to-develop target if Cesena entertain offers. Market value taken from a Soccerway snippet, not a direct Transfermarkt page visit. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

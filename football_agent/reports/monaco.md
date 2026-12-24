@@ -70,12 +70,13 @@ Profile: creative 10/inside forward, 20-26
 Why: Akliouche sold to PSG; Golovin, Fati, Brunner and Idumbo all reported unavailable in Dec 2026  
 Budget: €20m · wage ceiling €n/am net
 
-- **Toni Fruk** — 81.2/100 (strong match, confidence medium)
-  - Toni Fruk → Monaco at AM: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Alvyn Sanches** — 81.0/100 (strong match, confidence medium)
-  - Alvyn Sanches → Monaco at AM: strong match (81.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Ludovic Blas** — 80.6/100 (strong match, confidence medium)
-  - Ludovic Blas → Monaco at AM: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Kristian Hlynsson** — 82.7/100 (strong match, confidence medium)
+  - Kristian Hlynsson → Monaco at AM: strong match (82.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Toni Fruk** — 82.0/100 (strong match, confidence medium)
+  - Toni Fruk → Monaco at AM: strong match (82.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Ibrahim Maza** — 81.4/100 (strong match, confidence medium)
+  - Ibrahim Maza → Monaco at AM: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 
 ### LB — medium priority
 Profile: left wing-back for a back-three system, 21-26  
@@ -84,10 +85,11 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Liam Scales** — 73.1/100 (good match, confidence medium)
   - Liam Scales → Monaco at LB: good match (73.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (54).
+- **Aaron Zehnter** — 73.0/100 (good match, confidence medium)
+  - Aaron Zehnter → Monaco at LB: good match (73.0/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 - **Umut Erdem** — 72.5/100 (good match, confidence medium)
   - Umut Erdem → Monaco at LB: good match (72.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Jose Gaya** — 72.0/100 (good match, confidence medium)
-  - Jose Gaya → Monaco at LB: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 
 ### CB — low priority
 Profile: ball-playing CB, 22-27  
@@ -98,8 +100,8 @@ Budget: €10m · wage ceiling €n/am net
   - Liam Scales → Monaco at CB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 - **Jack Milne** — 72.1/100 (good match, confidence medium)
   - Jack Milne → Monaco at CB: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-- **Botond Balogh** — 68.2/100 (good match, confidence medium)
-  - Botond Balogh → Monaco at CB: good match (68.2/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (50).
+- **Sean Zawadzki** — 69.8/100 (good match, confidence medium)
+  - Sean Zawadzki → Monaco at CB: good match (69.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 
 ## Sources
 

@@ -106,10 +106,10 @@ Budget: €n/am · wage ceiling €n/am net
 - **Ayase Ueda** — 78.9/100 (strong match, confidence medium)
   - Ayase Ueda → Coventry at ST: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
   - ⚠ Current club publicly not selling.
-- **Nicolás López** — 75.9/100 (good match, confidence medium)
-  - Nicolás López → Coventry at ST: good match (75.9/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (26).
-- **Jacob Trenskow** — 74.4/100 (good match, confidence medium)
-  - Jacob Trenskow → Coventry at ST: good match (74.4/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (53).
+- **Mohamed Bayo** — 78.1/100 (strong match, confidence medium)
+  - Mohamed Bayo → Coventry at ST: strong match (78.1/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (42).
+- **Richarlison de Andrade** — 78.0/100 (strong match, confidence medium)
+  - Richarlison de Andrade → Coventry at ST: strong match (78.0/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 
 ### CB — medium priority
 Profile: experienced centre-back ready to start  

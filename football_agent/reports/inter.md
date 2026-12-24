@@ -71,13 +71,12 @@ Profile: left-footed CB comfortable in a back three, 22-27, cost-controlled (<= 
 Why: Acerbi 38 and de Vrij 34 at the end; Bastoni needs a long-term partner  
 Budget: €30m · wage ceiling €4m net
 
+- **Oumar Solet** — 86.1/100 (strong match, confidence medium)
+  - Oumar Solet → Inter at CB: strong match (86.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
 - **Fikayo Tomori** — 85.8/100 (strong match, confidence medium)
   - Fikayo Tomori → Inter at CB: strong match (85.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Chris Richards** — 85.1/100 (strong match, confidence medium)
   - Chris Richards → Inter at CB: strong match (85.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
-  - ⚠ Current club publicly not selling.
-- **Maxime Estève** — 84.6/100 (strong match, confidence medium)
-  - Maxime Estève → Inter at CB: strong match (84.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 
 ### GK — high priority
@@ -85,39 +84,38 @@ Profile: starting-quality GK under 30 with strong distribution
 Why: Sommer 37; Martinez unconvincing as starter  
 Budget: €20m · wage ceiling €3m net
 
-- **El Mehdi Al Harrar** — 77.5/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Inter at GK: good match (77.5/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Noah Atubolu** — 77.2/100 (good match, confidence medium)
-  - Noah Atubolu → Inter at GK: good match (77.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Maduka Okoye** — 85.6/100 (strong match, confidence medium)
+  - Maduka Okoye → Inter at GK: strong match (85.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Yehvann Diouf** — 80.8/100 (strong match, confidence medium)
+  - Yehvann Diouf → Inter at GK: strong match (80.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Guglielmo Vicario** — 75.2/100 (good match, confidence medium)
-  - Guglielmo Vicario → Inter at GK: good match (75.2/100). Driven by positional need and financial feasibility; weakest area is age & contract (30).
+- **Álex Remiro** — 80.7/100 (strong match, confidence medium)
+  - Álex Remiro → Inter at GK: strong match (80.7/100). Driven by statistical fit and positional need; weakest area is age & contract (45).
 
 ### CM — medium priority
 Profile: box-to-box No.8 with running power, 21-26  
 Why: Mkhitaryan 37, Zielinski 32; Sucic/Diouf are the only young options  
 Budget: €30m · wage ceiling €3.5m net
 
+- **Kacper Kozłowski** — 78.8/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Inter at CM: strong match (78.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Adrián Bernabé** — 78.1/100 (strong match, confidence medium)
   - Adrián Bernabé → Inter at CM: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Farès Chaïbi** — 75.1/100 (good match, confidence medium)
-  - Farès Chaïbi → Inter at CM: good match (75.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Javi Guerra** — 77.2/100 (good match, confidence medium)
+  - Javi Guerra → Inter at CM: good match (77.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Musab Al-Juwayr** — 75.0/100 (good match, confidence medium)
-  - Musab Al-Juwayr → Inter at CM: good match (75.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### LB — medium priority
 Profile: attacking left wing-back, 20-25  
 Why: Dimarco 33 with no natural successor  
 Budget: €25m · wage ceiling €3m net
 
-- **Vitaliy Mykolenko** — 73.5/100 (good match, confidence medium)
-  - Vitaliy Mykolenko → Inter at LB: good match (73.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Jose Gaya** — 72.9/100 (good match, confidence medium)
-  - Jose Gaya → Inter at LB: good match (72.9/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-- **Stefan Bukinac** — 71.9/100 (good match, confidence medium)
-  - Stefan Bukinac → Inter at LB: good match (71.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Hugo Bueno** — 80.2/100 (strong match, confidence medium)
+  - Hugo Bueno → Inter at LB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Arsène Kouassi** — 79.6/100 (strong match, confidence medium)
+  - Arsène Kouassi → Inter at LB: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Pep Chavarría** — 75.1/100 (good match, confidence medium)
+  - Pep Chavarría → Inter at LB: good match (75.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

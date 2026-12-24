@@ -3,15 +3,19 @@
   "name": "Ervin Vaca",
   "age": 22,
   "date_of_birth": "2004-03-18",
-  "nationality": ["BOL"],
+  "nationality": [
+    "BOL"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
+  "secondary_positions": [
+    "DM"
+  ],
   "preferred_foot": "left",
   "height_cm": 176,
   "current_club": "Club Bolívar",
   "current_club_league": "Bolivian Primera División",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.65,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ervin_Vaca",
     "https://www.espn.com/soccer/player/_/id/330666/ervin-vaca",
-    "https://scoutingstats.ai/player/ervin-vaca-moreno-37605472/"
+    "https://scoutingstats.ai/player/ervin-vaca-moreno-37605472/",
+    "https://www.transfermarkt.co.uk/ervin-vaca/profil/spieler/1098096",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio and career path (DOB 18 March 2004, left-footed, 176cm, Calleja -> Colo-Colo 2022 -> Bolívar 2023, Bolivia caps/debut dates) confirmed via Wikipedia/ESPN. The '54 apps, 4 goals' figure is presented in the ESPN snippet as his cumulative Bolívar tenure total rather than a single 2025/26-season figure, and is recorded as such in stats_2025_26.apps/goals with that caveat; a season-specific breakdown was not available. No market value, contract length, or transfer-preference statement found."
+    "notes": "Bio and career path (DOB 18 March 2004, left-footed, 176cm, Calleja -> Colo-Colo 2022 -> Bolívar 2023, Bolivia caps/debut dates) confirmed via Wikipedia/ESPN. The '54 apps, 4 goals' figure is presented in the ESPN snippet as his cumulative Bolívar tenure total rather than a single 2025/26-season figure, and is recorded as such in stats_2025_26.apps/goals with that caveat; a season-specific breakdown was not available. No market value, contract length, or transfer-preference statement found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-18)."
   }
 }

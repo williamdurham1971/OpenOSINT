@@ -10,8 +10,8 @@
   "secondary_positions": [
     "CM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 178,
   "current_club": "Al-Khaldiya SC",
   "current_club_league": "Bahrain Premier League",
   "contract_until": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://www.goal.com/en-za/news/orlando-pirates-confirm-fan-favourite-patrick-maswanganyi-transfer-to-bahrain-premier-league-side-he-departs-as-a-league-champion/blt1779038f42a3796c",
-    "https://www.fotmob.com/players/1093875/patrick-maswanganyi"
+    "https://www.fotmob.com/players/1093875/patrick-maswanganyi",
+    "https://www.transfermarkt.co.uk/patrick-maswanganyi/profil/spieler/555606",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 4 April 1998. Produced by Stars of Africa academy, played in Portugal, then SuperSport United, then Orlando Pirates (2023-2026) where he won 2023/24 PSL Players' Player of the Season. Left Pirates as league champion for Bahrain Premier League side Al-Khaldiya in 2026 -- flagged low resale relevance given move to a weaker league, but stats (5 goals/5 assists in his final PSL season) and South Africa international pedigree retained for the pool. Market value ~EUR0.5-0.8m, EUR0.65m used."
+    "notes": "DOB 4 April 1998. Produced by Stars of Africa academy, played in Portugal, then SuperSport United, then Orlando Pirates (2023-2026) where he won 2023/24 PSL Players' Player of the Season. Left Pirates as league champion for Bahrain Premier League side Al-Khaldiya in 2026 -- flagged low resale relevance given move to a weaker league, but stats (5 goals/5 assists in his final PSL season) and South Africa international pedigree retained for the pool. Market value ~EUR0.5-0.8m, EUR0.65m used. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

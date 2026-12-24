@@ -3,15 +3,17 @@
   "name": "Patrik Schick",
   "age": 30,
   "date_of_birth": "1996-01-24",
-  "nationality": ["CZE"],
+  "nationality": [
+    "CZE"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 191,
   "current_club": "Bayer Leverkusen",
   "current_club_league": "Bundesliga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 18.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,10 +21,10 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
-    "minutes": 1510,
-    "goals": 10,
+    "apps": 28,
+    "starts": 23,
+    "minutes": 1996,
+    "goals": 16,
     "assists": 3,
     "xg": null,
     "xa": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["cs", "de"],
+    "languages": [
+      "cs",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [
       "Discussed his 2025/26 Bayer Leverkusen campaign, goal record and 2026 World Cup ambitions with Bundesliga.com."
@@ -68,11 +73,13 @@
     "https://www.espn.com/soccer/player/_/id/212330/patrik-schick",
     "https://www.bundesliga.com/en/bundesliga/news/patrik-schick-bayer-leverkusen-interview-czechia-world-cup-37393",
     "https://www.outlookindia.com/sports/football/olympiakos-vs-bayer-leverkusen-uefa-champions-league-2025-26-play-off-leg-1-patrik-schick-in-pics",
-    "https://www.kicker.ch/patrik-schick/spieler/afrika-cup/2025/bayer-04-leverkusen"
+    "https://www.kicker.ch/patrik-schick/spieler/afrika-cup/2025/bayer-04-leverkusen",
+    "https://www.transfermarkt.co.uk/patrik-schick/profil/spieler/242086",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (24 Jan 1996) from ESPN. Contract until 30 June 2030 per kicker.ch snippet. 2025/26 Bundesliga stats (10 goals, 3 assists, 1510 minutes) from a bundesliga.com/statmuse-derived snippet; apps/starts not separately confirmed -> null. Note: Bayer Leverkusen is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Bayern Munich, Dortmund, RB Leipzig and Stuttgart are the German entries there), so he is in scope. Market value, wage and fee not found in this search session -> null."
+    "notes": "DOB (24 Jan 1996) from ESPN. Contract until 30 June 2030 per kicker.ch snippet. 2025/26 Bundesliga stats (10 goals, 3 assists, 1510 minutes) from a bundesliga.com/statmuse-derived snippet; apps/starts not separately confirmed -> null. Note: Bayer Leverkusen is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Bayern Munich, Dortmund, RB Leipzig and Stuttgart are the German entries there), so he is in scope. Market value, wage and fee not found in this search session -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, goals; replaced mid-season values {\"minutes\": 1510, \"goals\": 10}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

@@ -10,8 +10,8 @@
   "secondary_positions": [
     "ST"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 170,
   "current_club": "Raja Casablanca",
   "current_club_league": "Botola Pro",
   "contract_until": 2026,
@@ -23,11 +23,11 @@
   "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 12,
+    "starts": 11,
+    "minutes": 894,
+    "goals": 0,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://de.soccerway.com/players/-/333892",
-    "https://se.soccerway.com/spelare/ould-chikh-bilal/SzVFmlV2"
+    "https://se.soccerway.com/spelare/ould-chikh-bilal/SzVFmlV2",
+    "https://www.transfermarkt.co.uk/bilal-ould-chikh/profil/spieler/241324",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 28 July 1997. Raja Casablanca player currently on loan at FC Volendam (Eredivisie) until 30 June 2026 per Soccerway; contract_until reflects the loan term, parent-club deal length not verified. Market value EUR817k. Individual 2025/26 stats not sourced -> null. Included as an already-in-Europe re-export candidate given his Twente/Galatasaray/Werder Bremen history as a teenager."
+    "notes": "DOB 28 July 1997. Raja Casablanca player currently on loan at FC Volendam (Eredivisie) until 30 June 2026 per Soccerway; contract_until reflects the loan term, parent-club deal length not verified. Market value EUR817k. Individual 2025/26 stats not sourced -> null. Included as an already-in-Europe re-export candidate given his Twente/Galatasaray/Werder Bremen history as a teenager. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, height_cm."
   }
 }

@@ -26,7 +26,7 @@
     "competition": "Premier League",
     "apps": 35,
     "starts": 35,
-    "minutes": null,
+    "minutes": 3092,
     "goals": 1,
     "assists": 2,
     "injury_days_prev_2_seasons": null,
@@ -36,7 +36,9 @@
       "press-resistant",
       "high work-rate"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 28.0,
+    "market_value_date": "2022-06-15"
   },
   "destination_context": {
     "coach": "Thomas Tuchel",
@@ -51,9 +53,9 @@
       "season": "2022/23",
       "league_apps": 24,
       "league_starts": 21,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_minutes": 1678,
+      "goals": 0,
+      "assists": 2
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -66,11 +68,13 @@
     "https://www.chelseafc.com/en/news/article/everything-you-need-to-know-about-marc-cucurella",
     "https://irishtimes.com/sport/soccer/2022/08/05/marc-cucurella-chelsea-brighton-transfer-move-complete",
     "https://africa.espn.com/football/story/_/id/38039859/chelseas-cucurella-aiming-put-tough-season-him",
-    "https://www.wikipedia.com/wiki/Marc_Cucurella"
+    "https://www.wikipedia.com/wiki/Marc_Cucurella",
+    "https://www.transfermarkt.co.uk/marc-cucurella/profil/spieler/284857",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee GBP 55m guaranteed + up to 7m add-ons (EUR 65.3m commonly cited). Pre Brighton 2021/22: 35 apps (all starts), 1G 2A - club figure possibly all comps. Season-1 24 apps/21 starts (Wikipedia/futbolfantasy). Formation 3-4-2-1 under Tuchel is general knowledge-level, low certainty. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee GBP 55m guaranteed + up to 7m add-ons (EUR 65.3m commonly cited). Pre Brighton 2021/22: 35 apps (all starts), 1G 2A - club figure possibly all comps. Season-1 24 apps/21 starts (Wikipedia/futbolfantasy). Formation 3-4-2-1 under Tuchel is general knowledge-level, low certainty. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.goals, season1.assists, pre_transfer.minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

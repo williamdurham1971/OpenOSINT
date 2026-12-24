@@ -15,7 +15,7 @@
   "current_club": "Crystal Palace",
   "current_club_league": "Premier League",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 28.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -79,11 +79,13 @@
     "https://readcrystalpalace.com/2026/07/01/chris-richards-contract-crystal-palace-retention-priority/",
     "https://www.goal.com/en-us/lists/usmnt-center-back-chris-richards-crystal-palace-reportedly-begin-contract-talks/blt608f86361a02edea",
     "https://theanalyst.com/players/3951/chris-richards",
-    "https://www.premierleague.com/en/players/427623/chris-richards/stats"
+    "https://www.premierleague.com/en/players/427623/chris-richards/stats",
+    "https://www.transfermarkt.co.uk/chris-richards/profil/spieler/578539",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Crystal Palace retained as post-window club: Jun-Aug 2026 reporting is entirely about a contract extension (talks 'gaining momentum'), no transfer; whether the extension was signed by 2 Sep is unconfirmed, so contract_until stays 2027 (+1-year club option per Spotrac/Read Crystal Palace). market_value_eur_m null: only ETV-style ranges (EUR 19.5-24.8m) were seen, no explicit Transfermarkt figure. 2025/26 PL: 33 apps (31 starts, 2 sub), 2,826 min, 1 goal (vs Chelsea 25 Jan), 4 yellows; 50 apps and 16 clean sheets across all competitions (Opta Analyst). estimated_fee_eur_m 30 = researcher estimate for a 26-year-old PL/USMNT starter; if he signs the extension the price rises."
+    "notes": "Crystal Palace retained as post-window club: Jun-Aug 2026 reporting is entirely about a contract extension (talks 'gaining momentum'), no transfer; whether the extension was signed by 2 Sep is unconfirmed, so contract_until stays 2027 (+1-year club option per Spotrac/Read Crystal Palace). market_value_eur_m null: only ETV-style ranges (EUR 19.5-24.8m) were seen, no explicit Transfermarkt figure. 2025/26 PL: 33 apps (31 starts, 2 sub), 2,826 min, 1 goal (vs Chelsea 25 Jan), 4 yellows; 50 apps and 16 clean sheets across all competitions (Opta Analyst). estimated_fee_eur_m 30 = researcher estimate for a 26-year-old PL/USMNT starter; if he signs the extension the price rises. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-03)."
   }
 }

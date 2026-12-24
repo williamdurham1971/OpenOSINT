@@ -3,15 +3,19 @@
   "name": "Sean Zawadzki",
   "age": 26,
   "date_of_birth": "2000-04-21",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "CB",
-  "secondary_positions": ["DM"],
+  "secondary_positions": [
+    "DM"
+  ],
   "preferred_foot": null,
   "height_cm": 183,
   "current_club": "Columbus Crew",
   "current_club_league": "MLS",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Sean_Zawadzki",
     "https://www.columbuscrew.com/news/columbus-crew-sign-sean-zawadzki-to-multi-year-contract-extension",
     "https://www.fotmob.com/players/1338763/sean-zawadzki",
-    "https://www.whoscored.com/players/436073/show/sean-zawadzki"
+    "https://www.whoscored.com/players/436073/show/sean-zawadzki",
+    "https://www.transfermarkt.co.uk/sean-zawadzki/profil/spieler/600170",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, position, homegrown status and contract extension through 2030 confirmed via Wikipedia/Columbus Crew club site. The 89 apps/66 starts/7 goals/2 assists/6162 minutes figure is explicitly a CAREER TOTAL through his first four MLS seasons (per source wording), not a single 2025/26 season stat line - entered here as the best available verified aggregate since a single-season breakdown was not found in snippets; treat apps/goals as multi-year, not per-season. Market value and wage not found -> null."
+    "notes": "DOB, position, homegrown status and contract extension through 2030 confirmed via Wikipedia/Columbus Crew club site. The 89 apps/66 starts/7 goals/2 assists/6162 minutes figure is explicitly a CAREER TOTAL through his first four MLS seasons (per source wording), not a single 2025/26 season stat line - entered here as the best available verified aggregate since a single-season breakdown was not found in snippets; treat apps/goals as multi-year, not per-season. Market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-02)."
   }
 }

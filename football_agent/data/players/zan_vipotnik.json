@@ -3,15 +3,17 @@
   "name": "Žan Vipotnik",
   "age": 24,
   "date_of_birth": "2002-03-18",
-  "nationality": ["SVN"],
+  "nationality": [
+    "SVN"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "both",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Swansea City",
   "current_club_league": "EFL Championship",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sl", "en"],
+    "languages": [
+      "sl",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +70,13 @@
   "sources": [
     "https://www.swanseacity.com/news/zan-vipotnik-scoops-awards-hat-trick-swansea-city-player-awards-evening",
     "https://www.swanseacity.com/news/swansea-city-complete-signing-zan-vipotnik",
-    "https://www.fotmob.com/en-GB/players/1249531/zan-vipotnik"
+    "https://www.fotmob.com/en-GB/players/1249531/zan-vipotnik",
+    "https://www.transfermarkt.co.uk/zan-vipotnik/profil/spieler/506942",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "DOB, Slovenia/Euro 2024 background, contract to 2028, and 2025/26 Championship Golden Boot (23 league goals, 25 in all competitions) are all confirmed via Swansea City's own club site and Fotmob. Height, market value, wage and estimated fee not found -> null. One of the strongest statistically-verified profiles in this batch."
+    "notes": "DOB, Slovenia/Euro 2024 background, contract to 2028, and 2025/26 Championship Golden Boot (23 league goals, 25 in all competitions) are all confirmed via Swansea City's own club site and Fotmob. Height, market value, wage and estimated fee not found -> null. One of the strongest statistically-verified profiles in this batch. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

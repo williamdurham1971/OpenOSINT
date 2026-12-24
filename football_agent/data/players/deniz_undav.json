@@ -11,8 +11,8 @@
   "secondary_positions": [
     "AM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 179,
   "current_club": "VfB Stuttgart",
   "current_club_league": "Bundesliga",
   "contract_until": 2029,
@@ -82,11 +82,13 @@
     "https://tribuna.com/en/news/2026-04-06-undav-demands-record-salary-to-extend-stuttgart-stay/",
     "https://theanalyst.com/players/503/deniz-undav",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_VfB_Stuttgart_season",
-    "https://footystats.org/players/germany/deniz-undav"
+    "https://footystats.org/players/germany/deniz-undav",
+    "https://www.transfermarkt.co.uk/deniz-undav/profil/spieler/339314",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Club after summer 2026: VfB Stuttgart - extended in June 2026 to 2029 with an automatic option to 2030 tied to 20-25 appearances in 2028/29 (Bulinews/GFFN). Reported terms: base c. EUR 5.5-6m gross per season plus EUR 2-4m signing bonus (sources disagree on exact figures) - gross, so wage_eur_m_net left null. 2025/26 Bundesliga: 29 apps, 25 starts, 2,249 min, 19 G, 6 A, 5 yellows (Opta Analyst/FootyStats snippets); a FotMob snippet giving 22 G / 13 A in 39 apps is all-competitions and NOT used. market_value_eur_m 22.0 = Transfermarkt as reported April 2026 (search snippet). estimated_fee_eur_m 40 = researcher's estimate for prising a just-extended 30-year-old top scorer from a club that made him its record earner; a January 2027 move is very unlikely. Note: the 'club-record offer' headline (Goal, June 2026) referred to Stuttgart's own contract offer, not a transfer bid. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. "
+    "notes": "Club after summer 2026: VfB Stuttgart - extended in June 2026 to 2029 with an automatic option to 2030 tied to 20-25 appearances in 2028/29 (Bulinews/GFFN). Reported terms: base c. EUR 5.5-6m gross per season plus EUR 2-4m signing bonus (sources disagree on exact figures) - gross, so wage_eur_m_net left null. 2025/26 Bundesliga: 29 apps, 25 starts, 2,249 min, 19 G, 6 A, 5 yellows (Opta Analyst/FootyStats snippets); a FotMob snippet giving 22 G / 13 A in 39 apps is all-competitions and NOT used. market_value_eur_m 22.0 = Transfermarkt as reported April 2026 (search snippet). estimated_fee_eur_m 40 = researcher's estimate for prising a just-extended 30-year-old top scorer from a club that made him its record earner; a January 2027 move is very unlikely. Note: the 'club-record offer' headline (Goal, June 2026) referred to Stuttgart's own contract offer, not a transfer bid. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use.  TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

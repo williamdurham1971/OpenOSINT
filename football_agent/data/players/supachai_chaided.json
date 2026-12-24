@@ -3,15 +3,17 @@
   "name": "Supachai Chaided",
   "age": 27,
   "date_of_birth": "1998-12-01",
-  "nationality": ["THA"],
+  "nationality": [
+    "THA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Buriram United",
   "current_club_league": "Thai League 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["th"],
+    "languages": [
+      "th"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Supachai_Chaided",
     "https://www.buriramunited.com/en/team/detail/18",
-    "https://www.espn.com/soccer/player/bio/_/id/260941/supachai-chaided"
+    "https://www.espn.com/soccer/player/bio/_/id/260941/supachai-chaided",
+    "https://www.transfermarkt.co.uk/supachai-chaided/profil/spieler/427021",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 1 Dec 1998 in Pattani, southern Thailand. Career totals for Buriram United since 2017 (per Wikipedia/club-site snippets): 227 appearances, 76 goals. Won the Thai League 1 Golden Boot in both the 2022/23 and 2023/24 seasons. Wears squad number 9. No specific 2025/26-season breakdown (apps/goals for that single season), contract length, or market value found in snippets -> null. Older than the assignment's 18-27 target band by a hair (27, within range) but included primarily for proven Thai League 1 goalscoring pedigree at a named target club (Buriram United)."
+    "notes": "Born 1 Dec 1998 in Pattani, southern Thailand. Career totals for Buriram United since 2017 (per Wikipedia/club-site snippets): 227 appearances, 76 goals. Won the Thai League 1 Golden Boot in both the 2022/23 and 2023/24 seasons. Wears squad number 9. No specific 2025/26-season breakdown (apps/goals for that single season), contract length, or market value found in snippets -> null. Older than the assignment's 18-27 target band by a hair (27, within range) but included primarily for proven Thai League 1 goalscoring pedigree at a named target club (Buriram United). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15)."
   }
 }

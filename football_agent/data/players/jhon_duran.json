@@ -3,15 +3,17 @@
   "name": "Jhon Durán",
   "age": 22,
   "date_of_birth": "2003-12-13",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 185,
   "current_club": "SL Benfica (on loan from Al-Nassr)",
   "current_club_league": "Primeira Liga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +72,13 @@
     "https://www.slbenfica.pt/en-us/agora/noticias/2026/07/20/futebol-benfica-jhon-duran-reforco-contratacao",
     "https://www.espn.com/soccer/story/_/id/49415835/jhon-duran-benfica-aston-villa-fenerbahce-chicago-fire-al-nassr",
     "https://www.espn.com/soccer/story/_/id/43624548/jhon-duran-completes-move-al-nassr-aston-villa",
-    "https://www.fotmob.com/players/1088066/jhon-duran"
+    "https://www.fotmob.com/players/1088066/jhon-duran",
+    "https://www.transfermarkt.co.uk/jhon-duran/profil/spieler/649317",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (13 Dec 2003) from Wikipedia/Soccerbase. Transferred from Aston Villa (a 2026/27 UCL league-phase club) to Al-Nassr for a reported ~GBP 64m in mid-2026, then loaned from Al-Nassr to Benfica for the 2026/27 season for an initial EUR 6.1m loan fee with a EUR 30m option to buy (entered as estimated_fee_eur_m). Current club is Benfica, which is NOT one of the 36 UCL 2026/27 league-phase clubs per the local data/clubs list, so he is in scope despite his Aston Villa origin. 2025/26 stats not confidently isolated to a single competition across his Al-Nassr spell in this search session -> left null; only his last full Aston Villa season (2024/25: 12 goals in 29 games) is verifiable and is noted in style_profile instead of stats_2025_26 to avoid mixing seasons. Contract length at Benfica (loan) and market value not found -> null."
+    "notes": "DOB (13 Dec 2003) from Wikipedia/Soccerbase. Transferred from Aston Villa (a 2026/27 UCL league-phase club) to Al-Nassr for a reported ~GBP 64m in mid-2026, then loaned from Al-Nassr to Benfica for the 2026/27 season for an initial EUR 6.1m loan fee with a EUR 30m option to buy (entered as estimated_fee_eur_m). Current club is Benfica, which is NOT one of the 36 UCL 2026/27 league-phase clubs per the local data/clubs list, so he is in scope despite his Aston Villa origin. 2025/26 stats not confidently isolated to a single competition across his Al-Nassr spell in this search session -> left null; only his last full Aston Villa season (2024/25: 12 goals in 29 games) is verifiable and is noted in style_profile instead of stats_2025_26 to avoid mixing seasons. Contract length at Benfica (loan) and market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

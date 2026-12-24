@@ -3,15 +3,17 @@
   "name": "Callum McCowatt",
   "age": 27,
   "date_of_birth": "1999-04-30",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "LW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "AGF",
   "current_club_league": "Danish Superliga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 5.0,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "da"],
+    "languages": [
+      "en",
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +70,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Callum_McCowatt",
     "https://www.friendsoffootballnz.com/2026/09/02/all-white-callum-mccowatt-in-5-million-transfer-to-danish-rivals/",
-    "https://www.nzfootball.co.nz/newsarticle/94978"
+    "https://www.nzfootball.co.nz/newsarticle/94978",
+    "https://www.transfermarkt.co.uk/callum-mccowatt/profil/spieler/400797",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Callum William McCowatt, born 30 Apr 1999 in Auckland. Career: FC Helsingor (Denmark, 2020-2023): 81 apps, 18 goals; Silkeborg (Denmark, 2023-2026): 91 apps, 23 goals; transferred to Danish Superliga rivals AGF in a reported ~EUR 5m deal announced 2 Sep 2026 on a four-year contract (-> contract_until 2030). 35 caps / 4 goals for the New Zealand national team. No 2025/26 (post-move AGF) statistics found in snippets -> null. A well-documented, currently in-progress big-money transfer within a European top flight, illustrating a mature New Zealand-export career arc rather than an early-career prospect."
+    "notes": "Full name Callum William McCowatt, born 30 Apr 1999 in Auckland. Career: FC Helsingor (Denmark, 2020-2023): 81 apps, 18 goals; Silkeborg (Denmark, 2023-2026): 91 apps, 23 goals; transferred to Danish Superliga rivals AGF in a reported ~EUR 5m deal announced 2 Sep 2026 on a four-year contract (-> contract_until 2030). 35 caps / 4 goals for the New Zealand national team. No 2025/26 (post-move AGF) statistics found in snippets -> null. A well-documented, currently in-progress big-money transfer within a European top flight, illustrating a mature New Zealand-export career arc rather than an early-career prospect. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-25)."
   }
 }

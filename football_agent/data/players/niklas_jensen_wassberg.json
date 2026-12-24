@@ -3,11 +3,15 @@
   "name": "Niklas Jensen Wassberg",
   "age": 22,
   "date_of_birth": "2004-06-12",
-  "nationality": ["NOR"],
+  "nationality": [
+    "NOR"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 181,
   "current_club": "SK Brann",
   "current_club_league": "Eliteserien",
   "contract_until": 2026,
@@ -42,7 +46,9 @@
       "returned from a long-term knee injury (1 Sept - 29 Nov 2025) in the 2025/26 campaign"
     ],
     "best_system": [],
-    "weak_in": ["coming off a roughly 3-month knee injury layoff in late 2025"]
+    "weak_in": [
+      "coming off a roughly 3-month knee injury layoff in late 2025"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -52,10 +58,16 @@
     "notes": "Returned to first-team action after a knee injury lasting from Sept to Nov 2025; no disciplinary record found."
   },
   "injury_history": [
-    {"type": "knee injury", "season": "2025/26", "days_out": 89}
+    {
+      "type": "knee injury",
+      "season": "2025/26",
+      "days_out": 89
+    }
   ],
   "off_pitch": {
-    "languages": ["no"],
+    "languages": [
+      "no"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +80,13 @@
     "https://www.fotmob.com/players/1233201/niklas-jensen-wassberg",
     "https://www.soccerway.com/player/wassberg-niklas-jensen/QoCTMiwA/",
     "https://www.premierleague.com/en/players/532069/niklas-jensen-wassberg/overview",
-    "https://www.fmscout.com/player/2000081469/niklas-jensen-wassberg.html"
+    "https://www.fmscout.com/player/2000081469/niklas-jensen-wassberg.html",
+    "https://www.transfermarkt.co.uk/niklas-jensen-wassberg/profil/spieler/892045",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, contract expiry (31 Dec 2026), market value (~EUR 0.935m per fotmob, range EUR 0.78-0.94m across sources), career totals (49 apps/6 goals/4 assists) and the Sept-Nov 2025 knee injury confirmed via fotmob/Soccerway. 2025/26 partial-season stats (614 min, 0g/1a, 1 yellow) from fotmob; full apps/starts not found -> null. No mainstream Wikipedia entry found."
+    "notes": "DOB, contract expiry (31 Dec 2026), market value (~EUR 0.935m per fotmob, range EUR 0.78-0.94m across sources), career totals (49 apps/6 goals/4 assists) and the Sept-Nov 2025 knee injury confirmed via fotmob/Soccerway. 2025/26 partial-season stats (614 min, 0g/1a, 1 yellow) from fotmob; full apps/starts not found -> null. No mainstream Wikipedia entry found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

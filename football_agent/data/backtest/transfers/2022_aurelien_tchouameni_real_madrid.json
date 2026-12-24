@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 35,
+    "starts": 33,
+    "minutes": 2931,
+    "goals": 3,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 60.0,
+    "market_value_date": "2022-05-30"
   },
   "destination_context": {
     "coach": "Carlo Ancelotti",
@@ -47,7 +49,7 @@
       "season": "2022/23",
       "league_apps": 33,
       "league_starts": 24,
-      "league_minutes": null,
+      "league_minutes": 2120,
       "goals": 0,
       "assists": 4
     },
@@ -60,11 +62,13 @@
   "sources": [
     "https://www.fbref.com/it/calciatori/4f255115/Aurelien-Tchouameni",
     "https://www.footballcritic.com/aurelien-tchouameni/career-stats/150821",
-    "https://en.wikipedia.org/wiki/Aur%C3%A9lien_Tchouam%C3%A9ni"
+    "https://en.wikipedia.org/wiki/Aur%C3%A9lien_Tchouam%C3%A9ni",
+    "https://www.transfermarkt.co.uk/aurelien-tchouameni/profil/spieler/413112",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Season-1 line from FBref snippet (33 apps / 24 starts / 0 G / 4 A); FootballCritic snippet shows a split that is ambiguous. Fee EUR 80m is widely reported base fee but was NOT confirmed in my search snippets (treat as reported). Pre-transfer Ligue 1 2021/22 stats not verified -> null. Casemiro replacement link is contextual (Casemiro left after Tchouameni arrived)."
+    "notes": "Season-1 line from FBref snippet (33 apps / 24 starts / 0 G / 4 A); FootballCritic snippet shows a split that is ambiguous. Fee EUR 80m is widely reported base fee but was NOT confirmed in my search snippets (treat as reported). Pre-transfer Ligue 1 2021/22 stats not verified -> null. Casemiro replacement link is contextual (Casemiro left after Tchouameni arrived). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

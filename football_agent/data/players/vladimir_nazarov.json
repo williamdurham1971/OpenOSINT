@@ -3,15 +3,17 @@
   "name": "Vladimir Nazarov",
   "age": 23,
   "date_of_birth": "2002-06-08",
-  "nationality": ["UZB"],
+  "nationality": [
+    "UZB"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Pakhtakor Tashkent",
   "current_club_league": "Uzbekistan Super League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.4,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["uz"],
+    "languages": [
+      "uz"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   },
   "sources": [
     "https://www.sofascore.com/football/player/vladimir-nazarov/1156419",
-    "https://www.ysscores.com/en/player/1543221/Vladimir-Nazarov"
+    "https://www.ysscores.com/en/player/1543221/Vladimir-Nazarov",
+    "https://www.transfermarkt.co.uk/vladimir-nazarov/profil/spieler/888630",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 8 Jun 2002, goalkeeper for Pakhtakor Tashkent, prior spell at FK Neftchi Fargona, represented Uzbekistan internationally per Sofascore/YSScores snippets. An earlier general Pakhtakor-squad search snippet separately rated a 'Vladimir Nazarov' among the club's top performers (rating 7.00) alongside listing him as one of the club's three goalkeepers (with Nikita Shevchenko and Sanjar Kuvvatov) -- consistent with this profile. No Wikipedia page found; no 2025/26 detailed statistics, contract length, market value, height or foot data found -> null."
+    "notes": "Born 8 Jun 2002, goalkeeper for Pakhtakor Tashkent, prior spell at FK Neftchi Fargona, represented Uzbekistan internationally per Sofascore/YSScores snippets. An earlier general Pakhtakor-squad search snippet separately rated a 'Vladimir Nazarov' among the club's top performers (rating 7.00) alongside listing him as one of the club's three goalkeepers (with Nikita Shevchenko and Sanjar Kuvvatov) -- consistent with this profile. No Wikipedia page found; no 2025/26 detailed statistics, contract length, market value, height or foot data found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-13)."
   }
 }

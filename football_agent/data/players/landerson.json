@@ -3,15 +3,19 @@
   "name": "Landerson",
   "age": 19,
   "date_of_birth": "2006-12-12",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["RW"],
+  "secondary_positions": [
+    "RW"
+  ],
   "preferred_foot": "right",
   "height_cm": 167,
   "current_club": "Moreirense FC",
   "current_club_league": "Liga Portugal",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,9 +23,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": 19,
-    "starts": null,
-    "minutes": null,
+    "apps": 29,
+    "starts": 13,
+    "minutes": 1289,
     "goals": 0,
     "assists": 2,
     "xg": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://www.espn.com/soccer/player/_/id/359433/landerson",
     "https://www.sofascore.com/football/player/landerson/1471229",
-    "https://tribuna.com/en/persons/landerson-costa-araujo/"
+    "https://tribuna.com/en/persons/landerson-costa-araujo/",
+    "https://www.transfermarkt.co.uk/landerson/profil/spieler/1219689",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 12 December 2006 in Maranguape, Brazil; right-footed forward, 167cm/59kg, moved from Fortaleza EC (Brazil, one of the assignment's target Brasileirao clubs) to Moreirense in August 2025 - a genuine cross-continental move linking two of this assignment's target clubs. 2025/26 Liga Portugal: 19 apps, 0 goals, 2 assists (per Soccerway/season summary snippet); early 2026/27 form is quieter (0G/0A in limited minutes per Fotmob) but that partial-season figure was not entered as the headline stat to avoid conflating seasons. Market value, contract length not found -> null."
+    "notes": "Born 12 December 2006 in Maranguape, Brazil; right-footed forward, 167cm/59kg, moved from Fortaleza EC (Brazil, one of the assignment's target Brasileirao clubs) to Moreirense in August 2025 - a genuine cross-continental move linking two of this assignment's target clubs. 2025/26 Liga Portugal: 19 apps, 0 goals, 2 assists (per Soccerway/season summary snippet); early 2026/27 form is quieter (0G/0A in limited minutes per Fotmob) but that partial-season figure was not entered as the headline stat to avoid conflating seasons. Market value, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"apps\": 19}. Filled market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

@@ -3,15 +3,18 @@
   "name": "Andrei Chirilă",
   "age": 18,
   "date_of_birth": "2008-08-15",
-  "nationality": ["USA", "ROU"],
+  "nationality": [
+    "USA",
+    "ROU"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 191,
   "current_club": "FC Cincinnati",
   "current_club_league": "MLS",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -43,7 +46,9 @@
       "younger brother of FC Cincinnati forward Stefan Chirila"
     ],
     "best_system": [],
-    "weak_in": ["extremely young/early career sample - only 8 senior apps so far"]
+    "weak_in": [
+      "extremely young/early career sample - only 8 senior apps so far"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -54,7 +59,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "ro"],
+    "languages": [
+      "en",
+      "ro"
+    ],
     "family_situation": "Younger brother of FC Cincinnati forward Ștefan Chirilă.",
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +75,13 @@
     "https://en.wikipedia.org/wiki/Andrei_Chiril%C4%83",
     "https://www.mlssoccer.com/news/fc-cincinnati-sign-homegrown-defender-andrei-chirila",
     "https://www.fccincinnati.com/news/andrei-chirila-is-looking-to-remove-his-age-from-the-equation-and-help-fc-cincinnati-by-proving-himself-on-merit",
-    "https://www.mlsnextpro.com/news/on-the-rise-andrei-chirila-shines-in-the-clutch-for-fc-cincinnati"
+    "https://www.mlsnextpro.com/news/on-the-rise-andrei-chirila-shines-in-the-clutch-for-fc-cincinnati",
+    "https://www.transfermarkt.co.uk/andrei-chirila/profil/spieler/1073380",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, dual nationality, homegrown signing (2 April 2026), and family connection to brother Stefan Chirila confirmed via Wikipedia/MLSSoccer.com/FC Cincinnati site. Contract through 2028-29 with option to 2029-30 -> contract_until entered as 2029. Stats (8 apps, 1 goal senior; 36 apps, 2 goals for FCC2) from Wikipedia; minutes/assists not found -> null. Market value not found -> null."
+    "notes": "DOB, height, dual nationality, homegrown signing (2 April 2026), and family connection to brother Stefan Chirila confirmed via Wikipedia/MLSSoccer.com/FC Cincinnati site. Contract through 2028-29 with option to 2029-30 -> contract_until entered as 2029. Stats (8 apps, 1 goal senior; 36 apps, 2 goals for FCC2) from Wikipedia; minutes/assists not found -> null. Market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-02)."
   }
 }

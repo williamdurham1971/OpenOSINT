@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 2.0,
+    "market_value_date": "2020-12-26"
   },
   "destination_context": {
     "coach": "Vítor Pereira",
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 31,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 31,
+      "league_minutes": 2674,
       "goals": 1,
-      "assists": null
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://en.wikipedia.org/wiki/Kim_Min-jae_(footballer)",
     "https://fbref.com/en/players/e0f8151c/Kim-Min-jae",
     "https://www.turkiyegazetesi.com.tr/spor/799749.aspx",
-    "https://sscnapoli.it/en/il-napoli-ufficializza-lacquisto-di-kim-minjae"
+    "https://sscnapoli.it/en/il-napoli-ufficializza-lacquisto-di-kim-minjae",
+    "https://www.transfermarkt.co.uk/min-jae-kim/profil/spieler/503482",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR3m (Wikipedia). Pre: only 2 CSL apps in 2021 before leaving (FBref); 2020 season not retrieved. Season-1 31 apps/1 goal (FBref, LiveSoccerTV, Turkish press). Exit fee to Napoli not verified in this pass -> null; coach Pereira general record. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR3m (Wikipedia). Pre: only 2 CSL apps in 2021 before leaving (FBref); 2020 season not retrieved. Season-1 31 apps/1 goal (FBref, LiveSoccerTV, Turkish press). Exit fee to Napoli not verified in this pass -> null; coach Pereira general record. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

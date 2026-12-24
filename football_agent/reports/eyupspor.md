@@ -67,25 +67,24 @@ Profile: experienced organiser, cheap/loan
 Why: GD -27 after 11 games indicates a collapsing defence.  
 Budget: €1m · wage ceiling €n/am net
 
-- **Sean Zawadzki** — 74.2/100 (good match, confidence medium)
-  - Sean Zawadzki → Eyüpspor at CB: good match (74.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Umidjan Yusup** — 73.8/100 (good match, confidence medium)
+  - Umidjan Yusup → Eyüpspor at CB: good match (73.8/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (48).
 - **Jack Milne** — 73.5/100 (good match, confidence medium)
   - Jack Milne → Eyüpspor at CB: good match (73.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Chidozie Awaziem** — 72.9/100 (good match, confidence medium)
-  - Chidozie Awaziem → Eyüpspor at CB: good match (72.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Jonathan Khemdee** — 73.4/100 (good match, confidence medium)
+  - Jonathan Khemdee → Eyüpspor at CB: good match (73.4/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### ST — high priority
 Profile: proven goalscorer on loan/free  
 Why: Only one win in 14; Umut Bozok reportedly left for Başakşehir.  
 Budget: €1.5m · wage ceiling €n/am net
 
-- **Vinni Triboulet** — 73.8/100 (good match, confidence medium)
-  - Vinni Triboulet → Eyüpspor at ST: good match (73.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Kelechi Iheanacho** — 73.6/100 (good match, confidence medium)
-  - Kelechi Iheanacho → Eyüpspor at ST: good match (73.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Zsombor Gruber** — 73.2/100 (good match, confidence medium)
-  - Zsombor Gruber → Eyüpspor at ST: good match (73.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Simon Becher** — 75.0/100 (good match, confidence medium)
+  - Simon Becher → Eyüpspor at ST: good match (75.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Zhang Yuning** — 74.9/100 (good match, confidence medium)
+  - Zhang Yuning → Eyüpspor at ST: good match (74.9/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Mahir Emreli** — 74.1/100 (good match, confidence medium)
+  - Mahir Emreli → Eyüpspor at ST: good match (74.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### GK — medium priority
 Profile: experienced keeper  
@@ -95,11 +94,10 @@ Budget: €0.5m · wage ceiling €n/am net
 - **Hamza Alaa** — 70.4/100 (good match, confidence medium)
   - Hamza Alaa → Eyüpspor at GK: good match (70.4/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
   - ⚠ Current club publicly not selling.
-- **Yehvann Diouf** — 68.7/100 (good match, confidence medium)
-  - Yehvann Diouf → Eyüpspor at GK: good match (68.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
 - **Stanley Nwabali** — 68.6/100 (good match, confidence medium)
   - Stanley Nwabali → Eyüpspor at GK: good match (68.6/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Amas Obasogie** — 68.2/100 (good match, confidence medium)
+  - Amas Obasogie → Eyüpspor at GK: good match (68.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ## Sources
 

@@ -3,15 +3,17 @@
   "name": "Ronaldo Dejesús",
   "age": 25,
   "date_of_birth": "2001-04-21",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 192,
   "current_club": "CA Lanús",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.3,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": "Publicly reported that his parents required him to continue a sports-science course as a condition of leaving home to join Cerro Porteño's academy at 16.",
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://www.versus.com.py/hoy/2025/02/21/una-muralla-el-impresionante-registro-defensivo-de-ronaldo-dejesus/",
     "https://onefootball.com/es/noticias/dejo-cerro-porteno-hace-dos-meses-y-ya-es-convocado-a-la-albirroja-40840418",
     "https://d10.ultimahora.com/cerro-porteno-renueva-con-dejesus",
-    "https://www.ceroacero.es/jugador/ronaldo-de-jesus/1173616"
+    "https://www.ceroacero.es/jugador/ronaldo-de-jesus/1173616",
+    "https://www.transfermarkt.co.uk/ronaldo-dejesus/profil/spieler/847074",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Wikipedia (citing Paraguayan press), Versus.com.py, OneFootball, D10/Ultima Hora and ceroacero.es. Born 21 Apr 2001 in San Patricio, Misiones. Left Cerro Porteño for CA Lanús (Argentina) and was called up to the Paraguay senior squad within ~2 months of the move (OneFootball headline: 'Dejó Cerro Porteño hace dos meses y ya es convocado a la Albirroja'). Won 2025 Copa Sudamericana with Lanús. Entered under current_club = Lanús per assignment guidance covering 'any other Primera División club not yet well covered'; his Cerro Porteño/Paraguay background is also documented. Current-season apps/minutes/goals, height, preferred foot, contract and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via Wikipedia (citing Paraguayan press), Versus.com.py, OneFootball, D10/Ultima Hora and ceroacero.es. Born 21 Apr 2001 in San Patricio, Misiones. Left Cerro Porteño for CA Lanús (Argentina) and was called up to the Paraguay senior squad within ~2 months of the move (OneFootball headline: 'Dejó Cerro Porteño hace dos meses y ya es convocado a la Albirroja'). Won 2025 Copa Sudamericana with Lanús. Entered under current_club = Lanús per assignment guidance covering 'any other Primera División club not yet well covered'; his Cerro Porteño/Paraguay background is also documented. Current-season apps/minutes/goals, height, preferred foot, contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-22)."
   }
 }

@@ -79,35 +79,36 @@ Budget: €3m · wage ceiling €n/am net
 
 - **Nicolás López** — 76.8/100 (good match, confidence medium)
   - Nicolás López → Göztepe at ST: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 72.4/100 (good match, confidence medium)
-  - Leandro Godoy → Göztepe at ST: good match (72.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Khanyisa Mayo** — 70.7/100 (good match, confidence medium)
-  - Khanyisa Mayo → Göztepe at ST: good match (70.7/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
+- **Umut Bozok** — 75.1/100 (good match, confidence medium)
+  - Umut Bozok → Göztepe at ST: good match (75.1/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
+- **Ante Budimir** — 73.7/100 (good match, confidence medium)
+  - Ante Budimir → Göztepe at ST: good match (73.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### CM — medium priority
 Profile: box-to-box replacement  
 Why: Anthony Dennis reported sold to Al Jazira.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Serginho** — 78.7/100 (strong match, confidence medium)
-  - Serginho → Göztepe at CM: strong match (78.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Anastasios Bakasetas** — 71.7/100 (good match, confidence medium)
-  - Anastasios Bakasetas → Göztepe at CM: good match (71.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Naby Keïta** — 71.1/100 (good match, confidence medium)
-  - Naby Keïta → Göztepe at CM: good match (71.1/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Serginho** — 80.6/100 (strong match, confidence medium)
+  - Serginho → Göztepe at CM: strong match (80.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **László Bénes** — 78.4/100 (strong match, confidence medium)
+  - László Bénes → Göztepe at CM: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Denis Genreau** — 74.5/100 (good match, confidence medium)
+  - Denis Genreau → Göztepe at CM: good match (74.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: back-up keeper  
 Why: Gugeshashvili reported heading for exit (Sep 2026).  
 Budget: €0.5m · wage ceiling €n/am net
 
+- **Amas Obasogie** — 64.3/100 (possible, confidence medium)
+  - Amas Obasogie → Göztepe at GK: possible (64.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Kauê** — 63.8/100 (possible, confidence medium)
   - Kauê → Göztepe at GK: possible (63.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 - **Hamza Alaa** — 63.5/100 (possible, confidence medium)
   - Hamza Alaa → Göztepe at GK: possible (63.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
   - ⚠ Current club publicly not selling.
-- **Stanley Nwabali** — 63.2/100 (possible, confidence medium)
-  - Stanley Nwabali → Göztepe at GK: possible (63.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

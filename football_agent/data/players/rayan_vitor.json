@@ -3,15 +3,19 @@
   "name": "Rayan Vitor",
   "age": 20,
   "date_of_birth": "2006-08-03",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "RW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 187,
   "current_club": "AFC Bournemouth",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2031,
+  "market_value_eur_m": 60.0,
   "estimated_fee_eur_m": 20,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["right winger/forward, full name Rayan Vitor Simplicio Rocha", "Vasco da Gama academy product (74 apps, 19 goals, 2023-2026)", "was tracked by Arsenal, Liverpool, Aston Villa and Barcelona before signing for Bournemouth", "reported EUR ~20m fee from Vasco da Gama"],
+    "tags": [
+      "right winger/forward, full name Rayan Vitor Simplicio Rocha",
+      "Vasco da Gama academy product (74 apps, 19 goals, 2023-2026)",
+      "was tracked by Arsenal, Liverpool, Aston Villa and Barcelona before signing for Bournemouth",
+      "reported EUR ~20m fee from Vasco da Gama"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Rayan_(footballer,_born_2006)",
     "https://www.sofascore.com/football/player/rayan/1464966",
-    "https://www.goal.com/en-us/lists/rayan-vitor-brazil-teenage-sensation-transfer-radars-barcelona-arsenal-liverpool/bltd56d54421ef22bd1"
+    "https://www.goal.com/en-us/lists/rayan-vitor-brazil-teenage-sensation-transfer-radars-barcelona-arsenal-liverpool/bltd56d54421ef22bd1",
+    "https://www.transfermarkt.co.uk/rayan/profil/spieler/1012564",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Rayan Vitor Simplicio Rocha, DOB 3 Aug 2006, per Wikipedia. Came through Vasco da Gama's academy (74 apps, 19 goals, 2023-2026), attracting reported interest from Arsenal, Liverpool, Aston Villa and Barcelona before completing a move to AFC Bournemouth (Premier League) in 2026 for a fee estimated around EUR 20m (approximate, based on an earlier reported valuation of GBP/EUR ~20m for the player - exact final fee not independently confirmed). 2026 form at Bournemouth: 19 apps, 5 goals; assists/minutes not found, left null."
+    "notes": "Full name Rayan Vitor Simplicio Rocha, DOB 3 Aug 2006, per Wikipedia. Came through Vasco da Gama's academy (74 apps, 19 goals, 2023-2026), attracting reported interest from Arsenal, Liverpool, Aston Villa and Barcelona before completing a move to AFC Bournemouth (Premier League) in 2026 for a fee estimated around EUR 20m (approximate, based on an earlier reported valuation of GBP/EUR ~20m for the player - exact final fee not independently confirmed). 2026 form at Bournemouth: 19 apps, 5 goals; assists/minutes not found, left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

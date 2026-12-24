@@ -25,11 +25,11 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 24,
+    "starts": 23,
+    "minutes": 1912,
+    "goals": 1,
+    "assists": 3,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -37,7 +37,9 @@
       "ball-playing",
       "aggressive"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 32.0,
+    "market_value_date": "2022-06-08"
   },
   "destination_context": {
     "coach": "Erik ten Hag",
@@ -50,11 +52,11 @@
   "outcome": {
     "season1": {
       "season": "2022/23",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 27,
+      "league_starts": 24,
+      "league_minutes": 2117,
+      "goals": 1,
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -65,11 +67,13 @@
   "sources": [
     "https://www.skysports.com/football/news/11095/12857379/lisandro-martinez-manchester-united-defender-to-miss-rest-of-season-with-fractured-foot",
     "https://www.cbssports.com/soccer/news/lisandro-martinez-injury-manchester-united-defender-s-season-is-over-now-manager-erik-ten-hag-must-adjust",
-    "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez"
+    "https://en.wikipedia.org/wiki/Lisandro_Mart%C3%ADnez",
+    "https://www.transfermarkt.co.uk/lisandro-martinez/profil/spieler/480762",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Season-1 PL-only totals not verified (45 apps all comps only) -> null. Pre-transfer Eredivisie stats not researched. Fee ~EUR 57m reported, not verified in search. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 PL-only totals not verified (45 apps all comps only) -> null. Pre-transfer Eredivisie stats not researched. Fee ~EUR 57m reported, not verified in search. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

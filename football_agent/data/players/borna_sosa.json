@@ -3,15 +3,17 @@
   "name": "Borna Sosa",
   "age": 28,
   "date_of_birth": "1998-01-21",
-  "nationality": ["CRO"],
+  "nationality": [
+    "CRO"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 187,
   "current_club": "1. FC Köln (on loan from Crystal Palace)",
   "current_club_league": "Bundesliga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["academy product of Dinamo Zagreb (3 Croatian league titles, 2 Croatian Cups there)", "moved through VfB Stuttgart before Premier League spell at Crystal Palace", "currently out on loan at 1. FC Koln"],
+    "tags": [
+      "academy product of Dinamo Zagreb (3 Croatian league titles, 2 Croatian Cups there)",
+      "moved through VfB Stuttgart before Premier League spell at Crystal Palace",
+      "currently out on loan at 1. FC Koln"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["hr", "de"],
+    "languages": [
+      "hr",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +68,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Borna_Sosa",
-    "https://www.fotmob.com/es/players/622091/borna-sosa"
+    "https://www.fotmob.com/es/players/622091/borna-sosa",
+    "https://www.transfermarkt.co.uk/borna-sosa/profil/spieler/293194",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Added to address LB under-representation via a Bundesliga loan club (1. FC Koln). Contracted to Crystal Palace (Premier League, not one of the 36 UCL pilot clubs) but out on loan at Koln for 2026/27, which is the profile targeted here (current_club_league set to Bundesliga to match the loan spell). DOB per Wikipedia/celebrity-birthday aggregator (cross-checked). 2025/26 statline, height, contract terms, wages not found in reliable snippets -> null. Flag for re-verification once Koln appearance data is available; some lower-quality aggregator sources (ifann.net, iconpolls.com) appeared in search results and were NOT used as sources here."
+    "notes": "Added to address LB under-representation via a Bundesliga loan club (1. FC Koln). Contracted to Crystal Palace (Premier League, not one of the 36 UCL pilot clubs) but out on loan at Koln for 2026/27, which is the profile targeted here (current_club_league set to Bundesliga to match the loan spell). DOB per Wikipedia/celebrity-birthday aggregator (cross-checked). 2025/26 statline, height, contract terms, wages not found in reliable snippets -> null. Flag for re-verification once Koln appearance data is available; some lower-quality aggregator sources (ifann.net, iconpolls.com) appeared in search results and were NOT used as sources here. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

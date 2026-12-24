@@ -8,8 +8,8 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 180,
   "current_club": "RS Berkane",
   "current_club_league": "Botola Pro",
   "contract_until": 2027,
@@ -61,11 +61,13 @@
   },
   "sources": [
     "https://fmtransferupdate.com/players/2000077646-oussama-lamlioui",
-    "https://www.flashscore.com/player/lamlioui-oussama/8vy7jNHg/transfers"
+    "https://www.flashscore.com/player/lamlioui-oussama/8vy7jNHg/transfers",
+    "https://www.transfermarkt.co.uk/oussama-lamlioui/profil/spieler/732950",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 2 Jan 1996. Contracted to RS Berkane until 30 June 2027. Market value EUR881k. 2025/26 Botola Pro goals: 5 (career total across competitions: 43 goals)."
+    "notes": "DOB 2 Jan 1996. Contracted to RS Berkane until 30 June 2027. Market value EUR881k. 2025/26 Botola Pro goals: 5 (career total across competitions: 43 goals). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

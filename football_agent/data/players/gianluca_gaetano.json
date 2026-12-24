@@ -3,11 +3,15 @@
   "name": "Gianluca Gaetano",
   "age": 25,
   "date_of_birth": "2000-05-05",
-  "nationality": ["ITA"],
+  "nationality": [
+    "ITA"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "Cagliari",
   "current_club_league": "Serie A",
   "contract_until": 2029,
@@ -19,11 +23,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 26,
-    "starts": null,
-    "minutes": null,
+    "apps": 33,
+    "starts": 21,
+    "minutes": 1911,
     "goals": 2,
-    "assists": null,
+    "assists": 4,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["attacking midfielder", "Napoli academy graduate, permanent move to Cagliari (EUR 6.2m) in 2025", "long contract signed to 2029"],
+    "tags": [
+      "attacking midfielder",
+      "Napoli academy graduate, permanent move to Cagliari (EUR 6.2m) in 2025",
+      "long contract signed to 2029"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it"],
+    "languages": [
+      "it"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +66,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Gianluca_Gaetano",
-    "https://www.footballtransfers.com/en/players/gianluca-gaetano"
+    "https://www.footballtransfers.com/en/players/gianluca-gaetano",
+    "https://www.transfermarkt.co.uk/gianluca-gaetano/profil/spieler/358008",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Permanent transfer from Napoli (banned UCL club, not current club) to Cagliari confirmed for EUR 6.2m in 2025; long contract to 2029 reduces near-term sale likelihood but he remains a plausible target given Cagliari's typical selling-club profile. Assists not found in this search."
+    "notes": "Permanent transfer from Napoli (banned UCL club, not current club) to Cagliari confirmed for EUR 6.2m in 2025; long contract to 2029 reduces near-term sale likelihood but he remains a plausible target given Cagliari's typical selling-club profile. Assists not found in this search. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 26}. Filled preferred_foot, height_cm."
   }
 }

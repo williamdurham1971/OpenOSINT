@@ -3,11 +3,14 @@
   "name": "Livan Burcu",
   "age": 21,
   "date_of_birth": "2004-09-28",
-  "nationality": ["TUR", "GER"],
+  "nationality": [
+    "TUR",
+    "GER"
+  ],
   "position": "AM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "1. FC Union Berlin",
   "current_club_league": "Bundesliga",
   "contract_until": null,
@@ -19,11 +22,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 8,
-    "starts": 2,
-    "minutes": 515,
+    "apps": 18,
+    "starts": 6,
+    "minutes": 645,
     "goals": 1,
-    "assists": 0,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -53,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de", "tr"],
+    "languages": [
+      "de",
+      "tr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://www.getfootballnewsgermany.com/2026/livan-burcu-bundesliga/",
     "https://www.bundesliga.com/en/player/livan-burcu",
     "https://www.fotmob.com/es/players/1520506",
-    "https://www.soccerbase.com/players/player.sd?player_id=181371"
+    "https://www.soccerbase.com/players/player.sd?player_id=181371",
+    "https://www.transfermarkt.co.uk/livan-burcu/profil/spieler/519872",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, dual nationality, market value (EUR 2.7m) and 2025/26 Bundesliga stats (8 apps, 2 starts, 515 min, 1 goal, 0 assists) from FotMob/Bundesliga.com/Get Football News Germany snippets. Contract-until date, wage, height and foot not found -> null."
+    "notes": "DOB, dual nationality, market value (EUR 2.7m) and 2025/26 Bundesliga stats (8 apps, 2 starts, 515 min, 1 goal, 0 assists) from FotMob/Bundesliga.com/Get Football News Germany snippets. Contract-until date, wage, height and foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 8, \"starts\": 2, \"minutes\": 515, \"assists\": 0}. Filled preferred_foot, height_cm."
   }
 }

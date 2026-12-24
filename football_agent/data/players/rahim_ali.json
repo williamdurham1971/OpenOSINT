@@ -3,10 +3,12 @@
   "name": "Rahim Ali",
   "age": 26,
   "date_of_birth": "2000-04-21",
-  "nationality": ["IND"],
+  "nationality": [
+    "IND"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 179,
   "current_club": "Odisha FC",
   "current_club_league": "Indian Super League",
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Indian striker", "joined Odisha FC from Chennaiyin FC at start of 2024/25 season", "became Odisha's designated lead domestic striker for 2025/26 after the club let go of foreign attackers Diego Mauricio, Roy Krishna and Dorielton"],
+    "tags": [
+      "Indian striker",
+      "joined Odisha FC from Chennaiyin FC at start of 2024/25 season",
+      "became Odisha's designated lead domestic striker for 2025/26 after the club let go of foreign attackers Diego Mauricio, Roy Krishna and Dorielton"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "bn"],
+    "languages": [
+      "en",
+      "bn"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Rahim_Ali",
     "https://www.espn.com/soccer/player/_/id/266618/rahim-ali",
     "https://khelnow.com/football/indian-football-isl-2025-26-odisha-fc-predicted-xi-202602",
-    "https://www.indiasportshub.com/articles/odisha-fc-enter-a-reset-phase-ahead-of-2025-26-as-squad-overhaul-signals-strategic-shift"
+    "https://www.indiasportshub.com/articles/odisha-fc-enter-a-reset-phase-ahead-of-2025-26-as-squad-overhaul-signals-strategic-shift",
+    "https://www.transfermarkt.co.uk/rahim-ali/profil/spieler/543344",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26 season goal/assist/apps stats were not found in available search snippets -> all null. Role as Odisha's lead striker for 2025/26 following departures of foreign attackers is well sourced from squad-preview articles. Contract, market value, wage unknown -> null."
+    "notes": "2025/26 season goal/assist/apps stats were not found in available search snippets -> all null. Role as Odisha's lead striker for 2025/26 following departures of foreign attackers is well sourced from squad-preview articles. Contract, market value, wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

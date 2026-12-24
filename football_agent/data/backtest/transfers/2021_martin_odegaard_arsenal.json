@@ -33,7 +33,9 @@
       "playmaker",
       "press-leader"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 40.0,
+    "market_value_date": "2021-06-08"
   },
   "destination_context": {
     "coach": "Mikel Arteta",
@@ -46,11 +48,11 @@
   "outcome": {
     "season1": {
       "season": "2021/22",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 36,
+      "league_starts": 32,
+      "league_minutes": 2793,
+      "goals": 7,
+      "assists": 4
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -62,11 +64,13 @@
     "https://www.skysports.com/football/news/11095/12384814/martin-odegaard-arsenal-sign-attacking-midfielder-from-real-madrid-on-permanent-transfer",
     "https://www.euronews.com/2021/08/20/uk-soccer-england-ars-odegaard",
     "https://www.irishtimes.com/sport/soccer/english-soccer/arsenal-complete-signing-for-martin-degaard-1.4651728",
-    "https://www.soccerway.com/player/odegaard-martin/ID32TGhp/"
+    "https://www.soccerway.com/player/odegaard-martin/ID32TGhp/",
+    "https://www.transfermarkt.co.uk/martin-odegaard/profil/spieler/316264",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee conflicting: GBP 30m + up to 6m add-ons; EUR ~35m (Euronews) vs EUR 40m (Irish Times). Season-1 league stats not verified with labelled columns (Soccerway row 36/7/4 unlabelled) -> null. Pre-transfer 20 apps/2 goals is the 2020/21 loan, competition scope unclear. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee conflicting: GBP 30m + up to 6m add-ons; EUR ~35m (Euronews) vs EUR 40m (Irish Times). Season-1 league stats not verified with labelled columns (Soccerway row 36/7/4 unlabelled) -> null. Pre-transfer 20 apps/2 goals is the 2020/21 loan, competition scope unclear. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

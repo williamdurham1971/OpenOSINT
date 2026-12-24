@@ -3,11 +3,14 @@
   "name": "Filip Nguyen",
   "age": 34,
   "date_of_birth": "1992-09-14",
-  "nationality": ["VIE", "CZE"],
+  "nationality": [
+    "VIE",
+    "CZE"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 192,
   "current_club": "Cong An Ha Noi",
   "current_club_league": "V.League 1",
   "contract_until": 2026,
@@ -53,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["cs", "vi"],
+    "languages": [
+      "cs",
+      "vi"
+    ],
     "family_situation": "Born in the Czech Republic to a Czech mother and Vietnamese father.",
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://www.espn.com/soccer/player/_/id/306652/filip-nguyen",
     "https://e.vnexpress.net/news/sports/football/czech-vietnamese-goalkeeper-filip-nguyen-buys-first-car-after-2-years-in-vietnam-4855549.html",
-    "https://www.vietnam.vn/en/thu-mon-filip-nguyen-co-quoc-tich-viet-nam-san-sang-nhan-nhiem-vu-tai-doi-tuyen-quoc-gia/"
+    "https://www.vietnam.vn/en/thu-mon-filip-nguyen-co-quoc-tich-viet-nam-san-sang-nhan-nhiem-vu-tai-doi-tuyen-quoc-gia/",
+    "https://www.transfermarkt.co.uk/filip-nguyen/profil/spieler/202914",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 14 Sep 1992 in Czech Republic to a Czech mother and Vietnamese father; career started at Sparta Prague, later Slovan Liberec and Slovacko (Czech Goalkeeper of the Year 2018/19); joined Cong An Ha Noi (then Hanoi Police Club) June 2023 as a free transfer on a 3-year deal (-> contract_until approx 2026, may since have been renewed, not confirmed); helped CAHN win the 2023 V-League; obtained Vietnamese nationality and debuted for the Vietnam national team at the 2024 AFC Asian Cup. No 2025/26 club statistics found in snippets -> null. A vietnam.vn snippet referenced transfer-rumor coverage about him without resolving details -> not included as fact."
+    "notes": "Born 14 Sep 1992 in Czech Republic to a Czech mother and Vietnamese father; career started at Sparta Prague, later Slovan Liberec and Slovacko (Czech Goalkeeper of the Year 2018/19); joined Cong An Ha Noi (then Hanoi Police Club) June 2023 as a free transfer on a 3-year deal (-> contract_until approx 2026, may since have been renewed, not confirmed); helped CAHN win the 2023 V-League; obtained Vietnamese nationality and debuted for the Vietnam national team at the 2024 AFC Asian Cup. No 2025/26 club statistics found in snippets -> null. A vietnam.vn snippet referenced transfer-rumor coverage about him without resolving details -> not included as fact. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

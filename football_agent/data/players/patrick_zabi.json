@@ -3,11 +3,15 @@
   "name": "Patrick Zabi",
   "age": 19,
   "date_of_birth": "2006-09-24",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 191,
   "current_club": "Paris FC",
   "current_club_league": "Ligue 1",
   "contract_until": null,
@@ -65,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Patrick_Zabi",
     "https://tribuna.com/amp/en/news/2026-02-03-paris-fc-complete-signing-of-ivorian-midfielder-patrick-zabi/",
     "https://www.fotmob.com/players/1709839/patrick-zabi",
-    "https://us.soccerway.com/player/zabi/88Av7t3m/"
+    "https://us.soccerway.com/player/zabi/88Av7t3m/",
+    "https://www.transfermarkt.co.uk/patrick-zabi/profil/spieler/1363293",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Signed with Reims (7 Jan 2025), then agreed to join Paris FC for a reported EUR 25m fee announced 5 Feb 2026 with the move completing 1 July 2026 (so effectively a pre-agreed transfer, not a January 2026 move). 2025/26 Ligue 2 season at Reims: 28 apps, 1 goal, 4 assists per Wikipedia (a slightly different split of '21 apps/2 goals/3 assists' also appears in one search snippet as a mid-season checkpoint -- the 28/1/4 full-season figure from Wikipedia is used as the more complete source). Early 2026/27 Ligue 1 for Paris FC: 2 apps, 0 goals, 1 assist. DOB from Wikipedia. Height, foot, wages, market value not found -> null. Paris FC is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Signed with Reims (7 Jan 2025), then agreed to join Paris FC for a reported EUR 25m fee announced 5 Feb 2026 with the move completing 1 July 2026 (so effectively a pre-agreed transfer, not a January 2026 move). 2025/26 Ligue 2 season at Reims: 28 apps, 1 goal, 4 assists per Wikipedia (a slightly different split of '21 apps/2 goals/3 assists' also appears in one search snippet as a mid-season checkpoint -- the 28/1/4 full-season figure from Wikipedia is used as the more complete source). Early 2026/27 Ligue 1 for Paris FC: 2 apps, 0 goals, 1 assist. DOB from Wikipedia. Height, foot, wages, market value not found -> null. Paris FC is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

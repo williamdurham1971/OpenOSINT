@@ -77,24 +77,24 @@ Profile: ball-carrying central/attacking midfielder 20-25
 Why: Johan Manzambi sold to Aston Villa (~EUR 59.5m); no direct replacement identified in sources.  
 Budget: €15m · wage ceiling €n/am net
 
-- **Toni Fruk** — 81.4/100 (strong match, confidence medium)
-  - Toni Fruk → Freiburg at AM: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (54).
+- **Toni Fruk** — 82.2/100 (strong match, confidence medium)
+  - Toni Fruk → Freiburg at AM: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (54).
+- **Ernest Muçi** — 81.6/100 (strong match, confidence medium)
+  - Ernest Muçi → Freiburg at AM: strong match (81.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Bo Åsulv Hegland** — 81.2/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → Freiburg at AM: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (40).
-- **Ludovic Blas** — 79.7/100 (strong match, confidence medium)
-  - Ludovic Blas → Freiburg at AM: strong match (79.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### RB — medium priority
 Profile: right-back 21-26 to succeed Kubler  
 Why: Kubler (34) still starting per predicted XI.  
 Budget: €8m · wage ceiling €n/am net
 
+- **Kevin Amaro** — 78.5/100 (strong match, confidence medium)
+  - Kevin Amaro → Freiburg at RB: strong match (78.5/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (40).
 - **Mattia Zanotti** — 71.9/100 (good match, confidence medium)
   - Mattia Zanotti → Freiburg at RB: good match (71.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Arnau Martínez** — 71.5/100 (good match, confidence medium)
-  - Arnau Martínez → Freiburg at RB: good match (71.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Kevin Amaro** — 71.0/100 (good match, confidence medium)
-  - Kevin Amaro → Freiburg at RB: good match (71.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (40).
+- **Arnau Martínez** — 71.1/100 (good match, confidence medium)
+  - Arnau Martínez → Freiburg at RB: good match (71.1/100). Driven by statistical fit and positional need; weakest area is financial feasibility (42).
 
 ### CB — medium priority
 Profile: ball-playing CB 21-26  
@@ -103,10 +103,10 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Jack Milne** — 79.2/100 (strong match, confidence medium)
   - Jack Milne → Freiburg at CB: strong match (79.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Liam Scales** — 74.2/100 (good match, confidence medium)
-  - Liam Scales → Freiburg at CB: good match (74.2/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Botond Balogh** — 73.4/100 (good match, confidence medium)
-  - Botond Balogh → Freiburg at CB: good match (73.4/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Sean Zawadzki** — 74.7/100 (good match, confidence medium)
+  - Sean Zawadzki → Freiburg at CB: good match (74.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Botond Balogh** — 74.6/100 (good match, confidence medium)
+  - Botond Balogh → Freiburg at CB: good match (74.6/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### ST — low priority
 Profile: penalty-box striker 22-27  
@@ -116,11 +116,11 @@ Budget: €8m · wage ceiling €n/am net
 - **Andrej Ilić** — 72.6/100 (good match, confidence medium)
   - Andrej Ilić → Freiburg at ST: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
   - ⚠ Would block a young starter (Igor Matanovic, 23) — check pathway politics.
+- **Mohamed Bayo** — 72.1/100 (good match, confidence medium)
+  - Mohamed Bayo → Freiburg at ST: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+  - ⚠ Would block a young starter (Igor Matanovic, 23) — check pathway politics.
 - **Leandro Godoy** — 68.9/100 (good match, confidence medium)
   - Leandro Godoy → Freiburg at ST: good match (68.9/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (53).
-  - ⚠ Would block a young starter (Igor Matanovic, 23) — check pathway politics.
-- **Bo Åsulv Hegland** — 68.8/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Freiburg at ST: good match (68.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
   - ⚠ Would block a young starter (Igor Matanovic, 23) — check pathway politics.
 
 ## Sources

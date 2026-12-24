@@ -83,14 +83,13 @@ Profile: mobile, pressing centre-forward with 0.5+ goals p90, 21-26, comfortable
 Why: Barcola, Ramos and Kolo Muani all left in 2026; Torres is the only senior striker profile  
 Budget: €80m · wage ceiling €12m net
 
-- **Nicolò Tresoldi** — 82.2/100 (strong match, confidence medium)
-  - Nicolò Tresoldi → PSG at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Joaquín Panichelli** — 86.2/100 (strong match, confidence medium)
+  - Joaquín Panichelli → PSG at ST: strong match (86.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Ayase Ueda** — 80.9/100 (strong match, confidence medium)
-  - Ayase Ueda → PSG at ST: strong match (80.9/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
-  - ⚠ Current club publicly not selling.
-- **Andrej Ilić** — 80.5/100 (strong match, confidence medium)
-  - Andrej Ilić → PSG at ST: strong match (80.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Juan Santos** — 84.3/100 (strong match, confidence medium)
+  - Juan Santos → PSG at ST: strong match (84.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Yanis Begraoui** — 83.2/100 (strong match, confidence medium)
+  - Yanis Begraoui → PSG at ST: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: left-footed ball-playing CB, 21-25, high resale value  
@@ -100,25 +99,23 @@ Budget: €50m · wage ceiling €7m net
 - **Maxime Estève** — 84.9/100 (strong match, confidence medium)
   - Maxime Estève → PSG at CB: strong match (84.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Jack Milne** — 77.5/100 (good match, confidence medium)
-  - Jack Milne → PSG at CB: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Jayden Oosterwolde** — 74.9/100 (good match, confidence high)
-  - Jayden Oosterwolde → PSG at CB: good match (74.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
-  - ⚠ Documented discipline record (see mental_profile.notes).
+- **Strahinja Pavlović** — 80.3/100 (strong match, confidence medium)
+  - Strahinja Pavlović → PSG at CB: strong match (80.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
+- **Oumar Solet** — 78.1/100 (strong match, confidence medium)
+  - Oumar Solet → PSG at CB: strong match (78.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (54).
 
 ### LB — low priority
 Profile: young athletic LB to understudy Nuno Mendes  
 Why: Digne (33) signed as a one-to-two-season stopgap  
 Budget: €25m · wage ceiling €4m net
 
-- **Jose Gaya** — 71.8/100 (good match, confidence medium)
-  - Jose Gaya → PSG at LB: good match (71.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Vitaliy Mykolenko** — 69.2/100 (good match, confidence medium)
-  - Vitaliy Mykolenko → PSG at LB: good match (69.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
-- **Liam Scales** — 68.3/100 (good match, confidence medium)
-  - Liam Scales → PSG at LB: good match (68.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
+- **Arsène Kouassi** — 74.2/100 (good match, confidence medium)
+  - Arsène Kouassi → PSG at LB: good match (74.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Hugo Bueno** — 72.0/100 (good match, confidence medium)
+  - Hugo Bueno → PSG at LB: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Pep Chavarría** — 72.0/100 (good match, confidence medium)
+  - Pep Chavarría → PSG at LB: good match (72.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ## Sources
 

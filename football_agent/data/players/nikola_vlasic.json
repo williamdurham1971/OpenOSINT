@@ -3,11 +3,15 @@
   "name": "Nikola Vlasic",
   "age": 28,
   "date_of_birth": "1997-10-04",
-  "nationality": ["CRO"],
+  "nationality": [
+    "CRO"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 179,
   "current_club": "Torino",
   "current_club_league": "Serie A",
   "contract_until": 2027,
@@ -19,8 +23,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
+    "apps": 37,
+    "starts": 36,
     "minutes": 3053,
     "goals": 8,
     "assists": 3,
@@ -35,20 +39,41 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["creative attacking midfielder", "Croatia international", "high minutes load (3053 mins 2025/26)", "goal contribution threat from deeper role"],
+    "tags": [
+      "creative attacking midfielder",
+      "Croatia international",
+      "high minutes load (3053 mins 2025/26)",
+      "goal contribution threat from deeper role"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["hr"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
+  "off_pitch": {
+    "languages": [
+      "hr"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
   "sources": [
     "https://www.fotmob.com/players/557677/nikola-vlasic",
-    "https://www.footballtransfers.com/en/players/nikola-vlasic"
+    "https://www.footballtransfers.com/en/players/nikola-vlasic",
+    "https://www.transfermarkt.co.uk/nikola-vlasic/profil/spieler/293200",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract expires 30 June 2027. Market value estimates: EUR 6.6m (fotmob), EUR 7.7-10.5m (footballtransfers), EUR 8.8m (soccerway) - used the soccerway mid-range figure. estimated_fee_eur_m is a researcher estimate."
+    "notes": "Contract expires 30 June 2027. Market value estimates: EUR 6.6m (fotmob), EUR 7.7-10.5m (footballtransfers), EUR 8.8m (soccerway) - used the soccerway mid-range figure. estimated_fee_eur_m is a researcher estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts. Filled height_cm."
   }
 }

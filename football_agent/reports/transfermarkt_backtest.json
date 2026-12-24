@@ -1,0 +1,2554 @@
+{
+ "kind": "backtest",
+ "applied": true,
+ "snapshot": "2026-07-06",
+ "dataset": "https://github.com/dcaribou/transfermarkt-datasets",
+ "leagues": [
+  "ES1",
+  "FR1",
+  "GB1",
+  "IT1",
+  "L1",
+  "NL1",
+  "PO1",
+  "RU1",
+  "TR1",
+  "UKR1"
+ ],
+ "records": 162,
+ "changed": 159,
+ "match": {
+  "name+dob": 118,
+  "name+club+season": 40,
+  "partial name+dob": 2,
+  "no unique name+club+season": 1,
+  "not in dataset": 1
+ },
+ "verdicts": {
+  "fill": 141,
+  "same": 12,
+  "conflict": 2,
+  "unmatched": 2,
+  "no complete league line": 2,
+  "replace": 3
+ },
+ "filled_fields": {
+  "pre_transfer.market_value_eur_m": 159,
+  "season1.league_minutes": 131,
+  "season1.assists": 106,
+  "pre_transfer.minutes": 105,
+  "pre_transfer.starts": 103,
+  "pre_transfer.assists": 100,
+  "season1.league_starts": 99,
+  "pre_transfer.goals": 84,
+  "pre_transfer.apps": 83,
+  "season1.goals": 50,
+  "season1.league_apps": 35
+ },
+ "rows": [
+  {
+   "id": "2021_aaron_ramsdale_arsenal",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_achraf_hakimi_paris_saint_germain",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_andre_silva_rb_leipzig",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_arnaut_danjuma_villarreal_cf",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_ben_white_arsenal",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_dayot_upamecano_bayern_munich",
+   "filled": [
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "replace",
+   "pre_transfer_diff": {
+    "ours": {
+     "apps": 15,
+     "starts": null,
+     "minutes": null,
+     "goals": null,
+     "assists": null
+    },
+    "dataset": {
+     "apps": 29,
+     "starts": 27,
+     "minutes": 2332,
+     "goals": 1,
+     "assists": 1
+    }
+   }
+  },
+  {
+   "id": "2021_donyell_malen_borussia_dortmund",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_eduardo_camavinga_real_madrid",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_eldor_shomurodov_as_roma",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_emerson_royal_fc_barcelona",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_emiliano_buendia_aston_villa",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_gaetan_laborde_stade_rennais",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_gerson_olympique_de_marseille",
+   "filled": [
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_ibrahima_konate_liverpool",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_jack_grealish_manchester_city",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_jadon_sancho_manchester_united",
+   "filled": [
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_joaquin_correa_inter_milan",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_josh_sargent_norwich_city",
+   "filled": [
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_josko_gvardiol_rb_leipzig",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_kim_min_jae_fenerbahce",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_leon_bailey_aston_villa",
+   "filled": [
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_loic_bade_stade_rennais",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_manuel_locatelli_juventus",
+   "filled": [
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_manuel_ugarte_sporting_cp",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_marcel_sabitzer_bayern_munich",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_martin_odegaard_arsenal",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "conflict",
+   "pre_transfer_diff": {
+    "ours": {
+     "apps": 20,
+     "starts": null,
+     "minutes": null,
+     "goals": 2,
+     "assists": null
+    },
+    "dataset": {
+     "apps": 7,
+     "starts": 3,
+     "minutes": 232,
+     "goals": 0,
+     "assists": 0
+    }
+   }
+  },
+  {
+   "id": "2021_matheus_cunha_atletico_madrid",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_mike_maignan_ac_milan",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_mohamed_simakan_rb_leipzig",
+   "filled": [
+    "season1.assists",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_myron_boadu_as_monaco",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_patson_daka_leicester_city",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_pepe_fc_porto",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_rafa_mir_sevilla_fc",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_raphael_varane_manchester_united",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_rodrigo_de_paul_atletico_madrid",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_roman_yaremchuk_sl_benfica",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_romelu_lukaku_chelsea",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_soualiho_meite_sl_benfica",
+   "filled": [
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_steven_berghuis_afc_ajax",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_taiwo_awoniyi_union_berlin",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2021_takehiro_tomiyasu_arsenal",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2021_tammy_abraham_as_roma",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_alexander_bah_sl_benfica",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_antony_manchester_united",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_arnaud_kalimuendo_stade_rennais",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_arthur_theate_stade_rennais",
+   "filled": [
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_aurelien_tchouameni_real_madrid",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_brenden_aaronson_leeds_united",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_brian_brobbey_afc_ajax",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_calvin_bassey_afc_ajax",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_casemiro_manchester_united",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_charles_de_ketelaere_ac_milan",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_danilo_feyenoord",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_darwin_nunez_liverpool",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_david_carmo_fc_porto",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_david_neres_sl_benfica",
+   "filled": [
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "conflict",
+   "season1_diff": {
+    "ours": {
+     "apps": 31,
+     "starts": 22,
+     "minutes": null,
+     "goals": 6,
+     "assists": 8
+    },
+    "dataset": {
+     "apps": 31,
+     "starts": 21,
+     "minutes": 1968,
+     "goals": 6,
+     "assists": 10
+    }
+   },
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_david_raum_rb_leipzig",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_enzo_fernandez_sl_benfica",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_erling_haaland_manchester_city",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_fabian_ruiz_paris_saint_germain",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_filip_kostic_juventus",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_gabriel_jesus_arsenal",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_giacomo_raspadori_ssc_napoli",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_gleison_bremer_juventus",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "partial name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_guus_til_psv_eindhoven",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_hidemasa_morita_sporting_cp",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_isco_sevilla_fc",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_jesse_lingard_nottingham_forest",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_joao_palhinha_fulham",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_jordan_siebatcheu_union_berlin",
+   "filled": [],
+   "match": "no unique name+club+season"
+  },
+  {
+   "id": "2022_jules_kounde_fc_barcelona",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "replace",
+   "pre_transfer_diff": {
+    "ours": {
+     "apps": 29,
+     "starts": null,
+     "minutes": null,
+     "goals": 1,
+     "assists": null
+    },
+    "dataset": {
+     "apps": 32,
+     "starts": 31,
+     "minutes": 2737,
+     "goals": 2,
+     "assists": 1
+    }
+   }
+  },
+  {
+   "id": "2022_julian_alvarez_manchester_city",
+   "filled": [
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_kalvin_phillips_manchester_city",
+   "filled": [
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_karim_adeyemi_borussia_dortmund",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_khvicha_kvaratskhelia_ssc_napoli",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_kim_min_jae_ssc_napoli",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_kristian_thorstvedt_us_sassuolo",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_lisandro_martinez_manchester_united",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_lucas_torreira_galatasaray",
+   "filled": [
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "no complete league line",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_marc_cucurella_chelsea",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_matthijs_de_ligt_bayern_munich",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_nahuel_molina_atletico_madrid",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_nico_schlotterbeck_borussia_dortmund",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_owen_wijndal_afc_ajax",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_raheem_sterling_chelsea",
+   "filled": [
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_raphinha_fc_barcelona",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_rasmus_kristensen_leeds_united",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "partial name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_renato_sanches_paris_saint_germain",
+   "filled": [
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_richarlison_tottenham_hotspur",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_robert_lewandowski_fc_barcelona",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_ryan_gravenberch_bayern_munich",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_sadio_mane_bayern_munich",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_santiago_gimenez_feyenoord",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_sebastien_haller_borussia_dortmund",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_sofiane_diop_ogc_nice",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_steven_bergwijn_afc_ajax",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_taiwo_awoniyi_nottingham_forest",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_takefusa_kubo_real_sociedad",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2022_takumi_minamino_as_monaco",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_vitinha_paris_saint_germain",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_wesley_fofana_chelsea",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2022_yves_bissouma_tottenham_hotspur",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_alexander_sorloth_villarreal_cf",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_alexis_mac_allister_liverpool",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_anatoliy_trubin_sl_benfica",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_andre_onana_manchester_united",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_arda_guler_real_madrid",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_artem_dovbyk_girona_fc",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_arthur_cabral_sl_benfica",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "conflict",
+   "pre_transfer_diff": {
+    "ours": {
+     "apps": null,
+     "starts": null,
+     "minutes": null,
+     "goals": 17,
+     "assists": null
+    },
+    "dataset": {
+     "apps": 28,
+     "starts": 15,
+     "minutes": 1427,
+     "goals": 8,
+     "assists": 2
+    }
+   }
+  },
+  {
+   "id": "2023_benjamin_sesko_rb_leipzig",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_bradley_barcola_paris_saint_germain",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_caglar_soyuncu_atletico_madrid",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_carlos_forbs_afc_ajax",
+   "filled": [],
+   "match": "name+dob",
+   "season1": "conflict",
+   "season1_diff": {
+    "ours": {
+     "apps": 22,
+     "starts": null,
+     "minutes": null,
+     "goals": 2,
+     "assists": null
+    },
+    "dataset": {
+     "apps": 21,
+     "starts": 8,
+     "minutes": 822,
+     "goals": 2,
+     "assists": 4
+    }
+   },
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_christian_pulisic_ac_milan",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_christopher_nkunku_chelsea",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_chuba_akpom_afc_ajax",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_davinson_sanchez_galatasaray",
+   "filled": [
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_declan_rice_arsenal",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_dominik_szoboszlai_liverpool",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_ernest_nuamah_olympique_lyonnais",
+   "filled": [
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "no complete league line",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_fran_garcia_real_madrid",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_fred_fenerbahce",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_gianluca_scamacca_atalanta",
+   "filled": [
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_granit_xhaka_bayer_leverkusen",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "replace",
+   "season1_diff": {
+    "ours": {
+     "apps": null,
+     "starts": 30,
+     "minutes": null,
+     "goals": null,
+     "assists": null
+    },
+    "dataset": {
+     "apps": 33,
+     "starts": 32,
+     "minutes": 2827,
+     "goals": 3,
+     "assists": 0
+    }
+   },
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_harry_kane_bayern_munich",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_houssem_aouar_as_roma",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_iliman_ndiaye_olympique_de_marseille",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_james_maddison_tottenham_hotspur",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_jerdy_schouten_psv_eindhoven",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_jeremy_doku_manchester_city",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_jesper_lindstrom_ssc_napoli",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_josko_gvardiol_manchester_city",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_jude_bellingham_real_madrid",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_kai_havertz_arsenal",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_kim_min_jae_bayern_munich",
+   "filled": [
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "replace",
+   "season1_diff": {
+    "ours": {
+     "apps": 24,
+     "starts": 21,
+     "minutes": 1895,
+     "goals": null,
+     "assists": null
+    },
+    "dataset": {
+     "apps": 25,
+     "starts": 22,
+     "minutes": 1972,
+     "goals": 1,
+     "assists": 2
+    }
+   },
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_lee_kang_in_paris_saint_germain",
+   "filled": [
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "same",
+   "pre_transfer": "same"
+  },
+  {
+   "id": "2023_lois_openda_rb_leipzig",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_lucas_hernandez_paris_saint_germain",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_manuel_ugarte_paris_saint_germain",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_marcel_sabitzer_borussia_dortmund",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_mason_mount_manchester_united",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_mauro_icardi_galatasaray",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_moises_caicedo_chelsea",
+   "filled": [
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "same",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_morten_hjulmand_sporting_cp",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_natan_ssc_napoli",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_niclas_fullkrug_borussia_dortmund",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_noa_lang_psv_eindhoven",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_noah_okafor_ac_milan",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_oriol_romeu_fc_barcelona",
+   "filled": [
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_orkun_kokcu_sl_benfica",
+   "filled": [
+    "season1.league_starts",
+    "season1.goals",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "conflict",
+   "pre_transfer_diff": {
+    "ours": {
+     "apps": 38,
+     "starts": null,
+     "minutes": 3193,
+     "goals": 3,
+     "assists": 9
+    },
+    "dataset": {
+     "apps": 32,
+     "starts": 31,
+     "minutes": 2700,
+     "goals": 8,
+     "assists": 3
+    }
+   }
+  },
+  {
+   "id": "2023_ousmane_dembele_paris_saint_germain",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_randal_kolo_muani_paris_saint_germain",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.goals",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_rasmus_hojlund_manchester_united",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_romeo_lavia_chelsea",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_ruben_loftus_cheek_ac_milan",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_sebastian_szymanski_fenerbahce",
+   "filled": [
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "same",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_tahith_chong_luton_town",
+   "filled": [
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_tijjani_reijnders_ac_milan",
+   "filled": [
+    "pre_transfer.apps",
+    "pre_transfer.starts",
+    "pre_transfer.minutes",
+    "pre_transfer.goals",
+    "pre_transfer.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "replace",
+   "season1_diff": {
+    "ours": {
+     "apps": 32,
+     "starts": 27,
+     "minutes": null,
+     "goals": 2,
+     "assists": 3
+    },
+    "dataset": {
+     "apps": 36,
+     "starts": 33,
+     "minutes": 2829,
+     "goals": 3,
+     "assists": 4
+    }
+   },
+   "pre_transfer": "fill"
+  },
+  {
+   "id": "2023_valentin_castellanos_ss_lazio",
+   "filled": [],
+   "match": "not in dataset"
+  },
+  {
+   "id": "2023_victor_boniface_bayer_leverkusen",
+   "filled": [
+    "season1.league_starts",
+    "season1.league_minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+club+season",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_viktor_gyokeres_sporting_cp",
+   "filled": [
+    "season1.league_apps",
+    "season1.league_starts",
+    "season1.league_minutes",
+    "season1.assists",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  },
+  {
+   "id": "2023_zeki_amdouni_burnley",
+   "filled": [
+    "season1.league_minutes",
+    "pre_transfer.market_value_eur_m"
+   ],
+   "match": "name+dob",
+   "season1": "fill",
+   "pre_transfer": "no complete league line"
+  }
+ ]
+}

@@ -3,11 +3,15 @@
   "name": "Sebastián Acuña",
   "age": 23,
   "date_of_birth": "2002-06-25",
-  "nationality": ["CRC"],
+  "nationality": [
+    "CRC"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 174,
   "current_club": "Deportivo Saprissa",
   "current_club_league": "Costa Rica Primera Division (FPD)",
   "contract_until": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://www.fotmob.com/players/1410207/sebastian-acuna",
     "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Acu%C3%B1a",
-    "https://www.saprissa.com/equipo-masculino/sebastian-acuna"
+    "https://www.saprissa.com/equipo-masculino/sebastian-acuna",
+    "https://www.transfermarkt.co.uk/sebastian-acuna/profil/spieler/784859",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, transfer history (San Carlos to Saprissa, Dec 2024, 4-year deal), and U23 achievement from Fotmob/Wikipedia/Saprissa.com snippets. The EUR 0.4m market value figure comes from a search-engine synthesized 'MVP' label on an aggregator site of uncertain methodology -- kept but flagged low-confidence. 2025/26 season stats not found -> null."
+    "notes": "DOB, transfer history (San Carlos to Saprissa, Dec 2024, 4-year deal), and U23 achievement from Fotmob/Wikipedia/Saprissa.com snippets. The EUR 0.4m market value figure comes from a search-engine synthesized 'MVP' label on an aggregator site of uncertain methodology -- kept but flagged low-confidence. 2025/26 season stats not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

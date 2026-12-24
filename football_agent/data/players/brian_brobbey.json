@@ -3,15 +3,17 @@
   "name": "Brian Brobbey",
   "age": 24,
   "date_of_birth": "2002-02-01",
-  "nationality": ["NED"],
+  "nationality": [
+    "NED"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Sunderland AFC",
   "current_club_league": "Premier League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 22,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,10 +21,10 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": 23,
-    "starts": 14,
-    "minutes": 1279,
-    "goals": 5,
+    "apps": 31,
+    "starts": 22,
+    "minutes": 1934,
+    "goals": 7,
     "assists": 1,
     "xg": null,
     "xa": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["nl"],
+    "languages": [
+      "nl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Brian_Brobbey",
     "https://english.ajax.nl/articles/brobbey-departs-the-striker-through-the-years",
     "https://fbref.com/en/players/4c184730/Brian-Brobbey",
-    "https://www.celticnewsnow.com/data/brian-brobbey/"
+    "https://www.celticnewsnow.com/data/brian-brobbey/",
+    "https://www.transfermarkt.co.uk/brian-brobbey/profil/spieler/473169",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (1 Feb 2002) from Wikipedia. Transferred from Ajax to Sunderland in September 2025 for a reported EUR 22m fee (entered as estimated_fee_eur_m since it reflects the actual completed transfer, not a projection), contract to 30 June 2030. 2025/26 Premier League stats (23 apps, 14 starts, 1279 min, 5 goals, 1 assist) from an aiscore/celticnewsnow-derived snippet. Ajax career totals (92 apps, 35 goals 2022-2025) from Ajax's own site. Note: Ajax is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Feyenoord and PSV are the Dutch entries there) and Sunderland is also not a UCL club, so he is in scope regardless. Market value and wage not found -> null."
+    "notes": "DOB (1 Feb 2002) from Wikipedia. Transferred from Ajax to Sunderland in September 2025 for a reported EUR 22m fee (entered as estimated_fee_eur_m since it reflects the actual completed transfer, not a projection), contract to 30 June 2030. 2025/26 Premier League stats (23 apps, 14 starts, 1279 min, 5 goals, 1 assist) from an aiscore/celticnewsnow-derived snippet. Ajax career totals (92 apps, 35 goals 2022-2025) from Ajax's own site. Note: Ajax is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Feyenoord and PSV are the Dutch entries there) and Sunderland is also not a UCL club, so he is in scope regardless. Market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes, goals; replaced mid-season values {\"apps\": 23, \"starts\": 14, \"minutes\": 1279, \"goals\": 5}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

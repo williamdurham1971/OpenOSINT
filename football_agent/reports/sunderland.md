@@ -89,37 +89,37 @@ Profile: mobile goalscoring forward, 21-26, able to rotate with or play off Brob
 Why: Mayenda sold to Rennes; Brobbey (7 league goals in 2025/26) had a thigh injury in autumn 2026; pre-season reporting listed a striker after Mayenda as a target.  
 Budget: €30m · wage ceiling €n/am net
 
+- **Yanis Begraoui** — 81.9/100 (strong match, confidence medium)
+  - Yanis Begraoui → Sunderland at ST: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Igor Matanović** — 81.2/100 (strong match, confidence medium)
+  - Igor Matanović → Sunderland at ST: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 - **Andrej Ilić** — 80.6/100 (strong match, confidence medium)
   - Andrej Ilić → Sunderland at ST: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Jacob Trenskow** — 78.5/100 (strong match, confidence medium)
-  - Jacob Trenskow → Sunderland at ST: strong match (78.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Bo Åsulv Hegland** — 78.2/100 (strong match, confidence medium)
-  - Bo Åsulv Hegland → Sunderland at ST: strong match (78.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (47).
 
 ### DM — medium priority
 Profile: press-resistant controlling midfielder, 21-26, Xhaka successor  
 Why: Pre-season reporting named a Xhaka successor as a recruitment aim; Xhaka is 34 and had a calf lay-off in autumn 2026; Dan Neil left on a free.  
 Budget: €25m · wage ceiling €n/am net
 
+- **Gjivai Zechiël** — 82.1/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Sunderland at DM: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
 - **Nicolai Remberg** — 79.7/100 (strong match, confidence medium)
   - Nicolai Remberg → Sunderland at DM: strong match (79.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Jack Milne** — 78.7/100 (strong match, confidence medium)
-  - Jack Milne → Sunderland at DM: strong match (78.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
-- **Kamiel Van de Perre** — 78.0/100 (strong match, confidence medium)
-  - Kamiel Van de Perre → Sunderland at DM: strong match (78.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (47).
-  - ⚠ Current club publicly not selling.
+- **Oumar Solet** — 79.5/100 (strong match, confidence medium)
+  - Oumar Solet → Sunderland at DM: strong match (79.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (62).
 
 ### AM — medium priority
 Profile: creative midfielder/No 10, short-term cover possible via loan  
 Why: Le Fee injury on 29 Nov 2026 reported as 'not minor' with ACL fears; diagnosis not confirmed, so priority depends on it.  
 Budget: €15m · wage ceiling €n/am net
 
+- **Ernest Muçi** — 79.4/100 (strong match, confidence medium)
+  - Ernest Muçi → Sunderland at AM: strong match (79.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Kristian Hlynsson** — 78.2/100 (strong match, confidence medium)
+  - Kristian Hlynsson → Sunderland at AM: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Andre Brooks** — 77.5/100 (good match, confidence medium)
   - Andre Brooks → Sunderland at AM: good match (77.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Callum O'Hare** — 77.3/100 (good match, confidence medium)
-  - Callum O'Hare → Sunderland at AM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Nikola Vlasic** — 76.0/100 (good match, confidence medium)
-  - Nikola Vlasic → Sunderland at AM: good match (76.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ## Sources
 

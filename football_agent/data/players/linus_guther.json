@@ -3,15 +3,19 @@
   "name": "Linus Güther",
   "age": 16,
   "date_of_birth": "2010-04-08",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "1. FC Union Berlin",
   "current_club_league": "Bundesliga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -21,7 +25,7 @@
     "competition": "Bundesliga",
     "apps": 1,
     "starts": 0,
-    "minutes": null,
+    "minutes": 6,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
     "https://www.bundesliga.com/en/bundesliga/news/linus-guther-second-youngest-player-union-berlin-moukoko-baumgart-36841",
     "https://en.wikipedia.org/wiki/Linus_G%C3%BCther",
     "https://www.goal.com/en/lists/he-s-being-compared-to-jamal-musiala-the-15-year-old-turned-down-fc-bayern-and-is-now-joining-the-first-team-at-a-bundesliga-rival/bltb350a0975d91a9d6",
-    "https://www.bundesliga.com/en/bundesliga/news/gio-reyna-moukoko-top-10-youngest-players-in-league-history-9529"
+    "https://www.bundesliga.com/en/bundesliga/news/gio-reyna-moukoko-top-10-youngest-players-in-league-history-9529",
+    "https://www.transfermarkt.co.uk/linus-guther/profil/spieler/1378338",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Well below the 18-25 agency-target band (age 16) but included as a verified, exceptional real story (second-youngest Bundesliga debutant ever). DOB back-calculated from 'turned 16 three days before his 11 April 2026 debut' (Bundesliga.com) -> approx 8 April 2010, flagged as approximate. Only one senior appearance (84th-minute substitute vs Heidenheim, 3-1 loss) confirmed; contract terms, market value and physical data not available -> null. Long-term watch, not an active transfer target given his age and lack of a professional contract."
+    "notes": "Well below the 18-25 agency-target band (age 16) but included as a verified, exceptional real story (second-youngest Bundesliga debutant ever). DOB back-calculated from 'turned 16 three days before his 11 April 2026 debut' (Bundesliga.com) -> approx 8 April 2010, flagged as approximate. Only one senior appearance (84th-minute substitute vs Heidenheim, 3-1 loss) confirmed; contract terms, market value and physical data not available -> null. Long-term watch, not an active transfer target given his age and lack of a professional contract. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set minutes. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-04-13)."
   }
 }

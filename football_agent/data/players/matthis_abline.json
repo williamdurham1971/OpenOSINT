@@ -15,7 +15,7 @@
   "current_club": "AS Monaco",
   "current_club_league": "Ligue 1",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -72,11 +72,13 @@
   "sources": [
     "https://www.getfootballnewsfrance.com/2026/official-as-monaco-sign-matthis-abline-from-fc-nantes-in-e30m-deal/",
     "https://onefootball.com/en/news/matthis-abline-leaves-nantes-to-join-monaco-on-deal-to-2031-43209254",
-    "https://www.footballtransfers.com/en/players/matthis-abline"
+    "https://www.footballtransfers.com/en/players/matthis-abline",
+    "https://www.transfermarkt.co.uk/matthis-abline/profil/spieler/659543",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "high",
-    "notes": "Official: joined Monaco late Jul 2026 for EUR 25m + 5m bonuses, contract to 2031. 2025/26 at Nantes (relegated): 34 apps, 8 goals, 7 assists all comps; 6 Ligue 1 goals. Market value: only ETV (EUR 19.5-23.8m) seen -> null. DOB/height from general knowledge. estimated_fee = fee just paid (researcher)."
+    "notes": "Official: joined Monaco late Jul 2026 for EUR 25m + 5m bonuses, contract to 2031. 2025/26 at Nantes (relegated): 34 apps, 8 goals, 7 assists all comps; 6 Ligue 1 goals. Market value: only ETV (EUR 19.5-23.8m) seen -> null. DOB/height from general knowledge. estimated_fee = fee just paid (researcher). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-01)."
   }
 }

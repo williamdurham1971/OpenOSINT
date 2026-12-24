@@ -14,8 +14,8 @@
   "height_cm": null,
   "current_club": "Columbus Crew",
   "current_club_league": "Major League Soccer",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 0.15,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +67,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Tristan_Brown",
     "https://www.columbuscrew.com/players/tristan-brown/",
-    "https://www.fotmob.com/players/1720648/tristan-brown"
+    "https://www.fotmob.com/players/1720648/tristan-brown",
+    "https://www.transfermarkt.co.uk/tristan-brown/profil/spieler/1182320",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very early-career sample (6 senior apps, 0 goals) -> speculative/developmental target rather than a proven performer. Market value, contract length, fee not sourced -> estimated_fee_eur_m is a rough researcher estimate."
+    "notes": "Very early-career sample (6 senior apps, 0 goals) -> speculative/developmental target rather than a proven performer. Market value, contract length, fee not sourced -> estimated_fee_eur_m is a rough researcher estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

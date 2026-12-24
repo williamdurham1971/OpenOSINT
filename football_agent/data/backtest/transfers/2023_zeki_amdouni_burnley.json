@@ -32,7 +32,9 @@
     "style_tags": [
       "second striker"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 10.0,
+    "market_value_date": "2023-06-07"
   },
   "destination_context": {
     "coach": "Vincent Kompany",
@@ -47,7 +49,7 @@
       "season": "2023/24",
       "league_apps": 34,
       "league_starts": 27,
-      "league_minutes": null,
+      "league_minutes": 1973,
       "goals": 5,
       "assists": 1
     },
@@ -61,11 +63,13 @@
     "https://en.wikipedia.org/wiki/Zeki_Amdouni",
     "https://premierleague.com/players/128449",
     "https://www.statmuse.com/fc/player/zeki-amdouni-6878/bio",
-    "https://www.sporting-heroes.net/football/burnley-fc/zeki-amdouni-17469/league-appearances_a44504"
+    "https://www.sporting-heroes.net/football/burnley-fc/zeki-amdouni-17469/league-appearances_a44504",
+    "https://www.transfermarkt.co.uk/zeki-amdouni/profil/spieler/548729",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee undisclosed -> null. Five-year contract (Wikipedia). Season-1 34 apps (7 sub)/5G (PL site) vs Wikipedia 29/4 - conflict. Pre-transfer Basel 2022/23 stats not verified -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee undisclosed -> null. Five-year contract (Wikipedia). Season-1 34 apps (7 sub)/5G (PL site) vs Wikipedia 29/4 - conflict. Pre-transfer Basel 2022/23 stats not verified -> null. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

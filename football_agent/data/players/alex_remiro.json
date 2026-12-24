@@ -3,15 +3,17 @@
   "name": "Álex Remiro",
   "age": 31,
   "date_of_birth": "1995-03-24",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 193,
   "current_club": "Real Sociedad",
   "current_club_league": "La Liga",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 9.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 15,
@@ -19,11 +21,11 @@
   "availability": "for sale",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 37,
+    "starts": 37,
+    "minutes": 3330,
+    "goals": 0,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +37,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["seventh season as Real Sociedad no.1", "UEFA Euro 2024 winner with Spain", "UEFA Nations League 2025 runner-up with Spain", "release clause drops to EUR15m in summer 2026, fuelling exit links"],
+    "tags": [
+      "seventh season as Real Sociedad no.1",
+      "UEFA Euro 2024 winner with Spain",
+      "UEFA Nations League 2025 runner-up with Spain",
+      "release clause drops to EUR15m in summer 2026, fuelling exit links"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/%C3%81lex_Remiro",
     "https://www.espn.com/soccer/player/_/id/217319/alex-remiro",
-    "https://www.transferfeed.com/transfers/alex-remiro-real-sociedad/37503786"
+    "https://www.transferfeed.com/transfers/alex-remiro-real-sociedad/37503786",
+    "https://www.transfermarkt.co.uk/alex-remiro/profil/spieler/212862",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added to address GK under-representation. Contract to June 2027 and a release clause dropping to EUR15m in summer 2026 confirmed via search snippets, hence estimated_fee_eur_m set equal to that clause. Named availability 'for sale' based on the reduced clause plus reported interest from Barcelona/Inter/Newcastle, though no confirmed transfer as of this writing. 2025/26 club statline, wages, market value not found -> null. Real Sociedad is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added to address GK under-representation. Contract to June 2027 and a release clause dropping to EUR15m in summer 2026 confirmed via search snippets, hence estimated_fee_eur_m set equal to that clause. Named availability 'for sale' based on the reduced clause plus reported interest from Barcelona/Inter/Newcastle, though no confirmed transfer as of this writing. 2025/26 club statline, wages, market value not found -> null. Real Sociedad is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, market_value_eur_m (value dated 2026-06-05)."
   }
 }

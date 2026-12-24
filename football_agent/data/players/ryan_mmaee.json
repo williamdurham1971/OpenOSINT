@@ -3,11 +3,14 @@
   "name": "Ryan Mmaee",
   "age": 28,
   "date_of_birth": "1997-11-01",
-  "nationality": ["MAR", "BEL"],
+  "nationality": [
+    "MAR",
+    "BEL"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "AC Omonia",
   "current_club_league": "Cypriot First Division",
   "contract_until": null,
@@ -52,7 +55,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ar", "fr", "nl"],
+    "languages": [
+      "ar",
+      "fr",
+      "nl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://www.playmakerstats.com/player/ryan-mmaee/462205",
     "https://www.bundesliga.com/en/player/ryan-mmaee",
     "https://africasoccer.com/al-ahly-eye-move-for-morocco-belgium-forward-ryan-mmaee-of-omonia-nicosia/",
-    "https://africasoccer.com/ryan-mmaee-atlas-guadalajara-linked-with-move-for-morocco-belgium-striker/"
+    "https://africasoccer.com/ryan-mmaee-atlas-guadalajara-linked-with-move-for-morocco-belgium-striker/",
+    "https://www.transfermarkt.co.uk/ryan-mmaee/profil/spieler/249543",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Confirmed 2025/26 Cypriot First Division top scorer (25 goals) for AC Omonia across worldfootball.net and playmakerstats.com. Separate africasoccer.com reports discuss transfer interest from Al Ahly and a possible move to Liga MX side Atlas (Guadalajara) during 2026, but no source confirms a completed transfer, so current_club is kept as Omonia per the season-stats sources; flagged as a name to re-verify given the volume of transfer chatter. Apps/minutes/assists, market value, contract and wages not publicly available -> null."
+    "notes": "Confirmed 2025/26 Cypriot First Division top scorer (25 goals) for AC Omonia across worldfootball.net and playmakerstats.com. Separate africasoccer.com reports discuss transfer interest from Al Ahly and a possible move to Liga MX side Atlas (Guadalajara) during 2026, but no source confirms a completed transfer, so current_club is kept as Omonia per the season-stats sources; flagged as a name to re-verify given the volume of transfer chatter. Apps/minutes/assists, market value, contract and wages not publicly available -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

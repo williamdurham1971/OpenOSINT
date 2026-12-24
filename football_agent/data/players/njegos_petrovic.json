@@ -3,10 +3,12 @@
   "name": "Njegoš Petrović",
   "age": 26,
   "date_of_birth": "1999-07-18",
-  "nationality": ["SRB"],
+  "nationality": [
+    "SRB"
+  ],
   "position": "DM",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "FK Vojvodina",
   "current_club_league": "Serbian SuperLiga",
@@ -35,14 +37,26 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["defensive midfielder", "high minutes-load regular starter (1895 mins in 2025/26)", "Serbia youth-international pedigree (U17 to U21)"],
+    "tags": [
+      "defensive midfielder",
+      "high minutes-load regular starter (1895 mins in 2025/26)",
+      "Serbia youth-international pedigree (U17 to U21)"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sr"],
+    "languages": [
+      "sr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +65,15 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://www.fotmob.com/players/789033/njegos-petrovic", "https://www.espn.co.uk/football/player/_/id/291984/njegos-petrovic"],
+  "sources": [
+    "https://www.fotmob.com/players/789033/njegos-petrovic",
+    "https://www.espn.co.uk/football/player/_/id/291984/njegos-petrovic",
+    "https://www.transfermarkt.co.uk/njegos-petrovic/profil/spieler/376588",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio, market value, contract expiry and 2025/26 SuperLiga stats (3 goals, 2 assists, 1895 minutes, 5 yellow cards) from FotMob-sourced search snippet; yellow cards omitted as not part of schema."
+    "notes": "Bio, market value, contract expiry and 2025/26 SuperLiga stats (3 goals, 2 assists, 1895 minutes, 5 yellow cards) from FotMob-sourced search snippet; yellow cards omitted as not part of schema. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

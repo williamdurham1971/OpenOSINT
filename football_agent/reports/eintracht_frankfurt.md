@@ -79,10 +79,10 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Jose Gaya** — 80.3/100 (strong match, confidence medium)
   - Jose Gaya → Frankfurt at LB: strong match (80.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
-- **Liam Scales** — 76.9/100 (good match, confidence medium)
-  - Liam Scales → Frankfurt at LB: good match (76.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Mahmoud Bentayg** — 75.2/100 (good match, confidence medium)
-  - Mahmoud Bentayg → Frankfurt at LB: good match (75.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Hugo Bueno** — 78.9/100 (strong match, confidence medium)
+  - Hugo Bueno → Frankfurt at LB: strong match (78.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Pep Chavarría** — 78.0/100 (strong match, confidence medium)
+  - Pep Chavarría → Frankfurt at LB: strong match (78.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: second striker to support Burkardt, 22-27  
@@ -91,35 +91,35 @@ Budget: €15m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 80.1/100 (strong match, confidence medium)
   - Andrej Ilić → Frankfurt at ST: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Leandro Godoy** — 73.6/100 (good match, confidence medium)
-  - Leandro Godoy → Frankfurt at ST: good match (73.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Dion Drena Beljo** — 72.5/100 (good match, confidence medium)
-  - Dion Drena Beljo → Frankfurt at ST: good match (72.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Mohamed Bayo** — 75.7/100 (good match, confidence medium)
+  - Mohamed Bayo → Frankfurt at ST: good match (75.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Igor Matanović** — 75.2/100 (good match, confidence medium)
+  - Igor Matanović → Frankfurt at ST: good match (75.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### CM — medium priority
 Profile: box-to-box midfielder, 21-26  
 Why: Hugo Larsson (Fulham) and Ellyes Skhiri (Koln) departed; Onyedika the only established arrival.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Serginho** — 74.8/100 (good match, confidence medium)
-  - Serginho → Frankfurt at CM: good match (74.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (34).
-- **Nikola Vlasic** — 74.5/100 (good match, confidence medium)
-  - Nikola Vlasic → Frankfurt at CM: good match (74.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-- **Toni Fruk** — 72.2/100 (good match, confidence medium)
-  - Toni Fruk → Frankfurt at CM: good match (72.2/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Kacper Kozłowski** — 77.3/100 (good match, confidence medium)
+  - Kacper Kozłowski → Frankfurt at CM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Serginho** — 76.6/100 (good match, confidence medium)
+  - Serginho → Frankfurt at CM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (34).
+- **László Bénes** — 74.9/100 (good match, confidence medium)
+  - László Bénes → Frankfurt at CM: good match (74.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### RB — low priority
 Profile: right-back 22-27  
 Why: Kristensen sold to Midtjylland; Collins (22) covering.  
 Budget: €8m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 67.2/100 (good match, confidence medium)
-  - Arnau Martínez → Frankfurt at RB: good match (67.2/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
+- **Kevin Amaro** — 67.8/100 (good match, confidence medium)
+  - Kevin Amaro → Frankfurt at RB: good match (67.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
+- **Arnau Martínez** — 66.7/100 (good match, confidence medium)
+  - Arnau Martínez → Frankfurt at RB: good match (66.7/100). Driven by statistical fit and positional need; weakest area is financial feasibility (42).
 - **Mattia Zanotti** — 66.0/100 (good match, confidence medium)
   - Mattia Zanotti → Frankfurt at RB: good match (66.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Pierre Kalulu** — 63.4/100 (possible, confidence high)
-  - Pierre Kalulu → Frankfurt at RB: possible (63.4/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (35).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

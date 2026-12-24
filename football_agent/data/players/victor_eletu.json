@@ -8,7 +8,7 @@
   ],
   "position": "DM",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 176,
   "current_club": "Pescara Calcio",
   "current_club_league": "Serie B (Italy)",
@@ -66,11 +66,13 @@
   "sources": [
     "https://www.fotmob.com/en-GB/players/1425696/victor-eletu",
     "https://en.wikipedia.org/wiki/Victor_Eletu",
-    "https://allnigeriasoccer.com/the-u21-factor-nigerias-most-impactful-young-stars-for-the-post-2026-rebuild"
+    "https://allnigeriasoccer.com/the-u21-factor-nigerias-most-impactful-young-stars-for-the-post-2026-rebuild",
+    "https://www.transfermarkt.co.uk/victor-eletu/profil/spieler/935508",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Stats line (31 apps, 2 goals) is from his 2024-2026 spell at AC Milan Futuro (Italian Serie C reserve side), immediately prior to his permanent 2026/27 move to Pescara (Serie B) -> current-season Pescara stats not yet available (null). estimated_fee_eur_m is a rough researcher estimate for a Serie B squad player with a big-club academy pedigree."
+    "notes": "Stats line (31 apps, 2 goals) is from his 2024-2026 spell at AC Milan Futuro (Italian Serie C reserve side), immediately prior to his permanent 2026/27 move to Pescara (Serie B) -> current-season Pescara stats not yet available (null). estimated_fee_eur_m is a rough researcher estimate for a Serie B squad player with a big-club academy pedigree. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

@@ -10,7 +10,7 @@
   "secondary_positions": [
     "CM"
   ],
-  "preferred_foot": null,
+  "preferred_foot": "both",
   "height_cm": 172,
   "current_club": "Grêmio FBPA",
   "current_club_league": "Campeonato Brasileiro Série A",
@@ -67,11 +67,13 @@
   },
   "sources": [
     "https://www.fotmob.com/en-GB/players/1665982/gabriel-mec",
-    "https://www.sofascore.com/football/player/gabriel-mec/1895377"
+    "https://www.sofascore.com/football/player/gabriel-mec/1895377",
+    "https://www.transfermarkt.co.uk/gabriel-mec/profil/spieler/1228661",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Brazilian Série A calendar-year season. market_value_eur_m (11.1) is a FotMob estimate, not confirmed Transfermarkt. 'European interest' referenced in secondary coverage but no named club/bid -> not included as a source-backed fact beyond general scouting interest. estimated_fee_eur_m is researcher's reasoned estimate."
+    "notes": "Brazilian Série A calendar-year season. market_value_eur_m (11.1) is a FotMob estimate, not confirmed Transfermarkt. 'European interest' referenced in secondary coverage but no named club/bid -> not included as a source-backed fact beyond general scouting interest. estimated_fee_eur_m is researcher's reasoned estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

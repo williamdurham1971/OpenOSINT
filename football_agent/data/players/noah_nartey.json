@@ -3,11 +3,14 @@
   "name": "Noah Nartey",
   "age": 20,
   "date_of_birth": "2005-10-05",
-  "nationality": ["GHA", "DEN"],
+  "nationality": [
+    "GHA",
+    "DEN"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Olympique Lyonnais",
   "current_club_league": "Ligue 1",
   "contract_until": 2027,
@@ -35,7 +38,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["box-to-box midfielder", "broke through at Brondby before EUR 7.5m Jan 2026 move to Lyon", "goal threat from midfield"],
+    "tags": [
+      "box-to-box midfielder",
+      "broke through at Brondby before EUR 7.5m Jan 2026 move to Lyon",
+      "goal threat from midfield"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da", "en"],
+    "languages": [
+      "da",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +67,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Noah_Nartey",
     "https://www.fotmob.com/players/1368710/noah-nartey",
-    "https://www.soccerbase.com/players/player.sd?player_id=180205"
+    "https://www.soccerbase.com/players/player.sd?player_id=180205",
+    "https://www.transfermarkt.co.uk/noah-nartey/profil/spieler/802515",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Moved from Brondby IF (Danish Superliga) to Lyon in the January 2026 window for EUR 7.5m; 2025/26 season stats are combined across both clubs (17 apps/4 goals Brondby + 8 apps/2 goals Lyon = 25 apps/6 goals total) since exact split by competition wasn't separately confirmed for the schema's single 'competition' field. Nationality listed as GHA/DEN per Wikipedia bio conventions for Danish-born players of Ghanaian descent - not independently re-verified beyond the search snippet. Market value EUR 14.5m per aggregator snippet."
+    "notes": "Moved from Brondby IF (Danish Superliga) to Lyon in the January 2026 window for EUR 7.5m; 2025/26 season stats are combined across both clubs (17 apps/4 goals Brondby + 8 apps/2 goals Lyon = 25 apps/6 goals total) since exact split by competition wasn't separately confirmed for the schema's single 'competition' field. Nationality listed as GHA/DEN per Wikipedia bio conventions for Danish-born players of Ghanaian descent - not independently re-verified beyond the search snippet. Market value EUR 14.5m per aggregator snippet. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

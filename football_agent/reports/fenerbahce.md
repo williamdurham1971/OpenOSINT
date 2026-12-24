@@ -88,53 +88,49 @@ Profile: athletic, overlapping left-back, 21-26, Turkish or EU passport preferre
 Why: Archie Brown and Oosterwolde were both publicly put up for sale in July 2026 (EUR 15m / EUR 25m asks); Aké is the only natural cover and is 31.  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Tyrick Mitchell** — 82.2/100 (strong match, confidence medium)
-  - Tyrick Mitchell → Fenerbahçe at LB: strong match (82.2/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (45).
-- **Jose Gaya** — 80.5/100 (strong match, confidence medium)
-  - Jose Gaya → Fenerbahçe at LB: strong match (80.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Jayden Oosterwolde** — 79.3/100 (strong match, confidence high)
-  - Jayden Oosterwolde → Fenerbahçe at LB: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
-  - ⚠ Documented discipline record (see mental_profile.notes).
-  - ⚠ Current club publicly not selling.
+- **David Raum** — 83.2/100 (strong match, confidence medium)
+  - David Raum → Fenerbahçe at LB: strong match (83.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (56).
+- **Pep Chavarría** — 83.0/100 (strong match, confidence medium)
+  - Pep Chavarría → Fenerbahçe at LB: strong match (83.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Hugo Bueno** — 82.4/100 (strong match, confidence medium)
+  - Hugo Bueno → Fenerbahçe at LB: strong match (82.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: mobile, pressing No.9 with resale value, 22-26  
 Why: Both senior strikers (Lukaku 33, Muriqi 32) are short-term; Talisca's 27 goals have left the squad.  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Ayase Ueda** — 76.8/100 (good match, confidence medium)
-  - Ayase Ueda → Fenerbahçe at ST: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Juan Santos** — 79.3/100 (strong match, confidence medium)
+  - Juan Santos → Fenerbahçe at ST: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Michele Šego** — 78.6/100 (strong match, confidence medium)
+  - Michele Šego → Fenerbahçe at ST: strong match (78.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Kevin Rodríguez** — 77.4/100 (good match, confidence medium)
+  - Kevin Rodríguez → Fenerbahçe at ST: good match (77.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Gift Orban** — 76.2/100 (good match, confidence medium)
-  - Gift Orban → Fenerbahçe at ST: good match (76.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Andrej Ilić** — 76.1/100 (good match, confidence medium)
-  - Andrej Ilić → Fenerbahçe at ST: good match (76.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### DM — low priority
 Profile: ball-winning, press-resistant No.6, under 27  
 Why: Fred (33) and Semedo were reported for sale; Amrabat is a loan returnee whose long-term future is unclear. UPDATED 2026-09-09: N'Golo Kanté signed from Al-Ittihad (2.5-year deal to Jun 2028) directly addresses this need, though at 34 he is a short-to-medium-term solution, not a long-term one.  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Gjivai Zechiël** — 73.6/100 (good match, confidence medium)
+  - Gjivai Zechiël → Fenerbahçe at DM: good match (73.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Lucien Agoumé** — 73.6/100 (good match, confidence medium)
+  - Lucien Agoumé → Fenerbahçe at DM: good match (73.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (51).
 - **Adrián Bernabé** — 72.4/100 (good match, confidence medium)
   - Adrián Bernabé → Fenerbahçe at DM: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
-- **Kamiel Van de Perre** — 72.3/100 (good match, confidence medium)
-  - Kamiel Van de Perre → Fenerbahçe at DM: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
-- **Nicolai Remberg** — 71.0/100 (good match, confidence medium)
-  - Nicolai Remberg → Fenerbahçe at DM: good match (71.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ### GK — low priority
 Profile: young Turkish goalkeeper as successor  
 Why: Ederson is 33; Livaković returned from loan and is 31.  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Noah Atubolu** — 70.1/100 (good match, confidence medium)
-  - Noah Atubolu → Fenerbahçe at GK: good match (70.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-  - ⚠ Current club publicly not selling.
-- **El Mehdi Al Harrar** — 69.2/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Fenerbahçe at GK: good match (69.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-- **Stanley Nwabali** — 66.2/100 (good match, confidence medium)
-  - Stanley Nwabali → Fenerbahçe at GK: good match (66.2/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (48).
+- **Álex Remiro** — 74.7/100 (good match, confidence medium)
+  - Álex Remiro → Fenerbahçe at GK: good match (74.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Yahia Fofana** — 74.4/100 (good match, confidence medium)
+  - Yahia Fofana → Fenerbahçe at GK: good match (74.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Maduka Okoye** — 72.5/100 (good match, confidence medium)
+  - Maduka Okoye → Fenerbahçe at GK: good match (72.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 
 ## Sources
 

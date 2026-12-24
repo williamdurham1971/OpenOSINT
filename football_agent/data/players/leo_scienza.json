@@ -3,11 +3,16 @@
   "name": "Léo Scienza",
   "age": 27,
   "date_of_birth": "1998-09-13",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "AM",
-  "secondary_positions": ["RW", "LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW",
+    "LW"
+  ],
+  "preferred_foot": "both",
+  "height_cm": 175,
   "current_club": "Southampton",
   "current_club_league": "EFL Championship",
   "contract_until": 2027,
@@ -35,7 +40,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["attacking midfielder/winger", "leading assist provider at Southampton (10 league assists per club preview)", "moved from Heidenheim for EUR 9m in Sept 2025"],
+    "tags": [
+      "attacking midfielder/winger",
+      "leading assist provider at Southampton (10 league assists per club preview)",
+      "moved from Heidenheim for EUR 9m in Sept 2025"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt", "de"],
+    "languages": [
+      "pt",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/L%C3%A9o_Scienza",
     "https://hr.soccerway.com/igrac/scienza-leo/AP2xf66T",
-    "https://theanalyst.com/articles/championship-players-to-watch-stats-2026-27"
+    "https://theanalyst.com/articles/championship-players-to-watch-stats-2026-27",
+    "https://www.transfermarkt.co.uk/leo-scienza/profil/spieler/804219",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Assist tallies differ slightly between sources (8 per Soccerway snippet vs 10 cited in a separate club preview referenced earlier) - the Soccerway figure (8, in 30 apps) used as the season stat line; noted discrepancy so not treated as high confidence. Market value and transfer fee sourced from Soccerway market-value snippet, not directly from Transfermarkt page."
+    "notes": "Assist tallies differ slightly between sources (8 per Soccerway snippet vs 10 cited in a separate club preview referenced earlier) - the Soccerway figure (8, in 30 apps) used as the season stat line; noted discrepancy so not treated as high confidence. Market value and transfer fee sourced from Soccerway market-value snippet, not directly from Transfermarkt page. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

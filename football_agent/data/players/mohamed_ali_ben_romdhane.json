@@ -10,8 +10,8 @@
   "secondary_positions": [
     "DM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Al Ahly",
   "current_club_league": "Egyptian Premier League",
   "contract_until": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1000876/mohamed-ali-ben-romdhane",
-    "https://en.wikipedia.org/wiki/Mohamed_Ali_Ben_Romdhane"
+    "https://en.wikipedia.org/wiki/Mohamed_Ali_Ben_Romdhane",
+    "https://www.transfermarkt.co.uk/mohamed-ali-ben-romdhane/profil/spieler/577881",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 6 Sep 1999. Career path: Esperance de Tunis (2017-2023) -> Ferencvaros (2023-2025) -> Al Ahly (2025-present). Tunisia international with 58 caps, 7 goals. Market value EUR1.0-1.5m range, EUR1.2m used. 2025/26 individual stats not sourced -> null."
+    "notes": "DOB 6 Sep 1999. Career path: Esperance de Tunis (2017-2023) -> Ferencvaros (2023-2025) -> Al Ahly (2025-present). Tunisia international with 58 caps, 7 goals. Market value EUR1.0-1.5m range, EUR1.2m used. 2025/26 individual stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

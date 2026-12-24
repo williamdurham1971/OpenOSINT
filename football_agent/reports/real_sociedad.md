@@ -83,15 +83,15 @@ Profile: experienced left-sided centre-back 24-30
 Why: Elustondo (free) and reportedly Caleta-Car left; Sarr is a loan; 61 GA in 2025/26.  
 Budget: €12m · wage ceiling €n/am net
 
+- **Sean Zawadzki** — 77.3/100 (good match, confidence medium)
+  - Sean Zawadzki → Real Sociedad at CB: good match (77.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
+  - ⚠ Would block a young starter (Jon Martin, 20) — check pathway politics.
 - **Liam Scales** — 76.6/100 (good match, confidence medium)
   - Liam Scales → Real Sociedad at CB: good match (76.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (50).
   - ⚠ Would block a young starter (Jon Martin, 20) — check pathway politics.
 - **Craig Halkett** — 75.1/100 (good match, confidence medium)
   - Craig Halkett → Real Sociedad at CB: good match (75.1/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (50).
   - ⚠ Current club publicly not selling.
-  - ⚠ Would block a young starter (Jon Martin, 20) — check pathway politics.
-- **Thabo Moloisane** — 74.8/100 (good match, confidence medium)
-  - Thabo Moloisane → Real Sociedad at CB: good match (74.8/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Would block a young starter (Jon Martin, 20) — check pathway politics.
 
 ### LW — medium priority
@@ -113,10 +113,11 @@ Budget: €8m · wage ceiling €n/am net
 
 - **Nicolás López** — 72.8/100 (good match, confidence medium)
   - Nicolás López → Real Sociedad at ST: good match (72.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Andrej Ilić** — 69.8/100 (good match, confidence medium)
-  - Andrej Ilić → Real Sociedad at ST: good match (69.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Leandro Godoy** — 69.4/100 (good match, confidence medium)
-  - Leandro Godoy → Real Sociedad at ST: good match (69.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Ante Budimir** — 70.8/100 (good match, confidence medium)
+  - Ante Budimir → Real Sociedad at ST: good match (70.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
+- **Mohamed Bayo** — 70.0/100 (good match, confidence medium)
+  - Mohamed Bayo → Real Sociedad at ST: good match (70.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ## Sources
 

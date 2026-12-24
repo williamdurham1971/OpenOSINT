@@ -3,15 +3,19 @@
   "name": "Saïd El Mala",
   "age": 20,
   "date_of_birth": "2006-08-26",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "both",
+  "height_cm": 187,
   "current_club": "1. FC Köln",
   "current_club_league": "Bundesliga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 45.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de", "ar"],
+    "languages": [
+      "de",
+      "ar"
+    ],
     "family_situation": "Mother German, father Lebanese; brother Malek El Mala is also a professional footballer (public record via Bundesliga.com profile).",
     "public_statements": [],
     "commercial_profile": "FIFA.com profile ('Introducing German starlet Said El Mala') ahead of the 2026 World Cup cycle suggests rising commercial/media profile.",
@@ -66,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Said_El_Mala",
     "https://www.bundesliga.com/en/bundesliga/news/who-is-said-el-mala-cologne-germany-youth-winger-brother-33152",
     "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/said-el-mala-germany-profile",
-    "https://www.bundesliga.com/en/bundesliga/news/cologne-2026-27-season-preview-said-el-mala-rene-wagner-relegation-battle-38830"
+    "https://www.bundesliga.com/en/bundesliga/news/cologne-2026-27-season-preview-said-el-mala-rene-wagner-relegation-battle-38830",
+    "https://www.transfermarkt.co.uk/said-el-mala/profil/spieler/1168219",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "20-year-old German winger, breakout 2025/26 season for 1. FC Koln (13 goals/34 apps, competition level not fully specified in snippets -- Koln was promoted to the Bundesliga for 2025/26 so this is treated as his debut top-flight campaign), signed a new contract in summer 2026 and now wears the number 10 shirt. Minutes/assists, market value, contract length and wages not publicly available -> null. Fits the pilot's 18-27 target age band; Koln is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "20-year-old German winger, breakout 2025/26 season for 1. FC Koln (13 goals/34 apps, competition level not fully specified in snippets -- Koln was promoted to the Bundesliga for 2025/26 so this is treated as his debut top-flight campaign), signed a new contract in summer 2026 and now wears the number 10 shirt. Minutes/assists, market value, contract length and wages not publicly available -> null. Fits the pilot's 18-27 target age band; Koln is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-27)."
   }
 }

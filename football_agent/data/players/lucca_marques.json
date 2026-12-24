@@ -3,15 +3,19 @@
   "name": "Lucca",
   "age": 19,
   "date_of_birth": "2007-06-14",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "LW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 172,
   "current_club": "São Paulo FC",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 80,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://www.terra.com.br/esportes/sao-paulo/novo-vinculo-de-lucca-com-o-sao-paulo-tem-multa-de-r-500-milhoes-para-o-exterior,7604e873ce1d6d492c5b8f26211b3b0808b88lbk.html",
     "https://www.saopaulofc.net/lucca-renova-contrato-com-o-tricolor/",
     "https://en.wikipedia.org/wiki/Lucca_(footballer,_born_2007)",
-    "https://www.fotmob.com/players/1744830/lucca-marques"
+    "https://www.fotmob.com/players/1744830/lucca-marques",
+    "https://www.transfermarkt.co.uk/lucca/profil/spieler/1269378",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract renewal to April 2028 with an EUR 80m release clause for foreign clubs (reported as BRL ~508.8m) is corroborated by multiple Brazilian outlets (terra.com.br, saopaulofc.net) -> 'not for sale' reflects that the release clause itself is the buyout mechanism, not a report of a specific rejected bid. European interest (PSV/Ajax/Porto) is reported as informal monitoring, not confirmed approaches (arqtricolor.com), so no estimated_fee_eur_m is set. Player_id uses 'lucca_marques' (full name Lucca Marques Alencar per fotmob) to avoid collision with other 'Lucca' entries in Brazilian football. Height, foot, market value and wage not found -> null."
+    "notes": "Contract renewal to April 2028 with an EUR 80m release clause for foreign clubs (reported as BRL ~508.8m) is corroborated by multiple Brazilian outlets (terra.com.br, saopaulofc.net) -> 'not for sale' reflects that the release clause itself is the buyout mechanism, not a report of a specific rejected bid. European interest (PSV/Ajax/Porto) is reported as informal monitoring, not confirmed approaches (arqtricolor.com), so no estimated_fee_eur_m is set. Player_id uses 'lucca_marques' (full name Lucca Marques Alencar per fotmob) to avoid collision with other 'Lucca' entries in Brazilian football. Height, foot, market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

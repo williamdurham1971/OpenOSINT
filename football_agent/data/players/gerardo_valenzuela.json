@@ -3,15 +3,19 @@
   "name": "Gerardo Valenzuela",
   "age": 21,
   "date_of_birth": "2004-09-28",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "FC Cincinnati",
   "current_club_league": "MLS",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -42,7 +46,9 @@
       "2026 MLS: 1 goal, 1 assist, 776 minutes, 2 yellow cards, 1 red card"
     ],
     "best_system": [],
-    "weak_in": ["disciplinary red card recorded in 2026"]
+    "weak_in": [
+      "disciplinary red card recorded in 2026"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +59,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "es"],
+    "languages": [
+      "en",
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +75,13 @@
     "https://en.wikipedia.org/wiki/Gerardo_Valenzuela",
     "https://www.fotmob.com/players/1362857/gerardo-valenzuela",
     "https://www.mlssoccer.com/players/gerardo-valenzuela/",
-    "https://www.fccincinnati.com/players/gerardo-valenzuela/"
+    "https://www.fccincinnati.com/players/gerardo-valenzuela/",
+    "https://www.transfermarkt.co.uk/gerardo-valenzuela/profil/spieler/999302",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, US nationality (USA U21, born Boca Raton FL - not Mexico), and homegrown signing history confirmed via Wikipedia. Contract reported as running through 2026 with club options for 2027/2028 -> contract_until entered conservatively as the guaranteed 2026 year. 2026 stats (1g/1a/776 min/2 yellow/1 red) from FotMob snippet; apps/starts not broken out separately -> null. Career total with Cincinnati (70 apps, 7 goals) noted in style_profile as a multi-season aggregate, not single-season."
+    "notes": "DOB, US nationality (USA U21, born Boca Raton FL - not Mexico), and homegrown signing history confirmed via Wikipedia. Contract reported as running through 2026 with club options for 2027/2028 -> contract_until entered conservatively as the guaranteed 2026 year. 2026 stats (1g/1a/776 min/2 yellow/1 red) from FotMob snippet; apps/starts not broken out separately -> null. Career total with Cincinnati (70 apps, 7 goals) noted in style_profile as a multi-season aggregate, not single-season. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

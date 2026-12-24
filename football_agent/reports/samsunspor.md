@@ -86,34 +86,34 @@ Budget: €3m · wage ceiling €n/am net
 - **Craig Halkett** — 80.8/100 (strong match, confidence medium)
   - Craig Halkett → Samsunspor at CB: strong match (80.8/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (54).
   - ⚠ Current club publicly not selling.
-- **Pierre Kalulu** — 77.3/100 (good match, confidence medium)
-  - Pierre Kalulu → Samsunspor at CB: good match (77.3/100). Driven by positional need and statistical fit; weakest area is financial feasibility (50).
-  - ⚠ Current club publicly not selling.
+- **Sean Zawadzki** — 79.5/100 (strong match, confidence medium)
+  - Sean Zawadzki → Samsunspor at CB: strong match (79.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### ST — high priority
 Profile: proven Süper Lig scorer  
 Why: Only Fatih Kaya and Mohamed Bayo listed as forwards; Ndiaye loaned out.  
 Budget: €3m · wage ceiling €n/am net
 
+- **Umut Bozok** — 82.2/100 (strong match, confidence medium)
+  - Umut Bozok → Samsunspor at ST: strong match (82.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 81.8/100 (strong match, confidence medium)
   - Nicolás López → Samsunspor at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 78.3/100 (strong match, confidence medium)
-  - Leandro Godoy → Samsunspor at ST: strong match (78.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Nikita Iosifov** — 78.2/100 (strong match, confidence medium)
-  - Nikita Iosifov → Samsunspor at ST: strong match (78.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Ante Budimir** — 80.8/100 (strong match, confidence medium)
+  - Ante Budimir → Samsunspor at ST: strong match (80.8/100). Driven by positional need and statistical fit; weakest area is age & contract (55).
+  - ⚠ Current club publicly not selling.
 
 ### RB — low priority
 Profile: right-back cover  
 Why: Zeki Yavru departed; Joe Mendes the only listed specialist.  
 Budget: €1m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 66.9/100 (good match, confidence medium)
-  - Arnau Martínez → Samsunspor at RB: good match (66.9/100). Driven by statistical fit and positional need; weakest area is positional need (48).
-- **Mattia Zanotti** — 65.5/100 (possible, confidence medium)
-  - Mattia Zanotti → Samsunspor at RB: possible (65.5/100). Driven by statistical fit and positional need; weakest area is positional need (48).
+- **Nathaniel Atkinson** — 64.5/100 (possible, confidence medium)
+  - Nathaniel Atkinson → Samsunspor at RB: possible (64.5/100). Driven by financial feasibility and tactical / system fit; weakest area is statistical fit (48).
 - **Pierre Kalulu** — 63.9/100 (possible, confidence medium)
   - Pierre Kalulu → Samsunspor at RB: possible (63.9/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (33).
   - ⚠ Current club publicly not selling.
+- **Zayed Sultan** — 63.3/100 (possible, confidence medium)
+  - Zayed Sultan → Samsunspor at RB: possible (63.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

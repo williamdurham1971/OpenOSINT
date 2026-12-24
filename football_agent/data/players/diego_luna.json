@@ -13,11 +13,11 @@
     "RW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 173,
   "current_club": "Real Salt Lake",
   "current_club_league": "MLS",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": 5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -76,11 +76,13 @@
   "sources": [
     "https://www.fotmob.com/players/1252636/diego-luna",
     "https://www.rsl.com/players/diego-luna/stats/",
-    "https://www.transferfeed.com/players/diego-luna/331147"
+    "https://www.transferfeed.com/players/diego-luna/331147",
+    "https://www.transfermarkt.co.uk/diego-luna/profil/spieler/880626",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 31 Dec 2026 (FotMob) - MLS contracts often carry club options; unverified. 2026 MLS season in progress: 5 goals, 3 assists, 1,070 min (FotMob). Full 2025 MLS figures not retrieved. FootballTransfers xTV EUR 4.6m not Transfermarkt -> null. Fee is researcher's estimate. Nationality USA (international) with Mexican heritage."
+    "notes": "Contract to 31 Dec 2026 (FotMob) - MLS contracts often carry club options; unverified. 2026 MLS season in progress: 5 goals, 3 assists, 1,070 min (FotMob). Full 2025 MLS figures not retrieved. FootballTransfers xTV EUR 4.6m not Transfermarkt -> null. Fee is researcher's estimate. Nationality USA (international) with Mexican heritage. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

@@ -33,7 +33,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 18.0,
+    "market_value_date": "2023-06-23"
   },
   "destination_context": {
     "coach": "İsmail Kartal",
@@ -62,11 +64,13 @@
     "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
     "https://fbref.com/en/squads/ae1e2d7d/2023-2024/c26/Fenerbahce-Stats-Super-Lig",
     "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2022",
-    "https://www.dailysabah.com/sports/football/turkish-super-lig-giants-go-all-in-for-transfers-ahead-of-new-season"
+    "https://www.dailysabah.com/sports/football/turkish-super-lig-giants-go-all-in-for-transfers-ahead-of-new-season",
+    "https://www.transfermarkt.co.uk/sebastian-szymanski/profil/spieler/320748",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee EUR9.75m (press). Pre stats FBref/StatsCrew agree. Coach Kartal is general record, not confirmed in search. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR9.75m (press). Pre stats FBref/StatsCrew agree. Coach Kartal is general record, not confirmed in search. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Mahir Emreli",
   "age": 29,
   "date_of_birth": "1997-07-01",
-  "nationality": ["AZE"],
+  "nationality": [
+    "AZE"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 187,
   "current_club": "Raków Częstochowa",
   "current_club_league": "Ekstraklasa",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.6,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["experienced striker, 61-cap Azerbaijan international", "joined Raków on loan from 1.FC Kaiserslautern until end of 2026/27 with an option to buy", "career includes Kaiserslautern, Nurnberg, Dinamo Zagreb, Konyaspor, Legia Warszawa, Qarabag FK, FK Baki -- has previously played in the Ekstraklasa (Legia)"],
+    "tags": [
+      "experienced striker, 61-cap Azerbaijan international",
+      "joined Raków on loan from 1.FC Kaiserslautern until end of 2026/27 with an option to buy",
+      "career includes Kaiserslautern, Nurnberg, Dinamo Zagreb, Konyaspor, Legia Warszawa, Qarabag FK, FK Baki -- has previously played in the Ekstraklasa (Legia)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["az", "de"],
+    "languages": [
+      "az",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Mahir_Emreli",
     "https://ekstraklasa.org/en/news/familiar-face-mahir-emreli-joins-rakow-czestochowa/",
     "https://www.rakow.com/en/w/mahir-emreli-nowym-zawodnikiem-rakowa-",
-    "https://www.fotmob.com/players/464251/mahir-emreli"
+    "https://www.fotmob.com/players/464251/mahir-emreli",
+    "https://www.transfermarkt.co.uk/mahir-emreli/profil/spieler/255957",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "3 goals, 1 assist figure is for the 2026/27 Ekstraklasa season (current, early-season sample) per FotMob snippet, not a completed 2025/26 season -- he joined Rakow on loan from Kaiserslautern in the 2026 window. Loan deal runs to end of 2026/27 with an option to buy; contract_until reflects the loan term. Market value, fee and wage unknown -> null."
+    "notes": "3 goals, 1 assist figure is for the 2026/27 Ekstraklasa season (current, early-season sample) per FotMob snippet, not a completed 2025/26 season -- he joined Rakow on loan from Kaiserslautern in the 2026 window. Loan deal runs to end of 2026/27 with an option to buy; contract_until reflects the loan term. Market value, fee and wage unknown -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

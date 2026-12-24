@@ -3,15 +3,19 @@
   "name": "Sergi Solans",
   "age": 23,
   "date_of_birth": "2003-02-26",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Real Salt Lake",
   "current_club_league": "MLS",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Sergi_Solans",
     "https://www.fotmob.com/players/1907793/sergi-solans",
-    "https://www.rsl.com/news/red-hot-real-salt-lake-duo-diego-luna-sergi-solans-recognized-with-mls-matchday-8-team-of-the-matchday-best-xi-selections"
+    "https://www.rsl.com/news/red-hot-real-salt-lake-duo-diego-luna-sergi-solans-recognized-with-mls-matchday-8-team-of-the-matchday-best-xi-selections",
+    "https://www.transfermarkt.co.uk/sergi-solans/profil/spieler/1090787",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, contract length, and 2026 stats (3 goals in 341 minutes) from Wikipedia/Fotmob/RSL.com snippets. Full-season apps and market value not found -> null. Useful as a fresh RSL signing given Diego Luna's 2026 season-ending knee injury reduces RSL's current attacking options."
+    "notes": "DOB, nationality, contract length, and 2026 stats (3 goals in 341 minutes) from Wikipedia/Fotmob/RSL.com snippets. Full-season apps and market value not found -> null. Useful as a fresh RSL signing given Diego Luna's 2026 season-ending knee injury reduces RSL's current attacking options. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

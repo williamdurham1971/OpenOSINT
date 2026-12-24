@@ -25,8 +25,8 @@
     "season": "2022/23",
     "competition": "Premier League",
     "apps": 37,
-    "starts": null,
-    "minutes": null,
+    "starts": 34,
+    "minutes": 3141,
     "goals": 1,
     "assists": 1,
     "injury_days_prev_2_seasons": null,
@@ -35,7 +35,9 @@
       "ball-winner",
       "press-resistant"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 75.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Mauricio Pochettino",
@@ -64,11 +66,13 @@
     "https://aws.fbref.com/en/squads/cff3d9bb/2023-2024/Chelsea-Stats",
     "https://www.chelseafc.com/en/news/article/2023-24-the-stats-of-chelseas-season",
     "https://www.sporting-heroes.net/football/chelsea-fc/moises-caicedo-16750/premier-league-appearances_a44481",
-    "https://www.squawka.com/en/features/moises-caicedo-through-the-years/"
+    "https://www.squawka.com/en/features/moises-caicedo-through-the-years/",
+    "https://www.transfermarkt.co.uk/moises-caicedo/profil/spieler/687626",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee conflicting: GBP 115m (Squawka) vs GBP 105m (Sporting Heroes) - EUR 116m approximate. Season-1 from FBref (35/33/2866 min/1G/3A); Sporting Heroes says 30 apps/0 goals - conflict noted. Pre Brighton 2022/23 37 apps/1G (Sporting Heroes), 1 assist (Squawka). age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Fee conflicting: GBP 115m (Squawka) vs GBP 105m (Sporting Heroes) - EUR 116m approximate. Season-1 from FBref (35/33/2866 min/1G/3A); Sporting Heroes says 30 apps/0 goals - conflict noted. Pre Brighton 2022/23 37 apps/1G (Sporting Heroes), 1 assist (Squawka). age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.starts, pre_transfer.minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

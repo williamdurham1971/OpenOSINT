@@ -17,7 +17,7 @@
   "current_club": "Brighton & Hove Albion",
   "current_club_league": "Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -72,11 +72,13 @@
     "https://www.leedsunited.com/en/news/pascal-struijk-joins-brighton-and-hove-albion",
     "https://www.matchbingo.co.uk/english-premier-league/2025/leeds/pascal-struijk",
     "https://ca.soccerway.com/player/struijk-pascal/dQgXn8kR",
-    "https://footystats.org/players/netherlands/pascal-struijk"
+    "https://footystats.org/players/netherlands/pascal-struijk",
+    "https://www.transfermarkt.co.uk/pascal-struijk/profil/spieler/410708",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Joined Brighton from Leeds in summer 2026 (Leeds official site); his Leeds contract ran to 30 Jun 2027 but the length of the Brighton deal and the fee were NOT seen -> contract_until null. 2025/26 at Leeds: 34 PL apps, 7 clean sheets, 1.57 tackles + 1.17 interceptions p90 (Matchbingo). Transfermarkt value not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Joined Brighton from Leeds in summer 2026 (Leeds official site); his Leeds contract ran to 30 Jun 2027 but the length of the Brighton deal and the fee were NOT seen -> contract_until null. 2025/26 at Leeds: 34 PL apps, 7 clean sheets, 1.57 tackles + 1.17 interceptions p90 (Matchbingo). Transfermarkt value not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-03)."
   }
 }

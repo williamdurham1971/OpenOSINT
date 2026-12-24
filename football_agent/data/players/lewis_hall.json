@@ -12,23 +12,23 @@
     "CM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 179,
   "current_club": "Newcastle United",
   "current_club_league": "Premier League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 40.0,
   "estimated_fee_eur_m": 40,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
   "availability": "not for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "Premier League",
+    "apps": 30,
+    "starts": 24,
+    "minutes": 2180,
+    "goals": 1,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -70,11 +70,13 @@
     "https://www.spotrac.com/epl/player/_/id/84460/lewis-hall",
     "https://www.fotmob.com/players/1197655/lewis-hall",
     "https://www.footballtransfers.com/en/players/lewis-hall-2",
-    "https://www.premierleague.com/en/players/487838/lewis-hall/stats"
+    "https://www.premierleague.com/en/players/487838/lewis-hall/stats",
+    "https://www.transfermarkt.co.uk/lewis-hall/profil/spieler/670858",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2029 (Spotrac). Search snippets only returned 2026/27 early-season data (269 min, 1 assist) - 2025/26 stats NOT retrieved -> null. Market value EUR 27-35m per FotMob/ETV, Transfermarkt not seen -> null. Joined from Chelsea Jul 2024 for ~EUR 33m. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2029 (Spotrac). Search snippets only returned 2026/27 early-season data (269 min, 1 assist) - 2025/26 stats NOT retrieved -> null. Market value EUR 27-35m per FotMob/ETV, Transfermarkt not seen -> null. Joined from Chelsea Jul 2024 for ~EUR 33m. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

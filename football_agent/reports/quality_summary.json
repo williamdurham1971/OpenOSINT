@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-07",
+  "today": "2026-12-24",
   "thresholds_days": {
     "fresh_lt": 30,
     "stale_gt": 90
@@ -7,16 +7,16 @@
   "players": {
     "count": 1004,
     "freshness": {
-      "aging": 965,
-      "stale": 39
+      "stale": 550,
+      "aging": 454
     },
     "confidence": {
       "medium": 668,
       "low": 306,
       "high": 30
     },
-    "mean_completeness_pct": 16.3,
-    "median_age_days": 87,
+    "mean_completeness_pct": 22.1,
+    "median_age_days": 104,
     "no_sources": 0
   },
   "clubs": {
@@ -31,7 +31,7 @@
       "low-medium": 2
     },
     "mean_completeness_pct": 12.4,
-    "median_age_days": 0,
+    "median_age_days": 17,
     "no_sources": 0
   }
 }

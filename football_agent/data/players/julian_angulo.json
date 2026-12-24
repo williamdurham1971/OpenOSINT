@@ -3,15 +3,17 @@
   "name": "Julián Angulo",
   "age": 24,
   "date_of_birth": "2002-05-14",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "Millonarios FC",
   "current_club_league": "Categoría Primera A (Colombia)",
   "contract_until": 2026,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-confirmo-su-cuarta-contratacion-para-2026-julian-angulo-la-nueva-cara-azul-3520157",
     "https://millonarios.com.co/comunicado-oficial-julian-angulo/",
-    "https://www.sofascore.com/football/player/julian-angulo/1175035"
+    "https://www.sofascore.com/football/player/julian-angulo/1175035",
+    "https://www.transfermarkt.co.uk/julian-angulo/profil/spieler/867466",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Loan (with purchase option) from DIM to Millonarios through Dec 2026, confirmed by both eltiempo.com and Millonarios' own official statement -> contract_until set to end of the loan term, 'loan possible' reflects the purchase-option structure already in place rather than a new transfer rumor. 2025/26 stat line is his final season at Llaneros (his club immediately prior to the DIM purchase and Millonarios loan), since Millonarios-specific 2026 numbers were not found in the available snippets -> treat as pre-move form. Height, wage, market value, fee not found -> null. Age reported inconsistently across snippets (23 vs 24) - date of birth 14 May 2002 used to compute 24 as of 2026-09-11."
+    "notes": "Loan (with purchase option) from DIM to Millonarios through Dec 2026, confirmed by both eltiempo.com and Millonarios' own official statement -> contract_until set to end of the loan term, 'loan possible' reflects the purchase-option structure already in place rather than a new transfer rumor. 2025/26 stat line is his final season at Llaneros (his club immediately prior to the DIM purchase and Millonarios loan), since Millonarios-specific 2026 numbers were not found in the available snippets -> treat as pre-move form. Height, wage, market value, fee not found -> null. Age reported inconsistently across snippets (23 vs 24) - date of birth 14 May 2002 used to compute 24 as of 2026-09-11. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

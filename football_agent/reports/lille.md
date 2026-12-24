@@ -86,13 +86,12 @@ Profile: ball-progressing 8 with resale value, 20-24
 Why: Bouaddi sold to Manchester City; Önal and Kjaergaard are the only midfield arrivals  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Farès Chaïbi** — 81.8/100 (strong match, confidence medium)
-  - Farès Chaïbi → Lille at CM: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
-- **Musab Al-Juwayr** — 81.5/100 (strong match, confidence medium)
-  - Musab Al-Juwayr → Lille at CM: strong match (81.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Adrián Bernabé** — 80.8/100 (strong match, confidence medium)
-  - Adrián Bernabé → Lille at CM: strong match (80.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Kacper Kozłowski** — 85.0/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Lille at CM: strong match (85.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Gjivai Zechiël** — 82.1/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Lille at CM: strong match (82.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Jakob Breum** — 81.9/100 (strong match, confidence medium)
+  - Jakob Breum → Lille at CM: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### LW — medium priority
 Profile: 1v1 dribbler, 20-24  
@@ -101,36 +100,34 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **Oswin Appollis** — 77.5/100 (good match, confidence medium)
   - Oswin Appollis → Lille at LW: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Alassane Gueye** — 73.4/100 (good match, confidence medium)
-  - Alassane Gueye → Lille at LW: good match (73.4/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Hugo Álvarez** — 72.2/100 (good match, confidence medium)
-  - Hugo Álvarez → Lille at LW: good match (72.2/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **El Bilal Touré** — 76.5/100 (good match, confidence medium)
+  - El Bilal Touré → Lille at LW: good match (76.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Noah Saviolo** — 74.3/100 (good match, confidence medium)
+  - Noah Saviolo → Lille at LW: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### RB — medium priority
 Profile: experienced right-back, 24-29  
 Why: Meunier left on a free; Tiago Santos and Hamidi are the options  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Arnau Martínez** — 80.0/100 (strong match, confidence medium)
+  - Arnau Martínez → Lille at RB: strong match (80.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Rodrigo Pinheiro** — 79.1/100 (strong match, confidence medium)
+  - Rodrigo Pinheiro → Lille at RB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Fikayo Tomori** — 77.4/100 (good match, confidence medium)
   - Fikayo Tomori → Lille at RB: good match (77.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Chris Richards** — 75.6/100 (good match, confidence medium)
-  - Chris Richards → Lille at RB: good match (75.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
-  - ⚠ Current club publicly not selling.
-- **Pierre Kalulu** — 72.2/100 (good match, confidence high)
-  - Pierre Kalulu → Lille at RB: good match (72.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
 
 ### ST — low priority
 Profile: mobile backup 9  
 Why: Giroud is 39; Ueda now first choice, Igamane injured at the start of the season  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Nicolás López** — 67.8/100 (good match, confidence medium)
-  - Nicolás López → Lille at ST: good match (67.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Andrej Ilić** — 66.2/100 (good match, confidence medium)
-  - Andrej Ilić → Lille at ST: good match (66.2/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
-- **El Bilal Touré** — 65.9/100 (possible, confidence medium)
-  - El Bilal Touré → Lille at ST: possible (65.9/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Paul Onuachu** — 68.2/100 (good match, confidence medium)
+  - Paul Onuachu → Lille at ST: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
+- **Mohamed Bayo** — 68.0/100 (good match, confidence medium)
+  - Mohamed Bayo → Lille at ST: good match (68.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Juan Santos** — 67.8/100 (good match, confidence medium)
+  - Juan Santos → Lille at ST: good match (67.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
 
 ## Sources
 

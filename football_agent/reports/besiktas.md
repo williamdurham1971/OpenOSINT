@@ -90,9 +90,8 @@ Budget: €8m · wage ceiling €n/am net
   - Andrej Ilić → Beşiktaş at ST: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Leandro Godoy** — 79.0/100 (strong match, confidence medium)
   - Leandro Godoy → Beşiktaş at ST: strong match (79.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Gorka Guruzeta** — 75.1/100 (good match, confidence medium)
-  - Gorka Guruzeta → Beşiktaş at ST: good match (75.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
+- **Michele Šego** — 77.1/100 (good match, confidence medium)
+  - Michele Šego → Beşiktaş at ST: good match (77.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### CB — medium priority
 Profile: available, experienced centre-back 24-30  
@@ -111,12 +110,13 @@ Profile: cover right-back
 Why: Murillo adductor strain Dec 2026; Taylan Bulut only listed alternative.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 68.4/100 (good match, confidence medium)
-  - Arnau Martínez → Beşiktaş at RB: good match (68.4/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (48).
-- **Mattia Zanotti** — 66.3/100 (good match, confidence medium)
-  - Mattia Zanotti → Beşiktaş at RB: good match (66.3/100). Driven by statistical fit and positional need; weakest area is positional need (48).
-- **Colby Donovan** — 65.2/100 (possible, confidence medium)
-  - Colby Donovan → Beşiktaş at RB: possible (65.2/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (48).
+- **Kevin Amaro** — 70.1/100 (good match, confidence medium)
+  - Kevin Amaro → Beşiktaş at RB: good match (70.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
+- **Ian Garguez** — 66.3/100 (good match, confidence medium)
+  - Ian Garguez → Beşiktaş at RB: good match (66.3/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
+- **Ronan Kpakio** — 66.3/100 (good match, confidence medium)
+  - Ronan Kpakio → Beşiktaş at RB: good match (66.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

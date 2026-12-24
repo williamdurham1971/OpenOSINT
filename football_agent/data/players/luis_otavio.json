@@ -3,15 +3,19 @@
   "name": "Luis Otávio",
   "age": 19,
   "date_of_birth": "2007-04-12",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Orlando City SC",
   "current_club_league": "MLS",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": 3.2,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Luis_Ot%C3%A1vio_(footballer,_born_2007)",
     "https://www.mlssoccer.com/news/orlando-city-acquire-brazilian-midfielder-luis-otavio",
     "https://www.orlandocitysc.com/news/orlando-city-sc-acquires-midfielder-luis-otavio",
-    "https://fieldlevelmedia.com/mls/orlando-city-sign-brazilian-teenager-luis-otavio/"
+    "https://fieldlevelmedia.com/mls/orlando-city-sign-brazilian-teenager-luis-otavio/",
+    "https://www.transfermarkt.co.uk/luis-otavio/profil/spieler/1253921",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, Internacional background, and Orlando City transfer terms (USD 3.2m fee for 60% of economic rights, contract 'through 2027-28 with club option for 2028-29') confirmed via Wikipedia/MLSSoccer.com. contract_until entered as 2028 reflecting the guaranteed portion. 2026 stats (18 apps, 1 goal) from Wikipedia; minutes/starts/assists not found -> null. Market value and wage not found -> null."
+    "notes": "DOB, Internacional background, and Orlando City transfer terms (USD 3.2m fee for 60% of economic rights, contract 'through 2027-28 with club option for 2028-29') confirmed via Wikipedia/MLSSoccer.com. contract_until entered as 2028 reflecting the guaranteed portion. 2026 stats (18 apps, 1 goal) from Wikipedia; minutes/starts/assists not found -> null. Market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

@@ -3,7 +3,9 @@
   "name": "Max Rosenfelder",
   "age": 23,
   "date_of_birth": "2003-02-10",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -19,8 +21,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
+    "apps": 12,
+    "starts": 5,
     "minutes": 491,
     "goals": 0,
     "assists": 0,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/en-GB/players/1281107/max-rosenfelder",
     "https://www.bundesliga.com/en/player/max-rosenfelder",
-    "https://www.getfootballnewsgermany.com/2026/bundesliga-freiburg-preview-26/"
+    "https://www.getfootballnewsgermany.com/2026/bundesliga-freiburg-preview-26/",
+    "https://www.transfermarkt.co.uk/max-rosenfelder/profil/spieler/599419",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, foot, market value (EUR 3.3m per FotMob, cited elsewhere as EUR 7.7m) and 2025/26 Bundesliga minutes (491) from FotMob/Bundesliga.com snippets. Contract-until, apps/starts breakdown and assists-for-career not clearly separable in snippets -> null. Top-speed and playing-style detail from Get Football News Germany's 2026/27 Freiburg tactical preview."
+    "notes": "DOB, height, foot, market value (EUR 3.3m per FotMob, cited elsewhere as EUR 7.7m) and 2025/26 Bundesliga minutes (491) from FotMob/Bundesliga.com snippets. Contract-until, apps/starts breakdown and assists-for-career not clearly separable in snippets -> null. Top-speed and playing-style detail from Get Football News Germany's 2026/27 Freiburg tactical preview. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts."
   }
 }

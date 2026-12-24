@@ -3,14 +3,16 @@
   "name": "Yann Gboua",
   "age": 18,
   "date_of_birth": "2008-02-26",
-  "nationality": ["BEL"],
+  "nationality": [
+    "BEL"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Standard Liège",
   "current_club_league": "Belgian Pro League",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": null,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["academy forward, debuted for reserve side SL16 FC in 2024", "scored the winning goal in a 2024 first-team friendly vs NEC", "included in first-team squad for opening 2024/25 fixture vs Genk under Ivan Leko"],
+    "tags": [
+      "academy forward, debuted for reserve side SL16 FC in 2024",
+      "scored the winning goal in a 2024 first-team friendly vs NEC",
+      "included in first-team squad for opening 2024/25 fixture vs Genk under Ivan Leko"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Yann_Gboua",
     "https://fbref.com/en/players/3e5af0e9/Yann-Gboua",
-    "https://www.espn.com/soccer/player/_/id/388122/yann-gboua"
+    "https://www.espn.com/soccer/player/_/id/388122/yann-gboua",
+    "https://www.transfermarkt.co.uk/yann-gboua/profil/spieler/1257377",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "SPECULATIVE/EARLY-STAGE PROFILE: available sources only document reserve-team (SL16 FC) appearances and pre-season friendly involvement (2024); no verified 2025/26 senior Belgian Pro League appearance/goal/minutes data could be found -> all 2025/26 stat fields set to null rather than guessed. Included because he is a real, named, rostered Standard Liège academy forward with genuine first-team-squad involvement documented by Wikipedia/ESPN, but this is a lower-certainty prospect entry than most others in this batch and should be re-verified before being treated as a live transfer target. Height, foot, contract, agent status, and availability all unverified -> null."
+    "notes": "SPECULATIVE/EARLY-STAGE PROFILE: available sources only document reserve-team (SL16 FC) appearances and pre-season friendly involvement (2024); no verified 2025/26 senior Belgian Pro League appearance/goal/minutes data could be found -> all 2025/26 stat fields set to null rather than guessed. Included because he is a real, named, rostered Standard Liège academy forward with genuine first-team-squad involvement documented by Wikipedia/ESPN, but this is a lower-certainty prospect entry than most others in this batch and should be re-verified before being treated as a live transfer target. Height, foot, contract, agent status, and availability all unverified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled contract_until."
   }
 }

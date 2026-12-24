@@ -3,11 +3,13 @@
   "name": "Asier Hierro",
   "age": 21,
   "date_of_birth": "2005-05-06",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 190,
   "current_club": "Athletic Bilbao",
   "current_club_league": "La Liga",
   "contract_until": 2027,
@@ -52,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "eu"],
+    "languages": [
+      "es",
+      "eu"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Asier_Hierro",
     "https://www.athletic-club.eus/en/players/asier-hierro-campo/",
-    "https://us.soccerway.com/player/hierro-asier/I9fA6vQP/"
+    "https://us.soccerway.com/player/hierro-asier/I9fA6vQP/",
+    "https://www.transfermarkt.co.uk/asier-hierro/profil/spieler/1056970",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, contract-until-2027, and 2025/26 stats (4 apps, 33 min total, all as substitute, 0G/0A) from Wikipedia/Athletic Club official/Soccerway snippets. Market value, wage, height, foot not found -> null."
+    "notes": "DOB, contract-until-2027, and 2025/26 stats (4 apps, 33 min total, all as substitute, 0G/0A) from Wikipedia/Athletic Club official/Soccerway snippets. Market value, wage, height, foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

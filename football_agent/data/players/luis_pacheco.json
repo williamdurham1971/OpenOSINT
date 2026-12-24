@@ -3,15 +3,19 @@
   "name": "Luis Pacheco",
   "age": 18,
   "date_of_birth": "2008-02-02",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
+  "secondary_positions": [
+    "CM"
+  ],
   "preferred_foot": "right",
   "height_cm": 181,
   "current_club": "SE Palmeiras",
   "current_club_league": "Brasileirão Série A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://issoefutebol.com/luis-pacheco-analise-ascensao-palmeiras/",
     "https://issoefutebol.com/luis-pacheco-palmeiras-estreia-juventude-analise/",
     "https://www.fotmob.com/players/1799734/luis-felipe",
-    "https://www.palmeiras.com.br/jogadores/luis-felipe-pacheco-da-costa/"
+    "https://www.palmeiras.com.br/jogadores/luis-felipe-pacheco-da-costa/",
+    "https://www.transfermarkt.co.uk/luis-pacheco/profil/spieler/1268048",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very early-career profile: only 66 senior minutes recorded (Fotmob) plus 7 Palmeiras U20 appearances in 2026, with no goals in either. 'Already attracts interest from European teams while still in the academy' and the planned contract extension to 2030 come from a single search-result summary (source not independently re-verified beyond the aggregated snippet) -> confidence kept low and 'not for sale' reflects the club's protective contract strategy rather than a rejected bid. Contract_until, market value, wage, fee not found -> null."
+    "notes": "Very early-career profile: only 66 senior minutes recorded (Fotmob) plus 7 Palmeiras U20 appearances in 2026, with no goals in either. 'Already attracts interest from European teams while still in the academy' and the planned contract extension to 2030 come from a single search-result summary (source not independently re-verified beyond the aggregated snippet) -> confidence kept low and 'not for sale' reflects the club's protective contract strategy rather than a rejected bid. Contract_until, market value, wage, fee not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-26)."
   }
 }

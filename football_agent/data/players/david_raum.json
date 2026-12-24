@@ -24,8 +24,8 @@
   "stats_2025_26": {
     "competition": "Bundesliga",
     "apps": 30,
-    "starts": null,
-    "minutes": null,
+    "starts": 29,
+    "minutes": 2556,
     "goals": 3,
     "assists": 7,
     "xg": null,
@@ -80,11 +80,13 @@
     "https://footystats.org/players/germany/david-raum",
     "https://bulinews.com/raum-confirms-stay-leipzig-until-least-the-end-his-current-contract",
     "https://sports.yahoo.com/articles/david-raum-opens-door-contract-121100900.html",
-    "https://strettynews.com/2026/08/27/david-raum-transfer-united/"
+    "https://strettynews.com/2026/08/27/david-raum-transfer-united/",
+    "https://www.transfermarkt.co.uk/david-raum/profil/spieler/318204",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "CLUB AFTER SUMMER 2026: RB Leipzig - player publicly confirmed in Aug 2026 he stays for 2026/27; Manchester United interest (late Aug) did not produce a deal per snippets. Contract to 30 Jun 2027, no extension talks yet. market_value_eur_m = Transfermarkt EUR 22.0m (May 2026 per report; 22.8m on a later aggregator). release_clause_eur_m 40 = widely reported ~GBP 34m / EUR 40m clause; intermediaries suggested a negotiated fee under GBP 30m. estimated_fee_eur_m 30 = researcher estimate for Jan/summer 2027 given the expiring contract (free agent from Jul 2027 if not extended). 2025/26 Bundesliga: 30 apps, 3 goals, 7 assists, 6 yellows, 11 clean sheets; tackles+interceptions p90 = 1.73 + 1.16 = 2.89 (FootyStats). Minutes/starts null."
+    "notes": "CLUB AFTER SUMMER 2026: RB Leipzig - player publicly confirmed in Aug 2026 he stays for 2026/27; Manchester United interest (late Aug) did not produce a deal per snippets. Contract to 30 Jun 2027, no extension talks yet. market_value_eur_m = Transfermarkt EUR 22.0m (May 2026 per report; 22.8m on a later aggregator). release_clause_eur_m 40 = widely reported ~GBP 34m / EUR 40m clause; intermediaries suggested a negotiated fee under GBP 30m. estimated_fee_eur_m 30 = researcher estimate for Jan/summer 2027 given the expiring contract (free agent from Jul 2027 if not extended). 2025/26 Bundesliga: 30 apps, 3 goals, 7 assists, 6 yellows, 11 clean sheets; tackles+interceptions p90 = 1.73 + 1.16 = 2.89 (FootyStats). Minutes/starts null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set starts, minutes."
   }
 }

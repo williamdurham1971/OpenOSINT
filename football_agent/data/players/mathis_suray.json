@@ -3,11 +3,15 @@
   "name": "Mathis Suray",
   "age": 24,
   "date_of_birth": "2001-07-26",
-  "nationality": ["NED"],
+  "nationality": [
+    "NED"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 173,
   "current_club": "Go Ahead Eagles",
   "current_club_league": "Eredivisie",
   "contract_until": 2027,
@@ -19,11 +23,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": 5,
-    "assists": null,
+    "apps": 32,
+    "starts": 32,
+    "minutes": 2603,
+    "goals": 12,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +39,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["one of Go Ahead Eagles' joint-top scorers 2025/26", "mid-market Eredivisie forward"],
+    "tags": [
+      "one of Go Ahead Eagles' joint-top scorers 2025/26",
+      "mid-market Eredivisie forward"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["nl"],
+    "languages": [
+      "nl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +65,13 @@
   },
   "sources": [
     "https://nl.soccerway.com/speler/suray-mathis/faIgZ0kl",
-    "https://www.fotmob.com/teams/6433/stats/go-ahead-eagles"
+    "https://www.fotmob.com/teams/6433/stats/go-ahead-eagles",
+    "https://www.transfermarkt.co.uk/mathis-suray/profil/spieler/422760",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "5 goals (joint club top scorer with Milan Smit) per fotmob team stats snippet; apps/minutes not separately confirmed -> null. Market value EUR 2.9m per soccerway. Modest profile - included primarily for the contract-2027 / squad-depth angle rather than star potential."
+    "notes": "5 goals (joint club top scorer with Milan Smit) per fotmob team stats snippet; apps/minutes not separately confirmed -> null. Market value EUR 2.9m per soccerway. Modest profile - included primarily for the contract-2027 / squad-depth angle rather than star potential. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"goals\": 5}. Filled preferred_foot, height_cm."
   }
 }

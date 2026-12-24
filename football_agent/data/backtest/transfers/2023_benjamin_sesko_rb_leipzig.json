@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 24.0,
+    "market_value_date": "2023-06-12"
   },
   "destination_context": {
     "coach": "Marco Rose",
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 31,
+      "league_starts": 17,
+      "league_minutes": 1528,
+      "goals": 14,
+      "assists": 2
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -59,11 +61,13 @@
     "https://rbleipzig.com/en/news/2022-2023/benjamin-sesko-to-join-rb-leipzig",
     "https://www.bundesliga.com/de/bundesliga/news/benjamin-sesko-transfer-rb-leipzig-red-bull-salzburg-20813",
     "https://www.bundesliga.com/en/bundesliga/news/benjamin-sesko-manchester-united-rb-leipzig-slovenia-striker-33400",
-    "https://www.aljazeera.com/sports/2025/8/9/manchester-united-complete-benjamin-sesko-signing-from-rp-leipzig"
+    "https://www.aljazeera.com/sports/2025/8/9/manchester-united-complete-benjamin-sesko-signing-from-rp-leipzig",
+    "https://www.transfermarkt.co.uk/benjamin-sesko/profil/spieler/627442",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Deal agreed Aug 2022, effective Jul 2023 (pre-agreed transfer). Fee ~EUR24m (Leipzig/Soccerway; AiScore 31.65). Pre: only combined two-season figure (21g/7a in 54 Austrian BL apps 2021-23) -> season fields null. Season-1 league split not found (arithmetic estimate ~14 deliberately NOT recorded). age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Deal agreed Aug 2022, effective Jul 2023 (pre-agreed transfer). Fee ~EUR24m (Leipzig/Soccerway; AiScore 31.65). Pre: only combined two-season figure (21g/7a in 54 Austrian BL apps 2021-23) -> season fields null. Season-1 league split not found (arithmetic estimate ~14 deliberately NOT recorded). age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

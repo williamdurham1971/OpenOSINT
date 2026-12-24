@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 33,
+    "starts": 33,
+    "minutes": 2952,
+    "goals": 2,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 5.0,
+    "market_value_date": "2023-06-13"
   },
   "destination_context": {
     "coach": "Xavi Hernández",
@@ -45,9 +47,9 @@
       "season": "2023/24",
       "league_apps": 28,
       "league_starts": 11,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_minutes": 930,
+      "goals": 0,
+      "assists": 1
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://www.fcbarcelona.com/en/football/first-team/news/3594827/oriol-romeu-third-signing-for-fc-barcelona",
     "https://www.fcbarcelona.com/en/news/4076327/agreement-with-girona-fc-for-the-loan-of-oriol-romeu",
     "https://www.fotmob.com/news/nbdstzd8ur5g1csrytuz3wxh3-romeu-returns-girona-season-long-loan",
-    "https://global.espn.com/football/story/_/id/38023935/barcelona-complete-signing-midfielder-oriol-romeu-girona"
+    "https://global.espn.com/football/story/_/id/38023935/barcelona-complete-signing-midfielder-oriol-romeu-girona",
+    "https://www.transfermarkt.co.uk/oriol-romeu/profil/spieler/66100",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee (commonly cited ~EUR 3.4m) NOT verified -> null. Contract 3 yrs to 2026 per FCB. Season-1 28 apps/11 starts from FotMob. Busquets replacement is contextual inference, not a sourced quote. Pre-transfer null."
+    "notes": "Fee (commonly cited ~EUR 3.4m) NOT verified -> null. Contract 3 yrs to 2026 per FCB. Season-1 28 apps/11 starts from FotMob. Busquets replacement is contextual inference, not a sourced quote. Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

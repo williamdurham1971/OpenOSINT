@@ -10,12 +10,12 @@
   "secondary_positions": [
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 171,
   "current_club": "Orlando Pirates",
   "current_club_league": "Betway Premiership",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -64,11 +64,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Oswin_Appollis",
-    "https://www.fotmob.com/players/1054166/oswin-appollis"
+    "https://www.fotmob.com/players/1054166/oswin-appollis",
+    "https://www.transfermarkt.co.uk/oswin-appollis/profil/spieler/673381",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 25 Aug 2001. Debuted for South Africa Nov 2023; played all four South Africa matches at the 2026 FIFA World Cup. 2025/26 Premiership: 9 goals, 6 assists, 2170 minutes, avg FotMob rating 7.46 -- one of the PSL's standout attacking wide players and a clear Europe-export candidate. Market value not retrieved from Transfermarkt -> null; estimated_fee is researcher estimate based on World Cup exposure and output."
+    "notes": "DOB 25 Aug 2001. Debuted for South Africa Nov 2023; played all four South Africa matches at the 2026 FIFA World Cup. 2025/26 Premiership: 9 goals, 6 assists, 2170 minutes, avg FotMob rating 7.46 -- one of the PSL's standout attacking wide players and a clear Europe-export candidate. Market value not retrieved from Transfermarkt -> null; estimated_fee is researcher estimate based on World Cup exposure and output. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Wojciech Mońka",
   "age": 19,
   "date_of_birth": "2007-01-18",
-  "nationality": ["POL"],
+  "nationality": [
+    "POL"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Lech Poznań",
   "current_club_league": "Ekstraklasa",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["homegrown Poznań-born centre-back", "made Poland U21 debut in 2026", "won back-to-back Ekstraklasa titles with Lech (2024/25, 2025/26) plus 2026/27 Polish Super Cup"],
+    "tags": [
+      "homegrown Poznań-born centre-back",
+      "made Poland U21 debut in 2026",
+      "won back-to-back Ekstraklasa titles with Lech (2024/25, 2025/26) plus 2026/27 Polish Super Cup"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pl"],
+    "languages": [
+      "pl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +67,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Wojciech_Mo%C5%84ka",
-    "https://www.fotmob.com/players/1641009/wojciech-monka"
+    "https://www.fotmob.com/players/1641009/wojciech-monka",
+    "https://www.transfermarkt.co.uk/wojciech-monka/profil/spieler/1007295",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "31 senior Lech Poznań appearances (0 goals) for the title-winning 2024/25-into-2025/26 period is well corroborated; exact single-season split not fully clear from snippets -> apps kept as the cited figure but should be treated as a cumulative recent-seasons count rather than confirmed as strictly 2025/26 only. Height, market value, contract, agent status not found -> null."
+    "notes": "31 senior Lech Poznań appearances (0 goals) for the title-winning 2024/25-into-2025/26 period is well corroborated; exact single-season split not fully clear from snippets -> apps kept as the cited figure but should be treated as a cumulative recent-seasons count rather than confirmed as strictly 2025/26 only. Height, market value, contract, agent status not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

@@ -3,15 +3,17 @@
   "name": "Alexis Duarte",
   "age": 26,
   "date_of_birth": "2000-03-12",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 186,
   "current_club": "Club Libertad",
   "current_club_league": "División Profesional Paraguay (Copa de Primera)",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,10 +55,17 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "ACL tear (right knee)", "season": "2026", "days_out": null}
+    {
+      "type": "ACL tear (right knee)",
+      "season": "2026",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["es", "pt"],
+    "languages": [
+      "es",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [
       "Told ABC Color (4 Mar 2026) after his ACL diagnosis: 'Lo que más temía, sucedió' ('what I feared most, happened')."
@@ -72,11 +81,13 @@
     "https://onefootball.com/es/noticias/santos-agree-alexis-duarte-loan-to-libertad-in-paraguay-42467235",
     "https://rcc.com.py/deporte/alexis-pulpito-duarte-vuelve-a-paraguay-y-se-suma-a-libertad/",
     "https://www.ceroacero.es/jugador/alexis-duarte/556048",
-    "https://www.flashscoreusa.com/player/duarte-alexis/jkt3UbE8/"
+    "https://www.flashscoreusa.com/player/duarte-alexis/jkt3UbE8/",
+    "https://www.transfermarkt.co.uk/alexis-duarte/profil/spieler/491587",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active (returning from injury) player -- confirmed via ABC Color, OneFootball, RCC.com.py and ceroacero.es. Full name Alexis David Duarte Pereira, born 12 Mar 2000 in Asunción, 186cm, central defender. On loan at Club Libertad from Santos FC (Brazil) since March 2026; suffered a torn right ACL in his Libertad debut that same month, sidelining him for the remainder of 2026 -- marked availability 'not for sale' reflecting his injury/loan status rather than a transfer stance. 2026 in-competition stats unavailable due to the injury -> null; height sourced (186cm), preferred foot, contract details and market value not found in snippets -> null."
+    "notes": "Real, currently active (returning from injury) player -- confirmed via ABC Color, OneFootball, RCC.com.py and ceroacero.es. Full name Alexis David Duarte Pereira, born 12 Mar 2000 in Asunción, 186cm, central defender. On loan at Club Libertad from Santos FC (Brazil) since March 2026; suffered a torn right ACL in his Libertad debut that same month, sidelining him for the remainder of 2026 -- marked availability 'not for sale' reflecting his injury/loan status rather than a transfer stance. 2026 in-competition stats unavailable due to the injury -> null; height sourced (186cm), preferred foot, contract details and market value not found in snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-18)."
   }
 }

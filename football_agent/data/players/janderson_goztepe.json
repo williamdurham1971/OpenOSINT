@@ -3,9 +3,14 @@
   "name": "Janderson",
   "age": 26,
   "date_of_birth": "1999-05-06",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW", "RW"],
+  "secondary_positions": [
+    "LW",
+    "RW"
+  ],
   "preferred_foot": "right",
   "height_cm": 189,
   "current_club": "Göztepe",
@@ -17,19 +22,61 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "for sale",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": 32, "starts": null, "minutes": 2479,
-                    "goals": 6, "assists": 3, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["versatile Brazilian forward", "pace and power", "high minutes played"],
-                    "best_system": ["4-3-3", "4-2-3-1"], "weak_in": null},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 32,
+    "starts": 30,
+    "minutes": 2479,
+    "goals": 6,
+    "assists": 3,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "versatile Brazilian forward",
+      "pace and power",
+      "high minutes played"
+    ],
+    "best_system": [
+      "4-3-3",
+      "4-2-3-1"
+    ],
+    "weak_in": null
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["pt"], "family_situation": null, "public_statements": [],
-                "commercial_profile": "Reported interest from Brazilian Série A clubs per Turkish press (unverified)",
-                "notes": "public record only"},
-  "sources": ["https://www.cnnturk.com/spor/futbol/goztepede-golcu-oyuncu-jandersona-ulkesinden-talip-cikti-3430493", "https://tr.soccerway.com/oyuncu/janderson/QovYbPrO"],
+  "off_pitch": {
+    "languages": [
+      "pt"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": "Reported interest from Brazilian Série A clubs per Turkish press (unverified)",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://www.cnnturk.com/spor/futbol/goztepede-golcu-oyuncu-jandersona-ulkesinden-talip-cikti-3430493",
+    "https://tr.soccerway.com/oyuncu/janderson/QovYbPrO",
+    "https://www.transfermarkt.co.uk/janderson/profil/spieler/976561",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "medium", "notes": "2025/26 apps/minutes/goals/assists sourced (32 apps, 2479 min, 6 goals, 3 assists) — note figures appear to be a season-long total reported mid-search, may include prior campaign overlap. Reported market value floor of €6m; strong buy-to-sell candidate given reported Brazilian club interest."}
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "2025/26 apps/minutes/goals/assists sourced (32 apps, 2479 min, 6 goals, 3 assists) — note figures appear to be a season-long total reported mid-search, may include prior campaign overlap. Reported market value floor of €6m; strong buy-to-sell candidate given reported Brazilian club interest. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set starts."
+  }
 }

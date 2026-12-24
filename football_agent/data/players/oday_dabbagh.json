@@ -8,12 +8,12 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 183,
   "current_club": "Zamalek SC",
   "current_club_league": "Egyptian Premier League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -64,11 +64,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Oday_Dabbagh",
     "https://www.fotmob.com/players/855623/oday-dabbagh",
-    "https://www.goal.com/en-us/player/oday-dabbagh/bzt6oj1d4d2x3qez55hlvzpwp"
+    "https://www.goal.com/en-us/player/oday-dabbagh/bzt6oj1d4d2x3qez55hlvzpwp",
+    "https://www.transfermarkt.co.uk/oday-dabbagh/profil/spieler/561217",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 3 Dec 1998 (Wikipedia). Signed a four-year contract with Zamalek in August 2025 (until ~2029, inferred from 4-year term, not explicitly confirmed -> flagged low certainty on exact end year). 2025/26 Premier League goals: 6 (Wikipedia). Palestine's all-time top scorer (17 goals/51 caps) -> strong marketability/export story given prior Belgian Pro League experience at Charleroi. Market value not retrieved -> null."
+    "notes": "DOB 3 Dec 1998 (Wikipedia). Signed a four-year contract with Zamalek in August 2025 (until ~2029, inferred from 4-year term, not explicitly confirmed -> flagged low certainty on exact end year). 2025/26 Premier League goals: 6 (Wikipedia). Palestine's all-time top scorer (17 goals/51 caps) -> strong marketability/export story given prior Belgian Pro League experience at Charleroi. Market value not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2025-12-01)."
   }
 }

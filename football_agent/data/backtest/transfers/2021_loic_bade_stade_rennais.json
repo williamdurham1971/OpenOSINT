@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2020/21",
     "competition": "Ligue 1",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 31,
+    "starts": 29,
+    "minutes": 2610,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 12.0,
+    "market_value_date": "2021-06-04"
   },
   "destination_context": {
     "coach": null,
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 14,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 11,
+      "league_minutes": 984,
       "goals": 0,
-      "assists": null
+      "assists": 1
     },
     "loaned_out_within_12m": null,
     "left_within_24m": null,
@@ -58,11 +60,13 @@
   "sources": [
     "https://www.maxifoot.fr/football/article-48313.htm",
     "https://en.wikipedia.org/wiki/Lo%C3%AFc_Bad%C3%A9",
-    "https://www.inkl.com/news/club-release-statement-after-securing-transfer-for-nottingham-forest-player"
+    "https://www.inkl.com/news/club-release-statement-after-securing-transfer-for-nottingham-forest-player",
+    "https://www.transfermarkt.co.uk/loic-bade/profil/spieler/730581",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 17 (Maxifoot). loaned_out_within_12m null: Forest loan was at the start of 2022/23, roughly 12-13 months after arrival; exact dates not verified. left_within_24m null (permanent Sevilla sale date not verified). Pre-transfer Lens stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 17 (Maxifoot). loaned_out_within_12m null: Forest loan was at the start of 2022/23, roughly 12-13 months after arrival; exact dates not verified. left_within_24m null (permanent Sevilla sale date not verified). Pre-transfer Lens stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -3,15 +3,19 @@
   "name": "Nicolás Azambuja",
   "age": 18,
   "date_of_birth": "2008-03-28",
-  "nationality": ["URU"],
+  "nationality": [
+    "URU"
+  ],
   "position": "ST",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "Danubio FC",
   "current_club_league": "Primera División Uruguaya",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.35,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://es.wikipedia.org/wiki/Nicol%C3%A1s_Azambuja",
     "https://www.espn.com.ar/futbol/mundial/nota/_/id/16243948/sub-20-uruguay-convocados-enero-2026-nacional-penarol",
     "https://www.365scores.com/es/football/player/nicolas-azambuja-192911",
-    "https://es.soccerway.com/jugador/azambuja-nicolas/6cqhoPb6"
+    "https://es.soccerway.com/jugador/azambuja-nicolas/6cqhoPb6",
+    "https://www.transfermarkt.co.uk/nicolas-azambuja/profil/spieler/1339511",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Spanish Wikipedia, ESPN Argentina and 365Scores/Soccerway. Born 28 Mar 2008 in Salto, Uruguay; nicknamed 'El Tiburón'. 2026 Apertura stats (759 minutes, 1 goal, 1 assist) and 2025 U-17 South American Championship record (4 goals in 7 matches) from Wikipedia/365Scores snippets. Height, preferred foot, apps/starts breakdown, contract and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via Spanish Wikipedia, ESPN Argentina and 365Scores/Soccerway. Born 28 Mar 2008 in Salto, Uruguay; nicknamed 'El Tiburón'. 2026 Apertura stats (759 minutes, 1 goal, 1 assist) and 2025 U-17 South American Championship record (4 goals in 7 matches) from Wikipedia/365Scores snippets. Height, preferred foot, apps/starts breakdown, contract and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

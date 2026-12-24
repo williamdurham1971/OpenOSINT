@@ -3,15 +3,17 @@
   "name": "Ryan Andrews",
   "age": 21,
   "date_of_birth": "2004-08-26",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "BSC Young Boys",
   "current_club_league": "Swiss Super League",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ryan_Andrews_(footballer)",
     "https://www.premierleague.com/en/players/524192/ryan-andrews/overview",
-    "https://fbref.com/en/players/40d103f8/Ryan-Andrews"
+    "https://fbref.com/en/players/40d103f8/Ryan-Andrews",
+    "https://www.transfermarkt.co.uk/ryan-andrews/profil/spieler/803401",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, transfer details (from Watford, GBP 2.6m, 31 Aug 2025, four-year deal to June 2028) and prior club record (87 Watford apps, 2023-2025) from Wikipedia-derived snippet via WebSearch. 2025/26 Super League stats (0 goals, 0 assists, 734 minutes) from FotMob-derived snippet; apps not given -> null. Preferred foot, height, market value, fee estimate and wage not found -> null."
+    "notes": "DOB, transfer details (from Watford, GBP 2.6m, 31 Aug 2025, four-year deal to June 2028) and prior club record (87 Watford apps, 2023-2025) from Wikipedia-derived snippet via WebSearch. 2025/26 Super League stats (0 goals, 0 assists, 734 minutes) from FotMob-derived snippet; apps not given -> null. Preferred foot, height, market value, fee estimate and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

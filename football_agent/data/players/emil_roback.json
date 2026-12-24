@@ -3,10 +3,12 @@
   "name": "Emil Roback",
   "age": 23,
   "date_of_birth": "2003-05-03",
-  "nationality": ["SWE"],
+  "nationality": [
+    "SWE"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 188,
   "current_club": "Muangthong United",
   "current_club_league": "Thai League 1",
@@ -54,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sv", "en"],
+    "languages": [
+      "sv",
+      "en"
+    ],
     "family_situation": "Born in Sweden to Gambian parents, per Wikipedia.",
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Emil_Roback",
     "https://mtutd.com/team/emil/",
-    "https://www.footballtransfers.com/en/players/emil-roback"
+    "https://www.footballtransfers.com/en/players/emil-roback",
+    "https://www.transfermarkt.co.uk/emil-roback/profil/spieler/673495",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Emil Pakebba Joof Roback, born 3 May 2003. Developed in AC Milan's youth academy (Serie A) and capped for Sweden at U-19 level, once regarded a 'wonderkid' per multiple press snippets, before signing for Thai League 1 club Muangthong United on 15 July 2024. Height 1.88m per club social media post. footballtransfers.com-style market value/contract details from earlier search context list a EUR 0.3m market value and contract to June 2028 (figures attached to the Muangthong United squad listing rather than a dedicated read of his own profile page, so flagged as medium rather than high confidence). No 2025/26-season statistics found in snippets -> null."
+    "notes": "Full name Emil Pakebba Joof Roback, born 3 May 2003. Developed in AC Milan's youth academy (Serie A) and capped for Sweden at U-19 level, once regarded a 'wonderkid' per multiple press snippets, before signing for Thai League 1 club Muangthong United on 15 July 2024. Height 1.88m per club social media post. footballtransfers.com-style market value/contract details from earlier search context list a EUR 0.3m market value and contract to June 2028 (figures attached to the Muangthong United squad listing rather than a dedicated read of his own profile page, so flagged as medium rather than high confidence). No 2025/26-season statistics found in snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

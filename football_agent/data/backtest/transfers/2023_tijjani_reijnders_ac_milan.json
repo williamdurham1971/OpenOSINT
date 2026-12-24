@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 34,
+    "starts": 34,
+    "minutes": 3048,
+    "goals": 3,
+    "assists": 8,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 14.0,
+    "market_value_date": "2023-06-23"
   },
   "destination_context": {
     "coach": "Stefano Pioli",
@@ -59,11 +61,13 @@
     "https://www.acmilan.com/en/news/articles/media/2023-07-19/official-statement-tijjani-reijnders",
     "https://www.nhnieuws.nl/nieuws/322207/definitief-tijjani-reijnders-vertrekt-voor-20-miljoen-euro-naar-ac-milan",
     "https://en.wikipedia.org/wiki/Tijjani_Reijnders",
-    "https://africa.espn.com/football/player/_/id/261328/tijani-reijnders"
+    "https://africa.espn.com/football/player/_/id/261328/tijani-reijnders",
+    "https://www.transfermarkt.co.uk/tijjani-reijnders/profil/spieler/460939",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee ~EUR 20m (NH Nieuws; LiveSoccerTV 19m). Season-1 apps 32 (Wikipedia) with 27 starts / 2 G / 3 A (ESPN) - mixed sources; other trackers 30-36. left_within_24m: player moved to Manchester City around June 2025, which would be within 24m of July 2023 - this exit was not verified by a search in this run, so the field is set to null."
+    "notes": "Fee ~EUR 20m (NH Nieuws; LiveSoccerTV 19m). Season-1 apps 32 (Wikipedia) with 27 starts / 2 G / 3 A (ESPN) - mixed sources; other trackers 30-36. left_within_24m: player moved to Manchester City around June 2025, which would be within 24m of July 2023 - this exit was not verified by a search in this run, so the field is set to null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

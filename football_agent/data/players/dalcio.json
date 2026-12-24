@@ -3,10 +3,13 @@
   "name": "Dálcio",
   "age": 30,
   "date_of_birth": "1996-05-22",
-  "nationality": ["GNB", "POR"],
+  "nationality": [
+    "GNB",
+    "POR"
+  ],
   "position": "DM",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 186,
   "current_club": "APOEL FC",
   "current_club_league": "Cypriot First Division",
@@ -53,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +70,13 @@
   "sources": [
     "https://www.fotmob.com/en-GB/players/611840/dalcio-gomes",
     "https://www.sofascore.com/player/dalcio/787646",
-    "https://www.soccerbase.com/players/player.sd?player_id=80729"
+    "https://www.soccerbase.com/players/player.sd?player_id=80729",
+    "https://www.transfermarkt.co.uk/dalcio/profil/spieler/323589",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, dual Guinea-Bissau/Portugal background, height, contract (returned July 2025 on a two-year deal, so until 2027) and market value (EUR 1.0m) from FotMob/Soccerbase snippets via WebSearch. 2025/26 stats (1 goal, 0 assists, 2476 minutes, 3 yellows) from FotMob-derived snippet; apps not given -> null. Career history (Belenenses, Benfica B, Panetolikos, Ionikos) from a Sofascore/BeSoccer-derived summary. Preferred foot, fee and wage not found -> null. Age 30 is above the pilot's 18-27 target band but included as a regular starter and squad anchor for a Cypriot Champions League-era club."
+    "notes": "DOB, dual Guinea-Bissau/Portugal background, height, contract (returned July 2025 on a two-year deal, so until 2027) and market value (EUR 1.0m) from FotMob/Soccerbase snippets via WebSearch. 2025/26 stats (1 goal, 0 assists, 2476 minutes, 3 yellows) from FotMob-derived snippet; apps not given -> null. Career history (Belenenses, Benfica B, Panetolikos, Ionikos) from a Sofascore/BeSoccer-derived summary. Preferred foot, fee and wage not found -> null. Age 30 is above the pilot's 18-27 target band but included as a regular starter and squad anchor for a Cypriot Champions League-era club. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

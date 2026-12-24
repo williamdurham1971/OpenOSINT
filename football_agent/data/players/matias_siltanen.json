@@ -3,10 +3,14 @@
   "name": "Matias Siltanen",
   "age": 19,
   "date_of_birth": "2007-03-29",
-  "nationality": ["FIN"],
+  "nationality": [
+    "FIN"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 173,
   "current_club": "Djurgårdens IF",
   "current_club_league": "Allsvenskan",
@@ -42,7 +46,9 @@
       "central/defensive midfielder, ball-progression profile inferred from role rather than end product"
     ],
     "best_system": [],
-    "weak_in": ["minimal direct goal contribution so far (0 goals, 1 assist across 48 apps at Djurgarden to date)"]
+    "weak_in": [
+      "minimal direct goal contribution so far (0 goals, 1 assist across 48 apps at Djurgarden to date)"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +59,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fi", "sv"],
+    "languages": [
+      "fi",
+      "sv"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +75,13 @@
     "https://en.wikipedia.org/wiki/Matias_Siltanen",
     "https://www.fotmob.com/players/1455677/matias-siltanen",
     "https://www.uefa.com/european-qualifiers/teams/players/250184895--matias-siltanen/",
-    "https://www.espn.com/soccer/player/_/id/364226/matias-siltanen"
+    "https://www.espn.com/soccer/player/_/id/364226/matias-siltanen",
+    "https://www.transfermarkt.co.uk/matias-siltanen/profil/spieler/1018035",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, Finland youth caps, KuPS career history, and contract (through 31 Dec 2027) confirmed via Wikipedia. Career total at Djurgardens (48 apps, 0 goals since 2025) and the 2026-season partial stats (1364 min, 1 assist) both appear in sources and are combined here as the best available approximation of stats_2025_26; treat apps as a since-2025 career total rather than a strict single-season count. Market value EUR 4.8m per fotmob is notably high relative to output, worth flagging as either a high-potential rating or a valuation to double-check."
+    "notes": "DOB, height, Finland youth caps, KuPS career history, and contract (through 31 Dec 2027) confirmed via Wikipedia. Career total at Djurgardens (48 apps, 0 goals since 2025) and the 2026-season partial stats (1364 min, 1 assist) both appear in sources and are combined here as the best available approximation of stats_2025_26; treat apps as a since-2025 career total rather than a strict single-season count. Market value EUR 4.8m per fotmob is notably high relative to output, worth flagging as either a high-potential rating or a valuation to double-check. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

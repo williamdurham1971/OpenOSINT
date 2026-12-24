@@ -3,15 +3,17 @@
   "name": "Aaron Zehnter",
   "age": 21,
   "date_of_birth": "2004-10-31",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "VfL Wolfsburg",
   "current_club_league": "Bundesliga",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -20,7 +22,7 @@
   "stats_2025_26": {
     "competition": "Bundesliga",
     "apps": 20,
-    "starts": null,
+    "starts": 17,
     "minutes": 1458,
     "goals": 2,
     "assists": 0,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://www.fotmob.com/players/1279034/aaron-zehnter",
     "https://www.vfl-wolfsburg.de/en/newsdetails/news-detail/detail/news/vfl-sign-aaron-zehnter",
     "https://en.wikipedia.org/wiki/Aaron_Zehnter",
-    "https://www.bundesliga.com/en/player/aaron-zehnter"
+    "https://www.bundesliga.com/en/player/aaron-zehnter",
+    "https://www.transfermarkt.co.uk/aaron-zehnter/profil/spieler/730484",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, contract-until-2030, and 2025/26 Bundesliga stats (20 apps, 1458 min, 2 goals, 0 assists) from FotMob/Bundesliga.com snippets. Paderborn loan output (12 assists, 3 goals in 2024/25 2. Bundesliga) from VfL Wolfsburg official signing announcement. Height, market value, wage not found -> null."
+    "notes": "DOB, contract-until-2030, and 2025/26 Bundesliga stats (20 apps, 1458 min, 2 goals, 0 assists) from FotMob/Bundesliga.com snippets. Paderborn loan output (12 assists, 3 goals in 2024/25 2. Bundesliga) from VfL Wolfsburg official signing announcement. Height, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set starts. Filled height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

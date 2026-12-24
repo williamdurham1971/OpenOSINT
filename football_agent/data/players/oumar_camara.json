@@ -3,15 +3,21 @@
   "name": "Oumar Camara",
   "age": 19,
   "date_of_birth": "2007-05-11",
-  "nationality": ["FRA"],
+  "nationality": [
+    "FRA"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM", "LW", "ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM",
+    "LW",
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Vitória SC (Guimarães)",
   "current_club_league": "Liga Portugal",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +25,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
-    "minutes": 1153,
-    "goals": 4,
-    "assists": 1,
+    "apps": 30,
+    "starts": 18,
+    "minutes": 1504,
+    "goals": 5,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -52,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "pt"],
+    "languages": [
+      "fr",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +73,13 @@
   "sources": [
     "https://www.fotmob.com/players/1692879/oumar-camara",
     "https://www.espn.com/soccer/player/_/id/252095/oumar-camara",
-    "https://rudygaletti.substack.com/p/vitoria-guimaraes-in-the-spotlight"
+    "https://rudygaletti.substack.com/p/vitoria-guimaraes-in-the-spotlight",
+    "https://www.transfermarkt.co.uk/oumar-camara/profil/spieler/1053206",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 11 May 2007; French attacker at Vitoria Guimaraes, versatile across the front line (right winger primarily, also left AM/forward). 2025/26 Liga Portugal: 4 goals, 1 assist, 1153 minutes, 6.56 average rating. Named alongside Noah Saviolo, Tony Strata and Goncalo Nogueira in a September 2026 scouting substack piece on Vitoria Guimaraes talents attracting interest -- no specific club named for him, so preferred_clubs left empty. Height, foot, contract and market value not found -> null."
+    "notes": "Born 11 May 2007; French attacker at Vitoria Guimaraes, versatile across the front line (right winger primarily, also left AM/forward). 2025/26 Liga Portugal: 4 goals, 1 assist, 1153 minutes, 6.56 average rating. Named alongside Noah Saviolo, Tony Strata and Goncalo Nogueira in a September 2026 scouting substack piece on Vitoria Guimaraes talents attracting interest -- no specific club named for him, so preferred_clubs left empty. Height, foot, contract and market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"minutes\": 1153, \"goals\": 4, \"assists\": 1}. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

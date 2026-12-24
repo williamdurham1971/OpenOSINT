@@ -3,11 +3,13 @@
   "name": "Håkon Røsten",
   "age": 21,
   "date_of_birth": "2005-02-21",
-  "nationality": ["NOR"],
+  "nationality": [
+    "NOR"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Rosenborg BK",
   "current_club_league": "Eliteserien",
   "contract_until": 2027,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["no"],
+    "languages": [
+      "no"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
     "https://www.fotmob.com/players/1310473/hakon-rosten",
     "https://www.sofascore.com/football/player/hakon-rosten/1162162",
     "https://fbref.com/en/players/467ac9d0/Hakon-Rosten",
-    "https://www.footballcritic.com/hkon-rosten/career-stats/483579"
+    "https://www.footballcritic.com/hkon-rosten/career-stats/483579",
+    "https://www.transfermarkt.co.uk/hakon-rosten/profil/spieler/905378",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, preferred foot, Norway youth caps and contract expiry (31 Dec 2027) confirmed via fotmob/Sofascore. No Wikipedia entry found; two sources gave slightly different market values (EUR 517k vs EUR 369k) - the higher figure entered, discrepancy noted. 2026 stats (270 minutes, 0g/0a) are a partial-season sample from fotmob; apps/starts not found -> null. Confidence kept low given the absence of an independent encyclopedic source."
+    "notes": "DOB, preferred foot, Norway youth caps and contract expiry (31 Dec 2027) confirmed via fotmob/Sofascore. No Wikipedia entry found; two sources gave slightly different market values (EUR 517k vs EUR 369k) - the higher figure entered, discrepancy noted. 2026 stats (270 minutes, 0g/0a) are a partial-season sample from fotmob; apps/starts not found -> null. Confidence kept low given the absence of an independent encyclopedic source. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

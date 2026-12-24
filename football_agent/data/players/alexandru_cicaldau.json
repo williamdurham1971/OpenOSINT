@@ -3,15 +3,19 @@
   "name": "Alexandru Cicâldău",
   "age": 28,
   "date_of_birth": "1997-07-08",
-  "nationality": ["ROU"],
+  "nationality": [
+    "ROU"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "Universitatea Craiova",
   "current_club_league": "Romanian Liga I",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -51,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ro"],
+    "languages": [
+      "ro"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +68,13 @@
   },
   "sources": [
     "https://www.365scores.com/en-us/football/player/alexandru-cicaldau-57340",
-    "https://www.fotmob.com/players/770163/alexandru-cicaldau"
+    "https://www.fotmob.com/players/770163/alexandru-cicaldau",
+    "https://www.transfermarkt.co.uk/alexandru-cicaldau/profil/spieler/295810",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and nationality from 365Scores/FotMob-derived snippets via WebSearch. 2025/26 Superliga stats (2 goals, 4 assists, 1398 minutes, 3 yellows, 2 reds) from FotMob-derived snippet; apps not given -> null. Confirmed playing UEFA Champions League 2026/27 with Craiova per earlier club-level research. Contract expiry, height, preferred foot, market value, fee and wage not found -> null. Age 28 is above the pilot's 18-27 target band but included given his central creative role and the notable disciplinary record worth flagging to a club doing diligence."
+    "notes": "DOB and nationality from 365Scores/FotMob-derived snippets via WebSearch. 2025/26 Superliga stats (2 goals, 4 assists, 1398 minutes, 3 yellows, 2 reds) from FotMob-derived snippet; apps not given -> null. Confirmed playing UEFA Champions League 2026/27 with Craiova per earlier club-level research. Contract expiry, height, preferred foot, market value, fee and wage not found -> null. Age 28 is above the pilot's 18-27 target band but included given his central creative role and the notable disciplinary record worth flagging to a club doing diligence. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-08)."
   }
 }

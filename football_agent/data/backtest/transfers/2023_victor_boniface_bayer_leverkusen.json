@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 12.0,
+    "market_value_date": "2023-06-09"
   },
   "destination_context": {
     "coach": "Xabi Alonso",
@@ -44,8 +46,8 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 23,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 18,
+      "league_minutes": 1555,
       "goals": 14,
       "assists": 8
     },
@@ -60,11 +62,13 @@
     "https://bulinews.com/news/18115/leverkusen-confirm-boniface-capture",
     "https://www.abola.pt/noticias/oficial-avancado-nigeriano-por-cinco-epocas-2023081016534530944",
     "https://www.bundesliga.com/en/bundesliga/news/victor-boniface-sidelined-groin-injury-bayer-leverkusen-nigeria-afcon-xabi-alonso-25876",
-    "https://www.bayer04.de/en-us/news/bayer04/boniface-is-bundesliga-rookie-of-the-season-202324"
+    "https://www.bayer04.de/en-us/news/bayer04/boniface-is-bundesliga-rookie-of-the-season-202324",
+    "https://www.transfermarkt.co.uk/victor-boniface/profil/spieler/656681",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 20.5 (Soccerway); Kicker: 16 base rising to 20. Pre = all comps 2022/23 (A Bola), not league-only. Season-1 14G/8A/23 apps (season-end report; Bayer04 page earlier 13 in 22). left_within_24m=false from continued Leverkusen coverage in 2026 (beIN) - not formally verified. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 20.5 (Soccerway); Kicker: 16 base rising to 20. Pre = all comps 2022/23 (A Bola), not league-only. Season-1 14G/8A/23 apps (season-end report; Bayer04 page earlier 13 in 22). left_within_24m=false from continued Leverkusen coverage in 2026 (beIN) - not formally verified. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 12.0,
+    "market_value_date": "2021-06-10"
   },
   "destination_context": {
     "coach": "Julen Lopetegui",
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 34,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 18,
+      "league_minutes": 1801,
       "goals": 10,
-      "assists": null
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -59,11 +61,13 @@
     "https://en.wikipedia.org/wiki/Rafa_Mir",
     "https://sevillafc.es/en/actual/news/rafa-mir-signs",
     "https://www.wolves.co.uk/news/first-team/20210820-mir-completes-move-to-sevilla/",
-    "https://www.besoccer.com/new/agreement-reached-between-wolves-and-sevilla-for-rafa-mir-1032549"
+    "https://www.besoccer.com/new/agreement-reached-between-wolves-and-sevilla-for-rafa-mir-1032549",
+    "https://www.transfermarkt.co.uk/rafa-mir/profil/spieler/361254",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 'potentially rising to EUR 16m' - 16 is a ceiling incl. variables. Season-1 34 apps/10 G from Wikipedia table only (single source). Pre-transfer (Huesca loan 2020/21) not verified -> null."
+    "notes": "Fee 'potentially rising to EUR 16m' - 16 is a ceiling incl. variables. Season-1 34 apps/10 G from Wikipedia table only (single source). Pre-transfer (Huesca loan 2020/21) not verified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

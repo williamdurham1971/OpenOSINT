@@ -3,11 +3,15 @@
   "name": "Ben Doak",
   "age": 20,
   "date_of_birth": "2005-11-11",
-  "nationality": ["SCO"],
+  "nationality": [
+    "SCO"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 173,
   "current_club": "Bournemouth",
   "current_club_league": "Premier League",
   "contract_until": 2030,
@@ -20,7 +24,7 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 8,
-    "starts": null,
+    "starts": 0,
     "minutes": 105,
     "goals": 0,
     "assists": 1,
@@ -35,20 +39,42 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["direct dribbling winger", "left-footed on the right", "Scotland international", "moved from Liverpool to Bournemouth Aug 2025 for EUR 23.2m", "limited early-season minutes 2025/26 (rotation/fitness)"],
+    "tags": [
+      "direct dribbling winger",
+      "left-footed on the right",
+      "Scotland international",
+      "moved from Liverpool to Bournemouth Aug 2025 for EUR 23.2m",
+      "limited early-season minutes 2025/26 (rotation/fitness)"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["en"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
+  "off_pitch": {
+    "languages": [
+      "en"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
   "sources": [
     "https://www.fotmob.com/en-GB/players/1324871/ben-doak",
-    "https://www.celticnewsnow.com/data/ben-doak/"
+    "https://www.celticnewsnow.com/data/ben-doak/",
+    "https://www.transfermarkt.co.uk/ben-gannon-doak/profil/spieler/719673",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Transferred Liverpool -> Bournemouth 18 Aug 2025 for EUR 23.2m; contract_until 2030 per fotmob listing. Market value EUR 16.0m per Transfermarkt (via fotmob). 2025/26: 8 PL apps, 105 minutes, 0 goals, 1 assist - low minutes suggest a squad/rotation role rather than nailed-on starter, cause not confirmed. estimated_fee_eur_m is a researcher estimate above current value given age/upside."
+    "notes": "Transferred Liverpool -> Bournemouth 18 Aug 2025 for EUR 23.2m; contract_until 2030 per fotmob listing. Market value EUR 16.0m per Transfermarkt (via fotmob). 2025/26: 8 PL apps, 105 minutes, 0 goals, 1 assist - low minutes suggest a squad/rotation role rather than nailed-on starter, cause not confirmed. estimated_fee_eur_m is a researcher estimate above current value given age/upside. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): 2025/26 Premier League totals summed from per-match rows set starts. Filled height_cm."
   }
 }

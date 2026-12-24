@@ -3,15 +3,17 @@
   "name": "Michal Kohút",
   "age": 26,
   "date_of_birth": "2000-06-04",
-  "nationality": ["CZE"],
+  "nationality": [
+    "CZE"
+  ],
   "position": "CM",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 182,
   "current_club": "Baník Ostrava",
   "current_club_league": "Czech First League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["signed multi-year contract with Baník Ostrava, 16 Jan 2025", "previously 115 appearances/7 goals for 1.FC Slovácko (2019-2025)", "Czech youth international (U17-U21)"],
+    "tags": [
+      "signed multi-year contract with Baník Ostrava, 16 Jan 2025",
+      "previously 115 appearances/7 goals for 1.FC Slovácko (2019-2025)",
+      "Czech youth international (U17-U21)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["cs"],
+    "languages": [
+      "cs"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Michal_Koh%C3%BAt",
     "https://www.sofascore.com/football/player/michal-kohut/878077",
-    "https://fbref.com/en/players/67dd5e20/Michal-Kohut"
+    "https://fbref.com/en/players/67dd5e20/Michal-Kohut",
+    "https://www.transfermarkt.co.uk/michal-kohut/profil/spieler/427829",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "26 apps/3 goals figure is cumulative since joining Baník Ostrava in 2025, not confirmed as a single clean 2025/26 season split -> included as best available approximation. Market value, contract length, agent status, wage not found -> null."
+    "notes": "26 apps/3 goals figure is cumulative since joining Baník Ostrava in 2025, not confirmed as a single clean 2025/26 season split -> included as best available approximation. Market value, contract length, agent status, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-20)."
   }
 }

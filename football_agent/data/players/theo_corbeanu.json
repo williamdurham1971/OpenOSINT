@@ -3,14 +3,18 @@
   "name": "Theo Corbeanu",
   "age": 24,
   "date_of_birth": "2002-05-17",
-  "nationality": ["CAN"],
+  "nationality": [
+    "CAN"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": "left",
   "height_cm": 190,
   "current_club": "Toronto FC",
   "current_club_league": "MLS",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
   "sources": [
     "https://www.fotmob.com/players/1113737/theodor-corbeanu",
     "https://fbref.com/en/players/25b82f9a/Theo-Corbeanu",
-    "https://www.mlssoccer.com/players/theo-corbeanu/"
+    "https://www.mlssoccer.com/players/theo-corbeanu/",
+    "https://www.transfermarkt.co.uk/theo-corbeanu/profil/spieler/568535",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, foot, market value (EUR1.2m) and 2025/2026 stats comparison from Fotmob/FBref snippets. Prior Wolves academy history is background knowledge, not independently re-verified this session; flagged as lower-confidence context. Contract length and wages not found -> null."
+    "notes": "DOB, height, foot, market value (EUR1.2m) and 2025/2026 stats comparison from Fotmob/FBref snippets. Prior Wolves academy history is background knowledge, not independently re-verified this session; flagged as lower-confidence context. Contract length and wages not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled contract_until."
   }
 }

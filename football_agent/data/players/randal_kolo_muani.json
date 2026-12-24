@@ -3,15 +3,19 @@
   "name": "Randal Kolo Muani",
   "age": 27,
   "date_of_birth": "1998-12-05",
-  "nationality": ["FRA"],
+  "nationality": [
+    "FRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 187,
   "current_club": "Juventus",
   "current_club_league": "Serie A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [
       "Told beIN SPORTS (19 June 2025) he was keen to stay at Juventus after his loan spell there."
@@ -62,7 +68,11 @@
     "happiness_status": null,
     "happiness_notes": null,
     "preferred_clubs": [
-      {"club": "Juventus", "note": "publicly said he wanted to stay after his 2024/25 loan spell", "source": "https://www.beinsports.com/en-us/soccer/serie-a/articles/kolo-muani-keen-to-stay-at-juventus-after-loan-spell-2025-06-19"}
+      {
+        "club": "Juventus",
+        "note": "publicly said he wanted to stay after his 2024/25 loan spell",
+        "source": "https://www.beinsports.com/en-us/soccer/serie-a/articles/kolo-muani-keen-to-stay-at-juventus-after-loan-spell-2025-06-19"
+      }
     ],
     "notes": null
   },
@@ -71,11 +81,13 @@
     "https://www.psg.fr/en/content/randal-kolo-muani-completes-move-to-juventus-psg-2026",
     "https://www.beinsports.com/en-us/soccer/serie-a/articles/kolo-muani-keen-to-stay-at-juventus-after-loan-spell-2025-06-19",
     "https://www.juventus.com/en/news/articles/randal-kolo-muani-is-a-juventus-player",
-    "https://www.fotmob.com/players/823825/randal-kolo-muani"
+    "https://www.fotmob.com/players/823825/randal-kolo-muani",
+    "https://www.transfermarkt.co.uk/randal-kolo-muani/profil/spieler/487969",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (5 Dec 1998) from Wikipedia. Career path (PSG -> Juventus loan Jan-Jun 2025 -> permanent Juventus transfer -> Tottenham loan 2025/26 -> back to Juventus permanently for 2026/27) reconstructed from PSG.fr, Juventus.com and beIN SPORTS snippets; exact chronology of the permanent-transfer announcement vs the Tottenham loan was not fully disambiguated by source dates, so treated as sequential per the search snippets. 2025/26 stats reflect the Tottenham Hotspur loan spell (41 apps, 5 goals, 5 assists, all competitions); early 2026/27 Juventus Serie A figures (0 goals, 1 assist, 449 min per one snippet) were not included in stats_2025_26 to avoid mixing seasons. Contract length at Juventus, market value and wage not found -> null. Note: PSG is a 2026/27 UCL club but Kolo Muani transferred away from it, and Juventus/Tottenham are not among the 36 UCL clubs, so he is in scope."
+    "notes": "DOB (5 Dec 1998) from Wikipedia. Career path (PSG -> Juventus loan Jan-Jun 2025 -> permanent Juventus transfer -> Tottenham loan 2025/26 -> back to Juventus permanently for 2026/27) reconstructed from PSG.fr, Juventus.com and beIN SPORTS snippets; exact chronology of the permanent-transfer announcement vs the Tottenham loan was not fully disambiguated by source dates, so treated as sequential per the search snippets. 2025/26 stats reflect the Tottenham Hotspur loan spell (41 apps, 5 goals, 5 assists, all competitions); early 2026/27 Juventus Serie A figures (0 goals, 1 assist, 449 min per one snippet) were not included in stats_2025_26 to avoid mixing seasons. Contract length at Juventus, market value and wage not found -> null. Note: PSG is a 2026/27 UCL club but Kolo Muani transferred away from it, and Juventus/Tottenham are not among the 36 UCL clubs, so he is in scope. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

@@ -12,11 +12,11 @@
     "RW"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 175,
   "current_club": "Club Tijuana (Xolos)",
   "current_club_league": "Liga MX",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -76,11 +76,13 @@
     "https://www.tudn.com/futbol/liga-mx/gilberto-mora-extiende-contrato-con-xolos-de-tijuana-antes-del-debut-en-el-mundial-2026",
     "https://www.espn.com/soccer/story/_/id/49009234/mexico-teenager-gilberto-mora-signs-deal-stay-tijuana-real-madrid",
     "https://en.wikipedia.org/wiki/Gilberto_Mora_(footballer,_born_2008)",
-    "https://www.xolos.com.mx/noticias/primer-equipo/12176/gilberto-mora-extiende-su-contrato-con-xolos-y-usara-el-numero-10"
+    "https://www.xolos.com.mx/noticias/primer-equipo/12176/gilberto-mora-extiende-su-contrato-con-xolos-y-usara-el-numero-10",
+    "https://www.transfermarkt.co.uk/gilberto-mora/profil/spieler/1155723",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Three-year extension signed June 2026 (Xolos/TUDN) -> contract_until 2029 assumed from 'three-year' wording; exact end date not stated. Extension reportedly includes a structured pathway for a European move. 2025/26 Liga MX stats not retrieved -> null. DOB from general knowledge - verify. Fee is a speculative researcher's estimate."
+    "notes": "Three-year extension signed June 2026 (Xolos/TUDN) -> contract_until 2029 assumed from 'three-year' wording; exact end date not stated. Extension reportedly includes a structured pathway for a European move. 2025/26 Liga MX stats not retrieved -> null. DOB from general knowledge - verify. Fee is a speculative researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

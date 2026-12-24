@@ -3,15 +3,19 @@
   "name": "José Enamorado",
   "age": 27,
   "date_of_birth": "1999-01-13",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
   "height_cm": 167,
   "current_club": "Grêmio FBPA",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": 2.5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "pt"],
+    "languages": [
+      "es",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Jos%C3%A9_Enamorado",
     "https://www.colombia.com/futbol/futbol-colombiano/junior-de-barranquilla-recibe-oferta-de-parte-de-gremio-por-jose-enamorado-557235",
     "https://bolavip.com/ar/amp/river/jose-enamorado-figura-de-junior-de-barranquilla-fue-ofrecido-a-river",
-    "https://www.sofascore.com/football/player/enamorado-jose/974558"
+    "https://www.sofascore.com/football/player/enamorado-jose/974558",
+    "https://www.transfermarkt.co.uk/jose-enamorado/profil/spieler/633428",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Now a Grêmio (Brazil) player as of Jan 2026, not Colombia-based, so this deepens Brasileirão coverage under a Colombian nationality tag rather than the Categoria Primera A specifically; kept because it is a well-documented, real transfer story fitting the assignment's South American scope. 2025/26 stat line (53 apps, 11 goals, 6 assists) is his final Junior (Colombia) season per Wikipedia, since post-move Gremio numbers were not found in snippets -> treat as pre-move form, not current Brazilian output. 'availability: for sale' is a holdover inference (he was actively the subject of transfer bids before the Gremio deal) rather than a current 2026 report; height, market value, wage not found beyond the noted figures -> null where absent."
+    "notes": "Now a Grêmio (Brazil) player as of Jan 2026, not Colombia-based, so this deepens Brasileirão coverage under a Colombian nationality tag rather than the Categoria Primera A specifically; kept because it is a well-documented, real transfer story fitting the assignment's South American scope. 2025/26 stat line (53 apps, 11 goals, 6 assists) is his final Junior (Colombia) season per Wikipedia, since post-move Gremio numbers were not found in snippets -> treat as pre-move form, not current Brazilian output. 'availability: for sale' is a holdover inference (he was actively the subject of transfer bids before the Gremio deal) rather than a current 2026 report; height, market value, wage not found beyond the noted figures -> null where absent. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

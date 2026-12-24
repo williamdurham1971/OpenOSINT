@@ -77,13 +77,13 @@ Profile: left-footed goal-scoring wide forward, 21-26
 Why: Mason Greenwood (main attacking output) sold to Fenerbahce for ~EUR 39m; Weah is a RB/RW hybrid rather than a like-for-like scorer  
 Budget: €20m · wage ceiling €n/am net
 
-- **Oswin Appollis** — 81.1/100 (strong match, confidence medium)
-  - Oswin Appollis → Marseille at RW: strong match (81.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Alexandru Dobre** — 83.1/100 (strong match, confidence medium)
+  - Alexandru Dobre → Marseille at RW: strong match (83.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Andrei Cordea** — 80.4/100 (strong match, confidence medium)
+  - Andrei Cordea → Marseille at RW: strong match (80.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Romain Del Castillo** — 80.0/100 (strong match, confidence medium)
   - Romain Del Castillo → Marseille at RW: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Diego Luna** — 79.6/100 (strong match, confidence medium)
-  - Diego Luna → Marseille at RW: strong match (79.6/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### CB — high priority
 Profile: left-footed starter CB, 23-28  
@@ -94,21 +94,20 @@ Budget: €15m · wage ceiling €n/am net
   - Liam Scales → Marseille at CB: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (51).
 - **Fikayo Tomori** — 81.3/100 (strong match, confidence medium)
   - Fikayo Tomori → Marseille at CB: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Jack Milne** — 80.8/100 (strong match, confidence medium)
-  - Jack Milne → Marseille at CB: strong match (80.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Jack Milne** — 80.0/100 (strong match, confidence medium)
+  - Jack Milne → Marseille at CB: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### GK — medium priority
 Profile: established No.1, 25-31  
 Why: Sources conflict on whether Rulli left; if he did, de Lange is the only proven option  
 Budget: €8m · wage ceiling €n/am net
 
+- **Yahia Fofana** — 77.1/100 (good match, confidence medium)
+  - Yahia Fofana → Marseille at GK: good match (77.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **El Mehdi Al Harrar** — 74.0/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Marseille at GK: good match (74.0/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Yehvann Diouf** — 71.1/100 (good match, confidence medium)
-  - Yehvann Diouf → Marseille at GK: good match (71.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Hamza Alaa** — 70.3/100 (good match, confidence medium)
-  - Hamza Alaa → Marseille at GK: good match (70.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Yehvann Diouf** — 70.6/100 (good match, confidence medium)
+  - Yehvann Diouf → Marseille at GK: good match (70.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 
 ### CM — medium priority
@@ -116,12 +115,12 @@ Profile: box-to-box CM, 22-27
 Why: Quinten Timber sold to Crystal Palace  
 Budget: €10m · wage ceiling €n/am net
 
-- **Serginho** — 76.5/100 (good match, confidence medium)
-  - Serginho → Marseille at CM: good match (76.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Nikola Vlasic** — 73.5/100 (good match, confidence medium)
-  - Nikola Vlasic → Marseille at CM: good match (73.5/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Tommaso Berti** — 72.2/100 (good match, confidence medium)
-  - Tommaso Berti → Marseille at CM: good match (72.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Serginho** — 78.3/100 (strong match, confidence medium)
+  - Serginho → Marseille at CM: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Denis Genreau** — 76.3/100 (good match, confidence medium)
+  - Denis Genreau → Marseille at CM: good match (76.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **László Bénes** — 75.4/100 (good match, confidence medium)
+  - László Bénes → Marseille at CM: good match (75.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

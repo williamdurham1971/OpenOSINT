@@ -3,11 +3,15 @@
   "name": "Juan Santos",
   "age": 24,
   "date_of_birth": "2002-03-07",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 181,
   "current_club": "Göztepe",
   "current_club_league": "Süper Lig",
   "contract_until": 2029,
@@ -17,19 +21,61 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "for sale",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": 20, "starts": null, "minutes": 1600,
-                    "goals": 6, "assists": 3, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["Brazilian forward", "rapid market-value rise", "buy-to-sell profile"],
-                    "best_system": ["4-3-3", "4-2-3-1"], "weak_in": null},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 32,
+    "starts": 30,
+    "minutes": 2588,
+    "goals": 11,
+    "assists": 5,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "Brazilian forward",
+      "rapid market-value rise",
+      "buy-to-sell profile"
+    ],
+    "best_system": [
+      "4-3-3",
+      "4-2-3-1"
+    ],
+    "weak_in": null
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["pt"], "family_situation": null, "public_statements": [],
-                "commercial_profile": "Value climbed from €0.8m (2024 loan from Southampton) to €12m per Turkish press reporting Transfermarkt update",
-                "notes": "public record only"},
-  "sources": ["https://www.ntvspor.net/foto-galeri/yok-artik-juan-goztepeye-geldiginde-sadece-800-bin-euroydu-resmi-aciklama-geldi-rakami-gorenler-sok-423228", "https://tr.soccerway.com/oyuncu/juan-santos/KInPBWre"],
+  "off_pitch": {
+    "languages": [
+      "pt"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": "Value climbed from €0.8m (2024 loan from Southampton) to €12m per Turkish press reporting Transfermarkt update",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://www.ntvspor.net/foto-galeri/yok-artik-juan-goztepeye-geldiginde-sadece-800-bin-euroydu-resmi-aciklama-geldi-rakami-gorenler-sok-423228",
+    "https://tr.soccerway.com/oyuncu/juan-santos/KInPBWre",
+    "https://www.transfermarkt.co.uk/juan/profil/spieler/662332",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "medium", "notes": "Signed permanently from Southampton August 2025 after a loan spell; 2025/26 apps/minutes/goals/assists sourced. Sharp market-value rise (€0.8m to €12m) makes him Göztepe's most valuable asset and a strong buy-to-sell candidate to Europe."}
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Signed permanently from Southampton August 2025 after a loan spell; 2025/26 apps/minutes/goals/assists sourced. Sharp market-value rise (€0.8m to €12m) makes him Göztepe's most valuable asset and a strong buy-to-sell candidate to Europe. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 20, \"minutes\": 1600, \"goals\": 6, \"assists\": 3}. Filled height_cm."
+  }
 }

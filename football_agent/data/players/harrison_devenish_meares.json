@@ -3,15 +3,17 @@
   "name": "Harrison Devenish-Meares",
   "age": 29,
   "date_of_birth": "1996-10-27",
-  "nationality": ["AUS"],
+  "nationality": [
+    "AUS"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 190,
   "current_club": "Sydney FC",
   "current_club_league": "A-League Men",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.45,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,10 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["named A-League Men's best goalkeeper for 2025/26 (11 clean sheets)", "publicly credited home comfort/settling in at Sydney FC as a factor in his form"],
+    "tags": [
+      "named A-League Men's best goalkeeper for 2025/26 (11 clean sheets)",
+      "publicly credited home comfort/settling in at Sydney FC as a factor in his form"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [
       "Spoke publicly to Sydney FC's own site about how being 'home' in Sydney was fuelling his good form (club news feature, 2025/26 season)."
@@ -62,11 +69,13 @@
   "sources": [
     "https://sydneyfc.com/news/home-comfort-fuelling-devenish-meares-form/",
     "https://en.wikipedia.org/wiki/Harrison_Devenish-Meares",
-    "https://www.fotmob.com/players/1307327/harrison-devenish-meares"
+    "https://www.fotmob.com/players/1307327/harrison-devenish-meares",
+    "https://www.transfermarkt.co.uk/harrison-devenish-meares/profil/spieler/877833",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and best-goalkeeper award (11 clean sheets, 2025/26) from Wikipedia/FotMob snippets. Happiness/settling context sourced directly to an official Sydney FC news article. Detailed save/distribution stats, market value, wage, contract length not found -> null."
+    "notes": "DOB and best-goalkeeper award (11 clean sheets, 2025/26) from Wikipedia/FotMob snippets. Happiness/settling context sourced directly to an official Sydney FC news article. Detailed save/distribution stats, market value, wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

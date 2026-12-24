@@ -3,11 +3,15 @@
   "name": "Igor Jesus",
   "age": 22,
   "date_of_birth": "2003-03-07",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 179,
   "current_club": "LAFC",
   "current_club_league": "MLS",
   "contract_until": 2028,
@@ -42,7 +46,9 @@
       "suffered a torn ACL (left knee) in a 1-1 draw at FC Dallas, ruled out for the remainder of the 2025 season"
     ],
     "best_system": [],
-    "weak_in": ["long-term ACL recovery, expected back sometime in 2026"]
+    "weak_in": [
+      "long-term ACL recovery, expected back sometime in 2026"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -52,10 +58,16 @@
     "notes": "No public disciplinary record found."
   },
   "injury_history": [
-    {"type": "ACL tear (left knee)", "season": "2025", "days_out": null}
+    {
+      "type": "ACL tear (left knee)",
+      "season": "2025",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +80,13 @@
     "https://www.mlssoccer.com/news/lafc-midfielder-igor-jesus-suffers-season-ending-knee-injury",
     "https://www.lafc.com/news/lafc-midfielder-igor-jesus-to-miss-remainder-of-2025-season",
     "https://www.foxsports.com/soccer/igor-13-player",
-    "https://www.rotowire.com/soccer/headlines/igor-jesus-injury-expected-back-for-leagues-cup-524052"
+    "https://www.rotowire.com/soccer/headlines/igor-jesus-injury-expected-back-for-leagues-cup-524052",
+    "https://www.transfermarkt.co.uk/igor-jesus/profil/spieler/978037",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, transfer from Estrela da Amadora (Jan 2025), contract (through Dec 2028), market value (EUR 3.4m) and season-ending ACL injury (torn in a 1-1 draw at FC Dallas) confirmed via MLSSoccer.com/LAFC.com/Fox Sports. 2025 season stats (24 apps/22 starts/1859 min/1 assist) from Fox Sports; goals and exact days-out for the ACL injury not found -> null. RotoWire headline suggested a possible return timeline around Leagues Cup, but exact recovery date not confirmed in snippets."
+    "notes": "DOB, transfer from Estrela da Amadora (Jan 2025), contract (through Dec 2028), market value (EUR 3.4m) and season-ending ACL injury (torn in a 1-1 draw at FC Dallas) confirmed via MLSSoccer.com/LAFC.com/Fox Sports. 2025 season stats (24 apps/22 starts/1859 min/1 assist) from Fox Sports; goals and exact days-out for the ACL injury not found -> null. RotoWire headline suggested a possible return timeline around Leagues Cup, but exact recovery date not confirmed in snippets. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

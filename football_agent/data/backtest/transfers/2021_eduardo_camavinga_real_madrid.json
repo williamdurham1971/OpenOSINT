@@ -25,15 +25,17 @@
   "pre_transfer": {
     "season": "2020/21",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 35,
+    "starts": 28,
+    "minutes": 2412,
+    "goals": 1,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 55.0,
+    "market_value_date": "2021-06-04"
   },
   "destination_context": {
     "coach": "Carlo Ancelotti",
@@ -47,8 +49,8 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 26,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 13,
+      "league_minutes": 1229,
       "goals": 2,
       "assists": 1
     },
@@ -61,11 +63,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Eduardo_Camavinga",
     "https://www.analiticafantasy.com/jugadores/e-camavinga-2207/estadisticas/2021",
-    "https://theanalyst.com/articles/camavinga-and-rodrygo-the-supersubs"
+    "https://theanalyst.com/articles/camavinga-and-rodrygo-the-supersubs",
+    "https://www.transfermarkt.co.uk/eduardo-camavinga/profil/spieler/640428",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee EUR 31m and contract to 2027 per Wikipedia. Season-1 26 apps/2G/1A from Analitica Fantasy, consistent with Soccerway snippet. Pre-transfer null. Age 18 at 31 Aug 2021."
+    "notes": "Fee EUR 31m and contract to 2027 per Wikipedia. Season-1 26 apps/2G/1A from Analitica Fantasy, consistent with Soccerway snippet. Pre-transfer null. Age 18 at 31 Aug 2021. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

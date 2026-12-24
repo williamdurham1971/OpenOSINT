@@ -3,11 +3,13 @@
   "name": "Josh Maja",
   "age": 27,
   "date_of_birth": "1998-12-27",
-  "nationality": ["NGA"],
+  "nationality": [
+    "NGA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "West Bromwich Albion",
   "current_club_league": "EFL Championship",
   "contract_until": null,
@@ -35,9 +37,14 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["experienced Championship/Bundesliga striker", "limited game time and output in 2025/26"],
+    "tags": [
+      "experienced Championship/Bundesliga striker",
+      "limited game time and output in 2025/26"
+    ],
     "best_system": [],
-    "weak_in": ["goal output down significantly from career norm in 2025/26"]
+    "weak_in": [
+      "goal output down significantly from career norm in 2025/26"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -48,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +66,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Josh_Maja",
     "https://www.soccerbase.com/players/player.sd?player_id=96487",
-    "https://dk.soccerway.com/spiller/maja-josh/8GTKm3hc"
+    "https://dk.soccerway.com/spiller/maja-josh/8GTKm3hc",
+    "https://www.transfermarkt.co.uk/josh-maja/profil/spieler/453824",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "One source listed his contract as expiring 30 June 2026, which conflicts with the 'as_of' date (Sept 2026) implying he already played into 2025/26 there - contract_until therefore set to null pending clarification rather than guessing a renewal. Low output in 2025/26 (1 goal, 1 assist in 16 apps) makes him a lower priority, speculative depth/reclamation target rather than a marquee one."
+    "notes": "One source listed his contract as expiring 30 June 2026, which conflicts with the 'as_of' date (Sept 2026) implying he already played into 2025/26 there - contract_until therefore set to null pending clarification rather than guessing a renewal. Low output in 2025/26 (1 goal, 1 assist in 16 apps) makes him a lower priority, speculative depth/reclamation target rather than a marquee one. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

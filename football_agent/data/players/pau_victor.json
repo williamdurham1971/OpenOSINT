@@ -3,15 +3,19 @@
   "name": "Pau Víctor",
   "age": 24,
   "date_of_birth": "2001-11-26",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "ST",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 184,
   "current_club": "SC Braga",
   "current_club_league": "Liga Portugal",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["forward/winger", "Barcelona academy product (via Girona loan then permanent Barca move)", "permanent EUR 12m transfer from Barcelona to Braga", "29 La Liga appearances for Barcelona under Hansi Flick before the move (2 goals, 1 assist)"],
+    "tags": [
+      "forward/winger",
+      "Barcelona academy product (via Girona loan then permanent Barca move)",
+      "permanent EUR 12m transfer from Barcelona to Braga",
+      "29 La Liga appearances for Barcelona under Hansi Flick before the move (2 goals, 1 assist)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "ca"],
+    "languages": [
+      "es",
+      "ca"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Pau_V%C3%ADctor",
     "https://barca365.com/pau-victor-joins-sc-braga-after-one-season-with-barcas-first-team/",
     "https://m.allfootballapp.com/news/La-Liga/OFFICIAL-Barcelona-starlet-Pau-Victor-signs-a-contract-with-Braga-until-2030/3992014",
-    "https://www.livescore.com/en/season-stats/pau-victor/54568/"
+    "https://www.livescore.com/en/season-stats/pau-victor/54568/",
+    "https://www.transfermarkt.co.uk/pau-victor/profil/spieler/707572",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Permanent EUR 12m transfer from Barcelona to Braga is well-corroborated across multiple sources (Barca365, AllFootballApp) with a contract to 2030. 2025/26 Liga Portugal tally (35 apps, 13 goals) sourced from LiveScore season stats; assists, minutes, height and preferred foot not found -> null. This is a rare case of a player moving FROM a UCL-pilot-adjacent environment (Barcelona first team) TO a target-list club (Braga), fitting the assignment's 'fair game' exception for departures from bigger clubs."
+    "notes": "Permanent EUR 12m transfer from Barcelona to Braga is well-corroborated across multiple sources (Barca365, AllFootballApp) with a contract to 2030. 2025/26 Liga Portugal tally (35 apps, 13 goals) sourced from LiveScore season stats; assists, minutes, height and preferred foot not found -> null. This is a rare case of a player moving FROM a UCL-pilot-adjacent environment (Barcelona first team) TO a target-list club (Braga), fitting the assignment's 'fair game' exception for departures from bigger clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

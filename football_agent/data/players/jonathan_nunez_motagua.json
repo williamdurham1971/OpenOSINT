@@ -3,7 +3,9 @@
   "name": "Jonathan Núñez",
   "age": 23,
   "date_of_birth": "2001-11-26",
-  "nationality": ["HON"],
+  "nationality": [
+    "HON"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": null,
@@ -11,7 +13,7 @@
   "current_club": "FC Motagua",
   "current_club_league": "Honduras Liga Nacional",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.25,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://www.sofascore.com/player/jonathan-nunez/985146",
     "https://www.fotmob.com/players/1053977/jonathan-nunez",
-    "https://en.wikipedia.org/wiki/Jonathan_N%C3%BA%C3%B1ez_(Honduran_footballer)"
+    "https://en.wikipedia.org/wiki/Jonathan_N%C3%BA%C3%B1ez_(Honduran_footballer)",
+    "https://www.transfermarkt.co.uk/jonathan-nunez/profil/spieler/627407",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, height, career history (incl. Jan-Jun 2026 loan to UPNFM), and 2025/26 stats (12 apps, 1 goal) from Sofascore/Fotmob/Wikipedia snippets. Market value and detailed advanced stats not found -> null. Included primarily for Motagua/Honduras Liga Nacional coverage; a squad rotation player rather than a headline talent."
+    "notes": "DOB, height, career history (incl. Jan-Jun 2026 loan to UPNFM), and 2025/26 stats (12 apps, 1 goal) from Sofascore/Fotmob/Wikipedia snippets. Market value and detailed advanced stats not found -> null. Included primarily for Motagua/Honduras Liga Nacional coverage; a squad rotation player rather than a headline talent. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-03)."
   }
 }

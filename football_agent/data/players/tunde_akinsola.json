@@ -3,15 +3,19 @@
   "name": "Tunde Akinsola",
   "age": 23,
   "date_of_birth": "2003-03-10",
-  "nationality": ["NGA"],
+  "nationality": [
+    "NGA"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "both",
+  "height_cm": 175,
   "current_club": "Cercle Brugge",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Tunde_Akinsola",
     "https://nigeriasoccernet.com/cercle-brugge-secure-long-term-deal-for-nigeria-winger-tunde-akinsola",
     "https://soccernet.ng/2026/09/tunde-akinsola-nigerian-cercle-brugge.html",
-    "https://boldsportsng.com/cercle-brugge-complete-tunde-akinsola-signing-from-avs-futebol-sad/"
+    "https://boldsportsng.com/cercle-brugge-complete-tunde-akinsola-signing-from-avs-futebol-sad/",
+    "https://www.transfermarkt.co.uk/tunde-akinsola/profil/spieler/924447",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Babatunde Jimoh Akinsola; born 10 Mar 2003 in Lagos. Moved from AVS Futebol SAD (Portugal) to Cercle Brugge (Belgian Pro League) in Sept 2026 on a deal to June 2030 (with a club option for a further year). 2025/26 season at AVS: 34 apps, 1 goal, 4 assists (career AVS total: 91 apps, 8 goals, 7 assists). Height, foot, wages, market value, transfer fee not found in snippets -> null. Cercle Brugge is a separate club from Club Brugge (which is in the 36 UCL 2026/27 pilot list) and is itself not one of the 36 pilot clubs."
+    "notes": "Full name Babatunde Jimoh Akinsola; born 10 Mar 2003 in Lagos. Moved from AVS Futebol SAD (Portugal) to Cercle Brugge (Belgian Pro League) in Sept 2026 on a deal to June 2030 (with a club option for a further year). 2025/26 season at AVS: 34 apps, 1 goal, 4 assists (career AVS total: 91 apps, 8 goals, 7 assists). Height, foot, wages, market value, transfer fee not found in snippets -> null. Cercle Brugge is a separate club from Club Brugge (which is in the 36 UCL 2026/27 pilot list) and is itself not one of the 36 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

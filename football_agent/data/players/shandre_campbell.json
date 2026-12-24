@@ -10,12 +10,12 @@
   "secondary_positions": [
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 178,
   "current_club": "KV Kortrijk",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": 4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -65,11 +65,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Shandre_Campbell",
     "https://www.fotmob.com/players/1599319/shandre-campbell",
-    "https://www.goal.com/en-za/news/shandre-campbell-sold-by-club-brugge-to-newly-promoted-belgian-pro-league-side-we-are-bringing-in-someone-who-brings-a-lot-of-creativity-speed-and-depth/blt978eed670eb53beb"
+    "https://www.goal.com/en-za/news/shandre-campbell-sold-by-club-brugge-to-newly-promoted-belgian-pro-league-side-we-are-bringing-in-someone-who-brings-a-lot-of-creativity-speed-and-depth/blt978eed670eb53beb",
+    "https://www.transfermarkt.co.uk/shandre-campbell/profil/spieler/1159786",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 15 July 2005, born Boksburg, South Africa, 178cm. Path: SuperSport United (2023-24, 5 goals/30 apps) -> Club Brugge (bought into Club NXT reserve side, 11 goals/25 apps 2024-26; 1 goal/11 apps for the first team 2025/26) -> sold to newly-promoted KV Kortrijk on a deal until 30 June 2030 (finalised 20 July 2026). Note: Club Brugge is an excluded UCL league-phase club for this brief, but Campbell has already moved on to Kortrijk, which is not excluded. 2025/26 individual stats at Kortrijk not yet sourced -> null."
+    "notes": "DOB 15 July 2005, born Boksburg, South Africa, 178cm. Path: SuperSport United (2023-24, 5 goals/30 apps) -> Club Brugge (bought into Club NXT reserve side, 11 goals/25 apps 2024-26; 1 goal/11 apps for the first team 2025/26) -> sold to newly-promoted KV Kortrijk on a deal until 30 June 2030 (finalised 20 July 2026). Note: Club Brugge is an excluded UCL league-phase club for this brief, but Campbell has already moved on to Kortrijk, which is not excluded. 2025/26 individual stats at Kortrijk not yet sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

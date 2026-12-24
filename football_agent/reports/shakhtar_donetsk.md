@@ -80,36 +80,37 @@ Profile: quick 1v1 winger with end product, 20-25, resale potential
 Why: Kevin (EUR 40m) sold to Fulham; Eguinaldo is the only verified senior left-sided option  
 Budget: €8m · wage ceiling €1.2m net
 
+- **Lameck Banda** — 82.3/100 (strong match, confidence medium)
+  - Lameck Banda → Shakhtar at LW: strong match (82.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Alassane Gueye** — 81.8/100 (strong match, confidence medium)
   - Alassane Gueye → Shakhtar at LW: strong match (81.8/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Nikita Iosifov** — 77.8/100 (good match, confidence medium)
-  - Nikita Iosifov → Shakhtar at LW: good match (77.8/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Toni Fruk** — 77.6/100 (good match, confidence medium)
-  - Toni Fruk → Shakhtar at LW: good match (77.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Lorenzo Biliboc** — 81.2/100 (strong match, confidence medium)
+  - Lorenzo Biliboc → Shakhtar at LW: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### AM — medium priority
 Profile: creative No.10/No.8 who can play in a 4-3-3 interior role  
 Why: Sudakov's permanent departure to Benfica leaves Pedrinho/Bondarenko as the main creators  
 Budget: €8m · wage ceiling €1.2m net
 
-- **Bo Åsulv Hegland** — 75.5/100 (good match, confidence medium)
-  - Bo Åsulv Hegland → Shakhtar at AM: good match (75.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (52).
-- **Danel Sinani** — 74.4/100 (good match, confidence medium)
-  - Danel Sinani → Shakhtar at AM: good match (74.4/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
-- **Toni Fruk** — 74.0/100 (good match, confidence medium)
-  - Toni Fruk → Shakhtar at AM: good match (74.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Mathis Suray** — 77.1/100 (good match, confidence medium)
+  - Mathis Suray → Shakhtar at AM: good match (77.1/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Toni Fruk** — 76.2/100 (good match, confidence medium)
+  - Toni Fruk → Shakhtar at AM: good match (76.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Riyad Mahrez** — 76.1/100 (good match, confidence medium)
+  - Riyad Mahrez → Shakhtar at AM: good match (76.1/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
+  - ⚠ Current club publicly not selling.
 
 ### RB — medium priority
 Profile: athletic right-back able to defend UCL wingers, 22-27  
 Why: Konoplya left on a free; Karavaev is a 34-year-old stop-gap  
 Budget: €4m · wage ceiling €0.8m net
 
-- **Mattia Zanotti** — 71.7/100 (good match, confidence medium)
-  - Mattia Zanotti → Shakhtar at RB: good match (71.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Arnau Martínez** — 71.6/100 (good match, confidence medium)
-  - Arnau Martínez → Shakhtar at RB: good match (71.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (44).
-- **Kevin Amaro** — 67.7/100 (good match, confidence medium)
-  - Kevin Amaro → Shakhtar at RB: good match (67.7/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (14).
+- **Kevin Amaro** — 72.9/100 (good match, confidence medium)
+  - Kevin Amaro → Shakhtar at RB: good match (72.9/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (14).
+- **Gilberto Flores** — 72.2/100 (good match, confidence medium)
+  - Gilberto Flores → Shakhtar at RB: good match (72.2/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
+- **Zayed Sultan** — 71.9/100 (good match, confidence medium)
+  - Zayed Sultan → Shakhtar at RB: good match (71.9/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: penalty-box finisher with 12+ goal record  
@@ -118,10 +119,10 @@ Budget: €10m · wage ceiling €1.5m net
 
 - **Andrej Ilić** — 76.8/100 (good match, confidence medium)
   - Andrej Ilić → Shakhtar at ST: good match (76.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Zsombor Gruber** — 75.3/100 (good match, confidence medium)
-  - Zsombor Gruber → Shakhtar at ST: good match (75.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Sōta Nakamura** — 75.1/100 (good match, confidence medium)
-  - Sōta Nakamura → Shakhtar at ST: good match (75.1/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Michele Šego** — 76.1/100 (good match, confidence medium)
+  - Michele Šego → Shakhtar at ST: good match (76.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Mathis Suray** — 76.0/100 (good match, confidence medium)
+  - Mathis Suray → Shakhtar at ST: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

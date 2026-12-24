@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 20.0,
+    "market_value_date": "2021-05-28"
   },
   "destination_context": {
     "coach": "Jorge Sampaoli",
@@ -47,7 +49,7 @@
       "league_starts": 29,
       "league_minutes": 2544,
       "goals": 9,
-      "assists": null
+      "assists": 7
     },
     "loaned_out_within_12m": null,
     "left_within_24m": null,
@@ -58,11 +60,13 @@
   "sources": [
     "https://www.maxifoot.fr/football/article-48313.htm",
     "https://www.ligue1.com/Articles/OPINION/2022/05/24/ligue-1-2021-22-firsts-nubel-delort-gerson-monaco-nice-marseille",
-    "https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2021"
+    "https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2021",
+    "https://www.transfermarkt.co.uk/gerson/profil/spieler/341705",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 25 (Maxifoot). Pre-transfer Flamengo stats not retrieved -> null. Coach Sampaoli from general knowledge. Exit timing not researched -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 25 (Maxifoot). Pre-transfer Flamengo stats not retrieved -> null. Coach Sampaoli from general knowledge. Exit timing not researched -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

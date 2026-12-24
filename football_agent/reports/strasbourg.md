@@ -76,35 +76,34 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Jack Milne** — 81.6/100 (strong match, confidence medium)
   - Jack Milne → Strasbourg at CB: strong match (81.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
+- **Sean Zawadzki** — 80.6/100 (strong match, confidence medium)
+  - Sean Zawadzki → Strasbourg at CB: strong match (80.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Liam Scales** — 80.0/100 (strong match, confidence medium)
   - Liam Scales → Strasbourg at CB: strong match (80.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Craig Halkett** — 79.2/100 (strong match, confidence medium)
-  - Craig Halkett → Strasbourg at CB: strong match (79.2/100). Driven by positional need and statistical fit; weakest area is age & contract (30).
-  - ⚠ Current club publicly not selling.
 
 ### ST — medium priority
 Profile: penalty-box No.9  
 Why: Panichelli ACL reported; Harder is on loan  
 Budget: €15m · wage ceiling €n/am net
 
-- **Nicolás López** — 75.6/100 (good match, confidence medium)
-  - Nicolás López → Strasbourg at ST: good match (75.6/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-- **Dion Drena Beljo** — 75.0/100 (good match, confidence medium)
-  - Dion Drena Beljo → Strasbourg at ST: good match (75.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Andrej Ilić** — 74.9/100 (good match, confidence medium)
-  - Andrej Ilić → Strasbourg at ST: good match (74.9/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 79.6/100 (strong match, confidence medium)
+  - Mohamed Bayo → Strasbourg at ST: strong match (79.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Paul Onuachu** — 77.7/100 (good match, confidence medium)
+  - Paul Onuachu → Strasbourg at ST: good match (77.7/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (30).
+- **Marius Mouandilmadji** — 77.1/100 (good match, confidence medium)
+  - Marius Mouandilmadji → Strasbourg at ST: good match (77.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 
 ### RB — medium priority
 Profile: attacking RB  
 Why: Doue sold to Leverkusen; Antwi injured  
 Budget: €8m · wage ceiling €n/am net
 
-- **Kevin Amaro** — 71.8/100 (good match, confidence medium)
-  - Kevin Amaro → Strasbourg at RB: good match (71.8/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Arnau Martínez** — 71.4/100 (good match, confidence medium)
-  - Arnau Martínez → Strasbourg at RB: good match (71.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Mattia Zanotti** — 69.8/100 (good match, confidence medium)
-  - Mattia Zanotti → Strasbourg at RB: good match (69.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Kevin Amaro** — 79.3/100 (strong match, confidence medium)
+  - Kevin Amaro → Strasbourg at RB: strong match (79.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Rodrigo Pinheiro** — 72.1/100 (good match, confidence medium)
+  - Rodrigo Pinheiro → Strasbourg at RB: good match (72.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Ronan Kpakio** — 71.3/100 (good match, confidence medium)
+  - Ronan Kpakio → Strasbourg at RB: good match (71.3/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

@@ -22,7 +22,7 @@
   "stats_2025_26": {
     "competition": "Serie A",
     "apps": 21,
-    "starts": null,
+    "starts": 21,
     "minutes": 1800,
     "goals": 2,
     "assists": 1,
@@ -84,11 +84,13 @@
     "https://www.transferfeed.com/transfers/amir-rrahmani-napoli/12358255",
     "https://theanalyst.com/players/4844/amir-rrahmani",
     "https://footystats.org/players/kosovo/amir-rrahmani",
-    "https://www.livescore.com/en/season-stats/amir-rrahmani/1823/"
+    "https://www.livescore.com/en/season-stats/amir-rrahmani/1823/",
+    "https://www.transfermarkt.co.uk/amir-rrahmani/profil/spieler/257732",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Napoli retained as post-window club: no transfer report found; not explicitly re-verified after 1 Sep 2026. Contract to 30 Jun 2027 (Capology). market_value_eur_m = Transfermarkt EUR 12.0m (2026, date not visible in snippet). 2025/26 Serie A: 21 apps, 1,800 min, 2 goals, 1 assist, 3 yellows, 10 clean sheets in 19 (Opta Analyst / FootyStats); tackles+interceptions p90 = 1.22 + 1.17 = 2.39 (FootyStats). UCL games not included. Injury: type/days unknown, only 'dealing with an injury' noted. estimated_fee_eur_m 8 is a researcher estimate for a 32-year-old with one year left; Napoli's stance unknown. Height/DOB from public record."
+    "notes": "Napoli retained as post-window club: no transfer report found; not explicitly re-verified after 1 Sep 2026. Contract to 30 Jun 2027 (Capology). market_value_eur_m = Transfermarkt EUR 12.0m (2026, date not visible in snippet). 2025/26 Serie A: 21 apps, 1,800 min, 2 goals, 1 assist, 3 yellows, 10 clean sheets in 19 (Opta Analyst / FootyStats); tackles+interceptions p90 = 1.22 + 1.17 = 2.39 (FootyStats). UCL games not included. Injury: type/days unknown, only 'dealing with an injury' noted. estimated_fee_eur_m 8 is a researcher estimate for a 32-year-old with one year left; Napoli's stance unknown. Height/DOB from public record. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set starts."
   }
 }

@@ -24,9 +24,9 @@
   "availability": "loan possible",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 30,
+    "starts": 23,
+    "minutes": 1928,
     "goals": 8,
     "assists": 3,
     "xg": null,
@@ -78,11 +78,13 @@
     "https://sports.yahoo.com/articles/official-ogc-nice-sign-vfl-094000431.html",
     "https://www.wolfs-blog.de/fix-amoura-verlaesst-den-vfl-wolfsburg-und-wechselt-nach-nizza/",
     "https://www.getfootballnewsgermany.com/2026/mohamed-amoura-leipzig-report/",
-    "https://footy-africa.com/mohamed-amoura-at-wolfsburg-salary-market-value-career-stats-and-more/"
+    "https://footy-africa.com/mohamed-amoura-at-wolfsburg-salary-market-value-career-stats-and-more/",
+    "https://www.transfermarkt.co.uk/mohamed-amoura/profil/spieler/746910",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Joined OGC Nice on deadline-day loan (Sep 2026) with a reported EUR 20m purchase option; parent-club contract with Wolfsburg (relegated to 2. Bundesliga) runs to 30 Jun 2029. Transfermarkt EUR 32m as of May 2026 (footy-africa). 2025/26 Bundesliga: 8 goals, 3 assists (apps/minutes not given). estimated_fee = reported option fee. Adviser claimed Leipzig talks in 2026 (disputed by Sky). DOB/height from general knowledge."
+    "notes": "Joined OGC Nice on deadline-day loan (Sep 2026) with a reported EUR 20m purchase option; parent-club contract with Wolfsburg (relegated to 2. Bundesliga) runs to 30 Jun 2029. Transfermarkt EUR 32m as of May 2026 (footy-africa). 2025/26 Bundesliga: 8 goals, 3 assists (apps/minutes not given). estimated_fee = reported option fee. Adviser claimed Leipzig talks in 2026 (disputed by Sky). DOB/height from general knowledge. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes."
   }
 }

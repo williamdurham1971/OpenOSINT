@@ -8,7 +8,7 @@
   ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 170,
   "current_club": "SC Corinthians Paulista",
   "current_club_league": "Campeonato Brasileiro Série A",
@@ -66,11 +66,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Dieguinho_(footballer,_born_2007)",
     "https://www.fotmob.com/players/1744337/dieguinho",
-    "https://www.sofascore.com/football/player/diego-da-cruz-lopes/1916131"
+    "https://www.sofascore.com/football/player/diego-da-cruz-lopes/1916131",
+    "https://www.transfermarkt.co.uk/dieguinho/profil/spieler/1257132",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name Diego da Cruz Lopes. Brazilian Série A calendar-year season. 2026 Série A minutes only 129 (very small sample); also has 241 minutes / 1 goal 1 assist in 2026 Paulista A1 (state championship, not entered as it is a separate competition). estimated_fee_eur_m is researcher's reasoned estimate for an 18/19-year-old Brazilian top-flight wide prospect with a €2.6m FotMob market-value estimate (not confirmed Transfermarkt)."
+    "notes": "Full name Diego da Cruz Lopes. Brazilian Série A calendar-year season. 2026 Série A minutes only 129 (very small sample); also has 241 minutes / 1 goal 1 assist in 2026 Paulista A1 (state championship, not entered as it is a separate competition). estimated_fee_eur_m is researcher's reasoned estimate for an 18/19-year-old Brazilian top-flight wide prospect with a €2.6m FotMob market-value estimate (not confirmed Transfermarkt). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

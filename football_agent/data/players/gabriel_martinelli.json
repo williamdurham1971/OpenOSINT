@@ -26,7 +26,7 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 30,
-    "starts": null,
+    "starts": 11,
     "minutes": 1073,
     "goals": 1,
     "assists": 4,
@@ -83,11 +83,13 @@
     "https://sports.yahoo.com/articles/arsenal-facing-painful-blow-martinelli-141902780.html",
     "https://www.cbssports.com/soccer/news/al-hilal-medical-gabriel-martinelli-transfer-from-arsenal/",
     "https://www.goal.com/en/news/martinelli-to-al-hilal-the-saga-ends-and-his-arrival-date-is-revealed/blt2ed2f3e1497ad34f",
-    "https://onefootball.com/en/news/martinelli-to-join-al-hilal-after-verbal-agreement-worth-more-than-65-million-euros-43369306"
+    "https://onefootball.com/en/news/martinelli-to-join-al-hilal-after-verbal-agreement-worth-more-than-65-million-euros-43369306",
+    "https://www.transfermarkt.co.uk/gabriel-martinelli/profil/spieler/655488",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "low",
-    "notes": "CLUB AFTER SUMMER 2026: multiple outlets (Romano via OneFootball, CBS, Goal, Yahoo; late Aug 2026) report a verbal agreement Arsenal-Al Hilal worth >EUR 65m incl. add-ons (approx. USD 67.5m guaranteed + 9.3m add-ons), medical booked and player given permission to fly to Riyadh. NO official club announcement was found in the search snippets, so 'Al Hilal' is recorded as the post-window club with LOW confidence; if the deal collapsed he remains at Arsenal (contract to 2027 + option). contract_until null because Al Hilal terms are not public. market_value_eur_m = EUR 45m Transfermarkt figure quoted by Yahoo Sports (2026, exact TM date not visible in snippet). 2025/26 PL stats: aggregators disagree slightly (28-30 apps, 3-4 assists, 1 goal, 1,073 min); 30 apps / 4 assists recorded, starts null. UCL 2025/26 separately: 9 apps, 495 min, 6 goals, 1 assist (Tribuna). An all-competitions total of 12 goals / 7 assists appears only in a YouTube compilation title and is not relied on. estimated_fee_eur_m is the researcher's estimate of what a European club would have to pay Al Hilal for him (below the reported EUR 65m+ fee); wage null. Height and DOB from general public record."
+    "notes": "CLUB AFTER SUMMER 2026: multiple outlets (Romano via OneFootball, CBS, Goal, Yahoo; late Aug 2026) report a verbal agreement Arsenal-Al Hilal worth >EUR 65m incl. add-ons (approx. USD 67.5m guaranteed + 9.3m add-ons), medical booked and player given permission to fly to Riyadh. NO official club announcement was found in the search snippets, so 'Al Hilal' is recorded as the post-window club with LOW confidence; if the deal collapsed he remains at Arsenal (contract to 2027 + option). contract_until null because Al Hilal terms are not public. market_value_eur_m = EUR 45m Transfermarkt figure quoted by Yahoo Sports (2026, exact TM date not visible in snippet). 2025/26 PL stats: aggregators disagree slightly (28-30 apps, 3-4 assists, 1 goal, 1,073 min); 30 apps / 4 assists recorded, starts null. UCL 2025/26 separately: 9 apps, 495 min, 6 goals, 1 assist (Tribuna). An all-competitions total of 12 goals / 7 assists appears only in a YouTube compilation title and is not relied on. estimated_fee_eur_m is the researcher's estimate of what a European club would have to pay Al Hilal for him (below the reported EUR 65m+ fee); wage null. Height and DOB from general public record. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts."
   }
 }

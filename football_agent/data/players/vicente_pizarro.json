@@ -3,14 +3,16 @@
   "name": "Vicente Pizarro",
   "age": 23,
   "date_of_birth": "2002-11-05",
-  "nationality": ["CHI"],
+  "nationality": [
+    "CHI"
+  ],
   "position": "DM",
   "secondary_positions": [],
   "preferred_foot": "left",
   "height_cm": 172,
   "current_club": "Rosario Central",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": null,
+  "contract_until": 2029,
   "market_value_eur_m": 2.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +71,13 @@
     "https://www.sofascore.com/football/player/vicente-pizarro/986754",
     "https://www.espn.com/soccer/player/_/id/289076/vicente-pizarro",
     "https://www.emol.com/noticias/Deportes/2026/05/19/1200476/vicente-pizarro-gol-rosariocentral-libertadores.html",
-    "https://fbref.com/en/players/dba1f4ca/Vicente-Pizarro"
+    "https://fbref.com/en/players/dba1f4ca/Vicente-Pizarro",
+    "https://www.transfermarkt.co.uk/vicente-pizarro/profil/spieler/662740",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via Fotmob, Sofascore, ESPN, a dedicated Emol (Chile) match-highlight article on his 2026 Copa Libertadores goal, and FBref. Born 5 Nov 2002 in Vitacura, Chile; 172cm; left-footed defensive midfielder; market value EUR 2.8m per Fotmob. Moved from Colo-Colo (Chile) to Rosario Central (Argentina) in January 2026. 2026 Apertura: 954 minutes, 1 assist, 0 goals in the league per Fotmob snippet (separate from his reported Copa Libertadores goal, which the Emol piece places in the continental competition, not the league). Apps/starts breakdown, contract terms not found in search snippets -> null."
+    "notes": "Real, currently active player -- confirmed via Fotmob, Sofascore, ESPN, a dedicated Emol (Chile) match-highlight article on his 2026 Copa Libertadores goal, and FBref. Born 5 Nov 2002 in Vitacura, Chile; 172cm; left-footed defensive midfielder; market value EUR 2.8m per Fotmob. Moved from Colo-Colo (Chile) to Rosario Central (Argentina) in January 2026. 2026 Apertura: 954 minutes, 1 assist, 0 goals in the league per Fotmob snippet (separate from his reported Copa Libertadores goal, which the Emol piece places in the continental competition, not the league). Apps/starts breakdown, contract terms not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled contract_until."
   }
 }

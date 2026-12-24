@@ -17,7 +17,7 @@
   "current_club": "Eintracht Frankfurt",
   "current_club_league": "Bundesliga",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 45.0,
   "estimated_fee_eur_m": 70,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -26,8 +26,8 @@
   "stats_2025_26": {
     "competition": "Bundesliga",
     "apps": 21,
-    "starts": null,
-    "minutes": null,
+    "starts": 15,
+    "minutes": 1164,
     "goals": 8,
     "assists": 4,
     "xg": null,
@@ -79,11 +79,13 @@
     "https://bulinews.com/eintracht-eye-uzun-extension-amid-rising-transfer-speculation",
     "https://tribuna.com/en/news/2025-10-06-eintracht-frankfurt-set-80-million-price-tag-for-can-uzun-amid-premier-league-interest-re/",
     "https://www.fotmob.com/players/1367924/can-uzun",
-    "https://tacticalfootballanalysis.com/can-uzun-scout-report-eintracht-frankfurt-2025-2026-analysis/"
+    "https://tacticalfootballanalysis.com/can-uzun-scout-report-eintracht-frankfurt-2025-2026-analysis/",
+    "https://www.transfermarkt.co.uk/can-uzun/profil/spieler/816585",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 2029, no release clause (bulinews). 2025/26 Bundesliga 21 apps, 8 goals, 4 assists (one snippet); another source says 10 goals/5 assists (probably all comps or later date) - used the league line. Market value: EUR 37.7m ETV / EUR 44m (platform unclear) -> null; Frankfurt asking price reported EUR 80m (Oct 2025). Still at Frankfurt for 2026/27 per Bundesliga.com listing - extension talks reported. estimated_fee is researcher's estimate."
+    "notes": "Contract to 2029, no release clause (bulinews). 2025/26 Bundesliga 21 apps, 8 goals, 4 assists (one snippet); another source says 10 goals/5 assists (probably all comps or later date) - used the league line. Market value: EUR 37.7m ETV / EUR 44m (platform unclear) -> null; Frankfurt asking price reported EUR 80m (Oct 2025). Still at Frankfurt for 2026/27 per Bundesliga.com listing - extension talks reported. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set starts, minutes. Filled market_value_eur_m (value dated 2026-05-27)."
   }
 }

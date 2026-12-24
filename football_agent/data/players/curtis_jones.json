@@ -26,8 +26,8 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 34,
-    "starts": null,
-    "minutes": null,
+    "starts": 18,
+    "minutes": 1930,
     "goals": 1,
     "assists": 2,
     "xg": null,
@@ -81,11 +81,13 @@
     "https://www.premierleague.com/en/players/206915/curtis-jones/stats",
     "https://tribuna.com/en/persons/curtis-jones/stat/2025-2026/epl/",
     "https://www.espn.com/football/story/_/id/49667878/inter-milan-confirm-curtis-jones-signing-liverpool",
-    "https://sports.yahoo.com/articles/inter-milan-sign-curtis-jones-233000249.html"
+    "https://sports.yahoo.com/articles/inter-milan-sign-curtis-jones-233000249.html",
+    "https://www.transfermarkt.co.uk/curtis-jones/profil/spieler/433188",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "CLUB AFTER SUMMER 2026: Inter Milan - OFFICIAL. ESPN/Yahoo (Aug 2026): Inter confirmed the signing on a five-year contract to 2031; initial fee EUR 30m + up to EUR 5m add-ons, Liverpool keep a 10% sell-on. market_value_eur_m = EUR 33.3m (Transfermarkt figure as relayed by Soccerway/Spotrac; date not visible). estimated_fee_eur_m 35 = fee paid incl. add-ons; realistically not available in Jan 2027. 2025/26 at Liverpool: all-competitions 48 apps (20 as sub), 3 goals, 2 assists (LFChistory); PL 34 apps, 1 goal, 2 assists; UCL 7 apps 0G 0A. Minutes/starts null. Secondary positions reflect publicly reported deployments under Arne Slot."
+    "notes": "CLUB AFTER SUMMER 2026: Inter Milan - OFFICIAL. ESPN/Yahoo (Aug 2026): Inter confirmed the signing on a five-year contract to 2031; initial fee EUR 30m + up to EUR 5m add-ons, Liverpool keep a 10% sell-on. market_value_eur_m = EUR 33.3m (Transfermarkt figure as relayed by Soccerway/Spotrac; date not visible). estimated_fee_eur_m 35 = fee paid incl. add-ons; realistically not available in Jan 2027. 2025/26 at Liverpool: all-competitions 48 apps (20 as sub), 3 goals, 2 assists (LFChistory); PL 34 apps, 1 goal, 2 assists; UCL 7 apps 0G 0A. Minutes/starts null. Secondary positions reflect publicly reported deployments under Arne Slot. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts, minutes."
   }
 }

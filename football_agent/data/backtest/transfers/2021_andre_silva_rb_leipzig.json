@@ -23,14 +23,16 @@
     "season": "2020/21",
     "competition": "Bundesliga",
     "apps": 32,
-    "starts": null,
-    "minutes": null,
+    "starts": 32,
+    "minutes": 2773,
     "goals": 28,
-    "assists": null,
+    "assists": 8,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 45.0,
+    "market_value_date": "2021-06-01"
   },
   "destination_context": {
     "coach": null,
@@ -45,7 +47,7 @@
       "season": "2021/22",
       "league_apps": 33,
       "league_starts": 24,
-      "league_minutes": null,
+      "league_minutes": 2080,
       "goals": 11,
       "assists": 3
     },
@@ -59,11 +61,13 @@
     "https://bulinews.com/news/9866/the-20-most-expensive-bundesliga-transfers-2021-summer-window",
     "https://www.bundesliga.com/en/bundesliga/player/andre-silva",
     "https://www.foxsports.com/soccer/andre-silva-player?p=3",
-    "https://rbleipzig.com/en/news/2021-2022/player-portrait-andre-silva/"
+    "https://rbleipzig.com/en/news/2021-2022/player-portrait-andre-silva/",
+    "https://www.transfermarkt.co.uk/andre-silva/profil/spieler/198008",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 23 (BuliNews). Season-1 33 apps/24 starts/11G/3A from Fox Sports snippet, season window not 100% confirmed. Exit info not researched -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 23 (BuliNews). Season-1 33 apps/24 starts/11G/3A from Fox Sports snippet, season window not 100% confirmed. Exit info not researched -> null. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_minutes, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

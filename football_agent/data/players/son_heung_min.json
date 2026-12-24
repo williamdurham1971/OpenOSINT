@@ -3,15 +3,20 @@
   "name": "Son Heung-Min",
   "age": 33,
   "date_of_birth": "1992-07-08",
-  "nationality": ["KOR"],
+  "nationality": [
+    "KOR"
+  ],
   "position": "LW",
-  "secondary_positions": ["ST", "AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST",
+    "AM"
+  ],
+  "preferred_foot": "both",
+  "height_cm": 183,
   "current_club": "LAFC",
   "current_club_league": "MLS",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +58,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ko", "en", "de"],
+    "languages": [
+      "ko",
+      "en",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Global marketing profile; LAFC signing announced as 'Global Football Icon' acquisition by the club.",
@@ -66,11 +75,13 @@
     "https://www.lafc.com/news/lafc-signs-global-football-icon-son-heung-min",
     "https://www.lafc.com/players/son-heung-min/",
     "https://www.espn.com/soccer/player/_/id/149945/son-heung-min",
-    "https://www.mlssoccer.com/players/son-heung-min/"
+    "https://www.mlssoccer.com/players/son-heung-min/",
+    "https://www.transfermarkt.co.uk/heung-min-son/profil/spieler/91845",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (8 Jul 1992) from ESPN/LAFC. Moved from Tottenham Hotspur to LAFC in 2026 on a Designated Player deal 'through 2027 with an option for 2028 and an additional option through June 2029' (entered contract_until as 2029, the furthest confirmed option year, per LAFC's own announcement). Early 2026 MLS stats (0 goals, 2 assists, 430 minutes) from a FotMob-derived snippet; apps not confirmed -> null. Age (33) is well above the pool's typical 18-27 target band, included for his exceptional, extensively documented career and high-profile 2026 move to MLS. Market value and wage not found -> null. Note: Tottenham Hotspur is not among the 36 UCL 2026/27 league-phase clubs and LAFC is an MLS club, so he is in scope regardless."
+    "notes": "DOB (8 Jul 1992) from ESPN/LAFC. Moved from Tottenham Hotspur to LAFC in 2026 on a Designated Player deal 'through 2027 with an option for 2028 and an additional option through June 2029' (entered contract_until as 2029, the furthest confirmed option year, per LAFC's own announcement). Early 2026 MLS stats (0 goals, 2 assists, 430 minutes) from a FotMob-derived snippet; apps not confirmed -> null. Age (33) is well above the pool's typical 18-27 target band, included for his exceptional, extensively documented career and high-profile 2026 move to MLS. Market value and wage not found -> null. Note: Tottenham Hotspur is not among the 36 UCL 2026/27 league-phase clubs and LAFC is an MLS club, so he is in scope regardless. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

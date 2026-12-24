@@ -72,38 +72,35 @@ Budget: €5m · wage ceiling €n/am net
 
 - **El Mehdi Al Harrar** — 73.0/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Rennes at GK: good match (73.0/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
-- **Yehvann Diouf** — 70.1/100 (good match, confidence medium)
-  - Yehvann Diouf → Rennes at GK: good match (70.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Mohamed El Shenawy** — 69.3/100 (good match, confidence medium)
+  - Mohamed El Shenawy → Rennes at GK: good match (69.3/100). Driven by financial feasibility and positional need; weakest area is age & contract (40).
   - ⚠ Current club publicly not selling.
-- **Hamza Alaa** — 67.8/100 (good match, confidence medium)
-  - Hamza Alaa → Rennes at GK: good match (67.8/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Yahia Fofana** — 69.3/100 (good match, confidence medium)
+  - Yahia Fofana → Rennes at GK: good match (69.3/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
 
 ### CB — medium priority
 Profile: left-footed CB, 21-26  
 Why: Jacquet sold to Liverpool; conceded 50 league goals 2025/26  
 Budget: €15m · wage ceiling €n/am net
 
-- **Jack Milne** — 76.2/100 (good match, confidence medium)
-  - Jack Milne → Rennes at CB: good match (76.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Sean Zawadzki** — 75.2/100 (good match, confidence medium)
+  - Sean Zawadzki → Rennes at CB: good match (75.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Liam Scales** — 74.9/100 (good match, confidence medium)
+  - Liam Scales → Rennes at CB: good match (74.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Fikayo Tomori** — 74.7/100 (good match, confidence medium)
   - Fikayo Tomori → Rennes at CB: good match (74.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-- **Jayden Oosterwolde** — 74.5/100 (good match, confidence medium)
-  - Jayden Oosterwolde → Rennes at CB: good match (74.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
-  - ⚠ Documented discipline record (see mental_profile.notes).
-  - ⚠ Current club publicly not selling.
 
 ### CM — low priority
 Profile: controlling midfielder  
 Why: Djaoui Cisse injury; midfield options unclear after squad trimming  
 Budget: €8m · wage ceiling €n/am net
 
-- **Serginho** — 71.6/100 (good match, confidence medium)
-  - Serginho → Rennes at CM: good match (71.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Naby Keïta** — 70.1/100 (good match, confidence medium)
-  - Naby Keïta → Rennes at CM: good match (70.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
-- **Antonio Palumbo** — 67.2/100 (good match, confidence medium)
-  - Antonio Palumbo → Rennes at CM: good match (67.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
+- **Serginho** — 73.4/100 (good match, confidence medium)
+  - Serginho → Rennes at CM: good match (73.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Timothé Cognat** — 72.9/100 (good match, confidence medium)
+  - Timothé Cognat → Rennes at CM: good match (72.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **László Bénes** — 71.8/100 (good match, confidence medium)
+  - László Bénes → Rennes at CM: good match (71.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 
 ## Sources
 

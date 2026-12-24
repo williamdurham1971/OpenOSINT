@@ -3,15 +3,17 @@
   "name": "Valentín Dávila",
   "age": 19,
   "date_of_birth": "2007-01-19",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Talleres de Córdoba",
   "current_club_league": "Liga Profesional Argentina",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +72,13 @@
     "https://www.dobleamarilla.com.ar/liga-/el-record-de-valentin-davila-en-talleres-que-genera-sorpresa--es-impresionante_a69c3da4104596299c95c74b9",
     "https://www.perfil.com/noticias/cordoba/jugada-preparada-o-ultimo-recurso-ocho-juveniles-debutaron-en-talleres-belgrano-e-instituto-en-2026.phtml",
     "https://www.espn.com/soccer/player/_/id/396616/valentin-davila",
-    "https://www.sofascore.com/football/player/valentin-davila/1885940"
+    "https://www.sofascore.com/football/player/valentin-davila/1885940",
+    "https://www.transfermarkt.co.uk/valentin-davila/profil/spieler/1280274",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player confirmed via Talleres club site, ESPN, Sofascore and multiple Argentine outlets (Doble Amarilla, Perfil). DOB 19 Jan 2007 per ESPN/soccerway snippets. 2025/26 Apertura stats (11 apps, 3 starts, 4 goals, top scorer) from Perfil/Doble Amarilla reporting; minutes, assists, height, preferred foot, contract and market value not found in search snippets -> null. No European transfer interest reported yet in snippets given recency of breakout (Feb 2026)."
+    "notes": "Real, currently active player confirmed via Talleres club site, ESPN, Sofascore and multiple Argentine outlets (Doble Amarilla, Perfil). DOB 19 Jan 2007 per ESPN/soccerway snippets. 2025/26 Apertura stats (11 apps, 3 starts, 4 goals, top scorer) from Perfil/Doble Amarilla reporting; minutes, assists, height, preferred foot, contract and market value not found in search snippets -> null. No European transfer interest reported yet in snippets given recency of breakout (Feb 2026). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-22)."
   }
 }

@@ -11,8 +11,8 @@
     "RB",
     "LW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Eintracht Frankfurt",
   "current_club_league": "Bundesliga",
   "contract_until": 2028,
@@ -24,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 21,
-    "starts": null,
-    "minutes": 1015,
+    "apps": 28,
+    "starts": 12,
+    "minutes": 1322,
     "goals": 4,
-    "assists": 1,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -77,11 +77,13 @@
     "https://onefootball.com/en/news/ansgar-knauff-and-eintracht-frankfurt-agree-on-terms-over-a-permanent-deal-37451605",
     "https://www.bundesliga.com/en/player/ansgar-knauff",
     "https://footystats.org/players/germany/ansgar-knauff",
-    "https://understat.com/player/8989"
+    "https://understat.com/player/8989",
+    "https://www.transfermarkt.co.uk/ansgar-knauff/profil/spieler/429874",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Club after summer 2026: Eintracht Frankfurt - no summer-2026 move found; extension talks to 2031 reported instead. Contract to 2028 (club statement on permanent signing from Dortmund). 2025/26 Bundesliga: 21 apps, 1,015 min, 4 G, 1 A, 27 shots (FootyStats snippet; starts null). market_value_eur_m 15.0 = Transfermarkt per TransferFeed snippet (2026, exact date not given). estimated_fee_eur_m 22 = researcher's estimate (TM 15 + contract length premium; Frankfurt sell high). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null."
+    "notes": "Club after summer 2026: Eintracht Frankfurt - no summer-2026 move found; extension talks to 2031 reported instead. Contract to 2028 (club statement on permanent signing from Dortmund). 2025/26 Bundesliga: 21 apps, 1,015 min, 4 G, 1 A, 27 shots (FootyStats snippet; starts null). market_value_eur_m 15.0 = Transfermarkt per TransferFeed snippet (2026, exact date not given). estimated_fee_eur_m 22 = researcher's estimate (TM 15 + contract length premium; Frankfurt sell high). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 21, \"minutes\": 1015, \"assists\": 1}. Filled preferred_foot, height_cm."
   }
 }

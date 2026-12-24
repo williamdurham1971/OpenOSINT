@@ -3,11 +3,15 @@
   "name": "Alexis Vega",
   "age": 28,
   "date_of_birth": "1997-11-25",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "LW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "Deportivo Toluca",
   "current_club_league": "Liga MX",
   "contract_until": 2028,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://www.espn.com/soccer/player/_/id/229487/alexis-vega",
     "https://www.fotmob.com/players/728365/alexis-vega",
     "https://soccerriser.com/alexis-vega-net-worth-salary/",
-    "https://www.footballtransfers.com/en/players/ernesto-alexis-vega-rojas"
+    "https://www.footballtransfers.com/en/players/ernesto-alexis-vega-rojas",
+    "https://www.transfermarkt.co.uk/alexis-vega/profil/spieler/424689",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Ernesto Alexis Vega Rojas; DOB (25 Nov 1997) from ESPN/FotMob. Contract with Toluca runs to 30 June 2028 (extended after Clausura 2025 title) per soccerriser.com. Market value estimates ranged widely across sources (EUR 4.9m-10.1m); used the Transfermarkt-attributed EUR 8m figure. 2025/26 full-season Liga MX stats (apps/goals/assists across the Apertura and Clausura splits) were not cleanly retrievable in this search session -> left null; only early 2026/27 Liga MX figures (2 goals, 2 assists, 464 min) surfaced and are noted in style_profile rather than the stats_2025_26 block to avoid conflating seasons. Age (28) is above the pool's typical 18-27 target band but included given his multi-trophy 2025/26 season (Liga MX title, Leagues Cup, CONCACAF Champions Cup) and captaincy."
+    "notes": "Full name Ernesto Alexis Vega Rojas; DOB (25 Nov 1997) from ESPN/FotMob. Contract with Toluca runs to 30 June 2028 (extended after Clausura 2025 title) per soccerriser.com. Market value estimates ranged widely across sources (EUR 4.9m-10.1m); used the Transfermarkt-attributed EUR 8m figure. 2025/26 full-season Liga MX stats (apps/goals/assists across the Apertura and Clausura splits) were not cleanly retrievable in this search session -> left null; only early 2026/27 Liga MX figures (2 goals, 2 assists, 464 min) surfaced and are noted in style_profile rather than the stats_2025_26 block to avoid conflating seasons. Age (28) is above the pool's typical 18-27 target band but included given his multi-trophy 2025/26 season (Liga MX title, Leagues Cup, CONCACAF Champions Cup) and captaincy. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

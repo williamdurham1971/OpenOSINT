@@ -12,11 +12,11 @@
     "AM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 177,
   "current_club": "SL Benfica",
   "current_club_league": "Liga Portugal",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 50,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 100,
@@ -76,11 +76,13 @@
     "https://tribuna.com/en/news/2026-06-02-andreas-schjelderup-to-leave-benfica-this-summer-with-his-value-to-go-up-after-world-cup/",
     "https://www.yardbarker.com/soccer/articles/why_benfica_blocked_andreas_schjelderups_move_amid_tottenham_interest/s1_17451_44255815",
     "https://en.wikipedia.org/wiki/Andreas_Schjelderup",
-    "https://www.espn.com/soccer/player/_/id/313415/andreas-schjelderup"
+    "https://www.espn.com/soccer/player/_/id/313415/andreas-schjelderup",
+    "https://www.transfermarkt.co.uk/andreas-schjelderup/profil/spieler/670103",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Stayed at Benfica after Tottenham's EUR 45m + 10m offer was not concluded (Yardbarker/Football Norge, Aug-Sep 2026). Contract 2028, EUR 100m clause (Football365). 2025/26 Liga Portugal: 30 apps, 6 goals, 1 assist (ESPN snippet via AiScore); another snippet said 4 goals in 21 apps - likely partial-season, ESPN full-season figure used. estimated_fee = Benfica's reported EUR 50m asking price. Transfermarkt value not retrieved."
+    "notes": "Stayed at Benfica after Tottenham's EUR 45m + 10m offer was not concluded (Yardbarker/Football Norge, Aug-Sep 2026). Contract 2028, EUR 100m clause (Football365). 2025/26 Liga Portugal: 30 apps, 6 goals, 1 assist (ESPN snippet via AiScore); another snippet said 4 goals in 21 apps - likely partial-season, ESPN full-season figure used. estimated_fee = Benfica's reported EUR 50m asking price. Transfermarkt value not retrieved. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

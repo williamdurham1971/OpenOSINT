@@ -84,10 +84,11 @@ Budget: €4m · wage ceiling €1m net
 
 - **Jose Gaya** — 77.5/100 (good match, confidence medium)
   - Jose Gaya → AEK at LB: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Šimun Hrgović** — 72.4/100 (good match, confidence medium)
-  - Šimun Hrgović → AEK at LB: good match (72.4/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Umut Erdem** — 72.4/100 (good match, confidence medium)
-  - Umut Erdem → AEK at LB: good match (72.4/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Ignacio Galván** — 74.5/100 (good match, confidence medium)
+  - Ignacio Galván → AEK at LB: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Mustafa Eskihellaç** — 73.4/100 (good match, confidence medium)
+  - Mustafa Eskihellaç → AEK at LB: good match (73.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ### CB — medium priority
 Profile: quick, left-sided, 22-26 with resale value  
@@ -96,10 +97,10 @@ Budget: €5m · wage ceiling €1.2m net
 
 - **Jack Milne** — 78.4/100 (strong match, confidence medium)
   - Jack Milne → AEK at CB: strong match (78.4/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (40).
+- **Sean Zawadzki** — 77.8/100 (good match, confidence medium)
+  - Sean Zawadzki → AEK at CB: good match (77.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (47).
 - **Thabo Moloisane** — 73.6/100 (good match, confidence medium)
   - Thabo Moloisane → AEK at CB: good match (73.6/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
-- **Aaron Kiil Olsen** — 70.4/100 (good match, confidence medium)
-  - Aaron Kiil Olsen → AEK at CB: good match (70.4/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (29).
 
 ### ST — medium priority
 Profile: mobile pressing forward, under 26  

@@ -3,15 +3,17 @@
   "name": "Oh Hyeon-gyu",
   "age": 25,
   "date_of_birth": "2001-04-12",
-  "nationality": ["KOR"],
+  "nationality": [
+    "KOR"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 187,
   "current_club": "Beşiktaş",
   "current_club_league": "Süper Lig",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 14,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["target forward, 1.87m", "South Korea international (30 caps, 7 goals)", "career path: Suwon Samsung Bluewings -> Celtic (2023-24, 11 goals in 36 apps) -> Genk (2024-26, 15 goals in 56 apps) -> Besiktas (2026, reported EUR 14m fee)"],
+    "tags": [
+      "target forward, 1.87m",
+      "South Korea international (30 caps, 7 goals)",
+      "career path: Suwon Samsung Bluewings -> Celtic (2023-24, 11 goals in 36 apps) -> Genk (2024-26, 15 goals in 56 apps) -> Besiktas (2026, reported EUR 14m fee)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ko"],
+    "languages": [
+      "ko"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -59,11 +67,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Oh_Hyeon-gyu",
-    "https://www.espn.com/soccer/player/_/id/302434/oh-hyeon-gyu"
+    "https://www.espn.com/soccer/player/_/id/302434/oh-hyeon-gyu",
+    "https://www.transfermarkt.co.uk/hyeon-gyu-oh/profil/spieler/639246",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 12 April 2001, born Namyangju South Korea, height 1.87m, per Wikipedia/ESPN. Career: Suwon Samsung Bluewings (2019-23, 13 goals/49 apps) -> loan at Gimcheon Sangmu -> Celtic (2023-24, 36 apps, 11 goals) -> Genk (2024-26, 56 apps, 15 goals) -> Besiktas (2026-, signed for a reported EUR 14m fee on a three-and-a-half-year contract per an earlier search snippet). 2025/26 Besiktas stats (19 apps, 6 goals) per ESPN/Wikipedia career table; assists/minutes not broken out, left null."
+    "notes": "DOB 12 April 2001, born Namyangju South Korea, height 1.87m, per Wikipedia/ESPN. Career: Suwon Samsung Bluewings (2019-23, 13 goals/49 apps) -> loan at Gimcheon Sangmu -> Celtic (2023-24, 36 apps, 11 goals) -> Genk (2024-26, 56 apps, 15 goals) -> Besiktas (2026-, signed for a reported EUR 14m fee on a three-and-a-half-year contract per an earlier search snippet). 2025/26 Besiktas stats (19 apps, 6 goals) per ESPN/Wikipedia career table; assists/minutes not broken out, left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-21)."
   }
 }

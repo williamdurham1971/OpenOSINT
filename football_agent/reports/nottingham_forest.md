@@ -77,8 +77,8 @@ Budget: €40m · wage ceiling €n/am net
   - Callum O'Hare → Nottingham Forest at CM: strong match (85.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Adrián Bernabé** — 83.6/100 (strong match, confidence medium)
   - Adrián Bernabé → Nottingham Forest at CM: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Nikola Vlasic** — 81.7/100 (strong match, confidence medium)
-  - Nikola Vlasic → Nottingham Forest at CM: strong match (81.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Serginho** — 82.5/100 (strong match, confidence medium)
+  - Serginho → Nottingham Forest at CM: strong match (82.5/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (30).
 
 ### ST — medium priority
 Profile: successor to Chris Wood (35), 22-27  
@@ -87,24 +87,23 @@ Budget: €25m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 77.5/100 (good match, confidence medium)
   - Andrej Ilić → Nottingham Forest at ST: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Jacob Trenskow** — 74.6/100 (good match, confidence medium)
-  - Jacob Trenskow → Nottingham Forest at ST: good match (74.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Leandro Godoy** — 72.7/100 (good match, confidence medium)
-  - Leandro Godoy → Nottingham Forest at ST: good match (72.7/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
+- **Simon Becher** — 76.3/100 (good match, confidence medium)
+  - Simon Becher → Nottingham Forest at ST: good match (76.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 75.8/100 (good match, confidence medium)
+  - Mohamed Bayo → Nottingham Forest at ST: good match (75.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (42).
 
 ### GK — low priority
 Profile: long-term No.1, 24-29  
 Why: Matz Sels is 34.  
 Budget: €15m · wage ceiling €n/am net
 
-- **El Mehdi Al Harrar** — 67.1/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Nottingham Forest at GK: good match (67.1/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
-- **Mostafa Shobeir** — 66.7/100 (good match, confidence medium)
-  - Mostafa Shobeir → Nottingham Forest at GK: good match (66.7/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
+- **Maduka Okoye** — 71.2/100 (good match, confidence medium)
+  - Maduka Okoye → Nottingham Forest at GK: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+- **Yehvann Diouf** — 71.0/100 (good match, confidence medium)
+  - Yehvann Diouf → Nottingham Forest at GK: good match (71.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
   - ⚠ Current club publicly not selling.
-- **Hamza Alaa** — 65.2/100 (possible, confidence medium)
-  - Hamza Alaa → Nottingham Forest at GK: possible (65.2/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
-  - ⚠ Current club publicly not selling.
+- **Yahia Fofana** — 70.0/100 (good match, confidence medium)
+  - Yahia Fofana → Nottingham Forest at GK: good match (70.0/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (45).
 
 ## Sources
 

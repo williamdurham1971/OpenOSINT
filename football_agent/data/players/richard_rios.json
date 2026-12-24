@@ -11,11 +11,11 @@
     "CM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "SL Benfica",
   "current_club_league": "Liga Portugal",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 40,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,8 +23,8 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
+    "apps": 27,
+    "starts": 26,
     "minutes": 2279,
     "goals": 5,
     "assists": 4,
@@ -74,11 +74,13 @@
     "https://www.fotmob.com/en-GB/players/1174630/richard-rios",
     "https://en.wikipedia.org/wiki/Richard_R%C3%ADos",
     "https://www.soccerzz.com/player/richard-rios/744267",
-    "https://tacticalfootballanalysis.com/richard-rios-scout-report-benfica-2025-2026-analysis-tactics/"
+    "https://tacticalfootballanalysis.com/richard-rios-scout-report-benfica-2025-2026-analysis-tactics/",
+    "https://www.transfermarkt.co.uk/richard-rios/profil/spieler/735573",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Signed by Benfica 22 Jul 2025 for c. EUR 30m on a five-year deal (-> 2030). soccerzz lists a 2026/27 Benfica profile -> still at club. 2025/26 Liga Portugal: 5 goals, 4 assists, 2,279 min (FotMob). Over the 18-24 priority band but a core sellable asset at a pipeline club. Fee is researcher's estimate; market value not retrieved."
+    "notes": "Signed by Benfica 22 Jul 2025 for c. EUR 30m on a five-year deal (-> 2030). soccerzz lists a 2026/27 Benfica profile -> still at club. 2025/26 Liga Portugal: 5 goals, 4 assists, 2,279 min (FotMob). Over the 18-24 priority band but a core sellable asset at a pipeline club. Fee is researcher's estimate; market value not retrieved. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts. Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

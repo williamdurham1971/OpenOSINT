@@ -25,15 +25,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 25,
+    "starts": 4,
+    "minutes": 550,
+    "goals": 3,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 18.0,
+    "market_value_date": "2022-06-15"
   },
   "destination_context": {
     "coach": "Alfred Schreuder",
@@ -47,10 +49,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 32,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 28,
+      "league_minutes": 2352,
       "goals": 12,
-      "assists": null
+      "assists": 5
     },
     "loaned_out_within_12m": false,
     "left_within_24m": null,
@@ -63,11 +65,13 @@
     "https://www.skysports.com/football/news/11675/12645454/ajax-sign-bergwijn-from-tottenham",
     "https://en.wikipedia.org/wiki/Steven_Bergwijn",
     "https://fbref.com/en/squads/19c3f8c4/2022-2023/Ajax-Stats",
-    "https://en.wikipedia.org/wiki/2022%E2%80%9323_AFC_Ajax_season"
+    "https://en.wikipedia.org/wiki/2022%E2%80%9323_AFC_Ajax_season",
+    "https://www.transfermarkt.co.uk/steven-bergwijn/profil/spieler/284165",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR31.25m (NOS; GBP26.4m Sky). Pre-transfer 2021/22 Spurs season stats not separable in snippets -> null. Season-1 12 goals/32 apps per Wikipedia and FBref. Ajax were 2021/22 champions (general record). age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR31.25m (NOS; GBP26.4m Sky). Pre-transfer 2021/22 Spurs season stats not separable in snippets -> null. Season-1 12 goals/32 apps per Wikipedia and FBref. Ajax were 2021/22 champions (general record). age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

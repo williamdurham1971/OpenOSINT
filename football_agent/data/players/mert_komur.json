@@ -3,15 +3,19 @@
   "name": "Mert Kömür",
   "age": 21,
   "date_of_birth": "2005-07-17",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "both",
+  "height_cm": 184,
   "current_club": "FC Augsburg",
   "current_club_league": "Bundesliga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de", "tr"],
+    "languages": [
+      "de",
+      "tr"
+    ],
     "family_situation": "Father of Turkish descent (public record via Bundesliga.com profile); eligible to represent Germany or Turkey internationally.",
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Mert_K%C3%B6m%C3%BCr",
     "https://www.bundesliga.com/en/bundesliga/news/who-is-mert-komur-augsburg-midfielder-38466",
     "https://www.fcaugsburg.de/en/team/player/mert-koemuer-en-209",
-    "https://fbref.com/en/players/ec68a918/Mert-Komur"
+    "https://fbref.com/en/players/ec68a918/Mert-Komur",
+    "https://www.transfermarkt.co.uk/mert-komur/profil/spieler/777005",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "21-year-old attacking midfielder who established himself in FC Augsburg's first team in 2025/26 (28 apps, 3 goals, 4 assists). Market value, contract and wages not publicly available -> null. Fits the pilot's 18-27 target age band; Augsburg is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "21-year-old attacking midfielder who established himself in FC Augsburg's first team in 2025/26 (28 apps, 3 goals, 4 assists). Market value, contract and wages not publicly available -> null. Fits the pilot's 18-27 target age band; Augsburg is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-27)."
   }
 }

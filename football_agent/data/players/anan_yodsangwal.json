@@ -3,15 +3,19 @@
   "name": "Anan Yodsangwal",
   "age": 25,
   "date_of_birth": "2001-07-09",
-  "nationality": ["THA"],
+  "nationality": [
+    "THA"
+  ],
   "position": "RW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "Buriram United",
   "current_club_league": "Thai League 1",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["th"],
+    "languages": [
+      "th"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Anan_Yodsangwal",
-    "https://www.bangkokpost.com/sports/3282672/champions-buriram-add-6-new-stars"
+    "https://www.bangkokpost.com/sports/3282672/champions-buriram-add-6-new-stars",
+    "https://www.transfermarkt.co.uk/anan-yodsangwal/profil/spieler/950031",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 9 Jul 2001 in Bangkok. Played for Lamphun Warriors 2020-2026: 144 apps, 29 goals. Named as the headline arrival ('leading the intake') in Buriram United's 2026-27 close-season reinforcements per a Bangkok Post report on the defending Thai League 1 champions adding six new signings. Called up to the Thailand U23 squad for the 2022 Dubai Cup U-23 and has since played for the senior Thailand national team per Wikipedia. No 2025/26 (post-move) statistics, contract length or market value found -> null."
+    "notes": "Born 9 Jul 2001 in Bangkok. Played for Lamphun Warriors 2020-2026: 144 apps, 29 goals. Named as the headline arrival ('leading the intake') in Buriram United's 2026-27 close-season reinforcements per a Bangkok Post report on the defending Thai League 1 champions adding six new signings. Called up to the Thailand U23 squad for the 2022 Dubai Cup U-23 and has since played for the senior Thailand national team per Wikipedia. No 2025/26 (post-move) statistics, contract length or market value found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-15)."
   }
 }

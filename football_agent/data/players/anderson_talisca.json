@@ -11,12 +11,12 @@
     "ST",
     "CM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 190,
   "current_club": "Fenerbahçe SK",
   "current_club_league": "Süper Lig",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Süper Lig",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 30,
+    "starts": 24,
+    "minutes": 1957,
     "goals": 19,
-    "assists": null,
+    "assists": 4,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -80,11 +80,13 @@
     "https://www.transferfeed.com/transfers/talisca-fenerbahce/25591284",
     "https://www.dailysabah.com/sports/football/talisca-in-demand-as-corinthians-circle-but-fenerbahce-hold-firm",
     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Fenerbah%C3%A7e_S.K._season",
-    "https://en.wikipedia.org/wiki/Talisca"
+    "https://en.wikipedia.org/wiki/Talisca",
+    "https://www.transfermarkt.co.uk/talisca/profil/spieler/258626",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "IMPORTANT CORRECTION to the target brief: Talisca did NOT leave Fenerbahçe on expiry in June 2026 and is NOT a free agent. Fenerbahçe extended his contract in early February 2026 (announced 8-9 Feb) to the end of 2027/28 on a reduced EUR 5.5m gross salary (Tribuna/Fanatik/TransferFeed). Whether he stayed through the summer 2026 window was not separately verified, but Daily Sabah (2026) reports Fenerbahçe rejected Brazilian interest. 2025/26: 19 Süper Lig goals, 27 all comps, club top scorer (Fenerbahçe season Wikipedia snippet); apps/assists/minutes not retrieved -> null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 8 = researcher's estimate for a 33-year-old (by summer 2027) with one year left. Wage 5.5m is GROSS so wage_eur_m_net null. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. "
+    "notes": "IMPORTANT CORRECTION to the target brief: Talisca did NOT leave Fenerbahçe on expiry in June 2026 and is NOT a free agent. Fenerbahçe extended his contract in early February 2026 (announced 8-9 Feb) to the end of 2027/28 on a reduced EUR 5.5m gross salary (Tribuna/Fanatik/TransferFeed). Whether he stayed through the summer 2026 window was not separately verified, but Daily Sabah (2026) reports Fenerbahçe rejected Brazilian interest. 2025/26: 19 Süper Lig goals, 27 all comps, club top scorer (Fenerbahçe season Wikipedia snippet); apps/assists/minutes not retrieved -> null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 8 = researcher's estimate for a 33-year-old (by summer 2027) with one year left. Wage 5.5m is GROSS so wage_eur_m_net null. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use.  TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, assists. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

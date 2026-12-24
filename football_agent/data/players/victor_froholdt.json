@@ -12,7 +12,7 @@
     "AM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 187,
   "current_club": "FC Porto",
   "current_club_league": "Liga Portugal",
   "contract_until": 2030,
@@ -82,11 +82,13 @@
     "https://www.sportinglife.com/football/player/victor-froholdt/122233/stats/fc-porto/41",
     "https://www.livescore.com/en/season-stats/victor-froholdt/78629/",
     "https://tacticalfootballanalysis.com/victor-froholdt-scout-report-porto-2025-2026-analysis/",
-    "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/who-are-the-rising-stars-of-liga-portugal-2026-08-10"
+    "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/who-are-the-rising-stars-of-liga-portugal-2026-08-10",
+    "https://www.transfermarkt.co.uk/victor-froholdt/profil/spieler/926993",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "BACKFILLED 2026-09-02. DOB 25 Feb 2006 (Wikipedia) -> age 20. Joined Porto from FC Copenhagen 23 Jul 2025 for EUR 20.0m; contract to 30 Jun 2030 (Soccerway/FotMob). market_value_eur_m 29.4 as shown on FotMob/Soccerway (Transfermarkt-style figure; date not visible). 2025/26 stats are ALL COMPETITIONS (competition field says so): 50 apps, 3,902 min, 8 goals (Sporting Life / LiveScore snippets); assists not captured -> null; starts null; league-only split not available. Porto retained as post-window club (no exit reports found; not explicitly re-verified after 1 Sep). estimated_fee_eur_m 45 = researcher estimate for a 20-year-old title-winning starter on a long contract (roughly 1.5x MV); previous placeholder of 35 replaced. Release clause not found (null). Preferred foot right per aggregator profiles; height null."
+    "notes": "BACKFILLED 2026-09-02. DOB 25 Feb 2006 (Wikipedia) -> age 20. Joined Porto from FC Copenhagen 23 Jul 2025 for EUR 20.0m; contract to 30 Jun 2030 (Soccerway/FotMob). market_value_eur_m 29.4 as shown on FotMob/Soccerway (Transfermarkt-style figure; date not visible). 2025/26 stats are ALL COMPETITIONS (competition field says so): 50 apps, 3,902 min, 8 goals (Sporting Life / LiveScore snippets); assists not captured -> null; starts null; league-only split not available. Porto retained as post-window club (no exit reports found; not explicitly re-verified after 1 Sep). estimated_fee_eur_m 45 = researcher estimate for a 20-year-old title-winning starter on a long contract (roughly 1.5x MV); previous placeholder of 35 replaced. Release clause not found (null). Preferred foot right per aggregator profiles; height null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

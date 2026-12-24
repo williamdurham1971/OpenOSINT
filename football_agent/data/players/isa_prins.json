@@ -3,15 +3,19 @@
   "name": "Isa Prins",
   "age": 21,
   "date_of_birth": "2005-07-12",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "AM",
-  "secondary_positions": ["ST"],
+  "secondary_positions": [
+    "ST"
+  ],
   "preferred_foot": null,
   "height_cm": null,
   "current_club": "Auckland FC",
   "current_club_league": "A-League Men",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.175,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
   "sources": [
     "https://www.stuff.co.nz/sport/360917200/promising-wellington-attacker-isa-prins-gets-first-crack-pro-football-auckland-fc",
     "https://www.ofcproleague.com/teams/auckland-fc/isa-prins/",
-    "https://www.sofascore.com/football/player/isa-prins/1648667"
+    "https://www.sofascore.com/football/player/isa-prins/1648667",
+    "https://www.transfermarkt.co.uk/isa-prins/profil/spieler/1104291",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 12 Jul 2005. Signed with Auckland FC from Wellington Olympic (NZ National League), earning his first crack at professional football per a Stuff.co.nz feature. In his final domestic season before turning pro he scored 20 goals in 30 games including a 4-goal game against Waterside Karori and an extra-time winner in the National League Grand Final; won the Chatham Cup twice with Wellington Olympic, including a Player-of-the-Match display (goal + 2 assists) in one final. These are domestic amateur/semi-pro league stats, not A-League Men professional statistics, and are labelled accordingly in stats_2025_26.competition. No professional A-League statistics, contract length, market value, height or foot data found -> null."
+    "notes": "Born 12 Jul 2005. Signed with Auckland FC from Wellington Olympic (NZ National League), earning his first crack at professional football per a Stuff.co.nz feature. In his final domestic season before turning pro he scored 20 goals in 30 games including a 4-goal game against Waterside Karori and an extra-time winner in the National League Grand Final; won the Chatham Cup twice with Wellington Olympic, including a Player-of-the-Match display (goal + 2 assists) in one final. These are domestic amateur/semi-pro league stats, not A-League Men professional statistics, and are labelled accordingly in stats_2025_26.competition. No professional A-League statistics, contract length, market value, height or foot data found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-28)."
   }
 }

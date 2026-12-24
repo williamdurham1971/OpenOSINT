@@ -15,7 +15,7 @@
   "current_club": "Fiorentina",
   "current_club_league": "Serie A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 18.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,11 +23,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 23,
-    "starts": null,
-    "minutes": null,
+    "apps": 27,
+    "starts": 18,
+    "minutes": 1696,
     "goals": 1,
-    "assists": null,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -70,11 +70,13 @@
     "https://www.playmakerstats.com/player/pietro-comuzzo/1016573",
     "https://www.footballtransfers.com/en/players/pietro-comuzzo-1",
     "https://us.soccerway.com/player/comuzzo-pietro/xfB3Fqzl/",
-    "https://fbref.com/en/players/5e3ecc35/Pietro-Comuzzo"
+    "https://fbref.com/en/players/5e3ecc35/Pietro-Comuzzo",
+    "https://www.transfermarkt.co.uk/pietro-comuzzo/profil/spieler/746712",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2029 (Soccerway). 2025/26: 23 league apps, 1 goal, 2 yellows; plus 1 cup and 11 European apps (Playmakerstats). Market value EUR 22.5-32.6m across platforms, Transfermarkt not confirmed -> null. Napoli bid ~EUR 35m in Jan 2025 (researcher's knowledge, not in this search). estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2029 (Soccerway). 2025/26: 23 league apps, 1 goal, 2 yellows; plus 1 cup and 11 European apps (Playmakerstats). Market value EUR 22.5-32.6m across platforms, Transfermarkt not confirmed -> null. Napoli bid ~EUR 35m in Jan 2025 (researcher's knowledge, not in this search). estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 23}. Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

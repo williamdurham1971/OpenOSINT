@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2020/21",
     "competition": "Ligue 1",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 38,
+    "starts": 38,
+    "minutes": 3270,
+    "goals": 16,
+    "assists": 8,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 15.0,
+    "market_value_date": "2021-06-04"
   },
   "destination_context": {
     "coach": null,
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 34,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 32,
+      "league_minutes": 2743,
       "goals": 12,
-      "assists": null
+      "assists": 8
     },
     "loaned_out_within_12m": null,
     "left_within_24m": null,
@@ -58,11 +60,13 @@
   "sources": [
     "https://www.goal.com/fr/news/officiel---gaetan-laborde-mhsc-direction-le-stade-rennais/1tdjr0r8e8kbo1o2t0plvoajvd",
     "https://en.wikipedia.org/wiki/Ga%C3%ABtan_Laborde",
-    "https://nigeriasoccernet.com/ligue-1-rennes-reach-agreement-with-montpellier-to-sign-gaetan-laborde"
+    "https://nigeriasoccernet.com/ligue-1-rennes-reach-agreement-with-montpellier-to-sign-gaetan-laborde",
+    "https://www.transfermarkt.co.uk/gaetan-laborde/profil/spieler/181378",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 15 excl. bonuses (Goal FR); one report EUR 18m incl. add-ons. Four-year contract per Goal FR (contract_years=4 per source). DOB/age, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 15 excl. bonuses (Goal FR); one report EUR 18m incl. add-ons. Four-year contract per Goal FR (contract_years=4 per source). DOB/age, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

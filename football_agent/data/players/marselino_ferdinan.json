@@ -3,15 +3,20 @@
   "name": "Marselino Ferdinan",
   "age": 21,
   "date_of_birth": "2004-09-09",
-  "nationality": ["IDN"],
+  "nationality": [
+    "IDN"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM", "LW"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CM",
+    "LW"
+  ],
+  "preferred_foot": "right",
   "height_cm": 178,
   "current_club": "AS Trenčín",
   "current_club_league": "Niké Liga (Slovak First Football League)",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.1,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +40,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["attacking midfielder/winger", "helped Indonesia U-22 win the 2023 SEA Games (first title in 32 years)", "career path: Persebaya Surabaya -> Deinze (Belgium) -> Oxford United -> loan at AS Trencin (Slovakia)", "Indonesia senior international"],
+    "tags": [
+      "attacking midfielder/winger",
+      "helped Indonesia U-22 win the 2023 SEA Games (first title in 32 years)",
+      "career path: Persebaya Surabaya -> Deinze (Belgium) -> Oxford United -> loan at AS Trencin (Slovakia)",
+      "Indonesia senior international"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["id"],
+    "languages": [
+      "id"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Marselino_Ferdinan",
     "https://www.espn.com/soccer/player/_/id/334257/marselino-ferdinan",
-    "https://www.oufc.co.uk/news/marselino-ferdinan-signs-oxford-united"
+    "https://www.oufc.co.uk/news/marselino-ferdinan-signs-oxford-united",
+    "https://www.transfermarkt.co.uk/marselino-ferdinan/profil/spieler/875219",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 9 Sept 2004, born Surabaya, height 1.78m, per Wikipedia/ESPN. Career: Persebaya Surabaya (2021-23, 30 apps/7 goals) -> Deinze, Belgium (2023-24, 7 apps/1 goal) -> Oxford United (2024-, parent club) -> currently out on loan at AS Trencin in Slovakia's Nike Liga (2025/26: 3 apps, 63 min, 0G/0A). current_club set to Trencin reflecting his active loan; parent club Oxford United noted in style_profile. Helped Indonesia U-22 win the 2023 SEA Games."
+    "notes": "DOB 9 Sept 2004, born Surabaya, height 1.78m, per Wikipedia/ESPN. Career: Persebaya Surabaya (2021-23, 30 apps/7 goals) -> Deinze, Belgium (2023-24, 7 apps/1 goal) -> Oxford United (2024-, parent club) -> currently out on loan at AS Trencin in Slovakia's Nike Liga (2025/26: 3 apps, 63 min, 0G/0A). current_club set to Trencin reflecting his active loan; parent club Oxford United noted in style_profile. Helped Indonesia U-22 win the 2023 SEA Games. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-18)."
   }
 }

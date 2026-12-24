@@ -9,11 +9,11 @@
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "FC Red Bull Salzburg",
   "current_club_league": "Austrian Bundesliga",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -79,11 +79,13 @@
     "https://sports.yahoo.com/articles/rb-salzburg-remarkable-comeback-karim-150000053.html",
     "https://www.redbullsalzburg.at/en/recent/interview/karim-konate-november-2025",
     "https://www.espn.com/soccer/player/stats/_/id/326475/karim-konate",
-    "https://www.fotmob.com/players/1293688/karim-konate"
+    "https://www.fotmob.com/players/1293688/karim-konate",
+    "https://www.transfermarkt.co.uk/karim-konate/profil/spieler/847278",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "ACL rupture Nov 2024 (vs Leverkusen), returned c. Nov 2025 (~1 year out; days_out approximate). Feb 2026 Yahoo report: 5 goals in 5 league matches since return. Full-season 2025/26 totals not retrieved -> null. Contract to 30 Jun 2028; no summer-2026 move found -> assumed still at Salzburg (Salzburg is NOT in the 36-club list). Fee is researcher's estimate, discounted for injury history."
+    "notes": "ACL rupture Nov 2024 (vs Leverkusen), returned c. Nov 2025 (~1 year out; days_out approximate). Feb 2026 Yahoo report: 5 goals in 5 league matches since return. Full-season 2025/26 totals not retrieved -> null. Contract to 30 Jun 2028; no summer-2026 move found -> assumed still at Salzburg (Salzburg is NOT in the 36-club list). Fee is researcher's estimate, discounted for injury history. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

@@ -3,15 +3,19 @@
   "name": "Nathan Mbala",
   "age": 18,
   "date_of_birth": "2008-02-19",
-  "nationality": ["FRA"],
+  "nationality": [
+    "FRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
+  "secondary_positions": [
+    "LW"
+  ],
   "preferred_foot": "right",
   "height_cm": 179,
   "current_club": "FC Metz",
   "current_club_league": "Ligue 2",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 4.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Metz academy forward since U13 (joined 2020)", "born Kinshasa, DR Congo, moved to France age 4", "father Biscotte Mbala is a DR Congo international", "featured in a Ligue1.com 'One to watch: Metz's latest wonderkid' profile"],
+    "tags": [
+      "Metz academy forward since U13 (joined 2020)",
+      "born Kinshasa, DR Congo, moved to France age 4",
+      "father Biscotte Mbala is a DR Congo international",
+      "featured in a Ligue1.com 'One to watch: Metz's latest wonderkid' profile"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": "Father Biscotte Mbala is a former DR Congo international footballer (public record).",
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Nathan_Mbala",
     "https://ligue1.com/en/articles/l1_article_4592-one-to-watch-nathan-mbala-metz-s-latest-wonderkid",
     "https://ligue1.com/en/player-sheet/l1_championship_player_2025_8_505563/profile",
-    "https://www.sofascore.com/football/player/nathan-mbala/2195736"
+    "https://www.sofascore.com/football/player/nathan-mbala/2195736",
+    "https://www.transfermarkt.co.uk/nathan-mbala/profil/spieler/1307004",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Stats (14 apps, 2 goals, 2 assists) are from the 2025/26 Ligue 1 season when Metz still played in the top flight; Metz was subsequently relegated to Ligue 2 for 2026/27 per the 2026-27 Ligue 2 Wikipedia page, so his current_club_league is set to Ligue 2 to reflect the season this profile targets, while the stat line itself is explicitly labeled as the prior Ligue 1 campaign. Nationality listed as French per Wikipedia (naturalised/raised in France since age 4) even though born in DR Congo and son of a DRC international -> flagged in off_pitch notes. Contract, agent status, availability, market value not found -> null."
+    "notes": "Stats (14 apps, 2 goals, 2 assists) are from the 2025/26 Ligue 1 season when Metz still played in the top flight; Metz was subsequently relegated to Ligue 2 for 2026/27 per the 2026-27 Ligue 2 Wikipedia page, so his current_club_league is set to Ligue 2 to reflect the season this profile targets, while the stat line itself is explicitly labeled as the prior Ligue 1 campaign. Nationality listed as French per Wikipedia (naturalised/raised in France since age 4) even though born in DR Congo and son of a DRC international -> flagged in off_pitch notes. Contract, agent status, availability, market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m, contract_until (value dated 2026-06-01)."
   }
 }

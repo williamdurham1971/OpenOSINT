@@ -79,25 +79,23 @@ Budget: €30m · wage ceiling €n/am net
 
 - **Adrián Bernabé** — 80.6/100 (strong match, confidence medium)
   - Adrián Bernabé → AC Milan at CM: strong match (80.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Farès Chaïbi** — 76.1/100 (good match, confidence medium)
-  - Farès Chaïbi → AC Milan at CM: good match (76.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
-- **Nikola Vlasic** — 75.6/100 (good match, confidence medium)
-  - Nikola Vlasic → AC Milan at CM: good match (75.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Denis Genreau** — 77.4/100 (good match, confidence medium)
+  - Denis Genreau → AC Milan at CM: good match (77.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Serginho** — 76.6/100 (good match, confidence medium)
+  - Serginho → AC Milan at CM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### LW — low priority
 Profile: 1v1 left-sided forward / wing-back option  
 Why: Leao (2025/26 top scorer) sold to Galatasaray; Amorim's 3-4-2-1 currently uses Rabiot/Pulisic inside, so need is depth not starter. No sourced club statement.  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Federico Dimarco** — 73.4/100 (good match, confidence medium)
+  - Federico Dimarco → AC Milan at LW: good match (73.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
+  - ⚠ Current club publicly not selling.
 - **Oswin Appollis** — 72.4/100 (good match, confidence medium)
   - Oswin Appollis → AC Milan at LW: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Christoph Baumgartner** — 70.2/100 (good match, confidence medium)
-  - Christoph Baumgartner → AC Milan at LW: good match (70.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-  - ⚠ Current club publicly not selling.
-- **Leandro Trossard** — 70.1/100 (good match, confidence medium)
-  - Leandro Trossard → AC Milan at LW: good match (70.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
+- **Lameck Banda** — 70.9/100 (good match, confidence medium)
+  - Lameck Banda → AC Milan at LW: good match (70.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 
 ## Sources
 

@@ -81,26 +81,25 @@ Profile: athletic right wing-back, 21-26
 Why: Norton-Cuffy sold to Hull on deadline day; Ellertsson (a midfielder) used at right wing-back.  
 Budget: €5m · wage ceiling €n/am net
 
-- **Mattia Zanotti** — 73.1/100 (good match, confidence medium)
-  - Mattia Zanotti → Genoa at RB: good match (73.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Arnau Martínez** — 72.0/100 (good match, confidence medium)
-  - Arnau Martínez → Genoa at RB: good match (72.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Kevin Amaro** — 70.8/100 (good match, confidence medium)
-  - Kevin Amaro → Genoa at RB: good match (70.8/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
+- **Kevin Amaro** — 78.3/100 (strong match, confidence medium)
+  - Kevin Amaro → Genoa at RB: strong match (78.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (52).
+- **Ronan Kpakio** — 71.0/100 (good match, confidence medium)
+  - Ronan Kpakio → Genoa at RB: good match (71.0/100). Driven by financial feasibility and statistical fit; weakest area is tactical / system fit (50).
+- **Zayed Sultan** — 70.9/100 (good match, confidence medium)
+  - Zayed Sultan → Genoa at RB: good match (70.9/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### LB — medium priority
 Profile: left wing-back with crossing, 22-28  
 Why: Aaron Martin sold on deadline day (TMW flagged the risk).  
 Budget: €4m · wage ceiling €n/am net
 
+- **Federico Dimarco** — 72.3/100 (good match, confidence medium)
+  - Federico Dimarco → Genoa at LB: good match (72.3/100). Driven by statistical fit and positional need; weakest area is financial feasibility (10).
+  - ⚠ Current club publicly not selling.
 - **Jose Gaya** — 72.1/100 (good match, confidence medium)
   - Jose Gaya → Genoa at LB: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-- **Jayden Oosterwolde** — 70.7/100 (good match, confidence high)
-  - Jayden Oosterwolde → Genoa at LB: good match (70.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
-  - ⚠ Documented discipline record (see mental_profile.notes).
-  - ⚠ Current club publicly not selling.
-- **Umut Erdem** — 70.5/100 (good match, confidence medium)
-  - Umut Erdem → Genoa at LB: good match (70.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Ignacio Galván** — 71.1/100 (good match, confidence medium)
+  - Ignacio Galván → Genoa at LB: good match (71.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### ST — low priority
 Profile: younger goal-scoring forward  
@@ -109,10 +108,11 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Nicolás López** — 69.3/100 (good match, confidence medium)
   - Nicolás López → Genoa at ST: good match (69.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Leandro Godoy** — 68.2/100 (good match, confidence medium)
-  - Leandro Godoy → Genoa at ST: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Zsombor Gruber** — 67.5/100 (good match, confidence medium)
-  - Zsombor Gruber → Genoa at ST: good match (67.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (45).
+- **Mohamed Bayo** — 69.2/100 (good match, confidence medium)
+  - Mohamed Bayo → Genoa at ST: good match (69.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Ante Budimir** — 68.2/100 (good match, confidence medium)
+  - Ante Budimir → Genoa at ST: good match (68.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

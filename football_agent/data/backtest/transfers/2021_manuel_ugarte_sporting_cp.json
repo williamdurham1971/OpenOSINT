@@ -24,13 +24,15 @@
     "competition": "Famalicão (per Sporting announcement)",
     "apps": 20,
     "starts": 18,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "minutes": 1523,
+    "goals": 1,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 5.0,
+    "market_value_date": "2021-05-21"
   },
   "destination_context": {
     "coach": "Rúben Amorim",
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2021/22",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 25,
+      "league_starts": 10,
+      "league_minutes": 1102,
+      "goals": 0,
+      "assists": 2
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://en.wikipedia.org/wiki/Manuel_Ugarte_(footballer)",
     "https://www.sporting.pt/pt/node/88247",
     "https://www.noticiasaominuto.com/desporto/1909635/crescimento-de-ugarte-ameaa-titularidade-de-palhinha",
-    "https://global.espn.com/football/story/_/id/37973414/psg-continue-rebuild-add-ugarte-sporting-60m"
+    "https://global.espn.com/football/story/_/id/37973414/psg-continue-rebuild-add-ugarte-sporting-60m",
+    "https://www.transfermarkt.co.uk/manuel-ugarte/profil/spieler/476701",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR6.5m for 50% of economic rights (Wikipedia); later top-ups reported. Pre '20 games/18 starts at Famalicao' per Sporting announcement (season scope unclear). Season-1 full-season league stats not found -> null. Sporting 2020/21 champions (general record). age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR6.5m for 50% of economic rights (Wikipedia); later top-ups reported. Pre '20 games/18 starts at Famalicao' per Sporting announcement (season scope unclear). Season-1 full-season league stats not found -> null. Sporting 2020/21 champions (general record). age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

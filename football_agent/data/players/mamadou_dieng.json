@@ -2,16 +2,18 @@
   "player_id": "mamadou_dieng",
   "name": "Mamadou Dieng",
   "age": 21,
-  "date_of_birth": null,
-  "nationality": ["SEN"],
+  "date_of_birth": "2004-02-04",
+  "nationality": [
+    "SEN"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 188,
   "current_club": "Minnesota United FC",
   "current_club_league": "MLS",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.25,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   },
   "sources": [
     "https://www.mlssoccer.com/news/minnesota-united-acquire-forward-mamadou-dieng",
-    "https://en.wikipedia.org/wiki/2026_Minnesota_United_FC_season"
+    "https://en.wikipedia.org/wiki/2026_Minnesota_United_FC_season",
+    "https://www.transfermarkt.co.uk/mamadou-dieng/profil/spieler/1234055",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Age (21) and USL Championship career stats (57 apps, 23 goals, 4 assists at Hartford Athletic) from MLSSoccer.com snippet. DOB, MLS stats since the Minnesota move, and market value not found via WebSearch -> null. Included as a fresh USL-to-MLS pipeline signing rather than an MLS-proven starter; confidence kept low given the stats predate his current club."
+    "notes": "Age (21) and USL Championship career stats (57 apps, 23 goals, 4 assists at Hartford Athletic) from MLSSoccer.com snippet. DOB, MLS stats since the Minnesota move, and market value not found via WebSearch -> null. Included as a fresh USL-to-MLS pipeline signing rather than an MLS-proven starter; confidence kept low given the stats predate his current club. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

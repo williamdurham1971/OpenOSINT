@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 27,
+    "starts": 22,
+    "minutes": 1694,
+    "goals": 7,
+    "assists": 4,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 28.0,
+    "market_value_date": "2023-06-22"
   },
   "destination_context": {
     "coach": "Rudi Garcia",
@@ -46,8 +48,8 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 22,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 2,
+      "league_minutes": 416,
       "goals": 0,
       "assists": 0
     },
@@ -61,11 +63,13 @@
     "https://football-italia.net/?p=820256",
     "https://www.yardbarker.com/soccer/articles/lindstrom_to_everton_what_went_wrong_at_napoli/s1_17344_40659341",
     "https://www.thescore.com/seri/news/3043847",
-    "https://en.wikipedia.org/wiki/Jesper_Lindstr%C3%B8m"
+    "https://en.wikipedia.org/wiki/Jesper_Lindstr%C3%B8m",
+    "https://www.transfermarkt.co.uk/jesper-lindstrom/profil/spieler/513245",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee EUR 30m + up to 5m add-ons (Football Italia); others say 25-30m. League apps conflict: 22 (Yardbarker) vs 31 (Yahoo; likely all comps or different count). Coach at signing Rudi Garcia (sacked Nov 2023) from knowledge. Pre-transfer null."
+    "notes": "Fee EUR 30m + up to 5m add-ons (Football Italia); others say 25-30m. League apps conflict: 22 (Yardbarker) vs 31 (Yahoo; likely all comps or different count). Coach at signing Rudi Garcia (sacked Nov 2023) from knowledge. Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

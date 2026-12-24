@@ -8,8 +8,8 @@
   ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Club Africain",
   "current_club_league": "Ligue Professionnelle 1",
   "contract_until": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/620583/yassine-meriah",
-    "https://en.wikipedia.org/wiki/Yassine_Meriah"
+    "https://en.wikipedia.org/wiki/Yassine_Meriah",
+    "https://www.transfermarkt.co.uk/yassine-meriah/profil/spieler/306330",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 2 July 1993. Moved from Esperance de Tunis (2022-2026) to Club Africain in 2026 -- note this is a change from Esperance, flagged since original search targeted Esperance. 95 caps for Tunisia since 2015. Career: ES Metlaoui, CS Sfaxien, Olympiacos, Al Ain, Esperance, now Club Africain. Market value EUR1.2m (Soccerway). Included for depth/veteran resale value despite age."
+    "notes": "DOB 2 July 1993. Moved from Esperance de Tunis (2022-2026) to Club Africain in 2026 -- note this is a change from Esperance, flagged since original search targeted Esperance. 95 caps for Tunisia since 2015. Career: ES Metlaoui, CS Sfaxien, Olympiacos, Al Ain, Esperance, now Club Africain. Market value EUR1.2m (Soccerway). Included for depth/veteran resale value despite age. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

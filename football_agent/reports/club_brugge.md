@@ -87,34 +87,34 @@ Budget: €12m · wage ceiling €1.2m net
 
 - **Alassane Gueye** — 80.1/100 (strong match, confidence medium)
   - Alassane Gueye → Club Brugge at LW: strong match (80.1/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Toni Fruk** — 77.2/100 (good match, confidence medium)
-  - Toni Fruk → Club Brugge at LW: good match (77.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Alvyn Sanches** — 76.6/100 (good match, confidence medium)
-  - Alvyn Sanches → Club Brugge at LW: good match (76.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Lorenzo Biliboc** — 80.1/100 (strong match, confidence medium)
+  - Lorenzo Biliboc → Club Brugge at LW: strong match (80.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Lameck Banda** — 79.5/100 (strong match, confidence medium)
+  - Lameck Banda → Club Brugge at LW: strong match (79.5/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### DM — medium priority
 Profile: ball-winning No. 6 with UCL-level physicality, 22-26  
 Why: Onyedika and Stankovic both departed; Potts is new to the league.  
 Budget: €10m · wage ceiling €1.0m net
 
+- **Gjivai Zechiël** — 80.0/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Club Brugge at DM: strong match (80.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Jack Milne** — 77.2/100 (good match, confidence medium)
   - Jack Milne → Club Brugge at DM: good match (77.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
 - **Nicolai Remberg** — 76.6/100 (good match, confidence medium)
   - Nicolai Remberg → Club Brugge at DM: good match (76.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Beni** — 74.6/100 (good match, confidence medium)
-  - Beni → Club Brugge at DM: good match (74.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (48).
 
 ### CB — medium priority
 Profile: quick, right-footed centre-back, 21-25  
 Why: Ordonez (reported to Palace) and Romero left; Mechele is the veteran.  
 Budget: €10m · wage ceiling €1.0m net
 
-- **Jack Milne** — 80.8/100 (strong match, confidence medium)
-  - Jack Milne → Club Brugge at CB: strong match (80.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Liam Scales** — 74.6/100 (good match, confidence medium)
-  - Liam Scales → Club Brugge at CB: good match (74.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Nathan Wood** — 73.2/100 (good match, confidence medium)
-  - Nathan Wood → Club Brugge at CB: good match (73.2/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Jack Milne** — 81.4/100 (strong match, confidence medium)
+  - Jack Milne → Club Brugge at CB: strong match (81.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
+- **Gilberto Flores** — 75.5/100 (good match, confidence medium)
+  - Gilberto Flores → Club Brugge at CB: good match (75.5/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Umidjan Yusup** — 75.5/100 (good match, confidence medium)
+  - Umidjan Yusup → Club Brugge at CB: good match (75.5/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (38).
 
 ## Sources
 

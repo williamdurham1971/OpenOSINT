@@ -3,15 +3,19 @@
   "name": "Lorran",
   "age": 20,
   "date_of_birth": "2006-07-04",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "AM",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 180,
   "current_club": "Pisa (on loan from Flamengo)",
   "current_club_league": "Serie A (Italy)",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +69,13 @@
     "notes": null
   },
   "sources": [
-    "https://en.wikipedia.org/wiki/Lorran_(footballer,_born_2006)"
+    "https://en.wikipedia.org/wiki/Lorran_(footballer,_born_2006)",
+    "https://www.transfermarkt.co.uk/lorran/profil/spieler/1009030",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 4 July 2006; Flamengo academy attacking midfielder, moved to the club from Madureira in 2020. Loaned to Italian Serie A side Pisa in August 2026: 10 appearances, only 1 as a starter, 1 goal scored on his debut, per Wikipedia. Parent club remains Flamengo (a target club of this assignment), so listed as a Flamengo asset currently developing on loan rather than a Pisa player outright; current_club field reflects both. Pisa is not one of the 36 UCL 2026/27 league-phase pilot clubs. Minutes, assists, height, foot, contract and market value not found -> null."
+    "notes": "Born 4 July 2006; Flamengo academy attacking midfielder, moved to the club from Madureira in 2020. Loaned to Italian Serie A side Pisa in August 2026: 10 appearances, only 1 as a starter, 1 goal scored on his debut, per Wikipedia. Parent club remains Flamengo (a target club of this assignment), so listed as a Flamengo asset currently developing on loan rather than a Pisa player outright; current_club field reflects both. Pisa is not one of the 36 UCL 2026/27 league-phase pilot clubs. Minutes, assists, height, foot, contract and market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

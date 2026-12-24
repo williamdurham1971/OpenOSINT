@@ -3,11 +3,16 @@
   "name": "Anton Kade",
   "age": 22,
   "date_of_birth": "2004-01-17",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "AM",
-  "secondary_positions": ["LW", "RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW",
+    "RW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "FC Augsburg",
   "current_club_league": "Bundesliga",
   "contract_until": 2029,
@@ -19,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 22,
-    "starts": null,
-    "minutes": null,
-    "goals": 3,
-    "assists": null,
+    "apps": 28,
+    "starts": 18,
+    "minutes": 1747,
+    "goals": 6,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +40,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["attacking midfielder", "joined from FC Basel Aug 2025 for EUR 2.3m", "joint-top scorer for Augsburg 2025/26 with 6 goals across all competitions (per club roundup)"],
+    "tags": [
+      "attacking midfielder",
+      "joined from FC Basel Aug 2025 for EUR 2.3m",
+      "joint-top scorer for Augsburg 2025/26 with 6 goals across all competitions (per club roundup)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +68,13 @@
   "sources": [
     "https://www.fcaugsburg.de/en/article/fca-sign-attacker-anton-kade-22318",
     "https://bulinews.com/augsburg-sign-young-attacking-midfielder-basel",
-    "https://www.bundesliga.com/en/player/anton-kade"
+    "https://www.bundesliga.com/en/player/anton-kade",
+    "https://www.transfermarkt.co.uk/anton-kade/profil/spieler/654234",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "FC Augsburg's own announcement states contract until 30 June 2029, which is used here over a conflicting Soccerway snippet showing 2026 (likely a stale scrape). 22 apps / 3 goals 2025/26 Bundesliga from search snippet; minutes/assists not found -> null. Market value EUR 7.0m per a search-aggregated figure, not directly verified on Transfermarkt itself."
+    "notes": "FC Augsburg's own announcement states contract until 30 June 2029, which is used here over a conflicting Soccerway snippet showing 2026 (likely a stale scrape). 22 apps / 3 goals 2025/26 Bundesliga from search snippet; minutes/assists not found -> null. Market value EUR 7.0m per a search-aggregated figure, not directly verified on Transfermarkt itself. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 22, \"goals\": 3}. Filled preferred_foot, height_cm."
   }
 }

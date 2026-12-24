@@ -3,15 +3,17 @@
   "name": "Maduka Okoye",
   "age": 27,
   "date_of_birth": "1999-08-28",
-  "nationality": ["NGA"],
+  "nationality": [
+    "NGA"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 198,
   "current_club": "Udinese Calcio",
   "current_club_league": "Serie A",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -20,8 +22,8 @@
   "stats_2025_26": {
     "competition": "Serie A",
     "apps": 30,
-    "starts": 22,
-    "minutes": null,
+    "starts": 30,
+    "minutes": 2617,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -66,11 +68,13 @@
     "https://en.wikipedia.org/wiki/Maduka_Okoye",
     "https://one-versus-one.com/en/players/Maduka-Okoye",
     "https://www.espn.com/soccer/player/_/id/295476/maduka-okoye",
-    "https://www.sportbusy.com/players/soccer/295476/"
+    "https://www.sportbusy.com/players/soccer/295476/",
+    "https://www.transfermarkt.co.uk/maduka-okoye/profil/spieler/340353",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Added specifically to address the GK under-representation in the pool. Two slightly different 2025/26 statlines appear across sources (one-versus-one.com: 30 apps/81 saves/32 GA; ESPN: 22 starts/60 saves/6 clean sheets/26 GA) -- likely different competitions or cutoff dates; the fuller 30-apps/0 goals/0 assists figure is used for apps/starts fields and both save/GA readings are preserved in style_profile rather than picking one as authoritative. Also received 1 yellow and 1 red card in the season. DOB from Wikipedia. Height, foot, wages, market value, contract length not found -> null. Udinese is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Added specifically to address the GK under-representation in the pool. Two slightly different 2025/26 statlines appear across sources (one-versus-one.com: 30 apps/81 saves/32 GA; ESPN: 22 starts/60 saves/6 clean sheets/26 GA) -- likely different competitions or cutoff dates; the fuller 30-apps/0 goals/0 assists figure is used for apps/starts fields and both save/GA readings are preserved in style_profile rather than picking one as authoritative. Also received 1 yellow and 1 red card in the season. DOB from Wikipedia. Height, foot, wages, market value, contract length not found -> null. Udinese is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set starts, minutes; replaced mid-season values {\"starts\": 22}. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-29)."
   }
 }

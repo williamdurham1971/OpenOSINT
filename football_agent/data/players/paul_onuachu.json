@@ -3,7 +3,9 @@
   "name": "Paul Onuachu",
   "age": 32,
   "date_of_birth": "1994-05-28",
-  "nationality": ["NGA"],
+  "nationality": [
+    "NGA"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -17,19 +19,62 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "open to move",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": null, "starts": null, "minutes": null,
-                    "goals": 16, "assists": 1, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["towering target man", "aerial dominance", "prolific poacher"],
-                    "best_system": ["4-2-3-1", "cross-heavy 4-4-2"], "weak_in": ["mobility/age"]},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 30,
+    "starts": 28,
+    "minutes": 2525,
+    "goals": 22,
+    "assists": 2,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "towering target man",
+      "aerial dominance",
+      "prolific poacher"
+    ],
+    "best_system": [
+      "4-2-3-1",
+      "cross-heavy 4-4-2"
+    ],
+    "weak_in": [
+      "mobility/age"
+    ]
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["en"], "family_situation": null, "public_statements": [],
-                "commercial_profile": "Nigeria senior international, ex-Genk (career-defining scoring spell), ex-Southampton",
-                "notes": "public record only"},
-  "sources": ["https://tr.soccerway.com/oyuncu/onuachu-paul/IyYJsXYg"],
+  "off_pitch": {
+    "languages": [
+      "en"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": "Nigeria senior international, ex-Genk (career-defining scoring spell), ex-Southampton",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://tr.soccerway.com/oyuncu/onuachu-paul/IyYJsXYg",
+    "https://www.transfermarkt.co.uk/paul-onuachu/profil/spieler/272855",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "medium", "notes": "Signed from Southampton July 2025 for €5.7m. 2025/26 goals/assists sourced (16 goals, 1 assist); apps/minutes not sourced. Age (32) caps long-term resale value but proven Süper Lig-level output."}
+  "data_quality": {
+    "confidence": "medium",
+    "notes": "Signed from Southampton July 2025 for €5.7m. 2025/26 goals/assists sourced (16 goals, 1 assist); apps/minutes not sourced. Age (32) caps long-term resale value but proven Süper Lig-level output. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"goals\": 16, \"assists\": 1}."
+  }
 }

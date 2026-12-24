@@ -3,7 +3,9 @@
   "name": "Massiré Sylla",
   "age": 21,
   "date_of_birth": "2005-01-07",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "CB",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -11,7 +13,7 @@
   "current_club": "Union Saint-Gilloise",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": 1.55,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +69,13 @@
     "https://en.wikipedia.org/wiki/Massir%C3%A9_Sylla",
     "https://www.sofascore.com/football/player/massire-sylla/1897832",
     "https://targetscouting.com/2026/08/03/massire-sylla-union-saint-gilloise-scout-report/",
-    "https://africasoccer.com/massire-sylla-union-saint-gilloise-debut-man-of-the-match/"
+    "https://africasoccer.com/massire-sylla-union-saint-gilloise-debut-man-of-the-match/",
+    "https://www.transfermarkt.co.uk/massire-sylla/profil/spieler/1256870",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Diambars academy product (Senegal), progressed via Pau FC (France, signed March 2024) to Union Saint-Gilloise (Belgian Pro League) in a reported EUR 1.55m+ move completed 14 Jan 2026, on a contract through 2030. Early appearances limited (single full 90-minute start referenced as his standout man-of-the-match performance vs KV Mechelen); fuller season app/minutes totals not found in snippets -> null. Market value and wages not found -> null. Union Saint-Gilloise is not one of the 36 UCL 2026/27 pilot clubs (verified against football_agent/data/clubs/ listing)."
+    "notes": "Diambars academy product (Senegal), progressed via Pau FC (France, signed March 2024) to Union Saint-Gilloise (Belgian Pro League) in a reported EUR 1.55m+ move completed 14 Jan 2026, on a contract through 2030. Early appearances limited (single full 90-minute start referenced as his standout man-of-the-match performance vs KV Mechelen); fuller season app/minutes totals not found in snippets -> null. Market value and wages not found -> null. Union Saint-Gilloise is not one of the 36 UCL 2026/27 pilot clubs (verified against football_agent/data/clubs/ listing). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-04)."
   }
 }

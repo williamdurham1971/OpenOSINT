@@ -3,15 +3,19 @@
   "name": "Gilberto Flores",
   "age": 23,
   "date_of_birth": "2003-04-01",
-  "nationality": ["PAR"],
+  "nationality": [
+    "PAR"
+  ],
   "position": "CB",
-  "secondary_positions": ["RB"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RB"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Club Libertad",
   "current_club_league": "División Profesional Paraguay (Copa de Primera)",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -55,7 +59,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -69,11 +76,13 @@
     "https://www.fccincinnati.com/news/fc-cincinnati-loan-defender-gilberto-flores-to-club-libertad-asuncion",
     "https://www.mlssoccer.com/news/fc-cincinnati-loan-gilberto-flores-to-paraguayan-club",
     "https://en.wikipedia.org/wiki/Gilberto_Flores_(footballer,_born_2003)",
-    "https://onefootball.com/en/news/fc-cincinnati-loan-gilberto-flores-to-paraguayan-club-43182117"
+    "https://onefootball.com/en/news/fc-cincinnati-loan-gilberto-flores-to-paraguayan-club-43182117",
+    "https://www.transfermarkt.co.uk/gilberto-flores/profil/spieler/1001531",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "Real, currently active player -- unusually well-sourced for a Paraguayan Primera target via official FC Cincinnati / MLSSoccer.com club statements (rare for this research pass) plus Wikipedia and OneFootball corroboration. Full name Gilberto Ivan Flores Melgarejo, born 1 Apr 2003 in Asunción. Currently on loan at Club Libertad Asunción from FC Cincinnati through June 2027 (club option to buy). Prior MLS stats (35 apps/24 starts in first season) and 2024 loan at Sportivo Trinidense (32 apps/29 starts) from FCC/MLS official releases. Started all 4 Paraguay matches at the 2024 Paris Olympics. Height, preferred foot, current-season (2026 Paraguay) minutes/goals/assists and market value not found in search snippets -> null."
+    "notes": "Real, currently active player -- unusually well-sourced for a Paraguayan Primera target via official FC Cincinnati / MLSSoccer.com club statements (rare for this research pass) plus Wikipedia and OneFootball corroboration. Full name Gilberto Ivan Flores Melgarejo, born 1 Apr 2003 in Asunción. Currently on loan at Club Libertad Asunción from FC Cincinnati through June 2027 (club option to buy). Prior MLS stats (35 apps/24 starts in first season) and 2024 loan at Sportivo Trinidense (32 apps/29 starts) from FCC/MLS official releases. Started all 4 Paraguay matches at the 2024 Paris Olympics. Height, preferred foot, current-season (2026 Paraguay) minutes/goals/assists and market value not found in search snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

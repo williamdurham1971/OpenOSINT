@@ -3,15 +3,19 @@
   "name": "Dor Peretz",
   "age": 31,
   "date_of_birth": "1995-05-17",
-  "nationality": ["ISR"],
+  "nationality": [
+    "ISR"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Maccabi Tel Aviv",
   "current_club_league": "Ligat Ha'al",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.6,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["he"],
+    "languages": [
+      "he"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
   "sources": [
     "https://www.maccabi-tlv.co.il/en/2026/06/dor-peretz-signs-3-year-deal/",
     "https://en.wikipedia.org/wiki/Dor_Peretz",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Maccabi_Tel_Aviv_F.C._season"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Maccabi_Tel_Aviv_F.C._season",
+    "https://www.transfermarkt.co.uk/dor-peretz/profil/spieler/204987",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 17 May 1995, Israeli, Maccabi Tel Aviv captain/AM, 15+ years at the club, no. 42) and the June 2026 contract signing (3 years + club option for 2 more, implying contract to 2029) confirmed via Maccabi Tel Aviv's own announcement and Wikipedia. 2025/26 scoring record (19 league goals / 22 all competitions, club top scorer) corroborated by the season Wikipedia page. Given the explicit re-signing and long tenure, availability set to 'not for sale' and happiness_status to 'content'. At 31 he exceeds the assignment's 18-27 target band but is included as a genuine, high-profile, currently-loyal club-captain story with strong statistical output (19-goal AM season)."
+    "notes": "Bio (DOB 17 May 1995, Israeli, Maccabi Tel Aviv captain/AM, 15+ years at the club, no. 42) and the June 2026 contract signing (3 years + club option for 2 more, implying contract to 2029) confirmed via Maccabi Tel Aviv's own announcement and Wikipedia. 2025/26 scoring record (19 league goals / 22 all competitions, club top scorer) corroborated by the season Wikipedia page. Given the explicit re-signing and long tenure, availability set to 'not for sale' and happiness_status to 'content'. At 31 he exceeds the assignment's 18-27 target band but is included as a genuine, high-profile, currently-loyal club-captain story with strong statistical output (19-goal AM season). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-11)."
   }
 }

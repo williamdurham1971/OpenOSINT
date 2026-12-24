@@ -8,8 +8,8 @@
   ],
   "position": "RB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 181,
   "current_club": "Esperance Sportive de Tunis",
   "current_club_league": "Ligue Professionnelle 1",
   "contract_until": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Mohamed_Dr%C3%A4ger",
-    "https://www.espn.com/soccer/player/_/id/195261/mohamed-drager"
+    "https://www.espn.com/soccer/player/_/id/195261/mohamed-drager",
+    "https://www.transfermarkt.co.uk/mohamed-drager/profil/spieler/192167",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 25 June 1996, born Freiburg, Germany (German father, Tunisian mother). Extensive European career (SC Freiburg, Paderborn loan, Olympiacos, Nottingham Forest, Luzern loan, Basel, Eintracht Braunschweig) before joining Esperance de Tunis in 2026. 39 caps for Tunisia (2018-2023, cap count may be understated as not updated post-2023 in source). Good re-export profile to Europe given prior top-flight experience. 2025/26 individual stats not sourced -> null."
+    "notes": "DOB 25 June 1996, born Freiburg, Germany (German father, Tunisian mother). Extensive European career (SC Freiburg, Paderborn loan, Olympiacos, Nottingham Forest, Luzern loan, Basel, Eintracht Braunschweig) before joining Esperance de Tunis in 2026. 39 caps for Tunisia (2018-2023, cap count may be understated as not updated post-2023 in source). Good re-export profile to Europe given prior top-flight experience. 2025/26 individual stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

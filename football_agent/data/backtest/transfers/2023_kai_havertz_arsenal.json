@@ -25,11 +25,11 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 35,
+    "starts": 30,
+    "minutes": 2579,
+    "goals": 7,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -37,7 +37,9 @@
       "late-box-runs",
       "aerial"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 55.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Mikel Arteta",
@@ -52,7 +54,7 @@
       "season": "2023/24",
       "league_apps": 37,
       "league_starts": 30,
-      "league_minutes": null,
+      "league_minutes": 2640,
       "goals": 13,
       "assists": 7
     },
@@ -65,11 +67,13 @@
   "sources": [
     "https://www.premierleague.com/players/20810/Kai-Havertz/stats",
     "https://www.arsenal.com/fixtures/men/players/kai-havertz-aUBnI9L1CqjG",
-    "https://theanalyst.com/articles/kai-havertz-arsenal-stats-renaissance"
+    "https://theanalyst.com/articles/kai-havertz-arsenal-stats-renaissance",
+    "https://www.transfermarkt.co.uk/kai-havertz/profil/spieler/309400",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Season-1 37 apps (7 as sub -> 30 starts)/13G/7A verified (PL + Arsenal). Fee (GBP 65m, ~EUR 75m) NOT verified in search; approximate. Pre-transfer Chelsea 2022/23 stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 37 apps (7 as sub -> 30 starts)/13G/7A verified (PL + Arsenal). Fee (GBP 65m, ~EUR 75m) NOT verified in search; approximate. Pre-transfer Chelsea 2022/23 stats not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

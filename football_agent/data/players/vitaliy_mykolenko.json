@@ -9,11 +9,11 @@
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 180,
   "current_club": "Everton",
   "current_club_league": "Premier League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,7 +23,7 @@
     "competition": "Premier League",
     "apps": 33,
     "starts": 33,
-    "minutes": 2870,
+    "minutes": 2961,
     "goals": 0,
     "assists": 1,
     "xg": null,
@@ -69,11 +69,13 @@
     "https://www.fotmob.com/players/874025/vitalii-mykolenko",
     "https://sports.yahoo.com/articles/latest-26-old-everton-star-205000535.html",
     "https://www.premierleague.com/en/players/224967/vitalii-mykolenko/stats",
-    "https://www.livescore.com/en/season-stats/vitaliy-mykolenko/32290/"
+    "https://www.livescore.com/en/season-stats/vitaliy-mykolenko/32290/",
+    "https://www.transfermarkt.co.uk/vitaliy-mykolenko/profil/spieler/404842",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Signed a three-year extension to June 2029 at the end of 2025/26 (Yahoo snippet); previous deal ran to 2027. 2025/26 PL: 33 apps (all starts), 2870 min, 0 goals, 1 assist, 145 clearances, 51 tackles, 30 interceptions. Transfermarkt value not seen -> null. Gross wage GBP 80k/week reported. estimated_fee researcher's estimate."
+    "notes": "Signed a three-year extension to June 2029 at the end of 2025/26 (Yahoo snippet); previous deal ran to 2027. 2025/26 PL: 33 apps (all starts), 2870 min, 0 goals, 1 assist, 145 clearances, 51 tackles, 30 interceptions. Transfermarkt value not seen -> null. Gross wage GBP 80k/week reported. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set minutes; replaced mid-season values {\"minutes\": 2870}. Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

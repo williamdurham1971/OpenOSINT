@@ -11,12 +11,12 @@
     "LW",
     "AM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 175,
   "current_club": "Feyenoord",
   "current_club_league": "Eredivisie",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 8.0,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -79,11 +79,13 @@
     "https://dailycannon.com/2026/09/nelson-feyenoord-free-transfer-arsenal/",
     "https://dailysports.net/news/official-arsenal-winger-joins-feyenoord/",
     "https://www.brentfordfc.com/en/news/article/first-team-reiss-nelson-arsenal-brentford-loan",
-    "https://en.wikipedia.org/wiki/Reiss_Nelson"
+    "https://en.wikipedia.org/wiki/Reiss_Nelson",
+    "https://www.transfermarkt.co.uk/reiss-nelson/profil/spieler/340325",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "IMPORTANT CORRECTION to the target brief: NOT an Arsenal player. Arsenal terminated his contract by mutual consent (Aug 2026, official); he then joined Feyenoord on a free after the Dutch deadline (early Sep 2026) on a contract covering 2026/27 only (Dailysports/Daily Cannon snippets) -> contract_until 2027 and he would be a free agent in summer 2027. The 'official' Feyenoord confirmation is from secondary outlets, not feyenoord.nl. 2025/26 (Brentford loan): 14 apps, 1 G, 2 A (Wikipedia snippet); minutes/starts null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 3 = researcher's estimate for a January 2027 buy-out of a one-year deal; EUR 0 in summer 2027. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null."
+    "notes": "IMPORTANT CORRECTION to the target brief: NOT an Arsenal player. Arsenal terminated his contract by mutual consent (Aug 2026, official); he then joined Feyenoord on a free after the Dutch deadline (early Sep 2026) on a contract covering 2026/27 only (Dailysports/Daily Cannon snippets) -> contract_until 2027 and he would be a free agent in summer 2027. The 'official' Feyenoord confirmation is from secondary outlets, not feyenoord.nl. 2025/26 (Brentford loan): 14 apps, 1 G, 2 A (Wikipedia snippet); minutes/starts null. Transfermarkt value not retrieved -> null. estimated_fee_eur_m 3 = researcher's estimate for a January 2027 buy-out of a one-year deal; EUR 0 in summer 2027. date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. Foot/height/wage null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

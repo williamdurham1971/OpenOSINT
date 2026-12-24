@@ -79,13 +79,12 @@ Profile: proven La Liga goalscorer 24-30
 Why: Press described the summer market as insufficient; only Sadiq and Raba as senior strikers in sources; team in relegation fight.  
 Budget: €8m · wage ceiling €n/am net
 
+- **Mohamed Bayo** — 85.2/100 (strong match, confidence medium)
+  - Mohamed Bayo → Valencia at ST: strong match (85.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 82.9/100 (strong match, confidence medium)
   - Nicolás López → Valencia at ST: strong match (82.9/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
 - **Leandro Godoy** — 81.9/100 (strong match, confidence medium)
   - Leandro Godoy → Valencia at ST: strong match (81.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Gorka Guruzeta** — 80.0/100 (strong match, confidence medium)
-  - Gorka Guruzeta → Valencia at ST: strong match (80.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
 
 ### DM — medium priority
 Profile: ball-winning midfielder  
@@ -95,10 +94,10 @@ Budget: €5m · wage ceiling €n/am net
 - **Dálcio** — 77.3/100 (good match, confidence medium)
   - Dálcio → Valencia at DM: good match (77.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Kwasi Sibo** — 72.9/100 (good match, confidence medium)
-  - Kwasi Sibo → Valencia at DM: good match (72.9/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
-- **Jack Milne** — 72.7/100 (good match, confidence medium)
-  - Jack Milne → Valencia at DM: good match (72.7/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (50).
+- **Sean Zawadzki** — 74.9/100 (good match, confidence medium)
+  - Sean Zawadzki → Valencia at DM: good match (74.9/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (54).
+- **Florin Tănase** — 73.7/100 (good match, confidence medium)
+  - Florin Tănase → Valencia at DM: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### LB — medium priority
 Profile: left-back to share load with Gaya  
@@ -108,10 +107,11 @@ Budget: €4m · wage ceiling €n/am net
 - **Reinildo Mandava** — 71.8/100 (good match, confidence medium)
   - Reinildo Mandava → Valencia at LB: good match (71.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
   - ⚠ Current club publicly not selling.
-- **Šimun Hrgović** — 69.3/100 (good match, confidence medium)
-  - Šimun Hrgović → Valencia at LB: good match (69.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Umut Erdem** — 69.1/100 (good match, confidence medium)
-  - Umut Erdem → Valencia at LB: good match (69.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Ignacio Galván** — 71.3/100 (good match, confidence medium)
+  - Ignacio Galván → Valencia at LB: good match (71.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Mustafa Eskihellaç** — 71.1/100 (good match, confidence medium)
+  - Mustafa Eskihellaç → Valencia at LB: good match (71.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

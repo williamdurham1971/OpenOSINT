@@ -3,7 +3,9 @@
   "name": "Pedro Gabriel",
   "age": 18,
   "date_of_birth": "2007-06-06",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
@@ -11,7 +13,7 @@
   "current_club": "Grêmio FBPA",
   "current_club_league": "Brasileirão Série A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -51,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   "sources": [
     "https://sougremio.com.br/noticias-do-gremio/gabriel-europa-gremio-03-jun/",
     "https://www.fotmob.com/players/1929749/pedro-gabriel",
-    "https://www.ogol.com.br/jogador/pedro-gabriel/1188704"
+    "https://www.ogol.com.br/jogador/pedro-gabriel/1188704",
+    "https://www.transfermarkt.co.uk/pedro-gabriel/profil/spieler/1253927",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very small senior sample (2 Serie A appearances, unused substitute in the most recent recorded match as of the search snippet) - flagged mainly on the strength of a single Brazilian outlet (SouGremio, 3 Jun 2026) reporting cross-continental scouting enquiries and a >EUR 10m internal valuation, not a corroborated formal bid. Contract_until, market value, wage, fee, height not found -> null. Player_id disambiguated from an unrelated 'Pedro Gabriel' at another club by appending _gremio."
+    "notes": "Very small senior sample (2 Serie A appearances, unused substitute in the most recent recorded match as of the search snippet) - flagged mainly on the strength of a single Brazilian outlet (SouGremio, 3 Jun 2026) reporting cross-continental scouting enquiries and a >EUR 10m internal valuation, not a corroborated formal bid. Contract_until, market value, wage, fee, height not found -> null. Player_id disambiguated from an unrelated 'Pedro Gabriel' at another club by appending _gremio. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-26)."
   }
 }

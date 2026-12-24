@@ -3,15 +3,18 @@
   "name": "Francesco Coppola",
   "age": 21,
   "date_of_birth": "2005-04-11",
-  "nationality": ["ITA", "CUB"],
+  "nationality": [
+    "ITA",
+    "CUB"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 195,
   "current_club": "Pisa SC",
   "current_club_league": "Serie B",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 3.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["it", "es"],
+    "languages": [
+      "it",
+      "es"
+    ],
     "family_situation": "Born in Turin, Italy; Cuban descent through his mother, holds dual citizenship.",
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Francesco_Coppola_(footballer)",
-    "https://www.fotmob.com/players/1481098/francesco-coppola"
+    "https://www.fotmob.com/players/1481098/francesco-coppola",
+    "https://www.transfermarkt.co.uk/francesco-coppola/profil/spieler/925838",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, dual Italian-Cuban citizenship, academy path and Italy U20 call-up (March 2025) all from Wikipedia. Now with Pisa's first team in Serie B for 2026/27 per Fotmob/ESPN squad listings, but individual 2025/26 or 2026/27 first-team stats not found in a verifiable snippet -> null. Contract, market value, wage not found -> null."
+    "notes": "DOB, height, dual Italian-Cuban citizenship, academy path and Italy U20 call-up (March 2025) all from Wikipedia. Now with Pisa's first team in Serie B for 2026/27 per Fotmob/ESPN squad listings, but individual 2025/26 or 2026/27 first-team stats not found in a verifiable snippet -> null. Contract, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-29)."
   }
 }

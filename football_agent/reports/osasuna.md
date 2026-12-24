@@ -78,35 +78,35 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Leandro Godoy** — 83.4/100 (strong match, confidence medium)
   - Leandro Godoy → Osasuna at ST: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Mohamed Bayo** — 83.4/100 (strong match, confidence medium)
+  - Mohamed Bayo → Osasuna at ST: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Nicolás López** — 81.8/100 (strong match, confidence medium)
   - Nicolás López → Osasuna at ST: strong match (81.8/100). Driven by statistical fit and positional need; weakest area is age & contract (55).
-- **Gorka Guruzeta** — 79.1/100 (strong match, confidence medium)
-  - Gorka Guruzeta → Osasuna at ST: strong match (79.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
 
 ### LW — medium priority
 Profile: direct dribbling winger  
 Why: Victor Munoz sold for EUR 40m; Ruben Garcia 33 and Moi Gomez 32.  
 Budget: €6m · wage ceiling €n/am net
 
+- **Lameck Banda** — 76.4/100 (good match, confidence medium)
+  - Lameck Banda → Osasuna at LW: good match (76.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Đorđe Ivanović** — 75.3/100 (good match, confidence medium)
   - Đorđe Ivanović → Osasuna at LW: good match (75.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 - **Alassane Gueye** — 74.3/100 (good match, confidence medium)
   - Alassane Gueye → Osasuna at LW: good match (74.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Adam Ennaffati** — 73.2/100 (good match, confidence medium)
-  - Adam Ennaffati → Osasuna at LW: good match (73.2/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### RB — low priority
 Profile: right-back 22-27  
 Why: Rosier 33 is the only established right-back in sourced line-ups.  
 Budget: €3m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 68.2/100 (good match, confidence medium)
-  - Arnau Martínez → Osasuna at RB: good match (68.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Mattia Zanotti** — 65.3/100 (possible, confidence medium)
-  - Mattia Zanotti → Osasuna at RB: possible (65.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Kevin Amaro** — 65.2/100 (possible, confidence medium)
-  - Kevin Amaro → Osasuna at RB: possible (65.2/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (38).
+- **Kevin Amaro** — 70.4/100 (good match, confidence medium)
+  - Kevin Amaro → Osasuna at RB: good match (70.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (38).
+- **Gilberto Flores** — 65.0/100 (possible, confidence medium)
+  - Gilberto Flores → Osasuna at RB: possible (65.0/100). Driven by financial feasibility and statistical fit; weakest area is positional need (38).
+- **Pierre Kalulu** — 65.0/100 (possible, confidence high)
+  - Pierre Kalulu → Osasuna at RB: possible (65.0/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (35).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

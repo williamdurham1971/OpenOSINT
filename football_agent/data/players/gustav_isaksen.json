@@ -15,7 +15,7 @@
   "current_club": "Lazio",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 18,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,8 +23,8 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
+    "apps": 30,
+    "starts": 18,
     "minutes": 1598,
     "goals": 5,
     "assists": 1,
@@ -71,11 +71,13 @@
     "https://www.fotmob.com/players/1016093/gustav-isaksen",
     "https://www.soccerzz.com/player/gustav-isaksen/544078",
     "https://ie.soccerway.com/player/isaksen-gustav/d0vohCHH",
-    "https://en.wikipedia.org/wiki/2025%E2%80%9326_SS_Lazio_season"
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_SS_Lazio_season",
+    "https://www.transfermarkt.co.uk/gustav-isaksen/profil/spieler/462823",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26 Serie A: 5 goals, 1 assist, 1598 min (FotMob) - apps not given. Market value EUR 14.7-23m across platforms/dates, Transfermarkt not confirmed -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26 Serie A: 5 goals, 1 assist, 1598 min (FotMob) - apps not given. Market value EUR 14.7-23m across platforms/dates, Transfermarkt not confirmed -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts. Filled market_value_eur_m (value dated 2026-05-29)."
   }
 }

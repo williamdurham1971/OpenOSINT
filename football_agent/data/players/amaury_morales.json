@@ -3,15 +3,19 @@
   "name": "Amaury Morales",
   "age": 20,
   "date_of_birth": "2005-12-03",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "CM",
-  "secondary_positions": ["RB"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "RB"
+  ],
+  "preferred_foot": "right",
   "height_cm": 169,
   "current_club": "Cruz Azul",
   "current_club_league": "Liga MX",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["ball-playing midfielder, can also play as an attacking full-back", "Cruz Azul academy product", "Mexico U20 international, won 2024 CONCACAF U-20 Championship", "carries European scouting interest per Mexican press"],
+    "tags": [
+      "ball-playing midfielder, can also play as an attacking full-back",
+      "Cruz Azul academy product",
+      "Mexico U20 international, won 2024 CONCACAF U-20 Championship",
+      "carries European scouting interest per Mexican press"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -47,10 +56,16 @@
     "notes": null
   },
   "injury_history": [
-    {"type": "knee injury", "season": "2026", "days_out": null}
+    {
+      "type": "knee injury",
+      "season": "2026",
+      "days_out": null
+    }
   ],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +77,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Amaury_Morales",
     "https://www.espn.com/soccer/player/_/id/365830/amaury-morales",
-    "https://www.mlssoccer.com/players/amaury-morales/"
+    "https://www.mlssoccer.com/players/amaury-morales/",
+    "https://www.transfermarkt.co.uk/amaury-morales/profil/spieler/1118326",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 3 Dec 2005, born Mexico City, height 1.69m, per Wikipedia/ESPN. Career totals: 48 apps, 3 goals for Cruz Azul since 2023 (2023-2026 cumulative, not a single-season split; entered as best available aggregate under stats_2025_26 with assists/minutes left null). Contract to 30 June 2029. As of July 2026 was out with a knee injury, expected return Feb 2027 - recorded in injury_history with days_out left null since an exact duration wasn't given. Mexico U20 international, won 2024 CONCACAF U-20 Championship."
+    "notes": "DOB 3 Dec 2005, born Mexico City, height 1.69m, per Wikipedia/ESPN. Career totals: 48 apps, 3 goals for Cruz Azul since 2023 (2023-2026 cumulative, not a single-season split; entered as best available aggregate under stats_2025_26 with assists/minutes left null). Contract to 30 June 2029. As of July 2026 was out with a knee injury, expected return Feb 2027 - recorded in injury_history with days_out left null since an exact duration wasn't given. Mexico U20 international, won 2024 CONCACAF U-20 Championship. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-20)."
   }
 }

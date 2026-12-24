@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 31,
+    "starts": 28,
+    "minutes": 2524,
+    "goals": 4,
+    "assists": 9,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 24.0,
+    "market_value_date": "2022-06-09"
   },
   "destination_context": {
     "coach": "Massimiliano Allegri",
@@ -47,9 +49,9 @@
       "season": "2022/23",
       "league_apps": 37,
       "league_starts": 33,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_minutes": 2579,
+      "goals": 3,
+      "assists": 8
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -60,11 +62,13 @@
   "sources": [
     "https://www.statscrew.com/worldfootball/stats/p-kostifil002",
     "https://juventus.com/en/teams/first-team-men/squad/filip-kostic",
-    "https://www.foxsports.com/soccer/filip-kostic-player?p=3"
+    "https://www.foxsports.com/soccer/filip-kostic-player?p=3",
+    "https://www.transfermarkt.co.uk/filip-kostic/profil/spieler/161011",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee (commonly ~EUR 12m + add-ons) NOT verified -> null. Season-1 apps/starts read from an unlabelled StatsCrew row (37/33/2582) - low confidence; goals/assists null. Four-year contract per RotoWire/Juve. Pre-transfer: 7 G / 13 A in 43 apps all comps 2021/22 (not league-only) -> null."
+    "notes": "Fee (commonly ~EUR 12m + add-ons) NOT verified -> null. Season-1 apps/starts read from an unlabelled StatsCrew row (37/33/2582) - low confidence; goals/assists null. Four-year contract per RotoWire/Juve. Pre-transfer: 7 G / 13 A in 43 apps all comps 2021/22 (not league-only) -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

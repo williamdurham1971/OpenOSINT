@@ -3,15 +3,20 @@
   "name": "Aleksandr Guboglo",
   "age": 19,
   "date_of_birth": "2007-03-20",
-  "nationality": ["CAN", "HAI"],
+  "nationality": [
+    "CAN",
+    "HAI"
+  ],
   "position": "RB",
-  "secondary_positions": ["RM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "RM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 183,
   "current_club": "CF Montreal",
   "current_club_league": "MLS",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.35,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -55,7 +60,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr", "en"],
+    "languages": [
+      "fr",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +76,13 @@
     "https://www.fotmob.com/players/1724411/aleksandr-guboglo",
     "https://en.cfmontreal.com/players/aleksandr-guboglo/",
     "https://en.cfmontreal.com/news/cf-montreal-signs-academy-defender-aleksandr-guboglo",
-    "https://canadiansoccerdaily.com/2026/02/19/2026-season-preview-cf-montreal-rebuilding-take-a-step-forward-mls/"
+    "https://canadiansoccerdaily.com/2026/02/19/2026-season-preview-cf-montreal-rebuilding-take-a-step-forward-mls/",
+    "https://www.transfermarkt.co.uk/aleksandr-guboglo/profil/spieler/1108459",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, heritage, club-record debut, and 2025 breakout-season apps (27 total, 23 MLS) from Fotmob/CF Montreal/Canadian Soccer Daily snippets. The 63-minute/0g/0a line reflects an early-2026 Fotmob season snapshot, not his full 2025 breakout season -- kept alongside apps=27 (2025 total) with a note rather than conflating the two; market value not found -> null."
+    "notes": "DOB, heritage, club-record debut, and 2025 breakout-season apps (27 total, 23 MLS) from Fotmob/CF Montreal/Canadian Soccer Daily snippets. The 63-minute/0g/0a line reflects an early-2026 Fotmob season snapshot, not his full 2025 breakout season -- kept alongside apps=27 (2025 total) with a note rather than conflating the two; market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-06-02)."
   }
 }

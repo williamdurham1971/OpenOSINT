@@ -8,7 +8,7 @@
   ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "left",
   "height_cm": 190,
   "current_club": "SSC Napoli",
   "current_club_league": "Serie A",
@@ -76,11 +76,13 @@
     "https://www.footballtransfers.com/en/players/alex-meret",
     "https://theanalyst.com/players/4862/alex-meret",
     "https://one-versus-one.com/en/players/Alex-Meret",
-    "https://footystats.org/players/italy/alex-meret"
+    "https://footystats.org/players/italy/alex-meret",
+    "https://www.transfermarkt.co.uk/alex-meret/profil/spieler/240414",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Napoli retained as post-window club: Beşiktaş interest (TransferFeed, summer 2026) and a report that his future depended on Allegri's pre-season goalkeeper decision were found, but no completed transfer - not re-verified after the 1 Sep deadline. Contract to 2027 and Transfermarkt value EUR 8.0m per TransferFeed (2026, exact date not visible). 2025/26 Serie A: 11 apps/11 starts, 980 min, 3 clean sheets, 12-15 goals conceded, 1 assist, 1 yellow (Opta Analyst / one-versus-one; sources vary 11-12 apps). Cup/European apps not included. estimated_fee_eur_m 6 is the researcher's estimate for a 29-year-old back-up GK with one year left. Injury history left empty because no 2025/26 injury spell was sourced (his earlier career injuries are public but not itemised here). Height from public record; preferred foot null."
+    "notes": "Napoli retained as post-window club: Beşiktaş interest (TransferFeed, summer 2026) and a report that his future depended on Allegri's pre-season goalkeeper decision were found, but no completed transfer - not re-verified after the 1 Sep deadline. Contract to 2027 and Transfermarkt value EUR 8.0m per TransferFeed (2026, exact date not visible). 2025/26 Serie A: 11 apps/11 starts, 980 min, 3 clean sheets, 12-15 goals conceded, 1 assist, 1 yellow (Opta Analyst / one-versus-one; sources vary 11-12 apps). Cup/European apps not included. estimated_fee_eur_m 6 is the researcher's estimate for a 29-year-old back-up GK with one year left. Injury history left empty because no 2025/26 injury spell was sourced (his earlier career injuries are public but not itemised here). Height from public record; preferred foot null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

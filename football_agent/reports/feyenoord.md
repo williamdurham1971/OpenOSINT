@@ -96,25 +96,25 @@ Profile: 20-goal Eredivisie-level No. 9 with pressing profile, 22-27
 Why: Ueda (25 league goals) sold to Lille on 1 Sep 2026; Ferri and Tengstedt are the only strikers  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Mathis Suray** — 82.3/100 (strong match, confidence medium)
+  - Mathis Suray → Feyenoord at ST: strong match (82.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Jacob Trenskow** — 81.8/100 (strong match, confidence medium)
   - Jacob Trenskow → Feyenoord at ST: strong match (81.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Bo Åsulv Hegland** — 81.4/100 (strong match, confidence medium)
   - Bo Åsulv Hegland → Feyenoord at ST: strong match (81.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Andrej Ilić** — 81.0/100 (strong match, confidence medium)
-  - Andrej Ilić → Feyenoord at ST: strong match (81.0/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (54).
 
 ### CB — high priority
 Profile: left-sided, quick, comfortable defending a high line, 22-27  
 Why: 44 league goals conceded; Ahmedhodzic sold, Trauner released; Watanabe injury-prone in pre-season  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Oumar Solet** — 86.1/100 (strong match, confidence medium)
+  - Oumar Solet → Feyenoord at CB: strong match (86.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (65).
 - **Chris Richards** — 84.4/100 (strong match, confidence medium)
   - Chris Richards → Feyenoord at CB: strong match (84.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Fikayo Tomori** — 84.2/100 (strong match, confidence medium)
-  - Fikayo Tomori → Feyenoord at CB: strong match (84.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Jack Milne** — 83.7/100 (strong match, confidence medium)
-  - Jack Milne → Feyenoord at CB: strong match (83.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
+- **Sean Zawadzki** — 84.3/100 (strong match, confidence medium)
+  - Sean Zawadzki → Feyenoord at CB: strong match (84.3/100). Driven by positional need and statistical fit; weakest area is age & contract (50).
 
 ### LW — medium priority
 Profile: direct 1v1 winger, resale value  
@@ -127,8 +127,8 @@ Budget: €n/am · wage ceiling €n/am net
 - **Alassane Gueye** — 75.4/100 (good match, confidence medium)
   - Alassane Gueye → Feyenoord at LW: good match (75.4/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Gaoussou Diarra, 22) — check pathway politics.
-- **Hugo Álvarez** — 74.5/100 (good match, confidence medium)
-  - Hugo Álvarez → Feyenoord at LW: good match (74.5/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
+- **Ernest Muçi** — 75.3/100 (good match, confidence medium)
+  - Ernest Muçi → Feyenoord at LW: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Gaoussou Diarra, 22) — check pathway politics.
 
 ## Sources

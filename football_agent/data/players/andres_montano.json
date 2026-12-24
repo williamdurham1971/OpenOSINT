@@ -3,10 +3,14 @@
   "name": "Andrés Montaño",
   "age": 24,
   "date_of_birth": "2002-05-22",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "CM",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "left",
   "height_cm": 175,
   "current_club": "Cruz Azul",
   "current_club_league": "Liga MX",
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Andr%C3%A9s_Monta%C3%B1o_(footballer)",
     "https://www.espn.com/soccer/player/_/id/336641/andres-montano",
     "https://www.fotmob.com/players/1341356/assist-andres-montano",
-    "https://cfcruzazul.com/jugadores/andres-montano/"
+    "https://cfcruzazul.com/jugadores/andres-montano/",
+    "https://www.transfermarkt.co.uk/andres-montano/profil/spieler/993722",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, Mazatlan-to-Cruz Azul transfer (EUR 3.7m, July 2024), and Mexico youth/senior international record confirmed via Wikipedia. Contract expiry (30 June 2027) and market value (EUR 2.0m) per footballtransfers.com/fotmob snippet from an earlier search in this session. The 45 apps/6 goals figure is a Cruz Azul career-to-date total (since 2024), not a single 2025/26 season split; minutes/assists/starts not found -> null."
+    "notes": "DOB, height, Mazatlan-to-Cruz Azul transfer (EUR 3.7m, July 2024), and Mexico youth/senior international record confirmed via Wikipedia. Contract expiry (30 June 2027) and market value (EUR 2.0m) per footballtransfers.com/fotmob snippet from an earlier search in this session. The 45 apps/6 goals figure is a Cruz Azul career-to-date total (since 2024), not a single 2025/26 season split; minutes/assists/starts not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

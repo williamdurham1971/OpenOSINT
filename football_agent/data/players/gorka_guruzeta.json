@@ -3,11 +3,13 @@
   "name": "Gorka Guruzeta",
   "age": 29,
   "date_of_birth": "1996-09-12",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "Athletic Bilbao",
   "current_club_league": "La Liga",
   "contract_until": 2028,
@@ -19,8 +21,8 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
+    "apps": 35,
+    "starts": 28,
     "minutes": 2371,
     "goals": 10,
     "assists": 3,
@@ -35,17 +37,40 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["target striker", "Athletic Bilbao top league scorer 2025/26 (10 goals)", "17 goals all competitions 2025/26"],
+    "tags": [
+      "target striker",
+      "Athletic Bilbao top league scorer 2025/26 (10 goals)",
+      "17 goals all competitions 2025/26"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["es", "eu"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
-  "sources": ["https://www.fotmob.com/players/711231/gorka-guruzeta"],
+  "off_pitch": {
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
+  "sources": [
+    "https://www.fotmob.com/players/711231/gorka-guruzeta",
+    "https://www.transfermarkt.co.uk/gorka-guruzeta/profil/spieler/340205",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2028. Market value EUR 4.5-5.8m across sources, used EUR 4.8m midpoint. Top league scorer for Athletic in 2025/26 with 10 goals (17 all competitions). estimated_fee_eur_m is researcher estimate."
+    "notes": "Contract until 30 June 2028. Market value EUR 4.5-5.8m across sources, used EUR 4.8m midpoint. Top league scorer for Athletic in 2025/26 with 10 goals (17 all competitions). estimated_fee_eur_m is researcher estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts. Filled preferred_foot, height_cm."
   }
 }

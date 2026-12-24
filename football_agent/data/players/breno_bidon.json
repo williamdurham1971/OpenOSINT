@@ -15,7 +15,7 @@
   "current_club": "SC Corinthians Paulista",
   "current_club_league": "Campeonato Brasileiro Série A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -68,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Breno_Bidon",
     "https://www.sofascore.com/football/player/breno-bidon/1199261",
-    "https://www.whoscored.com/players/441410/show/breno-bidon"
+    "https://www.whoscored.com/players/441410/show/breno-bidon",
+    "https://www.transfermarkt.co.uk/breno-bidon/profil/spieler/1029227",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Brazilian Série A runs a calendar-year (Feb-Dec) season, not autumn-spring; 2026 figures (22 apps, 2 goals as of ~23 Aug 2026, still in progress) used in place of 2025/26. market_value_eur_m not retrieved from Transfermarkt -> null. estimated_fee_eur_m is the researcher's reasoned estimate (established Brazilian top-flight starter, contract to 2029), not a sourced figure. Agent status, wage, mental/off-pitch fields unverified -> null."
+    "notes": "Brazilian Série A runs a calendar-year (Feb-Dec) season, not autumn-spring; 2026 figures (22 apps, 2 goals as of ~23 Aug 2026, still in progress) used in place of 2025/26. market_value_eur_m not retrieved from Transfermarkt -> null. estimated_fee_eur_m is the researcher's reasoned estimate (established Brazilian top-flight starter, contract to 2029), not a sourced figure. Agent status, wage, mental/off-pitch fields unverified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-26)."
   }
 }

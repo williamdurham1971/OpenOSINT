@@ -3,15 +3,19 @@
   "name": "Freddie Potts",
   "age": 22,
   "date_of_birth": "2003-09-12",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "West Ham United",
   "current_club_league": "Premier League",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,9 +23,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": 1099,
+    "apps": 22,
+    "starts": 12,
+    "minutes": 1167,
     "goals": 0,
     "assists": 1,
     "xg": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +70,13 @@
   "sources": [
     "https://foreverwestham.com/2025/03/west-ham-united/freddie-potts-signs-four-and-a-half-year-contract/",
     "https://m.football-lineups.com/footballer/159895/FA-Premier-League-2025--2026/West-Ham-United",
-    "https://au.soccerway.com/player/potts-freddie/t2knkPDI"
+    "https://au.soccerway.com/player/potts-freddie/t2knkPDI",
+    "https://www.transfermarkt.co.uk/freddie-potts/profil/spieler/698164",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract-until-2029 from ForeverWestHam's report of a March 2025 four-and-a-half-year deal. DOB and 2025/26 Premier League minutes (1099, 0G/1A) from search snippets. Portsmouth loan (30 Championship apps) noted but season not specified. Apps/starts breakdown, market value, height, foot not found -> null."
+    "notes": "Contract-until-2029 from ForeverWestHam's report of a March 2025 four-and-a-half-year deal. DOB and 2025/26 Premier League minutes (1099, 0G/1A) from search snippets. Portsmouth loan (30 Championship apps) noted but season not specified. Apps/starts breakdown, market value, height, foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"minutes\": 1099}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

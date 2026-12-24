@@ -2,7 +2,7 @@
   "player_id": "cesar_tarrega",
   "name": "César Tárrega",
   "age": 23,
-  "date_of_birth": null,
+  "date_of_birth": "2002-02-26",
   "nationality": [
     "ESP"
   ],
@@ -11,23 +11,23 @@
     "RB"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 194,
   "current_club": "Valencia CF",
   "current_club_league": "La Liga",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 9.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
   "agent_status": "represented",
   "availability": "not for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "La Liga",
+    "apps": 32,
+    "starts": 29,
+    "minutes": 2596,
+    "goals": 0,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -73,11 +73,13 @@
     "https://www.valenciacf.com/official-statement-cesar-tarrega",
     "https://www.transferfeed.com/transfers/cesar-tarrega-valencia-liverpool/19061319",
     "https://www.footballtransfers.com/en/players/cesar-tarrega-requeni",
-    "https://www.capology.com/player/cesar-tarrega-37313/"
+    "https://www.capology.com/player/cesar-tarrega-37313/",
+    "https://www.transfermarkt.co.uk/cesar-tarrega/profil/spieler/707274",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract conflicting: Valencia official statement reports renewal to 30 Jun 2028; Capology lists 2030. Used 2028 (official). Liverpool, Newcastle, Sunderland, Real Madrid, Atletico linked (TransferFeed, summer 2026). A EUR 24.2m release clause appears only in video-game data -> NOT recorded. Market value: only ETV (EUR 17.5-21.3m) -> null. 2025/26 stats not retrieved. estimated_fee is researcher's estimate. DOB not retrieved."
+    "notes": "Contract conflicting: Valencia official statement reports renewal to 30 Jun 2028; Capology lists 2030. Used 2028 (official). Liverpool, Newcastle, Sunderland, Real Madrid, Atletico linked (TransferFeed, summer 2026). A EUR 24.2m release clause appears only in video-game data -> NOT recorded. Market value: only ETV (EUR 17.5-21.3m) -> null. 2025/26 stats not retrieved. estimated_fee is researcher's estimate. DOB not retrieved. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled date_of_birth, height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

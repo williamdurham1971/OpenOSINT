@@ -3,10 +3,12 @@
   "name": "Abdulrahman Taiwo",
   "age": 27,
   "date_of_birth": "1998-08-05",
-  "nationality": ["NGA"],
+  "nationality": [
+    "NGA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 185,
   "current_club": "Spartak Trnava",
   "current_club_league": "Niké Liga (Slovak First Football League)",
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Nigerian forward", "prolific loan spell scoring 19 goals in 27 matches for Sønderjyske (2022/23)", "has bounced between loans (incl. Riga FC) and Spartak Trnava"],
+    "tags": [
+      "Nigerian forward",
+      "prolific loan spell scoring 19 goals in 27 matches for Sønderjyske (2022/23)",
+      "has bounced between loans (incl. Riga FC) and Spartak Trnava"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +68,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Abdulrahman_Taiwo",
     "https://balticfootballnews.com/riga-fcs-taiwo-returns-to-spartak-trnava-on-loan/",
-    "https://sportsration.com/abdulrahman-taiwo-opens-dun-streda-account-in-loss-to-trnava/"
+    "https://sportsration.com/abdulrahman-taiwo-opens-dun-streda-account-in-loss-to-trnava/",
+    "https://www.transfermarkt.co.uk/abdulrahman-taiwo/profil/spieler/350398",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Career has involved multiple loan moves (Sønderjyske, Riga FC, DAC Dunajská Streda per one headline about him scoring for that club, then 'returning' to Trnava on loan) -> exact 2025/26 club/competition status carries some uncertainty even though the season stat line (6 goals, 1 assist, 912 minutes) is explicitly tagged to Spartak Trnava's 2025/26 Niké Liga campaign by FotMob-derived data. Apps, contract, market value, agent status not found -> null."
+    "notes": "Career has involved multiple loan moves (Sønderjyske, Riga FC, DAC Dunajská Streda per one headline about him scoring for that club, then 'returning' to Trnava on loan) -> exact 2025/26 club/competition status carries some uncertainty even though the season stat line (6 goals, 1 assist, 912 minutes) is explicitly tagged to Spartak Trnava's 2025/26 Niké Liga campaign by FotMob-derived data. Apps, contract, market value, agent status not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

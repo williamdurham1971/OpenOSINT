@@ -3,11 +3,13 @@
   "name": "Tiago Coimbra",
   "age": 22,
   "date_of_birth": "2004-01-17",
-  "nationality": ["CAN"],
+  "nationality": [
+    "CAN"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 188,
   "current_club": "IFK Goteborg",
   "current_club_league": "Allsvenskan (Sweden)",
   "contract_until": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "pt"],
+    "languages": [
+      "en",
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +70,13 @@
   "sources": [
     "https://www.canpl.ca/hfxwanderersfc/news/wanderers-transfer-striker-tiago-coimbra-to-ifk-goteborg-for-club-record-fee",
     "https://en.wikipedia.org/wiki/Tiago_Coimbra",
-    "https://canadiansoccerdaily.com/2026/01/31/cpl-star-tiago-coimbra-leaving-halifax-for-sweden-report/"
+    "https://canadiansoccerdaily.com/2026/01/31/cpl-star-tiago-coimbra-leaving-halifax-for-sweden-report/",
+    "https://www.transfermarkt.co.uk/tiago-coimbra/profil/spieler/1002288",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, CPL career stats, award, and transfer fee (~USD 375k) from CanPL.ca/Wikipedia/Canadian Soccer Daily snippets. 2026 Allsvenskan stats at IFK Goteborg not found via WebSearch -> null. A strong, verifiable CPL-to-Europe export story per the assignment's Canadian-export-player allowance."
+    "notes": "DOB, CPL career stats, award, and transfer fee (~USD 375k) from CanPL.ca/Wikipedia/Canadian Soccer Daily snippets. 2026 Allsvenskan stats at IFK Goteborg not found via WebSearch -> null. A strong, verifiable CPL-to-Europe export story per the assignment's Canadian-export-player allowance. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

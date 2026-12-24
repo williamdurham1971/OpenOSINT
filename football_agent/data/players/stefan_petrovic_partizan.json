@@ -3,15 +3,17 @@
   "name": "Stefan Petrović",
   "age": 18,
   "date_of_birth": "2008-03-01",
-  "nationality": ["SRB"],
+  "nationality": [
+    "SRB"
+  ],
   "position": "LB",
   "secondary_positions": [],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 177,
   "current_club": "FK Partizan",
   "current_club_league": "Serbian SuperLiga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 0.35,
   "estimated_fee_eur_m": 0.5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,14 +37,27 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["young left-back", "Partizan youth product", "SK Sturm Graz (Austria) had a reported EUR 500k bid rejected by Partizan", "featured in 2025/26 UEFA Europa League squad"],
+    "tags": [
+      "young left-back",
+      "Partizan youth product",
+      "SK Sturm Graz (Austria) had a reported EUR 500k bid rejected by Partizan",
+      "featured in 2025/26 UEFA Europa League squad"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sr"],
+    "languages": [
+      "sr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -51,10 +66,16 @@
     "preferred_clubs": [],
     "notes": null
   },
-  "sources": ["https://www.ligaportal.at/bundesliga/allgemein/21878-medien-bericht-sk-sturm-graz-soll-mit-angebot-fuer-partizan-talent-gescheitert-sein", "https://www.uefa.com/uefaeuropaleague/clubs/players/250198017--stefan-petrovic/", "https://www.fussballtransfers.com/spieler/stefan-petrovic-2/"],
+  "sources": [
+    "https://www.ligaportal.at/bundesliga/allgemein/21878-medien-bericht-sk-sturm-graz-soll-mit-angebot-fuer-partizan-talent-gescheitert-sein",
+    "https://www.uefa.com/uefaeuropaleague/clubs/players/250198017--stefan-petrovic/",
+    "https://www.fussballtransfers.com/spieler/stefan-petrovic-2/",
+    "https://www.transfermarkt.co.uk/stefan-petrovic/profil/spieler/1169084",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Reported EUR 500k Sturm Graz bid rejected by Partizan (Austrian media, ligaportal.at) used as estimated_fee_eur_m and as basis for 'not for sale' availability. Season stats, contract length and market value not found via search -> null."
+    "notes": "Reported EUR 500k Sturm Graz bid rejected by Partizan (Austrian media, ligaportal.at) used as estimated_fee_eur_m and as basis for 'not for sale' availability. Season stats, contract length and market value not found via search -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

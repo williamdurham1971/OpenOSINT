@@ -3,7 +3,9 @@
   "name": "Zac Zoricich",
   "age": 23,
   "date_of_birth": "2002-10-28",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "RB",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -11,7 +13,7 @@
   "current_club": "Auckland FC",
   "current_club_league": "A-League Men",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.15,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": "Son of Chris Zoricich, a former New Zealand ('All Whites') international defender.",
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://www.espn.com.sg/football/player/bio/_/id/360174/zac-zoricich",
     "https://fbref.com/en/players/8de56408/Zac-Zoricich",
-    "https://en.wikipedia.org/wiki/Chris_Zoricich"
+    "https://en.wikipedia.org/wiki/Chris_Zoricich",
+    "https://www.transfermarkt.co.uk/zac-zoricich/profil/spieler/724726",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 28 Oct 2002, 164cm, right-footed defender, squad number 24 at Auckland FC per ESPN snippet. Some aggregator snippets (Playmakerstats/BeSoccer) instead list him at Sydney Olympic (an Australian NPL club) rather than Auckland FC; this could reflect a prior/loan spell not resolvable from snippets, so both club references are noted rather than one being silently discarded -- current_club is recorded as Auckland FC per the more specific ESPN squad-number listing. Son of Chris Zoricich, a former New Zealand international defender, per Wikipedia. No 2025/26 statistics, contract or market value found -> null."
+    "notes": "Born 28 Oct 2002, 164cm, right-footed defender, squad number 24 at Auckland FC per ESPN snippet. Some aggregator snippets (Playmakerstats/BeSoccer) instead list him at Sydney Olympic (an Australian NPL club) rather than Auckland FC; this could reflect a prior/loan spell not resolvable from snippets, so both club references are noted rather than one being silently discarded -- current_club is recorded as Auckland FC per the more specific ESPN squad-number listing. Son of Chris Zoricich, a former New Zealand international defender, per Wikipedia. No 2025/26 statistics, contract or market value found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-28)."
   }
 }

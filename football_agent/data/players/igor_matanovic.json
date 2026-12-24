@@ -3,7 +3,9 @@
   "name": "Igor Matanović",
   "age": 23,
   "date_of_birth": "2003-03-31",
-  "nationality": ["CRO"],
+  "nationality": [
+    "CRO"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -19,11 +21,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Bundesliga",
-    "apps": 25,
-    "starts": null,
-    "minutes": null,
-    "goals": 8,
-    "assists": 1,
+    "apps": 31,
+    "starts": 14,
+    "minutes": 1563,
+    "goals": 11,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["tall target striker (1.94m)", "Freiburg's regular no.9 since EUR 6.7m move July 2025", "Croatia youth international pedigree"],
+    "tags": [
+      "tall target striker (1.94m)",
+      "Freiburg's regular no.9 since EUR 6.7m move July 2025",
+      "Croatia youth international pedigree"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["hr", "de"],
+    "languages": [
+      "hr",
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +65,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/1210893/igor-matanovic",
-    "https://en.wikipedia.org/wiki/Igor_Matanovi%C4%87"
+    "https://en.wikipedia.org/wiki/Igor_Matanovi%C4%87",
+    "https://www.transfermarkt.co.uk/igor-matanovic/profil/spieler/605268",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "8 goals/1 assist in 25 Bundesliga apps 2025/26 corroborated across fotmob and soccerway snippets. Transferred to Freiburg from (unspecified prior club per search) on 9 July 2025 for EUR 6.7m; contract to 30 June 2029. Market value EUR 9.6m per fotmob."
+    "notes": "8 goals/1 assist in 25 Bundesliga apps 2025/26 corroborated across fotmob and soccerway snippets. Transferred to Freiburg from (unspecified prior club per search) on 9 July 2025 for EUR 6.7m; contract to 30 June 2029. Market value EUR 9.6m per fotmob. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 25, \"goals\": 8, \"assists\": 1}."
   }
 }

@@ -67,9 +67,8 @@ Budget: €30m · wage ceiling €n/am net
 - **Maxime Estève** — 85.0/100 (strong match, confidence medium)
   - Maxime Estève → Crystal Palace at CB: strong match (85.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (60).
   - ⚠ Current club publicly not selling.
-- **Craig Halkett** — 84.3/100 (strong match, confidence medium)
-  - Craig Halkett → Crystal Palace at CB: strong match (84.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
+- **Oumar Solet** — 84.8/100 (strong match, confidence medium)
+  - Oumar Solet → Crystal Palace at CB: strong match (84.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### DM — medium priority
 Profile: ball-winning screen beside Wharton  
@@ -81,8 +80,8 @@ Budget: €20m · wage ceiling €n/am net
 - **Kamiel Van de Perre** — 76.6/100 (good match, confidence medium)
   - Kamiel Van de Perre → Crystal Palace at DM: good match (76.6/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (47).
   - ⚠ Current club publicly not selling.
-- **Jack Milne** — 75.1/100 (good match, confidence medium)
-  - Jack Milne → Crystal Palace at DM: good match (75.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Gjivai Zechiël** — 76.3/100 (good match, confidence medium)
+  - Gjivai Zechiël → Crystal Palace at DM: good match (76.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

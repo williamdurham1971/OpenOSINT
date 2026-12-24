@@ -25,10 +25,10 @@
     "season": "2021/22",
     "competition": "Premier League",
     "apps": 30,
-    "starts": null,
-    "minutes": null,
+    "starts": 23,
+    "minutes": 2127,
     "goals": 13,
-    "assists": null,
+    "assists": 6,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -36,7 +36,9 @@
       "pace",
       "experienced"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 70.0,
+    "market_value_date": "2022-06-15"
   },
   "destination_context": {
     "coach": "Thomas Tuchel",
@@ -51,9 +53,9 @@
       "season": "2022/23",
       "league_apps": 28,
       "league_starts": 23,
-      "league_minutes": null,
+      "league_minutes": 1902,
       "goals": 6,
-      "assists": null
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -64,11 +66,13 @@
   "sources": [
     "https://theanalyst.com/articles/raheem-sterling-chelsea-stats-2023-24-premier-league/",
     "https://aws.fbref.com/en/squads/cff3d9bb/2022-2023/Chelsea-Stats",
-    "https://www.goal.com/en-ke/news/chelsea-star-raheem-sterling-on-nightmare-first-season-at-stamford-bridge-one-of-the-lowest-points-in-my-career/blt38b35138735a949b"
+    "https://www.goal.com/en-ke/news/chelsea-star-raheem-sterling-on-nightmare-first-season-at-stamford-bridge-one-of-the-lowest-points-in-my-career/blt38b35138735a949b",
+    "https://www.transfermarkt.co.uk/raheem-sterling/profil/spieler/134425",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre 2021/22 City: 13 goals in 30 PL apps verified. Season-1 28 apps/23 starts/6G read from FBref squad table (search-tool interpretation). Fee GBP 47.5m (EUR ~56m) - widely reported, not re-verified. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre 2021/22 City: 13 goals in 30 PL apps verified. Season-1 28 apps/23 starts/6G read from FBref squad table (search-tool interpretation). Fee GBP 47.5m (EUR ~56m) - widely reported, not re-verified. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.assists, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

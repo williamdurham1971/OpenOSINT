@@ -96,10 +96,10 @@ Budget: €50m · wage ceiling €7m net
 - **Chris Richards** — 89.9/100 (strong match, confidence medium)
   - Chris Richards → Man United at CB: strong match (89.9/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Jack Milne** — 86.7/100 (strong match, confidence medium)
-  - Jack Milne → Man United at CB: strong match (86.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
-- **Fikayo Tomori** — 86.6/100 (strong match, confidence medium)
-  - Fikayo Tomori → Man United at CB: strong match (86.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Oumar Solet** — 87.1/100 (strong match, confidence medium)
+  - Oumar Solet → Man United at CB: strong match (87.1/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (60).
+- **Trevoh Chalobah** — 87.0/100 (strong match, confidence medium)
+  - Trevoh Chalobah → Man United at CB: strong match (87.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### LB — medium priority
 Profile: attacking full-back who can also cover as inverted wing-back  
@@ -108,24 +108,24 @@ Budget: €30m · wage ceiling €4m net
 
 - **Tyrick Mitchell** — 80.2/100 (strong match, confidence medium)
   - Tyrick Mitchell → Man United at LB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Vitaliy Mykolenko** — 78.9/100 (strong match, confidence medium)
-  - Vitaliy Mykolenko → Man United at LB: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-  - ⚠ Current club publicly not selling.
-- **Liam Scales** — 78.6/100 (strong match, confidence medium)
-  - Liam Scales → Man United at LB: strong match (78.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Hugo Bueno** — 79.9/100 (strong match, confidence medium)
+  - Hugo Bueno → Man United at LB: strong match (79.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **David Raum** — 79.6/100 (strong match, confidence medium)
+  - David Raum → Man United at LB: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### ST — low priority
 Profile: physical pressing No.9, 21-25, resale value  
 Why: Hojlund sold; Sesko is the only specialist striker with Zirkzee peripheral and Rashford/Cunha used centrally as needed.  
 Budget: €60m · wage ceiling €7m net
 
-- **Leandro Godoy** — 71.2/100 (good match, confidence medium)
-  - Leandro Godoy → Man United at ST: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
-- **Andrej Ilić** — 70.6/100 (good match, confidence medium)
-  - Andrej Ilić → Man United at ST: good match (70.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (39).
-- **Josh Coburn** — 70.2/100 (good match, confidence medium)
-  - Josh Coburn → Man United at ST: good match (70.2/100). Driven by financial feasibility and tactical / system fit; weakest area is statistical fit (50).
+- **Joaquín Panichelli** — 75.9/100 (good match, confidence medium)
+  - Joaquín Panichelli → Man United at ST: good match (75.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
   - ⚠ Current club publicly not selling.
+- **Georges Mikautadze** — 74.1/100 (good match, confidence medium)
+  - Georges Mikautadze → Man United at ST: good match (74.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+  - ⚠ Current club publicly not selling.
+- **Folarin Balogun** — 74.0/100 (good match, confidence medium)
+  - Folarin Balogun → Man United at ST: good match (74.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
 
 ## Sources
 

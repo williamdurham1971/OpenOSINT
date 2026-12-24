@@ -10,8 +10,8 @@
   "secondary_positions": [
     "AM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 177,
   "current_club": "RS Berkane",
   "current_club_league": "Botola Pro",
   "contract_until": null,
@@ -65,11 +65,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/769169/mounir-chouiar",
-    "https://en.wikipedia.org/wiki/Mounir_Chouiar"
+    "https://en.wikipedia.org/wiki/Mounir_Chouiar",
+    "https://www.transfermarkt.co.uk/mounir-chouiar/profil/spieler/355641",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 23 Jan 1999. Born in France, represents the Morocco 'A' (locally-based) national team. Market value EUR2.1m (FotMob). Leading RS Berkane scorer in 2025/26 with 6 league goals as of search date. Prior European clubs (Lens, Dijon, Istanbul Basaksehir, Ludogorets Razgrad, FC Zurich loan) indicate genuine re-export potential to Europe. Contract length unverified -> null."
+    "notes": "DOB 23 Jan 1999. Born in France, represents the Morocco 'A' (locally-based) national team. Market value EUR2.1m (FotMob). Leading RS Berkane scorer in 2025/26 with 6 league goals as of search date. Prior European clubs (Lens, Dijon, Istanbul Basaksehir, Ludogorets Razgrad, FC Zurich loan) indicate genuine re-export potential to Europe. Contract length unverified -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

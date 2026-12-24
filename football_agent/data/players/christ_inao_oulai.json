@@ -3,15 +3,19 @@
   "name": "Christ Inao Oulaï",
   "age": 20,
   "date_of_birth": "2006-04-06",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 173,
   "current_club": "ACF Fiorentina",
   "current_club_league": "Serie A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 23.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Christ_Inao_Oula%C3%AF",
     "https://www.fotmob.com/players/1666494/christ-ravynel-inao-oulai",
     "https://striver.football/the-development/ivory-coast-young-players-world-cup-2026",
-    "https://www.espn.com/soccer/player/stats/_/id/386989/christ-inao-oulai"
+    "https://www.espn.com/soccer/player/stats/_/id/386989/christ-inao-oulai",
+    "https://www.transfermarkt.co.uk/christ-inao-oulai/profil/spieler/1279526",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Full name Christ Ravynel Inao Oulai, born 6 Apr 2006. Signed a five-year deal with Trabzonspor on 22 Aug 2025 and had a productive 2025/26 Super Lig season (2,077 min, 2 goals, 4 assists) before search snippets (ESPN player profile current-club field) indicate he is now at Fiorentina -- this transfer's date, fee and terms could not be found and are therefore left null; flagging this as the least certain fact in the profile. A separate search's mention of 'Manchester United links' for a similarly-profiled young Ivorian CM could not be confirmed as referring to this specific player and is deliberately NOT included. Height, wages, market value not found -> null. Fiorentina is not one of the 36 UCL 2026/27 pilot clubs; Trabzonspor likewise is not on that list."
+    "notes": "Full name Christ Ravynel Inao Oulai, born 6 Apr 2006. Signed a five-year deal with Trabzonspor on 22 Aug 2025 and had a productive 2025/26 Super Lig season (2,077 min, 2 goals, 4 assists) before search snippets (ESPN player profile current-club field) indicate he is now at Fiorentina -- this transfer's date, fee and terms could not be found and are therefore left null; flagging this as the least certain fact in the profile. A separate search's mention of 'Manchester United links' for a similarly-profiled young Ivorian CM could not be confirmed as referring to this specific player and is deliberately NOT included. Height, wages, market value not found -> null. Fiorentina is not one of the 36 UCL 2026/27 pilot clubs; Trabzonspor likewise is not on that list. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-21)."
   }
 }

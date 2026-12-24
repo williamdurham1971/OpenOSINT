@@ -68,11 +68,10 @@ Budget: €n/am · wage ceiling €n/am net
 - **Maxime Estève** — 80.6/100 (strong match, confidence medium)
   - Maxime Estève → Union SG at CB: strong match (80.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
+- **Oumar Solet** — 80.3/100 (strong match, confidence medium)
+  - Oumar Solet → Union SG at CB: strong match (80.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Fikayo Tomori** — 78.4/100 (strong match, confidence medium)
   - Fikayo Tomori → Union SG at CB: strong match (78.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Chris Richards** — 77.5/100 (good match, confidence medium)
-  - Chris Richards → Union SG at CB: good match (77.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

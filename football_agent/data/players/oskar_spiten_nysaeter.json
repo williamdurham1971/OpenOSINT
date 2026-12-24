@@ -3,11 +3,15 @@
   "name": "Oskar Spiten-Nysæter",
   "age": 19,
   "date_of_birth": "2007-08-29",
-  "nationality": ["NOR"],
+  "nationality": [
+    "NOR"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 177,
   "current_club": "Molde FK",
   "current_club_league": "Eliteserien",
   "contract_until": 2031,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["no"],
+    "languages": [
+      "no"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Oskar_Spiten-Nys%C3%A6ter",
     "https://www.fotmob.com/players/1452620",
     "https://www.footballtransfers.com/en/players/oskar-spitennysaeter",
-    "https://www.espn.com/soccer/player/_/id/360409/oskar-spiten-nys%C3%A6ter"
+    "https://www.espn.com/soccer/player/_/id/360409/oskar-spiten-nys%C3%A6ter",
+    "https://www.transfermarkt.co.uk/oskar-spiten/profil/spieler/1007817",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, transfer history (Stabaek to Molde, record domestic fee) and June 2026 contract extension to 2031 confirmed via Wikipedia. Market value EUR 4.3m per fotmob though footballtransfers.com ETV was higher (EUR 5.1-6.9m) - range noted. The 27 apps/7 goals figure (Wikipedia) and the 613-minute/2-goal/1-assist figure (fotmob, same 2026 season) appear to be from different snapshot dates within the same season; both are reported (apps/goals from Wikipedia as the fuller-season figure, minutes/assists from fotmob) rather than silently reconciled - treat as approximate."
+    "notes": "DOB, transfer history (Stabaek to Molde, record domestic fee) and June 2026 contract extension to 2031 confirmed via Wikipedia. Market value EUR 4.3m per fotmob though footballtransfers.com ETV was higher (EUR 5.1-6.9m) - range noted. The 27 apps/7 goals figure (Wikipedia) and the 613-minute/2-goal/1-assist figure (fotmob, same 2026 season) appear to be from different snapshot dates within the same season; both are reported (apps/goals from Wikipedia as the fuller-season figure, minutes/assists from fotmob) rather than silently reconciled - treat as approximate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled preferred_foot, height_cm."
   }
 }

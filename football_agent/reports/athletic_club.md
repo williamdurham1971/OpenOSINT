@@ -88,11 +88,10 @@ Budget: €10m · wage ceiling €n/am net
 
 - **Nicolás López** — 83.8/100 (strong match, confidence medium)
   - Nicolás López → Athletic at ST: strong match (83.8/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Gorka Guruzeta** — 82.2/100 (strong match, confidence medium)
-  - Gorka Guruzeta → Athletic at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-  - ⚠ Current club publicly not selling.
-- **Leandro Godoy** — 80.4/100 (strong match, confidence medium)
-  - Leandro Godoy → Athletic at ST: strong match (80.4/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Mohamed Bayo** — 83.6/100 (strong match, confidence medium)
+  - Mohamed Bayo → Athletic at ST: strong match (83.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Michele Šego** — 83.0/100 (strong match, confidence medium)
+  - Michele Šego → Athletic at ST: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### LB — medium priority
 Profile: Basque-eligible left-back 21-27  
@@ -103,21 +102,21 @@ Budget: €5m · wage ceiling €n/am net
   - Jose Gaya → Athletic at LB: good match (74.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Šimun Hrgović** — 72.6/100 (good match, confidence medium)
   - Šimun Hrgović → Athletic at LB: good match (72.6/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Umut Erdem** — 70.1/100 (good match, confidence medium)
-  - Umut Erdem → Athletic at LB: good match (70.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Liberato Cacace** — 72.3/100 (good match, confidence medium)
+  - Liberato Cacace → Athletic at LB: good match (72.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
 
 ### CB — low priority
 Profile: Basque-eligible young centre-back  
 Why: Laporte 32 and Yeray 31; Vivian and Eguiluz both injured late 2026.  
 Budget: €5m · wage ceiling €n/am net
 
+- **Sean Zawadzki** — 70.9/100 (good match, confidence medium)
+  - Sean Zawadzki → Athletic at CB: good match (70.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 - **Craig Halkett** — 70.3/100 (good match, confidence medium)
   - Craig Halkett → Athletic at CB: good match (70.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
 - **Jack Milne** — 70.3/100 (good match, confidence medium)
   - Jack Milne → Athletic at CB: good match (70.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
-- **Thabo Moloisane** — 68.3/100 (good match, confidence medium)
-  - Thabo Moloisane → Athletic at CB: good match (68.3/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
 
 ## Sources
 

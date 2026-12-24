@@ -3,15 +3,19 @@
   "name": "Quinn Sullivan",
   "age": 22,
   "date_of_birth": "2004-03-27",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Philadelphia Union",
   "current_club_league": "MLS",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -43,7 +47,9 @@
       "older brother of prospect Cavan Sullivan"
     ],
     "best_system": [],
-    "weak_in": ["extended absence in 2025/26 due to injury layoff"]
+    "weak_in": [
+      "extended absence in 2025/26 due to injury layoff"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,10 +59,16 @@
     "notes": "Returned to competitive action after a 298-day injury absence, suggesting resilience; no disciplinary record found."
   },
   "injury_history": [
-    {"type": "unspecified long-term injury", "season": "2025/26", "days_out": 298}
+    {
+      "type": "unspecified long-term injury",
+      "season": "2025/26",
+      "days_out": 298
+    }
   ],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": "Older brother of Philadelphia Union prospect Cavan Sullivan (pre-agreed to Manchester City for 2027); brother Ronan Sullivan also a footballer per public record.",
     "public_statements": [],
     "commercial_profile": null,
@@ -69,11 +81,13 @@
     "https://en.wikipedia.org/wiki/Quinn_Sullivan_(soccer)",
     "https://www.fotmob.com/players/1171007",
     "https://www.espn.com/soccer/player/_/id/304130/quinn-sullivan",
-    "https://www.mlssoccer.com/players/quinn-sullivan/"
+    "https://www.mlssoccer.com/players/quinn-sullivan/",
+    "https://www.transfermarkt.co.uk/quinn-sullivan/profil/spieler/795232",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and 2025 season stats (28 apps/24 starts/2g/9a) confirmed via Wikipedia/ESPN. Injury detail: returned in 2026 after missing 298 days, but the specific injury type was not stated in available snippets -> type left as 'unspecified long-term injury'. 2026 partial stats (0g/1a/118 min) from FotMob. Contract length and market value not found in snippets -> null."
+    "notes": "DOB and 2025 season stats (28 apps/24 starts/2g/9a) confirmed via Wikipedia/ESPN. Injury detail: returned in 2026 after missing 298 days, but the specific injury type was not stated in available snippets -> type left as 'unspecified long-term injury'. 2026 partial stats (0g/1a/118 min) from FotMob. Contract length and market value not found in snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

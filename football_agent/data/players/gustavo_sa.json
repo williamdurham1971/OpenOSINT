@@ -3,15 +3,19 @@
   "name": "Gustavo Sá",
   "age": 21,
   "date_of_birth": "2004-11-11",
-  "nationality": ["POR"],
+  "nationality": [
+    "POR"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 189,
   "current_club": "Nottingham Forest",
   "current_club_league": "Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 20,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Gustavo_S%C3%A1",
     "https://www.sofascore.com/news/gustavo-sa-returns-to-nottingham-forest-after-loan-why-this-move-matters",
     "https://sportwitness.co.uk/makes-decisions-like-a-grown-man-nottingham-forest-signing-earns-glowing-endorsement/",
-    "https://onefootball.com/en/news/nottingham-forest-confident-over-gustavo-sa-olympiacos-loan-could-follow-43200787"
+    "https://onefootball.com/en/news/nottingham-forest-confident-over-gustavo-sa-olympiacos-loan-could-follow-43200787",
+    "https://www.transfermarkt.co.uk/gustavo-sa/profil/spieler/982575",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, EUR 20m fee, and the same-ownership Forest-to-Olympiacos loan structure (both clubs controlled by Evangelos Marinakis) from Wikipedia/Sofascore/Sport Witness snippets. No Forest first-team appearances yet since he moved straight out on loan; Olympiacos-specific 2025/26 or 2026/27 stats not retrieved -> left null. Contract-until, market value, height, foot not found."
+    "notes": "DOB, EUR 20m fee, and the same-ownership Forest-to-Olympiacos loan structure (both clubs controlled by Evangelos Marinakis) from Wikipedia/Sofascore/Sport Witness snippets. No Forest first-team appearances yet since he moved straight out on loan; Olympiacos-specific 2025/26 or 2026/27 stats not retrieved -> left null. Contract-until, market value, height, foot not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

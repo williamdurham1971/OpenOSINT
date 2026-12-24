@@ -11,12 +11,12 @@
     "LW",
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 168,
   "current_club": "FC Porto",
   "current_club_league": "Liga Portugal",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 38.0,
   "estimated_fee_eur_m": 70,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 70,
@@ -24,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": 22,
-    "starts": null,
-    "minutes": null,
+    "apps": 28,
+    "starts": 14,
+    "minutes": 1179,
     "goals": 1,
-    "assists": 0,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -77,11 +77,13 @@
     "https://en.wikipedia.org/wiki/Rodrigo_Mora_(footballer,_born_2007)",
     "https://www.uefa.com/uefaeuropaleague/clubs/players/250177837--rodrigo-mora/",
     "https://www.espn.com/soccer/player/stats/_/id/387204/rodrigo-mora",
-    "https://www.livescore.com/en/season-stats/rodrigo%20mora/61297/"
+    "https://www.livescore.com/en/season-stats/rodrigo%20mora/61297/",
+    "https://www.transfermarkt.co.uk/rodrigo-mora/profil/spieler/957653",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Current club (Porto) and EUR 70m release clause are sourced to a beIN SPORTS article dated 10 Aug 2026 reporting that Al-Ittihad triggered the clause and Mora refused. The '10 goals, 4 assists' figure in that article refers to his DEBUT Liga Portugal season (2024/25, aged 17), so it is deliberately NOT entered as 2025/26 data; 2025/26 stats are null. Age approximate (born 2007). estimated_fee_eur_m set equal to the release clause because any buyer effectively has to pay it. Secondary positions are the researcher's inference. UPDATED 2026-09-02: DOB 5 May 2007 and contract renewal to 2030 from Wikipedia/FC Porto snippets. 2025/26 Liga Portugal: 22 apps, 1 goal, 0 assists (ESPN/LiveScore snippets; minutes and starts not given -> null); Europa League 2025/26: 9 apps, 3 goals, 1 assist (UEFA.com). Porto won the 2025/26 Liga Portugal title. Still at Porto for 2026/27 (soccerzz 2026/27 profile lists him at FC Porto). Transfermarkt value still not retrieved -> null."
+    "notes": "Current club (Porto) and EUR 70m release clause are sourced to a beIN SPORTS article dated 10 Aug 2026 reporting that Al-Ittihad triggered the clause and Mora refused. The '10 goals, 4 assists' figure in that article refers to his DEBUT Liga Portugal season (2024/25, aged 17), so it is deliberately NOT entered as 2025/26 data; 2025/26 stats are null. Age approximate (born 2007). estimated_fee_eur_m set equal to the release clause because any buyer effectively has to pay it. Secondary positions are the researcher's inference. UPDATED 2026-09-02: DOB 5 May 2007 and contract renewal to 2030 from Wikipedia/FC Porto snippets. 2025/26 Liga Portugal: 22 apps, 1 goal, 0 assists (ESPN/LiveScore snippets; minutes and starts not given -> null); Europa League 2025/26: 9 apps, 3 goals, 1 assist (UEFA.com). Porto won the 2025/26 Liga Portugal title. Still at Porto for 2026/27 (soccerzz 2026/27 profile lists him at FC Porto). Transfermarkt value still not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 22, \"assists\": 0}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

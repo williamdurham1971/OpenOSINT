@@ -3,15 +3,17 @@
   "name": "Wang Yudong",
   "age": 19,
   "date_of_birth": "2006-11-23",
-  "nationality": ["CHN"],
+  "nationality": [
+    "CHN"
+  ],
   "position": "LW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "Zhejiang FC",
   "current_club_league": "Chinese Super League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["zh"],
+    "languages": [
+      "zh"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": "Subject of a dedicated Global Times feature and a Chinese U21 Golden Boy award, indicating significant domestic media profile for a teenage player.",
@@ -65,11 +69,13 @@
   "sources": [
     "https://regional.chinadaily.com.cn/ezhejiang/etaizhou/2025-12/15/c_1148227.htm",
     "https://www.globaltimes.cn/page/202603/1356206.shtml",
-    "https://baike.baidu.com/en/item/Wang%20Yudong/659988"
+    "https://baike.baidu.com/en/item/Wang%20Yudong/659988",
+    "https://www.transfermarkt.co.uk/yudong-wang/profil/spieler/1125720",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 23 Nov 2006 in Ningbo, Zhejiang. Signed with Zhejiang FC in July 2023. Called up to China's U20 squad in Jan 2025, scoring in all three pre-Asian Cup friendlies (vs Korea Yonsei University, Bangkok United U23, Uzbekistan U20). Scored his first senior national-team goal via a decisive penalty in a June 2025 FIFA World Cup Asian qualifier vs Bahrain at 18 years 199 days, reported as China's youngest-ever scorer in such a match and the first player born after 2005 to reach the senior team. Named the 2025 Chinese Super League's Best Young Player (award given 12/15 Dec 2025 per China Daily). Also referenced as a 'Chinese U21 Golden Boy' winner in a separate general search snippet. No 2025/26-season club statistics, contract length, market value or physical data found in these snippets -> null."
+    "notes": "Born 23 Nov 2006 in Ningbo, Zhejiang. Signed with Zhejiang FC in July 2023. Called up to China's U20 squad in Jan 2025, scoring in all three pre-Asian Cup friendlies (vs Korea Yonsei University, Bangkok United U23, Uzbekistan U20). Scored his first senior national-team goal via a decisive penalty in a June 2025 FIFA World Cup Asian qualifier vs Bahrain at 18 years 199 days, reported as China's youngest-ever scorer in such a match and the first player born after 2005 to reach the senior team. Named the 2025 Chinese Super League's Best Young Player (award given 12/15 Dec 2025 per China Daily). Also referenced as a 'Chinese U21 Golden Boy' winner in a separate general search snippet. No 2025/26-season club statistics, contract length, market value or physical data found in these snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-08)."
   }
 }

@@ -3,7 +3,9 @@
   "name": "Yuki Ohashi",
   "age": 29,
   "date_of_birth": "1996-07-27",
-  "nationality": ["JPN"],
+  "nationality": [
+    "JPN"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -11,7 +13,7 @@
   "current_club": "Blackburn Rovers",
   "current_club_league": "EFL Championship",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ja", "en"],
+    "languages": [
+      "ja",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +69,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Yuki_Ohashi",
-    "https://www.espn.com/soccer/player/_/id/283613/yuki-ohashi"
+    "https://www.espn.com/soccer/player/_/id/283613/yuki-ohashi",
+    "https://www.transfermarkt.co.uk/yuki-ohashi/profil/spieler/592116",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, career path (Shonan Bellmare 2018, Sanfrecce Hiroshima 2024, Blackburn Rovers from 31 July 2024 on a 3-year deal -> contract_until 2027), and Blackburn 2024/25 top-scorer status (10 goals) from Wikipedia. 2025/26 stat line (8 goals, 1 assist) is a partial-season snapshot per the source, not a confirmed final total. Age (29) is above the assignment's 18-27 target band but included given the strength and recency of his goal-scoring record. Market value, wage not found -> null."
+    "notes": "DOB, career path (Shonan Bellmare 2018, Sanfrecce Hiroshima 2024, Blackburn Rovers from 31 July 2024 on a 3-year deal -> contract_until 2027), and Blackburn 2024/25 top-scorer status (10 goals) from Wikipedia. 2025/26 stat line (8 goals, 1 assist) is a partial-season snapshot per the source, not a confirmed final total. Age (29) is above the assignment's 18-27 target band but included given the strength and recency of his goal-scoring record. Market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-05-28)."
   }
 }

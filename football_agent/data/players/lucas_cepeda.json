@@ -3,11 +3,15 @@
   "name": "Lucas Cepeda",
   "age": 23,
   "date_of_birth": "2002-10-31",
-  "nationality": ["CHI"],
+  "nationality": [
+    "CHI"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 177,
   "current_club": "Elche CF",
   "current_club_league": "La Liga",
   "contract_until": 2030,
@@ -19,11 +23,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 10,
+    "starts": 4,
+    "minutes": 399,
+    "goals": 1,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Chilean winger", "moved from Colo-Colo to Elche for EUR 1.85m, Jan 2026", "long-term 2030 contract signed"],
+    "tags": [
+      "Chilean winger",
+      "moved from Colo-Colo to Elche for EUR 1.85m, Jan 2026",
+      "long-term 2030 contract signed"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +66,13 @@
   },
   "sources": [
     "https://sabesdeportes.com/2026/01/26/lucas-cepeda-fue-presentado-en-elche-y-podria-debutar-ante-el-fc-barcelona/",
-    "https://www.transferfeed.com/transfers/lucas-cepeda-colo-colo-elche/28144483"
+    "https://www.transferfeed.com/transfers/lucas-cepeda-colo-colo-elche/28144483",
+    "https://www.transfermarkt.co.uk/lucas-cepeda/profil/spieler/912392",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Current club confirmed as Elche CF (La Liga) after a Jan 2026 transfer from Colo-Colo, EUR 1.85m fee, contract to June 2030. Market value (EUR 3.5m) is from a Soccerway snippet dated to before the move to Elche and may be stale; 2025/26 La Liga stats at Elche were not found in this search and left null."
+    "notes": "Current club confirmed as Elche CF (La Liga) after a Jan 2026 transfer from Colo-Colo, EUR 1.85m fee, contract to June 2030. Market value (EUR 3.5m) is from a Soccerway snippet dated to before the move to Elche and may be stale; 2025/26 La Liga stats at Elche were not found in this search and left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, height_cm."
   }
 }

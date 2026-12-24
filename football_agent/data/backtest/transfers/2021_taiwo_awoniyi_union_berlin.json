@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 5.0,
+    "market_value_date": "2021-06-09"
   },
   "destination_context": {
     "coach": null,
@@ -44,10 +46,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 31,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 29,
+      "league_minutes": 2202,
       "goals": 15,
-      "assists": null
+      "assists": 2
     },
     "loaned_out_within_12m": null,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://bulinews.com/news/9269/confirmed-union-spend-record-sum-acquire-awoniyi",
     "https://www.goal.com/en/news/liverpool-striker-awoniyi-union-berlin-transfer/1lb7vkl5nk1qt1405ljsvjttv8",
     "https://www.bundesliga.com/en/bundesliga/news/who-is-taiwo-awoniyi-ex-liverpool-striker-union-berlin-nigeria-19470",
-    "https://www.thescore.com/epl/news/2377686"
+    "https://www.thescore.com/epl/news/2377686",
+    "https://www.transfermarkt.co.uk/taiwo-awoniyi/profil/spieler/295313",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "high",
-    "notes": "Fee EUR 7.5m confirmed by Union (club record). Pre-transfer = 2020/21 loan spell at the same buyer (22 apps/5 goals; may be all comps). Exit fee null (reported in GBP only). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee EUR 7.5m confirmed by Union (club record). Pre-transfer = 2020/21 loan spell at the same buyer (22 apps/5 goals; may be all comps). Exit fee null (reported in GBP only). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

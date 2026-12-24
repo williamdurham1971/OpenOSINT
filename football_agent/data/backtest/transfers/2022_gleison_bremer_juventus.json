@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 33,
+    "starts": 33,
+    "minutes": 2893,
+    "goals": 3,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2022-06-07"
   },
   "destination_context": {
     "coach": "Massimiliano Allegri",
@@ -44,8 +46,8 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 30,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 30,
+      "league_minutes": 2640,
       "goals": 4,
       "assists": 1
     },
@@ -59,11 +61,13 @@
     "https://www.goal.com/en/news/juventus-confirm-gleison-bremer-capture-50m-transfer-torino/bltae69d56367f44e70",
     "https://www.fotmob.com/news/2udxzvswgur217stx40iqjng9-bremer-completes-juventus-move-after-de-ligt-departure",
     "https://www.footballcritic.com/bremer/career-stats/191684",
-    "https://www.soccerway.com/player/bremer/INWVBb0R"
+    "https://www.soccerway.com/player/bremer/INWVBb0R",
+    "https://www.transfermarkt.co.uk/bremer/profil/spieler/516716",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee EUR 41m + up to 8-9m add-ons (club statement via Reuters). Season-1 30 apps/4 G/1 A agreed by FootballCritic + Soccerway. Pre-transfer: 'started 33 of 38 league games' in 2021/22 (AP) - starts not stored per schema field (starts kept null), apps not verified. De Ligt link per FotMob headline."
+    "notes": "Fee EUR 41m + up to 8-9m add-ons (club statement via Reuters). Season-1 30 apps/4 G/1 A agreed by FootballCritic + Soccerway. Pre-transfer: 'started 33 of 38 league games' in 2021/22 (AP) - starts not stored per schema field (starts kept null), apps not verified. De Ligt link per FotMob headline. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): filled season1.league_starts, season1.league_minutes, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

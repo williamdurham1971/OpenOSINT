@@ -74,13 +74,14 @@ Profile: experienced No.9 to compete with/support Meerdink
 Why: Parrott sold to Real Betis in Aug 2026; Meerdink became first striker; depth behind him is Ibrahimovic (young)  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Joaquín Panichelli** — 77.5/100 (good match, confidence medium)
+  - Joaquín Panichelli → AZ at ST: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
 - **Ayase Ueda** — 76.8/100 (good match, confidence medium)
   - Ayase Ueda → AZ at ST: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (50).
   - ⚠ Current club publicly not selling.
-- **Jacob Trenskow** — 76.0/100 (good match, confidence medium)
-  - Jacob Trenskow → AZ at ST: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Andrej Ilić** — 74.5/100 (good match, confidence medium)
-  - Andrej Ilić → AZ at ST: good match (74.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (54).
+- **Mathis Suray** — 76.7/100 (good match, confidence medium)
+  - Mathis Suray → AZ at ST: good match (76.7/100). Driven by financial feasibility and positional need; weakest area is mentality & chemistry (55).
 
 ### CB — low priority
 Profile: young CB to replace Dekker  

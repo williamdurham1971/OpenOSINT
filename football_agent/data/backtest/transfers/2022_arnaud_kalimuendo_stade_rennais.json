@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2021/22",
     "competition": "Ligue 1 (on loan at RC Lens)",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 2,
+    "starts": 0,
+    "minutes": 6,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 18.0,
+    "market_value_date": "2022-05-30"
   },
   "destination_context": {
     "coach": null,
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2022/23",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 30,
+      "league_starts": 24,
+      "league_minutes": 1863,
       "goals": 7,
-      "assists": null
+      "assists": 5
     },
     "loaned_out_within_12m": null,
     "left_within_24m": false,
@@ -58,11 +60,13 @@
   "sources": [
     "https://www.maxifoot.fr/football/article-51781.htm",
     "https://ligue1.com/en/articles/l1_article_2296-",
-    "https://wikiwand.com/en/Arnaud_Kalimuendo"
+    "https://wikiwand.com/en/Arnaud_Kalimuendo",
+    "https://www.transfermarkt.co.uk/arnaud-kalimuendo/profil/spieler/585959",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee 20 (Maxifoot; Supersport 25). Pre-transfer Lens loan season breakdown not found -> null. Season-1 apps unverified. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 20 (Maxifoot; Supersport 25). Pre-transfer Lens loan season breakdown not found -> null. Season-1 apps unverified. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

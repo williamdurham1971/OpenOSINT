@@ -30,7 +30,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 13.0,
+    "market_value_date": "2023-06-01"
   },
   "destination_context": {
     "coach": "Rúben Amorim",
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 33,
+      "league_starts": 32,
+      "league_minutes": 2915,
       "goals": 29,
-      "assists": null
+      "assists": 9
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -59,11 +61,13 @@
     "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
     "https://www.sportinglife.com/amp/football/news/viktor-gyokeres-coventry-receive-club-record-pound20m-from-sporting-lisbon/210709",
     "https://coventrytelegraph.net/sport/football/transfer-news/coventry-city-viktor-gyokeres-sporting-28605005",
-    "https://uk.sports.yahoo.com/news/viktor-gyokeres-europe-most-deadliest-211325815.html"
+    "https://uk.sports.yahoo.com/news/viktor-gyokeres-europe-most-deadliest-211325815.html",
+    "https://www.transfermarkt.co.uk/viktor-gyokeres/profil/spieler/325443",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR20m + 4m bonuses (Wikipedia); GBP20.5m/~EUR24m (Coventry Telegraph). Pre-transfer 2022/23 Championship goals not verified -> null (2021/22 was 17 league goals). Season-1 league apps not found -> null. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR20m + 4m bonuses (Wikipedia); GBP20.5m/~EUR24m (Coventry Telegraph). Pre-transfer 2022/23 Championship goals not verified -> null (2021/22 was 17 league goals). Season-1 league apps not found -> null. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

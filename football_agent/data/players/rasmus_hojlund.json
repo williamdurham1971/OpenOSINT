@@ -8,8 +8,8 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 191,
   "current_club": "SSC Napoli",
   "current_club_league": "Serie A",
   "contract_until": 2031,
@@ -76,11 +76,13 @@
     "https://www.manutd.com/en/news/transfer-news-hojlund-signs-for-napoli-on-permanent-deal",
     "https://www.beinsports.com/en-us/soccer/serie-a/articles/rasmus-hojlund-signs-with-napoli-on-a-permanent-transfer-from-manchester-united-for-58-million-after-a-successful-loan-2026-06-03",
     "https://onefootball.com/en/news/bonus-release-clause-details-behind-hojlunds-napoli-contract-revealed-41627903",
-    "https://dailysports.net/news/it-is-known-how-many-years-rasmus-hojlund-will-sign-with-napoli-and-what-his-salary-will-be/"
+    "https://dailysports.net/news/it-is-known-how-many-years-rasmus-hojlund-will-sign-with-napoli-and-what-his-salary-will-be/",
+    "https://www.transfermarkt.co.uk/rasmus-hojlund/profil/spieler/610442",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "Club after summer 2026: Napoli - permanent transfer from Manchester United completed 3 Jun 2026 (Man Utd official / RTE / ESPN): EUR 44m + EUR 6m loan fee = EUR 50m (beIN reports 58m incl. add-ons). Contract: five years to 2031 with EUR ~5m net/season (Dailysports/OneFootball pre-deal reports; RTE/ESPN say 'until 2030' with an option year - 2031 used, discrepancy flagged). 2025/26: 16 G, 8 A in 44 apps ALL competitions (RTE); Serie A-only split, minutes, starts not retrieved -> null. market_value_eur_m 35.0 = Transfermarkt per search snippet (date not given; other estimators 43-48). estimated_fee_eur_m 55 = researcher's estimate (Napoli need profit on EUR 50m; a release clause was mentioned in reports but its value was not retrieved -> release_clause null). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use. "
+    "notes": "Club after summer 2026: Napoli - permanent transfer from Manchester United completed 3 Jun 2026 (Man Utd official / RTE / ESPN): EUR 44m + EUR 6m loan fee = EUR 50m (beIN reports 58m incl. add-ons). Contract: five years to 2031 with EUR ~5m net/season (Dailysports/OneFootball pre-deal reports; RTE/ESPN say 'until 2030' with an option year - 2031 used, discrepancy flagged). 2025/26: 16 G, 8 A in 44 apps ALL competitions (RTE); Serie A-only split, minutes, starts not retrieved -> null. market_value_eur_m 35.0 = Transfermarkt per search snippet (date not given; other estimators 43-48). estimated_fee_eur_m 55 = researcher's estimate (Napoli need profit on EUR 50m; a release clause was mentioned in reports but its value was not retrieved -> release_clause null). date_of_birth is from the researcher's prior knowledge (widely published), not from a fetched source in this session; treat as high-probability but re-check before contractual use.  TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

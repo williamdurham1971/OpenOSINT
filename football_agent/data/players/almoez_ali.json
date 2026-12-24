@@ -8,12 +8,12 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Al Duhail SC",
   "current_club_league": "Qatar Stars League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 6,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/644017/almoez-ali",
-    "https://www.forbesmiddleeast.com/lists/30-under-30-2025/almoez-ali/"
+    "https://www.forbesmiddleeast.com/lists/30-under-30-2025/almoez-ali/",
+    "https://www.transfermarkt.co.uk/almoez-ali/profil/spieler/345095",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 19 Aug 1996. Born in Sudan, raised in Qatar; Qatar's all-time leading scorer and 2019 Asian Cup Golden Boot/MVP winner. Market value over USD4m per Transfermarkt (as of May 2025 per Forbes Middle East citation) -- not converted to EUR precisely, so market_value_eur_m left null. Very limited 2025/26 QSL minutes logged (16 minutes) as of search date, suggesting injury or rotation -- flagged as a risk factor. Included as a proven Gulf/marquee name with Saudi Pro League-style resale appeal despite current low game time."
+    "notes": "DOB 19 Aug 1996. Born in Sudan, raised in Qatar; Qatar's all-time leading scorer and 2019 Asian Cup Golden Boot/MVP winner. Market value over USD4m per Transfermarkt (as of May 2025 per Forbes Middle East citation) -- not converted to EUR precisely, so market_value_eur_m left null. Very limited 2025/26 QSL minutes logged (16 minutes) as of search date, suggesting injury or rotation -- flagged as a risk factor. Included as a proven Gulf/marquee name with Saudi Pro League-style resale appeal despite current low game time. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-14)."
   }
 }

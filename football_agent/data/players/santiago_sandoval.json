@@ -3,11 +3,13 @@
   "name": "Santiago Sandoval",
   "age": 19,
   "date_of_birth": "2007-08-07",
-  "nationality": ["MEX"],
+  "nationality": [
+    "MEX"
+  ],
   "position": "AM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 165,
   "current_club": "Chivas Guadalajara",
   "current_club_league": "Liga MX",
   "contract_until": null,
@@ -42,7 +44,9 @@
       "regarded as one of Mexico's brightest young creative players"
     ],
     "best_system": [],
-    "weak_in": ["still primarily a substitute/rotation option: only 5 starts in 16 Clausura 2026 apps"]
+    "weak_in": [
+      "still primarily a substitute/rotation option: only 5 starts in 16 Clausura 2026 apps"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Santiago_Sandoval_(footballer)",
     "https://www.fotmob.com/players/1786010/santiago-sandoval",
     "https://khelnow.com/football/who-is-santiago-sandoval-chivas-youngster-202608",
-    "https://sports.yahoo.com/articles/santiago-sandoval-difference-maker-chivas-234400475.html"
+    "https://sports.yahoo.com/articles/santiago-sandoval-difference-maker-chivas-234400475.html",
+    "https://www.transfermarkt.co.uk/santiago-sandoval/profil/spieler/1260851",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and Clausura 2026 stats (16 apps/5 starts/599 min/4 goals/1 assist) confirmed via Wikipedia. Market value (EUR 2.7m) as of July 2026 per Wikipedia. Note: Chivas as a Mexican club fields only Mexican-eligible players by club policy, consistent with his listed nationality. Contract length and wage not found in snippets -> null."
+    "notes": "DOB and Clausura 2026 stats (16 apps/5 starts/599 min/4 goals/1 assist) confirmed via Wikipedia. Market value (EUR 2.7m) as of July 2026 per Wikipedia. Note: Chivas as a Mexican club fields only Mexican-eligible players by club policy, consistent with his listed nationality. Contract length and wage not found in snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

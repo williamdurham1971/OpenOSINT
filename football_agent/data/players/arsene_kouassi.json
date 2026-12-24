@@ -3,15 +3,20 @@
   "name": "Arsène Kouassi",
   "age": 21,
   "date_of_birth": "2004-01-02",
-  "nationality": ["BFA", "CIV"],
+  "nationality": [
+    "BFA",
+    "CIV"
+  ],
   "position": "LB",
-  "secondary_positions": ["LWB"],
+  "secondary_positions": [
+    "LWB"
+  ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "FC Lorient",
   "current_club_league": "Ligue 1",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +24,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Ligue 1",
-    "apps": 26,
+    "apps": 31,
     "starts": 30,
-    "minutes": null,
+    "minutes": 2612,
     "goals": 2,
-    "assists": 6,
+    "assists": 8,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +40,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left wing-back/full-back", "Ligue 1 Young Player of the Season winner", "dual Burkina Faso/Ivory Coast nationality, represents Burkina Faso internationally", "reportedly tracked by Bayer Leverkusen, Eintracht Frankfurt, VfB Stuttgart, AS Roma, Genoa, Nottingham Forest and RC Strasbourg"],
+    "tags": [
+      "left wing-back/full-back",
+      "Ligue 1 Young Player of the Season winner",
+      "dual Burkina Faso/Ivory Coast nationality, represents Burkina Faso internationally",
+      "reportedly tracked by Bayer Leverkusen, Eintracht Frankfurt, VfB Stuttgart, AS Roma, Genoa, Nottingham Forest and RC Strasbourg"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +72,13 @@
   "sources": [
     "https://ligue1.com/en/articles/l1_article_5214-arsene-kouassi-who-is-ligue-1-s-young-player-of-the-season",
     "https://africasoccer.com/leverkusen-track-burkinabe-ivorian-full-back-arsene-kouassi-from-lorient/",
-    "https://www.espn.com/soccer/player/_/id/381626/arsene-kouassi"
+    "https://www.espn.com/soccer/player/_/id/381626/arsene-kouassi",
+    "https://www.transfermarkt.co.uk/arsene-kouassi/profil/spieler/1088199",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB inconsistent across sources: fotmob-linked snippet gives 9 Nov 2004 while another gives 2 Jan 2004 - used 2 Jan 2004 as the more specific/likely primary-source figure but this should be re-verified. Named Ligue 1 Young Player of the Season after a breakout 2025/26 debut campaign at FC Lorient (apps/starts/goals/assists per ligue1.com snippet - note the snippet's own apps/starts figures were inconsistent, 26 total apps vs 30 starts quoted, both recorded here as given). Reported (Africa Soccer, 2026) to be a scouting target for Bayer Leverkusen, Eintracht Frankfurt, Stuttgart, Roma, Genoa, Nottingham Forest and Strasbourg. Market value, wage, height not found."
+    "notes": "DOB inconsistent across sources: fotmob-linked snippet gives 9 Nov 2004 while another gives 2 Jan 2004 - used 2 Jan 2004 as the more specific/likely primary-source figure but this should be re-verified. Named Ligue 1 Young Player of the Season after a breakout 2025/26 debut campaign at FC Lorient (apps/starts/goals/assists per ligue1.com snippet - note the snippet's own apps/starts figures were inconsistent, 26 total apps vs 30 starts quoted, both recorded here as given). Reported (Africa Soccer, 2026) to be a scouting target for Bayer Leverkusen, Eintracht Frankfurt, Stuttgart, Roma, Genoa, Nottingham Forest and Strasbourg. Market value, wage, height not found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, minutes, assists; replaced mid-season values {\"apps\": 26, \"assists\": 6}. Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-01)."
   }
 }

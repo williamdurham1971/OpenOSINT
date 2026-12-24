@@ -22,10 +22,10 @@
   "stats_2025_26": {
     "competition": "La Liga",
     "apps": 25,
-    "starts": null,
+    "starts": 25,
     "minutes": 2250,
-    "goals": null,
-    "assists": null,
+    "goals": 2,
+    "assists": 0,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -73,11 +73,13 @@
     "https://readastonvilla.com/2026/06/08/aston-villa-transfer-news-jon-martin-real-sociedad-2026/",
     "https://tribuna.com/en/news/2026-06-06-real-sociedad-relaxed-over-jon-martin-despite-real-madrid-and-barcelona-both-circling-rep/",
     "https://www.fotmob.com/players/1523234/jon-martin",
-    "https://en.wikipedia.org/wiki/Jon_Mart%C3%ADn"
+    "https://en.wikipedia.org/wiki/Jon_Mart%C3%ADn",
+    "https://www.transfermarkt.co.uk/jon-martin/profil/spieler/1018938",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 23 Apr 2006; contract to 2031 (signed Oct 2025) with EUR 50m release clause (some outlets say EUR 60m). 2025/26 La Liga: 25 apps, 2,250 minutes (scouting snippet; goals/assists not given). Market value EUR 20m 'by other assessments' (likely Transfermarkt, mid-2026) vs EUR 14.5m ETV; used 20 - flag. Aston Villa reportedly bid/planned EUR 25m in Jun 2026, Real Sociedad held at EUR 50m. Height/foot from general knowledge, not verified in this pass. estimated_fee = clause (researcher)."
+    "notes": "DOB 23 Apr 2006; contract to 2031 (signed Oct 2025) with EUR 50m release clause (some outlets say EUR 60m). 2025/26 La Liga: 25 apps, 2,250 minutes (scouting snippet; goals/assists not given). Market value EUR 20m 'by other assessments' (likely Transfermarkt, mid-2026) vs EUR 14.5m ETV; used 20 - flag. Aston Villa reportedly bid/planned EUR 25m in Jun 2026, Real Sociedad held at EUR 50m. Height/foot from general knowledge, not verified in this pass. estimated_fee = clause (researcher). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set starts, goals, assists."
   }
 }

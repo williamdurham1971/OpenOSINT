@@ -3,15 +3,17 @@
   "name": "Amìn-Elias Gröller",
   "age": 21,
   "date_of_birth": "2005-01-25",
-  "nationality": ["AUT"],
+  "nationality": [
+    "AUT"
+  ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "both",
   "height_cm": 190,
   "current_club": "SK Rapid Wien",
   "current_club_league": "Austrian Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.35,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   },
   "sources": [
     "https://www.espn.com/soccer/player/_/id/388172/amin-elias-groller",
-    "https://fbref.com/en/players/9d6fbf9a/Amin-Elias-Groller"
+    "https://fbref.com/en/players/9d6fbf9a/Amin-Elias-Groller",
+    "https://www.transfermarkt.co.uk/amin-elias-groller/profil/spieler/803046",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, height and Austria national-team status from ESPN/FBref/WhoScored snippets (one lower-quality source suggested a different nationality, but the balance of major sources -- ESPN, FBref, WhoScored -- confirms Austria, so that is used). 2025/26 individual stats not found in a verifiable snippet -> null. Contract, market value, wage not found -> null."
+    "notes": "DOB, height and Austria national-team status from ESPN/FBref/WhoScored snippets (one lower-quality source suggested a different nationality, but the balance of major sources -- ESPN, FBref, WhoScored -- confirms Austria, so that is used). 2025/26 individual stats not found in a verifiable snippet -> null. Contract, market value, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

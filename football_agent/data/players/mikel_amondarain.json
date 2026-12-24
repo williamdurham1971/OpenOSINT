@@ -3,15 +3,19 @@
   "name": "Mikel Amondarain",
   "age": 21,
   "date_of_birth": "2005-01-06",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "CM",
-  "secondary_positions": ["DM"],
+  "secondary_positions": [
+    "DM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Estudiantes de La Plata",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 3.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +73,13 @@
     "https://www.0221.com.ar/estudiantes/betis-se-la-pelea-mikel-amondarain-n129285",
     "https://www.infocielo.com/deportes/amondarain-cotizado-tras-rechazar-al-betis-estudiantes-tiene-mas-pretendientes-por-el-pibe-de-bavio",
     "https://fbref.com/en/players/95cf8804/Mikel-Amondarain",
-    "https://www.soccerbase.com/players/player.sd?player_id=179844"
+    "https://www.soccerbase.com/players/player.sd?player_id=179844",
+    "https://www.transfermarkt.co.uk/mikel-amondarain/profil/spieler/1283311",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real Betis interest and eventual withdrawal from the negotiation (over fee, per Estudiantes press) is well corroborated across multiple Argentine outlets (futbolargentino.com, 0221.com.ar, infocielo.com) through 2026. 'availability: for sale' reflects reporting that Estudiantes was fielding multiple European offers ('mas pretendientes') after the Betis saga became public, not a formal club statement. Height, contract_until, market value, wage and fee not found in available snippets -> null."
+    "notes": "Real Betis interest and eventual withdrawal from the negotiation (over fee, per Estudiantes press) is well corroborated across multiple Argentine outlets (futbolargentino.com, 0221.com.ar, infocielo.com) through 2026. 'availability: for sale' reflects reporting that Estudiantes was fielding multiple European offers ('mas pretendientes') after the Betis saga became public, not a formal club statement. Height, contract_until, market value, wage and fee not found in available snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-05-22)."
   }
 }

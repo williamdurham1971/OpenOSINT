@@ -8,12 +8,12 @@
   ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 183,
   "current_club": "Mamelodi Sundowns",
   "current_club_league": "Betway Premiership",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.2,
   "estimated_fee_eur_m": 5,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -63,11 +63,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Khulumani_Ndamane",
     "https://magazine.sundownsfc.co.za/articles/khulumani-ndamanes-journey-from-sundowns-debut-to-the-fifa-world-cup",
-    "https://centralnews.co.za/mamelodi-sundowns-confirm-signing-of-bafana-bafana-defender-khulumani-ndamane-from-ts-galaxy/"
+    "https://centralnews.co.za/mamelodi-sundowns-confirm-signing-of-bafana-bafana-defender-khulumani-ndamane-from-ts-galaxy/",
+    "https://www.transfermarkt.co.uk/khulumani-ndamane/profil/spieler/1283140",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB 5 Feb 2004, right-footed, 183cm. Released by Kaizer Chiefs, rebuilt career at TS Galaxy, signed by Mamelodi Sundowns in January 2026. Named in South Africa's 2026 FIFA World Cup squad. Strong young export profile (South Africa PSL priority target per brief). 2025/26 individual stats not sourced -> null. Market value not retrieved -> null."
+    "notes": "DOB 5 Feb 2004, right-footed, 183cm. Released by Kaizer Chiefs, rebuilt career at TS Galaxy, signed by Mamelodi Sundowns in January 2026. Named in South Africa's 2026 FIFA World Cup squad. Strong young export profile (South Africa PSL priority target per brief). 2025/26 individual stats not sourced -> null. Market value not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

@@ -3,15 +3,19 @@
   "name": "Bazoumana Touré",
   "age": 20,
   "date_of_birth": "2006-03-02",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "LW",
-  "secondary_positions": ["RW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RW"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 178,
   "current_club": "Newcastle United",
   "current_club_league": "Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 40.0,
   "estimated_fee_eur_m": 42,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Bazoumana_Tour%C3%A9",
     "https://www.newcastleunited.com/en/teams/mens-team/bazoumana-toure",
     "https://www.bundesliga.com/en/bundesliga/news/who-is-bazoumana-toure-hoffenheim-ivory-coast-winger-35072",
-    "https://www.fotmob.com/players/1624586/bazoumana-toure"
+    "https://www.fotmob.com/players/1624586/bazoumana-toure",
+    "https://www.transfermarkt.co.uk/bazoumana-toure/profil/spieler/1067904",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Now at Newcastle United (Premier League) after a GBP 42m move from TSG Hoffenheim completed 5 July 2026, wearing no.17. stats_2025_26 reflects his final Hoffenheim (Bundesliga) season since Newcastle appearance data was not found in snippets. Newcastle United is NOT one of the 36 UCL 2026/27 pilot clubs (verified against football_agent/data/clubs/ listing), so he is included despite now being an established Premier League player -- flagged given he is a current, high-profile first-teamer rather than an under-the-radar target. Height, wages, market value not found -> null."
+    "notes": "Now at Newcastle United (Premier League) after a GBP 42m move from TSG Hoffenheim completed 5 July 2026, wearing no.17. stats_2025_26 reflects his final Hoffenheim (Bundesliga) season since Newcastle appearance data was not found in snippets. Newcastle United is NOT one of the 36 UCL 2026/27 pilot clubs (verified against football_agent/data/clubs/ listing), so he is included despite now being an established Premier League player -- flagged given he is a current, high-profile first-teamer rather than an under-the-radar target. Height, wages, market value not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-27)."
   }
 }

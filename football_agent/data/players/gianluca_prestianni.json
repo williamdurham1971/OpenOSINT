@@ -12,11 +12,11 @@
     "AM"
   ],
   "preferred_foot": "left",
-  "height_cm": null,
+  "height_cm": 166,
   "current_club": "SL Benfica",
   "current_club_league": "Liga Portugal",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 20.0,
   "estimated_fee_eur_m": 25,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,8 +24,8 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
+    "apps": 29,
+    "starts": 17,
     "minutes": 1544,
     "goals": 3,
     "assists": 5,
@@ -74,11 +74,13 @@
     "https://www.fotmob.com/players/1363660/gianluca-prestianni",
     "https://www.livescore.com/en/season-stats/gianluca-prestianni/24561/",
     "https://www.soccerzz.com/player/gianluca-prestianni/977459",
-    "https://www.espn.com/soccer/player/_/id/339191/gianluca-prestianni"
+    "https://www.espn.com/soccer/player/_/id/339191/gianluca-prestianni",
+    "https://www.transfermarkt.co.uk/gianluca-prestianni/profil/spieler/1000674",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2029 (FotMob). 2025/26 Liga Portugal: 3 goals, 5 assists, 1,544 min (FotMob); an AiScore snippet gave 27 apps / 3 assists - apps left null due to conflict. No summer-2026 move found -> assumed still at Benfica. Market value not retrieved; fee is researcher's estimate."
+    "notes": "Contract to 30 Jun 2029 (FotMob). 2025/26 Liga Portugal: 3 goals, 5 assists, 1,544 min (FotMob); an AiScore snippet gave 27 apps / 3 assists - apps left null due to conflict. No summer-2026 move found -> assumed still at Benfica. Market value not retrieved; fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts. Filled height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

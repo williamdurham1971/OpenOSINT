@@ -3,11 +3,16 @@
   "name": "Christos Zafeiris",
   "age": 23,
   "date_of_birth": "2003-02-23",
-  "nationality": ["GRE", "NOR"],
+  "nationality": [
+    "GRE",
+    "NOR"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 173,
   "current_club": "PAOK",
   "current_club_league": "Super League Greece",
   "contract_until": null,
@@ -35,7 +40,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["born in Athens, moved to Norway aged 9; dual Greek/Norwegian upbringing", "career: Grorud -> Haugesund -> Slavia Praha (Jan 2023, 4.5-year deal) -> bought by PAOK Aug 2025", "loaned back to Slavia Praha until 31 Dec 2025 as part of the transfer structure", "eligible for Greece, Norway U21/U19/U17"],
+    "tags": [
+      "born in Athens, moved to Norway aged 9; dual Greek/Norwegian upbringing",
+      "career: Grorud -> Haugesund -> Slavia Praha (Jan 2023, 4.5-year deal) -> bought by PAOK Aug 2025",
+      "loaned back to Slavia Praha until 31 Dec 2025 as part of the transfer structure",
+      "eligible for Greece, Norway U21/U19/U17"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["el", "no"],
+    "languages": [
+      "el",
+      "no"
+    ],
     "family_situation": "Born in Athens, Greece; relocated to Norway at age 9.",
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +73,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Christos_Zafeiris",
     "https://www.paokfc.gr/en/news/20250826-paiktis-tou-paok-o-christos-zafeiris/",
-    "https://www.fotmob.com/players/1124529/christos-zafeiris"
+    "https://www.fotmob.com/players/1124529/christos-zafeiris",
+    "https://www.transfermarkt.co.uk/christos-zafeiris/profil/spieler/580978",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Transferred FROM Slavia Praha (a 2026/27 UCL league-phase club) TO PAOK, confirmed by an official PAOK FC announcement (26 Aug 2025) and a Slavia Praha director's on-record confirmation of the sale with a loan-back to 31 Dec 2025 - explicitly permitted under this project's exclusion rule (transfers away from a pilot-36 club are fair game). Bio and dual-nationality background from Wikipedia. Market value (EUR 11m) from a PAOK squad-value snippet. Since he was on loan back at Slavia through end-2025, no PAOK first-team 2025/26 stats were found -> stats block reflects the Slavia loan spell with values null; contract length, wage not found -> null."
+    "notes": "Transferred FROM Slavia Praha (a 2026/27 UCL league-phase club) TO PAOK, confirmed by an official PAOK FC announcement (26 Aug 2025) and a Slavia Praha director's on-record confirmation of the sale with a loan-back to 31 Dec 2025 - explicitly permitted under this project's exclusion rule (transfers away from a pilot-36 club are fair game). Bio and dual-nationality background from Wikipedia. Market value (EUR 11m) from a PAOK squad-value snippet. Since he was on loan back at Slavia through end-2025, no PAOK first-team 2025/26 stats were found -> stats block reflects the Slavia loan spell with values null; contract length, wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 19.0,
+    "market_value_date": "2021-05-28"
   },
   "destination_context": {
     "coach": null,
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2021/22",
       "league_apps": 29,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 28,
+      "league_minutes": 2413,
       "goals": 2,
-      "assists": null
+      "assists": 2
     },
     "loaned_out_within_12m": null,
     "left_within_24m": false,
@@ -60,11 +62,13 @@
   "sources": [
     "https://bundesliga.com/en/bundesliga/news/rb-leipzig-sign-highly-rated-centre-back-josko-gvardiol-dinamo-zagreb-13016",
     "https://global.espn.com/football/story/_/id/38120238/how-gvardiol-incredible-rise-saw-land-man-city",
-    "https://rbleipzig.com/en/news/2023-2024/josko-gvardiol-joins-manchester-city/"
+    "https://rbleipzig.com/en/news/2023-2024/josko-gvardiol-joins-manchester-city/",
+    "https://www.transfermarkt.co.uk/josko-gvardiol/profil/spieler/475959",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 16 (ESPN). Season-1 apps conflict: 29 (bundesliga.com) vs 28 (FBref). Pre-transfer Dinamo stats not retrieved -> null. Window classified 2021-summer by effective date though signing was announced Sept 2020. left_within_24m=false: moved Aug 2023, >24 months after 1 Jul 2021. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 16 (ESPN). Season-1 apps conflict: 29 (bundesliga.com) vs 28 (FBref). Pre-transfer Dinamo stats not retrieved -> null. Window classified 2021-summer by effective date though signing was announced Sept 2020. left_within_24m=false: moved Aug 2023, >24 months after 1 Jul 2021. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

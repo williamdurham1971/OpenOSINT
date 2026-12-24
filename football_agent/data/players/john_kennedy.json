@@ -3,15 +3,17 @@
   "name": "John Kennedy",
   "age": 24,
   "date_of_birth": "2002-05-18",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 173,
   "current_club": "Fluminense",
   "current_club_league": "Brasileirão Série A",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 9.0,
   "estimated_fee_eur_m": 10,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/John_Kennedy_(footballer,_born_2002)",
     "https://www.espn.com/soccer/player/_/id/312741/john-kennedy",
-    "https://www.thescore.com/topsn/news/2814214"
+    "https://www.thescore.com/topsn/news/2814214",
+    "https://www.transfermarkt.co.uk/john-kennedy/profil/spieler/856085",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 18 May 2002, Brazilian, Fluminense academy striker) and the 2023 Copa Libertadores final winning goal vs Boca Juniors confirmed via Wikipedia/ESPN. The reported EUR 10m Lyon bid (rejected by Fluminense) comes from a theScore feature on Brazilian transfer targets; exact date of that bid was not specified in the snippet. availability set to 'not for sale' on the strength of the reported rejection. No 2025/26 statistical output or market value found and left null."
+    "notes": "Bio (DOB 18 May 2002, Brazilian, Fluminense academy striker) and the 2023 Copa Libertadores final winning goal vs Boca Juniors confirmed via Wikipedia/ESPN. The reported EUR 10m Lyon bid (rejected by Fluminense) comes from a theScore feature on Brazilian transfer targets; exact date of that bid was not specified in the snippet. availability set to 'not for sale' on the strength of the reported rejection. No 2025/26 statistical output or market value found and left null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-05-26)."
   }
 }

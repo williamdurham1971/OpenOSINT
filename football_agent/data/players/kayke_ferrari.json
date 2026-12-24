@@ -3,11 +3,13 @@
   "name": "Kayke",
   "age": 22,
   "date_of_birth": "2004-04-28",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "SC Corinthians Paulista",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2027,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Kayke_(footballer,_born_2006)",
     "https://www.playmakerstats.com/player/kayke/865116",
-    "https://www.foxsports.com/soccer/kayke-ferrari-guimaraes-player-bio"
+    "https://www.foxsports.com/soccer/kayke-ferrari-guimaraes-player-bio",
+    "https://www.transfermarkt.co.uk/kayke/profil/spieler/1082700",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "Born 28 April 2004 in Guarulhos, Brazil (note: search also surfaced a separate, different Wikipedia page for a same-surname 'Kayke, footballer born 2006' -- this entry uses the 2004-born Kayke Ferrari Guimaraes, Corinthians no. 31, per Playmakerstats/FoxSports bio, and the DOB should be treated as medium-low confidence given the naming ambiguity). Contract to June 2027 and EUR 1.5m market value per aggregator squad-listing snippet. 2025/26 season statistics could not be confirmed and are left null. Included as backup-striker depth behind Yuri Alberto."
+    "notes": "Born 28 April 2004 in Guarulhos, Brazil (note: search also surfaced a separate, different Wikipedia page for a same-surname 'Kayke, footballer born 2006' -- this entry uses the 2004-born Kayke Ferrari Guimaraes, Corinthians no. 31, per Playmakerstats/FoxSports bio, and the DOB should be treated as medium-low confidence given the naming ambiguity). Contract to June 2027 and EUR 1.5m market value per aggregator squad-listing snippet. 2025/26 season statistics could not be confirmed and are left null. Included as backup-striker depth behind Yuri Alberto. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

@@ -11,7 +11,7 @@
     "LW"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 174,
   "current_club": "SE Palmeiras",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2029,
@@ -77,11 +77,13 @@
     "https://futeboldorei.com/brasileirao-2026/post/artilheiros-e-estatisticas-completas-do-brasileirao-serie-a-2025",
     "https://en.wikipedia.org/wiki/Vitor_Roque",
     "https://www.palmeiras.com.br/noticias/vitor-roque-assina-com-o-palmeiras-por-cinco-temporadas-e-uma-honra/",
-    "https://pt.soccerway.com/jogador/vitor-roque/jXyevyG5"
+    "https://pt.soccerway.com/jogador/vitor-roque/jXyevyG5",
+    "https://www.transfermarkt.co.uk/vitor-roque/profil/spieler/943837",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Brasileirão 2025 (calendar-year season): 16 goals (futeboldorei artilharia list); apps/assists null. Palmeiras hold 80% of rights; contract to 31 Dec 2029 (contract_until 2029). Market value EUR 37.7m per search snippet (source style consistent with Transfermarkt, date 2026 - not directly confirmed). Note: the 2026 Brasileirão is in progress; 2026 figures not collected. Fee is researcher's estimate."
+    "notes": "Brasileirão 2025 (calendar-year season): 16 goals (futeboldorei artilharia list); apps/assists null. Palmeiras hold 80% of rights; contract to 31 Dec 2029 (contract_until 2029). Market value EUR 37.7m per search snippet (source style consistent with Transfermarkt, date 2026 - not directly confirmed). Note: the 2026 Brasileirão is in progress; 2026 figures not collected. Fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

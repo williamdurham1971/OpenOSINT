@@ -3,15 +3,17 @@
   "name": "Martim Marques",
   "age": 22,
   "date_of_birth": "2004-02-11",
-  "nationality": ["POR"],
+  "nationality": [
+    "POR"
+  ],
   "position": "LB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 173,
   "current_club": "FC Lugano",
   "current_club_league": "Swiss Super League",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 4.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -51,7 +53,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +67,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Martim_Marques",
     "https://www.sofascore.com/player/martim-marques/1142560",
-    "https://www.espn.com/soccer/player/_/id/364127/martim-marques"
+    "https://www.espn.com/soccer/player/_/id/364127/martim-marques",
+    "https://www.transfermarkt.co.uk/martim-marques/profil/spieler/927734",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, position and contract until 2027 from an earlier Lugano squad-overview snippet and Wikipedia/ESPN snippets via WebSearch. 2025/26 stats (19 apps, 1391 minutes, 1 goal, 2 assists) from a WebSearch-derived snippet. Height, preferred foot, market value, fee and wage not found -> null."
+    "notes": "DOB, nationality, position and contract until 2027 from an earlier Lugano squad-overview snippet and Wikipedia/ESPN snippets via WebSearch. 2025/26 stats (19 apps, 1391 minutes, 1 goal, 2 assists) from a WebSearch-derived snippet. Height, preferred foot, market value, fee and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-02)."
   }
 }

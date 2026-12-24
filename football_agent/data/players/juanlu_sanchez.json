@@ -3,15 +3,19 @@
   "name": "Juanlu Sánchez",
   "age": 22,
   "date_of_birth": "2003-08-15",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "RB",
-  "secondary_positions": ["RWB"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "RWB"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 186,
   "current_club": "Sevilla FC",
   "current_club_league": "La Liga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,9 +23,9 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": 1651,
+    "apps": 32,
+    "starts": 23,
+    "minutes": 1994,
     "goals": 0,
     "assists": 3,
     "xg": null,
@@ -51,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/es/players/1158512",
     "https://one-versus-one.com/en/teams/sevilla",
-    "https://sg.soccerway.com/player/sanchez-juanlu/CtN0gVgf"
+    "https://sg.soccerway.com/player/sanchez-juanlu/CtN0gVgf",
+    "https://www.transfermarkt.co.uk/juanlu-sanchez/profil/spieler/676042",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and 2025/26 La Liga stats (1651 min, 0G/3A, 1 red card) from FotMob/1vs1 snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null."
+    "notes": "DOB and 2025/26 La Liga stats (1651 min, 0G/3A, 1 red card) from FotMob/1vs1 snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes; replaced mid-season values {\"minutes\": 1651}. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

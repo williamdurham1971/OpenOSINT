@@ -8,12 +8,12 @@
   ],
   "position": "CB",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "Al Ahly",
   "current_club_league": "Egyptian Premier League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.275,
   "estimated_fee_eur_m": 3,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://www.fotmob.com/players/533403/yasser-ibrahim",
-    "https://en.wikipedia.org/wiki/Yasser_Ibrahim"
+    "https://en.wikipedia.org/wiki/Yasser_Ibrahim",
+    "https://www.transfermarkt.co.uk/yasser-ibrahim/profil/spieler/237425",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB 10 Feb 1993. Signed to Al Ahly in Jan 2019 for a reported EGP13m fee. Older profile included for depth/benchmarking value only, not a priority export target given age. 2025/26 stats not sourced -> null."
+    "notes": "DOB 10 Feb 1993. Signed to Al Ahly in Jan 2019 for a reported EGP13m fee. Older profile included for depth/benchmarking value only, not a priority export target given age. 2025/26 stats not sourced -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

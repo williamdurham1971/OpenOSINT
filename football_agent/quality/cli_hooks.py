@@ -79,6 +79,10 @@ def cmd_provider_status(args) -> int:
 
     from ..providers.base import ProviderError
     print("statsbomb_open: available (public, no key)")
+    from ..providers.transfermarkt_open import SNAPSHOT, cache_dir
+    have = any((cache_dir() / f).exists() for f in ("index.sqlite3", "appearances.csv.gz"))
+    print(f"transfermarkt_open: {'downloaded' if have else 'not downloaded (run tm-download)'}; "
+          f"frozen snapshot {SNAPSHOT}, no 2026/27 squads")
     from ..providers.opta import OptaProvider
     from ..providers.statsbomb_api import StatsbombApiProvider
     from ..providers.wyscout import WyscoutProvider
@@ -179,7 +183,40 @@ def cmd_refresh(args) -> int:
         return 2
 
 
+def cmd_tm_download(args) -> int:
+    from ..providers.transfermarkt_open import SNAPSHOT, cache_dir, download
+    for path in download():
+        print(path)
+    print(f"snapshot {SNAPSHOT}; cache: {cache_dir()} (never commit these files)")
+    return 0
+
+
+def cmd_tm_import(args) -> int:
+    from ..providers.base import ProviderError
+    from ..providers.transfermarkt_import import run
+    from ..providers.transfermarkt_open import TransfermarktOpenProvider
+    try:
+        res = run(args.kind, TransfermarktOpenProvider(), apply=args.apply)
+    except ProviderError as exc:
+        print(str(exc))
+        return 2
+    if args.report:
+        from pathlib import Path
+        Path(args.report).write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps({k: v for k, v in res.items() if k != "rows"}, ensure_ascii=False, indent=2))
+    return 0
+
+
 def register(subparsers) -> None:
+    s = subparsers.add_parser("tm-download", help="download the open transfermarkt-datasets snapshot (~190 MB)")
+    s.set_defaults(fn=cmd_tm_download)
+
+    s = subparsers.add_parser("tm-import", help="fill gaps from the transfermarkt-datasets snapshot")
+    s.add_argument("kind", choices=["players", "backtest"])
+    s.add_argument("--apply", action="store_true", help="write changes (default: dry run)")
+    s.add_argument("--report", help="write the per-record result to this JSON file")
+    s.set_defaults(fn=cmd_tm_import)
+
     s = subparsers.add_parser("provider-status", help="which data providers are configured (+ API-Football quota)")
     s.set_defaults(fn=cmd_provider_status)
 

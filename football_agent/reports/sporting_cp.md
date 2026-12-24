@@ -97,20 +97,20 @@ Budget: €20m · wage ceiling €2.5m net
   - ⚠ Current club publicly not selling.
 - **Adrián Bernabé** — 81.7/100 (strong match, confidence medium)
   - Adrián Bernabé → Sporting CP at DM: strong match (81.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Beni** — 81.3/100 (strong match, confidence medium)
-  - Beni → Sporting CP at DM: strong match (81.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Oumar Solet** — 81.7/100 (strong match, confidence medium)
+  - Oumar Solet → Sporting CP at DM: strong match (81.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: right-footed, fast, aerially strong, 22-26, UCL-ready  
 Why: Diomande sold; Ba and Zekri are step-up signings, Inacio's contract runs to 2027.  
 Budget: €15m · wage ceiling €2m net
 
-- **Jack Milne** — 76.8/100 (good match, confidence medium)
-  - Jack Milne → Sporting CP at CB: good match (76.8/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (30).
+- **Jack Milne** — 77.3/100 (good match, confidence medium)
+  - Jack Milne → Sporting CP at CB: good match (77.3/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (30).
+- **Sean Zawadzki** — 76.6/100 (good match, confidence medium)
+  - Sean Zawadzki → Sporting CP at CB: good match (76.6/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (42).
 - **Fikayo Tomori** — 76.5/100 (good match, confidence medium)
   - Fikayo Tomori → Sporting CP at CB: good match (76.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Liam Scales** — 75.3/100 (good match, confidence medium)
-  - Liam Scales → Sporting CP at CB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (38).
 
 ### RW — medium priority
 Profile: creative wide player with assists, 21-25  
@@ -121,21 +121,20 @@ Budget: €15m · wage ceiling €2m net
   - Erick Marcus → Sporting CP at RW: strong match (79.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
 - **Oswin Appollis** — 78.3/100 (strong match, confidence medium)
   - Oswin Appollis → Sporting CP at RW: strong match (78.3/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Ernest Poku** — 76.3/100 (good match, confidence medium)
-  - Ernest Poku → Sporting CP at RW: good match (76.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Alexandru Dobre** — 76.8/100 (good match, confidence medium)
+  - Alexandru Dobre → Sporting CP at RW: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### ST — low priority
 Profile: back-up No. 9, 20-24, resale value  
 Why: Suarez dependency; Nel is a 19-year-old prospect.  
 Budget: €10m · wage ceiling €1.5m net
 
+- **Warren Madrigal** — 68.8/100 (good match, confidence medium)
+  - Warren Madrigal → Sporting CP at ST: good match (68.8/100). Driven by financial feasibility and statistical fit; weakest area is positional need (50).
 - **Nicolás López** — 68.7/100 (good match, confidence medium)
   - Nicolás López → Sporting CP at ST: good match (68.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (20).
 - **Ștefan Baiaram** — 68.5/100 (good match, confidence medium)
   - Ștefan Baiaram → Sporting CP at ST: good match (68.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (35).
-- **Eli Junior Kroupi** — 68.0/100 (good match, confidence medium)
-  - Eli Junior Kroupi → Sporting CP at ST: good match (68.0/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (50).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

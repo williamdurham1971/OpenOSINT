@@ -24,11 +24,11 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 24,
+    "starts": 20,
+    "minutes": 1655,
+    "goals": 3,
+    "assists": 2,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -36,7 +36,9 @@
       "creative",
       "versatile midfielder"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 60.0,
+    "market_value_date": "2023-06-20"
   },
   "destination_context": {
     "coach": "Erik ten Hag",
@@ -51,9 +53,9 @@
       "season": "2023/24",
       "league_apps": 14,
       "league_starts": 5,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_minutes": 514,
+      "goals": 1,
+      "assists": 0
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -64,11 +66,13 @@
   "sources": [
     "https://www.goal.com/en/lists/erik-ten-hag-mason-mount-debut-season-man-utd-2024-25-make-or-break/blta933e59d95bc3110",
     "https://global.espn.com/soccer/story/_/id/41042705/man-united-mason-mount-frustrated-injury",
-    "https://www.thescore.com/news/2866755/sms:"
+    "https://www.thescore.com/news/2866755/sms:",
+    "https://www.transfermarkt.co.uk/mason-mount/profil/spieler/346483",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Season-1 14 apps/5 starts from Goal; goals unverified (null). Fee ~GBP 55m (+5m add-ons; one report GBP 60m). Pre-transfer Chelsea 2022/23 not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Season-1 14 apps/5 starts from Goal; goals unverified (null). Fee ~GBP 55m (+5m add-ons; one report GBP 60m). Pre-transfer Chelsea 2022/23 not researched -> null. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

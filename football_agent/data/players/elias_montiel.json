@@ -11,7 +11,7 @@
     "CM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 171,
   "current_club": "CF Pachuca",
   "current_club_league": "Liga MX",
   "contract_until": 2029,
@@ -74,11 +74,13 @@
     "https://www.infobae.com/mexico/deportes/2026/05/06/la-joya-del-pachuca-elias-montiel-interesa-al-sporting-de-lisboa/",
     "https://oem.com.mx/elsoldehidalgo/deportes/elias-montiel-extendio-a-cuatro-anos-su-contrato-con-pachuca-25718743",
     "https://www.fotmob.com/players/1502909/elias-montiel",
-    "https://en.wikipedia.org/wiki/El%C3%ADas_Montiel"
+    "https://en.wikipedia.org/wiki/El%C3%ADas_Montiel",
+    "https://www.transfermarkt.co.uk/elias-montiel/profil/spieler/1125592",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to June 2029. Market value EUR 5.5m (TV Azteca, 2026; Transfermarkt-derived). Stats entered are cumulative Pachuca career (87 apps, 6 goals, 8 assists) - season split not retrieved. 2026/27 Apertura start: 1 goal, 1 assist, 175 min (FotMob). Fee is researcher's estimate."
+    "notes": "Contract to June 2029. Market value EUR 5.5m (TV Azteca, 2026; Transfermarkt-derived). Stats entered are cumulative Pachuca career (87 apps, 6 goals, 8 assists) - season split not retrieved. 2026/27 Apertura start: 1 goal, 1 assist, 175 min (FotMob). Fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

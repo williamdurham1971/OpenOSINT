@@ -89,39 +89,37 @@ Profile: starting-level goalkeeper, 23-28, to succeed Trapp
 Why: Trapp is 36; back-ups are Nkambadio (23) and a youth keeper. Inference from squad ages, no sourced club statement.  
 Budget: €12m · wage ceiling €n/am net
 
+- **Yahia Fofana** — 78.7/100 (strong match, confidence medium)
+  - Yahia Fofana → Paris FC at GK: strong match (78.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **El Mehdi Al Harrar** — 78.3/100 (strong match, confidence medium)
   - El Mehdi Al Harrar → Paris FC at GK: strong match (78.3/100). Driven by positional need and financial feasibility; weakest area is mentality & chemistry (55).
-- **Yehvann Diouf** — 71.8/100 (good match, confidence medium)
-  - Yehvann Diouf → Paris FC at GK: good match (71.8/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-  - ⚠ Current club publicly not selling.
-- **Hamza Alaa** — 70.1/100 (good match, confidence medium)
-  - Hamza Alaa → Paris FC at GK: good match (70.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Maduka Okoye** — 76.8/100 (good match, confidence medium)
+  - Maduka Okoye → Paris FC at GK: good match (76.8/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### RB — medium priority
 Profile: athletic attacking right-back, 21-26  
 Why: Hamari Traoré is 34 and Alakouch left on a free in summer 2026. Inference.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Arnau Martínez** — 73.0/100 (good match, confidence medium)
-  - Arnau Martínez → Paris FC at RB: good match (73.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Mattia Zanotti** — 71.4/100 (good match, confidence medium)
-  - Mattia Zanotti → Paris FC at RB: good match (71.4/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Niccolò Pierozzi** — 70.3/100 (good match, confidence medium)
-  - Niccolò Pierozzi → Paris FC at RB: good match (70.3/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
+- **Arnau Martínez** — 80.5/100 (strong match, confidence medium)
+  - Arnau Martínez → Paris FC at RB: strong match (80.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Rodrigo Pinheiro** — 78.9/100 (strong match, confidence medium)
+  - Rodrigo Pinheiro → Paris FC at RB: strong match (78.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Kevin Amaro** — 76.8/100 (good match, confidence medium)
+  - Kevin Amaro → Paris FC at RB: good match (76.8/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### DM — low priority
 Profile: ball-winning holding midfielder, 21-26  
 Why: Lees-Melou is 33; long-term successor not identified in sourced squad lists. Inference.  
 Budget: €15m · wage ceiling €n/am net
 
+- **Gjivai Zechiël** — 75.6/100 (good match, confidence medium)
+  - Gjivai Zechiël → Paris FC at DM: good match (75.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
 - **Nicolai Remberg** — 73.2/100 (good match, confidence medium)
   - Nicolai Remberg → Paris FC at DM: good match (73.2/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 - **Kamiel Van de Perre** — 72.7/100 (good match, confidence medium)
   - Kamiel Van de Perre → Paris FC at DM: good match (72.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Beni** — 70.7/100 (good match, confidence medium)
-  - Beni → Paris FC at DM: good match (70.7/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

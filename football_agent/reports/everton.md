@@ -80,12 +80,13 @@ Profile: mobile 20-25 goals-per-season striker, 22-27
 Why: Top scorer Beto managed 10 goals in all competitions in 2025/26 (FourFourTwo); attack lost Ndiaye's output.  
 Budget: €35m · wage ceiling €n/am net
 
+- **Georges Mikautadze** — 83.3/100 (strong match, confidence medium)
+  - Georges Mikautadze → Everton at ST: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Yanis Begraoui** — 82.9/100 (strong match, confidence medium)
+  - Yanis Begraoui → Everton at ST: strong match (82.9/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (51).
 - **Jacob Trenskow** — 82.2/100 (strong match, confidence medium)
   - Jacob Trenskow → Everton at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (53).
-- **Andrej Ilić** — 80.7/100 (strong match, confidence medium)
-  - Andrej Ilić → Everton at ST: strong match (80.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Leandro Godoy** — 78.8/100 (strong match, confidence medium)
-  - Leandro Godoy → Everton at ST: strong match (78.8/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (48).
 
 ### CB — medium priority
 Profile: left- or right-sided starter, 22-26, to succeed Tarkowski  
@@ -94,10 +95,10 @@ Budget: €25m · wage ceiling €n/am net
 
 - **Jack Milne** — 81.2/100 (strong match, confidence medium)
   - Jack Milne → Everton at CB: strong match (81.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
+- **Oumar Solet** — 80.2/100 (strong match, confidence medium)
+  - Oumar Solet → Everton at CB: strong match (80.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 - **Liam Scales** — 79.5/100 (strong match, confidence medium)
   - Liam Scales → Everton at CB: strong match (79.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Fikayo Tomori** — 78.6/100 (strong match, confidence medium)
-  - Fikayo Tomori → Everton at CB: strong match (78.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ### LW — medium priority
 Profile: direct ball-carrier, 21-26  
@@ -106,23 +107,22 @@ Budget: €25m · wage ceiling €n/am net
 
 - **Oswin Appollis** — 80.0/100 (strong match, confidence medium)
   - Oswin Appollis → Everton at LW: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Alvyn Sanches** — 72.5/100 (good match, confidence medium)
-  - Alvyn Sanches → Everton at LW: good match (72.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
-- **Leandro Trossard** — 72.3/100 (good match, confidence medium)
-  - Leandro Trossard → Everton at LW: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (47).
-  - ⚠ Current club publicly not selling.
+- **Lameck Banda** — 77.5/100 (good match, confidence medium)
+  - Lameck Banda → Everton at LW: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Ernest Muçi** — 73.9/100 (good match, confidence medium)
+  - Ernest Muçi → Everton at LW: good match (73.9/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### RB — low priority
 Profile: long-term starter, 21-25  
 Why: Seamus Coleman released; O'Brien/Garner/Patterson cover the role.  
 Budget: €12m · wage ceiling €n/am net
 
-- **Mattia Zanotti** — 67.0/100 (good match, confidence medium)
-  - Mattia Zanotti → Everton at RB: good match (67.0/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Arnau Martínez** — 66.4/100 (good match, confidence medium)
-  - Arnau Martínez → Everton at RB: good match (66.4/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
-- **Niccolò Pierozzi** — 65.1/100 (possible, confidence medium)
-  - Niccolò Pierozzi → Everton at RB: possible (65.1/100). Driven by financial feasibility and positional need; weakest area is positional need (50).
+- **Arnau Martínez** — 73.9/100 (good match, confidence medium)
+  - Arnau Martínez → Everton at RB: good match (73.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+- **Mattia Zanotti** — 72.3/100 (good match, confidence medium)
+  - Mattia Zanotti → Everton at RB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (53).
+- **Rodrigo Pinheiro** — 69.0/100 (good match, confidence medium)
+  - Rodrigo Pinheiro → Everton at RB: good match (69.0/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (19).
 
 ## Sources
 

@@ -3,15 +3,17 @@
   "name": "Philippe Paulin Keny",
   "age": 27,
   "date_of_birth": "1999-05-18",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
   "height_cm": 186,
   "current_club": "FC Zürich",
   "current_club_league": "Swiss Super League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://www.espn.com/soccer/player/_/id/290140/philippe-paulin-keny",
     "https://www.sofascore.com/football/player/philippe-keny/988909",
-    "https://www.whoscored.com/players/455085/show/philippe-keny"
+    "https://www.whoscored.com/players/455085/show/philippe-keny",
+    "https://www.transfermarkt.co.uk/philippe-keny/profil/spieler/662208",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, nationality, height and preferred foot from ESPN/Sofascore/WhoScored snippets via WebSearch. 2025/26 goal/assist tallies from ESPN snippet as of search date (season in progress, so final totals will differ); apps/minutes not given in snippet -> null. Contract expiry, market value, wage not found -> null. Aged 27, above the pilot's core 18-27 target band by a hair but included as a genuine current top scorer in an untouched league."
+    "notes": "DOB, nationality, height and preferred foot from ESPN/Sofascore/WhoScored snippets via WebSearch. 2025/26 goal/assist tallies from ESPN snippet as of search date (season in progress, so final totals will differ); apps/minutes not given in snippet -> null. Contract expiry, market value, wage not found -> null. Aged 27, above the pilot's core 18-27 target band by a hair but included as a genuine current top scorer in an untouched league. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

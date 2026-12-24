@@ -10,12 +10,12 @@
   "secondary_positions": [
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "FK Crvena zvezda (Red Star Belgrade)",
   "current_club_league": "Serbian SuperLiga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 25.0,
   "estimated_fee_eur_m": 15,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -72,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Vasilije_Kostov",
     "https://risingstarss.com/football-players/vasilije-kostov/",
     "https://breakingthelines.com/@btl/vasilije-kostov-serbias-shiniest-coveted-young-jewel",
-    "https://www.fotmob.com/players/1647023/vasilije-kostov"
+    "https://www.fotmob.com/players/1647023/vasilije-kostov",
+    "https://www.transfermarkt.co.uk/vasilije-kostov/profil/spieler/1073632",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "2025/26: 14 goals, 7 assists (Wikipedia snippet; competition split not given, entered as all competitions). Contract and market value not retrieved. No summer-2026 move found in results -> assumed still at Red Star; low confidence. Fee is researcher's estimate (Red Star sold Maksimović to Leipzig for EUR 14m in 2025 as comparable)."
+    "notes": "2025/26: 14 goals, 7 assists (Wikipedia snippet; competition split not given, entered as all competitions). Contract and market value not retrieved. No summer-2026 move found in results -> assumed still at Red Star; low confidence. Fee is researcher's estimate (Red Star sold Maksimović to Leipzig for EUR 14m in 2025 as comparable). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

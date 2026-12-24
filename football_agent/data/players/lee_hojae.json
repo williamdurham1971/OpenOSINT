@@ -3,15 +3,17 @@
   "name": "Lee Ho-jae",
   "age": 25,
   "date_of_birth": "2000-10-14",
-  "nationality": ["KOR"],
+  "nationality": [
+    "KOR"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 192,
   "current_club": "SV Darmstadt 98",
   "current_club_league": "2. Bundesliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.9,
   "estimated_fee_eur_m": 0.4,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ko"],
+    "languages": [
+      "ko"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Lee_Ho-jae_(footballer)",
     "https://www.sv98.de/transfer-news-lee-moves-to-darmstadt/",
     "https://www.starnewskorea.com/en/sports/2026/05/12/2026051220461794787",
-    "https://www.soccerbase.com/players/player.sd?player_id=153301"
+    "https://www.soccerbase.com/players/player.sd?player_id=153301",
+    "https://www.transfermarkt.co.uk/ho-jae-lee/profil/spieler/545501",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 14 Oct 2000, 192cm, striker, 149 apps/43 goals at Pohang Steelers 2021-2026) and the 29 July 2026 transfer to SV Darmstadt 98 for a reported EUR 400,000 fee confirmed via Wikipedia and Darmstadt's own club announcement. 2026 K League 1 stats before the move (2 goals, 0 assists, 450 minutes, avg rating 6.55) from a Starnews/fotmob-sourced snippet; apps count for that partial season not specified and left null. current_club reflects the actual move to Darmstadt (2. Bundesliga) rather than Pohang, consistent with the assignment's intent to capture players who moved FROM a covered league TO a European club; note Darmstadt is not one of the five named 2. Bundesliga target clubs (HSV/Düsseldorf/Schalke/Hertha/Karlsruhe) so this profile is best read as South-Korea-to-Europe pipeline evidence rather than a strict 2.Bundesliga-club depth entry."
+    "notes": "Bio (DOB 14 Oct 2000, 192cm, striker, 149 apps/43 goals at Pohang Steelers 2021-2026) and the 29 July 2026 transfer to SV Darmstadt 98 for a reported EUR 400,000 fee confirmed via Wikipedia and Darmstadt's own club announcement. 2026 K League 1 stats before the move (2 goals, 0 assists, 450 minutes, avg rating 6.55) from a Starnews/fotmob-sourced snippet; apps count for that partial season not specified and left null. current_club reflects the actual move to Darmstadt (2. Bundesliga) rather than Pohang, consistent with the assignment's intent to capture players who moved FROM a covered league TO a European club; note Darmstadt is not one of the five named 2. Bundesliga target clubs (HSV/Düsseldorf/Schalke/Hertha/Karlsruhe) so this profile is best read as South-Korea-to-Europe pipeline evidence rather than a strict 2.Bundesliga-club depth entry. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-21)."
   }
 }

@@ -24,15 +24,17 @@
   "pre_transfer": {
     "season": "2020/21",
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 31,
+    "starts": 30,
+    "minutes": 2648,
+    "goals": 18,
+    "assists": 14,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 12.0,
+    "market_value_date": "2021-05-27"
   },
   "destination_context": {
     "coach": "Erik ten Hag",
@@ -61,11 +63,13 @@
     "https://www.dutchnews.nl/news/2021/07/steven-berghuis-moves-from-feyenoord-to-ajax-for-e4-million",
     "https://nos.nl/artikel/2389625-berghuis-over-pikante-transfer-bij-ajax-valt-alles-samen",
     "https://fbref.com/en/players/713c144a/Steven-Berghuis",
-    "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-2021"
+    "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-2021",
+    "https://www.transfermarkt.co.uk/steven-berghuis/profil/spieler/129554",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee EUR4m initial (up to 5.5m with bonuses; Soccerway lists 5.5). Contract to 2025. Pre-transfer 2020/21 season stats not found (only Feyenoord career 199 games/104 goals/69 assists) -> null. Season-1 from FBref table row (single source). age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Fee EUR4m initial (up to 5.5m with bonuses; Soccerway lists 5.5). Contract to 2025. Pre-transfer 2020/21 season stats not found (only Feyenoord career 199 games/104 goals/69 assists) -> null. Season-1 from FBref table row (single source). age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

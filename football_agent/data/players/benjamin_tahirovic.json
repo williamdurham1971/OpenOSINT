@@ -3,14 +3,18 @@
   "name": "Benjamin Tahirović",
   "age": 23,
   "date_of_birth": "2003-03-03",
-  "nationality": ["BIH"],
+  "nationality": [
+    "BIH"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 191,
   "current_club": "Brøndby IF (on loan at KRC Genk)",
   "current_club_league": "Danish Superliga",
-  "contract_until": null,
+  "contract_until": 2028,
   "market_value_eur_m": 4.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["born in Sweden; Bosnia and Herzegovina senior international (30+ caps)", "represented Bosnia at the 2026 FIFA World Cup", "career: Vasalunds IF -> Roma (2021) -> Ajax (2023) -> Brondby (2025) -> loaned to Genk (2026)", "technically composed defensive midfielder, described as mature beyond his years"],
+    "tags": [
+      "born in Sweden; Bosnia and Herzegovina senior international (30+ caps)",
+      "represented Bosnia at the 2026 FIFA World Cup",
+      "career: Vasalunds IF -> Roma (2021) -> Ajax (2023) -> Brondby (2025) -> loaned to Genk (2026)",
+      "technically composed defensive midfielder, described as mature beyond his years"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sv", "bs"],
+    "languages": [
+      "sv",
+      "bs"
+    ],
     "family_situation": "Born in Sweden.",
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Benjamin_Tahirovi%C4%87",
     "https://www.espn.com/soccer/player/_/id/352660/benjamin-tahirovic",
-    "https://fwctimes.com/benjamin-tahirovic/"
+    "https://fwctimes.com/benjamin-tahirovic/",
+    "https://www.transfermarkt.co.uk/benjamin-tahirovic/profil/spieler/787907",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, career path (Roma, Ajax, Brondby, then a 2026 loan to Genk) and 2026 World Cup involvement from Wikipedia/ESPN snippets. Market value (EUR 4.5m) from a Brondby squad-value snippet found during club research. current_club reflects registered owner (Brondby) with the active Genk loan noted, per schema convention for players temporarily out on loan. Wage, contract length not found -> null."
+    "notes": "DOB, career path (Roma, Ajax, Brondby, then a 2026 loan to Genk) and 2026 World Cup involvement from Wikipedia/ESPN snippets. Market value (EUR 4.5m) from a Brondby squad-value snippet found during club research. current_club reflects registered owner (Brondby) with the active Genk loan noted, per schema convention for players temporarily out on loan. Wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, contract_until."
   }
 }

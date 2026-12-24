@@ -23,12 +23,12 @@
   "agent_status": "represented",
   "availability": "for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "Ligue 1",
+    "apps": 24,
+    "starts": 22,
+    "minutes": 1851,
+    "goals": 3,
+    "assists": 4,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -76,11 +76,13 @@
     "https://www.skysports.com/football/news/11668/13580189/lamine-camara-monaco-pull-out-of-selling-midfielder-to-chelsea-in-lb47m-deal-after-blues-agreed-deal-for-enzo-fernandez-replacement",
     "https://www.espn.com/soccer/story/_/id/49792150/chelsea-make-lamine-camara-offer-amid-enzo-fernandez-talks-sources",
     "https://www.getfootballnewsfrance.com/2026/chelsea-reach-agreement-with-monaco-over-lamine-camara-transfer/",
-    "https://ke.soccerway.com/player/camara-lamine/boBGHitI"
+    "https://ke.soccerway.com/player/camara-lamine/boBGHitI",
+    "https://www.transfermarkt.co.uk/lamine-camara/profil/spieler/918969",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "high",
-    "notes": "Still at Monaco after the collapsed deadline-day Chelsea deal (GBP 47m / EUR 55m). Contract to 2029; market value EUR 34.3m (snippet, 2025/26). Career totals sourced; 2025/26 season-only stats not isolated -> null. Monaco's willingness to sell at ~EUR 55m makes him 'for sale' at that price - January 2027 revival plausible. estimated_fee is researcher's estimate. DOB 1 Jan 2004 per common listings."
+    "notes": "Still at Monaco after the collapsed deadline-day Chelsea deal (GBP 47m / EUR 55m). Contract to 2029; market value EUR 34.3m (snippet, 2025/26). Career totals sourced; 2025/26 season-only stats not isolated -> null. Monaco's willingness to sell at ~EUR 55m makes him 'for sale' at that price - January 2027 revival plausible. estimated_fee is researcher's estimate. DOB 1 Jan 2004 per common listings. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, starts, minutes, goals, assists."
   }
 }

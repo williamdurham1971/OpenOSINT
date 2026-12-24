@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 1,
+    "starts": 0,
+    "minutes": 5,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 12.0,
+    "market_value_date": "2023-06-13"
   },
   "destination_context": {
     "coach": "Quique Setién",
@@ -43,11 +45,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_apps": 34,
+      "league_starts": 30,
+      "league_minutes": 2491,
       "goals": 23,
-      "assists": null
+      "assists": 6
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://rbleipzig.com/en/news/2023-2024/alexander-sorloth-leaves-rb-leipzig-and-moves-to-villarreal-cf/",
     "https://www.football-espana.net/2023/07/25/villarreal-announce-signing-of-former-real-sociedad-striker-alexander-sorloth",
     "https://global.espn.com/football/story/_/id/40717246/atletico-madrid-transfer-alexander-sorloth-villarreal-norway",
-    "https://en.wikipedia.org/wiki/Alexander_S%C3%B8rloth"
+    "https://en.wikipedia.org/wiki/Alexander_S%C3%B8rloth",
+    "https://www.transfermarkt.co.uk/alexander-sorloth/profil/spieler/238407",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Was on loan at Real Sociedad in 2022/23 (pre-transfer stats not verified -> null). Fee EUR 10m press-reported. League apps null. Coach at signing Setien (later replaced by Marcelino) from knowledge; Villarreal 2022/23 5th from knowledge - medium."
+    "notes": "Was on loan at Real Sociedad in 2022/23 (pre-transfer stats not verified -> null). Fee EUR 10m press-reported. League apps null. Coach at signing Setien (later replaced by Marcelino) from knowledge; Villarreal 2022/23 5th from knowledge - medium. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -12,11 +12,11 @@
     "AM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 172,
   "current_club": "Brighton & Hove Albion",
   "current_club_league": "Premier League",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 35.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -69,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/players/1168311/yasin-ayari",
     "https://www.premierleague.com/en/players/509416/yasin-ayari/stats",
-    "https://us.soccerway.com/player/ayari-yasin/vTrnQI0N"
+    "https://us.soccerway.com/player/ayari-yasin/vTrnQI0N",
+    "https://www.transfermarkt.co.uk/yasin-ayari/profil/spieler/667287",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2027 per Soccerway snippet (seen 2026-09-08). 2025/26: 24 apps, 3 goals, 2 assists (FotMob/PL snippet; competition split and minutes not given). Market value: FotMob-type estimate EUR 29.4m and 'EUR 22-25m' cited by other sources - Transfermarkt figure not seen, so market_value_eur_m null. estimated_fee_eur_m 30 is the researcher's estimate given one year left. DOB from public record (researcher's knowledge), preferred foot researcher's knowledge."
+    "notes": "Contract to 30 Jun 2027 per Soccerway snippet (seen 2026-09-08). 2025/26: 24 apps, 3 goals, 2 assists (FotMob/PL snippet; competition split and minutes not given). Market value: FotMob-type estimate EUR 29.4m and 'EUR 22-25m' cited by other sources - Transfermarkt figure not seen, so market_value_eur_m null. estimated_fee_eur_m 30 is the researcher's estimate given one year left. DOB from public record (researcher's knowledge), preferred foot researcher's knowledge. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

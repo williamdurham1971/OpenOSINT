@@ -23,10 +23,10 @@
     "season": "2021/22",
     "competition": "Primeira Liga",
     "apps": 28,
-    "starts": null,
-    "minutes": null,
+    "starts": 24,
+    "minutes": 1989,
     "goals": 26,
-    "assists": null,
+    "assists": 4,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [
@@ -34,7 +34,9 @@
       "pace",
       "chaotic finisher"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 55.0,
+    "market_value_date": "2022-05-31"
   },
   "destination_context": {
     "coach": "Jurgen Klopp",
@@ -48,10 +50,10 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 29,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 19,
+      "league_minutes": 1698,
       "goals": 9,
-      "assists": null
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": false,
@@ -63,11 +65,13 @@
     "https://theanalyst.com/articles/darwin-nunez-embrace-the-chaos",
     "https://drewfarmer.substack.com/p/stop-doubting-liverpool-striker-darwin",
     "https://legacy.liverpoolfc.com/team/first-team/player/darwin-nunez",
-    "https://www.lfchistory.net/Players/Player/GoalsPerSeason/1398-132"
+    "https://www.lfchistory.net/Players/Player/GoalsPerSeason/1398-132",
+    "https://www.transfermarkt.co.uk/darwin-nunez/profil/spieler/546543",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Pre 26 goals in 28 Primeira Liga apps verified (Opta/Analyst). Season-1 29 apps/9G from a Substack column + consistent with club all-comps 42/15. Fee EUR 75m base (up to 100m with add-ons) reported. replacing_player Mane (sold to Bayern same window) is contextual. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre 26 goals in 28 Primeira Liga apps verified (Opta/Analyst). Season-1 29 apps/9G from a Substack column + consistent with club all-comps 42/15. Fee EUR 75m base (up to 100m with add-ons) reported. replacing_player Mane (sold to Bayern same window) is contextual. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.assists, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

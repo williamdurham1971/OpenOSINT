@@ -12,11 +12,11 @@
     "RB"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "Genoa",
   "current_club_league": "Serie A",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 15.0,
   "estimated_fee_eur_m": 20,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -74,11 +74,13 @@
     "https://www.fotmob.com/players/921543/morten-frendrup",
     "https://www.footballtransfers.com/en/players/morten-wetche-frendrup",
     "https://www.soccerway.com/player/frendrup-morten/2XPmtx2l/",
-    "https://www.livescore.com/en/season-stats/morten-frendrup/16555/"
+    "https://www.livescore.com/en/season-stats/morten-frendrup/16555/",
+    "https://www.transfermarkt.co.uk/morten-frendrup/profil/spieler/503871",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26: 29 apps, 1 goal, 3 assists (FotMob). Market value EUR 16-23m across platforms, Transfermarkt not seen -> null. estimated_fee researcher's estimate."
+    "notes": "Contract to 30 Jun 2028 (Soccerway). 2025/26: 29 apps, 1 goal, 3 assists (FotMob). Market value EUR 16-23m across platforms, Transfermarkt not seen -> null. estimated_fee researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-05-29)."
   }
 }

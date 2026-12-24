@@ -77,23 +77,22 @@ Budget: €6m · wage ceiling €n/am net
 
 - **Jack Milne** — 83.1/100 (strong match, confidence medium)
   - Jack Milne → Toulouse at CB: strong match (83.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (50).
+- **Sean Zawadzki** — 82.2/100 (strong match, confidence medium)
+  - Sean Zawadzki → Toulouse at CB: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 - **Liam Scales** — 79.3/100 (strong match, confidence medium)
   - Liam Scales → Toulouse at CB: strong match (79.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Craig Halkett** — 78.5/100 (strong match, confidence medium)
-  - Craig Halkett → Toulouse at CB: strong match (78.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
 
 ### ST — medium priority
 Profile: 20-goal-potential No.9  
 Why: Emersonn sold to Ipswich; scored only 47 league goals in 2025/26  
 Budget: €8m · wage ceiling €n/am net
 
+- **Mohamed Bayo** — 80.4/100 (strong match, confidence medium)
+  - Mohamed Bayo → Toulouse at ST: strong match (80.4/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Paul Onuachu** — 76.8/100 (good match, confidence medium)
+  - Paul Onuachu → Toulouse at ST: good match (76.8/100). Driven by statistical fit and positional need; weakest area is age & contract (40).
 - **Nicolás López** — 76.1/100 (good match, confidence medium)
   - Nicolás López → Toulouse at ST: good match (76.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Andrej Ilić** — 74.9/100 (good match, confidence medium)
-  - Andrej Ilić → Toulouse at ST: good match (74.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Leandro Godoy** — 74.2/100 (good match, confidence medium)
-  - Leandro Godoy → Toulouse at ST: good match (74.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 
 ## Sources
 

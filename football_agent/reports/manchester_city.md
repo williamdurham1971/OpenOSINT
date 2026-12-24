@@ -78,11 +78,10 @@ Budget: €60m · wage ceiling €8m net
 - **Chris Richards** — 87.0/100 (strong match, confidence medium)
   - Chris Richards → Man City at RB: strong match (87.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Fikayo Tomori** — 81.8/100 (strong match, confidence medium)
-  - Fikayo Tomori → Man City at RB: strong match (81.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Pierre Kalulu** — 81.3/100 (strong match, confidence high)
-  - Pierre Kalulu → Man City at RB: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
+- **Trevoh Chalobah** — 83.6/100 (strong match, confidence medium)
+  - Trevoh Chalobah → Man City at RB: strong match (83.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Arnau Martínez** — 83.3/100 (strong match, confidence medium)
+  - Arnau Martínez → Man City at RB: strong match (83.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: right-footed ball-playing CB, 22-26, aerially strong  
@@ -92,35 +91,37 @@ Budget: €60m · wage ceiling €8m net
 - **Chris Richards** — 85.6/100 (strong match, confidence medium)
   - Chris Richards → Man City at CB: strong match (85.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
   - ⚠ Current club publicly not selling.
-- **Jack Milne** — 80.6/100 (strong match, confidence medium)
-  - Jack Milne → Man City at CB: strong match (80.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Fikayo Tomori** — 79.8/100 (strong match, confidence medium)
-  - Fikayo Tomori → Man City at CB: strong match (79.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **César Tárrega** — 81.6/100 (strong match, confidence medium)
+  - César Tárrega → Man City at CB: strong match (81.6/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Oumar Solet** — 81.6/100 (strong match, confidence medium)
+  - Oumar Solet → Man City at CB: strong match (81.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### DM — medium priority
 Profile: Rodri understudy with elite passing under pressure  
 Why: Rodri 30 with major injury history; Nico Gonzalez the only alternative  
 Budget: €50m · wage ceiling €7m net
 
+- **Lucien Agoumé** — 78.6/100 (strong match, confidence medium)
+  - Lucien Agoumé → Man City at DM: strong match (78.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Adrián Bernabé** — 78.2/100 (strong match, confidence medium)
   - Adrián Bernabé → Man City at DM: strong match (78.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
 - **Nicolai Remberg** — 77.4/100 (good match, confidence medium)
   - Nicolai Remberg → Man City at DM: good match (77.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-- **Jack Milne** — 76.6/100 (good match, confidence medium)
-  - Jack Milne → Man City at DM: good match (76.6/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
 
 ### ST — low priority
 Profile: rotation No.9 or false-nine profile  
 Why: Marmoush the only cover for Haaland  
 Budget: €40m · wage ceiling €6m net
 
-- **Deniz Undav** — 72.1/100 (good match, confidence medium)
-  - Deniz Undav → Man City at ST: good match (72.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Richarlison de Andrade** — 74.8/100 (good match, confidence medium)
+  - Richarlison de Andrade → Man City at ST: good match (74.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Georges Mikautadze** — 73.8/100 (good match, confidence medium)
+  - Georges Mikautadze → Man City at ST: good match (73.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
   - ⚠ Current club publicly not selling.
-- **Nicolás López** — 70.4/100 (good match, confidence medium)
-  - Nicolás López → Man City at ST: good match (70.4/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (39).
-- **Andrej Ilić** — 70.3/100 (good match, confidence medium)
-  - Andrej Ilić → Man City at ST: good match (70.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Patrik Schick** — 72.2/100 (good match, confidence medium)
+  - Patrik Schick → Man City at ST: good match (72.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
 
 ## Sources
 

@@ -2,16 +2,18 @@
   "player_id": "callum_marshall",
   "name": "Callum Marshall",
   "age": 21,
-  "date_of_birth": null,
-  "nationality": ["NIR"],
+  "date_of_birth": "2004-11-28",
+  "nationality": [
+    "NIR"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 172,
   "current_club": "West Ham United",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 2.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://en.wikipedia.org/wiki/Callum_Marshall",
     "https://www.londonworld.com/sport/football/west-ham/west-ham-callum-marshall-loan-exit-5466404",
     "https://www.claretandhugh.info/west-ham-striker-nearing-exit-as-germany-loan-verdict-emerges/",
-    "https://readwestham.com/2026/06/30/callum-marshall-west-ham-nuno-striker-audit/"
+    "https://readwestham.com/2026/06/30/callum-marshall-west-ham-nuno-striker-audit/",
+    "https://www.transfermarkt.co.uk/callum-marshall/profil/spieler/953135",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB and precise age not confirmed in search snippets (assumed early-20s Northern Ireland U21 international based on career stage); age set to 21 as a reported approximation and should be re-verified. Contract-until, market value, fee, height and preferred foot not found -> null. 2025/26 stats reflect his loan spell at Bochum (2. Bundesliga), not West Ham first-team football; his 2 West Ham PL apps in 2025/26 (0 goals) are separate and not folded into stats_2025_26 to avoid mixing competitions."
+    "notes": "DOB and precise age not confirmed in search snippets (assumed early-20s Northern Ireland U21 international based on career stage); age set to 21 as a reported approximation and should be re-verified. Contract-until, market value, fee, height and preferred foot not found -> null. 2025/26 stats reflect his loan spell at Bochum (2. Bundesliga), not West Ham first-team football; his 2 West Ham PL apps in 2025/26 (0 goals) are separate and not folded into stats_2025_26 to avoid mixing competitions. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-01)."
   }
 }

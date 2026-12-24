@@ -3,15 +3,17 @@
   "name": "Jacob Trenskow",
   "age": 25,
   "date_of_birth": "2000-11-26",
-  "nationality": ["DEN"],
+  "nationality": [
+    "DEN"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "left",
+  "height_cm": 178,
   "current_club": "sc Heerenveen",
   "current_club_league": "Eredivisie",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 7.5,
   "estimated_fee_eur_m": 12,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -20,7 +22,7 @@
   "stats_2025_26": {
     "competition": "Eredivisie",
     "apps": 33,
-    "starts": null,
+    "starts": 32,
     "minutes": 2661,
     "goals": 12,
     "assists": 5,
@@ -35,7 +37,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["target forward", "Eredivisie Player of the Year 2025/26 nominee", "consistent 2025/26 output: 12 goals, 5 assists in 33 apps"],
+    "tags": [
+      "target forward",
+      "Eredivisie Player of the Year 2025/26 nominee",
+      "consistent 2025/26 output: 12 goals, 5 assists in 33 apps"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +54,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da", "nl"],
+    "languages": [
+      "da",
+      "nl"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -57,11 +66,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Jacob_Trenskow",
     "https://www.fotmob.com/players/1188247/jacob-trenskow",
-    "https://us.soccerway.com/player/trenskow-jacob/Mux5nebR/"
+    "https://us.soccerway.com/player/trenskow-jacob/Mux5nebR/",
+    "https://www.transfermarkt.co.uk/jacob-trenskow/profil/spieler/542684",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Nominated for Eredivisie Player of the Year 2025/26 alongside Godts, Chery, Veerman (eredivisie.com). Stats and contract corroborated across fotmob/soccerway snippets. Market value not retrieved -> null; estimated_fee_eur_m is a reasoned estimate for a 25-year-old proven Eredivisie top scorer, not a sourced figure."
+    "notes": "Nominated for Eredivisie Player of the Year 2025/26 alongside Godts, Chery, Veerman (eredivisie.com). Stats and contract corroborated across fotmob/soccerway snippets. Market value not retrieved -> null; estimated_fee_eur_m is a reasoned estimate for a 25-year-old proven Eredivisie top scorer, not a sourced figure. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set starts. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

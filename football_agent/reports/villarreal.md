@@ -79,25 +79,25 @@ Profile: box-to-box 8 with pressing capacity, 22-26
 Why: Parejo, Partey and Terrats left, Requena loaned; only Gueye, Comesaña and the youngster Cabanes remain  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Musab Al-Juwayr** — 82.6/100 (strong match, confidence medium)
-  - Musab Al-Juwayr → Villarreal at CM: strong match (82.6/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Adrián Bernabé** — 82.3/100 (strong match, confidence medium)
-  - Adrián Bernabé → Villarreal at CM: strong match (82.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Serginho** — 81.2/100 (strong match, confidence medium)
-  - Serginho → Villarreal at CM: strong match (81.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Kacper Kozłowski** — 83.9/100 (strong match, confidence medium)
+  - Kacper Kozłowski → Villarreal at CM: strong match (83.9/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Javi Guerra** — 83.2/100 (strong match, confidence medium)
+  - Javi Guerra → Villarreal at CM: strong match (83.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Serginho** — 83.0/100 (strong match, confidence medium)
+  - Serginho → Villarreal at CM: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### CB — medium priority
 Profile: quick right-footed CB, 22-26  
 Why: Kambwala reportedly moving to Como; Mouriño/Foyth/Veiga plus academy Diatta  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Jack Milne** — 80.4/100 (strong match, confidence medium)
-  - Jack Milne → Villarreal at CB: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
-- **Maxime Estève** — 78.1/100 (strong match, confidence medium)
-  - Maxime Estève → Villarreal at CB: strong match (78.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Chris Richards** — 77.7/100 (good match, confidence medium)
-  - Chris Richards → Villarreal at CB: good match (77.7/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Oumar Solet** — 82.2/100 (strong match, confidence medium)
+  - Oumar Solet → Villarreal at CB: strong match (82.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
+- **Jack Milne** — 81.0/100 (strong match, confidence medium)
+  - Jack Milne → Villarreal at CB: strong match (81.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
+- **César Tárrega** — 79.6/100 (strong match, confidence medium)
+  - César Tárrega → Villarreal at CB: strong match (79.6/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
 
 ### LB — low priority
@@ -105,13 +105,12 @@ Profile: athletic full-back able to press high
 Why: Pedraza loaned to Lazio; Romero and Cardona remain  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Tyrick Mitchell** — 73.3/100 (good match, confidence medium)
-  - Tyrick Mitchell → Villarreal at LB: good match (73.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (51).
-- **Jose Gaya** — 73.2/100 (good match, confidence medium)
-  - Jose Gaya → Villarreal at LB: good match (73.2/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
-- **Vitaliy Mykolenko** — 70.5/100 (good match, confidence medium)
-  - Vitaliy Mykolenko → Villarreal at LB: good match (70.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
-  - ⚠ Current club publicly not selling.
+- **Pep Chavarría** — 76.4/100 (good match, confidence medium)
+  - Pep Chavarría → Villarreal at LB: good match (76.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Arsène Kouassi** — 75.6/100 (good match, confidence medium)
+  - Arsène Kouassi → Villarreal at LB: good match (75.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Hugo Bueno** — 74.1/100 (good match, confidence medium)
+  - Hugo Bueno → Villarreal at LB: good match (74.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ## Sources
 

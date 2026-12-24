@@ -3,11 +3,15 @@
   "name": "Tyrhys Dolan",
   "age": 24,
   "date_of_birth": "2001-12-28",
-  "nationality": ["ENG"],
+  "nationality": [
+    "ENG"
+  ],
   "position": "RW",
-  "secondary_positions": ["LW"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LW"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 170,
   "current_club": "Espanyol",
   "current_club_league": "La Liga",
   "contract_until": 2028,
@@ -19,11 +23,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "La Liga",
-    "apps": 22,
-    "starts": 17,
-    "minutes": 1483,
-    "goals": 0,
-    "assists": 3,
+    "apps": 36,
+    "starts": 28,
+    "minutes": 2433,
+    "goals": 2,
+    "assists": 6,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,17 +39,40 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["English winger", "joined Espanyol free from Blackburn (July 2025)", "still adapting to La Liga (0 goals, 3 assists in first season)"],
+    "tags": [
+      "English winger",
+      "joined Espanyol free from Blackburn (July 2025)",
+      "still adapting to La Liga (0 goals, 3 assists in first season)"
+    ],
     "best_system": [],
     "weak_in": []
   },
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["en"], "family_situation": null, "public_statements": [], "commercial_profile": null, "notes": null},
-  "sources": ["https://www.rotowire.com/soccer/player/tyrhys-dolan-33142", "https://us.soccerway.com/player/dolan-tyrhys/8plzNuNt/"],
+  "off_pitch": {
+    "languages": [
+      "en"
+    ],
+    "family_situation": null,
+    "public_statements": [],
+    "commercial_profile": null,
+    "notes": null
+  },
+  "sources": [
+    "https://www.rotowire.com/soccer/player/tyrhys-dolan-33142",
+    "https://us.soccerway.com/player/dolan-tyrhys/8plzNuNt/",
+    "https://www.transfermarkt.co.uk/tyrhys-dolan/profil/spieler/647435",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract until 30 June 2028. Market value EUR 9.6m per Transfermarkt-style data. Joined Espanyol on a free transfer from Blackburn Rovers (EFL Championship) in July 2025; had 7 goals/6 assists in 2024/25 Championship before the move. estimated_fee_eur_m is a researcher estimate."
+    "notes": "Contract until 30 June 2028. Market value EUR 9.6m per Transfermarkt-style data. Joined Espanyol on a free transfer from Blackburn Rovers (EFL Championship) in July 2025; had 7 goals/6 assists in 2024/25 Championship before the move. estimated_fee_eur_m is a researcher estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"apps\": 22, \"starts\": 17, \"minutes\": 1483, \"goals\": 0, \"assists\": 3}. Filled preferred_foot, height_cm."
   }
 }

@@ -3,15 +3,19 @@
   "name": "Cauan Barros",
   "age": 22,
   "date_of_birth": "2004-05-06",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 183,
   "current_club": "CR Vasco da Gama",
   "current_club_league": "Brasileirão Série A",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": 50,
@@ -42,7 +46,9 @@
       "4 yellow cards, 1 red card in 2025/26 Serie A per Fotmob split"
     ],
     "best_system": [],
-    "weak_in": ["disciplinary record - 1 red card in 2025/26"]
+    "weak_in": [
+      "disciplinary record - 1 red card in 2025/26"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt"],
+    "languages": [
+      "pt"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +74,13 @@
     "https://www.antenadosnofutebol.com.br/vasco/fernando-diniz-e-avisado-que-cauan-barros-recebe-sondagens-do-exterior-e-pode-deixar-o-vasco",
     "https://www.terra.com.br/esportes/vasco/vasco-recebe-sondagem-de-clube-italiano-por-cauan-barros,e84ff97e466034024770022b324cecd077v2wbtx.html",
     "https://www.fotmob.com/players/1459657/cauan-barros",
-    "https://en.wikipedia.org/wiki/Cauan_Barros"
+    "https://en.wikipedia.org/wiki/Cauan_Barros",
+    "https://www.transfermarkt.co.uk/cauan-barros/profil/spieler/1083966",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Release clause of EUR 50m and an Italian club's below-valuation enquiry are reported in Brazilian press (terra.com.br, antenadosnofutebol.com.br) through 2026; Vasco's internal BRL ~100m valuation is also press-reported but is a club estimate, not a fee agreed, so estimated_fee_eur_m is left null rather than converting a soft valuation. apps and starts not confirmed in snippets (only minutes/goals/assists via Fotmob) -> null. Contract_until, market value, wage, height/foot for some fields not found -> null; height 183cm confirmed via Fotmob."
+    "notes": "Release clause of EUR 50m and an Italian club's below-valuation enquiry are reported in Brazilian press (terra.com.br, antenadosnofutebol.com.br) through 2026; Vasco's internal BRL ~100m valuation is also press-reported but is a club estimate, not a fee agreed, so estimated_fee_eur_m is left null rather than converting a soft valuation. apps and starts not confirmed in snippets (only minutes/goals/assists via Fotmob) -> null. Contract_until, market value, wage, height/foot for some fields not found -> null; height 183cm confirmed via Fotmob. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-26)."
   }
 }

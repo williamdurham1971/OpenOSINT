@@ -24,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": 30,
-    "starts": null,
-    "minutes": null,
+    "apps": 35,
+    "starts": 30,
+    "minutes": 2704,
     "goals": 7,
-    "assists": 17,
+    "assists": 18,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -79,11 +79,13 @@
     "https://www.inter.it/en/news/dimarco-record-assist-serie-a-25-26",
     "https://www.sofascore.com/news/federico-dimarco-the-assist-record-of-the-2025-26-season/",
     "https://sports.yahoo.com/articles/dimarco-one-assist-away-serie-144500083.html",
-    "https://www.sportbusy.com/players/soccer/194748/"
+    "https://www.sportbusy.com/players/soccer/194748/",
+    "https://www.transfermarkt.co.uk/federico-dimarco/profil/spieler/198116",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Inter retained as post-window club (no transfer report found; not explicitly re-verified after 1 Sep 2026). Contract to 30 Jun 2027 (FootballTransfers/Soccerway). market_value_eur_m 50 = Transfermarkt figure as widely quoted (Soccerway shows 51.8m; rounded, date not visible). 2025/26 Serie A: 30 apps, 7 goals, 17 assists per SportBusy aggregator; Inter.it and Sofascore confirm he broke the all-time Serie A single-season assist record (previous best 16, Papu Gomez 2019/20), so the final figure is >=17 but the exact number should be re-checked against an official source. Minutes/starts null. estimated_fee_eur_m 45 = researcher estimate (below MV because the contract has 1 year left, above it in leverage terms because Inter treat him as a key starter)."
+    "notes": "Inter retained as post-window club (no transfer report found; not explicitly re-verified after 1 Sep 2026). Contract to 30 Jun 2027 (FootballTransfers/Soccerway). market_value_eur_m 50 = Transfermarkt figure as widely quoted (Soccerway shows 51.8m; rounded, date not visible). 2025/26 Serie A: 30 apps, 7 goals, 17 assists per SportBusy aggregator; Inter.it and Sofascore confirm he broke the all-time Serie A single-season assist record (previous best 16, Papu Gomez 2019/20), so the final figure is >=17 but the exact number should be re-checked against an official source. Minutes/starts null. estimated_fee_eur_m 45 = researcher estimate (below MV because the contract has 1 year left, above it in leverage terms because Inter treat him as a key starter). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"apps\": 30, \"assists\": 17}."
   }
 }

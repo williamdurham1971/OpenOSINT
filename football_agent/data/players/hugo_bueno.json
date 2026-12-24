@@ -3,15 +3,19 @@
   "name": "Hugo Bueno",
   "age": 23,
   "date_of_birth": "2002-09-18",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "LB",
-  "secondary_positions": ["LWB"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LWB"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 180,
   "current_club": "Wolverhampton Wanderers",
   "current_club_league": "Premier League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 12.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +23,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Premier League",
-    "apps": null,
-    "starts": null,
-    "minutes": 1951,
+    "apps": 35,
+    "starts": 26,
+    "minutes": 2366,
     "goals": 1,
-    "assists": 1,
+    "assists": 2,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -51,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -62,11 +69,13 @@
   },
   "sources": [
     "https://www.wolves.co.uk/teams/mens-first-team/hugo-bueno/",
-    "https://www.fotmob.com/players/1116391"
+    "https://www.fotmob.com/players/1116391",
+    "https://www.transfermarkt.co.uk/hugo-bueno/profil/spieler/698678",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and 2025/26 Premier League minutes (1951, 1 goal, 1 assist) from Wolves.co.uk/FotMob snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null."
+    "notes": "DOB and 2025/26 Premier League minutes (1951, 1 goal, 1 assist) from Wolves.co.uk/FotMob snippets. Apps/starts breakdown, contract-until, market value, height and foot not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set apps, starts, minutes, assists; replaced mid-season values {\"minutes\": 1951, \"assists\": 1}. Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

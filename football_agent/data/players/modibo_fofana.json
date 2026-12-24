@@ -3,11 +3,13 @@
   "name": "Modibo Fofana",
   "age": 18,
   "date_of_birth": "2007-11-03",
-  "nationality": ["CIV"],
+  "nationality": [
+    "CIV"
+  ],
   "position": "CM",
   "secondary_positions": [],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "Royal Antwerp FC",
   "current_club_league": "Belgian Pro League",
   "contract_until": 2026,
@@ -65,11 +67,13 @@
     "https://sports.yahoo.com/articles/official-modibo-fofana-joins-royal-142500273.html",
     "https://www.fotmob.com/players/1991136/modibo-fofana",
     "https://www.sofascore.com/football/player/modibo-fofana/2602250",
-    "https://fr.allafrica.com/stories/202602040626.html"
+    "https://fr.allafrica.com/stories/202602040626.html",
+    "https://www.transfermarkt.co.uk/modibo-fofana/profil/spieler/1510005",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "low",
-    "notes": "Very young (born 3 Nov 2007), on a loan spell at Royal Antwerp tied through June 2026 per Yahoo Sports/fotmob, with the club reportedly prepared to offer a 4-year permanent contract if the loan succeeds; parent club not identified in snippets, so estimated_fee_eur_m and market_value_eur_m left null. 2026/27 early minutes: 66 minutes played, 0 goals/assists, 7.25 average FotMob rating. Height, wages not found -> null. Royal Antwerp is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "Very young (born 3 Nov 2007), on a loan spell at Royal Antwerp tied through June 2026 per Yahoo Sports/fotmob, with the club reportedly prepared to offer a 4-year permanent contract if the loan succeeds; parent club not identified in snippets, so estimated_fee_eur_m and market_value_eur_m left null. 2026/27 early minutes: 66 minutes played, 0 goals/assists, 7.25 average FotMob rating. Height, wages not found -> null. Royal Antwerp is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm."
   }
 }

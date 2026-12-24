@@ -3,15 +3,19 @@
   "name": "Antoine Mendy",
   "age": 22,
   "date_of_birth": "2004-05-27",
-  "nationality": ["SEN"],
+  "nationality": [
+    "SEN"
+  ],
   "position": "RB",
-  "secondary_positions": ["CB"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CB"
+  ],
+  "preferred_foot": "right",
   "height_cm": 187,
   "current_club": "OGC Nice",
   "current_club_league": "Ligue 1",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 10.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Antoine_Mendy_(footballer)",
     "https://www.espn.com/soccer/player/_/id/319161/antoine-mendy",
     "https://fbref.com/en/players/3322e296/Antoine-Mendy",
-    "https://www.ogcnice.com/en/fiche/2209/antoine-mendy.html"
+    "https://www.ogcnice.com/en/fiche/2209/antoine-mendy.html",
+    "https://www.transfermarkt.co.uk/antoine-mendy/profil/spieler/891998",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "7 senior caps for Senegal (0 goals) as of search date, including a start in the AFCON final vs Morocco, and selection for the 2026 World Cup squad. 2025/26: 40 Nice apps across all competitions, 2 goals (his first professional goals, vs Montpellier in Coupe de France and vs Strasbourg in Ligue 1). Career total at Nice: 66 senior apps, 1 goal, plus 19 apps/2 goals for Nice's reserve team. Market value, wages, contract length and foot not found -> null. OGC Nice is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "7 senior caps for Senegal (0 goals) as of search date, including a start in the AFCON final vs Morocco, and selection for the 2026 World Cup squad. 2025/26: 40 Nice apps across all competitions, 2 goals (his first professional goals, vs Montpellier in Coupe de France and vs Strasbourg in Ligue 1). Career total at Nice: 66 senior apps, 1 goal, plus 19 apps/2 goals for Nice's reserve team. Market value, wages, contract length and foot not found -> null. OGC Nice is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-01)."
   }
 }

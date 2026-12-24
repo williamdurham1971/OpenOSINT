@@ -3,15 +3,17 @@
   "name": "Simon Becher",
   "age": 27,
   "date_of_birth": "1999-07-20",
-  "nationality": ["USA"],
+  "nationality": [
+    "USA"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 188,
   "current_club": "St. Louis City SC",
   "current_club_league": "MLS",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://www.fotmob.com/players/1370582",
     "https://www.stlcitysc.com/news/st-louis-city-fully-acquire-simon-becher",
-    "https://www.mlssoccer.com/news/st-louis-city-fully-acquire-simon-becher"
+    "https://www.mlssoccer.com/news/st-louis-city-fully-acquire-simon-becher",
+    "https://www.transfermarkt.co.uk/simon-becher/profil/spieler/846899",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, career path (AC Horsens loan -> permanent St. Louis signing -> extension), and 2026 season stats (26 apps, 8g/4a, 1751 min) from Fotmob/St. Louis City SC/MLSSoccer.com snippets. Market value and wages not found -> null. Was St. Louis's top scorer per the earlier season-preview search snippet."
+    "notes": "DOB, career path (AC Horsens loan -> permanent St. Louis signing -> extension), and 2026 season stats (26 apps, 8g/4a, 1751 min) from Fotmob/St. Louis City SC/MLSSoccer.com snippets. Market value and wages not found -> null. Was St. Louis's top scorer per the earlier season-preview search snippet. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

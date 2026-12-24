@@ -22,15 +22,17 @@
   "pre_transfer": {
     "season": "2022/23",
     "competition": "Primeira Liga",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 31,
+    "starts": 28,
+    "minutes": 2368,
+    "goals": 0,
+    "assists": 0,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 50.0,
+    "market_value_date": "2023-06-16"
   },
   "destination_context": {
     "coach": "Luis Enrique",
@@ -45,9 +47,9 @@
       "season": "2023/24",
       "league_apps": 25,
       "league_starts": 21,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_minutes": 1933,
+      "goals": 0,
+      "assists": 3
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -59,11 +61,13 @@
     "https://www.newsbytesapp.com/news/sports/decoding-most-expensive-transfers-of-the-2023-24-ligue-1-summer/story",
     "https://www.goal.com/en-au/lists/manuel-ugarte-man-utd-gbp51m-deadline-day-psg-midfielder-erik-ten-hag/blt0a9bf56df3a5d67c",
     "https://www.skysports.com/football/news/11095/13203986/man-utd-agree-and-163-50-7m-deal-to-sign-ugarte-from-psg",
-    "https://en.news.psg.fr/press-releases/first-team/manuel-ugarte-joins-manchester-united"
+    "https://en.news.psg.fr/press-releases/first-team/manuel-ugarte-joins-manchester-united",
+    "https://www.transfermarkt.co.uk/manuel-ugarte/profil/spieler/476701",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee 60 (release clause). Exit fee left null because structure differs across reports (50+10 EUR vs GBP 42.2+8.5). Pre-transfer Sporting stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 60 (release clause). Exit fee left null because structure differs across reports (50+10 EUR vs GBP 42.2+8.5). Pre-transfer Sporting stats not retrieved. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_minutes, season1.goals, season1.assists, pre_transfer.apps, pre_transfer.starts, pre_transfer.minutes, pre_transfer.goals, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

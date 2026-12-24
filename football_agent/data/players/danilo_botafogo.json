@@ -3,15 +3,19 @@
   "name": "Danilo",
   "age": 25,
   "date_of_birth": "2001-04-29",
-  "nationality": ["BRA"],
+  "nationality": [
+    "BRA"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 177,
   "current_club": "Botafogo",
   "current_club_league": "Brasileirão Série A",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 32.0,
   "estimated_fee_eur_m": 40,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +58,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["pt", "en"],
+    "languages": [
+      "pt",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -68,11 +75,13 @@
     "https://www.caughtoffside.com/2026/05/20/man-united-danilo-botafogo-transfer/",
     "https://www.caughtoffside.com/2026/05/28/man-united-make-offer-danilo-botafogo/",
     "https://sports.yahoo.com/articles/man-united-not-bid-botafogo-164000266.html",
-    "https://www.squawka.com/en/features/tactical-analysis-danilo-man-utd-casemiro-kobbie-mainoo/"
+    "https://www.squawka.com/en/features/tactical-analysis-danilo-man-utd-casemiro-kobbie-mainoo/",
+    "https://www.transfermarkt.co.uk/danilo/profil/spieler/808509",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Bio (DOB 29 April 2001, Brazilian, DM at Botafogo, Nottingham Forest 2023-2025 for ~GBP 21.5m return fee, contract to June 2029) confirmed via Wikipedia and multiple transfer-press outlets. Manchester United interest as a Casemiro replacement is well corroborated across Caughtoffside/Squawka/Yahoo, but sources genuinely conflict on whether a formal bid was made (one Caughtoffside headline says 'submit offer', a Yahoo/UOL-sourced piece says no bid was made) - this conflict is flagged explicitly rather than resolved. estimated_fee_eur_m (EUR 40m) reflects Botafogo's reported valuation/expectation, not a confirmed transfer fee. No 2025/26 statistical output found."
+    "notes": "Bio (DOB 29 April 2001, Brazilian, DM at Botafogo, Nottingham Forest 2023-2025 for ~GBP 21.5m return fee, contract to June 2029) confirmed via Wikipedia and multiple transfer-press outlets. Manchester United interest as a Casemiro replacement is well corroborated across Caughtoffside/Squawka/Yahoo, but sources genuinely conflict on whether a formal bid was made (one Caughtoffside headline says 'submit offer', a Yahoo/UOL-sourced piece says no bid was made) - this conflict is flagged explicitly rather than resolved. estimated_fee_eur_m (EUR 40m) reflects Botafogo's reported valuation/expectation, not a confirmed transfer fee. No 2025/26 statistical output found. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-26)."
   }
 }

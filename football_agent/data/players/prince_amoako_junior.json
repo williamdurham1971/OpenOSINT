@@ -3,15 +3,19 @@
   "name": "Prince Amoako Junior",
   "age": 19,
   "date_of_birth": "2007-02-19",
-  "nationality": ["GHA"],
+  "nationality": [
+    "GHA"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "FC Nordsjælland",
   "current_club_league": "Danish Superliga",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,13 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Right to Dream Academy (Ghana) graduate", "signed first professional contract with Nordsjaelland 25 Feb 2025", "scored and assisted on his league debut (opening day 2025/26 vs FC Fredericia)", "Ghana youth international, part of a wider pipeline of Ghanaian talent nurtured by the club", "10 goal contributions from midfield in 19 league apps 2025/26"],
+    "tags": [
+      "Right to Dream Academy (Ghana) graduate",
+      "signed first professional contract with Nordsjaelland 25 Feb 2025",
+      "scored and assisted on his league debut (opening day 2025/26 vs FC Fredericia)",
+      "Ghana youth international, part of a wider pipeline of Ghanaian talent nurtured by the club",
+      "10 goal contributions from midfield in 19 league apps 2025/26"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [
       "Publicly expressed excitement about his move to FC Nordsjaelland (GhanaSoccerNet, 2025)."
@@ -63,11 +75,13 @@
     "https://en.wikipedia.org/wiki/Prince_Amoako_Jr.",
     "https://www.modernghana.com/sports/1380742/fc-nordsjaelland-agree-deal-to-sign-ghanaian-teena.html",
     "https://ghanasoccernet.com/ghanaian-teenager-prince-amoako-junior-shares-excitement-over-fc-nordsjaelland-move",
-    "https://ghanasoccernet.com/prince-amoako-junior-reaches-double-figures-for-nordsjaelland-after-decisive-strike-against-copenhagen"
+    "https://ghanasoccernet.com/prince-amoako-junior-reaches-double-figures-for-nordsjaelland-after-decisive-strike-against-copenhagen",
+    "https://www.transfermarkt.co.uk/prince-amoako-junior/profil/spieler/1380311",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, Right to Dream background, signing date and debut-day goal-plus-assist from Wikipedia and GhanaSoccerNet reporting. 2025/26 tally (19 apps, 6 goals, 4 assists, 10 combined contributions) directly from a GhanaSoccerNet season-progress article. Market value, wage, contract length not found -> null."
+    "notes": "DOB, Right to Dream background, signing date and debut-day goal-plus-assist from Wikipedia and GhanaSoccerNet reporting. 2025/26 tally (19 apps, 6 goals, 4 assists, 10 combined contributions) directly from a GhanaSoccerNet season-progress article. Market value, wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-25)."
   }
 }

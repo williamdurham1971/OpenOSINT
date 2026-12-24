@@ -3,15 +3,19 @@
   "name": "Renato Steffen",
   "age": 34,
   "date_of_birth": "1991-11-03",
-  "nationality": ["SUI"],
+  "nationality": [
+    "SUI"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "left",
   "height_cm": 170,
   "current_club": "FC Lugano",
   "current_club_league": "Swiss Super League",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de"],
+    "languages": [
+      "de"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://www.sofascore.com/football/player/renato-steffen/243049",
     "https://www.soccerbase.com/players/player.sd?player_id=65483",
-    "https://www.whoscored.com/players/119172/show/renato-steffen"
+    "https://www.whoscored.com/players/119172/show/renato-steffen",
+    "https://www.transfermarkt.co.uk/renato-steffen/profil/spieler/194638",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, preferred foot, contract expiry (30 June 2028) and nationality from Sofascore/Soccerbase snippets via WebSearch. 2025/26 stats (29 apps, 8 goals, 3 assists) from a WebSearch-derived snippet; minutes not given -> null. Former Bundesliga (VfL Wolfsburg) career and Switzerland NT status are well-established public record, included as context though not re-verified with a fresh source in this session. Market value, fee and wage not found -> null. Age 34 is well above the pilot's 18-27 target band -- included only as a depth/experience profile, not a core transfer target; flagged as 'not for sale' given his long new contract."
+    "notes": "DOB, height, preferred foot, contract expiry (30 June 2028) and nationality from Sofascore/Soccerbase snippets via WebSearch. 2025/26 stats (29 apps, 8 goals, 3 assists) from a WebSearch-derived snippet; minutes not given -> null. Former Bundesliga (VfL Wolfsburg) career and Switzerland NT status are well-established public record, included as context though not re-verified with a fresh source in this session. Market value, fee and wage not found -> null. Age 34 is well above the pilot's 18-27 target band -- included only as a depth/experience profile, not a core transfer target; flagged as 'not for sale' given his long new contract. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-02)."
   }
 }

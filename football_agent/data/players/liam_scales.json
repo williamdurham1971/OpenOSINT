@@ -2,12 +2,16 @@
   "player_id": "liam_scales",
   "name": "Liam Scales",
   "age": 27,
-  "date_of_birth": null,
-  "nationality": ["IRL"],
+  "date_of_birth": "1998-08-08",
+  "nationality": [
+    "IRL"
+  ],
   "position": "CB",
-  "secondary_positions": ["LB"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LB"
+  ],
+  "preferred_foot": "left",
+  "height_cm": 187,
   "current_club": "Celtic FC",
   "current_club_league": "Scottish Premiership",
   "contract_until": 2028,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [
       "Publicly said he was 'thrilled' to sign a new four-year contract with Celtic in 2024 (Irish Daily Star, Bray People, May 2024)."
@@ -68,11 +74,13 @@
     "https://www.pressreader.com/ireland/irish-daily-star/20240504/283119959001353",
     "https://www.pressreader.com/ireland/bray-people/20240508/282273850451867",
     "https://www.footballtransfers.com/en/teams/gb-sct/celtic",
-    "https://africa.espn.com/football/player/_/id/288959/liam-scales"
+    "https://africa.espn.com/football/player/_/id/288959/liam-scales",
+    "https://www.transfermarkt.co.uk/liam-scales/profil/spieler/439497",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract extension (four years, signed 2024, through May 2028) and his public 'thrilled to stay' quote confirmed via two Irish press-syndicated articles (Irish Daily Star / Bray People, May 2024). 2025/26 stats (23 apps incl. 20 starts, 2468 min, 3 assists, avg rating 7.39) from a fotmob-derived snippet. Market value estimates varied (EUR 2.9m vs EUR 5.1m across sources) - higher figure entered, discrepancy noted. Exact date of birth not found in snippets -> null; age (27) taken from ESPN listing."
+    "notes": "Contract extension (four years, signed 2024, through May 2028) and his public 'thrilled to stay' quote confirmed via two Irish press-syndicated articles (Irish Daily Star / Bray People, May 2024). 2025/26 stats (23 apps incl. 20 starts, 2468 min, 3 assists, avg rating 7.39) from a fotmob-derived snippet. Market value estimates varied (EUR 2.9m vs EUR 5.1m across sources) - higher figure entered, discrepancy noted. Exact date of birth not found in snippets -> null; age (27) taken from ESPN listing. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, height_cm."
   }
 }

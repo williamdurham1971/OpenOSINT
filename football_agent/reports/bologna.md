@@ -84,10 +84,8 @@ Budget: €12m · wage ceiling €n/am net
   - Liam Scales → Bologna at CB: strong match (79.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
 - **Jack Milne** — 79.1/100 (strong match, confidence medium)
   - Jack Milne → Bologna at CB: strong match (79.1/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
-- **Jayden Oosterwolde** — 74.9/100 (good match, confidence high)
-  - Jayden Oosterwolde → Bologna at CB: good match (74.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (20).
-  - ⚠ Documented discipline record (see mental_profile.notes).
-  - ⚠ Current club publicly not selling.
+- **Sean Zawadzki** — 78.2/100 (strong match, confidence medium)
+  - Sean Zawadzki → Bologna at CB: strong match (78.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: mobile No.9, 21-26, permanent  
@@ -96,10 +94,11 @@ Budget: €20m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 76.5/100 (good match, confidence medium)
   - Andrej Ilić → Bologna at ST: good match (76.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Gift Orban** — 74.1/100 (good match, confidence medium)
-  - Gift Orban → Bologna at ST: good match (74.1/100). Driven by positional need and financial feasibility; weakest area is statistical fit (50).
-- **Zsombor Gruber** — 73.9/100 (good match, confidence medium)
-  - Zsombor Gruber → Bologna at ST: good match (73.9/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
+- **Sebastiano Esposito** — 76.5/100 (good match, confidence medium)
+  - Sebastiano Esposito → Bologna at ST: good match (76.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+  - ⚠ Current club publicly not selling.
+- **Yanis Begraoui** — 76.2/100 (good match, confidence medium)
+  - Yanis Begraoui → Bologna at ST: good match (76.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: successor to Skorupski, 22-28  

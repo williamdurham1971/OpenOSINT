@@ -3,7 +3,9 @@
   "name": "Paris Brunner",
   "age": 20,
   "date_of_birth": "2006-02-15",
-  "nationality": ["GER"],
+  "nationality": [
+    "GER"
+  ],
   "position": "ST",
   "secondary_positions": [],
   "preferred_foot": "right",
@@ -11,7 +13,7 @@
   "current_club": "AS Monaco",
   "current_club_league": "Ligue 1",
   "contract_until": 2028,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 1.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["de", "fr"],
+    "languages": [
+      "de",
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +71,13 @@
     "https://www.beinsports.com/en-us/soccer/ligue-1/articles/who-is-paris-brunner-meet-monaco-s-next-big-hope-2026-09-14",
     "https://www.asmonaco.com/en/joueurs/paris-brunner",
     "https://www.fotmob.com/en-GB/players/1412956/paris-brunner",
-    "https://www.soccerbase.com/players/player.sd?player_id=180431"
+    "https://www.soccerbase.com/players/player.sd?player_id=180431",
+    "https://www.transfermarkt.co.uk/paris-brunner/profil/spieler/918414",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "high",
-    "notes": "20-year-old German striker for AS Monaco, on a contract to June 2028; had made 4 goals in Monaco's first 4 Ligue 1 matches of 2026/27 as of mid-Sept 2026 per beIN Sports/Fotmob-derived data, after a productive loan at Cercle Brugge (6 goals in 28 apps). Market value and wages not publicly available -> null. Squarely in the pilot's 18-27 target age band and playing for a club outside the 36 UCL 2026/27 pilot clubs."
+    "notes": "20-year-old German striker for AS Monaco, on a contract to June 2028; had made 4 goals in Monaco's first 4 Ligue 1 matches of 2026/27 as of mid-Sept 2026 per beIN Sports/Fotmob-derived data, after a productive loan at Cercle Brugge (6 goals in 28 apps). Market value and wages not publicly available -> null. Squarely in the pilot's 18-27 target age band and playing for a club outside the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m (value dated 2026-06-01)."
   }
 }

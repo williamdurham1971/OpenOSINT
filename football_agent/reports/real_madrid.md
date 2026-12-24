@@ -72,41 +72,40 @@ Profile: press-resistant No.6/No.8 with 88%+ passing, 23-28, La Liga/UCL-ready
 Why: Tchouameni the only anchor; Mourinho's 4-2-3-1 needs two disciplined pivots; Ceballos 30  
 Budget: €80m · wage ceiling €10m net
 
+- **Lucien Agoumé** — 85.6/100 (strong match, confidence medium)
+  - Lucien Agoumé → Real Madrid at DM: strong match (85.6/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Oumar Solet** — 85.0/100 (strong match, confidence medium)
+  - Oumar Solet → Real Madrid at DM: strong match (85.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
 - **Adrián Bernabé** — 84.1/100 (strong match, confidence medium)
   - Adrián Bernabé → Real Madrid at DM: strong match (84.1/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Nicolai Remberg** — 83.4/100 (strong match, confidence medium)
-  - Nicolai Remberg → Real Madrid at DM: strong match (83.4/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Victor Froholdt** — 83.4/100 (strong match, confidence medium)
-  - Victor Froholdt → Real Madrid at DM: strong match (83.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (70).
-  - ⚠ Current club publicly not selling.
 
 ### GK — medium priority
 Profile: long-term No.1 under 27  
 Why: Courtois 34; Lunin has sought more minutes  
 Budget: €40m · wage ceiling €6m net
 
-- **Noah Atubolu** — 78.3/100 (strong match, confidence medium)
-  - Noah Atubolu → Real Madrid at GK: strong match (78.3/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Noah Atubolu** — 79.1/100 (strong match, confidence medium)
+  - Noah Atubolu → Real Madrid at GK: strong match (79.1/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **El Mehdi Al Harrar** — 74.6/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Real Madrid at GK: good match (74.6/100). Driven by financial feasibility and statistical fit; weakest area is mentality & chemistry (55).
-- **Yehvann Diouf** — 70.0/100 (good match, confidence medium)
-  - Yehvann Diouf → Real Madrid at GK: good match (70.0/100). Driven by statistical fit and positional need; weakest area is financial feasibility (50).
+- **Yehvann Diouf** — 77.0/100 (good match, confidence medium)
+  - Yehvann Diouf → Real Madrid at GK: good match (77.0/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (50).
   - ⚠ Current club publicly not selling.
+- **Álex Remiro** — 76.5/100 (good match, confidence medium)
+  - Álex Remiro → Real Madrid at GK: good match (76.5/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 
 ### CB — medium priority
 Profile: right-footed aerial CB 23-27  
 Why: Rudiger 33 and Alaba 34 at the end of contracts; Militao injury history  
 Budget: €60m · wage ceiling €8m net
 
-- **Fikayo Tomori** — 80.7/100 (strong match, confidence medium)
-  - Fikayo Tomori → Real Madrid at CB: strong match (80.7/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Oumar Solet** — 83.0/100 (strong match, confidence medium)
+  - Oumar Solet → Real Madrid at CB: strong match (83.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (60).
   - ⚠ Would block a young starter (Dean Huijsen, 21) — check pathway politics.
-- **Jack Milne** — 80.4/100 (strong match, confidence medium)
-  - Jack Milne → Real Madrid at CB: strong match (80.4/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
+- **Trevoh Chalobah** — 82.7/100 (strong match, confidence medium)
+  - Trevoh Chalobah → Real Madrid at CB: strong match (82.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Dean Huijsen, 21) — check pathway politics.
-- **Maxime Estève** — 80.4/100 (strong match, confidence medium)
-  - Maxime Estève → Real Madrid at CB: strong match (80.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **César Tárrega** — 82.5/100 (strong match, confidence medium)
+  - César Tárrega → Real Madrid at CB: strong match (82.5/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
   - ⚠ Would block a young starter (Dean Huijsen, 21) — check pathway politics.
 
@@ -115,13 +114,12 @@ Profile: young RB to succeed Carvajal
 Why: Carvajal 34 after serious knee injury; Valverde used as cover  
 Budget: €30m · wage ceiling €5m net
 
-- **Fikayo Tomori** — 72.3/100 (good match, confidence medium)
-  - Fikayo Tomori → Real Madrid at RB: good match (72.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-- **Chris Richards** — 69.2/100 (good match, confidence medium)
-  - Chris Richards → Real Madrid at RB: good match (69.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-  - ⚠ Current club publicly not selling.
-- **Kevin Amaro** — 67.8/100 (good match, confidence medium)
-  - Kevin Amaro → Real Madrid at RB: good match (67.8/100). Driven by statistical fit and tactical / system fit; weakest area is positional need (30).
+- **Arnau Martínez** — 75.3/100 (good match, confidence medium)
+  - Arnau Martínez → Real Madrid at RB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Kevin Amaro** — 75.3/100 (good match, confidence medium)
+  - Kevin Amaro → Real Madrid at RB: good match (75.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
+- **Mattia Zanotti** — 73.2/100 (good match, confidence medium)
+  - Mattia Zanotti → Real Madrid at RB: good match (73.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ## Sources
 

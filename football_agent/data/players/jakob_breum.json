@@ -3,14 +3,19 @@
   "name": "Jakob Breum",
   "age": 22,
   "date_of_birth": "2003-11-17",
-  "nationality": ["DEN"],
+  "nationality": [
+    "DEN"
+  ],
   "position": "CM",
-  "secondary_positions": ["LM", "RM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LM",
+    "RM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "Go Ahead Eagles",
   "current_club_league": "Eredivisie",
-  "contract_until": null,
+  "contract_until": 2030,
   "market_value_eur_m": 4.5,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
@@ -19,11 +24,11 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Eredivisie",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "apps": 28,
+    "starts": 24,
+    "minutes": 2041,
+    "goals": 6,
+    "assists": 6,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -52,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["da"],
+    "languages": [
+      "da"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +71,13 @@
   "sources": [
     "https://footballanalytics.ai/data/young-players/eredivisie/cam/2025-26",
     "https://www.soccerbase.com/players/player.sd?player_id=129931",
-    "https://www.espn.com/soccer/player/_/id/303769/jakob-breum"
+    "https://www.espn.com/soccer/player/_/id/303769/jakob-breum",
+    "https://www.transfermarkt.co.uk/jakob-breum/profil/spieler/657957",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "22-year-old Danish midfielder for Go Ahead Eagles, flagged by a football-analytics valuation model (footballanalytics.ai) as a high-value young attacking-midfield prospect (EUR 4.5m) in the 2025/26 Eredivisie. Detailed goals/assists/apps for 2025/26 were not found in indexed sources -> null; confidence kept low pending fuller verification beyond the analytics-model source. Included to deepen coverage of an Eredivisie club (Go Ahead Eagles) with limited entries."
+    "notes": "22-year-old Danish midfielder for Go Ahead Eagles, flagged by a football-analytics valuation model (footballanalytics.ai) as a high-value young attacking-midfield prospect (EUR 4.5m) in the 2025/26 Eredivisie. Detailed goals/assists/apps for 2025/26 were not found in indexed sources -> null; confidence kept low pending fuller verification beyond the analytics-model source. Included to deepen coverage of an Eredivisie club (Go Ahead Eagles) with limited entries. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Eredivisie totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, height_cm, contract_until."
   }
 }

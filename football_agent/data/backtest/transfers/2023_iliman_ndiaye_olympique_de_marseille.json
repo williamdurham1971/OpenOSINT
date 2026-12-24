@@ -33,7 +33,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 18.0,
+    "market_value_date": "2023-06-01"
   },
   "destination_context": {
     "coach": null,
@@ -46,11 +48,11 @@
   "outcome": {
     "season1": {
       "season": "2023/24",
-      "league_apps": null,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_apps": 30,
+      "league_starts": 19,
+      "league_minutes": 1625,
+      "goals": 3,
+      "assists": 5
     },
     "loaned_out_within_12m": false,
     "left_within_24m": true,
@@ -62,11 +64,13 @@
     "https://thescore.com/fran/news/2684961",
     "https://ca.soccerway.com/player/ndiaye-iliman/Im0c6Oy7/transfers",
     "https://www.skysports.com/football/news/11095/13159919/everton-complete-ndiaye-signing-from-marseille",
-    "https://yorkshirepost.co.uk/sport/football/sheffield-united/former-sheffield-united-international-striker-set-for-premier-league-move-after-difficult-time-at-marseille-4678844"
+    "https://yorkshirepost.co.uk/sport/football/sheffield-united/former-sheffield-united-international-striker-set-for-premier-league-move-after-difficult-time-at-marseille-4678844",
+    "https://www.transfermarkt.co.uk/iliman-ndiaye/profil/spieler/623570",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Fee 17 (AFP/Soccerway; Sky said GBP 20m). Exit fee 18 per Soccerway; others GBP 15-17m / EUR 20m; Everton: undisclosed. Season-1 Ligue-1-only split not found -> null. Pre = 14 Championship goals 2022/23 (apps not retrieved). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee 17 (AFP/Soccerway; Sky said GBP 20m). Exit fee 18 per Soccerway; others GBP 15-17m / EUR 20m; Everton: undisclosed. Season-1 Ligue-1-only split not found -> null. Pre = 14 Championship goals 2022/23 (apps not retrieved). DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_apps, season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

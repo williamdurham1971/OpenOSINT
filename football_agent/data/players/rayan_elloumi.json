@@ -3,15 +3,21 @@
   "name": "Rayan Elloumi",
   "age": 18,
   "date_of_birth": "2007-09-17",
-  "nationality": ["TUN", "CAN"],
+  "nationality": [
+    "TUN",
+    "CAN"
+  ],
   "position": "ST",
-  "secondary_positions": ["LW", "RW"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "LW",
+    "RW"
+  ],
+  "preferred_foot": "right",
   "height_cm": 183,
   "current_club": "Vancouver Whitecaps FC",
   "current_club_league": "MLS",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 0.8,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -54,7 +60,11 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en", "fr", "ar"],
+    "languages": [
+      "en",
+      "fr",
+      "ar"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -67,11 +77,13 @@
     "https://en.wikipedia.org/wiki/Rayan_Elloumi",
     "https://www.whitecapsfc.com/news/vwfc-sign-bmo-academy-product-rayan-elloumi",
     "https://www.espn.com/soccer/player/_/id/405591/rayan-elloumi",
-    "https://www.fotmob.com/players/1685596/rayan-elloumi"
+    "https://www.fotmob.com/players/1685596/rayan-elloumi",
+    "https://www.transfermarkt.co.uk/rayan-elloumi/profil/spieler/1273985",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age/DOB and 2025-26 MLS first-team stats (8 apps, 2 goals) from Wikipedia/ESPN/Fotmob snippets; minutes, assists, contract details, market value not found via WebSearch and set to null. Growing interest from Juventus and PSV Eindhoven is reported by aggregator/transfer-rumor sites via WebSearch snippet but no primary-source article was directly retrieved (egress to transfermarkt/other sites blocked); treated as a plausible but lower-confidence signal and NOT hard-coded into off_pitch fields without a clearer source, hence preferred_clubs left empty. Height from Wikipedia (1.83m)."
+    "notes": "Age/DOB and 2025-26 MLS first-team stats (8 apps, 2 goals) from Wikipedia/ESPN/Fotmob snippets; minutes, assists, contract details, market value not found via WebSearch and set to null. Growing interest from Juventus and PSV Eindhoven is reported by aggregator/transfer-rumor sites via WebSearch snippet but no primary-source article was directly retrieved (egress to transfermarkt/other sites blocked); treated as a plausible but lower-confidence signal and NOT hard-coded into off_pitch fields without a clearer source, hence preferred_clubs left empty. Height from Wikipedia (1.83m). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

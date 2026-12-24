@@ -3,15 +3,17 @@
   "name": "Lautaro Giaccone",
   "age": 25,
   "date_of_birth": "2001-02-01",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "RW",
   "secondary_positions": [],
   "preferred_foot": null,
-  "height_cm": null,
+  "height_cm": 172,
   "current_club": "Argentinos Juniors",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2029,
+  "market_value_eur_m": 1.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://www.365scores.com/en-us/football/player/lautaro-giaccone-87128",
     "https://www.soloascenso.com.ar/perfil/lautaro-giaccone/19364",
     "https://rosariocentral.com/noticia/adios-campeon/",
-    "https://www.columbuscrew.com/news/columbus-crew-acquire-midfielder-lautaro-giaccone-on-loan-from-argentinos-juniors"
+    "https://www.columbuscrew.com/news/columbus-crew-acquire-midfielder-lautaro-giaccone-on-loan-from-argentinos-juniors",
+    "https://www.transfermarkt.co.uk/lautaro-giaccone/profil/spieler/851803",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Real, currently active player -- confirmed via 365Scores, SoloAscenso.com.ar, Rosario Central's own site (a farewell/tribute piece referencing his departure) and a Columbus Crew MLS club release confirming a loan move FROM Argentinos Juniors (corroborating his Argentinos Juniors ownership). Born 1 Feb 2001. Career: Rosario Central academy -> 92 apps/8 goals, part of the 2023 Copa de la Liga Profesional title squad -> transferred to Argentinos Juniors (50% of economic rights purchased) -> 29 apps/1 goal/1 assist in 2025/26. Note: a Columbus Crew MLS release referencing a loan of Giaccone from Argentinos Juniors suggests a possible temporary move to MLS not fully resolved in these snippets -- current_club entered as Argentinos Juniors per the majority of profile sources (365Scores, SoloAscenso), but this should be re-verified before treating him as guaranteed to be playing in Argentina in September 2026. Height, preferred foot, contract and market value not found in snippets -> null."
+    "notes": "Real, currently active player -- confirmed via 365Scores, SoloAscenso.com.ar, Rosario Central's own site (a farewell/tribute piece referencing his departure) and a Columbus Crew MLS club release confirming a loan move FROM Argentinos Juniors (corroborating his Argentinos Juniors ownership). Born 1 Feb 2001. Career: Rosario Central academy -> 92 apps/8 goals, part of the 2023 Copa de la Liga Profesional title squad -> transferred to Argentinos Juniors (50% of economic rights purchased) -> 29 apps/1 goal/1 assist in 2025/26. Note: a Columbus Crew MLS release referencing a loan of Giaccone from Argentinos Juniors suggests a possible temporary move to MLS not fully resolved in these snippets -- current_club entered as Argentinos Juniors per the majority of profile sources (365Scores, SoloAscenso), but this should be re-verified before treating him as guaranteed to be playing in Argentina in September 2026. Height, preferred foot, contract and market value not found in snippets -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-05-22)."
   }
 }

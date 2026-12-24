@@ -23,14 +23,16 @@
     "season": "2022/23",
     "competition": "Ligue 1",
     "apps": 38,
-    "starts": null,
-    "minutes": null,
+    "starts": 29,
+    "minutes": 2532,
     "goals": 21,
-    "assists": null,
+    "assists": 4,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2023-06-27"
   },
   "destination_context": {
     "coach": null,
@@ -44,8 +46,8 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 34,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 33,
+      "league_minutes": 2716,
       "goals": 24,
       "assists": 7
     },
@@ -59,11 +61,13 @@
     "https://bulinews.com/news/18064/leipzig-finally-confirm-openda-signing",
     "https://www.sport1.de/news/fussball/bundesliga/2023/07/ist-leipzigs-rekordtransfer-wirklich-sein-geld-wert",
     "https://www.bundesliga.com/en/bundesliga/news/lois-openda-analysis-superb-rb-leipzig-debut-season-belgium-striker-26931",
-    "https://www.freemalaysiatoday.com/category/sports/2023/07/14/leipzig-sign-openda-from-lens-for-club-record-fee"
+    "https://www.freemalaysiatoday.com/category/sports/2023/07/14/leipzig-sign-openda-from-lens-for-club-record-fee",
+    "https://www.transfermarkt.co.uk/lois-openda/profil/spieler/368887",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee undisclosed; reports conflict (Kicker 36 base, A Bola 38+bonus, Bild ~43+6) -> null. Pre 38 league apps/21 goals (AP). left_within_24m=false assumed from later Leipzig seasons - not re-verified in this pass. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed)."
+    "notes": "Fee undisclosed; reports conflict (Kicker 36 base, A Bola 38+bonus, Bild ~43+6) -> null. Pre 38 league apps/21 goals (AP). left_within_24m=false assumed from later Leipzig seasons - not re-verified in this pass. DOB/age, contract length, wage, injury days, caps, formation and style tags not researched in this pass -> null (not guessed). TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club+season): filled season1.league_starts, season1.league_minutes, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

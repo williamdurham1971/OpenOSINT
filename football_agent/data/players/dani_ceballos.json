@@ -16,7 +16,7 @@
   "current_club": "Real Betis",
   "current_club_league": "La Liga",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -26,7 +26,7 @@
     "competition": "La Liga",
     "apps": 16,
     "starts": 4,
-    "minutes": null,
+    "minutes": 482,
     "goals": 0,
     "assists": 0,
     "xg": null,
@@ -85,11 +85,13 @@
     "https://www.goal.com/en-us/lists/real-madrid-agree-terminate-midfielder-contract-ajax-transfer-la-liga/blt490f3b87e67a0098",
     "https://technosports.co.in/dani-ceballos-signs-real-betis-until-june-2029/",
     "https://footystats.org/players/spain/dani-ceballos",
-    "https://www.uefa.com/uefachampionsleague/clubs/players/250086709--dani-ceballos/statistics/"
+    "https://www.uefa.com/uefachampionsleague/clubs/players/250086709--dani-ceballos/statistics/",
+    "https://www.transfermarkt.co.uk/dani-ceballos/profil/spieler/319745",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "high",
-    "notes": "CLUB AFTER SUMMER 2026: Real Betis - contract terminated by mutual consent at Real Madrid on 26 Jun 2026 (official, Managing Madrid), signed for Betis on a free until Jun 2029 with an option for a fourth year, announced 1 Sep 2026 (Technosports/Goal). Betis official release not seen but multiple outlets concur. market_value_eur_m null: no Transfermarkt figure was captured in snippets. 2025/26 at Real Madrid: 16 La Liga apps, 4 starts, 0G 0A, 1 yellow (FootyStats/Goal); 23 apps across all competitions. estimated_fee_eur_m 8 = researcher estimate of Betis' likely asking price for a just-signed 30-year-old; realistically not available in Jan 2027."
+    "notes": "CLUB AFTER SUMMER 2026: Real Betis - contract terminated by mutual consent at Real Madrid on 26 Jun 2026 (official, Managing Madrid), signed for Betis on a free until Jun 2029 with an option for a fourth year, announced 1 Sep 2026 (Technosports/Goal). Betis official release not seen but multiple outlets concur. market_value_eur_m null: no Transfermarkt figure was captured in snippets. 2025/26 at Real Madrid: 16 La Liga apps, 4 starts, 0G 0A, 1 yellow (FootyStats/Goal); 23 apps across all competitions. estimated_fee_eur_m 8 = researcher estimate of Betis' likely asking price for a just-signed 30-year-old; realistically not available in Jan 2027. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set minutes. Filled market_value_eur_m (value dated 2026-06-05)."
   }
 }

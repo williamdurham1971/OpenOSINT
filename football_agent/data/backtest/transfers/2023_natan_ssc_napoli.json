@@ -32,7 +32,9 @@
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 5.5,
+    "market_value_date": "2023-04-07"
   },
   "destination_context": {
     "coach": "Rudi Garcia",
@@ -46,10 +48,10 @@
     "season1": {
       "season": "2023/24",
       "league_apps": 14,
-      "league_starts": null,
-      "league_minutes": null,
-      "goals": null,
-      "assists": null
+      "league_starts": 11,
+      "league_minutes": 955,
+      "goals": 0,
+      "assists": 0
     },
     "loaned_out_within_12m": true,
     "left_within_24m": true,
@@ -61,11 +63,13 @@
     "https://en.wikipedia.org/wiki/Natan_(footballer,_born_2001)",
     "https://ca.soccerway.com/player/natan/dpUJtnsM/transfers",
     "https://en.realbetisbalompie.es/news/first_team/real-betis-and-ssc-napoli-agree-on-natan-s-loan-30416",
-    "https://en.realbetisbalompie.es/news/first_team/real-betis-exercises-buy-option-for-natan-31462"
+    "https://en.realbetisbalompie.es/news/first_team/real-betis-exercises-buy-option-for-natan-31462",
+    "https://www.transfermarkt.co.uk/natan/profil/spieler/735568",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Fee EUR 10m (Soccerway). Season-1 apps from Wikipedia only; goals null. Exit fee EUR 9m per Soccerway (permanent July 2025, ~23 months after arrival). Kim replacement is contextual. Pre-transfer null."
+    "notes": "Fee EUR 10m (Soccerway). Season-1 apps from Wikipedia only; goals null. Exit fee EUR 9m per Soccerway (permanent July 2025, ~23 months after arrival). Kim replacement is contextual. Pre-transfer null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, season1.goals, season1.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

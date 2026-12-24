@@ -3,15 +3,19 @@
   "name": "Aleksandar Katai",
   "age": 35,
   "date_of_birth": "1991-02-06",
-  "nationality": ["SRB"],
+  "nationality": [
+    "SRB"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "Red Star Belgrade",
   "current_club_league": "Serbian SuperLiga",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.7,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sr", "en"],
+    "languages": [
+      "sr",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Aleksandar_Katai",
     "https://www.playmakerstats.com/player/aleksandar-katai/140765",
-    "https://fbref.com/en/players/d5127c3f/Aleksandar-Katai"
+    "https://fbref.com/en/players/d5127c3f/Aleksandar-Katai",
+    "https://www.transfermarkt.co.uk/aleksandar-katai/profil/spieler/139915",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "35-year-old Serbian winger for Red Star Belgrade, 18 goals/3 assists in the 2025/26 Serbian SuperLiga (Aleksandar Katai's 2025/26 season line per Fotmob-derived aggregator). Well above the pilot's 18-27 target age band but included for a strong, well-documented current story deepening the Serbian SuperLiga (not one of the 36 UCL 2026/27 pilot clubs). Apps/starts/minutes, market value, contract and wages not publicly available -> null."
+    "notes": "35-year-old Serbian winger for Red Star Belgrade, 18 goals/3 assists in the 2025/26 Serbian SuperLiga (Aleksandar Katai's 2025/26 season line per Fotmob-derived aggregator). Well above the pilot's 18-27 target age band but included for a strong, well-documented current story deepening the Serbian SuperLiga (not one of the 36 UCL 2026/27 pilot clubs). Apps/starts/minutes, market value, contract and wages not publicly available -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-05)."
   }
 }

@@ -11,11 +11,11 @@
     "LM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 178,
   "current_club": "Brighton & Hove Albion",
   "current_club_league": "Premier League",
   "contract_until": 2027,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 22.0,
   "estimated_fee_eur_m": 30,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -24,8 +24,8 @@
   "stats_2025_26": {
     "competition": "Premier League",
     "apps": 25,
-    "starts": null,
-    "minutes": null,
+    "starts": 19,
+    "minutes": 1722,
     "goals": 3,
     "assists": 1,
     "xg": null,
@@ -72,11 +72,13 @@
     "https://www.capology.com/player/kaoru-mitoma-35570/",
     "https://www.premierleague.com/en/players/451340/kaoru-mitoma/overview",
     "https://fbref.com/en/players/74618572/Kaoru-Mitoma",
-    "https://us.soccerway.com/players/kaoru-mitoma/507525/"
+    "https://us.soccerway.com/players/kaoru-mitoma/507525/",
+    "https://www.transfermarkt.co.uk/kaoru-mitoma/profil/spieler/504849",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2027 (Capology, signed Oct 2023). 2025/26 PL: 25 apps, 3 goals, 1 assist (snippet; minutes not given). Transfermarkt value not seen -> null. Age 29 with one year left; estimated_fee researcher's estimate. Contract renewal talks not found in search."
+    "notes": "Contract to 30 Jun 2027 (Capology, signed Oct 2023). 2025/26 PL: 25 apps, 3 goals, 1 assist (snippet; minutes not given). Transfermarkt value not seen -> null. Age 29 with one year left; estimated_fee researcher's estimate. Contract renewal talks not found in search. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Premier League totals summed from per-match rows set starts, minutes. Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }

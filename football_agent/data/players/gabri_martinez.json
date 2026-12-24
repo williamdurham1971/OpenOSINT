@@ -2,7 +2,7 @@
   "player_id": "gabri_martinez",
   "name": "Gabri Martínez",
   "age": 23,
-  "date_of_birth": null,
+  "date_of_birth": "2003-01-22",
   "nationality": [
     "ESP"
   ],
@@ -10,12 +10,12 @@
   "secondary_positions": [
     "RW"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 185,
   "current_club": "SC Braga",
   "current_club_league": "Liga Portugal",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 7.0,
   "estimated_fee_eur_m": 6,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -23,8 +23,8 @@
   "availability": "open to move",
   "stats_2025_26": {
     "competition": "Liga Portugal",
-    "apps": null,
-    "starts": null,
+    "apps": 28,
+    "starts": 14,
     "minutes": 1321,
     "goals": 1,
     "assists": 2,
@@ -73,11 +73,13 @@
   "sources": [
     "https://www.fotmob.com/en-GB/players/1287941/gabri-martinez",
     "https://www.footballtransfers.com/en/players/gabri-martinez/transfer-history",
-    "https://www.gironafc.cat/en/news/gabri-martinez-transferred-to-sc-braga"
+    "https://www.gironafc.cat/en/news/gabri-martinez-transferred-to-sc-braga",
+    "https://www.transfermarkt.co.uk/gabri-martinez/profil/spieler/906948",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "low",
-    "notes": "Contract to 30 Jun 2029. 2025/26 Liga Portugal: 1 goal, 2 assists in 1,321 min; 4 Europa League goals (FotMob snippet). FootballTransfers 'xTV' estimated value EUR 3.5m is not Transfermarkt -> market_value null. Not re-verified at Braga after the summer-2026 window -> low confidence. Availability inferred, not sourced."
+    "notes": "Contract to 30 Jun 2029. 2025/26 Liga Portugal: 1 goal, 2 assists in 1,321 min; 4 Europa League goals (FotMob snippet). FootballTransfers 'xTV' estimated value EUR 3.5m is not Transfermarkt -> market_value null. Not re-verified at Braga after the summer-2026 window -> low confidence. Availability inferred, not sourced. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): 2025/26 Liga Portugal totals summed from per-match rows set apps, starts. Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-28)."
   }
 }

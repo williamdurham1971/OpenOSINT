@@ -25,8 +25,8 @@
   "stats_2025_26": {
     "competition": "Bundesliga",
     "apps": 29,
-    "starts": null,
-    "minutes": null,
+    "starts": 29,
+    "minutes": 2524,
     "goals": 8,
     "assists": 8,
     "xg": null,
@@ -83,11 +83,13 @@
     "https://bulinews.com/leverkusen-grimaldo-the-subject-interest-juventus",
     "https://onefootball.com/en/news/barcelona-plot-transfer-of-leverkusen-star-alejandro-grimaldo-41039579",
     "https://www.football-espana.net/2026/06/29/grimaldo-atletico-madrid-transfer-fee",
-    "https://www.france24.com/en/live-news/20260630-grimaldo-realises-goal-of-atletico-madrid-move-from-leverkusen"
+    "https://www.france24.com/en/live-news/20260630-grimaldo-realises-goal-of-atletico-madrid-move-from-leverkusen",
+    "https://www.transfermarkt.co.uk/alejandro-grimaldo/profil/spieler/193082",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-02",
   "data_quality": {
     "confidence": "medium",
-    "notes": "CORRECTED 2026-09-03 from the Atlético dossier research: joined Atlético de Madrid from Leverkusen for ~€20m (Football España 29 Jun 2026, France24 30 Jun 2026), contract to 2030, shirt 22. Just signed, so not a realistic January/summer-2027 target; kept in the pool for completeness. | Earlier note: Leverkusen retained as post-window club: summer 2026 links to Juventus, Barcelona, Bayern, Milan and Chelsea were found but NO completed transfer; not explicitly re-verified after 1 Sep 2026. Contract to 2027 (joined free 2023). market_value_eur_m = Transfermarkt EUR 24.0m (2026). 2025/26 Bundesliga stats vary by aggregator: 8 goals / 7 assists in 24-25 apps (SportBusy) vs 8 goals / 8 assists in 29 apps (Bundesliga.com snippet); the higher, later-looking figure is recorded. All-competitions total reported as 14 goals / 12 assists. Minutes/starts null. estimated_fee_eur_m 15 reflects the repeatedly reported ~EUR 15m price for a 30-year-old in his final contract year."
+    "notes": "CORRECTED 2026-09-03 from the Atlético dossier research: joined Atlético de Madrid from Leverkusen for ~€20m (Football España 29 Jun 2026, France24 30 Jun 2026), contract to 2030, shirt 22. Just signed, so not a realistic January/summer-2027 target; kept in the pool for completeness. | Earlier note: Leverkusen retained as post-window club: summer 2026 links to Juventus, Barcelona, Bayern, Milan and Chelsea were found but NO completed transfer; not explicitly re-verified after 1 Sep 2026. Contract to 2027 (joined free 2023). market_value_eur_m = Transfermarkt EUR 24.0m (2026). 2025/26 Bundesliga stats vary by aggregator: 8 goals / 7 assists in 24-25 apps (SportBusy) vs 8 goals / 8 assists in 29 apps (Bundesliga.com snippet); the higher, later-looking figure is recorded. All-competitions total reported as 14 goals / 12 assists. Minutes/starts null. estimated_fee_eur_m 15 reflects the repeatedly reported ~EUR 15m price for a 30-year-old in his final contract year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Bundesliga totals summed from per-match rows set starts, minutes."
   }
 }

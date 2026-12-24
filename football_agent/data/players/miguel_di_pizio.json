@@ -3,15 +3,19 @@
   "name": "Miguel Di Pizio",
   "age": 20,
   "date_of_birth": "2006-01-04",
-  "nationality": ["AUS"],
+  "nationality": [
+    "AUS"
+  ],
   "position": "AM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "left",
   "height_cm": 171,
   "current_club": "Central Coast Mariners",
   "current_club_league": "A-League Men",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2028,
+  "market_value_eur_m": 0.45,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["academy graduate (signed scholarship contract 2023)", "led Central Coast Mariners in assists 2025/26 (4)", "Australia U17/U20 international", "won A-League Men titles 2022/23 and 2023/24, AFC Champions League Two 2023/24 with the club"],
+    "tags": [
+      "academy graduate (signed scholarship contract 2023)",
+      "led Central Coast Mariners in assists 2025/26 (4)",
+      "Australia U17/U20 international",
+      "won A-League Men titles 2022/23 and 2023/24, AFC Champions League Two 2023/24 with the club"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": "From Sydney, Australia; brother Gaspar Di Pizio also a footballer.",
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +72,13 @@
     "https://en.wikipedia.org/wiki/Miguel_Di_Pizio",
     "https://www.foxsports.com/soccer/miguel-di-pizio-player-bio",
     "https://www.soccerbase.com/players/player.sd?player_id=166748",
-    "https://www.ultimatealeague.com/player/?player_id=1611"
+    "https://www.ultimatealeague.com/player/?player_id=1611",
+    "https://www.transfermarkt.co.uk/miguel-di-pizio/profil/spieler/1109206",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, debut date and honours from Wikipedia/FoxSports snippets. 2025/26 assist tally (4, leading the squad) from an aleagues.com.au team-scoring snippet cross-referenced with the Central Coast Mariners scorer search. Goals, minutes, market value, contract length not found -> null."
+    "notes": "DOB, height, debut date and honours from Wikipedia/FoxSports snippets. 2025/26 assist tally (4, leading the squad) from an aleagues.com.au team-scoring snippet cross-referenced with the Central Coast Mariners scorer search. Goals, minutes, market value, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-05-28)."
   }
 }

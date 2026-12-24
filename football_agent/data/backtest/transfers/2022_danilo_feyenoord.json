@@ -23,14 +23,16 @@
     "season": "2021/22",
     "competition": "Eredivisie",
     "apps": 13,
-    "starts": null,
-    "minutes": null,
+    "starts": 1,
+    "minutes": 272,
     "goals": 2,
-    "assists": null,
+    "assists": 1,
     "injury_days_prev_2_seasons": null,
     "intl_caps": null,
     "style_tags": [],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 4.0,
+    "market_value_date": "2022-06-08"
   },
   "destination_context": {
     "coach": "Arne Slot",
@@ -44,8 +46,8 @@
     "season1": {
       "season": "2022/23",
       "league_apps": 34,
-      "league_starts": null,
-      "league_minutes": null,
+      "league_starts": 14,
+      "league_minutes": 1332,
       "goals": 10,
       "assists": 3
     },
@@ -58,11 +60,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Danilo_(footballer,_born_1999)",
     "https://www.nhnieuws.nl/nieuws/304175/pikante-transfer-voor-danilo-hij-verruilt-ajax-voor-feyenoord",
-    "https://www.fcupdate.nl/voetbalnieuws/2022/07/feyenoord-aanwinst-danilo-ik-heb-een-betere-klik-met-slot"
+    "https://www.fcupdate.nl/voetbalnieuws/2022/07/feyenoord-aanwinst-danilo-ik-heb-een-betere-klik-met-slot",
+    "https://www.transfermarkt.co.uk/danilo/profil/spieler/519731",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "low",
-    "notes": "Free transfer -> fee 0.0 (not null: fee is known to be zero). Pre 2021/22 Ajax: 13 Eredivisie apps (12 as sub), 2 goals, from aggregator table. Season-1 partially conflicting; recent figure used. age_at_transfer computed from DOB vs 1 Aug of window year."
+    "notes": "Free transfer -> fee 0.0 (not null: fee is known to be zero). Pre 2021/22 Ajax: 13 Eredivisie apps (12 as sub), 2 goals, from aggregator table. Season-1 partially conflicting; recent figure used. age_at_transfer computed from DOB vs 1 Aug of window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_starts, season1.league_minutes, pre_transfer.starts, pre_transfer.minutes, pre_transfer.assists, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

@@ -3,15 +3,20 @@
   "name": "Amine Gouiri",
   "age": 26,
   "date_of_birth": "2000-02-16",
-  "nationality": ["ALG", "FRA"],
+  "nationality": [
+    "ALG",
+    "FRA"
+  ],
   "position": "ST",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Olympique de Marseille",
   "current_club_league": "Ligue 1",
   "contract_until": 2029,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 28.0,
   "estimated_fee_eur_m": 19,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -19,11 +24,11 @@
   "availability": "not for sale",
   "stats_2025_26": {
     "competition": "Ligue 1",
-    "apps": null,
-    "starts": null,
-    "minutes": 885,
-    "goals": 6,
-    "assists": 2,
+    "apps": 22,
+    "starts": 15,
+    "minutes": 1331,
+    "goals": 8,
+    "assists": 3,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -53,7 +58,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["fr"],
+    "languages": [
+      "fr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +72,13 @@
   "sources": [
     "https://www.sofascore.com/football/player/amine-gouiri/859026",
     "https://www.fotmob.com/players/844437/amine-gouiri",
-    "https://www.playmakerstats.com/player/amine-gouiri/529101"
+    "https://www.playmakerstats.com/player/amine-gouiri/529101",
+    "https://www.transfermarkt.co.uk/amine-gouiri/profil/spieler/418659",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB (16 Feb 2000) from FotMob. Transferred to Marseille (from Rennes) on 31 Jan 2025 for EUR 19m (entered as estimated_fee_eur_m, reflecting the actual completed deal). Contract to 30 June 2029. 2025/26 Ligue 1 stats (6 goals, 2 assists, 885 minutes) from a FotMob-derived snippet; apps not separately confirmed -> null. Note: Marseille is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Lens and Lille are the French entries there), so he is in scope. Market value and wage not found -> null."
+    "notes": "DOB (16 Feb 2000) from FotMob. Transferred to Marseille (from Rennes) on 31 Jan 2025 for EUR 19m (entered as estimated_fee_eur_m, reflecting the actual completed deal). Contract to 30 June 2029. 2025/26 Ligue 1 stats (6 goals, 2 assists, 885 minutes) from a FotMob-derived snippet; apps not separately confirmed -> null. Note: Marseille is NOT among the 36 UCL 2026/27 league-phase clubs in the local data/clubs directory (Lens and Lille are the French entries there), so he is in scope. Market value and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Ligue 1 totals summed from per-match rows set apps, starts, minutes, goals, assists; replaced mid-season values {\"minutes\": 885, \"goals\": 6, \"assists\": 2}. Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-01)."
   }
 }

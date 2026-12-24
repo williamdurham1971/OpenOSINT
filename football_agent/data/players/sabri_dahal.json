@@ -14,8 +14,8 @@
   "height_cm": 171,
   "current_club": "Al-Fayha FC",
   "current_club_league": "Saudi Pro League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 2.5,
   "estimated_fee_eur_m": 8,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -67,11 +67,13 @@
   "sources": [
     "https://www.fotmob.com/players/1844115/sabri-dahal",
     "https://www.spl.com.sa/en/players/84291/sabri-dahal",
-    "https://theanalyst.com/players/13871/sabri-dahal"
+    "https://theanalyst.com/players/13871/sabri-dahal",
+    "https://www.transfermarkt.co.uk/sabri-dahal/profil/spieler/1238031",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Sabri Abdu Dahal. Solid rotation output (3 goals, 4 assists in 24 apps, mostly off the bench) for an 18-year-old. market_value_eur_m not retrieved from Transfermarkt -> null; estimated_fee_eur_m is a reasoned estimate."
+    "notes": "Full name Sabri Abdu Dahal. Solid rotation output (3 goals, 4 assists in 24 apps, mostly off the bench) for an 18-year-old. market_value_eur_m not retrieved from Transfermarkt -> null; estimated_fee_eur_m is a reasoned estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled market_value_eur_m, contract_until (value dated 2026-06-04)."
   }
 }

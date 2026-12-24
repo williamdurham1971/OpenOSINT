@@ -95,36 +95,36 @@ Budget: €70m · wage ceiling €8m net
 - **Maxime Estève** — 86.2/100 (strong match, confidence medium)
   - Maxime Estève → Liverpool at CB: strong match (86.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Jack Milne** — 84.2/100 (strong match, confidence medium)
-  - Jack Milne → Liverpool at CB: strong match (84.2/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Calvin Bassey** — 86.0/100 (strong match, confidence medium)
+  - Calvin Bassey → Liverpool at CB: strong match (86.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### DM — high priority
 Profile: ball-winning No.6 with 3+ tackles+interceptions p90, 22-27  
 Why: Endo 33; Gravenberch better as a progressive No.8; Jones sold; defensive transition exposed all season  
 Budget: €60m · wage ceiling €7m net
 
+- **Trevoh Chalobah** — 85.0/100 (strong match, confidence medium)
+  - Trevoh Chalobah → Liverpool at DM: strong match (85.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Lucien Agoumé** — 84.7/100 (strong match, confidence medium)
+  - Lucien Agoumé → Liverpool at DM: strong match (84.7/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 - **Kamiel Van de Perre** — 84.2/100 (strong match, confidence medium)
   - Kamiel Van de Perre → Liverpool at DM: strong match (84.2/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Adrián Bernabé** — 84.0/100 (strong match, confidence medium)
-  - Adrián Bernabé → Liverpool at DM: strong match (84.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Nicolai Remberg** — 83.0/100 (strong match, confidence medium)
-  - Nicolai Remberg → Liverpool at DM: strong match (83.0/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
 
 ### LB — medium priority
 Profile: athletic left-back able to invert or overlap, 21-25  
 Why: Robertson left for Tottenham; Kerkez is the only specialist  
 Budget: €40m · wage ceiling €5m net
 
-- **Tyrick Mitchell** — 77.6/100 (good match, confidence medium)
-  - Tyrick Mitchell → Liverpool at LB: good match (77.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Hugo Bueno** — 80.8/100 (strong match, confidence medium)
+  - Hugo Bueno → Liverpool at LB: strong match (80.8/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
-- **Vitaliy Mykolenko** — 76.3/100 (good match, confidence medium)
-  - Vitaliy Mykolenko → Liverpool at LB: good match (76.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (50).
+- **Arsène Kouassi** — 78.3/100 (strong match, confidence medium)
+  - Arsène Kouassi → Liverpool at LB: strong match (78.3/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
+- **Lewis Hall** — 77.7/100 (good match, confidence medium)
+  - Lewis Hall → Liverpool at LB: good match (77.7/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-  - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
-- **Liam Scales** — 74.0/100 (good match, confidence medium)
-  - Liam Scales → Liverpool at LB: good match (74.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
   - ⚠ Would block a young starter (Milos Kerkez, 22) — check pathway politics.
 
 ### GK — medium priority
@@ -132,14 +132,13 @@ Profile: succession No.1
 Why: Alisson 33; Mamardashvili still to establish himself as starter  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Noah Atubolu** — 80.5/100 (strong match, confidence medium)
-  - Noah Atubolu → Liverpool at GK: strong match (80.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Noah Atubolu** — 81.2/100 (strong match, confidence medium)
+  - Noah Atubolu → Liverpool at GK: strong match (81.2/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **El Mehdi Al Harrar** — 75.3/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Liverpool at GK: good match (75.3/100). Driven by financial feasibility and statistical fit; weakest area is cultural adaptation (52).
-- **Hamza Alaa** — 70.3/100 (good match, confidence medium)
-  - Hamza Alaa → Liverpool at GK: good match (70.3/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Álex Remiro** — 78.6/100 (strong match, confidence medium)
+  - Álex Remiro → Liverpool at GK: strong match (78.6/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
+- **Maduka Okoye** — 77.2/100 (good match, confidence medium)
+  - Maduka Okoye → Liverpool at GK: good match (77.2/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ## Sources
 

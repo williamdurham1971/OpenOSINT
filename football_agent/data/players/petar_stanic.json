@@ -3,11 +3,13 @@
   "name": "Petar Stanić",
   "age": 24,
   "date_of_birth": "2001-08-14",
-  "nationality": ["SRB"],
+  "nationality": [
+    "SRB"
+  ],
   "position": "AM",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 186,
   "current_club": "Ludogorets Razgrad",
   "current_club_league": "Bulgarian First League",
   "contract_until": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sr"],
+    "languages": [
+      "sr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://www.whoscored.com/players/425335/show/petar-stanic",
     "https://www.espn.com/soccer/player/_/id/323024/petar-stanic",
-    "https://www.fotmob.com/ko/players/1282540/petar-stanic"
+    "https://www.fotmob.com/ko/players/1282540/petar-stanic",
+    "https://www.transfermarkt.co.uk/petar-stanic/profil/spieler/766306",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and nationality from WhoScored/ESPN-derived snippets via WebSearch. 2025/26 First League stats (6 goals, 7 assists, 1038 minutes, 1 yellow) from FotMob-derived snippet; apps not given -> null. A separate team-level snippet reported him with 9 goals/8 assists across 36 matches for the full season, which likely reflects a later point in the campaign than the FotMob figure used here -- both are plausible partial-season snapshots, and the more detailed (minutes-inclusive) figure was retained as the primary stat line rather than picking arbitrarily. Height, preferred foot, contract, market value, fee and wage not found -> null."
+    "notes": "DOB and nationality from WhoScored/ESPN-derived snippets via WebSearch. 2025/26 First League stats (6 goals, 7 assists, 1038 minutes, 1 yellow) from FotMob-derived snippet; apps not given -> null. A separate team-level snippet reported him with 9 goals/8 assists across 36 matches for the full season, which likely reflects a later point in the campaign than the FotMob figure used here -- both are plausible partial-season snapshots, and the more detailed (minutes-inclusive) figure was retained as the primary stat line rather than picking arbitrarily. Height, preferred foot, contract, market value, fee and wage not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

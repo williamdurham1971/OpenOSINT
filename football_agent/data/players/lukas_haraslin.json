@@ -3,15 +3,19 @@
   "name": "Lukáš Haraslín",
   "age": 30,
   "date_of_birth": "1996-05-26",
-  "nationality": ["SVK"],
+  "nationality": [
+    "SVK"
+  ],
   "position": "LW",
-  "secondary_positions": ["AM"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "AM"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 182,
   "current_club": "AC Sparta Prague",
   "current_club_league": "Czech First League",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 6.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["left winger", "named Sparta Prague club captain ahead of 2025/26", "Slovak international"],
+    "tags": [
+      "left winger",
+      "named Sparta Prague club captain ahead of 2025/26",
+      "Slovak international"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sk", "en"],
+    "languages": [
+      "sk",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -61,11 +72,13 @@
     "https://sparta.cz/en/member/lukas-haraslin-1036",
     "https://sparta.cz/en/tymy/1-men-a/hraci/1036-lukas-haraslin",
     "https://www.livescore.com/en/season-stats/lukas-haraslin/8527/",
-    "https://x.com/ACSparta_EN/status/1945426233522602109"
+    "https://x.com/ACSparta_EN/status/1945426233522602109",
+    "https://www.transfermarkt.co.uk/lukas-haraslin/profil/spieler/239941",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Age (30) is above the target 18-27 band but included as a strong veteran story: Sparta Prague's captain and a Czech First League goal threat (10 goals, 4 assists in 1237 minutes in 2025/26 per LiveScore). Apps/starts and detailed physical data not found -> null. Marked 'not for sale' as an assumption given his captaincy/leadership role, not a confirmed club statement -> flagged low-certainty via this note rather than data_quality confidence alone."
+    "notes": "Age (30) is above the target 18-27 band but included as a strong veteran story: Sparta Prague's captain and a Czech First League goal threat (10 goals, 4 assists in 1237 minutes in 2025/26 per LiveScore). Apps/starts and detailed physical data not found -> null. Marked 'not for sale' as an assumption given his captaincy/leadership role, not a confirmed club statement -> flagged low-certainty via this note rather than data_quality confidence alone. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-05-20)."
   }
 }

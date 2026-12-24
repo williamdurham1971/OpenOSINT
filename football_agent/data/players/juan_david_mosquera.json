@@ -3,15 +3,19 @@
   "name": "Juan David Mosquera",
   "age": 23,
   "date_of_birth": "2002-09-05",
-  "nationality": ["COL"],
+  "nationality": [
+    "COL"
+  ],
   "position": "RB",
-  "secondary_positions": ["LB"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "LB"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "Portland Timbers",
   "current_club_league": "MLS",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,10 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es", "en"],
+    "languages": [
+      "es",
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +73,13 @@
     "https://en.wikipedia.org/wiki/Juan_David_Mosquera",
     "https://www.timbers.com/news/timbers-sign-juan-david-mosquera-to-contract-extension",
     "https://www.timbers.com/news/why-we-re-excited-about-juan-david-mosquera-coming-to-portland",
-    "https://www.transferfeed.com/transfers/juan-david-mosquera-lopez-portland-timbers-anderlecht/12363188"
+    "https://www.transferfeed.com/transfers/juan-david-mosquera-lopez-portland-timbers-anderlecht/12363188",
+    "https://www.transfermarkt.co.uk/juan-mosquera/profil/spieler/659826",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB/age and club history confirmed via Wikipedia/Timbers.com. 2025/26 season stats, market value and current contract length not found via WebSearch (egress to transfermarkt/fbref blocked) and set to null. Anderlecht interest reported by a journalist per a TransferFeed aggregator snippet; this is an unconfirmed rumor, not a completed move, so availability set conservatively to 'open to move' rather than 'for sale'."
+    "notes": "DOB/age and club history confirmed via Wikipedia/Timbers.com. 2025/26 season stats, market value and current contract length not found via WebSearch (egress to transfermarkt/fbref blocked) and set to null. Anderlecht interest reported by a journalist per a TransferFeed aggregator snippet; this is an unconfirmed rumor, not a completed move, so availability set conservatively to 'open to move' rather than 'for sale'. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by partial name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

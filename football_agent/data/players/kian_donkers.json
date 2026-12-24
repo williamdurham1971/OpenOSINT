@@ -3,15 +3,17 @@
   "name": "Kian Donkers",
   "age": 21,
   "date_of_birth": "2004-09-12",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
+  "preferred_foot": "right",
   "height_cm": 192,
   "current_club": "Auckland FC",
   "current_club_league": "A-League Men",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.15,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +54,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -64,11 +68,13 @@
   "sources": [
     "https://footystats.org/players/new-zealand/kian-donkers",
     "https://www.sofascore.com/football/player/kian-donkers/1493505",
-    "https://aucklandfc.co.nz/news/auckland-fc-announce-first-five-ofc-pro-league-players/"
+    "https://aucklandfc.co.nz/news/auckland-fc-announce-first-five-ofc-pro-league-players/",
+    "https://www.transfermarkt.co.uk/kian-donkers/profil/spieler/953397",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Born 12 Sep 2004, 192cm forward. Signed for Auckland FC from Birkenhead United (NZ National League) where he had scored 5 goals in 8 games. Strong New Zealand U20 record: 9 goals in 11 caps, and played at the 2023 U20 World Cup. His pre-Auckland-FC domestic stats (5 goals/8 apps) are recorded under stats_2025_26 with the competition explicitly labelled as the NZ National League spell, since no A-League Men senior statistics were found in snippets. Contract length, market value and foot preference not found -> null. Note: search results also returned an Auckland FC squad listing referencing an 'OFC Pro League' -- a separate Oceania club competition context distinct from the A-League Men top flight; this profile focuses on his A-League Men squad status per the primary source, and the OFC Pro League reference is noted here rather than conflated."
+    "notes": "Born 12 Sep 2004, 192cm forward. Signed for Auckland FC from Birkenhead United (NZ National League) where he had scored 5 goals in 8 games. Strong New Zealand U20 record: 9 goals in 11 caps, and played at the 2023 U20 World Cup. His pre-Auckland-FC domestic stats (5 goals/8 apps) are recorded under stats_2025_26 with the competition explicitly labelled as the NZ National League spell, since no A-League Men senior statistics were found in snippets. Contract length, market value and foot preference not found -> null. Note: search results also returned an Auckland FC squad listing referencing an 'OFC Pro League' -- a separate Oceania club competition context distinct from the A-League Men top flight; this profile focuses on his A-League Men squad status per the primary source, and the OFC Pro League reference is noted here rather than conflated. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m (value dated 2026-05-28)."
   }
 }

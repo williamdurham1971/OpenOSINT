@@ -3,15 +3,19 @@
   "name": "Alexis Cuello",
   "age": 26,
   "date_of_birth": "2000-02-18",
-  "nationality": ["ARG"],
+  "nationality": [
+    "ARG"
+  ],
   "position": "ST",
-  "secondary_positions": ["RW"],
+  "secondary_positions": [
+    "RW"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 186,
   "current_club": "San Lorenzo de Almagro",
   "current_club_league": "Liga Profesional Argentina",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 5.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -52,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
     "https://en.wikipedia.org/wiki/Alexis_Cuello",
     "https://www.tribuna.com/en/league/argentina-primera-division/transfers/2026-winter/",
     "https://www.whoscored.com/players/366990/show/alexis-cuello",
-    "https://www.soccerzz.com/player/alexis-cuello/683482"
+    "https://www.soccerzz.com/player/alexis-cuello/683482",
+    "https://www.transfermarkt.co.uk/alexis-cuello/profil/spieler/636783",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Reported (tribuna.com Argentina transfer roundup, 2026) that San Lorenzo is fielding offers for Cuello, source of the 'for sale' availability tag. Season-total career stats (16 starts, 4 goals, 3 assists, 28 shots) vs. Apertura 2026-only split (16 apps, 3 goals, 2 assists, 540 min) both appeared in search snippets and are not fully reconciled - apps/starts/minutes/goals/assists entered use the Apertura 2026 split as the more specific figure; treat goals/assists as approximate. Height varied between sources (170cm vs 186cm in different snippets) so left null pending a reliable single source. Market value, wage, contract_until not found -> null."
+    "notes": "Reported (tribuna.com Argentina transfer roundup, 2026) that San Lorenzo is fielding offers for Cuello, source of the 'for sale' availability tag. Season-total career stats (16 starts, 4 goals, 3 assists, 28 shots) vs. Apertura 2026-only split (16 apps, 3 goals, 2 assists, 540 min) both appeared in search snippets and are not fully reconciled - apps/starts/minutes/goals/assists entered use the Apertura 2026 split as the more specific figure; treat goals/assists as approximate. Height varied between sources (170cm vs 186cm in different snippets) so left null pending a reliable single source. Market value, wage, contract_until not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m, contract_until (value dated 2026-05-22)."
   }
 }

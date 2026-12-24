@@ -77,25 +77,25 @@ Profile: established Premier League goalscorer, 23-28
 Why: Front line relies on young Kostoulas with veteran Welbeck as backup; no sourced proven high-volume scorer.  
 Budget: €35m · wage ceiling €n/am net
 
+- **Georges Mikautadze** — 78.6/100 (strong match, confidence medium)
+  - Georges Mikautadze → Brighton at ST: strong match (78.6/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
+  - ⚠ Current club publicly not selling.
 - **Andrej Ilić** — 77.5/100 (good match, confidence medium)
   - Andrej Ilić → Brighton at ST: good match (77.5/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Ayase Ueda** — 75.9/100 (good match, confidence medium)
-  - Ayase Ueda → Brighton at ST: good match (75.9/100). Driven by statistical fit and positional need; weakest area is age & contract (50).
-  - ⚠ Current club publicly not selling.
-- **Dion Drena Beljo** — 73.5/100 (good match, confidence medium)
-  - Dion Drena Beljo → Brighton at ST: good match (73.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (36).
+- **Mohamed Bayo** — 76.0/100 (good match, confidence medium)
+  - Mohamed Bayo → Brighton at ST: good match (76.0/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (42).
 
 ### RB — low priority
 Profile: right-back depth  
 Why: Veltman departed; Kadioglu's fitness in doubt in Nov 2026 with Costinha the alternative.  
 Budget: €15m · wage ceiling €n/am net
 
+- **Arnau Martínez** — 73.4/100 (good match, confidence medium)
+  - Arnau Martínez → Brighton at RB: good match (73.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
 - **Fikayo Tomori** — 72.6/100 (good match, confidence medium)
   - Fikayo Tomori → Brighton at RB: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-- **Tristan Brown** — 67.3/100 (good match, confidence medium)
-  - Tristan Brown → Brighton at RB: good match (67.3/100). Driven by financial feasibility and tactical / system fit; weakest area is positional need (45).
-- **Arnau Martínez** — 65.9/100 (possible, confidence medium)
-  - Arnau Martínez → Brighton at RB: possible (65.9/100). Driven by statistical fit and positional need; weakest area is positional need (48).
+- **Kevin Amaro** — 71.1/100 (good match, confidence medium)
+  - Kevin Amaro → Brighton at RB: good match (71.1/100). Driven by statistical fit and financial feasibility; weakest area is cultural adaptation (26).
 
 ## Sources
 

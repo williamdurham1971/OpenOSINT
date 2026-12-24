@@ -3,15 +3,17 @@
   "name": "Alex Paulsen",
   "age": 24,
   "date_of_birth": "2002-07-04",
-  "nationality": ["NZL"],
+  "nationality": [
+    "NZL"
+  ],
   "position": "GK",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 184,
   "current_club": "Motherwell (on loan from AFC Bournemouth)",
   "current_club_league": "Scottish Premiership",
   "contract_until": null,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 0.5,
   "estimated_fee_eur_m": 2.3,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +69,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Alex_Paulsen",
     "https://www.motherwellfc.co.uk/2026/07/13/alex-paulsen-joins-on-loan-from-bournemouth/",
-    "https://aleagues.com.au/news/alex-paulsen-departs-auckland-fc-bournemouth-loan-complete-details/"
+    "https://aleagues.com.au/news/alex-paulsen-departs-auckland-fc-bournemouth-loan-complete-details/",
+    "https://www.transfermarkt.co.uk/alex-paulsen/profil/spieler/617009",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Full name Alexander Noah Paulsen, born 4 July 2002 in Auckland. Moved from Wellington Phoenix to AFC Bournemouth (Premier League, England) for a reported GBP 2m fee in 2024 (converted here approximately to EUR 2.3m as estimated_fee_eur_m; exact EUR figure not independently confirmed). Has not yet played a competitive match for Bournemouth's first team, spending the two seasons since on loan: first at Auckland FC (A-League), then Lechia Gdansk (Poland), and per a Motherwell FC statement dated 13 July 2026 joined Motherwell (Scottish Premiership) on loan. No 2025/26 (Motherwell loan) statistics found in snippets -> null. Contract length, market value and physical data not found -> null. A concrete illustration of the New Zealand-to-Europe goalkeeper pipeline via a top-flight A-League club (Auckland FC) loan spell."
+    "notes": "Full name Alexander Noah Paulsen, born 4 July 2002 in Auckland. Moved from Wellington Phoenix to AFC Bournemouth (Premier League, England) for a reported GBP 2m fee in 2024 (converted here approximately to EUR 2.3m as estimated_fee_eur_m; exact EUR figure not independently confirmed). Has not yet played a competitive match for Bournemouth's first team, spending the two seasons since on loan: first at Auckland FC (A-League), then Lechia Gdansk (Poland), and per a Motherwell FC statement dated 13 July 2026 joined Motherwell (Scottish Premiership) on loan. No 2025/26 (Motherwell loan) statistics found in snippets -> null. Contract length, market value and physical data not found -> null. A concrete illustration of the New Zealand-to-Europe goalkeeper pipeline via a top-flight A-League club (Auckland FC) loan spell. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-04)."
   }
 }

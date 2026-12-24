@@ -3,15 +3,19 @@
   "name": "Andrej Bačanin",
   "age": 19,
   "date_of_birth": "2007-03-07",
-  "nationality": ["SRB"],
+  "nationality": [
+    "SRB"
+  ],
   "position": "DM",
-  "secondary_positions": ["CM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "CM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 187,
   "current_club": "FC Basel",
   "current_club_league": "Swiss Super League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2030,
+  "market_value_eur_m": 3.0,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -51,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["sr"],
+    "languages": [
+      "sr"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -63,11 +69,13 @@
   "sources": [
     "https://www.sofascore.com/football/player/andrej-bacanin/1584962",
     "https://www.fotmob.com/players/1760251/andrej-bacanin",
-    "https://www.soccerbase.com/players/player.sd?player_id=197699"
+    "https://www.soccerbase.com/players/player.sd?player_id=197699",
+    "https://www.transfermarkt.co.uk/andrej-bacanin/profil/spieler/952776",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "low",
-    "notes": "DOB, nationality (born Belgrade) and height from Sofascore/FotMob snippets via WebSearch. 2025/26 Super League stats (0 goals, 1 assist, 660 minutes) from FotMob-derived snippet; apps not given -> null. Preferred foot, contract, market value, fee and wage not found -> null. Very young (19) squad player, still establishing himself; treat confidence as low given thin statistical record."
+    "notes": "DOB, nationality (born Belgrade) and height from Sofascore/FotMob snippets via WebSearch. 2025/26 Super League stats (0 goals, 1 assist, 660 minutes) from FotMob-derived snippet; apps not given -> null. Preferred foot, contract, market value, fee and wage not found -> null. Very young (19) squad player, still establishing himself; treat confidence as low given thin statistical record. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, market_value_eur_m, contract_until (value dated 2026-06-02)."
   }
 }

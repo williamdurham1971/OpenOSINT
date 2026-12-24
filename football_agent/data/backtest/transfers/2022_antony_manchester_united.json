@@ -23,8 +23,8 @@
     "season": "2021/22",
     "competition": "Eredivisie",
     "apps": 23,
-    "starts": null,
-    "minutes": null,
+    "starts": 21,
+    "minutes": 1735,
     "goals": 8,
     "assists": 4,
     "injury_days_prev_2_seasons": null,
@@ -33,7 +33,9 @@
       "left-footed inverted winger",
       "dribbler"
     ],
-    "languages": []
+    "languages": [],
+    "market_value_eur_m": 35.0,
+    "market_value_date": "2022-06-08"
   },
   "destination_context": {
     "coach": "Erik ten Hag",
@@ -48,7 +50,7 @@
       "season": "2022/23",
       "league_apps": 25,
       "league_starts": 23,
-      "league_minutes": null,
+      "league_minutes": 1818,
       "goals": 4,
       "assists": 2
     },
@@ -63,11 +65,13 @@
     "https://www.statscrew.com/worldfootball/stats/p-anton000045",
     "https://www.manutd.com/en/news/detail/club-statement-antony-completes-transfer-from-ajax-to-man-utd",
     "https://theanalyst.com/eu/2024/02/antony-from-marquee-signing-to-fourth-choice/",
-    "https://en.wikipedia.org/wiki/Antony_(footballer,_born_2000)"
+    "https://en.wikipedia.org/wiki/Antony_(footballer,_born_2000)",
+    "https://www.transfermarkt.co.uk/antony/profil/spieler/602105",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-12-07",
   "data_quality": {
     "confidence": "high",
-    "notes": "Pre Eredivisie 2021/22 23 apps/8G/4A and season-1 25 apps (23 starts)/4G/2A agreed across sources. Coach Ten Hag (his former Ajax coach) - destination-context link. Fee EUR 95m is the commonly reported base figure. age_at_transfer computed from DOB against 1 Aug of the window year."
+    "notes": "Pre Eredivisie 2021/22 23 apps/8G/4A and season-1 25 apps (23 starts)/4G/2A agreed across sources. Coach Ten Hag (his former Ajax coach) - destination-context link. Fee EUR 95m is the commonly reported base figure. age_at_transfer computed from DOB against 1 Aug of the window year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): filled season1.league_minutes, pre_transfer.starts, pre_transfer.minutes, pre_transfer.market_value_eur_m; league totals summed from per-match rows for the named club only."
   }
 }

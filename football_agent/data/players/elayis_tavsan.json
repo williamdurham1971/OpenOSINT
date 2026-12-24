@@ -3,11 +3,16 @@
   "name": "Elayis Tavşan",
   "age": 25,
   "date_of_birth": "2001-04-30",
-  "nationality": ["TUR", "NLD"],
+  "nationality": [
+    "TUR",
+    "NLD"
+  ],
   "position": "RW",
-  "secondary_positions": ["AM"],
+  "secondary_positions": [
+    "AM"
+  ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 183,
   "current_club": "Samsunspor",
   "current_club_league": "Süper Lig",
   "contract_until": 2030,
@@ -17,19 +22,62 @@
   "release_clause_eur_m": null,
   "agent_status": "free",
   "availability": "open to move",
-  "stats_2025_26": {"competition": "Süper Lig", "apps": null, "starts": null, "minutes": null,
-                    "goals": null, "assists": null, "xg": null, "xa": null,
-                    "shots_p90": null, "key_passes_p90": null, "dribbles_p90": null,
-                    "tackles_interceptions_p90": null, "pass_completion_pct": null,
-                    "aerials_won_pct": null, "progressive_carries_p90": null},
-  "style_profile": {"tags": ["Dutch-Turkish winger", "direct dribbler", "Serie A pedigree"],
-                    "best_system": ["4-3-3", "4-2-3-1"], "weak_in": null},
-  "mental_profile": {"leadership": null, "coachability": null, "resilience": null, "discipline": null, "notes": null},
+  "stats_2025_26": {
+    "competition": "Süper Lig",
+    "apps": 15,
+    "starts": 8,
+    "minutes": 817,
+    "goals": 2,
+    "assists": 2,
+    "xg": null,
+    "xa": null,
+    "shots_p90": null,
+    "key_passes_p90": null,
+    "dribbles_p90": null,
+    "tackles_interceptions_p90": null,
+    "pass_completion_pct": null,
+    "aerials_won_pct": null,
+    "progressive_carries_p90": null
+  },
+  "style_profile": {
+    "tags": [
+      "Dutch-Turkish winger",
+      "direct dribbler",
+      "Serie A pedigree"
+    ],
+    "best_system": [
+      "4-3-3",
+      "4-2-3-1"
+    ],
+    "weak_in": null
+  },
+  "mental_profile": {
+    "leadership": null,
+    "coachability": null,
+    "resilience": null,
+    "discipline": null,
+    "notes": null
+  },
   "injury_history": [],
-  "off_pitch": {"languages": ["nl", "tr"], "family_situation": "Dutch-born, of Turkish descent", "public_statements": [],
-                "commercial_profile": "Turkey national team pool eligibility via dual nationality; ex-Hellas Verona",
-                "notes": "public record only"},
-  "sources": ["https://hellasverona.it/en/news/elayis-tavsan-joins-samsunspor-on-a-permanent-transfer", "https://www.footballtransfers.com/en/players/elayis-tavsan"],
+  "off_pitch": {
+    "languages": [
+      "nl",
+      "tr"
+    ],
+    "family_situation": "Dutch-born, of Turkish descent",
+    "public_statements": [],
+    "commercial_profile": "Turkey national team pool eligibility via dual nationality; ex-Hellas Verona",
+    "notes": "public record only"
+  },
+  "sources": [
+    "https://hellasverona.it/en/news/elayis-tavsan-joins-samsunspor-on-a-permanent-transfer",
+    "https://www.footballtransfers.com/en/players/elayis-tavsan",
+    "https://www.transfermarkt.co.uk/elayis-tavsan/profil/spieler/462086",
+    "https://github.com/dcaribou/transfermarkt-datasets"
+  ],
   "as_of": "2026-09-09",
-  "data_quality": {"confidence": "low", "notes": "Signed permanently from Hellas Verona for a reported €1.5m fee on 16 Jan 2026 on a 4.5-year deal (contract_until approx. 2030). 2025/26 Süper Lig numeric stats not sourced."}
+  "data_quality": {
+    "confidence": "low",
+    "notes": "Signed permanently from Hellas Verona for a reported €1.5m fee on 16 Jan 2026 on a 4.5-year deal (contract_until approx. 2030). 2025/26 Süper Lig numeric stats not sourced. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Süper Lig totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled height_cm."
+  }
 }

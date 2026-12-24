@@ -8,8 +8,8 @@
   ],
   "position": "ST",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "both",
+  "height_cm": 190,
   "current_club": "Shandong Taishan",
   "current_club_league": "Chinese Super League",
   "contract_until": null,
@@ -62,11 +62,13 @@
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Cryzan",
-    "https://www.sofascore.com/football/player/cryzan/794884"
+    "https://www.sofascore.com/football/player/cryzan/794884",
+    "https://www.transfermarkt.co.uk/cryzan/profil/spieler/373300",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Mononym player (full given name Cryzan), DOB 7 July 1996, Brazilian, 190cm. Prolific CSL scorer: 70 goals in 117 appearances for Shandong Taishan since 2022, and league-leading form in 2025/26 (15 league goals, FotMob rating 8.14, the best-rated performer in a squad search). As a CSL import rather than a Chinese national, his 'export' angle is a potential move to a mid-tier European league or Saudi Pro League on reputation/output rather than resale-development value. Market value and contract details not retrieved -> null."
+    "notes": "Mononym player (full given name Cryzan), DOB 7 July 1996, Brazilian, 190cm. Prolific CSL scorer: 70 goals in 117 appearances for Shandong Taishan since 2022, and league-leading form in 2025/26 (15 league goals, FotMob rating 8.14, the best-rated performer in a squad search). As a CSL import rather than a Chinese national, his 'export' angle is a potential move to a mid-tier European league or Saudi Pro League on reputation/output rather than resale-development value. Market value and contract details not retrieved -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

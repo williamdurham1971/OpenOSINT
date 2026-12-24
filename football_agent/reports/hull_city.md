@@ -121,13 +121,12 @@ Profile: proven finisher able to play alone up front in a counter-attacking side
 Why: Squawka: Hull 'lack firepower' and must sign a striker 'who knows where the back of the net is'; Yorkshire Post: Hull 'could also be on the lookout for a striker' given the Vaz situation, and Jakirovic expects to explore the January market, 'maybe' with loans. Gelhardt has had ankle and thigh injuries.  
 Budget: €n/am · wage ceiling €n/am net
 
-- **Andrej Ilić** — 82.8/100 (strong match, confidence medium)
-  - Andrej Ilić → Hull City at ST: strong match (82.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Ayase Ueda** — 82.2/100 (strong match, confidence medium)
-  - Ayase Ueda → Hull City at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (55).
-  - ⚠ Current club publicly not selling.
-- **Jacob Trenskow** — 82.2/100 (strong match, confidence medium)
-  - Jacob Trenskow → Hull City at ST: strong match (82.2/100). Driven by positional need and statistical fit; weakest area is cultural adaptation (53).
+- **Jean-Philippe Mateta** — 84.5/100 (strong match, confidence medium)
+  - Jean-Philippe Mateta → Hull City at ST: strong match (84.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Richarlison de Andrade** — 84.3/100 (strong match, confidence medium)
+  - Richarlison de Andrade → Hull City at ST: strong match (84.3/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
+- **Jonatan Braut Brunes** — 83.5/100 (strong match, confidence medium)
+  - Jonatan Braut Brunes → Hull City at ST: strong match (83.5/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### DM — medium priority
 Profile: fit, physical central midfielder for the double pivot; short-term/loan cover  
@@ -136,11 +135,10 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **Nicolai Remberg** — 81.0/100 (strong match, confidence medium)
   - Nicolai Remberg → Hull City at DM: strong match (81.0/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Jack Milne** — 77.8/100 (good match, confidence medium)
-  - Jack Milne → Hull City at DM: good match (77.8/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (50).
-- **Kamiel Van de Perre** — 77.2/100 (good match, confidence medium)
-  - Kamiel Van de Perre → Hull City at DM: good match (77.2/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (47).
-  - ⚠ Current club publicly not selling.
+- **Gjivai Zechiël** — 80.5/100 (strong match, confidence medium)
+  - Gjivai Zechiël → Hull City at DM: strong match (80.5/100). Driven by statistical fit and positional need; weakest area is cultural adaptation (53).
+- **Oumar Solet** — 78.3/100 (strong match, confidence medium)
+  - Oumar Solet → Hull City at DM: strong match (78.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (60).
 
 ### LB — low priority
 Profile: left wing-back able to cover Giles  
@@ -149,11 +147,10 @@ Budget: €n/am · wage ceiling €n/am net
 
 - **Tyrick Mitchell** — 77.5/100 (good match, confidence medium)
   - Tyrick Mitchell → Hull City at LB: good match (77.5/100). Driven by statistical fit and financial feasibility; weakest area is positional need (54).
-- **Vitaliy Mykolenko** — 72.6/100 (good match, confidence medium)
-  - Vitaliy Mykolenko → Hull City at LB: good match (72.6/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
-  - ⚠ Current club publicly not selling.
-- **Liam Scales** — 71.7/100 (good match, confidence medium)
-  - Liam Scales → Hull City at LB: good match (71.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
+- **David Raum** — 75.7/100 (good match, confidence medium)
+  - David Raum → Hull City at LB: good match (75.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Calvin Bassey** — 74.1/100 (good match, confidence medium)
+  - Calvin Bassey → Hull City at LB: good match (74.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (33).
 
 ## Sources
 

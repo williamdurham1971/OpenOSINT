@@ -3,10 +3,14 @@
   "name": "Jack Milne",
   "age": 23,
   "date_of_birth": "2003-02-10",
-  "nationality": ["SCO"],
+  "nationality": [
+    "SCO"
+  ],
   "position": "CB",
-  "secondary_positions": ["DM"],
-  "preferred_foot": null,
+  "secondary_positions": [
+    "DM"
+  ],
+  "preferred_foot": "right",
   "height_cm": 192,
   "current_club": "Aberdeen FC",
   "current_club_league": "Scottish Premiership",
@@ -42,7 +46,9 @@
       "regular starter: 2,582 league minutes in 2025/26"
     ],
     "best_system": [],
-    "weak_in": ["1 red card in 2025/26 season - disciplinary note"]
+    "weak_in": [
+      "1 red card in 2025/26 season - disciplinary note"
+    ]
   },
   "mental_profile": {
     "leadership": null,
@@ -53,7 +59,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +74,13 @@
     "https://www.fotmob.com/en-GB/players/1331712/jack-milne",
     "https://www.afc.co.uk/en/news/jack-milne-agrees-long-term-deal",
     "https://en.wikipedia.org/wiki/Jack_Milne_(footballer)",
-    "https://www.sofascore.com/player/jack-milne/1129179"
+    "https://www.sofascore.com/player/jack-milne/1129179",
+    "https://www.transfermarkt.co.uk/jack-milne/profil/spieler/808452",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, height, position conversion history (midfielder to CB), Scotland U21 caps, and long-term contract extension to 2029 confirmed via Wikipedia/AFC official site. 2025/26 stats (2582 min, 0g/0a, 3 yellow/1 red) from fotmob; apps/starts not broken out -> null. Market value estimates ranged EUR 0.76-1.2m across sources; EUR 1.1m (fotmob) entered."
+    "notes": "DOB, height, position conversion history (midfielder to CB), Scotland U21 caps, and long-term contract extension to 2029 confirmed via Wikipedia/AFC official site. 2025/26 stats (2582 min, 0g/0a, 3 yellow/1 red) from fotmob; apps/starts not broken out -> null. Market value estimates ranged EUR 0.76-1.2m across sources; EUR 1.1m (fotmob) entered. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot."
   }
 }

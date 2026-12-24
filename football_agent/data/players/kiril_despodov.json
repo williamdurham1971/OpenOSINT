@@ -3,11 +3,15 @@
   "name": "Kiril Despodov",
   "age": 29,
   "date_of_birth": "1996-11-11",
-  "nationality": ["BUL"],
+  "nationality": [
+    "BUL"
+  ],
   "position": "RW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 180,
   "current_club": "PAOK",
   "current_club_league": "Super League Greece",
   "contract_until": null,
@@ -35,7 +39,12 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["captain of the Bulgaria national team (39 caps, 10 goals)", "three-time Bulgarian Footballer of the Year", "128 apps / 39 goals / 55 assists in three years at Ludogorets before a EUR 3m move to PAOK in 2023", "brief unsuccessful Serie A spell at Cagliari (5 apps)"],
+    "tags": [
+      "captain of the Bulgaria national team (39 caps, 10 goals)",
+      "three-time Bulgarian Footballer of the Year",
+      "128 apps / 39 goals / 55 assists in three years at Ludogorets before a EUR 3m move to PAOK in 2023",
+      "brief unsuccessful Serie A spell at Cagliari (5 apps)"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["bg"],
+    "languages": [
+      "bg"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -60,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Kiril_Despodov",
     "https://www.paokfc.gr/en/profiles/kiril-despodov-en/",
-    "https://www.fotmob.com/players/364430/kiril-despodov"
+    "https://www.fotmob.com/players/364430/kiril-despodov",
+    "https://www.transfermarkt.co.uk/kiril-despodov/profil/spieler/221540",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-11",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB, career history (Litex Lovech, Ludogorets, Cagliari loan/spell, Sturm Graz, PAOK transfer for EUR 3m in 2023) and Bulgaria captaincy/caps from Wikipedia snippet. Market value (EUR 5m) from a squad-value snippet used in PAOK club research. 2025/26 season-specific PAOK stats, wage, contract length not found -> null."
+    "notes": "DOB, career history (Litex Lovech, Ludogorets, Cagliari loan/spell, Sturm Graz, PAOK transfer for EUR 3m in 2023) and Bulgaria captaincy/caps from Wikipedia snippet. Market value (EUR 5m) from a squad-value snippet used in PAOK club research. 2025/26 season-specific PAOK stats, wage, contract length not found -> null. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

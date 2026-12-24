@@ -3,11 +3,13 @@
   "name": "Fran Pérez",
   "age": 23,
   "date_of_birth": "2002-09-09",
-  "nationality": ["ESP"],
+  "nationality": [
+    "ESP"
+  ],
   "position": "RW",
   "secondary_positions": [],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 176,
   "current_club": "Rayo Vallecano",
   "current_club_league": "La Liga",
   "contract_until": 2029,
@@ -53,7 +55,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["es"],
+    "languages": [
+      "es"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -66,11 +70,13 @@
     "https://www.footballtransfers.com/en/players/francisco-perez-martinez",
     "https://www.transferfeed.com/transfers/fran-perez-valencia-rayo-vallecano/13291802",
     "https://www.soccerbase.com/players/player.sd?player_id=143492",
-    "https://www.fotmob.com/en-GB/players/1284430/fran-perez"
+    "https://www.fotmob.com/en-GB/players/1284430/fran-perez",
+    "https://www.transfermarkt.co.uk/fran-perez/profil/spieler/622988",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-27",
   "data_quality": {
     "confidence": "medium",
-    "notes": "23-year-old Spanish right winger, moved from Valencia CF to Rayo Vallecano for a reported ~EUR 1m fixed fee on 15 Aug 2025, signing a four-year deal through 2029; market value ~EUR 3.9m per Footballtransfers, 33 apps in the current season per Wikipedia/aggregator data. Goals/assists, exact minutes, and wages not confirmed -> null. Fits the pilot's 18-27 target age band; Rayo Vallecano is not one of the 36 UCL 2026/27 pilot clubs."
+    "notes": "23-year-old Spanish right winger, moved from Valencia CF to Rayo Vallecano for a reported ~EUR 1m fixed fee on 15 Aug 2025, signing a four-year deal through 2029; market value ~EUR 3.9m per Footballtransfers, 33 apps in the current season per Wikipedia/aggregator data. Goals/assists, exact minutes, and wages not confirmed -> null. Fits the pilot's 18-27 target age band; Rayo Vallecano is not one of the 36 UCL 2026/27 pilot clubs. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm."
   }
 }

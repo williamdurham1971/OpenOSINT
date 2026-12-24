@@ -66,13 +66,13 @@ Profile: ball-winning CM
 Why: Midfield injuries (Haroun, Palacios listed out Sep 2026) - evidence thin  
 Budget: €n/am · wage ceiling €n/am net
 
+- **Kacper Kozłowski** — 73.7/100 (good match, confidence medium)
+  - Kacper Kozłowski → Anderlecht at CM: good match (73.7/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+- **Javi Guerra** — 73.6/100 (good match, confidence medium)
+  - Javi Guerra → Anderlecht at CM: good match (73.6/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
+  - ⚠ Current club publicly not selling.
 - **Adrián Bernabé** — 73.3/100 (good match, confidence medium)
   - Adrián Bernabé → Anderlecht at CM: good match (73.3/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Musab Al-Juwayr** — 71.9/100 (good match, confidence medium)
-  - Musab Al-Juwayr → Anderlecht at CM: good match (71.9/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-- **Khéphren Thuram** — 71.0/100 (good match, confidence medium)
-  - Khéphren Thuram → Anderlecht at CM: good match (71.0/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

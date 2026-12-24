@@ -3,15 +3,19 @@
   "name": "Ten Miyagi",
   "age": 25,
   "date_of_birth": "2001-06-02",
-  "nationality": ["JPN"],
+  "nationality": [
+    "JPN"
+  ],
   "position": "RW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 177,
   "current_club": "Kawasaki Frontale",
   "current_club_league": "J1 League",
-  "contract_until": null,
-  "market_value_eur_m": null,
+  "contract_until": 2027,
+  "market_value_eur_m": 0.35,
   "estimated_fee_eur_m": null,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -53,7 +57,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["ja"],
+    "languages": [
+      "ja"
+    ],
     "family_situation": "Born to a Burmese father and Japanese mother, per Wikipedia.",
     "public_statements": [],
     "commercial_profile": null,
@@ -65,11 +71,13 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ten_Miyagi",
     "https://www.espn.com/soccer/player/_/id/314018/ten-miyagi",
-    "https://www.jleague.co/players/2437/Ten-MIYAGI/"
+    "https://www.jleague.co/players/2437/Ten-MIYAGI/",
+    "https://www.transfermarkt.co.uk/ten-miyagi/profil/spieler/501748",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "Bio (DOB 2 June 2001, Japanese with Burmese father, winger/forward at Kawasaki Frontale, squad no. 24) confirmed by Wikipedia and ESPN player-bio pages. Could not verify 2025/26 season statistics (apps, goals, assists) from available search snippets - left null rather than guessed. No market value, contract, or transfer-preference information found; included primarily as a verified biographical/scouting entry rather than a stats-rich profile."
+    "notes": "Bio (DOB 2 June 2001, Japanese with Burmese father, winger/forward at Kawasaki Frontale, squad no. 24) confirmed by Wikipedia and ESPN player-bio pages. Could not verify 2025/26 season statistics (apps, goals, assists) from available search snippets - left null rather than guessed. No market value, contract, or transfer-preference information found; included primarily as a verified biographical/scouting entry rather than a stats-rich profile. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled preferred_foot, height_cm, market_value_eur_m, contract_until (value dated 2026-06-03)."
   }
 }

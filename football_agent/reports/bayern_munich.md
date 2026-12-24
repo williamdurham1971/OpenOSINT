@@ -77,14 +77,14 @@ Profile: successor No.9, 21-25, penalty-box finisher able to learn behind Kane
 Why: Kane 33 with no senior back-up striker in the squad  
 Budget: €70m · wage ceiling €10m net
 
+- **Georges Mikautadze** — 85.2/100 (strong match, confidence medium)
+  - Georges Mikautadze → Bayern at ST: strong match (85.2/100). Driven by positional need and statistical fit; weakest area is age & contract (50).
+  - ⚠ Current club publicly not selling.
 - **Nicolò Tresoldi** — 85.0/100 (strong match, confidence medium)
   - Nicolò Tresoldi → Bayern at ST: strong match (85.0/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **Andrej Ilić** — 83.1/100 (strong match, confidence medium)
-  - Andrej Ilić → Bayern at ST: strong match (83.1/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
-- **Deniz Undav** — 81.1/100 (strong match, confidence medium)
-  - Deniz Undav → Bayern at ST: strong match (81.1/100). Driven by statistical fit and positional need; weakest area is age & contract (30).
-  - ⚠ Current club publicly not selling.
+- **Yanis Begraoui** — 84.8/100 (strong match, confidence medium)
+  - Yanis Begraoui → Bayern at ST: strong match (84.8/100). Driven by positional need and statistical fit; weakest area is mentality & chemistry (55).
 
 ### DM — medium priority
 Profile: physical ball-winning No.6, 22-27  
@@ -93,39 +93,35 @@ Budget: €50m · wage ceiling €8m net
 
 - **Nicolai Remberg** — 81.3/100 (strong match, confidence medium)
   - Nicolai Remberg → Bayern at DM: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
-- **Kamiel Van de Perre** — 77.9/100 (good match, confidence medium)
-  - Kamiel Van de Perre → Bayern at DM: good match (77.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (45).
-  - ⚠ Current club publicly not selling.
-- **Adrián Bernabé** — 77.5/100 (good match, confidence medium)
-  - Adrián Bernabé → Bayern at DM: good match (77.5/100). Driven by statistical fit and financial feasibility; weakest area is mentality & chemistry (55).
+- **Lucien Agoumé** — 80.0/100 (strong match, confidence medium)
+  - Lucien Agoumé → Bayern at DM: strong match (80.0/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+- **Oumar Solet** — 78.4/100 (strong match, confidence medium)
+  - Oumar Solet → Bayern at DM: strong match (78.4/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### GK — medium priority
 Profile: top-level GK ready to start within 12 months, sweeper-keeper  
 Why: Neuer 40; Urbig (23) is unproven at UCL level  
 Budget: €35m · wage ceiling €6m net
 
-- **Noah Atubolu** — 79.9/100 (strong match, confidence medium)
-  - Noah Atubolu → Bayern at GK: strong match (79.9/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Noah Atubolu** — 82.2/100 (strong match, confidence medium)
+  - Noah Atubolu → Bayern at GK: strong match (82.2/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
   - ⚠ Current club publicly not selling.
-- **El Mehdi Al Harrar** — 71.0/100 (good match, confidence medium)
-  - El Mehdi Al Harrar → Bayern at GK: good match (71.0/100). Driven by positional need and financial feasibility; weakest area is cultural adaptation (47).
-- **Hamza Alaa** — 68.9/100 (good match, confidence medium)
-  - Hamza Alaa → Bayern at GK: good match (68.9/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
+- **Maduka Okoye** — 81.3/100 (strong match, confidence medium)
+  - Maduka Okoye → Bayern at GK: strong match (81.3/100). Driven by statistical fit and positional need; weakest area is mentality & chemistry (55).
+- **Álex Remiro** — 75.5/100 (good match, confidence medium)
+  - Álex Remiro → Bayern at GK: good match (75.5/100). Driven by statistical fit and financial feasibility; weakest area is age & contract (45).
 
 ### RB — low priority
 Profile: specialist attacking RB  
 Why: Laimer is a midfielder by trade; Boey set to leave  
 Budget: €30m · wage ceiling €5m net
 
-- **Chris Richards** — 71.8/100 (good match, confidence medium)
-  - Chris Richards → Bayern at RB: good match (71.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-  - ⚠ Current club publicly not selling.
-- **Fikayo Tomori** — 71.2/100 (good match, confidence medium)
-  - Fikayo Tomori → Bayern at RB: good match (71.2/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-- **Pierre Kalulu** — 65.4/100 (possible, confidence high)
-  - Pierre Kalulu → Bayern at RB: possible (65.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (30).
-  - ⚠ Current club publicly not selling.
+- **Arnau Martínez** — 73.4/100 (good match, confidence medium)
+  - Arnau Martínez → Bayern at RB: good match (73.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (48).
+- **Ronan Kpakio** — 72.5/100 (good match, confidence medium)
+  - Ronan Kpakio → Bayern at RB: good match (72.5/100). Driven by financial feasibility and statistical fit; weakest area is positional need (48).
+- **Mattia Zanotti** — 72.4/100 (good match, confidence medium)
+  - Mattia Zanotti → Bayern at RB: good match (72.4/100). Driven by statistical fit and financial feasibility; weakest area is positional need (45).
 
 ## Sources
 

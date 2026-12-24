@@ -2,7 +2,7 @@
   "player_id": "mikel_jauregizar",
   "name": "Mikel Jauregizar",
   "age": 22,
-  "date_of_birth": null,
+  "date_of_birth": "2003-11-13",
   "nationality": [
     "ESP"
   ],
@@ -10,12 +10,12 @@
   "secondary_positions": [
     "CM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 177,
   "current_club": "Athletic Club",
   "current_club_league": "La Liga",
   "contract_until": 2031,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 45,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -75,11 +75,13 @@
     "https://www.athletic-club.eus/en/news/2025/05/30/mikel-jauregizar-extends-contract-until-2031/",
     "https://www.footballtransfers.com/en/players/mikel-jauregizar-alboniga",
     "https://www.transferfeed.com/transfers/mikel-jauregizar-athletic-club-liverpool/12352610",
-    "https://en.wikipedia.org/wiki/Mikel_Jauregizar"
+    "https://en.wikipedia.org/wiki/Mikel_Jauregizar",
+    "https://www.transfermarkt.co.uk/mikel-jauregizar/profil/spieler/938729",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2031 confirmed by club (May 2025); club statement says no release clause in new deal -> release_clause null. 2025/26: 29 apps, 2 goals across competitions (footballtransfers; starts/minutes not given). Market value: only ETV ranges (EUR 29-42m) seen -> null. Athletic policy makes a sale unlikely; estimated_fee is researcher's estimate. DOB not retrieved."
+    "notes": "Contract to 30 Jun 2031 confirmed by club (May 2025); club statement says no release clause in new deal -> release_clause null. 2025/26: 29 apps, 2 goals across competitions (footballtransfers; starts/minutes not given). Market value: only ETV ranges (EUR 29-42m) seen -> null. Athletic policy makes a sale unlikely; estimated_fee is researcher's estimate. DOB not retrieved. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+club): Filled date_of_birth, preferred_foot, height_cm, market_value_eur_m (value dated 2026-06-05)."
   }
 }

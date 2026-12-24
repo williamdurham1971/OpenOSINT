@@ -3,14 +3,18 @@
   "name": "Lameck Banda",
   "age": 25,
   "date_of_birth": "2001-01-29",
-  "nationality": ["ZAM"],
+  "nationality": [
+    "ZAM"
+  ],
   "position": "LW",
-  "secondary_positions": ["ST"],
-  "preferred_foot": null,
-  "height_cm": null,
+  "secondary_positions": [
+    "ST"
+  ],
+  "preferred_foot": "right",
+  "height_cm": 169,
   "current_club": "Lecce",
   "current_club_league": "Serie A",
-  "contract_until": null,
+  "contract_until": 2027,
   "market_value_eur_m": 2.8,
   "estimated_fee_eur_m": 5,
   "wage_eur_m_net": null,
@@ -19,11 +23,11 @@
   "availability": "contract running down",
   "stats_2025_26": {
     "competition": "Serie A",
-    "apps": null,
-    "starts": null,
-    "minutes": null,
+    "apps": 32,
+    "starts": 21,
+    "minutes": 1760,
     "goals": 5,
-    "assists": null,
+    "assists": 4,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -35,7 +39,11 @@
     "progressive_carries_p90": null
   },
   "style_profile": {
-    "tags": ["Zambian winger/forward", "Lecce's top scorer in 2025/26 (5 league goals)", "long-serving squad player since 2022"],
+    "tags": [
+      "Zambian winger/forward",
+      "Lecce's top scorer in 2025/26 (5 league goals)",
+      "long-serving squad player since 2022"
+    ],
     "best_system": [],
     "weak_in": []
   },
@@ -48,7 +56,9 @@
   },
   "injury_history": [],
   "off_pitch": {
-    "languages": ["en"],
+    "languages": [
+      "en"
+    ],
     "family_situation": null,
     "public_statements": [],
     "commercial_profile": null,
@@ -56,11 +66,13 @@
   },
   "sources": [
     "https://de.soccerway.com/spieler/banda-lameck/IoRXiRdq",
-    "https://www.statmuse.com/fc/ask/lecce-top-serie-a-goal-scorer-this-season"
+    "https://www.statmuse.com/fc/ask/lecce-top-serie-a-goal-scorer-this-season",
+    "https://www.transfermarkt.co.uk/lameck-banda/profil/spieler/545538",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-09",
   "data_quality": {
     "confidence": "low",
-    "notes": "A Soccerway snippet listed his contract as expiring 30 June 2026, which conflicts with him still being Lecce's leading scorer in the 2025/26 season referenced as of this research date (Sept 2026) - contract_until set to null pending clarification; availability marked 'contract running down' on the assumption his deal is at most in its final year."
+    "notes": "A Soccerway snippet listed his contract as expiring 30 June 2026, which conflicts with him still being Lecce's leading scorer in the 2025/26 season referenced as of this research date (Sept 2026) - contract_until set to null pending clarification; availability marked 'contract running down' on the assumption his deal is at most in its final year. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 Serie A totals summed from per-match rows set apps, starts, minutes, assists. Filled preferred_foot, height_cm, contract_until."
   }
 }

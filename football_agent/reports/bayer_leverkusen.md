@@ -92,8 +92,8 @@ Budget: €20m · wage ceiling €n/am net
 - **Kamiel Van de Perre** — 79.2/100 (strong match, confidence medium)
   - Kamiel Van de Perre → Leverkusen at DM: strong match (79.2/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
   - ⚠ Current club publicly not selling.
-- **Jack Milne** — 76.0/100 (good match, confidence medium)
-  - Jack Milne → Leverkusen at DM: good match (76.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
+- **Oumar Solet** — 77.0/100 (good match, confidence medium)
+  - Oumar Solet → Leverkusen at DM: good match (77.0/100). Driven by statistical fit and financial feasibility; weakest area is tactical / system fit (50).
 
 ### ST — medium priority
 Profile: second striker to share load with Schick, 21-26  
@@ -102,23 +102,24 @@ Budget: €25m · wage ceiling €n/am net
 
 - **Andrej Ilić** — 78.7/100 (strong match, confidence medium)
   - Andrej Ilić → Leverkusen at ST: strong match (78.7/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
+- **Igor Matanović** — 77.9/100 (good match, confidence medium)
+  - Igor Matanović → Leverkusen at ST: good match (77.9/100). Driven by statistical fit and positional need; weakest area is tactical / system fit (50).
+  - ⚠ Current club publicly not selling.
 - **Dion Drena Beljo** — 75.3/100 (good match, confidence medium)
   - Dion Drena Beljo → Leverkusen at ST: good match (75.3/100). Driven by positional need and statistical fit; weakest area is tactical / system fit (50).
-- **Zsombor Gruber** — 74.0/100 (good match, confidence medium)
-  - Zsombor Gruber → Leverkusen at ST: good match (74.0/100). Driven by positional need and financial feasibility; weakest area is tactical / system fit (50).
 
 ### GK — low priority
 Profile: starting-calibre goalkeeper 25-30  
 Why: Club admitted injury situation with Flekken 'not looking good' (getfootballnewsgermany); backups Blaswich and Lomb are 33+.  
 Budget: €10m · wage ceiling €n/am net
 
+- **Yahia Fofana** — 68.8/100 (good match, confidence medium)
+  - Yahia Fofana → Leverkusen at GK: good match (68.8/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+- **Yehvann Diouf** — 68.1/100 (good match, confidence medium)
+  - Yehvann Diouf → Leverkusen at GK: good match (68.1/100). Driven by statistical fit and financial feasibility; weakest area is positional need (50).
+  - ⚠ Current club publicly not selling.
 - **El Mehdi Al Harrar** — 66.6/100 (good match, confidence medium)
   - El Mehdi Al Harrar → Leverkusen at GK: good match (66.6/100). Driven by financial feasibility and statistical fit; weakest area is cultural adaptation (47).
-- **Patrick Schulte** — 65.0/100 (possible, confidence medium)
-  - Patrick Schulte → Leverkusen at GK: possible (65.0/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-- **Hamza Alaa** — 63.6/100 (possible, confidence medium)
-  - Hamza Alaa → Leverkusen at GK: possible (63.6/100). Driven by financial feasibility and positional need; weakest area is statistical fit (50).
-  - ⚠ Current club publicly not selling.
 
 ## Sources
 

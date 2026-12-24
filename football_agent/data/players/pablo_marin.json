@@ -10,8 +10,8 @@
   "secondary_positions": [
     "DM"
   ],
-  "preferred_foot": null,
-  "height_cm": null,
+  "preferred_foot": "right",
+  "height_cm": 178,
   "current_club": "Real Sociedad",
   "current_club_league": "La Liga",
   "contract_until": 2029,
@@ -22,12 +22,12 @@
   "agent_status": "represented",
   "availability": "not for sale",
   "stats_2025_26": {
-    "competition": null,
-    "apps": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "competition": "La Liga",
+    "apps": 34,
+    "starts": 15,
+    "minutes": 1494,
+    "goals": 0,
+    "assists": 1,
     "xg": null,
     "xa": null,
     "shots_p90": null,
@@ -72,11 +72,13 @@
   "sources": [
     "https://www.soccerzz.com/player/pablo-marin/835601",
     "https://www.besoccer.com/player/pablo-marin-951640",
-    "https://ie.soccerway.com/player/marin-pablo/Ye976xiA"
+    "https://ie.soccerway.com/player/marin-pablo/Ye976xiA",
+    "https://www.transfermarkt.co.uk/pablo-marin/profil/spieler/907813",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "DOB and contract (1 Jul 2024 - 30 Jun 2029) from Soccerzz/BeSoccer. Market value: EUR 7.5m figure seen in aggregator snippet (source platform unclear, likely Transfermarkt); BeSoccer lists EUR 13.26m. 2025/26 stats not retrieved. estimated_fee is researcher's estimate."
+    "notes": "DOB and contract (1 Jul 2024 - 30 Jun 2029) from Soccerzz/BeSoccer. Market value: EUR 7.5m figure seen in aggregator snippet (source platform unclear, likely Transfermarkt); BeSoccer lists EUR 13.26m. 2025/26 stats not retrieved. estimated_fee is researcher's estimate. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): 2025/26 La Liga totals summed from per-match rows set apps, starts, minutes, goals, assists. Filled preferred_foot, height_cm."
   }
 }

@@ -12,11 +12,11 @@
     "AM"
   ],
   "preferred_foot": "right",
-  "height_cm": null,
+  "height_cm": 185,
   "current_club": "Tottenham Hotspur",
   "current_club_league": "Premier League",
   "contract_until": 2030,
-  "market_value_eur_m": null,
+  "market_value_eur_m": 30.0,
   "estimated_fee_eur_m": 55,
   "wage_eur_m_net": null,
   "release_clause_eur_m": null,
@@ -72,11 +72,13 @@
     "https://www.premierleague.com/en/players/482442/pape-matar-sarr/stats",
     "https://www.livescore.com/en/season-stats/pape-matar-sarr/2350/",
     "https://us.soccerway.com/player/sarr-pape/CSjTl5sR/",
-    "https://www.mercatoeleven.com/players/37342694"
+    "https://www.mercatoeleven.com/players/37342694",
+    "https://www.transfermarkt.co.uk/pape-matar-sarr/profil/spieler/568693",
+    "https://github.com/dcaribou/transfermarkt-datasets"
   ],
   "as_of": "2026-09-08",
   "data_quality": {
     "confidence": "medium",
-    "notes": "Contract to 30 Jun 2030 (Soccerway). 2025/26 PL: 26 apps (13 starts), 1389 min, 2 goals, 4 assists; all comps 37 apps / 2212 min. Market value EUR 69.6m (Aug 2026) is from Mercato XI, not Transfermarkt -> null. estimated_fee researcher's estimate. Rotation player in 2025/26 - possible unsettled status is speculation, not entered."
+    "notes": "Contract to 30 Jun 2030 (Soccerway). 2025/26 PL: 26 apps (13 starts), 1389 min, 2 goals, 4 assists; all comps 37 apps / 2212 min. Market value EUR 69.6m (Aug 2026) is from Mercato XI, not Transfermarkt -> null. estimated_fee researcher's estimate. Rotation player in 2025/26 - possible unsettled status is speculation, not entered. TRANSFERMARKT-DATASETS (snapshot 2026-07-06, matched by name+dob): Filled height_cm, market_value_eur_m (value dated 2026-06-03)."
   }
 }
