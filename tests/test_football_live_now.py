@@ -5,6 +5,7 @@ were never compared with a real response. The StatsBomb part uses the real recor
 
 from __future__ import annotations
 
+import gzip
 import json
 from pathlib import Path
 
@@ -17,15 +18,16 @@ from football_agent.live.goals import (
     LiveInput,
     TeamLive,
     bin_of,
+    can_change,
     forecast,
     if_goal,
     load_model,
     minutes_left,
     strength,
     sub_probability,
+    windows,
 )
 from football_agent.live.now import (
-    _windows,
     minute_label,
     on_candidates,
     parse_fixture,
@@ -231,12 +233,22 @@ def test_report_from_payload():
 
 
 def test_substitution_windows():
-    assert _windows([(2, 45), (2, 60), (2, 61), (2, 75)]) == 2  # half-time is free, 60'/61' is one stoppage
+    assert windows([(2, 45), (2, 60), (2, 61), (2, 75)]) == 2  # half-time is free, 60'/61' is one stoppage
     evs = [_ev("subst", "s", p, q, elapsed=e) for p, q, e in ((108, 153, 50), (107, 152, 60), (101, 151, 69))]
     r = report(parse_fixture(_payload(events=evs)))
     assert r["home"]["windows_used"] == 3 and r["home"]["subs_left"] == 0 and r["home"]["off"] == []
-    # nobody can be taken off any more, so the page must not print a chance for it
+    # just after the last stoppage more men may still go off with the others: neither a chance nor a zero is true
+    assert {p["off"] for p in r["home"]["squad"] if "off" in p} == {None}
+    # later nobody can be taken off any more, so the page must not print a chance for it
+    r = report(parse_fixture(_payload(elapsed=80, events=evs)))
     assert {p["off"] for p in r["home"]["squad"] if "off" in p} == {0.0}
+
+
+def test_chances_to_go_off_never_add_up_to_more_than_the_changes_left():
+    evs = [_ev("subst", "s", p, q, elapsed=e) for p, q, e in ((108, 153, 50), (107, 152, 50), (101, 151, 50), (102, 150, 50))]
+    r = report(parse_fixture(_payload(elapsed=60, events=evs)))
+    chances = [p["off"] for p in r["home"]["squad"] if p.get("off")]
+    assert r["home"]["subs_left"] == 1 and 0 < sum(chances) <= 1.001
 
 
 def test_changes_at_half_time_cost_no_stoppage():
@@ -560,8 +572,8 @@ def test_the_name_on_screen_does_not_jump():
 
 
 def test_how_often_in_words():
-    assert [how_often(p) for p in (0.19, 0.25, 0.33, 0.4, 0.5, 0.7)] == [
-        "5 hocadan 1’i", "4 hocadan 1’i", "3 hocadan 1’i", "5 hocadan 2’si", "hocaların yarısı", "hocaların yarısından fazlası"]
+    assert [how_often(p) for p in (0.1, 0.19, 0.25, 0.33, 0.4, 0.5, 0.7)] == [
+        "10 hocadan 1’i", "5 hocadan 1’i", "4 hocadan 1’i", "3 hocadan 1’i", "5 hocadan 2’si", "hocaların yarısı", "hocaların yarısından fazlası"]
     assert [part(n) for n in (1, 2, 3, 6, 9, 10, 20, 30, 40, 65, 100)] == [
         "1’i", "2’si", "3’ü", "6’sı", "9’u", "10’u", "20’si", "30’u", "40’ı", "65’i", "100’ü"]
 
@@ -577,10 +589,10 @@ def test_there_is_always_one_line_for_this_moment():
     subs = [_ev("subst", "s", p, q, elapsed=e) for p, q, e in ((108, 153, 50), (107, 152, 60), (101, 151, 69))]
     lead = _now(elapsed=70, goals=(0, 1))
     assert lead["kind"] == "sub" and lead["out_id"] in (108, 109, 110) and lead["in_id"] == 153 and "S. Bench103" in lead["title"]
-    assert "Tek sefer kaldı: kalan 3 değişiklik ancak birlikte yapılabilir." in _now(elapsed=70, goals=(0, 1), events=subs[1:])["why"]
-    assert _now(elapsed=70, events=subs)["title"] == "Son değişiklik seferi kullanılıyor"  # one minute after the third stoppage
+    just = _now(elapsed=70, events=subs)  # one minute after the third stoppage: play may or may not have gone on
+    assert just["title"] == "3 değişiklik seferi de kullanıldı" and just["why"].startswith("Oyun yeniden başladıysa kalan 2 hak")
     done = _now(elapsed=75, events=subs)
-    assert done["kind"] == "done" and "2 değişiklik hakkı boşa gitti" in done["why"]
+    assert done["kind"] == "done" and done["title"] == "Değişiklik hakkı bitti" and "kalan 2 hak kullanılamaz" in done["why"]
     ht = _now(status="HT", elapsed=45, goals=(0, 1))
     assert ht["title"].startswith("Devrede") and "3 seferden sayılmaz" in ht["why"]
     assert _now(status="1H", elapsed=20)["title"] == "Değişiklik için erken"
@@ -620,3 +632,97 @@ def test_replay_never_uses_later_events():
     cut = _match([e for e in full["raw"] if e["minute"] < 30])
     a, b = list(now_replay.frames(full)), list(now_replay.frames(cut))
     assert a[:30] == b[:30]
+
+
+# ------------------------------------------------------------------ rules added after the second review
+def _coach(minutes, goals=(0, 1), before=None, **kw):
+    """The page's line for the home side at each minute, with one coach following the match."""
+    coach, out = Advisor(), {}
+    for mn in minutes:
+        m = parse_fixture(_payload(elapsed=mn, goals=goals, **{k: v(mn) if callable(v) else v for k, v in kw.items()}))
+        for p in m.home.players.values():
+            p.past = (4, 4) if p.line == "F" and p.starter else (4, 0)
+            p.before = (before or {}).get(p.id, (0, 0))
+        out[mn] = coach.update(m, report(m))["now"]["home"]
+    return out, coach
+
+
+def test_a_team_without_a_stoppage_left_cannot_change():
+    assert can_change([(2, 50), (2, 60)]) and not can_change([(2, 50), (2, 60), (2, 70)])
+    assert can_change([(1, 20), (1, 30), (1, 40)], half_time=True) and not can_change([(2, 50)] * 5)
+
+
+def test_an_idea_ends_when_the_team_changes_somebody():
+    red = _ev("Card", "Red Card", 101, elapsed=50)
+    sub = _ev("subst", "s", 108, 151, elapsed=56)
+    lines, coach = _coach(range(51, 62), goals=(0, 0), events=lambda mn: [red, sub] if mn > 56 else [red])
+    idea = "Bir hücumcu çıkıp savunmacı girebilir"
+    shown = [mn for mn, n in lines.items() if idea in (n["title"], n.get("tip"))]
+    assert shown == list(range(51, 57)) and [i["key"] for i in coach.said["home"] if i["kind"] == "idea"] == ["red"]
+    assert "Yedekteki savunmacılar: S. Bench101." in next(i["why"] for i in coach.said["home"] if i["kind"] == "idea")
+
+
+def test_ten_men_who_are_behind_get_the_idea_too():
+    lines, _ = _coach([42], goals=(0, 2), status="1H", events=[_ev("Card", "Red Card", 101, elapsed=41)])
+    assert lines[42]["title"] == "Bir hücumcu çıkıp savunmacı girebilir"  # and not "too early for a change"
+
+
+def test_a_side_that_is_behind_late_is_reminded_of_an_attacker():
+    lines, coach = _coach(range(74, 77))
+    said = [i for i in coach.said["home"] if i["kind"] == "idea"]
+    assert [(i["key"], i["minute"]) for i in said] == [("chase", 75)] and "savunmacıydı" in said[0]["why"]
+    assert lines[75]["kind"] == "sub" and lines[75]["tip"] == said[0]["title"]
+
+
+def test_only_a_lead_of_one_goal_brings_a_man_further_back():
+    def lines_on(goals):
+        m = parse_fixture(_payload(elapsed=80, goals=goals))
+        return {(o["line"], c["line"]) for o in report(m)["home"]["off"] for c in o["fits"]}
+
+    assert ("M", "D") in lines_on((1, 0)) and ("M", "D") not in lines_on((2, 0))
+
+
+def test_a_star_is_not_proposed_because_the_tournament_just_began():
+    lines, _ = _coach([70], before={108: (9, 1), 109: (9, 1), 110: (9, 1)})
+    assert lines[70].get("out_id") not in (108, 109, 110)
+
+
+def test_no_harder_word_just_after_his_goal():
+    goal = _ev("Goal", "Normal Goal", 108, elapsed=66)
+    before, after = (_coach([68], goals=(1, 1), events=ev)[0][68] for ev in ([], [goal]))
+    assert before["out_id"] == after["out_id"] == 108 and "çıksın" in before["title"] and "çıkabilir" in after["title"]
+    assert "bu maçta 1 gol attı" in after["why"]
+
+
+def test_the_last_quarter_of_an_hour_counts_real_added_time():
+    hist: list = []
+    for mn, extra, shots in ((45, 2, 3), (45, 11, 9)):
+        m = parse_fixture(_payload(status="1H", elapsed=mn, extra=extra))
+        m.home.stats["shots"] = float(shots)
+        remember(m, hist)
+    m = parse_fixture(_payload(elapsed=51))
+    m.home.stats["shots"] = 10.0
+    assert recent(m, hist)["home"]["shots"] == 7  # since 45+2, not since 45+11
+
+
+def test_position_of_a_man_hardly_seen(tmp_path, monkeypatch):
+    rows = [("Cho Yu-min", "Korea, South", "Centre-Back"), ("Same Name", "Japan", "Centre-Back"), ("Same Name", "Japan", "Left Winger")]
+    with gzip.open(tmp_path / "players.csv.gz", "wt", encoding="utf-8") as fh:
+        fh.write("name,country_of_citizenship,sub_position\n" + "".join(f'"{n}","{c}","{p}"\n' for n, c, p in rows))
+    monkeypatch.setenv("TRANSFERMARKT_DATA_DIR", str(tmp_path))
+    now_replay._player_file.cache_clear()
+    try:
+        assert now_replay._filed_position({"player_name": "Yu-Min Cho", "player_nickname": None}, "South Korea") == "CB"
+        assert now_replay._filed_position({"player_name": "Same Name", "player_nickname": None}, "Japan") is None  # two men, two lines
+        assert now_replay._filed_position({"player_name": "Yu-Min Cho", "player_nickname": None}, "Japan") is None
+    finally:
+        now_replay._player_file.cache_clear()
+
+
+def test_an_assumed_line_is_not_shown_as_known():
+    p = _payload(events=[_ev("subst", "s", 108, 153, elapsed=60)])
+    p["lineups"][0]["substitutes"][3]["player"]["pos"] = None
+    m = parse_fixture(p)
+    r = report(m)
+    g = now_panel.game([{**r, **Advisor().update(m, r)}])
+    assert m.home.players[153].line == "F" and next(q for q in g["squad"]["home"] if q[0] == 153)[2] is None

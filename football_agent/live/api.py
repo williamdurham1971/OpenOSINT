@@ -49,7 +49,8 @@ def _watch():
         try:
             _WATCH["w"] = LiveWatch(clubs=_engine().clubs)
         except ProviderNotConfigured as exc:
-            raise HTTPException(503, str(exc)) from None
+            log.warning("%s", exc)
+            raise HTTPException(503, "Canlı veri bağlantısı kurulmamış: API-Football anahtarı tanımlı değil.") from None
     if _WATCH.get("stopped"):
         raise HTTPException(503, _WATCH["stopped"])
     return _WATCH["w"]

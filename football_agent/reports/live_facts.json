@@ -9,53 +9,53 @@
  },
  "off_before_end": {
   "matches": 250,
-  "player_moments": 44177,
-  "auc": 0.8454,
-  "base_rate": 0.263,
-  "first_three_taken_off": 0.507,
-  "random_team_mate": 0.263,
+  "player_moments": 41038,
+  "auc": 0.8329,
+  "base_rate": 0.2828,
+  "first_three_taken_off": 0.545,
+  "random_team_mate": 0.283,
   "calibration": [
    {
     "from": 0,
     "to": 0.1,
-    "n": 15497,
-    "predicted": 0.036,
-    "observed": 0.039
+    "n": 12432,
+    "predicted": 0.04,
+    "observed": 0.045
    },
    {
     "from": 0.1,
     "to": 0.2,
-    "n": 7758,
-    "predicted": 0.145,
-    "observed": 0.137
+    "n": 7774,
+    "predicted": 0.146,
+    "observed": 0.138
    },
    {
     "from": 0.2,
     "to": 0.35,
-    "n": 6816,
-    "predicted": 0.267,
-    "observed": 0.248
+    "n": 6487,
+    "predicted": 0.268,
+    "observed": 0.253
    },
    {
     "from": 0.35,
     "to": 0.5,
-    "n": 5022,
+    "n": 5233,
     "predicted": 0.43,
-    "observed": 0.444
+    "observed": 0.442
    },
    {
     "from": 0.5,
     "to": 0.65,
-    "n": 4695,
+    "n": 4690,
     "predicted": 0.577,
-    "observed": 0.605
+    "observed": 0.603
    },
    {
     "from": 0.65,
     "to": 1.01,
-    "n": 4389,
-    "predicted": 0.745,
-    "observed": 0.726
+    "n": 4422,
+    "predicted": 0.743,
+    "observed": 0.723
    }
   ]
  },
@@ -70,54 +70,54 @@
   "first_name": 0.251
  },
  "scores_before_end": {
-  "said": 0.0324,
-  "happened": 0.0313,
+  "said": 0.0333,
+  "happened": 0.0319,
   "difference_ci": [
-   -0.0051,
-   0.0028
+   -0.0056,
+   0.0025
   ],
   "calibration": [
    {
     "from": 0,
     "to": 0.01,
-    "n": 7570,
+    "n": 6245,
     "predicted": 0.007,
     "observed": 0.007
    },
    {
     "from": 0.01,
     "to": 0.02,
-    "n": 13696,
+    "n": 12936,
     "predicted": 0.015,
-    "observed": 0.014
+    "observed": 0.013
    },
    {
     "from": 0.02,
     "to": 0.04,
-    "n": 10722,
+    "n": 10151,
     "predicted": 0.028,
-    "observed": 0.028
+    "observed": 0.027
    },
    {
     "from": 0.04,
     "to": 0.07,
-    "n": 6711,
+    "n": 6297,
     "predicted": 0.054,
     "observed": 0.048
    },
    {
     "from": 0.07,
     "to": 0.1,
-    "n": 3842,
+    "n": 3793,
     "predicted": 0.083,
-    "observed": 0.084
+    "observed": 0.083
    },
    {
     "from": 0.1,
     "to": 0.5,
-    "n": 1636,
+    "n": 1616,
     "predicted": 0.119,
-    "observed": 0.123
+    "observed": 0.126
    }
   ]
  },

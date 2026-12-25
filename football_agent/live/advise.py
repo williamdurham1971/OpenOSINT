@@ -3,7 +3,8 @@
 ``Advisor.update`` returns both for every report:
 ``now``    = the answer to "what should I do at this minute?". It is never empty before full time.
 ``advice`` = new entries of the log: the exchange in ``now`` whenever it is a new one, a second name while the
-first one stands, and ideas about the match. Each entry keeps the score it was given under.
+first one stands, and ideas about the match. Each entry keeps the score it was given under. An idea stays on the
+page only while it still fits the minute, with the numbers of that minute.
 
 Substitutions come from what coaches usually do in the same situation plus the best fitting player on the
 bench. Nothing here has been shown to win matches: no open data allows that test. ``reports/advice_check.json``
@@ -15,22 +16,25 @@ import math
 from typing import Any, Optional
 
 from .facts import load_facts
-from .goals import load_model
-from .now import MAX_SUBS, MAX_WINDOWS, MatchNow, TeamNow, share_out
+from .goals import MAX_SUBS, load_model
+from .now import MatchNow, TeamNow, just_changed
 
 MIN_P = 0.25  # a coach takes off such a player within 15 minutes at least this often
 MIN_P_BEHIND = 0.18  # the same when chasing the game from 60 minutes on
-STRONG = 0.37  # from about two coaches in five on we say "off"; below that he is only the first candidate
+STRONG, STAYS_STRONG = 0.37, 0.30  # from about two coaches in five on we say "off", and go on until it falls below the second
+GOAL_REST = 10  # minutes after his own goal in which nobody is told to go "off"
+SAYS = 0.15  # a chance below this is "rarely"
+DUE = 0.75  # when so many teams in this state soon changed somebody, a change is to be expected even without a name
 HOLD = 0.05  # another name takes over only when it is this much more likely
 KEEP = 0.07  # a name on screen stays until it falls this far below the limit
 GAP_SECOND, GAP_IDEA = 8, 20
-IDEA_SHOWN = 10  # minutes an idea stays valid
-JUST_NOW = 2  # minutes after a change that may still belong to the same stoppage
+IDEA_SHOWN = 10  # minutes an idea without a condition of its own stays valid
+REASONS = 2  # at most so many reasons before the number: a coach has two seconds
 
 
 def how_often(p: float) -> str:
     """A chance in words a coach uses: "3 hocadan 1’i"."""
-    for limit, text in ((0.22, "5 hocadan 1’i"), (0.29, "4 hocadan 1’i"), (0.37, "3 hocadan 1’i"), (0.45, "5 hocadan 2’si"),
+    for limit, text in ((0.15, "10 hocadan 1’i"), (0.25, "5 hocadan 1’i"), (0.29, "4 hocadan 1’i"), (0.37, "3 hocadan 1’i"), (0.45, "5 hocadan 2’si"),
                         (0.55, "hocaların yarısı")):
         if p < limit:
             return text
@@ -59,9 +63,21 @@ def either(names: list[str]) -> str:
 
 
 def _usually_stays(o: dict[str, Any]) -> bool:
-    """Started at least three times and was taken off in fewer than half of them."""
-    starts, taken = o["past"]
+    """Started at least three times and was taken off in fewer than half of them. Every earlier match we know counts:
+    before the first match of a tournament the stars would have no history at all."""
+    starts, taken = o["before"] if o["before"][0] else o["past"]
     return starts >= 3 and taken * 2 < starts
+
+
+def _sign(v: float) -> int:
+    return (v > 0) - (v < 0)
+
+
+def _on_bench(team: TeamNow, line: str) -> str:
+    """"Yedekteki orta sahalar: A, B." or nothing."""
+    names = [p.name for p in sorted(team.bench(), key=lambda p: (-p.came_on, -p.before[0], str(p.id))) if p.line == line]
+    word = {"D": "savunmacılar", "M": "orta sahalar", "F": "hücumcular"}[line]
+    return f" Yedekteki {word}: {', '.join(names[:4])}{' ve diğerleri' if len(names) > 4 else ''}." if names else ""
 
 
 class Advisor:
@@ -69,8 +85,10 @@ class Advisor:
 
     def __init__(self) -> None:
         self.said: dict[str, list[dict[str, Any]]] = {"home": [], "away": []}
-        self.held: dict[str, tuple[Any, int, float]] = {}  # name on screen, goal difference, since when
+        self.held: dict[str, tuple[Any, int]] = {}  # name on screen, goal difference
         self.held_in: dict[tuple[str, Any], Any] = {}
+        self.on_card: dict[str, tuple[Any, float]] = {}  # name on the card without a break, since when
+        self.firm: set[tuple[str, Any]] = set()  # men of whom we say "off", not only "may go off"
 
     def update(self, m: MatchNow, rep: dict[str, Any]) -> dict[str, Any]:
         """New log entries and the line for this moment, for both teams."""
@@ -83,6 +101,8 @@ class Advisor:
             if idea:
                 new[side].append(self._say(m, rep, side, idea))
             now[side] = self._now(m, rep, side, other)
+            if now[side]["kind"] != "sub":
+                self.on_card.pop(side, None)
             sub = self._exchange(m, rep, side, now[side])
             if sub:
                 new[side].append(self._say(m, rep, side, sub))
@@ -118,10 +138,31 @@ class Advisor:
             if old and (not picks or picks[0]["p"] < old["p"] + HOLD):
                 picks = [old] + [o for o in picks if o is not old]
         if picks:
-            since = keep[2] if keep and keep[0] == picks[0]["id"] else self._at(m)
-            self.held[side] = (picks[0]["id"], d, since)
-        share_out(picks)  # again, because the name we hold on to chooses first
-        return [self._steady(side, o) for o in picks if o["in"]]
+            self.held[side] = (picks[0]["id"], d)
+        taken, out = set(), []  # a man named for one place is not named for the next
+        for o in picks:
+            free = [c for c in o["fits"] if c["id"] not in taken][:3]
+            if not free:
+                continue
+            o = self._steady(side, {**o, "firm": self._is_firm(m, side, o), "goals": len(self._goals(m, o["id"])),
+                                    "in": [{**c, "tied": c["score"] == free[0]["score"]} for c in free]})
+            taken.update(c["id"] for c in o["in"][:2] if c["tied"])
+            out.append(o)
+        return out
+
+    @staticmethod
+    def _goals(m: MatchNow, pid: Any) -> list[dict[str, Any]]:
+        return [e for e in m.events if e["type"] == "goal" and e.get("pid") == pid and "own" not in str(e.get("detail") or "").lower()]
+
+    def _is_firm(self, m: MatchNow, side: str, o: dict[str, Any]) -> bool:
+        """"Off" or only "may go off". The word does not flip with every small move of the number, and it does not get
+        harder just after he scored."""
+        key = (side, o["id"])
+        firm = o["p"] >= (STAYS_STRONG if key in self.firm else STRONG)
+        if firm and key not in self.firm:
+            firm = not any(e["half"] == m.period and 0 <= m.clock - e["at"] < GOAL_REST for e in self._goals(m, o["id"]))
+        (self.firm.add if firm else self.firm.discard)(key)
+        return firm
 
     def _steady(self, side: str, o: dict[str, Any]) -> dict[str, Any]:
         """Among equally good replacements keep naming the one named before."""
@@ -137,31 +178,34 @@ class Advisor:
         """At most two names: everybody who fits equally well counts as named."""
         return [c["name"] for c in o["in"] if c["tied"]][:2]
 
-    def _title(self, m: MatchNow, o: dict[str, Any], rank: str = "ilk") -> str:
-        on, ht = either(self._named(o)), m.status == "HT"
-        if o["p"] >= STRONG:
-            return f"{'Devrede ' if ht else ''}{o['name']} çıksın, {on} girsin"
-        return f"{'Devrede ' + rank if ht else {'ilk': 'İlk', 'ikinci': 'İkinci'}[rank]} aday {o['name']}, yerine {on}"
+    def _title(self, m: MatchNow, o: dict[str, Any]) -> str:
+        on, when = either(self._named(o)), "Devrede " if m.status == "HT" else ""
+        return f"{when}{o['name']} çıksın, {on} girsin" if o["firm"] else f"{when}{o['name']} çıkabilir, yerine {on}"
 
-    def _reasons(self, m: MatchNow, o: dict[str, Any], scorer: Any = None) -> list[str]:
+    def _reasons(self, m: MatchNow, o: dict[str, Any]) -> list[str]:
         why, on = [], [c for c in o["in"] if c["tied"]][:2]
         if all(c["line"] != o["line"] for c in on) and len({c["line"] for c in on}) == 1:
             ahead = "DMF".index(on[0]["line"]) > "DMF".index(o["line"])
             where = {"D": "savunmada", "M": "orta sahada", "F": "hücumda"}[on[0]["line"]]
             why.append(f"{either([c['name'] for c in on])} daha {'ileride' if ahead else 'geride'} oynar: {where} bir kişi artar.")
-        if scorer is not None and scorer == o["id"]:
-            why.append("Golü o attı, öneri bunu hesaba katmaz.")
+        if o["goals"]:
+            why.append(f"{o['name']} bu maçta {o['goals']} gol attı.")
         if o["yellow"]:
             why.append(f"{o['name']} sarı kartlı" + (f" ve {o['fouls']:.0f} faul yaptı." if (o["fouls"] or 0) >= 2 else "."))
         starts, taken = o["past"]
         if starts >= 2 and taken * 2 >= starts:
-            why.append(f"İlk 11’de başladığı son {starts} maçın {'tamamında' if taken == starts else _in_part(taken)} 90 dakika dolmadan çıktı.")
-        why.append(f"Bu durumda {how_often(o['p'])} böyle bir oyuncuyu {self._window(m)} oyundan alıyor.")
-        return why
+            out = taken if o["past_out"] is None else o["past_out"]
+            why.append(f"İlk 11’de başladığı son {starts} maçın {'tamamında' if out == starts else _in_part(out)} normal süre bitmeden çıktı.")
+        return why[:REASONS] + [self._often(m, o)]
+
+    def _often(self, m: MatchNow, o: dict[str, Any]) -> str:
+        """The number in words. From 80 minutes on it is the chance of the players table, which looks at the same time."""
+        p = o["p_end"] if m.clock >= 80 and o.get("p_end") is not None else o["p"]
+        return f"Bu durumda {how_often(p)} böyle bir oyuncuyu {self._window(m)} oyundan alıyor."
 
     @staticmethod
     def _window(m: MatchNow) -> str:
-        return "15 dakika içinde" if m.clock < 80 else "maç bitmeden"
+        return "15 dakika içinde" if m.clock < 80 else "normal süre bitmeden" if m.knockout else "maç bitmeden"
 
     def _exchange(self, m: MatchNow, rep: dict[str, Any], side: str, line: dict[str, Any]) -> Optional[dict[str, Any]]:
         """The log entry for this minute: the exchange on screen if it is new, else now and then the second name."""
@@ -178,7 +222,7 @@ class Advisor:
                     continue
             line.pop("_second", None)
             named = self._named(o)
-            return {"kind": "sub", "title": self._title(m, o, "ilk" if key == "_first" else "ikinci"), "out": o["name"], "out_id": o["id"], "in": o["in"][0]["name"],
+            return {"kind": "sub", "title": self._title(m, o), "out": o["name"], "out_id": o["id"], "in": o["in"][0]["name"],
                     "in_id": o["in"][0]["id"], "named": named, "or": [c["name"] for c in o["in"] if c["name"] not in named],
                     "first": key == "_first", "why": " ".join(self._reasons(m, o))}
         return None
@@ -188,7 +232,7 @@ class Advisor:
         p = getattr(m, side).players.get(pid)
         return bool(p and p.on)
 
-    # -------------------------------------------------------------- ideas with a tested number behind them
+    # -------------------------------------------------------------- ideas with a counted number behind them
     @staticmethod
     def _keeper(team: TeamNow, left: int) -> Optional[tuple[str, str]]:
         """The goalkeeper is gone and nobody replaced him."""
@@ -201,44 +245,65 @@ class Advisor:
         return "Kaleye bir saha oyuncusu geçmeli", "Kaleci oyun dışında kaldı ve yedek kaleciyi sokma imkânı yok."
 
     def _idea(self, m: MatchNow, rep: dict[str, Any], side: str, other: str) -> Optional[dict[str, Any]]:
-        t, o, team, rival = rep[side], rep[other], getattr(m, side), getattr(m, other)
-        d, left = t["goals"] - o["goals"], t["subs_left"]
+        """A new idea, if this minute brings one."""
+        team = getattr(m, side)
         keys = {i["key"] for i in self.said[side] if i["kind"] == "idea"}
-        co = load_model()["variants"]["shots"]["coef"]
-
-        def idea(key: str, title: str, why: str) -> dict[str, Any]:
-            return {"kind": "idea", "key": key, "title": title, "why": why}
-
-        def last_off(x: TeamNow) -> Optional[str]:
-            pid = next((e.get("pid") for e in reversed(m.events) if e["type"] == "red" and e["team"] == x.name and not e.get("bench")), None)
-            return x.players[pid].line if pid in x.players else None
-
-        keeper = self._keeper(team, left)
+        keeper = self._keeper(team, rep[side]["subs_left"])
         if keeper:
-            return idea("keeper", *keeper) if "keeper" not in keys else None
-        less, more = round((1 - math.exp(co["red_own"])) * 100), round((math.exp(co["red_opp"]) - 1) * 100)
-        if t["red"] > o["red"] and "red" not in keys and d >= 0 and left and last_off(team) in ("D", "M"):
-            return idea("red", "Bir hücumcu çıksın, savunma ağırlıklı bir oyuncu girsin",
-                        f"Takım bir kişi eksik. Geçmiş maçlarda eksik kalan takım yaklaşık %{less} daha az, rakibi %{more} daha çok gol attı.")
-        if o["red"] > t["red"] and "opp_red" not in keys and d <= 0 and rival.red:
-            return idea("opp_red", "Rakip bir kişi eksik, tempo artsın",
-                        f"Geçmiş maçlarda rakibi eksik kalan takım yaklaşık %{more} daha çok gol attı.")
-        ms, os_ = t["stats"].get("shots"), o["stats"].get("shots")
-        if ms is None or os_ is None or not left:
-            return None
-        if m.status == "HT":
-            if os_ - ms >= 4 and "ht" not in keys:
-                seen = load_facts()["half_time_shots"]
-                return idea("ht", "Orta saha güçlensin",
-                            f"{self._shots(rep)} Geçmiş maçlarda devreye en az 4 şut önde giren takım ikinci yarıda %{round(seen['ahead_4'][1] * 100)} "
-                            f"oranında gol attı. Şutlar dengeliyse bu oran %{round(seen['level'][1] * 100)}.")
-            return None
-        mine, theirs = t["last15"], o["last15"]
-        if m.period == 2 and mine and theirs and self._since(side, m, "idea") >= GAP_IDEA \
-                and theirs["shots"] >= 4 and theirs["shots"] >= 2 * max(1, mine["shots"]):
-            return idea("press", "Rakip baskı kuruyor, orta sahaya taze oyuncu girsin",
-                        f"Son 15 dakikada rakip {theirs['shots']:.0f}, bu takım {mine['shots']:.0f} şut çekti.")
+            return {"kind": "idea", "key": "keeper", "title": keeper[0], "why": keeper[1]} if "keeper" not in keys else None
+        for key in ("red", "opp_red", "ht", "chase", "press"):
+            if key in keys if key != "press" else self._since(side, m, "idea") < GAP_IDEA:
+                continue
+            text = self._text(key, m, rep, side, other, first=True)
+            if text:
+                return {"kind": "idea", "key": key, "title": text[0], "why": text[1]}
         return None
+
+    def _standing(self, m: MatchNow, rep: dict[str, Any], side: str, other: str) -> Optional[dict[str, Any]]:
+        """The newest idea with the numbers of this minute, as long as it still fits: a change of the team itself
+        answers it, whatever the change was."""
+        idea = next((i for i in reversed(self.said[side]) if i["kind"] == "idea" and i["key"] != "keeper"), None)
+        if idea is None or (idea["key"] in ("ht", "opp_red") and self._at(m) - idea["at"] > IDEA_SHOWN):
+            return None
+        changed = any(mn + (100 if per == 2 else 0) >= idea["at"] for per, mn in getattr(m, side).sub_minutes)
+        text = None if changed and idea["key"] != "opp_red" else self._text(idea["key"], m, rep, side, other)
+        return {**idea, "title": text[0], "why": text[1]} if text else None
+
+    def _text(self, key: str, m: MatchNow, rep: dict[str, Any], side: str, other: str, first: bool = False) -> Optional[tuple[str, str]]:
+        """Title and sentence of an idea, or None when it does not fit this minute. ``first``: is it time to bring it up?"""
+        t, o, team, rival = rep[side], rep[other], getattr(m, side), getattr(m, other)
+        d, left, co = t["goals"] - o["goals"], t["subs_left"], load_model()["variants"]["shots"]["coef"]
+        less, more = round((1 - math.exp(co["red_own"])) * 100), round((math.exp(co["red_opp"]) - 1) * 100)
+        if key == "opp_red":
+            return ("Rakip bir kişi eksik, tempo artsın", f"Geçmiş maçlarda aynı skor ve şut sayısında rakibi eksik kalan takım yaklaşık %{more} "
+                    "daha çok gol attı.") if o["red"] > t["red"] and d <= 0 and rival.red else None
+        if not left:
+            return None  # everything below needs a change
+        if key == "red":
+            pid = next((e.get("pid") for e in reversed(m.events) if e["type"] == "red" and e["team"] == team.name and not e.get("bench")), None)
+            gone = team.players[pid].line if pid in team.players else None
+            return ("Bir hücumcu çıkıp savunmacı girebilir", "Takım bir kişi eksik. Geçmiş maçlarda aynı skor ve şut sayısında eksik kalan takım "
+                    f"yaklaşık %{less} daha az, rakibi %{more} daha çok gol attı.{_on_bench(team, 'D')}") \
+                if t["red"] > o["red"] and gone in ("D", "M") else None
+        ms, os_ = t["stats"].get("shots"), o["stats"].get("shots")
+        if key == "ht":
+            if ms is None or os_ is None or os_ - ms < 4 or (first and m.status != "HT"):
+                return None
+            seen = load_facts()["half_time_shots"]
+            then = f"İlk yarıda ş{self._shots(rep)[1:]}" if m.status == "HT" else self._shots(rep)
+            return "Orta saha güçlensin", (f"{then} Geçmiş maçlarda devreye en az 4 şut önde giren takım ikinci yarıda "
+                                           f"%{round(seen['ahead_4'][1] * 100)} oranında gol attı, şutlar dengeliyse bu oran %{round(seen['level'][1] * 100)}."
+                                           f"{_on_bench(team, 'M')}")
+        if key == "chase":
+            if m.status != "2H" or m.clock < 75 or not -2 <= d < 0 or not _on_bench(team, "F") or not any(p.line == "D" for p in team.on_pitch()):
+                return None
+            n, k = load_facts()["chase"]
+            return "Bir savunmacı çıkıp hücumcu girebilir", (f"Geride olan takımların 75. dakikadan sonra çıkardığı {n} oyuncunun {part(k)} savunmacıydı."
+                                                             f"{_on_bench(team, 'F')}")
+        mine, theirs = t["last15"], o["last15"]
+        if m.status != "2H" or abs(d) >= 3 or not mine or not theirs or theirs["shots"] < 4 or theirs["shots"] < 2 * max(1, mine["shots"]):
+            return None
+        return "Rakip baskı kuruyor", f"Son 15 dakikada rakip {theirs['shots']:.0f}, bu takım {mine['shots']:.0f} şut çekti.{_on_bench(team, 'M')}"
 
     @staticmethod
     def _shots(rep: dict[str, Any]) -> str:
@@ -254,61 +319,94 @@ class Advisor:
         if goal and (ht or goal["half"] != m.period or not 0 <= m.clock - goal["at"] <= 3):
             goal = None
         fresh = f"Skor {rep['home']['goals']}–{rep['away']['goals']} oldu. " if goal else ""
+        free = " Devre arasında yapılan değişiklik 3 seferden sayılmaz." if ht else ""
 
         def line(kind: str, title: str, why: str, **more: Any) -> dict[str, Any]:
-            return {"kind": kind, "title": title, "why": (fresh + why).strip(), **more}
+            return {"kind": kind, "title": title, "why": (fresh + why + (free if kind in ("sub", "wait") else "")).strip(), **more}
 
-        idea = next((i for i in reversed(self.said[side]) if i["kind"] == "idea" and self._at(m) - i["at"] <= IDEA_SHOWN), None)
         keeper = self._keeper(team, left)
         if keeper:
             return line("idea", *keeper)
+        idea = self._standing(m, rep, side, other)
         if m.period == 1:
             if idea:
                 return line("idea", idea["title"], idea["why"])
+            if t["red"]:
+                return line("wait", f"Takım {'bir' if t['red'] == 1 else t['red']} kişi eksik",
+                            f"{self._shots(rep)} Devre arasında yapılan değişiklik 3 seferden sayılmaz.".strip())
             n, share = load_facts()["first_half_changes"]
             return line("wait", "Değişiklik için erken", " ".join(x for x in (self._shots(rep), (
                 f"Geçmiş maçlardaki {n:,} değişikliğin yalnızca %{part(round(share * 100))} ilk yarıda yapıldı.").replace(",", ".")) if x))
         if not team.players:
-            return line("idea", idea["title"], idea["why"]) if idea else line("none", "İsim öneremiyoruz", "Yayında kadro bilgisi yok.")
+            return line("idea", idea["title"], idea["why"]) if idea else line("none", "İsim öneremiyoruz", "Veri kaynağı kadro bilgisi göndermiyor.")
         if left == 0:
-            return line("done", *self._no_change_left(m, team, t["subs_used"]))
+            return line("idea", idea["title"], idea["why"]) if idea else line("done", *self._no_change_left(m, team, t["subs_used"]))
         picks = self._picks(m, rep, side, d)
-        free = " Devre arasında yapılan değişiklik 3 seferden sayılmaz."
         if picks:
             first, second = picks[0], picks[1] if len(picks) > 1 and left >= 2 else None
-            why = self._reasons(m, first, goal and goal.get("pid"))
-            stood = int((self._at(m) - self.held[side][2]) // 5 * 5)
+            why = self._reasons(m, first)
+            if self.on_card.get(side, (None,))[0] != first["id"]:
+                self.on_card[side] = (first["id"], self._at(m))
+            stood = int((self._at(m) - self.on_card[side][1]) // 5 * 5)
             if stood >= 15:
                 why.insert(0, f"{stood} dakikadır ilk aday.")
-            if not ht and MAX_WINDOWS - t["windows_used"] == 1 and left >= 2 and m.clock >= 60 and not (m.knockout and d == 0 and m.clock >= 80):
-                why.insert(0, f"Tek sefer kaldı: kalan {left} değişiklik ancak birlikte yapılabilir.")
-            also = {"title": f"{second['name']}, yerine {either(self._named(second))}", "out_id": second["id"]} if second else None
-            return line("sub", self._title(m, first), " ".join(why) + (free if ht else ""), out_id=first["id"], in_id=first["in"][0]["id"],
-                        second=also, _first=first, _second=second)
+            also = {"title": f"{second['name']}, yerine {either(self._named(second))}", "out_id": second["id"], "named": self._named(second)} if second else None
+            return line("sub", self._title(m, first), " ".join(why), out_id=first["id"], in_id=first["in"][0]["id"], named=self._named(first),
+                        second=also, **({"tip": idea["title"]} if idea else {}), _first=first, _second=second)
         if idea:
             return line("idea", idea["title"], idea["why"])
         if not ht and m.clock >= 90:
-            n, k = load_facts()["added_time_changes"]
-            return line("wait", "Kalan süre kısa", f"{left} değişiklik hakkı duruyor. Geçmiş maçlarda bu anda hakkı kalan {n} takımın "
-                        f"{part(k)} uzatma dakikalarında değişiklik yaptı.")
+            if m.knockout and d == 0:
+                return line("wait", "Maç uzayabilir", f"{left} değişiklik hakkı duruyor, uzatmada da kullanılabilir.")
+            k, rows = int(m.clock - 90), load_facts()["added_time_changes"]
+            seen = f" Geçmiş maçlarda {f'90+{k}' if k else '90'}. dakikada hakkı kalan {rows[k][0]} takımın {part(rows[k][1])} daha sonra değişiklik yaptı." \
+                if k < len(rows) else ""
+            return line("wait", "Kalan süre kısa", f"{left} değişiklik hakkı duruyor.{seen}")
+        top = t["off"][0] if t["off"] else None
         near = next((o for o in t["off"] if not _usually_stays(o)), None)
         if near and not near["fits"] and near["p"] >= self._limit(m, d):
+            unknown = sum(p.line is None for p in team.bench())
+            if unknown:
+                return line("wait", "İsim öneremiyoruz", f"Çıkması en olası oyuncu {near['name']}. {unknown} yedeğin mevkisini bilmiyoruz.")
             return line("wait", "Yedekte uygun isim yok", f"Çıkması en olası oyuncu {near['name']}, ama yedeklerde yerine uygun biri görünmüyor.")
-        why = f"En yakın aday {near['name']}: {how_often(near['p'])} böyle bir oyuncuyu {self._window(m)} oyundan alıyor." \
-            if near and near["p"] >= 0.15 else "Bu dakikada ve bu skorda benzer oyuncular nadiren oyundan alınıyor."
-        if ht and d < 0:
-            n, k = load_facts()["half_time_changes"]["behind"]
-            why += f" Yine de devreye geride giren {n} takımın {part(k)} devrede değişiklik yaptı."
-        return line("wait", ("Devrede" if ht else "Şu an") + " öne çıkan bir değişiklik yok", why + (free if ht else ""))
+        share, teams = self._teams(m, d)
+        return line("wait", "Devrede öne çıkan bir isim yok" if ht else "Değişiklik beklenir, çıkacak isim belirsiz" if share >= DUE
+                    else "Şu an öne çıkan bir isim yok",
+                    self._quiet(m, top, near) + teams + (_on_bench(team, "F") if d < 0 and m.clock >= 60 else ""))
+
+    def _quiet(self, m: MatchNow, top: Optional[dict[str, Any]], near: Optional[dict[str, Any]]) -> str:
+        """Why nobody is named."""
+        if top and top["p"] >= SAYS and _usually_stays(top):
+            starts, taken = top["before"] if top["before"][0] else top["past"]
+            return f"Çıkması en olası oyuncu {top['name']}, ama ilk 11’de başladığı {starts} maçın " \
+                   f"{_in_part(starts - taken) if taken else 'hiçbirinde'} oyundan alınmadı."
+        if near and near["p"] >= SAYS:
+            return f"En yakın aday {near['name']}. {self._often(m, near)}"
+        return f"Benzer oyuncular {self._window(m)} nadiren oyundan alınıyor."
+
+    @staticmethod
+    def _teams(m: MatchNow, d: int) -> tuple[float, str]:
+        """What whole teams did from here, as a share and in words: the model above only knows single men."""
+        f = load_facts()
+        if m.status == "HT":
+            n, k = f["half_time_changes"][("level", "ahead", "behind")[_sign(d)]]
+            return k / n, f" Geçmiş maçlarda devreye {('berabere', 'önde', 'geride')[_sign(d)]} giren {n} takımın {part(k)} devrede değişiklik yaptı."
+        mn = int(min(m.clock, 85) // 5 * 5)
+        n, k = f["soon"].get(f"{mn}:{_sign(d)}") or (0, 0)
+        if n < 30:
+            return 0.0, ""
+        return k / n, f" Geçmiş maçlarda {f'{mn}. dakikada' if mn > 45 else 'ikinci yarıya başlarken'} {('berabere', 'önde', 'geride')[_sign(d)]} " \
+                      f"olan ve hakkı kalan {n} takımın {part(k)} {'15 dakika içinde' if mn < 80 else 'maç bitmeden'} değişiklik yaptı."
 
     @staticmethod
     def _no_change_left(m: MatchNow, team: TeamNow, used: int) -> tuple[str, str]:
         unused = MAX_SUBS - used
+        # one more man may come on in extra time; which cups allow it the feed does not say, the tournaments do
+        extra = f" Maç uzarsa {unused + 1} değişiklik {'daha ' if used else ''}yapılabilir." if m.knockout and m.neutral else \
+            f" Maç uzarsa kalan {unused} değişiklik yapılabilir." if m.knockout and unused > 0 else ""
         if unused <= 0:
-            return "Değişiklik hakkı bitti", f"{used} değişiklik de yapıldı."
-        per, minute = max(team.sub_minutes)
-        if per == m.period and m.clock - minute <= JUST_NOW:
-            return "Son değişiklik seferi kullanılıyor", f"Oyun başlamadan {unused} değişiklik daha yapılabilir, sonra hak kalmıyor."
-        if m.knockout:
-            return "Normal sürede değişiklik hakkı bitti", f"3 sefer de kullanıldı. Maç uzarsa kalan {unused} değişiklik o zaman yapılabilir."
-        return "Değişiklik hakkı bitti", f"3 sefer de kullanıldı, {unused} değişiklik hakkı boşa gitti."
+            return "Değişiklik hakkı bitti", f"{used} değişiklik de yapıldı.{extra}"
+        if just_changed(m, team):
+            return "3 değişiklik seferi de kullanıldı", f"Oyun yeniden başladıysa kalan {unused} hak {'normal sürede ' if m.knockout else ''}kullanılamaz.{extra}"
+        return ("Normal sürede değişiklik hakkı bitti" if m.knockout else "Değişiklik hakkı bitti",
+                f"3 sefer de kullanılmış görünüyor, kalan {unused} hak {'normal sürede ' if m.knockout else ''}kullanılamaz.{extra}")

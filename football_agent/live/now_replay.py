@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import json
 from collections import Counter
+from functools import lru_cache
 from typing import Any, Iterator, Optional
 
+from ..providers import transfermarkt_open as tm
 from . import statsbomb as sb
 from .advise import Advisor
-from .goal_data import _path, season
+from .goal_data import TOURNAMENTS, _path, season
 from .now import LINE_OF, MatchNow, PlayerNow, TeamNow, _substitute, minute_label, remember, report
 
 _COUNT = ("shots", "on_target", "corners", "fouls", "yellow", "red", "passes")
@@ -16,7 +18,21 @@ _ON_TARGET = ("Goal", "Saved", "Saved to Post")
 # how the players write their own names, where the open data drops or changes letters
 _NAMES = {"Kenan Yildiz": "Kenan Yıldız", "Ferdi Kadioglu": "Ferdi Kadıoğlu", "Kerem Aktürkoglu": "Kerem Aktürkoğlu", "Zeki Celik": "Zeki Çelik",
           "Samet Akaydin": "Samet Akaydın", "Dayotchanculle Upamecano": "Dayot Upamecano", "Alexis MacAllister": "Alexis Mac Allister",
-          "Randal Kolo": "Randal Kolo Muani", "Enzo Fernandez": "Enzo Fernández", "Daniel Olmo": "Dani Olmo", "Daniel Carvajal": "Dani Carvajal"}
+          "Randal Kolo": "Randal Kolo Muani", "Enzo Fernandez": "Enzo Fernández", "Daniel Olmo": "Dani Olmo", "Daniel Carvajal": "Dani Carvajal",
+          "Yahia Attiyat allah": "Yahia Attiyat Allah", "Martin Hongla Yma II": "Martin Hongla", "Otávio Edmilson da Silva Monteiro": "Otávio",
+          "Marco Asensio Willemsen": "Marco Asensio", "Andrei Burcă Andonie": "Andrei Burcă", "Cristian Roldán León": "Cristian Roldán",
+          "Keysher Fuller Spence": "Keysher Fuller", "Warren Zaire Emery": "Warren Zaïre-Emery"}
+
+
+# A substitute seen for less than this elsewhere in the competition tells little: he is listed in the place of the man
+# he replaced, sometimes for seconds. Of 41 such men whom the player file knows, it named the right line for 30.
+SEEN_ENOUGH, SEEN_AT_ALL = 20 * 60, 5 * 60
+_FILE_POSITION = {"Goalkeeper": "GK", "Centre-Back": "CB", "Left-Back": "LB", "Right-Back": "RB", "Defensive Midfield": "DM",
+                  "Central Midfield": "CM", "Attacking Midfield": "AM", "Left Midfield": "LW", "Right Midfield": "RW",
+                  "Left Winger": "LW", "Right Winger": "RW", "Second Striker": "ST", "Centre-Forward": "ST"}
+_FILE_COUNTRY = {"South Korea": "Korea, South", "Turkey": "Türkiye"}
+# three men whose minutes elsewhere in the competition were in a place that is not theirs, set by hand
+_BY_HAND = {"Yahya Jabrane": "CM", "Diogo Jota": "LW", "Mattéo Guendouzi": "CM"}
 
 
 def _names(match: dict[str, Any]) -> dict[int, str]:
@@ -48,8 +64,30 @@ def _main_position(held: Counter) -> str:
     return max((pos for pos in held if LINE_OF[pos] == line), key=lambda pos: (held[pos], pos))
 
 
-def usual_positions(meta: dict[str, Any], exclude: int) -> dict[int, str]:
-    """player id -> usual position in the competition's *other* cached matches (earlier and later ones)."""
+@lru_cache(maxsize=1)
+def _player_file() -> dict[str, set[tuple[str, str]]]:
+    """name -> {(country, position)} from the open player snapshot of ``tm-download``; empty without it."""
+    out: dict[str, set[tuple[str, str]]] = {}
+    path = tm.cache_dir() / "players.csv.gz"
+    for r in tm._rows(path) if path.exists() else ():
+        if r["sub_position"] in _FILE_POSITION:
+            out.setdefault(tm.name_key(r["name"]), set()).add((r["country_of_citizenship"], _FILE_POSITION[r["sub_position"]]))
+    return out
+
+
+def _filed_position(p: dict[str, Any], team: str) -> Optional[str]:
+    """His position in the player file; None when it does not know him, or knows namesakes in different lines."""
+    country = _FILE_COUNTRY.get(team, team)
+    for name in (p.get("player_nickname"), p["player_name"]):
+        hits = {pos for c, pos in _player_file().get(tm.name_key(name), ()) if c in (country, "")} if name else set()
+        if hits:
+            return min(hits) if len({LINE_OF[pos] for pos in hits}) == 1 else None
+    return None
+
+
+def usual_positions(meta: dict[str, Any], exclude: int, lineups: list[dict[str, Any]] = ()) -> dict[int, str]:
+    """player id -> usual position: where he played in the competition's *other* cached matches (earlier and later
+    ones) if that was for 20 minutes or more, else what the player file says, else what little was seen of him."""
     seen: dict[int, Counter] = {}
     for m in sb.matches(meta["competition"]["competition_id"], meta["season"]["season_id"]):
         path = sb.cache_dir() / f"lineups/{m['match_id']}.json"
@@ -60,32 +98,66 @@ def usual_positions(meta: dict[str, Any], exclude: int) -> dict[int, str]:
                 held = _held(p)
                 if held:
                     seen.setdefault(p["player_id"], Counter()).update(held)
-    return {k: _main_position(c) for k, c in seen.items()}
+    out = {k: _main_position(c) for k, c in seen.items() if sum(c.values()) >= SEEN_AT_ALL or "GK" in c}
+    for team in lineups:
+        for p in team["lineup"]:
+            held, hand = seen.get(p["player_id"], Counter()), _BY_HAND.get(p.get("player_nickname") or p["player_name"])
+            if hand:
+                out[p["player_id"]] = hand
+            elif sum(held.values()) < SEEN_ENOUGH and "GK" not in held:
+                pos = _filed_position(p, team["team_name"])
+                if pos:
+                    out[p["player_id"]] = pos
+    return out
 
 
 def load(match_id: int, offline: bool = False) -> dict[str, Any]:
     match = sb.load_match(match_id, offline=offline, meta=sb.find_match_meta(match_id, offline=offline))
-    past, came_on = earlier_matches(match["meta"], match_id)
-    return {**match, "usual": usual_positions(match["meta"], match_id), "past": past, "came_on": came_on}
+    return {**match, "usual": usual_positions(match["meta"], match_id, match["lineups"]), **earlier_matches(match["meta"], match_id)}
 
 
-def earlier_matches(meta: dict[str, Any], match_id: int) -> tuple[dict[int, tuple[int, int]], dict[int, int]]:
-    """From the competition's matches before this one: player id -> (starts, taken off in how many), and
-    player id -> how often he came on as a substitute."""
+_season = lru_cache(maxsize=None)(season)
+
+
+@lru_cache(maxsize=1)
+def _all_starts() -> dict[int, list[tuple[str, bool]]]:
+    """player id -> (date, taken off, injuries aside) of every start in the tournaments on disk, oldest first."""
+    out: dict[int, list[tuple[str, bool]]] = {}
+    for m in sorted((m for ids in TOURNAMENTS.values() if _path(*ids).exists() for m in _season(*ids)), key=lambda m: m["date"]):
+        off = {r[4] for r in m["rows"] if r[3] == "sub" and r[7] != "Injury"}
+        for _, pid, _ in m["xi"]:
+            out.setdefault(pid, []).append((m["date"], pid in off))
+    return out
+
+
+def earlier_matches(meta: dict[str, Any], match_id: int) -> dict[str, dict[int, Any]]:
+    """What was known of each player before this match. ``past``: (starts, taken off in how many) in this competition,
+    ``past_out``: came off in how many of them, injuries included, ``came_on``: how often he came on as a substitute,
+    ``before``: (starts, taken off) over all tournaments on disk."""
     ids = (meta["competition"]["competition_id"], meta["season"]["season_id"])
     if not _path(*ids).exists():  # needs the compact season; without it the history is simply unknown
-        return {}, {}
+        return {}
     from .goal_fit import past_starts
 
-    ms = season(*ids)
+    ms = _season(*ids)
     i = next(i for i, m in enumerate(ms) if m["id"] == match_id)
-    return past_starts(ms)[i], dict(Counter(r[5] for m in ms[:i] for r in m["rows"] if r[3] == "sub"))
+    out = Counter()
+    for m in ms[:i]:
+        gone = {r[4] for r in m["rows"] if r[3] == "sub"}
+        out.update(pid for _, pid, _ in m["xi"] if pid in gone)
+    before = {}
+    for pid, starts in _all_starts().items():
+        known = [off for day, off in starts if day < ms[i]["date"]]
+        if known:
+            before[pid] = (len(known), sum(known))
+    return {"past": past_starts(ms)[i], "past_out": out, "before": before,
+            "came_on": Counter(r[5] for m in ms[:i] for r in m["rows"] if r[3] == "sub")}
 
 
 def start(match: dict[str, Any]) -> MatchNow:
     raw, meta, usual = match["raw"], match["meta"], match.get("usual") or {}
     names = _names(match)
-    past, came_on = match.get("past") or {}, match.get("came_on") or {}
+    past, came_on, out, before = (match.get(k) or {} for k in ("past", "came_on", "past_out", "before"))
     sides = []
     for s in ("home", "away"):
         tname = meta[f"{s}_team"][f"{s}_team_name"]
@@ -96,14 +168,15 @@ def start(match: dict[str, Any]) -> MatchNow:
                 for r in e["tactics"]["lineup"]:
                     pid, pos = r["player"]["id"], sb.POSITION_MAP.get(r["position"]["name"])
                     t.players[pid] = PlayerNow(pid, names.get(pid, r["player"]["name"]), LINE_OF.get(pos), pos, True, True, 0.0, shots=0, fouls=0,
-                                                past=past.get(pid, (0, 0)))
+                                                past=past.get(pid, (0, 0)), past_out=out.get(pid, 0), before=before.get(pid, (0, 0)))
         for team in match["lineups"]:
             if team["team_name"] == tname:
                 for p in team["lineup"]:
-                    # a substitute's position in this match would reveal the future: use his other matches
+                    # a substitute's position in this match would reveal the future: see usual_positions
                     pos = usual.get(p["player_id"])
                     t.players.setdefault(p["player_id"], PlayerNow(p["player_id"], names[p["player_id"]], LINE_OF.get(pos), pos, shots=0, fouls=0,
-                                                                          came_on=came_on.get(p["player_id"], 0)))
+                                                                          came_on=came_on.get(p["player_id"], 0),
+                                                                          before=before.get(p["player_id"], (0, 0))))
         sides.append(t)
     return MatchNow(match["match_id"], "1H", 0, None, *sides,
                     league=f"{meta['competition']['competition_name']} {meta['season']['season_name']}",
@@ -192,7 +265,7 @@ def shots(match: dict[str, Any]) -> list[list[Any]]:
         if e["type"]["name"] == "Shot" and e["period"] <= 2:
             q, res = e["shot"], e["shot"]["outcome"]["name"]
             out.append([e["period"], e["minute"] + 1, int(e["team"]["name"] != home), *(round(v, 1) for v in e["location"][:2]),
-                        round(q.get("statsbomb_xg") or 0, 3), 2 if res == "Goal" else int(res in _ON_TARGET),
+                        round(q.get("statsbomb_xg") or 0, 5), 2 if res == "Goal" else int(res in _ON_TARGET),
                         names.get(e["player"]["id"], e["player"]["name"]), int((q.get("type") or {}).get("name") == "Penalty")])
     return out
 

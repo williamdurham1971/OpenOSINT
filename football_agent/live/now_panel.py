@@ -23,12 +23,12 @@ def frame(r: dict[str, Any]) -> dict[str, Any]:
     return {
         "status": r["status"], "minute": r["minute"], "extra": r["extra"],
         **{s: {"name": r[s]["name"], "goals": r[s]["goals"], "red": r[s]["red"],
-               "stats": {k: round(v, 4) if isinstance(v, float) else v for k, v in r[s]["stats"].items()},
+               "stats": {k: round(v, 6) if isinstance(v, float) else v for k, v in r[s]["stats"].items()},
                "subs": r[s]["subs_used"], "windows": r[s]["windows_used"], "left": r[s]["subs_left"]} for s in ("home", "away")},
         "forecast": fc and {"result": fc["result"], "any": fc["goal_next"]["any"], "more": fc["another_goal"],
                             "again": [fc["scores_again"][s] for s in ("home", "away")], "grid": fc["grid"], "if_goal": fc["if_goal"]},
         "pl": {s: [[p["id"], p["off"], p["goal"]] for p in r[s]["squad"] if "off" in p] for s in ("home", "away")},
-        "advice": {s: [{k: a[k] for k in ("kind", "title", "why", "or", "out_id", "in", "in_id", "first", "score", "minute", "extra", "half") if k in a}
+        "advice": {s: [{k: a[k] for k in ("kind", "title", "why", "or", "out_id", "in", "in_id", "first", "score", "minute", "extra", "half", "named") if k in a}
                        for a in r["advice"][s]] for s in ("home", "away")},
         "now": r["now"],
     }
@@ -74,9 +74,10 @@ def game(reports: list[dict[str, Any]], counts: bool = True) -> dict[str, Any]:
             f["now"] = [texts.setdefault(json.dumps(f["now"][s], ensure_ascii=False), len(texts)) for s in ("home", "away")]
         frames_.append(f)
     return {
-        "league": last["league"], "knockout": last["knockout"], "after": last["after"], "kickoff": last["kickoff"],
+        "league": last["league"], "knockout": last["knockout"], "neutral": last["neutral"], "after": last["after"], "kickoff": last["kickoff"],
         "strength": last["strength_known"], "events": list(events.values()),
-        "squad": {s: [[p["id"], p["name"], p["line"], p["starter"], p["rating"]] for p in squad[s].values()] for s in ("home", "away")},
+        # a line that is only assumed (he came on for somebody of that line) is not shown as known
+        "squad": {s: [[p["id"], p["name"], None if p.get("assumed") else p["line"], p["starter"], p["rating"]] for p in squad[s].values()] for s in ("home", "away")},
         # does the feed send player totals at all? if not, a zero would be invented
         "counted": {s: any(p["count"] for p in squad[s].values()) for s in ("home", "away")},
         "counts": list(COUNTS), "acts": acts, "texts": [json.loads(t) for t in texts], "frames": frames_,
@@ -103,7 +104,7 @@ def _advice_evidence() -> Optional[dict[str, Any]]:
     n = sum(s["sub_advice"] for s in sets)
     mean = lambda k: round(sum(s[k] * s["sub_advice"] for s in sets) / n, 3)  # noqa: E731
     as_said = sum(s["taken_off_as_said"] for s in sets)
-    return {"matches": sum(s["matches"] for s in sets), "n": n, "hit": mean("taken_off_within_15"),
+    return {"matches": sum(s["matches"] for s in sets), "n": n, "men": sum(s["men"] for s in sets), "hit": mean("taken_off_within_15"),
             "random": mean("random_player_within_15"), "later": mean("taken_off_before_90"),
             "named": round(sum(s["replacement_named"] * s["taken_off_as_said"] for s in sets) / max(1, as_said), 3)}
 

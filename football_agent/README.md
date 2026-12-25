@@ -186,9 +186,13 @@ Aşağıdaki modüller `python -m football_agent <komut>` ve FastAPI (`python -m
   bitiş skoru tablosu, "gol olursa ne değişir", geçmişte aynı durumdaki maçlar (`live-facts`), oyuncu listesi ve tek oyuncu
   takibi (oyundan alınma ve gol olasılığı), şut haritası, maç sonu özeti ve tahminlerin sınanma sonucu.
 - **Öneri akışı** (`live/advise.py`): "Şimdi" kartında o dakikanın cevabı, günlükte dakikasıyla her öneri ve akıbeti.
-  Değişiklikler teknik direktörlerin alışkanlığından gelir (AUC 0,81, oyuncunun önceki maçlarda oyundan alınma sıklığı dahil).
-  115 maçta önerilen 615 ismin %37'si 15 dk içinde gerçekten çıktı, rastgele %16; çıkanların %41'inde giren de önerilen
-  isimdi (`advice-check`). Hamlenin maçı kazandıracağını göstermez; "orta saha güçlensin" gibi fikirler basit kurallardır.
+  Değişiklikler teknik direktörlerin alışkanlığından gelir (AUC 0,81, oyuncunun önceki maçlarda oyundan alınma sıklığı dahil);
+  model yalnızca hâlâ değişiklik hakkı olan takımlardan öğrenir. 115 maçta 519 oyuncu için verilen 592 önerinin %35'inde oyuncu
+  15 dk içinde gerçekten çıktı, rastgele %16; çıkanların %44'ünün yerine önerilen bir ya da iki isimden biri girdi
+  (`advice-check`). Hamlenin maçı kazandıracağını göstermez. Fikirler ("rakip baskı kuruyor", "bir savunmacı çıkıp hücumcu
+  girebilir") basit kurallardır; koşul bitince ya da takım değişiklik yapınca ekrandan kalkar.
+- Kayıtlarda yedeğin mevkisi turnuvanın öteki maçlarından, orada 20 dakikadan az oynadıysa açık oyuncu dosyasından gelir:
+  önce `tm-download` çalıştırın (dosya yoksa mevki boş kalır). Canlı veride mevkiyi API-Football gönderir.
 - Takip dakikada en fazla bir istek atar, günlük bütçeyi aşmaz, uzatmalı maça pay bırakır ve ilk API hatasında durur.
 - **Yalnızca araştırma:** StatsBomb sözleşmesi (madde 1.2.2) bu veriden türetilen analizin ticari kullanımını yasaklar.
 

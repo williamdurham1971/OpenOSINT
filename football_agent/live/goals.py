@@ -12,7 +12,7 @@ import math
 from dataclasses import dataclass, field, replace
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Iterable, Optional
 
 MODEL_PATH = Path(__file__).resolve().parent.parent / "data" / "goal_model.json"
 BINS = 20  # 0-8: 0-45 by 5 min, 9: first-half stoppage, 10-18: 45-90, 19: second-half stoppage
@@ -223,6 +223,26 @@ def sub_features(c: int, line: str, yellow: bool, entered: bool, lead: int, used
     row += [float(d == v and line == ln) for v in (-1, 1) for ln in "DMF"]
     row.append((past[1] + 1) / (past[0] + 2) - 0.5 if past[0] else 0.0)
     return row
+
+
+MAX_SUBS, MAX_WINDOWS = 5, 3
+
+
+def windows(subs: Iterable[tuple[int, float]]) -> int:
+    """Stoppages used for substitutions. Half-time is free; changes a minute apart are one stoppage."""
+    n, prev = 0, None
+    for per, mn in sorted(subs):
+        if per == 2 and mn <= 45:
+            continue
+        if prev is None or prev[0] != per or mn - prev[1] > 1:
+            n += 1
+        prev = (per, mn)
+    return n
+
+
+def can_change(subs: list[tuple[int, float]], half_time: bool = False) -> bool:
+    """Has a team with these changes one left?"""
+    return len(subs) < MAX_SUBS and (half_time or windows(subs) < MAX_WINDOWS)
 
 
 def less_time(p: float, minute: float, model: dict[str, Any]) -> float:

@@ -1642,107 +1642,107 @@
    "Euro 2024": 51,
    "Copa America 2024": 32
   },
-  "player_moments": 44546,
-  "base_rate": 0.1233,
-  "auc": 0.8146,
-  "auc_time_and_line_only": 0.7025,
-  "top3_hit_rate": 0.264,
-  "random_player_rate": 0.1234,
+  "player_moments": 41407,
+  "base_rate": 0.1323,
+  "auc": 0.8072,
+  "auc_time_and_line_only": 0.6995,
+  "top3_hit_rate": 0.2827,
+  "random_player_rate": 0.1323,
   "calibration": [
    {
     "from": 0,
     "to": 0.05,
-    "n": 17423,
-    "predicted": 0.019,
-    "observed": 0.02
+    "n": 14720,
+    "predicted": 0.02,
+    "observed": 0.021
    },
    {
     "from": 0.05,
     "to": 0.1,
-    "n": 8442,
+    "n": 8160,
     "predicted": 0.073,
-    "observed": 0.065
+    "observed": 0.066
    },
    {
     "from": 0.1,
     "to": 0.15,
-    "n": 5067,
+    "n": 4851,
     "predicted": 0.124,
-    "observed": 0.12
+    "observed": 0.119
    },
    {
     "from": 0.15,
     "to": 0.2,
-    "n": 3528,
+    "n": 3351,
     "predicted": 0.174,
-    "observed": 0.175
+    "observed": 0.167
    },
    {
     "from": 0.2,
     "to": 0.25,
-    "n": 2781,
+    "n": 2719,
     "predicted": 0.224,
-    "observed": 0.223
+    "observed": 0.234
    },
    {
     "from": 0.25,
     "to": 0.3,
-    "n": 2002,
+    "n": 2128,
     "predicted": 0.274,
-    "observed": 0.282
+    "observed": 0.285
    },
    {
     "from": 0.3,
     "to": 0.4,
-    "n": 2888,
-    "predicted": 0.343,
-    "observed": 0.376
+    "n": 3041,
+    "predicted": 0.346,
+    "observed": 0.372
    },
    {
     "from": 0.4,
     "to": 0.6,
-    "n": 2244,
-    "predicted": 0.471,
-    "observed": 0.447
+    "n": 2281,
+    "predicted": 0.473,
+    "observed": 0.449
    },
    {
     "from": 0.6,
     "to": 1.0,
-    "n": 171,
-    "predicted": 0.649,
+    "n": 156,
+    "predicted": 0.645,
     "observed": 0.526
    }
   ],
   "after_85": [
    {
     "minute": 87,
-    "n": 3012,
-    "said": 0.061,
-    "happened": 0.07
+    "n": 2405,
+    "said": 0.09,
+    "happened": 0.086
    },
    {
     "minute": 89,
-    "n": 2661,
-    "said": 0.041,
-    "happened": 0.049
+    "n": 1934,
+    "said": 0.071,
+    "happened": 0.068
    },
    {
     "minute": 90,
-    "n": 2560,
-    "said": 0.033,
-    "happened": 0.04
+    "n": 1714,
+    "said": 0.062,
+    "happened": 0.06
    },
    {
     "minute": 91,
-    "n": 2470,
-    "said": 0.028,
-    "happened": 0.034
+    "n": 1564,
+    "said": 0.055,
+    "happened": 0.052
    },
    {
     "minute": 93,
-    "n": 2118,
-    "said": 0.012,
-    "happened": 0.015
+    "n": 1125,
+    "said": 0.03,
+    "happened": 0.028
    }
   ]
  },

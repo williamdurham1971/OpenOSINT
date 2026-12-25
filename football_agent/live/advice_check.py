@@ -45,7 +45,7 @@ def one(match_id: int) -> dict[str, Any]:
             hit = bool(real and t0 <= real[0] < t0 + WINDOW)
             # everyone in the outfield at that minute, for comparison: 10 minus sendings-off
             taken = sum(1 for when, _ in off[side].values() if t0 <= when < t0 + WINDOW)
-            subs.append({"hit": hit, "later": bool(real), "random": taken / 10, "first": a["first"],
+            subs.append({"who": (match_id, a["out_id"]), "hit": hit, "later": bool(real), "random": taken / 10, "first": a["first"],
                          "in_named": hit and names.get(real[1]) in a["named"],
                          "in_listed": hit and names.get(real[1]) in [*a["named"], *a["or"]]})
     return {"subs": subs, "ideas": ideas, "empty": empty, "back": back}
@@ -65,7 +65,7 @@ def run(write: bool = True, workers: int = 4) -> dict[str, Any]:
         out["sets"][name] = {
             "matches": len(res), "teams_without_any_advice": sum(r["empty"] for r in res),
             "ideas_per_team": round(sum(r["ideas"] for r in res) / len(res) / 2, 1),
-            "subs_per_team": round(len(subs) / len(res) / 2, 1), "sub_advice": len(subs),
+            "subs_per_team": round(len(subs) / len(res) / 2, 1), "sub_advice": len(subs), "men": len({s["who"] for s in subs}),
             "taken_off_within_15": share("hit", subs), "random_player_within_15": share("random", subs),
             "taken_off_before_90": share("later", subs),
             "on_screen": len(first), "on_screen_within_15": share("hit", first), "on_screen_random": share("random", first),

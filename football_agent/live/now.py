@@ -13,13 +13,23 @@ from typing import Any, Iterable, Optional
 from ..models import POSITION_NEIGHBOURS, Club
 from ..providers.api_football import norm
 from .facts import goal_before_end, off_before_end, scorer_shares
-from .goals import LiveInput, TeamLive, forecast, if_goal, load_model, sub_probability
+from .goals import (
+    MAX_SUBS,
+    LiveInput,
+    TeamLive,
+    can_change,
+    forecast,
+    if_goal,
+    load_model,
+    sub_probability,
+    windows,
+)
 
 LINE_OF = {"GK": "G", "CB": "D", "LB": "D", "RB": "D", "DM": "M", "CM": "M", "AM": "M",
            "LW": "F", "RW": "F", "ST": "F"}
 LINE_TR = {"G": "kaleci", "D": "savunma", "M": "orta saha", "F": "hücum"}
-MAX_SUBS, MAX_WINDOWS = 5, 3
 RECENT_MIN = 15
+JUST_NOW = 2  # minutes after a change that may still belong to the same stoppage
 
 
 COUNTS = ("passes", "key_passes", "shots", "on_target", "goals", "assists", "dribbles", "tackles", "interceptions",
@@ -48,7 +58,10 @@ class PlayerNow:
     shots: Optional[int] = None
     fouls: Optional[int] = None
     role: Optional[str] = None
-    past: tuple[int, int] = (0, 0)  # recent starts, taken off in how many of them
+    past: tuple[int, int] = (0, 0)  # recent starts, taken off in how many of them (injuries aside where known)
+    past_out: Optional[int] = None  # the same with injuries, for the sentence on the page
+    before: tuple[int, int] = (0, 0)  # as ``past``, over every earlier match we know of him
+    assumed: bool = False  # his line is only a guess: like the man he replaced
     came_on: int = 0  # recent matches he entered as a substitute
     count: dict[str, float] = field(default_factory=dict)  # his own numbers in this match, see COUNTS
 
@@ -73,9 +86,7 @@ class TeamNow:
 
     def subs_left(self, half_time: bool = False) -> int:
         """Changes still possible. A change at half-time needs no stoppage of its own."""
-        if _windows(self.sub_minutes) >= MAX_WINDOWS and not half_time:
-            return 0
-        return max(0, MAX_SUBS - len(self.sub_minutes))
+        return MAX_SUBS - len(self.sub_minutes) if can_change(self.sub_minutes, half_time) else 0
 
 
 @dataclass
@@ -228,21 +239,9 @@ def _substitute(t: TeamNow, off: Optional[PlayerNow], on: Optional[PlayerNow], p
     if on:
         on.on, on.entered = True, minute
         if on.line is None and off:  # nothing known about him: assume like for like, as the fit does
-            on.line = off.line
+            on.line, on.assumed = off.line, True
     if counts:  # changes in extra time have an allowance of their own
         t.sub_minutes.append((period, minute))
-
-
-def _windows(subs: list[tuple[int, float]]) -> int:
-    """Stoppages used for substitutions. Half-time is free; changes a minute apart are one stoppage."""
-    n, prev = 0, None
-    for per, mn in sorted(subs):
-        if per == 2 and mn <= 45:
-            continue
-        if prev is None or prev[0] != per or mn - prev[1] > 1:
-            n += 1
-        prev = (per, mn)
-    return n
 
 
 # ------------------------------------------------------------------ dossier positions
@@ -290,7 +289,7 @@ def off_candidates(m: MatchNow, t: TeamNow, opp: TeamNow, limit: int = 5) -> lis
         if p.fouls and p.fouls >= 2:
             why.append(f"{p.fouls} faul")
         out.append({"id": p.id, "name": p.name, "line": p.line, "position": p.position, "p": pr, "why": why,
-                    "yellow": p.yellow, "fouls": p.fouls, "past": list(p.past)})
+                    "yellow": p.yellow, "fouls": p.fouls, "past": list(p.past), "past_out": p.past_out, "before": list(p.before)})
     return sorted(out, key=lambda r: (-r["p"], r["name"]))[:limit]
 
 
@@ -318,8 +317,9 @@ def on_candidates(t: TeamNow, off: dict[str, Any], shift: int = 0, limit: int = 
         if p.role == "starter":
             score += 0.5
             why.append("dosyada ilk 11 oyuncusu")
-        out.append({"id": p.id, "name": p.name, "line": p.line, "position": p.position, "score": score, "why": why, "came_on": p.came_on})
-    out = sorted(out, key=lambda r: (-r["score"], -r["came_on"], str(r["id"])))[:limit]
+        out.append({"id": p.id, "name": p.name, "line": p.line, "position": p.position, "score": score, "why": why,
+                    "came_on": p.came_on, "starts": p.before[0]})
+    out = sorted(out, key=lambda r: (-r["score"], -r["came_on"], -r["starts"], str(r["id"])))[:limit]
     return [{**r, "tied": r["score"] == out[0]["score"]} for r in out]
 
 
@@ -335,12 +335,18 @@ def share_out(off: list[dict[str, Any]]) -> None:
 def recent(m: MatchNow, history: Iterable[dict[str, Any]]) -> Optional[dict[str, dict[str, float]]]:
     """Shots, shots on target and corners since about 15 minutes ago, from our own earlier polls. Nothing when a
     count was missing then or is missing now: an unknown count is not a zero."""
-    key = _abs_minute(m)
-    base = None
+    history = list(history)
+    first = max((h["clock"] for h in history if h["period"] == 1), default=0)
+    added = first - 45 if first > 45 else 3  # how long the first half really ran over; 3 minutes when we did not see it
+
+    def minute(period: Optional[int], clock: float) -> float:
+        return clock + (added if period == 2 else 0)
+
+    key, base = minute(m.period, m.clock), None
     for h in history:
-        if key - h["at"] >= RECENT_MIN and all(h["stats"][s].get("shots") is not None for s in ("home", "away")):
+        if key - minute(h["period"], h["clock"]) >= RECENT_MIN and all(h["stats"][s].get("shots") is not None for s in ("home", "away")):
             base = h
-    if base is None or key - base["at"] > RECENT_MIN + 5 or any(t.stats.get("shots") is None for t in (m.home, m.away)):
+    if base is None or key - minute(base["period"], base["clock"]) > RECENT_MIN + 5 or any(t.stats.get("shots") is None for t in (m.home, m.away)):
         return None
     out = {}
     for s, t in (("home", m.home), ("away", m.away)):
@@ -348,12 +354,14 @@ def recent(m: MatchNow, history: Iterable[dict[str, Any]]) -> Optional[dict[str,
     return out
 
 
-def _abs_minute(m: MatchNow) -> float:
-    return m.clock + (3 if m.period == 2 else 0)
-
-
 def remember(m: MatchNow, history: list[dict[str, Any]]) -> None:
-    history.append({"at": _abs_minute(m), "stats": {"home": dict(m.home.stats), "away": dict(m.away.stats)}})
+    history.append({"period": m.period, "clock": m.clock, "stats": {"home": dict(m.home.stats), "away": dict(m.away.stats)}})
+
+
+def just_changed(m: MatchNow, t: TeamNow) -> bool:
+    """The team's last change is so fresh that play may not have gone on yet."""
+    per, minute = max(t.sub_minutes, default=(0, 0))
+    return per == m.period and m.clock - minute <= JUST_NOW
 
 
 def squad(m: MatchNow, t: TeamNow, opp: TeamNow, more: Optional[float]) -> list[dict[str, Any]]:
@@ -363,6 +371,13 @@ def squad(m: MatchNow, t: TeamNow, opp: TeamNow, more: Optional[float]) -> list[
     now = m.clock + (3 if m.period == 2 else 0)
     counted = any(p.count for p in t.players.values())  # a feed without player totals says nothing about shots
     left = t.subs_left(m.status == "HT")
+    off = {p.id: off_before_end(m.clock, p.line or "", p.yellow, not p.starter, t.goals - opp.goals, len(t.sub_minutes), p.past)
+           for p in t.on_pitch()} if second and left else {}
+    many = sum(v for v in off.values() if v)
+    if many > left:  # each chance looks at one man alone; together they cannot be more than the changes left
+        off = {k: v and round(v * left / many, 4) for k, v in off.items()}
+    # in the stoppage of the last change more men may go off: neither a chance nor a zero would be true
+    open_end = not left and len(t.sub_minutes) < MAX_SUBS and just_changed(m, t)
     on_for = {p.id: now - ((p.entered or 0) + (3 if (p.entered or 0) >= 45 else 0)) for p in t.on_pitch()}
     share = scorer_shares([(p.id, p.line or "", (p.shots or 0) if counted else None, on_for[p.id]) for p in t.on_pitch()]) if second else {}
     out = []
@@ -370,9 +385,10 @@ def squad(m: MatchNow, t: TeamNow, opp: TeamNow, more: Optional[float]) -> list[
         row = {"id": p.id, "name": p.name, "line": p.line, "starter": p.starter, "on": p.on, "entered": p.entered,
                "left": p.left, "yellow": p.yellow, "red": p.red, "rating": p.rating, "count": dict(p.count)}
         if p.on and p.id in share:
-            row["off"] = off_before_end(m.clock, p.line or "", p.yellow, not p.starter, t.goals - opp.goals, len(t.sub_minutes),
-                                        p.past) if left else 0.0
+            row["off"] = off.get(p.id) if left else None if open_end else 0.0
             row["goal"] = goal_before_end(more, share[p.id], row["off"])
+        if p.assumed:
+            row["assumed"] = True
         out.append(row)
     return out
 
@@ -387,24 +403,29 @@ def report(m: MatchNow, *, strengths: Optional[dict[str, tuple[float, float]]] =
     sides = {}
     for key, t, opp in (("home", m.home, m.away), ("away", m.away, m.home)):
         d = t.goals - opp.goals
-        shift = 0 if m.period != 2 else 1 if d < 0 and m.clock >= 60 else -1 if d > 0 and m.clock >= 75 else 0
-        windows = _windows(t.sub_minutes)
+        # a goal down from the hour on coaches look one line forward; protecting a lead one line back, but only a
+        # lead of one goal (from 75' on in 30% of such changes, at two goals in 10%)
+        shift = 0 if m.period != 2 else 1 if d < 0 and m.clock >= 60 else -1 if d == 1 and m.clock >= 75 else 0
         off = off_candidates(m, t, opp)
         left = t.subs_left(m.status == "HT")
+        men = squad(m, t, opp, fc and fc["expected_more_goals"][key])
+        to_end = {p["id"]: p.get("off") for p in men}
         for o in off:
-            o["fits"] = on_candidates(t, o, shift, limit=9)
+            o["p_end"] = to_end.get(o["id"])
+            # nobody on the bench for his line: the next line forward, then back
+            o["fits"] = next((f for f in (on_candidates(t, o, s, limit=9) for s in dict.fromkeys((shift, 1, -1))) if f), [])
         share_out(off)
         sides[key] = {
             "name": t.name, "goals": t.goals, "coach": t.coach, "formation": t.formation, "red": t.red,
             "stats": {k: v for k, v in t.stats.items()}, "last15": last and last[key],
-            "subs_used": len(t.sub_minutes), "windows_used": windows, "subs_left": left,
+            "subs_used": len(t.sub_minutes), "windows_used": windows(t.sub_minutes), "subs_left": left,
             "off": off if left else [], "facts": facts(m, t, opp, last and last[key], last and last["away" if key == "home" else "home"]),
-            "squad": squad(m, t, opp, fc and fc["expected_more_goals"][key]),
+            "squad": men,
         }
     return {
         "fixture": m.fixture, "league": m.league, "kickoff": m.kickoff, "status": m.status,
         "minute": m.minute, "extra": m.extra, "home": sides["home"], "away": sides["away"], "forecast": fc,
-        "knockout": m.knockout, "after": m.after, "strength_known": bool(strengths), "events": list(m.events),
+        "knockout": m.knockout, "neutral": m.neutral, "after": m.after, "strength_known": bool(strengths), "events": list(m.events),
         "why_no_forecast": None if fc else "Model yalnızca normal süre için kuruldu (1. ve 2. yarı).",
     }
 

@@ -24,6 +24,7 @@ from .goals import (
     LiveInput,
     TeamLive,
     bin_of,
+    can_change,
     forecast,
     strength,
     sub_features,
@@ -395,6 +396,8 @@ def sub_rows(matches):
             line = {pid: ln for s, pid, ln in m["xi"] if s == side}
             for c in SUB_POINTS:
                 past = [r for b, r in rows if b < c]
+                if not can_change([(r[0], r[1]) for r in past if r[3] == "sub" and r[2] == side], c == HT):
+                    continue  # nobody can be taken off any more: the page does not ask the model then
                 on, entered, yellow = dict(line), set(), set()
                 goals, used = [0, 0], 0
                 for r in past:
@@ -441,7 +444,7 @@ def late_changes(matches, until: int = 14) -> list[float]:
 
     def to_come(t: int, until_end: float) -> float:
         rows = [sum((p, v) >= (2, t) and why != "Injury" for p, v, why in subs) for end, subs in teams
-                if end > until_end and sum((p, v) < (2, t) for p, v, _ in subs) < 5]
+                if end > until_end and can_change([(p, v) for p, v, _ in subs if (p, v) < (2, t)])]
         return sum(rows) / len(rows)
 
     out = []
@@ -486,8 +489,8 @@ def _late_test(cups, coefs, late) -> list[dict[str, Any]]:
                         elif r[3] == "red":
                             on.pop(r[4], None)
                     after = {r[4] for r in m["rows"] if r[3] == "sub" and (r[0], r[1]) >= (2, t) and r[7] != "Injury"}
-                    if used >= 5:  # no change left: nothing to predict
-                        continue
+                    if not can_change([(r[0], r[1]) for r in m["rows"] if r[3] == "sub" and r[2] == side and (r[0], r[1]) < (2, t)]):
+                        continue  # nothing to predict
                     for pid, ln in on.items():
                         if ln in "DMF":
                             z = np.dot(coefs[name], sub_features(18, ln, pid in yellow, pid in entered, goals[side] - goals[1 - side], used,

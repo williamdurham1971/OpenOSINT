@@ -22,6 +22,7 @@ from .goals import (
     LiveInput,
     TeamLive,
     bin_of,
+    can_change,
     forecast,
     if_goal,
     less_time,
@@ -174,25 +175,50 @@ def count_changes(five: list[dict]) -> dict[str, Any]:
     return out
 
 
-def count_late(five: list[dict]) -> dict[str, Any]:
-    """Teams by score at the break -> [teams, how many changed somebody there]; and teams that could still make a
-    change at 90' -> [teams, how many did]."""
-    ht, late = {"behind": [0, 0], "level": [0, 0], "ahead": [0, 0]}, [0, 0]
+def _side_subs(m: dict[str, Any], side: int) -> list[tuple[int, float]]:
+    return [(r[0], r[1]) for r in m["rows"] if r[3] == "sub" and r[2] == side]
+
+
+def count_soon(five: list[dict]) -> dict[str, Any]:
+    """Teams that can still change somebody -> [teams, how many did]. ``soon``: within 15 minutes of a minute of the
+    second half (45 = just after the break), by the state of the team; ``half_time_changes``: at the break;
+    ``added_time_changes``: from 90+k on, k = 0, 1, ..."""
+    soon, brk, added = {}, {"behind": [0, 0], "level": [0, 0], "ahead": [0, 0]}, []
+    for mn in range(45, 90, 5):
+        for m in five:
+            g = score_at(m, mn)
+            for s in (0, 1):
+                d, subs, when = _sign(g[s] - g[1 - s]), _side_subs(m, s), (2, mn if mn > 45 else 45.01)
+                if can_change([x for x in subs if x < when]):
+                    row = soon.setdefault(f"{mn}:{d}", [0, 0])
+                    row[0] += 1
+                    row[1] += any(when <= x < (2, mn + 15) for x in subs)
+                if mn == 45 and can_change([x for x in subs if x[0] == 1], True):
+                    row = brk[("level", "ahead", "behind")[d]]
+                    row[0] += 1
+                    row[1] += any(x[0] == 2 and x[1] <= 45 for x in subs)
+    for k in range(10):
+        open_ = [_side_subs(m, s) for m in five if m["end"][1] > 90 + k for s in (0, 1)]
+        open_ = [subs for subs in open_ if can_change([x for x in subs if x < (2, 90 + k)])]
+        if len(open_) < 30:
+            break
+        added.append([len(open_), sum(any(x >= (2, 90 + k) for x in subs) for subs in open_)])
+    return {"soon": soon, "half_time_changes": brk, "added_time_changes": added}
+
+
+def count_chase(five: list[dict]) -> list[int]:
+    """Men taken off from 75' on by teams that were behind (injuries aside) -> [men, how many were defenders]."""
+    n = [0, 0]
     for m in five:
-        g = score_at(m, 45)
-        for s in (0, 1):
-            d, subs = g[s] - g[1 - s], [r for r in m["rows"] if r[3] == "sub" and r[2] == s]
-            row = ht["behind" if d < 0 else "ahead" if d > 0 else "level"]
-            row[0] += 1
-            row[1] += any(r[0] == 2 and r[1] <= 45 for r in subs)
-            before, stops = [r for r in subs if (r[0], r[1]) < (2, 90)], []
-            for r in before:  # stoppages used; half-time is free
-                if not (r[0] == 2 and r[1] <= 45) and not (stops and stops[-1][0] == r[0] and r[1] - stops[-1][1] <= 1):
-                    stops.append((r[0], r[1]))
-            if len(before) < 5 and len(stops) < 3 and m["end"][1] > 90:
-                late[0] += 1
-                late[1] += any((r[0], r[1]) >= (2, 90) for r in subs)
-    return {"half_time_changes": ht, "added_time_changes": late}
+        p = _Pitch(m, {})
+        for r in m["rows"]:
+            if r[3] == "sub" and r[0] == 2 and r[1] >= 75 and r[7] != "Injury" and r[4] in p.on:
+                g = score_at(m, r[1])
+                if g[r[2]] < g[1 - r[2]] and p.on[r[4]][1] in USUAL_SHOTS:
+                    n[0] += 1
+                    n[1] += p.on[r[4]][1] == "D"
+            p.feed(r)
+    return n
 
 
 # ------------------------------------------------------------------ player rows
@@ -309,6 +335,8 @@ def _player_rows(name: str, ms: list[dict], shares_model: dict[str, Any]) -> lis
             t = team_states(m, (2, mn))
             more = forecast(LiveInput(2, mn, *t, neutral=True))["expected_more_goals"]
             for s, key in ((0, "home"), (1, "away")):
+                if not can_change([x for x in _side_subs(m, s) if x < (2, mn)], mn == 45):
+                    continue  # nobody can be taken off any more; the page prints 0 then
                 mates = p.outfield(s)
                 share = scorer_shares([(pid, v[1], p.shots[pid], mn + 3 - v[2]) for pid, v in mates], shares_model)
                 for pid, v in mates:
@@ -395,7 +423,8 @@ def run(write: bool = True) -> dict[str, Any]:
         "matches": {"league_2015_16": len(L), "tournaments_2018_2024": len(C), "five_changes": len(five)},
         **count_states(L, C), "changes": count_changes(five),
         "half_time_shots": count_half_time_shots(L + C),
-        "first_half_changes": [len(subs), round(sum(r[0] == 1 for r in subs) / len(subs), 3)], **count_late(five),
+        "first_half_changes": [len(subs), round(sum(r[0] == 1 for r in subs) / len(subs), 3)],
+        **count_soon(five), "chase": count_chase(five),
     }
 
     # who scores: fitted on the leagues, tested on the tournaments

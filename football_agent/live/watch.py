@@ -28,6 +28,7 @@ PAST_MATCHES = 5
 LEAGUE_AVG = 1.3  # goals per team and match, the reference used in the fit
 NO_STRENGTH = "Takım gücü hesaba katılmadı: veri paketi bunu kapsamıyor."
 NO_HISTORY = "Oyuncu geçmişi hesaba katılmadı: veri paketi bunu kapsamıyor."
+NEITHER = "Takım gücü ve oyuncu geçmişi hesaba katılmadı: veri paketi bunları kapsamıyor."
 log = logging.getLogger(__name__)
 OVER = {"FT", "AET", "PEN", "PST", "CANC", "ABD", "AWD", "WO"}
 
@@ -176,7 +177,7 @@ class LiveWatch:
             return self._view(st)
         st["strengths"], a = self._strengths(st["item"])
         st["past"], b = self._past_starts(st["item"])
-        st["note"] = " ".join(dict.fromkeys(x for x in (a, b) if x)) or None
+        st["note"] = NEITHER if (a, b) == (NO_STRENGTH, NO_HISTORY) else " ".join(x for x in (a, b) if x) or None
         st.update(history=[], track=[], coach=Advisor())
         return self._take(st, st["item"], st["at"])
 
