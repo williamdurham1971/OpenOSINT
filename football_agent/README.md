@@ -182,11 +182,14 @@ Aşağıdaki modüller `python -m football_agent <komut>` ve FastAPI (`python -m
   (1.517 maç) eğitildi, 314 turnuva maçında (2018–2024) sınandı (`reports/goal_model.json`, `goal-fit`).
 - **Sonuç:** kazanma olasılıkları gerçekleşen oranlara yakın. "10 dakikada gol" ayırma gücü (AUC) 0,56: gol anı
   neredeyse tahmin edilemiyor. Şut verisi sonuç tahminini küçük ama ölçülebilir biçimde iyileştiriyor.
-- **Öneri akışı** (`live/advise.py`): dakikasıyla birlikte "X çıksın, Y girsin" ve oyun fikirleri. Değişiklikler teknik
-  direktörlerin alışkanlığından gelir (AUC 0,81, oyuncunun önceki maçlarda oyundan alınma sıklığı dahil). 115 maçta
-  "çıksın" denen oyuncuların %35'i 15 dk içinde gerçekten çıktı, rastgele %17 (`advice-check`). Hamlenin maçı
-  kazandıracağını göstermez; "baskıyı sürdürün" gibi fikirler sınanmamış basit kurallardır.
-- Takip dakikada en fazla bir istek atar, bütçeyi aşmaz ve ilk API hatasında durur.
+- **Panel** (`live/now.html`): bütün maç tek zaman şeridinde (skor, olasılıklar, şutlar, kartlar, değişiklikler, öneriler),
+  bitiş skoru tablosu, "gol olursa ne değişir", geçmişte aynı durumdaki maçlar (`live-facts`), oyuncu listesi ve tek oyuncu
+  takibi (oyundan alınma ve gol olasılığı), şut haritası, maç sonu özeti ve tahminlerin sınanma sonucu.
+- **Öneri akışı** (`live/advise.py`): "Şimdi" kartında o dakikanın cevabı, günlükte dakikasıyla her öneri ve akıbeti.
+  Değişiklikler teknik direktörlerin alışkanlığından gelir (AUC 0,81, oyuncunun önceki maçlarda oyundan alınma sıklığı dahil).
+  115 maçta önerilen 615 ismin %37'si 15 dk içinde gerçekten çıktı, rastgele %16; çıkanların %41'inde giren de önerilen
+  isimdi (`advice-check`). Hamlenin maçı kazandıracağını göstermez; "orta saha güçlensin" gibi fikirler basit kurallardır.
+- Takip dakikada en fazla bir istek atar, günlük bütçeyi aşmaz, uzatmalı maça pay bırakır ve ilk API hatasında durur.
 - **Yalnızca araştırma:** StatsBomb sözleşmesi (madde 1.2.2) bu veriden türetilen analizin ticari kullanımını yasaklar.
 
 ## Hızlı başlangıç

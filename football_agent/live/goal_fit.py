@@ -83,6 +83,45 @@ def mean_added(tabs) -> list[float]:
     return [round(float(v), 3) for v in np.concatenate([t["added"] for t in tabs]).mean(0)]
 
 
+def left_in_added_time(tabs, least: int = 30) -> list[list[float]]:
+    """Per half: mean minutes still to come k minutes into added time, among matches still being played."""
+    import numpy as np
+
+    added = np.concatenate([t["added"] for t in tabs])
+    out = []
+    for half in (0, 1):
+        row = []
+        for k in range(20):
+            rest = added[added[:, half] > k, half] - k
+            if len(rest) < least:
+                break
+            row.append(round(float(rest.mean()), 3))
+        out.append(row)
+    return out
+
+
+LATE_PRIOR = 50.0  # goals: pulls the late-goal factor about half way back to 1
+
+
+def late_goals(matches, model: dict[str, Any], neutral: bool = True) -> tuple[int, float]:
+    """(goals after 90 minutes, how many the model expects there for the minutes really added)."""
+    from .facts import team_states
+
+    seen, exp = 0, 0.0
+    for m in matches:
+        extra = m["end"][1] - 90
+        if extra > 0:
+            seen += sum(r[3] in ("goal", "own_goal") and r[0] == 2 and r[1] >= 90 for r in m["rows"])
+            x = LiveInput(2, 90.0, *team_states(m, (2, 90)), neutral=neutral, stoppage=(None, extra))
+            exp += sum(forecast(x, model)["expected_more_goals"].values())
+    return seen, exp
+
+
+def late_factor(pairs) -> float:
+    pairs = list(pairs)
+    return round((sum(a for a, _ in pairs) + LATE_PRIOR) / (sum(b for _, b in pairs) + LATE_PRIOR), 3)
+
+
 def expected_curves(tabs) -> dict[str, list[float]]:
     import numpy as np
 
@@ -211,6 +250,8 @@ def predict(t, variant: str, co: dict[str, Any], curves, longer=(1.0, 1.0)):
 def parity(t, variant: str, model: dict[str, Any], every: int = 97) -> float:
     """Largest difference between this vectorised code and the plain ``forecast`` used live."""
     longer = [e / b for e, b in zip(model["stoppage"]["expected"], model["stoppage"]["trained"])]
+    if not t["home"]:  # tournaments only, as in ``forecast``
+        longer[1] *= model["stoppage"]["late_goals"]
     _, res = predict(t, variant, model["variants"][variant]["coef"], model["expected"], longer)
     worst = 0.0
     for q in range(0, t["n"] * BINS, every):
@@ -297,9 +338,28 @@ def score_set(tabs, preds, seed: int = 7) -> dict[str, Any]:
                 row[f"gain_{k}"] = [round(float(q), 5) for q in (d.mean(), *np.percentile(bs, [2.5, 97.5]))]
         row["calibration_next_any"] = calibration(pn[:, :, 2].ravel(), yn[:, :, 2].ravel(),
                                                   [0, .1, .15, .2, .25, .3, .35, .4, .5, .7])
-        row["calibration_home_win"] = calibration(pr[:, :, 0].ravel(), np.repeat(yr[:, 0], BINS),
-                                                  [round(i / 10, 1) for i in range(10)] + [1.001])
+        tenths = [round(i / 10, 1) for i in range(10)] + [1.001]
+        row["calibration_home_win"] = calibration(pr[:, :, 0].ravel(), np.repeat(yr[:, 0], BINS), tenths)
+        row["calibration_win"] = calibration(pr[:, :, [0, 2]].ravel(), np.repeat(yr[:, None, [0, 2]], BINS, 1).ravel(), tenths)  # either side
         out["models"][v] = row
+    return out
+
+
+def reliability(tabs, preds, steps=(0.6, 0.7, 0.8, 0.9, 0.95)) -> list[dict[str, Any]]:
+    """One case per side and match: the first 5-minute mark at which the model gives a side this chance to win."""
+    import numpy as np
+
+    out = []
+    for lo in steps:
+        said, won = [], []
+        for t, (_, pr) in zip(tabs, preds):
+            _, yr = truth(t)
+            for q in (0, 2):
+                hit = pr[:, :, q] >= lo
+                for i in np.flatnonzero(hit.any(1)):
+                    said.append(pr[i, hit[i].argmax(), q])
+                    won.append(yr[i, q])
+        out.append({"from": lo, "cases": len(said), "said": round(float(np.mean(said)), 3), "won": int(sum(won))})
     return out
 
 
@@ -375,6 +435,69 @@ def _logit(X, y, ridge: float = 2.0):
     return w
 
 
+def late_changes(matches, until: int = 14) -> list[float]:
+    """Changes still to come per team that has one left at 85', 86', ..., relative to 85', in matches still going."""
+    teams = [(m["end"][1], [(r[0], r[1], r[7]) for r in m["rows"] if r[3] == "sub" and r[2] == s]) for m in matches for s in (0, 1)]
+
+    def to_come(t: int, until_end: float) -> float:
+        rows = [sum((p, v) >= (2, t) and why != "Injury" for p, v, why in subs) for end, subs in teams
+                if end > until_end and sum((p, v) < (2, t) for p, v, _ in subs) < 5]
+        return sum(rows) / len(rows)
+
+    out = []
+    for t in range(85, 85 + until):
+        if sum(end > t for end, _ in teams) < 60:
+            break
+        out.append(round(to_come(t, t) / to_come(85, t), 3))
+    return [min(out[: i + 1]) for i in range(len(out))]
+
+
+def _late_test(cups, coefs, late) -> list[dict[str, Any]]:
+    """After 85': chance said for each player on the pitch against what happened, with both the coefficients
+    and the shares taken from the other tournaments."""
+    import numpy as np
+
+    from .goals import less_time
+
+    out = []
+    for t in (87, 89, 90, 91, 93):
+        said, seen = [], []
+        for name in FIVE_SUBS:
+            ms, history = cups[name], past_starts(cups[name])
+            for mi, m in enumerate(ms):
+                if m["end"][1] <= t:
+                    continue
+                for side in (0, 1):
+                    on, entered, yellow = {pid: ln for s, pid, ln in m["xi"] if s == side}, set(), set()
+                    goals, used = [0, 0], 0
+                    for r in m["rows"]:
+                        if (r[0], r[1]) >= (2, t):
+                            break
+                        if r[3] in ("goal", "own_goal"):
+                            goals[r[2]] += 1
+                        if r[2] != side:
+                            continue
+                        if r[3] == "sub":
+                            on[r[5]] = on.pop(r[4], r[6])
+                            entered.add(r[5])
+                            used += 1
+                        elif r[3] == "yellow":
+                            yellow.add(r[4])
+                        elif r[3] == "red":
+                            on.pop(r[4], None)
+                    after = {r[4] for r in m["rows"] if r[3] == "sub" and (r[0], r[1]) >= (2, t) and r[7] != "Injury"}
+                    if used >= 5:  # no change left: nothing to predict
+                        continue
+                    for pid, ln in on.items():
+                        if ln in "DMF":
+                            z = np.dot(coefs[name], sub_features(18, ln, pid in yellow, pid in entered, goals[side] - goals[1 - side], used,
+                                                                 history[mi].get(pid, (0, 0))))
+                            said.append(less_time(float(1 / (1 + np.exp(-z))), t, {"substitution": {"late": late[name]}}))
+                            seen.append(pid in after)
+        out.append({"minute": t, "n": len(said), "said": round(float(np.mean(said)), 3), "happened": round(float(np.mean(seen)), 3)})
+    return out
+
+
 def fit_substitutions(cups) -> dict[str, Any]:
     """What coaches do, not what works: probability that a player is taken off within 15 minutes."""
     import numpy as np
@@ -382,10 +505,13 @@ def fit_substitutions(cups) -> dict[str, Any]:
     data = {k: sub_rows(cups[k]) for k in FIVE_SUBS}
     simple = len(SUB_POINTS) + 2  # first columns: time of match and line of the player
     ps, bs, ys, top, rnd = [], [], [], [], []
+    coefs, late = {}, {}
     for name, (X, y, grp) in data.items():
         rest = [v for k, v in data.items() if k != name]
         RX, ry = np.concatenate([v[0] for v in rest]), np.concatenate([v[1] for v in rest])
-        p = 1 / (1 + np.exp(-X @ _logit(RX, ry)))
+        coefs[name] = _logit(RX, ry)
+        late[name] = late_changes([m for k in FIVE_SUBS if k != name for m in cups[k]])
+        p = 1 / (1 + np.exp(-X @ coefs[name]))
         b = 1 / (1 + np.exp(-X[:, :simple] @ _logit(RX[:, :simple], ry)))
         ps, bs, ys = ps + [p], bs + [b], ys + [y]
         by: dict[tuple, list[int]] = {}
@@ -399,11 +525,13 @@ def fit_substitutions(cups) -> dict[str, Any]:
     X, Y = np.concatenate([v[0] for v in data.values()]), np.concatenate([v[1] for v in data.values()])
     return {
         "model": {"coef": [round(float(v), 4) for v in _logit(X, Y)], "window_min": 15,
+                  "late": late_changes([m for k in FIVE_SUBS for m in cups[k]]),
                   "fitted_on": {k: len(cups[k]) for k in FIVE_SUBS}},
         "tournaments": {k: len(cups[k]) for k in FIVE_SUBS}, "player_moments": len(y),
         "base_rate": round(float(y.mean()), 4), "auc": round(auc(p, y), 4), "auc_time_and_line_only": round(auc(b, y), 4),
         "top3_hit_rate": round(float(np.mean(top)), 4), "random_player_rate": round(float(np.mean(rnd)), 4),
         "calibration": calibration(p, y, [0, .05, .1, .15, .2, .25, .3, .4, .6, 1.0]),
+        "after_85": _late_test(cups, coefs, late),
     }
 
 
@@ -424,15 +552,6 @@ def run(write: bool = True) -> dict[str, Any]:
     final = {v: coef(fit(list(L.values()), v, cur), v) for v in VARIANTS}
     trained = mean_added(L.values())
 
-    def cup_preds(v: str, corrected: bool):
-        out = []
-        for name, t in C.items():  # added time expected from the other tournaments, never from this one
-            exp = mean_added(x for k, x in C.items() if k != name)
-            out.append(predict(t, v, final[v], cur, [e / b for e, b in zip(exp, trained)] if corrected else (1.0, 1.0)))
-        return out
-
-    t2 = score_set(list(C.values()), {v: cup_preds(v, True) for v in VARIANTS})
-    t2_raw = score_set(list(C.values()), {v: cup_preds(v, False) for v in VARIANTS})
     model = {
         "fitted_on": str(date.today()),
         "source": "StatsBomb Open Data (https://github.com/statsbomb/open-data)",
@@ -440,11 +559,31 @@ def run(write: bool = True) -> dict[str, Any]:
                    "use of the data and of any analysis derived from it. Refit on licensed data before "
                    "any commercial use.",
         "training": {k: len(v) for k, v in leagues.items()},
-        "stoppage": {"trained": trained, "expected": mean_added(C.values()),
-                     "note": "minutes per half; expected = average of the six tournaments 2018-2024"},
+        "stoppage": {"trained": trained, "expected": mean_added(C.values()), "left": left_in_added_time(C.values()),
+                     "late_goals": 1.0,
+                     "note": "minutes per half; expected = average of the six tournaments 2018-2024; left = mean "
+                             "minutes still to come 0, 1, 2 ... minutes into added time, if play goes on; late_goals = "
+                             "goals after 90 minutes against the model's expectation, pulled half way back to 1"},
         "expected": cur, "shrink": SHRINK,
         "variants": {v: {"coef": final[v]} for v in ("base", "shots", "xg")},
     }
+    late = {k: late_goals(v, model) for k, v in cups.items()}
+    league_late = late_goals([m for v in leagues.values() for m in v], model, neutral=False)
+    model["stoppage"]["late_goals"] = late_factor(late.values())
+
+    def cup_preds(v: str, corrected: bool):
+        out = []
+        for name, t in C.items():  # added time and late goals from the other tournaments, never from this one
+            exp = mean_added(x for k, x in C.items() if k != name)
+            longer = [e / b for e, b in zip(exp, trained)]
+            longer[1] *= late_factor(x for k, x in late.items() if k != name)
+            out.append(predict(t, v, final[v], cur, longer if corrected else (1.0, 1.0)))
+        return out
+
+    cups_now = {v: cup_preds(v, True) for v in VARIANTS}
+    t2 = score_set(list(C.values()), cups_now)
+    t2["reliability"] = reliability(list(C.values()), cups_now["shots"])
+    t2_raw = score_set(list(C.values()), {v: cup_preds(v, False) for v in VARIANTS})
     gap = max(parity(t, "shots", model) for t in (*L.values(), *C.values()))
     assert gap < 1e-3, f"live forecast differs from the tested one by {gap}"
     subs = fit_substitutions(cups)
@@ -454,7 +593,10 @@ def run(write: bool = True) -> dict[str, Any]:
            "largest_gap_live_vs_tested": round(gap, 6), "leave_one_league_out": t1, "tournaments_2018_2024": t2,
            "tournaments_without_stoppage_correction": {v: {k: m[k] for k in ("next_any", "next_team", "result")}
                                                        for v, m in t2_raw["models"].items()},
-           "stoppage": model["stoppage"], "substitution": subs}
+           "stoppage": model["stoppage"], "substitution": subs,
+           "late_goals": {"seen": sum(a for a, _ in late.values()), "expected": round(sum(b for _, b in late.values()), 1),
+                          "used": model["stoppage"]["late_goals"], "used_in": "tournaments only",
+                          "league_seen": league_late[0], "league_expected": round(league_late[1], 1)}}
     if write:
         MODEL_PATH.write_text(json.dumps(model, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         REPORT.write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

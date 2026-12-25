@@ -138,7 +138,15 @@ def cmd_advice_check(args) -> int:
     return 0
 
 
-# World Cup 2022 final, Euro 2024 final, Euro 2024 Austria-Türkiye: none of them was used in the goal fit
+def cmd_live_facts(args) -> int:
+    from .facts import run
+
+    print(json.dumps(run(write=not args.no_write), ensure_ascii=False, indent=1))
+    return 0
+
+
+# World Cup 2022 final, Euro 2024 final, Euro 2024 Austria-Türkiye. The goal model was fitted on league matches only;
+# the average team, the added time and the substitution model do include these three
 DEMO_MATCHES = [3869685, 3943043, 3941022]
 
 
@@ -158,6 +166,9 @@ def register(subparsers) -> None:
     s = subparsers.add_parser("goal-fit", help="refit and test the goal model (run with: uv run --with numpy)")
     s.add_argument("--no-write", action="store_true")
     s.set_defaults(fn=cmd_goal_fit)
+    s = subparsers.add_parser("live-facts", help="recount what happened in the same situations, refit the player models (uv run --with numpy)")
+    s.add_argument("--no-write", action="store_true")
+    s.set_defaults(fn=cmd_live_facts)
     s = subparsers.add_parser("live-real", help="replay a real StatsBomb open-data match through the coach panel")
     s.add_argument("action", choices=["list", "play"])
     s.add_argument("match_id", nargs="?", type=int)

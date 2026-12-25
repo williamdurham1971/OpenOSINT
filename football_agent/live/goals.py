@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import json
 import math
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from functools import lru_cache
 from pathlib import Path
 from typing import Any, Optional
@@ -85,17 +85,33 @@ def form(me: TeamLive, model: dict[str, Any], variant: str, elapsed: float) -> l
     return []
 
 
+def minutes_left(half: int, played: float, model: dict[str, Any]) -> float:
+    """Mean minutes still to come when a half is ``played`` minutes into added time and goes on."""
+    row = model["stoppage"]["left"][half]
+    i = min(int(played), len(row) - 1)
+    return row[i] + (row[min(i + 1, len(row) - 1)] - row[i]) * (min(played, len(row) - 1) - i)
+
+
 def stoppage(x: LiveInput, model: dict[str, Any]) -> dict[int, float]:
-    """Expected stoppage minutes per half: announced if known, else the recent average."""
-    return {b: float(x.stoppage[i] or model["stoppage"]["expected"][i]) for i, b in enumerate((HT, FT))}
+    """Expected stoppage minutes per half: announced if known, else the recent average. Once the clock is
+    past 45 or 90, what is left is the average of matches that were still going at that moment."""
+    out = {}
+    for i, b in enumerate((HT, FT)):
+        total = float(x.stoppage[i] or model["stoppage"]["expected"][i])
+        played = x.minute - (45 if b == HT else 90)
+        if x.period == i + 1 and played > 0:
+            left = minutes_left(i, played, model)
+            # an announced length still holds, but play runs on a little once it is over
+            total = max(total, played + 0.6) if x.stoppage[i] else played + left
+        out[b] = total
+    return out
 
 
 def position(x: LiveInput, added: dict[int, float]) -> tuple[int, float]:
     """(current bin, share of it already played)."""
     b = bin_of(x.period, x.minute)
     if b in added:
-        # past the expected end the match may go on: keep a tenth of the bin open
-        return b, min(0.9, (x.minute - (45 if b == HT else 90)) / added[b])
+        return b, max(0.0, x.minute - (45 if b == HT else 90)) / added[b]
     start = (b * 5) if b < HT else 45 + (b - 10) * 5
     return b, max(0.0, min(1.0, (x.minute - start) / 5))
 
@@ -122,6 +138,8 @@ def forecast(x: LiveInput, model: Optional[dict[str, Any]] = None, horizon: floa
     added = stoppage(x, model)
     trained = dict(zip((HT, FT), model["stoppage"]["trained"]))
     longer = {b: math.log(added[b] / trained[b]) for b in added}  # more added time, more goals
+    if x.neutral:  # and in tournaments they come faster after 90 minutes; the league seasons show no such thing
+        longer[FT] += math.log(model["stoppage"].get("late_goals", 1.0))
     cur, done = position(x, added)
     st = [_static(x, s, co, model, variant, cur + done) for s in (0, 1)]
     lead = {int(k): v for k, v in co["lead"].items()}
@@ -172,9 +190,25 @@ def forecast(x: LiveInput, model: Optional[dict[str, Any]] = None, horizon: floa
         "goal_next": {"any": r(1 - no_home * no_away), "home": r(1 - no_home), "away": r(1 - no_away)},
         "result": {k: r(v) for k, v in res.items()},
         "another_goal": r(1 - grid[(0, 0)]),
+        "scores_again": {"home": r(1 - sum(p for (h, _), p in grid.items() if not h)),
+                         "away": r(1 - sum(p for (_, a), p in grid.items() if not a))},
         "expected_more_goals": {"home": r(exp_goals[0]), "away": r(exp_goals[1])},
         "final_scores": [{"score": k, "p": r(v)} for k, v in sorted(finals.items(), key=lambda t: -t[1])[:5]],
+        "grid": [[x.home.goals + h, x.away.goals + a, r(p)] for (h, a), p in sorted(grid.items()) if p >= 0.0005],
     }
+
+
+def after_goal(x: LiveInput, side: str) -> LiveInput:
+    """The same moment with one more goal for ``side`` ("home" or "away"), counted as a shot on target."""
+    t = getattr(x, side)
+    plus = {k: getattr(t, k) + 1 for k in ("goals", "shots", "on_target") if getattr(t, k) is not None}
+    return replace(x, **{side: replace(t, **plus)})
+
+
+def if_goal(x: LiveInput, model: Optional[dict[str, Any]] = None) -> dict[str, list[float]]:
+    """Result odds [home, draw, away] right after a goal for either side. Tested on real goals: see
+    ``goal_what_if`` in reports/live_facts.json."""
+    return {s: list(forecast(after_goal(x, s), model)["result"].values()) for s in ("home", "away")}
 
 
 # ------------------------------------------------------------------ who coaches take off
@@ -191,6 +225,15 @@ def sub_features(c: int, line: str, yellow: bool, entered: bool, lead: int, used
     return row
 
 
+def less_time(p: float, minute: float, model: dict[str, Any]) -> float:
+    """The fit stops at 85 minutes. After that a change gets rarer every minute: scale the chance at 85 by the
+    share of the changes after 85 that still came at this moment (1, then down towards 0)."""
+    row, k = model["substitution"].get("late") or [1.0], max(0.0, minute - 85)
+    i = min(int(k), len(row) - 1)
+    share = row[i] + (row[min(i + 1, len(row) - 1)] - row[i]) * (min(k, len(row) - 1) - i)
+    return 1 - (1 - p) ** share
+
+
 def sub_probability(minute: float, line: str, yellow: bool, entered: bool, lead: int, used: int,
                     past: tuple[int, int] = (0, 0), model: Optional[dict[str, Any]] = None) -> Optional[float]:
     """How often coaches took off such a player within 15 minutes (second half only)."""
@@ -199,4 +242,4 @@ def sub_probability(minute: float, line: str, yellow: bool, entered: bool, lead:
         return None
     z = sum(a * b for a, b in zip(model["substitution"]["coef"],
                                   sub_features(bin_of(2, minute), line, yellow, entered, lead, used, past)))
-    return round(1 / (1 + math.exp(-z)), 4)
+    return round(less_time(1 / (1 + math.exp(-z)), minute, model), 4)

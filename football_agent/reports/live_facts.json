@@ -1,0 +1,148 @@
+{
+ "built_on": "2026-12-25",
+ "source": "StatsBomb Open Data (https://github.com/statsbomb/open-data)",
+ "licence": "Research only. The StatsBomb Public Data User Agreement, clause 1.2.2, forbids commercial use of the data and of any analysis derived from it. Refit on licensed data before any commercial use.",
+ "matches": {
+  "league_2015_16": 1517,
+  "tournaments_2018_2024": 314,
+  "five_changes": 250
+ },
+ "off_before_end": {
+  "matches": 250,
+  "player_moments": 44177,
+  "auc": 0.8454,
+  "base_rate": 0.263,
+  "first_three_taken_off": 0.507,
+  "random_team_mate": 0.263,
+  "calibration": [
+   {
+    "from": 0,
+    "to": 0.1,
+    "n": 15497,
+    "predicted": 0.036,
+    "observed": 0.039
+   },
+   {
+    "from": 0.1,
+    "to": 0.2,
+    "n": 7758,
+    "predicted": 0.145,
+    "observed": 0.137
+   },
+   {
+    "from": 0.2,
+    "to": 0.35,
+    "n": 6816,
+    "predicted": 0.267,
+    "observed": 0.248
+   },
+   {
+    "from": 0.35,
+    "to": 0.5,
+    "n": 5022,
+    "predicted": 0.43,
+    "observed": 0.444
+   },
+   {
+    "from": 0.5,
+    "to": 0.65,
+    "n": 4695,
+    "predicted": 0.577,
+    "observed": 0.605
+   },
+   {
+    "from": 0.65,
+    "to": 1.01,
+    "n": 4389,
+    "predicted": 0.745,
+    "observed": 0.726
+   }
+  ]
+ },
+ "scorer": {
+  "goals": 730,
+  "in_first_three": 0.605,
+  "ci": [
+   0.5687,
+   0.6417
+  ],
+  "random_three": 0.3,
+  "first_name": 0.251
+ },
+ "scores_before_end": {
+  "said": 0.0324,
+  "happened": 0.0313,
+  "difference_ci": [
+   -0.0051,
+   0.0028
+  ],
+  "calibration": [
+   {
+    "from": 0,
+    "to": 0.01,
+    "n": 7570,
+    "predicted": 0.007,
+    "observed": 0.007
+   },
+   {
+    "from": 0.01,
+    "to": 0.02,
+    "n": 13696,
+    "predicted": 0.015,
+    "observed": 0.014
+   },
+   {
+    "from": 0.02,
+    "to": 0.04,
+    "n": 10722,
+    "predicted": 0.028,
+    "observed": 0.028
+   },
+   {
+    "from": 0.04,
+    "to": 0.07,
+    "n": 6711,
+    "predicted": 0.054,
+    "observed": 0.048
+   },
+   {
+    "from": 0.07,
+    "to": 0.1,
+    "n": 3842,
+    "predicted": 0.083,
+    "observed": 0.084
+   },
+   {
+    "from": 0.1,
+    "to": 0.5,
+    "n": 1636,
+    "predicted": 0.119,
+    "observed": 0.123
+   }
+  ]
+ },
+ "goal_what_if": {
+  "goals": 771,
+  "said_scorer_wins": 0.652,
+  "happened": 0.638,
+  "said_draw": 0.212,
+  "happened_draw": 0.228,
+  "difference_ci": [
+   -0.0452,
+   0.0164
+  ]
+ },
+ "added_time": {
+  "minutes": 1717,
+  "matches": 313,
+  "result_loss": 0.2359,
+  "result_loss_earlier_rule": 0.2518,
+  "gain_ci": [
+   0.0003,
+   0.0334
+  ],
+  "said_another_goal": 0.0979,
+  "said_another_goal_earlier_rule": 0.0705,
+  "happened": 0.1229
+ }
+}

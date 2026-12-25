@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import logging
 from typing import Any, Optional
 
 from fastapi import APIRouter, HTTPException
@@ -27,6 +28,7 @@ from .models import Event, MatchState
 from .timeline import build_timeline
 
 router = APIRouter(prefix="/live", tags=["live"])
+log = logging.getLogger(__name__)
 _LIVE: dict[str, MatchState] = {}  # in-memory live states keyed "home:away" (production: Redis)
 
 
@@ -49,16 +51,34 @@ def _watch():
         except ProviderNotConfigured as exc:
             raise HTTPException(503, str(exc)) from None
     if _WATCH.get("stopped"):
-        raise HTTPException(503, f"stopped after an API error: {_WATCH['stopped']}")
+        raise HTTPException(503, _WATCH["stopped"])
     return _WATCH["w"]
 
 
 def _ask(fn, *args):
+    from .watch import BudgetSpent, NoSuchFixture
+
     try:
         return fn(*args)
+    except NoSuchFixture:  # a mistyped number, nothing to stop for
+        raise HTTPException(404, "Bu numarayla bir maç bulunamadı.") from None
+    except BudgetSpent:  # our own limit; it starts again the next day
+        raise HTTPException(503, "Bugün için ayrılan istek hakkı bitti. Hak her gün yenilenir.") from None
     except ProviderError as exc:  # do not keep calling an API that has refused us
-        _WATCH["stopped"] = str(exc)
-        raise HTTPException(502, str(exc)) from None
+        log.error("live data stopped: %s", exc)
+        _WATCH["stopped"] = _refusal(exc) + " İstekler durduruldu."
+        raise HTTPException(502, _WATCH["stopped"]) from None
+
+
+def _refusal(exc: ProviderError) -> str:
+    """The few causes a reader can do something about; the raw text stays in the log."""
+    errors = getattr(exc, "errors", None)
+    text = str(errors).lower() if errors else ""
+    if "suspended" in text:
+        return "API-Football hesabı askıda."
+    if "request limit" in text or "requests" in (errors if isinstance(errors, dict) else {}):
+        return "API-Football hesabının günlük istek hakkı doldu."
+    return "Veri sağlayıcısı isteği reddetti." if errors else "Veri sağlayıcısına ulaşılamadı."
 
 
 @router.get("/now")
@@ -68,9 +88,12 @@ def now_list() -> list[dict[str, Any]]:
 
 @router.get("/now/{fixture}")
 def now_one(fixture: int) -> dict[str, Any]:
+    from .now_panel import game
+
     w = _watch()
     rep = _ask(w.poll, fixture)
-    return {"now": rep, "frames": w.track(fixture)}
+    past = w.track(fixture)  # reports with a forecast; the newest one may have none (before kick-off, extra time)
+    return {"now": rep, "game": game(past if past and past[-1]["status"] == rep["status"] else [*past, rep])}
 
 
 @router.get("/panel", response_class=HTMLResponse)

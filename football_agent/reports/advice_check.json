@@ -5,26 +5,36 @@
   "World Cup 2022": {
    "matches": 64,
    "teams_without_any_advice": 0,
-   "ideas_per_team": 2.7,
+   "ideas_per_team": 0.8,
    "subs_per_team": 2.7,
-   "sub_advice": 342,
-   "taken_off_within_15": 0.339,
-   "random_player_within_15": 0.173,
-   "taken_off_before_90": 0.632,
-   "replacement_first_choice": 0.362,
-   "replacement_in_list": 0.578
+   "sub_advice": 343,
+   "taken_off_within_15": 0.35,
+   "random_player_within_15": 0.157,
+   "taken_off_before_90": 0.647,
+   "on_screen": 200,
+   "on_screen_within_15": 0.31,
+   "on_screen_random": 0.138,
+   "names_that_left_and_came_back": 3,
+   "taken_off_as_said": 120,
+   "replacement_named": 0.425,
+   "replacement_in_list": 0.6
   },
   "Euro 2024": {
    "matches": 51,
    "teams_without_any_advice": 0,
-   "ideas_per_team": 2.9,
+   "ideas_per_team": 0.8,
    "subs_per_team": 2.7,
-   "sub_advice": 277,
-   "taken_off_within_15": 0.372,
-   "random_player_within_15": 0.17,
-   "taken_off_before_90": 0.646,
-   "replacement_first_choice": 0.34,
-   "replacement_in_list": 0.524
+   "sub_advice": 272,
+   "taken_off_within_15": 0.386,
+   "random_player_within_15": 0.156,
+   "taken_off_before_90": 0.669,
+   "on_screen": 159,
+   "on_screen_within_15": 0.371,
+   "on_screen_random": 0.136,
+   "names_that_left_and_came_back": 7,
+   "taken_off_as_said": 105,
+   "replacement_named": 0.39,
+   "replacement_in_list": 0.514
   }
  }
 }

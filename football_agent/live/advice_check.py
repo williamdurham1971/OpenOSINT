@@ -11,15 +11,11 @@ from pathlib import Path
 from typing import Any
 
 from . import statsbomb as sb
-from .now_replay import frames, load
+from .now_replay import _names, frames, load
 
 REPORT = Path(__file__).resolve().parent.parent / "reports" / "advice_check.json"
 SETS = {"World Cup 2022": (43, 106), "Euro 2024": (55, 282)}
 WINDOW = 15
-
-
-def _t(half: str, minute: float) -> float:
-    return minute + (100 if half in ("2H", "HT") else 0)
 
 
 def one(match_id: int) -> dict[str, Any]:
@@ -31,12 +27,16 @@ def one(match_id: int) -> dict[str, Any]:
         if e["type"]["name"] == "Substitution" and e["period"] <= 2:
             off[ids[e["team"]["name"]]][e["player"]["id"]] = (
                 e["minute"] + (100 if e["period"] == 2 else 0), e["substitution"]["replacement"]["id"])
-    names = sb.player_names(match["lineups"])
-    subs, ideas, empty = [], 0, 0
+    names = _names(match)
+    subs, ideas, empty, back = [], 0, 0, 0
     for side in ("home", "away"):
         items = [a for f in fr for a in f["advice"][side]]
         ideas += sum(a["kind"] == "idea" for a in items)
         empty += not items
+        # a name that leaves the screen for "nothing stands out" and then returns
+        shown = [(f["now"][side].get("out_id"), f["now"][side]["kind"]) for f in fr if f["now"]]
+        runs = [x for i, x in enumerate(shown) if i == 0 or x != shown[i - 1]]
+        back += sum(a[0] is not None and a[0] == c[0] and b[1] == "wait" for a, b, c in zip(runs, runs[1:], runs[2:]))
         for a in items:
             if a["kind"] != "sub":
                 continue
@@ -45,10 +45,10 @@ def one(match_id: int) -> dict[str, Any]:
             hit = bool(real and t0 <= real[0] < t0 + WINDOW)
             # everyone in the outfield at that minute, for comparison: 10 minus sendings-off
             taken = sum(1 for when, _ in off[side].values() if t0 <= when < t0 + WINDOW)
-            subs.append({"hit": hit, "later": bool(real), "random": taken / 10,
-                         "in_first": hit and names.get(real[1]) == a["in"],
-                         "in_listed": hit and names.get(real[1]) in [a["in"], *a["or"]]})
-    return {"subs": subs, "ideas": ideas, "empty": empty}
+            subs.append({"hit": hit, "later": bool(real), "random": taken / 10, "first": a["first"],
+                         "in_named": hit and names.get(real[1]) in a["named"],
+                         "in_listed": hit and names.get(real[1]) in [*a["named"], *a["or"]]})
+    return {"subs": subs, "ideas": ideas, "empty": empty, "back": back}
 
 
 def run(write: bool = True, workers: int = 4) -> dict[str, Any]:
@@ -57,7 +57,7 @@ def run(write: bool = True, workers: int = 4) -> dict[str, Any]:
         with ProcessPoolExecutor(workers) as ex:
             res = list(ex.map(one, [m["match_id"] for m in sb.matches(*ids)]))
         subs = [s for r in res for s in r["subs"]]
-        hits = [s for s in subs if s["hit"]]
+        hits, first = [s for s in subs if s["hit"]], [s for s in subs if s["first"]]
 
         def share(key: str, rows: list[dict[str, Any]]) -> float:
             return round(sum(r[key] for r in rows) / max(1, len(rows)), 3)
@@ -68,7 +68,9 @@ def run(write: bool = True, workers: int = 4) -> dict[str, Any]:
             "subs_per_team": round(len(subs) / len(res) / 2, 1), "sub_advice": len(subs),
             "taken_off_within_15": share("hit", subs), "random_player_within_15": share("random", subs),
             "taken_off_before_90": share("later", subs),
-            "replacement_first_choice": share("in_first", hits), "replacement_in_list": share("in_listed", hits)}
+            "on_screen": len(first), "on_screen_within_15": share("hit", first), "on_screen_random": share("random", first),
+            "names_that_left_and_came_back": sum(r["back"] for r in res),
+            "taken_off_as_said": len(hits), "replacement_named": share("in_named", hits), "replacement_in_list": share("in_listed", hits)}
     if write:
         REPORT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return out

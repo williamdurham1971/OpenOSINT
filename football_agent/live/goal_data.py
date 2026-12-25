@@ -20,7 +20,7 @@ from . import statsbomb as sb
 LEAGUES_2015_16 = {"Premier League": (2, 27), "La Liga": (11, 27), "Serie A": (12, 27), "Ligue 1": (7, 27)}
 TOURNAMENTS = {"World Cup 2018": (43, 3), "Euro 2020": (55, 43), "World Cup 2022": (43, 106),
                "AFCON 2023": (1267, 107), "Euro 2024": (55, 282), "Copa America 2024": (223, 282)}
-_ON_TARGET = {"Goal", "Saved", "Saved To Post"}
+_ON_TARGET = {"Goal", "Saved", "Saved to Post"}
 _LINE = {"GK": "G", "CB": "D", "LB": "D", "RB": "D", "DM": "M", "CM": "M", "AM": "M",
          "LW": "F", "RW": "F", "ST": "F"}
 
@@ -74,6 +74,21 @@ def compact(raw: list[dict[str, Any]], meta: dict[str, Any]) -> dict[str, Any]:
             "passes": [[*k, v] for k, v in sorted(passes.items())]}
 
 
+def on_pitch_reds(m: dict[str, Any]) -> dict[str, Any]:
+    """Drop red cards shown to people who were not on the pitch: their team still has eleven men."""
+    on, rows = {pid for _, pid, _ in m["xi"]}, []
+    for r in m["rows"]:
+        if r[3] == "sub":
+            on.discard(r[4])
+            on.add(r[5])
+        elif r[3] == "red":
+            if r[4] not in on:
+                continue
+            on.discard(r[4])
+        rows.append(r)
+    return {**m, "rows": rows}
+
+
 def _path(comp: int, season: int) -> Path:
     return sb.cache_dir().parent / "goal_model" / f"{comp}_{season}.json.gz"
 
@@ -99,7 +114,7 @@ def season(comp: int, season_id: int, workers: int = 4, limit: Optional[int] = N
     """All matches of a season as compact timelines (cached on disk)."""
     path = _path(comp, season_id)
     if path.exists():
-        return json.loads(gzip.decompress(path.read_bytes()))
+        return [on_pitch_reds(m) for m in json.loads(gzip.decompress(path.read_bytes()))]
     metas = sorted(sb.matches(comp, season_id), key=lambda m: (m["match_date"], m["match_id"]))[:limit]
     with ThreadPoolExecutor(workers) as ex:
         out = list(ex.map(lambda m: compact(_fetch(m["match_id"]), m), metas))
@@ -108,7 +123,7 @@ def season(comp: int, season_id: int, workers: int = 4, limit: Optional[int] = N
         tmp = path.with_suffix(".part")
         tmp.write_bytes(gzip.compress(json.dumps(out).encode()))
         tmp.replace(path)
-    return out
+    return [on_pitch_reds(m) for m in out]
 
 
 def load(groups: Iterable[dict[str, tuple[int, int]]]) -> dict[str, list[dict[str, Any]]]:
