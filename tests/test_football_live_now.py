@@ -167,6 +167,10 @@ class FakeClient:
             if self.stats_error:
                 raise APIError("u", self.stats_error)
             return {"response": {"fixtures": {"played": {"total": 10}}, "goals": {"for": {"total": {"total": 20}}, "against": {"total": {"total": 5}}}}}
+        if "last" in params:
+            return {"response": [{"fixture": {"id": params["team"] * 10 + i, "status": {"short": "FT"}}} for i in range(3)]}
+        if "ids" in params:  # three earlier matches of T1: starter 110 came off in each of them
+            return {"response": [_payload(status="FT", events=[_ev("subst", "s", 110, 153)]) for _ in range(3)]}
         s = self.status.pop(0) if len(self.status) > 1 else self.status[0]
         return {"response": [_payload(status=s, elapsed=30 if s == "1H" else 70)]}
 
@@ -175,18 +179,18 @@ def test_watch_never_polls_faster_than_a_minute():
     t = [1000.0]
     c = FakeClient(["1H", "2H"])
     w = LiveWatch(c, clock=lambda: t[0])
-    assert w.poll(7)["status"] == "1H" and len(c.calls) == 3  # fixture + two season totals
+    assert w.poll(7)["status"] == "1H" and len(c.calls) == 6  # match, two season totals, three for player history
     t[0] += 30
-    assert w.poll(7)["age_s"] == 30 and len(c.calls) == 3
+    assert w.poll(7)["age_s"] == 30 and len(c.calls) == 6
     t[0] += 31
-    assert w.poll(7)["status"] == "2H" and len(c.calls) == 4
+    assert w.poll(7)["status"] == "2H" and len(c.calls) == 7
     assert len(w.track(7)) == 2
 
 
 def test_watch_stays_inside_the_budget():
     t = [0.0]
     c = FakeClient(["2H"])
-    w = LiveWatch(c, budget=6, clock=lambda: t[0])
+    w = LiveWatch(c, budget=9, clock=lambda: t[0])
     waits = []
 
     def sleep(s):
@@ -194,7 +198,7 @@ def test_watch_stays_inside_the_budget():
         t[0] += s
 
     t[0] = 1000.0
-    assert "budget" in w.run(7, lambda r: None, sleep) and len(c.calls) == 6
+    assert "budget" in w.run(7, lambda r: None, sleep) and len(c.calls) == 9
     assert min(waits) >= 60
     with pytest.raises(BudgetSpent):
         w.fixtures()
@@ -217,6 +221,14 @@ def test_plan_limit_on_season_totals_is_reported_not_fatal():
     assert r["strength_known"] is False and "Free plans" in r["note"] and r["forecast"]
     with pytest.raises(APIError):
         LiveWatch(FakeClient(stats_error={"access": "suspended"})).poll(7)
+
+
+def test_player_history_reaches_the_advice():
+    w = LiveWatch(FakeClient(["2H"]))
+    off = {o["id"]: o for o in w.poll(7)["home"]["off"]}
+    assert off[110]["past"] == [3, 3] and off[110]["p"] == max(o["p"] for o in off.values())
+    ids = next(p["ids"] for e, p in w.client.calls if "ids" in p)
+    assert ids == "10-11-12-20-21-22"  # one request for both teams
 
 
 def test_server_stops_calling_after_an_error(monkeypatch):

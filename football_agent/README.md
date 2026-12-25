@@ -96,7 +96,7 @@ Kulüplere satış argümanı: aynı motor, maç sırasında hocanın önüne d�
 * **İçgörü kuralları** (`live/analyzer.py`), her biri kanıt ve öneriyle: rakip kanat/merkez yüklenmesi, pres
   çöküşü (PPDA), sprint temposu düşüşü (yorgunluk, sarı kartla birlikte), izole forvet, duran top ve hava topu
   riski, momentum, işleyen kanat. Kıyas noktası takımın kendi ilk pencereleri; lig geneli model gerektirmez.
-* **Yedek önerisi** (`live/bench.py`): pozisyon uyumu (40) + içgörünün istediği özellikler (30; temsil ettiğimiz
+* **Yedek önerisi** (`live/bench.py`): pozisyon uyumu (40) + içgörünün istediği özellikler (30; aday havuzundaki
   oyuncularda stil etiketleri, diğerlerinde pozisyon varsayımı, işaretli) + tazelik ve skor durumu (30). Kimin
   yerine gireceği yorgunluk endeksinden.
 * **Akış**: `/live/{home}/{away}/stream` SSE ile dakika başına kare; `/live/{home}/{away}/events` POST ile gerçek

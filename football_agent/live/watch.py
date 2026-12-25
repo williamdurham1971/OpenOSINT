@@ -19,6 +19,7 @@ from .now import MatchNow, add_dossier, parse_fixture, remember, report
 
 MIN_POLL_S = 60
 DEFAULT_BUDGET = 80
+PAST_MATCHES = 5
 LEAGUE_AVG = 1.3  # goals per team and match, the reference used in the fit
 OVER = {"FT", "AET", "PEN", "PST", "CANC", "ABD", "AWD", "WO"}
 
@@ -50,17 +51,48 @@ class LiveWatch:
                  "away": f["teams"]["away"]["name"], "score": [f["goals"]["home"], f["goals"]["away"]]}
                 for f in self._get("fixtures", {"live": "all"}) or []]
 
+    def _optional(self, endpoint: str, params: dict[str, Any]) -> tuple[Any, Optional[str]]:
+        """Extra data we can do without: a plan limit is reported, every other error still stops the run."""
+        try:
+            return self._get(endpoint, params), None
+        except APIError as exc:
+            if isinstance(exc.errors, dict) and "plan" in exc.errors:
+                return None, str(exc.errors["plan"])
+            raise
+
+    def _past_starts(self, item: dict[str, Any]) -> tuple[dict[Any, tuple[int, int]], Optional[str]]:
+        """player id -> (recent starts, taken off in how many), from each team's last matches (three requests)."""
+        ids: list[int] = []
+        for side in ("home", "away"):
+            rows, note = self._optional("fixtures", {"team": item["teams"][side]["id"], "last": PAST_MATCHES + 1})
+            if note:
+                return {}, f"oyuncu geçmişi yok: {note}"
+            done = [f["fixture"]["id"] for f in rows or [] if f["fixture"]["status"].get("short") in ("FT", "AET", "PEN")]
+            ids += [i for i in done if i != item["fixture"]["id"]][:PAST_MATCHES]
+        if not ids:
+            return {}, "oyuncu geçmişi yok: önceki maç bulunamadı"
+        rows, note = self._optional("fixtures", {"ids": "-".join(str(i) for i in dict.fromkeys(ids))})
+        if note:
+            return {}, f"oyuncu geçmişi yok: {note}"
+        out: dict[Any, list[int]] = {}
+        for f in rows or []:
+            m = parse_fixture(f)
+            for p in (*m.home.players.values(), *m.away.players.values()):
+                if p.starter:
+                    h = out.setdefault(p.id, [0, 0])
+                    h[0] += 1
+                    h[1] += p.left is not None  # the feed does not say whether it was an injury
+        return {k: (a, b) for k, (a, b) in out.items()}, None
+
     def _strengths(self, item: dict[str, Any]) -> tuple[Optional[dict[str, tuple[float, float]]], Optional[str]]:
-        """Season goals of both teams (two requests, once per match). Optional: a plan limit is reported, not fatal."""
+        """Season goals of both teams (two requests, once per match)."""
         out, lg = {}, item.get("league") or {}
         for side in ("home", "away"):
-            try:
-                r = self._get("teams/statistics", {"league": lg.get("id"), "season": lg.get("season"),
-                                                   "team": item["teams"][side]["id"]}) or {}
-            except APIError as exc:
-                if isinstance(exc.errors, dict) and "plan" in exc.errors:
-                    return None, f"takım gücü yok: {exc.errors['plan']}"
-                raise
+            r, note = self._optional("teams/statistics", {"league": lg.get("id"), "season": lg.get("season"),
+                                                          "team": item["teams"][side]["id"]})
+            if note:
+                return None, f"takım gücü yok: {note}"
+            r = r or {}
             try:
                 n = r["fixtures"]["played"]["total"]
                 gf, ga = r["goals"]["for"]["total"]["total"], r["goals"]["against"]["total"]["total"]
@@ -71,7 +103,7 @@ class LiveWatch:
 
     def poll(self, fixture: int) -> dict[str, Any]:
         """Newest report. Asks the API at most once a minute per match, however often it is called."""
-        st = self._state.setdefault(fixture, {"at": 0.0, "history": [], "track": [], "coach": Advisor(), "strengths": None, "note": None, "report": None})
+        st = self._state.setdefault(fixture, {"at": 0.0, "history": [], "track": [], "coach": Advisor(), "strengths": None, "past": {}, "note": None, "report": None})
         if st["report"] and (self._clock() - st["at"] < MIN_POLL_S or st["report"]["status"] in OVER):
             return self._view(st)
         items = self._get("fixtures", {"id": fixture}) or []
@@ -82,7 +114,12 @@ class LiveWatch:
         for t in (m.home, m.away):
             add_dossier(t, self.clubs.get(self._resolver.resolve(t.name) or ""))
         if st["report"] is None and m.status not in OVER:
-            st["strengths"], st["note"] = self._strengths(item)
+            st["strengths"], a = self._strengths(item)
+            st["past"], b = self._past_starts(item)
+            st["note"] = ". ".join(x for x in (a, b) if x) or None
+        for t in (m.home, m.away):
+            for p in t.players.values():
+                p.past = st["past"].get(p.id, (0, 0))
         if m.period:
             remember(m, st["history"])
         rep = report(m, strengths=st["strengths"], history=st["history"])

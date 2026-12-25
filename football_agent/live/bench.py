@@ -62,10 +62,11 @@ class SubRecommendation:
 
 
 def _traits_for(sp: SquadPlayer, pool: dict[str, Player]) -> tuple[list[str], bool]:
-    """Known traits: from our player pool when the player is one of ours, else position defaults."""
+    """(known traits, do we represent him). Traits come from the player pool, else position defaults.
+    Being in the pool does not mean we represent the player."""
     for p in pool.values():
         if p.name.lower() == sp.name.lower():
-            return p.style_tags, True
+            return p.style_tags, p.agent_status == "represented_by_us"
     return [], False
 
 
@@ -152,7 +153,7 @@ def recommend_substitutions(
             gs = max(gs, 0.9)
         total = round(40 * pos_fit + 30 * t_fit + 30 * (0.6 * fresh + 0.4 * gs), 1)
         if ours:
-            reasons.append("temsil ettiğimiz oyuncu: stil etiketleri kaynaklı")
+            reasons.append("temsil ettiğimiz oyuncu")
         # whom to replace
         repl = None
         if insight.players:

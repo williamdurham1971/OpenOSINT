@@ -242,3 +242,22 @@ def test_league_country_reads_the_qualifier_first(league, country):
     from football_agent.culture import league_country
 
     assert league_country(league) == country
+
+
+def test_pool_players_are_not_called_our_clients():
+    """Nobody in the pool is marked as our client, so no page may say that we represent him."""
+    from pathlib import Path
+
+    from football_agent import dashboard
+    from football_agent.live.bench import _traits_for
+    from football_agent.loader import load_players
+    from football_agent.models import SquadPlayer
+
+    pool = load_players()
+    p = next(x for x in pool.values() if x.style_tags)
+    sp = SquadPlayer(name=p.name, position=p.position)
+    assert _traits_for(sp, pool) == (p.style_tags, False)
+    mine = {p.player_id: dataclasses.replace(p, agent_status="represented_by_us")}
+    assert _traits_for(sp, mine) == (p.style_tags, True)
+    html = Path(dashboard.__file__).with_name("template.html").read_text(encoding="utf-8")
+    assert html.count("Temsil ettiğimiz oyuncu") == 1 and "p.ours?'Temsil ettiğimiz oyuncu" in html
